@@ -1,0 +1,40 @@
+{
+  "path": "/story/endings",
+  "title": "Endings",
+  "summary": "How the story can end. Spoilers stay hidden until you ask for them.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Details",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Requirement",
+    "Outcome"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Requirement": "",
+      "Outcome": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

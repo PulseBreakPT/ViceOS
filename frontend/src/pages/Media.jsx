@@ -1,0 +1,130 @@
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import * as Dialog from "@radix-ui/react-dialog";
+import { ArrowUpRight, Download, Play, X } from "lucide-react";
+import { fmtDate, rs, useApi } from "@/lib/api";
+import { slugify } from "@/lib/categories";
+import { usePage } from "@/lib/page";
+import { Img, Reveal, SectionHead } from "@/components/kit";
+import { Gallery } from "@/components/Lightbox";
+import { PageHead } from "@/components/Page";
+
+const TABS = [["videos", "Videos"], ["screenshots", "Screenshots"], ["artwork", "Artwork"]];
+const STEP = 24;
+
+export default function Media({ route }) {
+  usePage(route.title, route.theme);
+  const { data: off } = useApi("/official");
+  const [video, setVideo] = useState(null);
+  const [group, setGroup] = useState("All");
+  const [shown, setShown] = useState(STEP);
+  if (!off) return <div className="wrap page-head pb-24" data-testid="media-loading"><div className="skeleton h-[60vh]" /></div>;
+
+  const show = (id) => !route.only || route.only === id;
+  const tabs = TABS.filter(([id]) => show(id));
+  const groups = ["All", ...new Set(off.gallery.map((g) => g.group))];
+  const shots = off.gallery.filter((g) => group === "All" || g.group === group);
+  const jump = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+
+  return (
+    <>
+      <div className="wrap page-head" data-testid="media-page">
+        <PageHead route={route} />
+
+        {show("videos") && (
+          <section id="videos" className="section scroll-mt-24">
+            <SectionHead title="Videos" count={off.videos.length} />
+            <div className="grid gap-[calc(var(--u)*4)] md:grid-cols-2 xl:grid-cols-3">
+              {off.videos.map((v, i) => (
+                <Reveal key={v.slug} delay={(i % 3) * 0.05} className="card card--hover">
+                  <div className="card__media aspect-[16/9]">
+                    <Img src={v.thumb} w={960} alt="" className="absolute inset-0" />
+                    <span className="absolute inset-0 grid place-items-center"><span className="icon-btn !bg-white !text-[var(--ink)] !w-16 !h-16"><Play fill="currentColor" aria-hidden="true" /></span></span>
+                  </div>
+                  <div className="card__body">
+                    <h3 className="h3 !text-white">{v.title}</h3>
+                    <p className="xs mute m-0">{fmtDate(v.date)} · {v.duration}</p>
+                  </div>
+                  <button type="button" className="card__link bg-transparent border-0 cursor-pointer" onClick={() => setVideo(v)} aria-label={`Play ${v.title}`} data-testid={`media-video-${v.slug}`} />
+                </Reveal>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {show("screenshots") && (
+          <section id="screenshots" className="section scroll-mt-24">
+            <SectionHead title="Screenshots" count={shots.length} />
+            <div className="flex flex-wrap gap-2 mb-[calc(var(--u)*5)]" role="group" aria-label="Filter screenshots">
+              {groups.map((g) => (
+                <button key={g} type="button" className="chip" aria-pressed={group === g} onClick={() => { setGroup(g); setShown(STEP); }} data-testid={`media-group-${slugify(g)}`}>{g}</button>
+              ))}
+            </div>
+            <Gallery key={group} images={shots.slice(0, shown)} id="media-gallery" cols="grid-cols-2 md:grid-cols-3 xl:grid-cols-4" feature={false} />
+            {shown < shots.length && (
+              <div className="flex justify-center mt-[calc(var(--u)*8)]">
+                <button type="button" className="btn btn--ghost" onClick={() => setShown((n) => n + STEP)} data-testid="media-show-more">Show more ({shots.length - shown} left)</button>
+              </div>
+            )}
+          </section>
+        )}
+
+        {show("artwork") && (
+          <section id="artwork" className="section scroll-mt-24">
+            <SectionHead title={route.only ? "Official artwork" : "Artwork"} count={off.artwork.length} />
+            <div className="grid-auto" style={{ "--min": "18rem" }}>
+              {off.artwork.map((a, i) => (
+                <Reveal key={a.title} delay={(i % 3) * 0.05} className="card">
+                  <div className="card__media aspect-[4/5]"><Img src={a.src} w={720} alt={a.title} className="absolute inset-0" /></div>
+                  <div className="card__body">
+                    <h3 className="h3 !text-white">{a.title}</h3>
+                    {a.download && <a className="btn btn--ghost btn--sm w-fit mt-2" href={a.download} target="_blank" rel="noopener noreferrer" data-testid={`media-artwork-${slugify(a.title)}`}><Download aria-hidden="true" /> Download from Rockstar</a>}
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </section>
+        )}
+        <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*10)]">
+          {route.only && <Link to="/media" className="btn btn--ghost btn--sm" data-testid="media-all-link">All screenshots and videos</Link>}
+          <a className="credit" href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">All media © Rockstar Games</a>
+        </div>
+      </div>
+
+      {tabs.length > 1 && (
+        <nav className="dock no-scrollbar" aria-label="Media sections" data-testid="media-dock">
+          {tabs.map(([id, label]) => <button key={id} type="button" onClick={() => jump(id)} data-testid={`media-dock-${id}`}>{label}</button>)}
+        </nav>
+      )}
+
+      <Dialog.Root open={Boolean(video)} onOpenChange={(o) => !o && setVideo(null)}>
+        <Dialog.Portal>
+          <Dialog.Overlay className="scrim" />
+          <Dialog.Content className="dialog" aria-describedby={undefined} data-testid="video-dialog">
+            {video && (
+              <>
+                <div className="aspect-video bg-black">
+                  {video.youtube ? (
+                    <iframe title={video.title} src={`https://www.youtube-nocookie.com/embed/${video.youtube}?autoplay=1&rel=0`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen className="w-full h-full border-0" data-testid="video-embed" />
+                  ) : video.mp4 ? (
+                    <video src={video.mp4} poster={rs(video.thumb, 1280)} controls autoPlay playsInline className="w-full h-full" data-testid="video-player" />
+                  ) : (
+                    <div className="w-full h-full grid place-items-center"><a className="btn" href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Watch on rockstargames.com <ArrowUpRight aria-hidden="true" /></a></div>
+                  )}
+                </div>
+                <div className="flex items-start justify-between gap-4 p-[calc(var(--u)*6)]">
+                  <div>
+                    <Dialog.Title className="d3 m-0">{video.title}</Dialog.Title>
+                    <p className="xs mute mt-2 mb-0">{fmtDate(video.date)} · {video.duration} · © Rockstar Games</p>
+                    {video.description && <p className="sm soft mt-3 mb-0 max-w-[70ch]">{video.description}</p>}
+                  </div>
+                  <Dialog.Close className="icon-btn flex-none" aria-label="Close video" data-testid="video-close"><X /></Dialog.Close>
+                </div>
+              </>
+            )}
+          </Dialog.Content>
+        </Dialog.Portal>
+      </Dialog.Root>
+    </>
+  );
+}

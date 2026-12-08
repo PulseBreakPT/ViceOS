@@ -1,0 +1,119 @@
+{
+ "note": "Entities are stored once and linked; no entity is duplicated to appear in another category.",
+ "relations": [
+  {
+   "from": "vehicles",
+   "to": "brands",
+   "via": "facets.manufacturer",
+   "edges": 557
+  },
+  {
+   "from": "weapons",
+   "to": "brands",
+   "via": "facets.manufacturer",
+   "edges": 177
+  },
+  {
+   "from": "vehicles",
+   "to": "vehicle collections",
+   "via": "facets.class",
+   "edges": 560
+  },
+  {
+   "from": "characters",
+   "to": "locations",
+   "via": "facets.region",
+   "edges": 8
+  },
+  {
+   "from": "missions",
+   "to": "characters",
+   "via": "facets.protagonist",
+   "edges": 180
+  },
+  {
+   "from": "missions",
+   "to": "chapters",
+   "via": "facets.chapter",
+   "edges": 198
+  },
+  {
+   "from": "gangs",
+   "to": "map pins",
+   "via": "extra.operations",
+   "edges": 21
+  },
+  {
+   "from": "collectibles",
+   "to": "map layers",
+   "via": "extra.kind",
+   "edges": 22
+  },
+  {
+   "from": "activities",
+   "to": "map layers",
+   "via": "extra.kind",
+   "edges": 15
+  },
+  {
+   "from": "robberies",
+   "to": "map layers",
+   "via": "extra.kind",
+   "edges": 10
+  },
+  {
+   "from": "animals",
+   "to": "map pins",
+   "via": "map.pin",
+   "edges": 96
+  },
+  {
+   "from": "radio",
+   "to": "tracks",
+   "via": "extra.tracks",
+   "edges": 21
+  },
+  {
+   "from": "outfits",
+   "to": "editions",
+   "via": "facets.source",
+   "edges": 3
+  },
+  {
+   "from": "clothing",
+   "to": "locations",
+   "via": "facets.area",
+   "edges": 84
+  },
+  {
+   "from": "properties",
+   "to": "locations",
+   "via": "facets.area",
+   "edges": 17
+  },
+  {
+   "from": "shops",
+   "to": "locations",
+   "via": "facets.area",
+   "edges": 122
+  },
+  {
+   "from": "businesses",
+   "to": "locations",
+   "via": "facets.area",
+   "edges": 414
+  },
+  {
+   "from": "trophies",
+   "to": "progress tracker",
+   "via": "category/slug",
+   "edges": 55
+  },
+  {
+   "from": "challenges",
+   "to": "progress tracker",
+   "via": "category/slug",
+   "edges": 80
+  }
+ ]
+}

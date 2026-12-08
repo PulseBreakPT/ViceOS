@@ -1,0 +1,40 @@
+{
+  "path": "/story/epilogues",
+  "title": "Epilogues",
+  "summary": "What opens up after the credits.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Details",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Unlocks",
+    "Requirement"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Unlocks": "",
+      "Requirement": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "path": "/robberies/heists",
+  "title": "Heists",
+  "summary": "Every mapped target with a known take, from stores to bank vaults.",
+  "status": "live",
+  "updated": null,
+  "sections": [],
+  "sources": []
+}

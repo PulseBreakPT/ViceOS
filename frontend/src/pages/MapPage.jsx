@@ -1,0 +1,580 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
+import { Check, ChevronDown, ChevronUp, Download, Layers, Link2, Maximize2, Minus, Plus, RotateCcw, RotateCw, Search, X } from "lucide-react";
+import { toast } from "sonner";
+import { http, useApi } from "@/lib/api";
+import { foundKey } from "@/lib/progress";
+import { usePrefs, useProgress } from "@/lib/store";
+import { usePage } from "@/lib/page";
+import { Credit } from "@/components/kit";
+
+const C = { water: "#0a0f2c", shallow: "#121b47", land: "#262850", sand: "#57506e", park: "#23463f", urban: "#34356a", street: "#4d4e86", main: "#8a8bc6", highway: "#ffb2c6", rail: "#15152c", label: "#fff9cb" };
+const GROUPS = ["Collectibles", "Activities", "Crime", "Places", "Secrets", "Other"];
+const CAM = { flat: { rot: 0, tilt: 1 }, tilted: { rot: -0.4, tilt: 0.5 } };
+const TAU = Math.PI * 2;
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const radius = (k, fit) => (k < fit * 2.5 ? 2.1 : k < 9 ? 3.2 : k < 22 ? 4.6 : 6.5);
+const trace = (path, pts) => {
+  path.moveTo(pts[0], pts[1]);
+  for (let i = 2; i < pts.length; i += 2) path.lineTo(pts[i], pts[i + 1]);
+};
+const buildPaths = (g) => {
+  const land = new Path2D();
+  g.land.forEach((poly) => poly.forEach((r) => { trace(land, r); land.closePath(); }));
+  const area = (rings) => { const p = new Path2D(); rings.forEach((r) => { trace(p, r); p.closePath(); }); return p; };
+  const lines = (ls) => { const p = new Path2D(); ls.forEach((l) => trace(p, l)); return p; };
+  return { land, shallow: area(g.surface.shallow), sand: area(g.surface.sand), park: area(g.surface.park), urban: area(g.surface.urban),
+    street: lines(g.roads.street), main: lines(g.roads.main), highway: lines(g.roads.highway), rail: lines(g.rails) };
+};
+
+export default function MapPage({ route }) {
+  const is3d = route.mode === "3d";
+  usePage(route.title, route.theme);
+  const { data: geo } = useApi("/map/geometry");
+  const { data: pinData } = useApi("/map/pins");
+  const [params, setParams] = useSearchParams();
+  const { done, toggle } = useProgress();
+  const [prefs] = usePrefs();
+  const wrap = useRef(null);
+  const cv = useRef(null);
+  const view = useRef({ k: 1, x: 0, y: 0 });
+  const cam = useRef({ ...(is3d ? CAM.tilted : CAM.flat) });
+  const fit = useRef(1);
+  const paths = useRef(null);
+  const raf = useRef(0);
+  const anim = useRef(0);
+  const live = useRef({});
+  const ptrs = useRef(new Map());
+  const gesture = useRef(null);
+  const booted = useRef(false);
+  const animate = useRef(true);
+  animate.current = prefs.motion;
+  const [on, setOn] = useState(null);
+  const [sel, setSel] = useState(null);
+  const [panel, setPanel] = useState(() => window.innerWidth >= 1024);
+  const [query, setQuery] = useState("");
+  const kinds = pinData?.kinds;
+  const pins = pinData?.pins;
+
+  const byKind = useMemo(() => {
+    if (!pinData) return null;
+    const g = pinData.kinds.map(() => []);
+    pinData.pins.forEach((p) => g[p[1]].push(p));
+    return g;
+  }, [pinData]);
+
+  const draw = useCallback(() => {
+    raf.current = 0;
+    const c = cv.current;
+    const P = paths.current;
+    if (!c || !P) return;
+    const ctx = c.getContext("2d");
+    const dpr = window.devicePixelRatio || 1;
+    const W = c.width / dpr;
+    const H = c.height / dpr;
+    const { k, x, y } = view.current;
+    const { rot, tilt } = cam.current;
+    const cx = W / 2;
+    const cy = H / 2;
+    const co = Math.cos(rot);
+    const si = Math.sin(rot);
+    const sxOf = (wx, wy) => cx + (wx * k + x - cx) * co - (wy * k + y - cy) * si;
+    const syOf = (wx, wy) => cy + ((wx * k + x - cx) * si + (wy * k + y - cy) * co) * tilt;
+    const L = live.current;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = C.water;
+    ctx.fillRect(0, 0, W, H);
+    ctx.translate(cx, cy); ctx.scale(1, tilt); ctx.rotate(rot); ctx.translate(-cx, -cy);
+    ctx.translate(x, y); ctx.scale(k, k);
+    ctx.fillStyle = C.shallow; ctx.fill(P.shallow);
+    ctx.fillStyle = C.land; ctx.fill(P.land, "evenodd");
+    ctx.fillStyle = C.sand; ctx.fill(P.sand);
+    ctx.fillStyle = C.park; ctx.fill(P.park);
+    ctx.fillStyle = C.urban; ctx.fill(P.urban);
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.strokeStyle = C.rail; ctx.lineWidth = Math.max(0.9 / k, 0.1); ctx.stroke(P.rail);
+    if (k > fit.current * 2.2) { ctx.strokeStyle = C.street; ctx.lineWidth = Math.max(0.7 / k, 0.1); ctx.stroke(P.street); }
+    ctx.strokeStyle = C.main; ctx.lineWidth = Math.max(1 / k, 0.18); ctx.stroke(P.main);
+    ctx.globalAlpha = 0.85; ctx.strokeStyle = C.highway; ctx.lineWidth = Math.max(1.4 / k, 0.3); ctx.stroke(P.highway); ctx.globalAlpha = 1;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const r = radius(k, fit.current);
+    const stem = is3d ? r * 2.4 + 5 : 0;
+    if (L.groups && L.on) {
+      L.groups.forEach((list, i) => {
+        if (!L.on[i] || !list.length) return;
+        const kind = L.kinds[i];
+        const up = [];
+        const found = [];
+        for (const p of list) {
+          const sx = sxOf(p[2], p[3]);
+          const sy = syOf(p[2], p[3]);
+          if (sx < -8 || sy < -8 || sx > W + 8 || sy > H + 8 + stem) continue;
+          (L.done[foundKey(kind.key, p[0])] ? found : up).push(sx, sy);
+        }
+        if (stem && up.length) {
+          ctx.beginPath();
+          for (let j = 0; j < up.length; j += 2) { ctx.moveTo(up[j], up[j + 1]); ctx.lineTo(up[j], up[j + 1] - stem); }
+          ctx.strokeStyle = kind.colour; ctx.globalAlpha = 0.45; ctx.lineWidth = 1; ctx.stroke(); ctx.globalAlpha = 1;
+        }
+        ctx.beginPath();
+        for (let j = 0; j < up.length; j += 2) { ctx.moveTo(up[j] + r, up[j + 1] - stem); ctx.arc(up[j], up[j + 1] - stem, r, 0, TAU); }
+        ctx.fillStyle = kind.colour;
+        ctx.fill();
+        if (r > 3) { ctx.strokeStyle = "#0c0d1bcc"; ctx.lineWidth = 1; ctx.stroke(); }
+        if (found.length) {
+          ctx.beginPath();
+          for (let j = 0; j < found.length; j += 2) { ctx.moveTo(found[j] + r, found[j + 1]); ctx.arc(found[j], found[j + 1], r, 0, TAU); }
+          ctx.globalAlpha = 0.25; ctx.fill(); ctx.globalAlpha = 1;
+        }
+      });
+      if (k >= 26) {
+        ctx.font = "500 12px Lexend, sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+        ctx.lineWidth = 3; ctx.strokeStyle = "#0a0f2ce6"; ctx.fillStyle = "#fff";
+        let n = 0;
+        for (let i = 0; i < L.groups.length && n < 140; i += 1) {
+          if (!L.on[i]) continue;
+          for (const p of L.groups[i]) {
+            const sx = sxOf(p[2], p[3]);
+            const sy = syOf(p[2], p[3]) - stem;
+            if (sx < 0 || sy < 0 || sx > W || sy > H) continue;
+            ctx.strokeText(p[4], sx + 10, sy); ctx.fillText(p[4], sx + 10, sy);
+            n += 1;
+            if (n >= 140) break;
+          }
+        }
+      }
+    }
+    if (L.districts && k < 16) {
+      const fs = clamp(11 + k * 1.3, 12, 28);
+      ctx.font = `800 ${fs}px "Big Shoulders Display", sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.lineWidth = 4; ctx.strokeStyle = "#0a0f2ccc"; ctx.fillStyle = C.label;
+      for (const d of L.districts) {
+        const t = d.name.toUpperCase();
+        const sx = sxOf(d.x, d.y);
+        const sy = syOf(d.x, d.y);
+        ctx.strokeText(t, sx, sy); ctx.fillText(t, sx, sy);
+      }
+    }
+    if (L.sel) {
+      const sx = sxOf(L.sel.x, L.sel.y);
+      const sy = syOf(L.sel.x, L.sel.y) - stem;
+      ctx.beginPath(); ctx.arc(sx, sy, 13, 0, TAU); ctx.fillStyle = "#ffffff26"; ctx.fill();
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 2.5; ctx.stroke();
+      ctx.beginPath(); ctx.arc(sx, sy, 6, 0, TAU); ctx.fillStyle = L.kinds[L.sel.kind].colour; ctx.fill();
+    }
+  }, [is3d]);
+
+  const schedule = useCallback(() => {
+    if (!raf.current) raf.current = requestAnimationFrame(draw);
+  }, [draw]);
+
+  const unproject = useCallback((sx, sy) => {
+    const { rot, tilt } = cam.current;
+    const cx = cv.current.clientWidth / 2;
+    const cy = cv.current.clientHeight / 2;
+    const qx = sx - cx;
+    const qy = (sy - cy) / tilt;
+    const co = Math.cos(rot);
+    const si = Math.sin(rot);
+    return [cx + qx * co + qy * si, cy - qx * si + qy * co];
+  }, []);
+
+  const zoomAt = useCallback((px, py, k2) => {
+    const v = view.current;
+    const [ux, uy] = unproject(px, py);
+    const k = clamp(k2, fit.current * 0.7, 90);
+    const wx = (ux - v.x) / v.k;
+    const wy = (uy - v.y) / v.k;
+    view.current = { k, x: ux - wx * k, y: uy - wy * k };
+    schedule();
+  }, [schedule, unproject]);
+
+  const flyTo = useCallback((wx, wy, k2) => {
+    cancelAnimationFrame(anim.current);
+    const el = wrap.current;
+    if (!el) return;
+    const w = el.clientWidth;
+    const h = el.clientHeight;
+    const from = { ...view.current };
+    const k = clamp(k2, fit.current * 0.7, 90);
+    if (!animate.current) {
+      view.current = { k, x: w / 2 - wx * k, y: h / 2 - wy * k };
+      schedule();
+      return;
+    }
+    const cx0 = (w / 2 - from.x) / from.k;
+    const cy0 = (h / 2 - from.y) / from.k;
+    const t0 = performance.now();
+    const step = (t) => {
+      const p = Math.min(1, (t - t0) / 750);
+      const e = 1 - (1 - p) ** 3;
+      const kk = from.k * (k / from.k) ** e;
+      const cx = cx0 + (wx - cx0) * e;
+      const cy = cy0 + (wy - cy0) * e;
+      view.current = { k: kk, x: w / 2 - cx * kk, y: h / 2 - cy * kk };
+      schedule();
+      if (p < 1) anim.current = requestAnimationFrame(step);
+    };
+    anim.current = requestAnimationFrame(step);
+  }, [schedule]);
+
+  const turn = useCallback((dr, dt) => {
+    cam.current = { rot: cam.current.rot + dr, tilt: clamp(cam.current.tilt + dt, 0.3, 1) };
+    schedule();
+  }, [schedule]);
+
+  const select = useCallback((p, fly) => {
+    setSel({ id: p[0], kind: p[1], x: p[2], y: p[3], name: p[4] });
+    setOn((o) => (o && !o[p[1]] ? o.map((v, i) => (i === p[1] ? true : v)) : o));
+    setParams((prev) => { const n = new URLSearchParams(prev); n.set("pin", p[0]); n.delete("x"); n.delete("y"); return n; }, { replace: true });
+    if (fly) flyTo(p[2], p[3], Math.max(view.current.k, 14));
+    if (window.innerWidth < 768) setPanel(false);
+    http.get(`/map/pins/${encodeURIComponent(p[0])}`)
+      .then((r) => setSel((s) => (s && s.id === p[0] ? { ...s, ...r.data, kind: p[1] } : s)))
+      .catch(() => {});
+  }, [flyTo, setParams]);
+
+  const deselect = useCallback(() => {
+    setSel(null);
+    setParams((prev) => { const n = new URLSearchParams(prev); n.delete("pin"); return n; }, { replace: true });
+  }, [setParams]);
+
+  useEffect(() => {
+    const el = wrap.current;
+    const c = cv.current;
+    const resize = () => {
+      const dpr = window.devicePixelRatio || 1;
+      c.width = Math.round(el.clientWidth * dpr);
+      c.height = Math.round(el.clientHeight * dpr);
+      schedule();
+    };
+    const ro = new ResizeObserver(resize);
+    ro.observe(el);
+    resize();
+    return () => {
+      ro.disconnect();
+      cancelAnimationFrame(raf.current);
+      cancelAnimationFrame(anim.current);
+      raf.current = 0;
+    };
+  }, [schedule]);
+
+  const reset = useCallback((instant) => {
+    if (!geo) return;
+    const [x0, y0, x1, y1] = geo.bbox;
+    const el = wrap.current;
+    const k = Math.min(el.clientWidth / (x1 - x0), el.clientHeight / (y1 - y0)) * 0.9;
+    fit.current = k;
+    cam.current = { ...(is3d ? CAM.tilted : CAM.flat) };
+    if (instant) {
+      view.current = { k, x: (el.clientWidth - (x0 + x1) * k) / 2, y: (el.clientHeight - (y0 + y1) * k) / 2 };
+      schedule();
+    } else flyTo((x0 + x1) / 2, (y0 + y1) / 2, k);
+  }, [geo, flyTo, schedule, is3d]);
+
+  useEffect(() => {
+    if (!geo) return;
+    paths.current = buildPaths(geo);
+    reset(true);
+    if (document.fonts?.ready) document.fonts.ready.then(schedule);
+  }, [geo]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (!pinData || !geo || booted.current) return;
+    booted.current = true;
+    const want = params.get("layers")?.split(",");
+    setOn(pinData.kinds.map((kd) => (want ? want.includes(kd.key) : true)));
+    const id = params.get("pin");
+    const p = id && pinData.pins.find((q) => q[0] === id);
+    if (p) select(p, true);
+    else if (params.get("x")) flyTo(Number(params.get("x")), Number(params.get("y")), fit.current * 7);
+  }, [pinData, geo]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (!on || !kinds) return;
+    const keys = kinds.filter((_, i) => on[i]).map((kd) => kd.key);
+    const value = keys.length === kinds.length ? null : keys.join(",");
+    if ((params.get("layers") ?? null) === value) return;
+    setParams((prev) => { const n = new URLSearchParams(prev); if (value == null) n.delete("layers"); else n.set("layers", value); return n; }, { replace: true });
+  }, [on]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    live.current = { on, sel, done, groups: byKind, kinds, districts: geo?.districts };
+    schedule();
+  }, [on, sel, done, byKind, kinds, geo, schedule]);
+
+  useEffect(() => {
+    const c = cv.current;
+    const onWheel = (e) => {
+      e.preventDefault();
+      cancelAnimationFrame(anim.current);
+      const r = c.getBoundingClientRect();
+      zoomAt(e.clientX - r.left, e.clientY - r.top, view.current.k * Math.exp(-e.deltaY * 0.0016));
+    };
+    c.addEventListener("wheel", onWheel, { passive: false });
+    return () => c.removeEventListener("wheel", onWheel);
+  }, [zoomAt]);
+
+  const local = (e) => {
+    const r = cv.current.getBoundingClientRect();
+    return [e.clientX - r.left, e.clientY - r.top];
+  };
+  const pickAt = (px, py) => {
+    const L = live.current;
+    if (!L.groups || !L.on) return;
+    const { k, x, y } = view.current;
+    const { rot, tilt } = cam.current;
+    const cx = cv.current.clientWidth / 2;
+    const cy = cv.current.clientHeight / 2;
+    const co = Math.cos(rot);
+    const si = Math.sin(rot);
+    const stem = is3d ? radius(k, fit.current) * 2.4 + 5 : 0;
+    let best = null;
+    let bd = 16 * 16;
+    L.groups.forEach((list, i) => {
+      if (!L.on[i]) return;
+      const key = L.kinds[i].key;
+      for (const p of list) {
+        const ax = p[2] * k + x - cx;
+        const ay = p[3] * k + y - cy;
+        const dx = cx + ax * co - ay * si - px;
+        const dy = cy + (ax * si + ay * co) * tilt - (stem && !L.done[foundKey(key, p[0])] ? stem : 0) - py;
+        const d = dx * dx + dy * dy;
+        if (d < bd) { bd = d; best = p; }
+      }
+    });
+    if (best) select(best, false);
+    else if (L.sel) deselect();
+  };
+  const spread = (pts) => Math.hypot(pts[0][0] - pts[1][0], pts[0][1] - pts[1][1]);
+  const panFrom = (px, py, moved) => ({ type: "pan", px, py, u: unproject(px, py), v: { ...view.current }, moved });
+  const onDown = (e) => {
+    cancelAnimationFrame(anim.current);
+    e.currentTarget.setPointerCapture(e.pointerId);
+    const [px, py] = local(e);
+    ptrs.current.set(e.pointerId, [px, py]);
+    const pts = [...ptrs.current.values()];
+    if (pts.length > 1) gesture.current = { type: "pinch", d: spread(pts) };
+    else if (is3d && (e.shiftKey || e.button === 2)) gesture.current = { type: "spin", px, py, cam: { ...cam.current } };
+    else gesture.current = panFrom(px, py, false);
+  };
+  const onMove = (e) => {
+    if (!ptrs.current.has(e.pointerId)) return;
+    const [px, py] = local(e);
+    ptrs.current.set(e.pointerId, [px, py]);
+    const g = gesture.current;
+    if (!g) return;
+    if (g.type === "pan") {
+      if (Math.abs(px - g.px) + Math.abs(py - g.py) > 5) g.moved = true;
+      if (g.moved) {
+        const [ux, uy] = unproject(px, py);
+        view.current = { k: g.v.k, x: g.v.x + ux - g.u[0], y: g.v.y + uy - g.u[1] };
+        schedule();
+      }
+    } else if (g.type === "spin") {
+      cam.current = { rot: g.cam.rot + (px - g.px) * 0.008, tilt: clamp(g.cam.tilt + (py - g.py) * 0.004, 0.3, 1) };
+      schedule();
+    } else {
+      const pts = [...ptrs.current.values()];
+      if (pts.length < 2) return;
+      const d = spread(pts);
+      zoomAt((pts[0][0] + pts[1][0]) / 2, (pts[0][1] + pts[1][1]) / 2, view.current.k * (d / g.d));
+      g.d = d;
+    }
+  };
+  const onUp = (e) => {
+    const g = gesture.current;
+    const had = ptrs.current.size;
+    ptrs.current.delete(e.pointerId);
+    if (e.type === "pointerup" && g?.type === "pan" && !g.moved && had === 1) pickAt(...local(e));
+    const pts = [...ptrs.current.values()];
+    gesture.current = pts.length === 1 ? panFrom(pts[0][0], pts[0][1], true) : null;
+  };
+  const nudge = (sx, sy) => {
+    const cx = cv.current.clientWidth / 2;
+    const cy = cv.current.clientHeight / 2;
+    const [ax, ay] = unproject(cx, cy);
+    const [bx, by] = unproject(cx + sx, cy + sy);
+    view.current = { ...view.current, x: view.current.x + bx - ax, y: view.current.y + by - ay };
+    schedule();
+  };
+  const onKey = (e) => {
+    const c = cv.current;
+    const cx = c.clientWidth / 2;
+    const cy = c.clientHeight / 2;
+    const move = { ArrowLeft: [80, 0], ArrowRight: [-80, 0], ArrowUp: [0, 80], ArrowDown: [0, -80] }[e.key];
+    const spin = is3d && { q: [-0.2, 0], e: [0.2, 0], r: [0, -0.1], f: [0, 0.1] }[e.key.toLowerCase()];
+    if (move) { nudge(...move); e.preventDefault(); }
+    else if (spin) turn(...spin);
+    else if (e.key === "+" || e.key === "=") zoomAt(cx, cy, view.current.k * 1.5);
+    else if (e.key === "-") zoomAt(cx, cy, view.current.k / 1.5);
+    else if (e.key === "0") reset(false);
+    else if (e.key === "Escape" && sel) deselect();
+  };
+  const zoomBy = (f) => zoomAt(cv.current.clientWidth / 2, cv.current.clientHeight / 2, view.current.k * f);
+
+  const results = useMemo(() => {
+    const n = query.trim().toLowerCase();
+    if (n.length < 2 || !pins) return null;
+    const out = [];
+    for (const p of pins) {
+      if (p[4].toLowerCase().includes(n)) { out.push(p); if (out.length >= 40) break; }
+    }
+    return out;
+  }, [query, pins]);
+  const grouped = useMemo(() => (kinds
+    ? GROUPS.map((name) => ({ name, items: kinds.map((kd, i) => ({ ...kd, i })).filter((kd) => (GROUPS.includes(kd.group) ? kd.group : "Other") === name) })).filter((g) => g.items.length)
+    : []), [kinds]);
+  const found = useMemo(() => {
+    const m = {};
+    Object.keys(done).forEach((key) => { if (key.startsWith("pin:")) { const kd = key.split(":")[1]; m[kd] = (m[kd] || 0) + 1; } });
+    return m;
+  }, [done]);
+  const activeCount = on ? on.filter(Boolean).length : 0;
+  const setAll = (value, items) => setOn((o) => o.map((v, i) => (!items || items.some((it) => it.i === i) ? value : v)));
+  const selKind = sel && kinds ? kinds[sel.kind] : null;
+  const selKey = sel && selKind ? foundKey(selKind.key, sel.id) : null;
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(window.location.href); toast("Pin link copied"); }
+    catch { toast("Copy the address bar link to share this pin"); }
+  };
+  const exportImage = () => {
+    const src = cv.current;
+    const out = document.createElement("canvas");
+    out.width = src.width;
+    out.height = src.height;
+    const ctx = out.getContext("2d");
+    const dpr = window.devicePixelRatio || 1;
+    const text = `${geo.credit} · GTA VI Companion (unofficial)`;
+    ctx.drawImage(src, 0, 0);
+    ctx.font = `500 ${12 * dpr}px Lexend, sans-serif`;
+    ctx.fillStyle = "#0a0f2cd9";
+    ctx.fillRect(0, out.height - 28 * dpr, ctx.measureText(text).width + 24 * dpr, 28 * dpr);
+    ctx.fillStyle = "#fff";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, 12 * dpr, out.height - 14 * dpr);
+    out.toBlob((blob) => {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "leonida-map.png";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      toast("Map image exported");
+    });
+  };
+
+  return (
+    <div className="map" ref={wrap} data-testid="map-page" data-mode={is3d ? "3d" : "2d"}>
+      <h1 className="sr-only">{route.title} of Leonida</h1>
+      <canvas ref={cv} className="map__canvas" tabIndex={0} role="application" data-testid="map-canvas"
+        aria-label={`${route.title} of Leonida. Drag to pan, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom.${is3d ? " Hold Shift and drag, or press Q, E, R and F, to rotate and tilt." : ""} Use the search field to find a pin by name.`}
+        onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onKeyDown={onKey} onContextMenu={(e) => is3d && e.preventDefault()}
+        onDoubleClick={(e) => zoomAt(...local(e), view.current.k * 1.8)} />
+      {(!geo || !pinData) && <div className="map__loading" data-testid="map-loading"><p className="d4">Loading the map…</p></div>}
+
+      <div className="map__tools">
+        <div className="map__search min-w-[6rem]">
+          <label>
+            <span className="sr-only">Search map pins</span>
+            <Search className="absolute left-[1.1rem] top-[calc(var(--btn-h)/2)] -translate-y-1/2 w-4 h-4 text-[var(--t-300)] pointer-events-none" aria-hidden="true" />
+            <input type="search" className="input glass !pl-11" value={query} onChange={(e) => setQuery(e.target.value)}
+              placeholder={pins ? `Search ${pins.length.toLocaleString()} pins` : "Search pins"} data-testid="map-search-input" />
+          </label>
+          {results && (
+            <ul className="map__results glass" data-testid="map-search-results">
+              {results.length === 0 && <li className="sm soft p-3">No pins match “{query.trim()}”.</li>}
+              {results.map((p) => (
+                <li key={p[0]}>
+                  <button type="button" className="layer" aria-pressed="true" onClick={() => { select(p, true); setQuery(""); }} data-testid={`map-result-${p[0]}`}>
+                    <i className="dot" style={{ background: kinds[p[1]].colour }} />
+                    <span className="min-w-0 flex-1"><span className="block truncate">{p[4]}</span><span className="xs mute block truncate">{kinds[p[1]].name}</span></span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+        <button type="button" className="btn btn--ghost glass" onClick={() => setPanel((v) => !v)} aria-expanded={panel} data-testid="map-layers-button">
+          <Layers aria-hidden="true" /> <span className="hidden sm:inline">Layers</span> <span className="count" data-testid="map-layers-count">{activeCount}</span>
+        </button>
+        <Link to={{ pathname: is3d ? "/map" : "/3d", search: params.toString() ? `?${params}` : "" }} className="btn btn--ghost glass" aria-label={is3d ? "Switch to the flat 2D map" : "Switch to the tilted 3D map"} data-testid="map-mode-link">{is3d ? "2D" : "3D"}</Link>
+        <button type="button" className="btn btn--ghost glass" disabled={!geo} onClick={exportImage} aria-label="Export this view as an image" data-testid="map-export-button">
+          <Download aria-hidden="true" /> <span className="hidden md:inline">Export image</span>
+        </button>
+      </div>
+
+      {panel && on && (
+        <section className="map__panel glass" aria-label="Map layers" data-testid="map-layers-panel">
+          <div className="flex items-center justify-between gap-2 mb-4">
+            <h2 className="d3">Layers</h2>
+            <div className="flex items-center gap-2">
+              <button type="button" className="chip" onClick={() => setAll(true)} data-testid="map-layers-all">All</button>
+              <button type="button" className="chip" onClick={() => setAll(false)} data-testid="map-layers-none">None</button>
+              <button type="button" className="icon-btn icon-btn--sm" onClick={() => setPanel(false)} aria-label="Close layers" data-testid="map-layers-close"><X /></button>
+            </div>
+          </div>
+          {grouped.map((g) => {
+            const all = g.items.every((it) => on[it.i]);
+            return (
+              <div key={g.name} className="mb-5">
+                <button type="button" className="d4 flex items-center justify-between w-full bg-transparent border-0 p-0 mb-2 cursor-pointer" onClick={() => setAll(!all, g.items)}
+                  aria-label={`${all ? "Hide" : "Show"} all ${g.name}`} data-testid={`map-group-${g.name.toLowerCase()}`}>
+                  <span>{g.name}</span><span className="xs mute normal-case tracking-normal font-[var(--font-text)]">{all ? "Hide all" : "Show all"}</span>
+                </button>
+                {g.items.map((it) => (
+                  <button key={it.key} type="button" className="layer" aria-pressed={on[it.i]} onClick={() => setOn((o) => o.map((v, i) => (i === it.i ? !v : v)))} data-testid={`map-layer-${it.key}`}>
+                    <i className="dot" style={{ background: it.colour }} />
+                    <span className="flex-1 truncate">{it.name}</span>
+                    <span className="xs mute tabular-nums">{found[it.key] ? `${found[it.key]}/` : ""}{it.count}</span>
+                    <span className="layer__check">{on[it.i] && <Check />}</span>
+                  </button>
+                ))}
+              </div>
+            );
+          })}
+        </section>
+      )}
+
+      {sel && selKind && (
+        <section className="map__info glass" aria-live="polite" aria-label="Selected pin" data-testid="map-pin-info">
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0">
+              <span className="chip"><i className="dot" style={{ background: selKind.colour }} />{sel.type || selKind.name}</span>
+              <h2 className="d3 mt-3 break-words" data-testid="map-pin-name">{sel.name}</h2>
+              {sel.area && <p className="sm soft mt-1 mb-0">{sel.area}</p>}
+            </div>
+            <button type="button" className="icon-btn icon-btn--sm" onClick={deselect} aria-label="Close pin details" data-testid="map-pin-close"><X /></button>
+          </div>
+          {sel.description && <p className="sm mt-3 mb-0" data-testid="map-pin-description">{sel.description}</p>}
+          <div className="flex flex-wrap gap-2 mt-4">
+            <button type="button" className="btn btn--ghost btn--sm" aria-pressed={Boolean(done[selKey])} onClick={() => toggle(selKey)} data-testid="map-pin-found-toggle">
+              <Check aria-hidden="true" /> {done[selKey] ? "Found" : "Mark as found"}
+            </button>
+            <button type="button" className="btn btn--ghost btn--sm" onClick={copy} data-testid="map-pin-copy-link"><Link2 aria-hidden="true" /> Copy link</button>
+          </div>
+          {sel.source && <Credit source={sel.source} className="inline-block mt-4" />}
+        </section>
+      )}
+
+      <div className="map__zoom">
+        <button type="button" className="icon-btn glass" onClick={() => zoomBy(1.6)} aria-label="Zoom in" data-testid="map-zoom-in"><Plus /></button>
+        <button type="button" className="icon-btn glass" onClick={() => zoomBy(1 / 1.6)} aria-label="Zoom out" data-testid="map-zoom-out"><Minus /></button>
+        <button type="button" className="icon-btn glass" onClick={() => reset(false)} aria-label="Reset view" data-testid="map-zoom-reset"><Maximize2 /></button>
+        {is3d && (
+          <>
+            <button type="button" className="icon-btn glass" onClick={() => turn(-0.26, 0)} aria-label="Rotate left" data-testid="map-rotate-left"><RotateCcw /></button>
+            <button type="button" className="icon-btn glass" onClick={() => turn(0.26, 0)} aria-label="Rotate right" data-testid="map-rotate-right"><RotateCw /></button>
+            <button type="button" className="icon-btn glass" onClick={() => turn(0, -0.1)} aria-label="Tilt more" data-testid="map-tilt-more"><ChevronUp /></button>
+            <button type="button" className="icon-btn glass" onClick={() => turn(0, 0.1)} aria-label="Tilt less" data-testid="map-tilt-less"><ChevronDown /></button>
+          </>
+        )}
+      </div>
+      <div className="map__credit flex flex-wrap items-center gap-x-4 gap-y-1">
+        {geo && <a className="credit w-fit" href={geo.credit_url} target="_blank" rel="noopener noreferrer" data-testid="map-credit">{geo.credit}</a>}
+        {is3d && <span className="xs mute hidden md:inline" data-testid="map-3d-hint">Shift + drag to rotate and tilt</span>}
+      </div>
+    </div>
+  );
+}

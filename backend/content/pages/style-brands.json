@@ -1,0 +1,47 @@
+{
+  "path": "/style/brands",
+  "title": "Clothing Brands",
+  "summary": "The fashion labels of Leonida.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Categories",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "How to obtain",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Style",
+    "Stores",
+    "Pieces"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Style": "",
+      "Stores": "",
+      "Pieces": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

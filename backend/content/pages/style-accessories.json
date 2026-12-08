@@ -1,0 +1,58 @@
+{
+  "path": "/style/accessories",
+  "title": "Accessories",
+  "summary": "Hats, glasses, jewelry, watches, bags and masks.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Categories",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "How to obtain",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Type",
+    "Brand",
+    "Price",
+    "Sold at",
+    "Worn by"
+  ],
+  "groups": [
+    "Hats and caps",
+    "Glasses",
+    "Jewelry",
+    "Watches",
+    "Bags",
+    "Masks"
+  ],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Type": "",
+      "Brand": "",
+      "Price": "",
+      "Sold at": "",
+      "Worn by": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

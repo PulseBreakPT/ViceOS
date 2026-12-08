@@ -1,0 +1,66 @@
+{
+  "path": "/style/clothes",
+  "title": "Clothing",
+  "summary": "Every piece of clothing, by category.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Categories",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "How to obtain",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Category",
+    "Brand",
+    "Price",
+    "Sold at",
+    "Worn by"
+  ],
+  "groups": [
+    "Tops",
+    "Jackets",
+    "Pants and skirts",
+    "Shorts",
+    "Dresses",
+    "Swimwear",
+    "Outfits and sets",
+    "Footwear",
+    "Hats and caps",
+    "Glasses",
+    "Masks",
+    "Jewelry",
+    "Watches",
+    "Gear"
+  ],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Category": "",
+      "Brand": "",
+      "Price": "",
+      "Sold at": "",
+      "Worn by": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

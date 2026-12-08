@@ -1,0 +1,33 @@
+{
+  "path": "/credits",
+  "title": "Credits",
+  "summary": "Who made what.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Data and media",
+      "body": [
+        "Rockstar Games — characters, regions, radio, music, editions, news and all official media.",
+        "GTA Town — vehicles, weapons, cheats, trophies, missions and challenges.",
+        "Open GTA 6 Map (fbritoferreira) — map geometry and pins, CC BY 4.0."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Typefaces and icons",
+      "body": [
+        "Big Shoulders Display and Lexend, served by Google Fonts under the SIL Open Font License. Icons by Lucide, ISC licence."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Site",
+      "body": [
+        "Code and design are original work for this fan project. The reference sitemap used for the coverage report is GTA Town's public sitemap."
+      ],
+      "links": []
+    }
+  ],
+  "sources": []
+}

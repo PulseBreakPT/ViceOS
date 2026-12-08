@@ -1,0 +1,1001 @@
+{
+ "generated_at": "2026-12-08T23:13:40.561820+00:00",
+ "tree": [
+  {
+   "section": "Map",
+   "hub": "/explore",
+   "items": [
+    {
+     "path": "/explore",
+     "title": "Explore",
+     "status": "live",
+     "children": [
+      {
+       "path": "/map",
+       "title": "Interactive Map",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/3d",
+       "title": "3D Map",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/locations",
+       "title": "Locations",
+       "status": "live",
+       "children": [
+        {
+         "path": "/locations/region",
+         "title": "Regions",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/locations/landmarks",
+         "title": "Buildings & Landmarks",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/locations/businesses",
+         "title": "Food, Bars & Hotels",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/locations/counties",
+         "title": "Cities & Counties",
+         "status": "sheet",
+         "children": []
+        }
+       ]
+      },
+      {
+       "path": "/shops",
+       "title": "Shops",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/properties",
+       "title": "Properties",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/secrets",
+       "title": "Secrets & Easter Eggs",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/activities",
+       "title": "Activities",
+       "status": "live",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Progress",
+   "hub": "/progress",
+   "items": [
+    {
+     "path": "/progress",
+     "title": "Progress Dashboard",
+     "status": "live",
+     "children": [
+      {
+       "path": "/track",
+       "title": "100% Checklist",
+       "status": "live",
+       "children": [
+        {
+         "path": "/track/trophies",
+         "title": "Trophies & Achievements",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/track/missable",
+         "title": "Missable Trophies",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/track/platinum",
+         "title": "Platinum Roadmap",
+         "status": "live",
+         "children": []
+        }
+       ]
+      },
+      {
+       "path": "/collectibles",
+       "title": "Collectibles",
+       "status": "live",
+       "children": [
+        {
+         "path": "/collectibles/collectible-cards",
+         "title": "Collectible Cards",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/collectibles/hidden-stashes",
+         "title": "Hidden Stashes",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/collectibles/tour",
+         "title": "Collectible Route Planner",
+         "status": "live",
+         "children": []
+        }
+       ]
+      },
+      {
+       "path": "/wildlife",
+       "title": "Wildlife",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/challenges",
+       "title": "Challenges",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/progress/compare",
+       "title": "Progress Comparison",
+       "status": "live",
+       "children": []
+      }
+     ]
+    },
+    {
+     "path": "/garage/collections",
+     "title": "Vehicle Collections",
+     "status": "live",
+     "children": []
+    }
+   ]
+  },
+  {
+   "section": "Style",
+   "hub": "/style",
+   "items": [
+    {
+     "path": "/style",
+     "title": "Style",
+     "status": "live",
+     "children": [
+      {
+       "path": "/style/outfits",
+       "title": "Outfits",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/style/clothes",
+       "title": "Clothing",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/style/accessories",
+       "title": "Accessories",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/appearance/hairstyles",
+       "title": "Hairstyles",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/appearance/tattoos",
+       "title": "Tattoos",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/appearance/makeup",
+       "title": "Makeup",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/style/stores",
+       "title": "Clothing Stores",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/style/brands",
+       "title": "Clothing Brands",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/style/create",
+       "title": "Outfit Creator",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/style/challenges",
+       "title": "Style Challenges",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/style/creators",
+       "title": "Creators",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/style/wardrobe",
+       "title": "Wardrobe",
+       "status": "live",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Garage",
+   "hub": "/garage",
+   "items": [
+    {
+     "path": "/garage",
+     "title": "Garage",
+     "status": "live",
+     "children": [
+      {
+       "path": "/garage/vehicles",
+       "title": "Vehicles",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/garage/weapons",
+       "title": "Weapons",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/garage/builds",
+       "title": "Vehicle Builds",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/garage/free-cars",
+       "title": "Free Cars",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/garage/compare",
+       "title": "Vehicle Comparison",
+       "status": "live",
+       "children": [
+        {
+         "path": "/garage/compare/weapons",
+         "title": "Weapon Comparison",
+         "status": "live",
+         "children": []
+        }
+       ]
+      },
+      {
+       "path": "/garage/tier-lists",
+       "title": "Tier Lists",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/garage/best-car-for",
+       "title": "Best Vehicles",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/garage/swap-budget",
+       "title": "Budget Comparison",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/brands",
+       "title": "Manufacturers",
+       "status": "live",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Guides",
+   "hub": "/guides",
+   "items": [
+    {
+     "path": "/guides",
+     "title": "Guides",
+     "status": "live",
+     "children": [
+      {
+       "path": "/cheats",
+       "title": "Cheats",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/money",
+       "title": "Money Making",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/answers",
+       "title": "Questions & Answers",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/editions",
+       "title": "Game Editions",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/online",
+       "title": "GTA Online",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/guides/beginners-guide",
+       "title": "Beginner's Guide",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/gear",
+       "title": "Equipment",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/controls",
+       "title": "Controls",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/best-settings",
+       "title": "Best Settings",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/saving",
+       "title": "Saving",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/phone-apps",
+       "title": "Phone Apps",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/fast-travel",
+       "title": "Fast Travel",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/wanted-level",
+       "title": "Wanted Level",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/health",
+       "title": "Health",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/hud",
+       "title": "HUD",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/combat",
+       "title": "Combat",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/stealth",
+       "title": "Stealth",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/ammunition",
+       "title": "Ammunition",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/armor",
+       "title": "Armor",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/focus",
+       "title": "Focus",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/aircraft",
+       "title": "Aircraft",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/pc-version",
+       "title": "PC Version",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/enterable-buildings",
+       "title": "Enterable Buildings",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/nightclubs",
+       "title": "Nightclubs",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/guides/glitches",
+       "title": "Glitches",
+       "status": "sheet",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Story",
+   "hub": "/story",
+   "items": [
+    {
+     "path": "/story",
+     "title": "Story",
+     "status": "live",
+     "children": [
+      {
+       "path": "/walkthrough",
+       "title": "Walkthrough",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/story/chapters",
+       "title": "Chapters",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/robberies",
+       "title": "Robberies",
+       "status": "live",
+       "children": [
+        {
+         "path": "/robberies/heists",
+         "title": "Heists",
+         "status": "live",
+         "children": []
+        }
+       ]
+      },
+      {
+       "path": "/gangs",
+       "title": "Gangs & Criminal Organizations",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/factions",
+       "title": "Factions",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/more/characters",
+       "title": "Characters",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/story/relationships",
+       "title": "Character Relationships",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/story/endings",
+       "title": "Endings",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/story/epilogues",
+       "title": "Epilogues",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/more/radio",
+       "title": "Radio Stations",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/music",
+       "title": "Soundtracks",
+       "status": "live",
+       "children": [
+        {
+         "path": "/music/songs",
+         "title": "Songs",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/music/artists",
+         "title": "Artists",
+         "status": "live",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "path": "/track/missions",
+     "title": "Main Missions",
+     "status": "live",
+     "children": []
+    },
+    {
+     "path": "/track/side-missions",
+     "title": "Side Missions",
+     "status": "live",
+     "children": []
+    },
+    {
+     "path": "/track/random-encounters",
+     "title": "Random Encounters",
+     "status": "live",
+     "children": []
+    }
+   ]
+  },
+  {
+   "section": "News",
+   "hub": "/news",
+   "items": [
+    {
+     "path": "/news",
+     "title": "Latest News",
+     "status": "live",
+     "children": [
+      {
+       "path": "/news/official",
+       "title": "Official News",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/updates",
+       "title": "Updates",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/patches",
+       "title": "Patch Notes",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/bugs",
+       "title": "Bugs",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/fixes",
+       "title": "Fixes",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/news/rumours",
+       "title": "Rumours",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/reviews",
+       "title": "Reviews",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/sales",
+       "title": "Sales",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/records",
+       "title": "Records",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/news/community",
+       "title": "Community",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/news/industry",
+       "title": "Industry",
+       "status": "sheet",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Tools",
+   "hub": "/tools",
+   "items": [
+    {
+     "path": "/tools",
+     "title": "Tools",
+     "status": "live",
+     "children": []
+    },
+    {
+     "path": "/robberies/planner",
+     "title": "Heist Planner",
+     "status": "live",
+     "children": []
+    },
+    {
+     "path": "/track/planner",
+     "title": "Completion Planner",
+     "status": "live",
+     "children": []
+    }
+   ]
+  },
+  {
+   "section": "Daily Games",
+   "hub": "/play",
+   "items": [
+    {
+     "path": "/play",
+     "title": "Daily Games",
+     "status": "live",
+     "children": [
+      {
+       "path": "/play/quiz",
+       "title": "Quiz",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/trivia",
+       "title": "Trivia",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/true-or-false",
+       "title": "True or False",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/who-knows-whom",
+       "title": "Who Knows Whom",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/photo-place-match",
+       "title": "Photo Place Match",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/rank-it",
+       "title": "Rank It",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/where-in-leonida",
+       "title": "Where in Leonida",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/daily",
+       "title": "Daily Challenges",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/play/leaderboards",
+       "title": "Leaderboards",
+       "status": "live",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Creator Kit",
+   "hub": "/creators",
+   "items": [
+    {
+     "path": "/creators",
+     "title": "Creator Kit",
+     "status": "live",
+     "children": [
+      {
+       "path": "/media",
+       "title": "Screenshots & Videos",
+       "status": "live",
+       "children": [
+        {
+         "path": "/media/wallpapers",
+         "title": "Wallpapers",
+         "status": "live",
+         "children": []
+        }
+       ]
+      },
+      {
+       "path": "/creators/data",
+       "title": "Data Downloads",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/creators/map-tools",
+       "title": "Map Tools",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/creators/guide",
+       "title": "Creator Guides",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/creators/graphics",
+       "title": "Graphics",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/creators/motion",
+       "title": "Motion Templates",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/creators/music",
+       "title": "Music",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/creators/sfx",
+       "title": "Sound Effects",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/creators/footage",
+       "title": "Footage Search",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/creators/widgets",
+       "title": "Widgets",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/creators/overlays",
+       "title": "Stream Overlays",
+       "status": "sheet",
+       "children": []
+      },
+      {
+       "path": "/creators/photo-studio",
+       "title": "Photo Studio",
+       "status": "sheet",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Account",
+   "hub": "/account",
+   "items": [
+    {
+     "path": "/account",
+     "title": "Dashboard",
+     "status": "live",
+     "children": [
+      {
+       "path": "/account/profile",
+       "title": "Profile",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/favorites",
+       "title": "Favorites",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/account/history",
+       "title": "History",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/account/settings",
+       "title": "Settings",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/account/notifications",
+       "title": "Notifications",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/account/collections",
+       "title": "Saved Collections",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/account/stats",
+       "title": "Personal Statistics",
+       "status": "live",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Institutional",
+   "hub": "/about",
+   "items": [
+    {
+     "path": "/about",
+     "title": "About",
+     "status": "live",
+     "children": [
+      {
+       "path": "/contact",
+       "title": "Contact",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/editorial-policy",
+       "title": "Editorial Policy",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/methodology",
+       "title": "Methodology",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/corrections",
+       "title": "Corrections",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/community-rules",
+       "title": "Community Rules",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/licence/data",
+       "title": "Data License",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/credits",
+       "title": "Credits",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/privacy",
+       "title": "Privacy Policy",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/terms",
+       "title": "Terms of Service",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/sitemap",
+       "title": "Sitemap & Coverage",
+       "status": "live",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

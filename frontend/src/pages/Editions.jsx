@@ -1,0 +1,80 @@
+import { useState } from "react";
+import { useApi } from "@/lib/api";
+import { usePage } from "@/lib/page";
+import { Img, Reveal, SectionHead, Status } from "@/components/kit";
+import { Lightbox } from "@/components/Lightbox";
+
+const Item = ({ item, id }) => {
+  const [index, setIndex] = useState(null);
+  const images = (item.images || (item.image ? [item.image] : [])).map((src) => ({ src, alt: item.name }));
+  return (
+    <article className="card h-full" data-testid={`edition-item-${id}`}>
+      {images[0] && (
+        <button type="button" className="card__media aspect-[16/10] block w-full p-0 border-0 cursor-zoom-in" onClick={() => setIndex(0)}
+          aria-label={`View ${images.length} ${images.length === 1 ? "image" : "images"} of ${item.name}`} data-testid={`edition-item-open-${id}`}>
+          <Img src={images[0].src} w={960} alt="" className="absolute inset-0" />
+          {images.length > 1 && <span className="chip absolute bottom-3 right-3">{images.length} images</span>}
+        </button>
+      )}
+      <div className="card__body flex-1">
+        {item.kind && <p className="d4">{item.kind}</p>}
+        <h3 className="d3">{item.name}</h3>
+        <p className="sm soft m-0 mt-1">{item.text}</p>
+      </div>
+      <Lightbox images={images} index={index} onIndex={setIndex} />
+    </article>
+  );
+};
+
+const Pack = ({ ed, id, eyebrow }) => (
+  <section className="section" data-testid={`edition-${id}`}>
+    <div className="wrap">
+      <Reveal className="card justify-end min-h-[70vh]">
+        <Img src={ed.hero} w={1920} alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 media-veil" />
+        <div className="relative p-[calc(var(--u)*7)] lg:p-[calc(var(--u)*14)] max-w-[60rem]">
+          <p className="d4">{ed.eyebrow || eyebrow}</p>
+          <h2 className="d2 mt-3">{ed.name}</h2>
+          <p className="h3 !text-white mt-[calc(var(--u)*5)]">{ed.summary}</p>
+          {ed.note && <p className="sm soft mt-[calc(var(--u)*4)] mb-0 max-w-[60ch]">{ed.note}</p>}
+        </div>
+      </Reveal>
+      <div className="mt-[calc(var(--u)*10)]">
+        <SectionHead title="What's included" count={ed.items.length} />
+        <div className="grid-auto" style={{ "--min": "20rem" }}>
+          {ed.items.map((it, i) => <Reveal key={it.name} delay={(i % 3) * 0.05}><Item item={it} id={`${id}-${i}`} /></Reveal>)}
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
+export default function Editions({ route }) {
+  usePage(route.title, route.theme);
+  const { data: off } = useApi("/official");
+  if (!off) return <div className="wrap page-head pb-24" data-testid="editions-loading"><div className="skeleton h-[60vh]" /></div>;
+  const { editions, gtaplus } = off;
+  return (
+    <div data-testid="editions-page">
+      <header className="wrap page-head">
+        <p className="d4">Guides</p>
+        <h1 className="d1 mt-3">Editions</h1>
+        <p className="lead mt-[calc(var(--u)*5)] max-w-[30ch]">What the Ultimate Edition, the Vintage Vice City Pack and GTA+ add, in Rockstar's own words.</p>
+        <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*6)]">
+          <Status value="official" testid="editions-status" />
+          <a className="credit" href={editions.source} target="_blank" rel="noopener noreferrer">Text and images © Rockstar Games</a>
+        </div>
+      </header>
+      <Pack ed={editions.ultimate} id="ultimate" eyebrow="Premium edition" />
+      <Pack ed={editions.vintage} id="vintage" eyebrow="Digital add-on" />
+      <section className="section wrap" data-testid="edition-gtaplus">
+        <SectionHead title="GTA+ benefits in GTA VI" count={gtaplus.benefits.length} />
+        <p className="body soft max-w-[60ch] -mt-2 mb-[calc(var(--u)*6)]">{gtaplus.intro}</p>
+        <div className="grid-auto" style={{ "--min": "17rem" }}>
+          {gtaplus.benefits.map((b, i) => <Reveal key={b.name} delay={i * 0.05}><Item item={b} id={`gtaplus-${i}`} /></Reveal>)}
+        </div>
+        <a className="credit inline-block mt-[calc(var(--u)*5)]" href={gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</a>
+      </section>
+    </div>
+  );
+}

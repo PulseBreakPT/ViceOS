@@ -1,0 +1,9 @@
+{
+  "path": "/map",
+  "title": "Interactive Map",
+  "summary": "Every pin on a pannable 2D map of Leonida, in switchable layers.",
+  "status": "live",
+  "updated": null,
+  "sections": [],
+  "sources": []
+}

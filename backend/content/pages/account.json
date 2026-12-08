@@ -1,0 +1,9 @@
+{
+  "path": "/account",
+  "title": "Dashboard",
+  "summary": "Everything this device remembers about you. No login, nothing uploaded.",
+  "status": "live",
+  "updated": null,
+  "sections": [],
+  "sources": []
+}

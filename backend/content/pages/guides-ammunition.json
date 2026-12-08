@@ -1,0 +1,45 @@
+{
+  "path": "/guides/ammunition",
+  "title": "Ammunition",
+  "summary": "",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "How it works",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Tips",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Used by",
+    "Sold at"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Used by": "",
+      "Sold at": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

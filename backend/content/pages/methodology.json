@@ -1,0 +1,44 @@
+{
+  "path": "/methodology",
+  "title": "Methodology",
+  "summary": "How the database is built and kept current.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Sources",
+      "body": [
+        "Official text and media are read from Rockstar's public Grand Theft Auto VI pages.",
+        "Game data is read from GTA Town's public data files and from Open GTA 6 Map."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Sync",
+      "body": [
+        "Sources are re-checked weekly. Records that disappear from a source are retired, never silently rewritten."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Computed pages",
+      "body": [
+        "Tier lists, best-for rankings, answers and games are computed from stat bars and counts in the database. Each one says so on the page."
+      ],
+      "links": []
+    },
+    {
+      "heading": "One registry",
+      "body": [
+        "Every page comes from a single route registry that also produces the menus, breadcrumbs, the SEO sitemap and the coverage report."
+      ],
+      "links": [
+        [
+          "Sitemap & coverage",
+          "/sitemap"
+        ]
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,59 @@
+{
+  "path": "/creators/data",
+  "title": "Data Downloads",
+  "summary": "Where the companion's data comes from, and the reports it generates.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Source datasets",
+      "body": [
+        "Vehicles, weapons, cheats, trophies, missions and challenges come from GTA Town's public data files. Their licence does not allow republishing them as a standalone dataset, so download the files from GTA Town directly.",
+        "Map geometry and pins come from Open GTA 6 Map, published under CC BY 4.0."
+      ],
+      "links": [
+        [
+          "GTA Town data files",
+          "https://gtatown.com/creators/data"
+        ],
+        [
+          "Open GTA 6 Map on GitHub",
+          "https://github.com/fbritoferreira/gta6"
+        ]
+      ]
+    },
+    {
+      "heading": "Generated reports",
+      "body": [
+        "The companion generates its own machine-readable reports from the central route registry. They are free to use."
+      ],
+      "links": [
+        [
+          "route-manifest.json",
+          "api:/reports/route-manifest"
+        ],
+        [
+          "navigation-tree.json",
+          "api:/reports/navigation-tree"
+        ],
+        [
+          "entity-relations.json",
+          "api:/reports/entity-relations"
+        ],
+        [
+          "route-coverage.json",
+          "api:/reports/route-coverage"
+        ],
+        [
+          "source-sitemap.json",
+          "api:/reports/source-sitemap"
+        ],
+        [
+          "sitemap.xml",
+          "api:/sitemap.xml"
+        ]
+      ]
+    }
+  ],
+  "sources": []
+}

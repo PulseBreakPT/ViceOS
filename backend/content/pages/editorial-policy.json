@@ -1,0 +1,34 @@
+{
+  "path": "/editorial-policy",
+  "title": "Editorial Policy",
+  "summary": "What gets published here, and how it is labelled.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Four labels",
+      "body": [
+        "Confirmed · Official: published by Rockstar Games and shown in Rockstar's own words.",
+        "Community-sourced: documented by community databases from the released game.",
+        "Speculative: rumour or expectation with no official confirmation.",
+        "Unknown: not known yet. The companion says so instead of filling the gap."
+      ],
+      "links": []
+    },
+    {
+      "heading": "No invented facts",
+      "body": [
+        "Pages without a licensed source are published as open sheets: the structure is there, the facts are added only when a source exists."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Spoilers",
+      "body": [
+        "Entries flagged as spoilers by their source stay masked until you switch Spoilers on."
+      ],
+      "links": []
+    }
+  ],
+  "sources": []
+}

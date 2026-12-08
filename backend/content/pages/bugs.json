@@ -1,0 +1,42 @@
+{
+  "path": "/bugs",
+  "title": "Bugs",
+  "summary": "Known bugs and workarounds.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Latest",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Archive",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Date",
+    "Summary",
+    "Source link"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Date": "",
+      "Summary": "",
+      "Source link": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

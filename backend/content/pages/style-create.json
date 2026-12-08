@@ -1,0 +1,25 @@
+{
+  "path": "/style/create",
+  "title": "Outfit Creator",
+  "summary": "Build an outfit piece by piece and share it.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "What it does",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Inputs",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Results",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": []
+}

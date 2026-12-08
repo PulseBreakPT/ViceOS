@@ -1,0 +1,49 @@
+{
+  "path": "/appearance/hairstyles",
+  "title": "Hairstyles",
+  "summary": "Haircuts and facial hair for Jason and Lucia.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Categories",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "How to obtain",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Type",
+    "Price",
+    "Available at",
+    "Worn by"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Type": "",
+      "Price": "",
+      "Available at": "",
+      "Worn by": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

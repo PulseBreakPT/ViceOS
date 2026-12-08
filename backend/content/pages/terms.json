@@ -1,0 +1,36 @@
+{
+  "path": "/terms",
+  "title": "Terms of Service",
+  "summary": "The basics of using the companion.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "A fan project",
+      "body": [
+        "GTA VI Companion is unofficial. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive."
+      ],
+      "links": []
+    },
+    {
+      "heading": "As is",
+      "body": [
+        "Community-sourced data can be wrong or out of date. Use it at your own discretion; nothing here is guaranteed."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Reuse",
+      "body": [
+        "Each source keeps its own licence. Follow the Data License page when you reuse anything."
+      ],
+      "links": [
+        [
+          "Data License",
+          "/licence/data"
+        ]
+      ]
+    }
+  ],
+  "sources": []
+}

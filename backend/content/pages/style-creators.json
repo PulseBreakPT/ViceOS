@@ -1,0 +1,49 @@
+{
+  "path": "/style/creators",
+  "title": "Creators",
+  "summary": "Profiles of people who share outfits and builds.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "How to take part",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Rules",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Handle",
+    "Outfits",
+    "Builds",
+    "Links"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Handle": "",
+      "Outfits": "",
+      "Builds": "",
+      "Links": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

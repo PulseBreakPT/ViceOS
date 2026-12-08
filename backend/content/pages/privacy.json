@@ -1,0 +1,32 @@
+{
+  "path": "/privacy",
+  "title": "Privacy Policy",
+  "summary": "What is stored, and where.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "On your device",
+      "body": [
+        "Favorites, progress, game results, compare picks, recent searches, page history, your profile and preferences are saved in this browser's local storage. They are never sent to a server."
+      ],
+      "links": []
+    },
+    {
+      "heading": "On the server",
+      "body": [
+        "Only messages you choose to send through the contact and corrections forms are stored. There are no accounts."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Third parties",
+      "body": [
+        "Images, video and audio load from rockstargames.com, fonts from Google Fonts, and embedded trailers from YouTube's privacy-enhanced player. Those services receive your IP address when they load.",
+        "The hosting platform also loads its own script, which may collect basic usage analytics."
+      ],
+      "links": []
+    }
+  ],
+  "sources": []
+}

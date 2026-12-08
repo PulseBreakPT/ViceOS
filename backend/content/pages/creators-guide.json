@@ -1,0 +1,30 @@
+{
+  "path": "/creators/guide",
+  "title": "Creator Guides",
+  "summary": "How to credit the sources behind anything you take from the companion.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Crediting data",
+      "body": [
+        "Statistics for vehicles, weapons, cheats, trophies, missions and challenges in a video or stream: credit “Source: gtatown.com”.",
+        "Map positions: credit “Open GTA 6 Map (fbritoferreira), CC BY 4.0”."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Official media",
+      "body": [
+        "Screenshots, artwork, trailers and audio previews belong to Rockstar Games. Follow Rockstar's own policy for using its media in videos and streams."
+      ],
+      "links": [
+        [
+          "Rockstar Games — Grand Theft Auto VI",
+          "https://www.rockstargames.com/VI"
+        ]
+      ]
+    }
+  ],
+  "sources": []
+}

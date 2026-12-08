@@ -1,0 +1,41 @@
+{
+  "path": "/licence/data",
+  "title": "Data License",
+  "summary": "The licences behind the data shown here.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "GTA Town",
+      "body": [
+        "Vehicles, weapons, cheats, trophies, missions and challenges are used under the GTA Town data licence. Every record links to its page on GTA Town with a “Data: GTA Town” credit. The files are not re-hosted here."
+      ],
+      "links": [
+        [
+          "GTA Town data licence",
+          "https://gtatown.com/licence/data"
+        ]
+      ]
+    },
+    {
+      "heading": "Open GTA 6 Map",
+      "body": [
+        "Coastlines, roads, districts and map pins are by fbritoferreira, licensed CC BY 4.0. Geometry is simplified."
+      ],
+      "links": [
+        [
+          "Repository",
+          "https://github.com/fbritoferreira/gta6"
+        ]
+      ]
+    },
+    {
+      "heading": "Rockstar Games",
+      "body": [
+        "Official text, images, video and audio previews remain © Rockstar Games and are loaded directly from Rockstar's servers."
+      ],
+      "links": []
+    }
+  ],
+  "sources": []
+}

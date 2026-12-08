@@ -1,0 +1,29 @@
+{
+  "path": "/community-rules",
+  "title": "Community Rules",
+  "summary": "How to take part.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Today",
+      "body": [
+        "The companion has no accounts, comments or public profiles, so there is nothing to moderate yet. Favorites, progress and scores stay on your device."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Corrections",
+      "body": [
+        "Corrections are welcome from anyone. Be specific, link a source and keep it civil."
+      ],
+      "links": [
+        [
+          "Send a correction",
+          "/corrections"
+        ]
+      ]
+    }
+  ],
+  "sources": []
+}

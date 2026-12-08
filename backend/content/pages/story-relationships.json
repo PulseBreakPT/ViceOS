@@ -1,0 +1,42 @@
+{
+  "path": "/story/relationships",
+  "title": "Character Relationships",
+  "summary": "Who knows whom, and how.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Details",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Character",
+    "Connected to",
+    "Relationship"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Character": "",
+      "Connected to": "",
+      "Relationship": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

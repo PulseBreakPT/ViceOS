@@ -1,0 +1,49 @@
+{
+  "path": "/locations/counties",
+  "title": "Cities & Counties",
+  "summary": "Cities, counties and neighbourhoods of Leonida.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "List",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "On the map",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Type",
+    "County",
+    "Region",
+    "Known for"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Type": "",
+      "County": "",
+      "Region": "",
+      "Known for": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

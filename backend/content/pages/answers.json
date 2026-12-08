@@ -1,0 +1,9 @@
+{
+  "path": "/answers",
+  "title": "Questions & Answers",
+  "summary": "Quick answers computed from the database, each one linked to its source.",
+  "status": "live",
+  "updated": null,
+  "sections": [],
+  "sources": []
+}

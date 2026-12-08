@@ -1,0 +1,51 @@
+{
+  "path": "/garage/builds",
+  "title": "Vehicle Builds",
+  "summary": "Custom vehicle builds with parts and paint.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "How to take part",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Rules",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Vehicle",
+    "Builder",
+    "Parts",
+    "Paint",
+    "Cost"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Vehicle": "",
+      "Builder": "",
+      "Parts": "",
+      "Paint": "",
+      "Cost": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

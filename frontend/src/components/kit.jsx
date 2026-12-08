@@ -1,0 +1,174 @@
+import { useRef, useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
+import { motion } from "framer-motion";
+import { toast } from "sonner";
+import { ArrowRight, ChevronLeft, ChevronRight, Heart, Link2, Scale } from "lucide-react";
+import { rs } from "@/lib/api";
+import { useCompare, useFavorites, usePrefs } from "@/lib/store";
+
+const EASE = [0.32, 0.72, 0, 1];
+const STATUS = { official: "Confirmed · Official", community: "Community-sourced", speculative: "Speculative", unknown: "Unknown" };
+
+export const Img = ({ src, w = 960, alt = "", className = "", eager = false }) => {
+  const [state, setState] = useState("loading");
+  const url = rs(src, w);
+  if (!url || state === "error") return <div className={`img-fallback ${className}`} role="img" aria-label={alt} />;
+  return (
+    <img src={url} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" className={`img-fade ${className}`} style={{ opacity: state === "ok" ? 1 : 0 }}
+      ref={(el) => { if (el?.complete && el.naturalWidth) setState("ok"); }} onLoad={() => setState("ok")} onError={() => setState("error")} />
+  );
+};
+
+export const Tile = ({ icon: Icon }) => <div className="tile" aria-hidden="true"><Icon /></div>;
+
+export const Status = ({ value = "community", label, testid }) => (
+  <span className={`status status--${value}`} data-testid={testid}><i />{label || STATUS[value]}</span>
+);
+
+export const creditLabel = (s) => (s.name === "GTA Town" ? "Data: GTA Town" : s.name === "Open GTA 6 Map" ? "Open GTA 6 Map · CC BY 4.0" : s.name);
+export const Credit = ({ source, className = "" }) =>
+  source ? <a className={`credit ${className}`} href={source.url} target="_blank" rel="noopener noreferrer">{creditLabel(source)}</a> : null;
+
+export const Notice = ({ status = "unknown", children, action, className = "" }) => (
+  <div className={`notice ${className}`} role="note" data-testid={`notice-${status}`}>
+    <Status value={status} />
+    <p className="sm flex-1 min-w-[14rem] m-0">{children}</p>
+    {action}
+  </div>
+);
+
+export const Reveal = ({ children, delay = 0, className = "", as = "div", ...rest }) => {
+  const C = motion[as];
+  return (
+    <C className={className} initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+      transition={{ duration: 0.8, delay, ease: EASE }} {...rest}>{children}</C>
+  );
+};
+
+export const SectionHead = ({ title, count, to, id, children }) => (
+  <div className="flex items-center justify-between gap-4 mb-[calc(var(--u)*5)]">
+    <h2 className="h2 flex items-center gap-3">{title}{count != null && <span className="count">{count}</span>}</h2>
+    <div className="flex items-center gap-2">
+      {children}
+      {to && <Link to={to} className="icon-btn" aria-label={`See all: ${title}`} data-testid={`${id}-see-all`}><ArrowRight /></Link>}
+    </div>
+  </div>
+);
+
+export const Rail = ({ title, count, to, id, children, style }) => {
+  const ref = useRef(null);
+  const by = (d) => ref.current?.scrollBy({ left: d * ref.current.clientWidth * 0.8, behavior: "smooth" });
+  return (
+    <div data-testid={id}>
+      <div className="wrap">
+        <SectionHead title={title} count={count} to={to} id={id}>
+          <button type="button" className="icon-btn !hidden md:!inline-grid" onClick={() => by(-1)} aria-label={`Scroll ${title} back`} data-testid={`${id}-prev`}><ChevronLeft /></button>
+          <button type="button" className="icon-btn !hidden md:!inline-grid" onClick={() => by(1)} aria-label={`Scroll ${title} forward`} data-testid={`${id}-next`}><ChevronRight /></button>
+        </SectionHead>
+      </div>
+      <div ref={ref} className="rail no-scrollbar" style={style}>{children}</div>
+    </div>
+  );
+};
+
+export const Bars = ({ stats = {}, defs = [], best = {} }) => (
+  <div className="grid gap-2">
+    {defs.filter(([k]) => stats[k] != null).map(([k, label]) => (
+      <div key={k} className="grid grid-cols-[minmax(0,6.6em)_1fr_2.4em] items-center gap-3 xs">
+        <span className="soft truncate">{label}</span>
+        <div className="bar" role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={10} aria-valuenow={stats[k]}>
+          <motion.span initial={{ scaleX: 0 }} whileInView={{ scaleX: Math.min(1, stats[k] / 10) }} viewport={{ once: true }} transition={{ duration: 0.9, ease: EASE }} />
+        </div>
+        <span className={`text-right font-semibold tabular-nums ${best[k] ? "text-[var(--accent-1)]" : ""}`}>{Number(stats[k]).toFixed(1)}</span>
+      </div>
+    ))}
+  </div>
+);
+
+export const Empty = ({ title, children, action }) => (
+  <div className="card p-[calc(var(--u)*8)] items-start gap-3" data-testid="empty-state">
+    <h2 className="d3">{title}</h2>
+    <p className="body soft max-w-[48ch] m-0">{children}</p>
+    {action}
+  </div>
+);
+
+export const Pager = ({ page, pages, onPage }) =>
+  pages > 1 ? (
+    <nav className="flex items-center justify-center gap-4 mt-[calc(var(--u)*10)]" aria-label="Pagination">
+      <button type="button" className="icon-btn" disabled={page <= 1} onClick={() => onPage(page - 1)} aria-label="Previous page" data-testid="pager-prev"><ChevronLeft /></button>
+      <span className="sm soft tabular-nums" data-testid="pager-status">Page {page} of {pages}</span>
+      <button type="button" className="icon-btn" disabled={page >= pages} onClick={() => onPage(page + 1)} aria-label="Next page" data-testid="pager-next"><ChevronRight /></button>
+    </nav>
+  ) : null;
+
+export const Crumbs = ({ items = [] }) => (
+  <nav aria-label="Breadcrumb" className="xs mute flex flex-wrap items-center gap-x-2 gap-y-1" data-testid="breadcrumbs">
+    <Link to="/" className="hover:text-white" data-testid="crumb-home">Home</Link>
+    {items.map(([label, to]) => (
+      <span key={label} className="flex items-center gap-2">
+        <span aria-hidden="true">/</span>
+        {to ? <Link to={to} className="hover:text-white" data-testid={`crumb-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{label}</Link> : <span>{label}</span>}
+      </span>
+    ))}
+  </nav>
+);
+
+export const FavButton = ({ entity, className = "", size = "sm" }) => {
+  const { has, toggle } = useFavorites();
+  const on = has(entity);
+  const onClick = (ev) => {
+    ev.preventDefault();
+    ev.stopPropagation();
+    toggle(entity);
+    toast(on ? `Removed ${entity.name} from favorites` : `Saved ${entity.name} to favorites`);
+  };
+  return (
+    <button type="button" className={`icon-btn ${size === "sm" ? "icon-btn--sm" : ""} ${className}`} aria-pressed={on} onClick={onClick}
+      aria-label={on ? `Remove ${entity.name} from favorites` : `Save ${entity.name} to favorites`} data-testid={`fav-toggle-${entity.category}-${entity.slug}`}>
+      <Heart fill={on ? "currentColor" : "none"} />
+    </button>
+  );
+};
+
+export const CompareButton = ({ entity, full = false }) => {
+  const { has, toggle } = useCompare();
+  const navigate = useNavigate();
+  const on = has(entity);
+  const onClick = (ev) => {
+    ev.preventDefault();
+    ev.stopPropagation();
+    toggle(entity);
+    if (on) toast(`Removed ${entity.name} from compare`);
+    else toast(`Added ${entity.name} to compare`, { action: { label: "Open", onClick: () => navigate(entity.category === "weapons" ? "/garage/compare/weapons" : "/garage/compare") } });
+  };
+  return (
+    <button type="button" className={full ? "btn btn--ghost btn--sm" : "chip relative z-[2]"} aria-pressed={on} onClick={onClick} data-testid={`compare-toggle-${entity.category}-${entity.slug}`}>
+      <Scale aria-hidden="true" /> {on ? "In compare" : "Compare"}
+    </button>
+  );
+};
+
+export const ShareButton = () => {
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      toast("Link copied");
+    } catch {
+      toast("Copy the address bar link to share this page");
+    }
+  };
+  return <button type="button" className="btn btn--ghost btn--sm" onClick={copy} data-testid="share-link-button"><Link2 aria-hidden="true" /> Copy link</button>;
+};
+
+export const PlatformToggle = () => {
+  const [prefs, setPrefs] = usePrefs();
+  return (
+    <div className="inline-flex gap-1 p-1 rounded-full bg-[var(--t-700)]" role="group" aria-label="Controller glyphs">
+      {[["ps5", "PS5"], ["xbox", "Xbox"]].map(([k, label]) => (
+        <button key={k} type="button" className="chip" style={{ background: prefs.platform === k ? "#fff" : "transparent" }} aria-pressed={prefs.platform === k}
+          onClick={() => setPrefs({ platform: k })} data-testid={`platform-${k}`}>{label}</button>
+      ))}
+    </div>
+  );
+};

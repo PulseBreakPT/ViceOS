@@ -1,57 +1,113 @@
-import { useEffect } from "react";
+import { lazy } from "react";
 import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-import { HOME } from "@/constants/testIds";
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { AudioProvider } from "@/lib/audio";
+import { catalogPath, resolve, useManifest } from "@/lib/routes";
+import { Layout } from "@/components/layout/Layout";
+import { SectionStrip } from "@/components/Page";
+import Home from "@/pages/Home";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
+const pick = (load, name) => lazy(() => load().then((mod) => ({ default: mod[name] })));
+const sheet = () => import("@/pages/Sheet");
+const progress = () => import("@/pages/Progress");
+const garage = () => import("@/pages/Garage");
+const heists = () => import("@/pages/Heists");
+const story = () => import("@/pages/Story");
+const play = () => import("@/pages/Play");
+const account = () => import("@/pages/Account");
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    // The marker attribute below lets the platform probe detect the stock splash — remove it with this page
-    <div data-emergent-splash>
-      <header className="App-header">
-        <a
-          data-testid={HOME.emergentLink}
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
+const Detail = lazy(() => import("@/pages/Detail"));
+const NotFound = lazy(() => import("@/pages/NotFound"));
+const SheetRecord = pick(sheet, "SheetRecord");
+const Notes = pick(sheet, "Notes");
+const Collections = pick(progress, "Collections");
+const TEMPLATES = {
+  hub: lazy(() => import("@/pages/Hub")),
+  catalog: lazy(() => import("@/pages/Catalog")),
+  detail: Detail,
+  map: lazy(() => import("@/pages/MapPage")),
+  sheet: pick(sheet, "Sheet"),
+  article: pick(sheet, "Article"),
+  about: lazy(() => import("@/pages/About")),
+  coverage: lazy(() => import("@/pages/Coverage")),
+  dashboard: pick(progress, "Dashboard"),
+  tracker: lazy(() => import("@/pages/Completion")),
+  planner: pick(progress, "Planner"),
+  tour: pick(progress, "Tour"),
+  collections: Collections,
+  "progress-compare": pick(progress, "ProgressCompare"),
+  checklist: pick(progress, "Checklist"),
+  compare: lazy(() => import("@/pages/Compare")),
+  tiers: pick(garage, "Tiers"),
+  bestfor: pick(garage, "BestFor"),
+  budget: pick(garage, "Budget"),
+  money: pick(heists, "Money"),
+  heists: pick(heists, "Targets"),
+  heist: pick(heists, "HeistPlanner"),
+  answers: pick(story, "Answers"),
+  editions: lazy(() => import("@/pages/Editions")),
+  online: lazy(() => import("@/pages/Online")),
+  story: pick(story, "Story"),
+  walkthrough: pick(story, "Walkthrough"),
+  chapters: pick(story, "Chapters"),
+  songs: pick(story, "Songs"),
+  music: lazy(() => import("@/pages/Music")),
+  media: lazy(() => import("@/pages/Media")),
+  quiz: lazy(() => import("@/pages/Quiz")),
+  trivia: pick(play, "Trivia"),
+  daily: pick(play, "Daily"),
+  truefalse: pick(play, "TrueFalse"),
+  "game-who": pick(play, "WhoKnows"),
+  "game-photo": pick(play, "PhotoMatch"),
+  "game-rank": pick(play, "RankIt"),
+  "game-where": pick(play, "WhereIn"),
+  leaderboards: pick(play, "Leaderboards"),
+  account: pick(account, "AccountHome"),
+  profile: pick(account, "Profile"),
+  favorites: lazy(() => import("@/pages/Favorites")),
+  history: pick(account, "History"),
+  settings: pick(account, "Settings"),
+  notifications: pick(account, "Notifications"),
+  saved: pick(account, "Saved"),
+  stats: pick(account, "Stats"),
 };
+const LEGACY = { "/completion": "/track", "/compare": "/garage/compare", "/quiz": "/play/quiz" };
 
-function App() {
-  return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </div>
-  );
+function Resolver() {
+  const { pathname, search } = useLocation();
+  useManifest();
+  const { path, route, parent, slug } = resolve(pathname);
+  if (route) {
+    const Page = TEMPLATES[route.template] || NotFound;
+    const fixed = route.fixed ? { category: route.fixed[0], slug: route.fixed[1] } : {};
+    return (
+      <>
+        <Page key={route.path} route={route} {...fixed} />
+        {route.notes && <Notes route={route} />}
+        {route.template !== "map" && <SectionStrip route={route} />}
+      </>
+    );
+  }
+  if (parent?.template === "collections") return <><Collections key={path} route={parent} slug={slug} /><SectionStrip route={parent} /></>;
+  if (parent?.template === "sheet") return <><SheetRecord key={path} route={parent} slug={slug} /><SectionStrip route={parent} /></>;
+  if (parent) return <><Detail key={path} route={parent} category={parent.entity} slug={slug} dynamic /><SectionStrip route={parent} /></>;
+  if (LEGACY[path]) return <Navigate to={LEGACY[path]} replace />;
+  const old = path.match(/^\/db\/([a-z]+)(?:\/(.+))?$/);
+  if (old && !catalogPath(old[1]).startsWith("/db/")) return <Navigate to={`${catalogPath(old[1])}${old[2] ? `/${old[2]}` : ""}${search}`} replace />;
+  return <NotFound />;
 }
 
-export default App;
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AudioProvider>
+        <Routes>
+          <Route element={<Layout />}>
+            <Route index element={<Home />} />
+            <Route path="*" element={<Resolver />} />
+          </Route>
+        </Routes>
+      </AudioProvider>
+    </BrowserRouter>
+  );
+}

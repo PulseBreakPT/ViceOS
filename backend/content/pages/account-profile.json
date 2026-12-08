@@ -1,0 +1,9 @@
+{
+  "path": "/account/profile",
+  "title": "Profile",
+  "summary": "A name and a few preferences, kept in this browser.",
+  "status": "live",
+  "updated": null,
+  "sections": [],
+  "sources": []
+}

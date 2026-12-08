@@ -1,0 +1,17 @@
+{
+  "path": "/corrections",
+  "title": "Corrections",
+  "summary": "Tell us what is wrong and where.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Report an error",
+      "body": [
+        "Paste the address of the page, say what is wrong and, if you can, link a source. Community-sourced entries are corrected at their source first, then re-synced here."
+      ],
+      "links": []
+    }
+  ],
+  "sources": []
+}

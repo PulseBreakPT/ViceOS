@@ -1,0 +1,17 @@
+{
+  "path": "/contact",
+  "title": "Contact",
+  "summary": "Send a note to the people who run this companion.",
+  "status": "live",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Get in touch",
+      "body": [
+        "Use the form to send a question or a suggestion. Messages are stored with the companion's database; add a way to reach you if you would like a reply."
+      ],
+      "links": []
+    }
+  ],
+  "sources": []
+}

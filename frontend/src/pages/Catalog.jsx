@@ -1,0 +1,190 @@
+import { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
+import * as Dialog from "@radix-ui/react-dialog";
+import { Eye, EyeOff, Search, SlidersHorizontal, X } from "lucide-react";
+import { useApi } from "@/lib/api";
+import { cat, slugify } from "@/lib/categories";
+import { usePrefs } from "@/lib/store";
+import { usePage } from "@/lib/page";
+import { EntityCard } from "@/components/EntityCard";
+import { Empty, Notice, Pager, PlatformToggle } from "@/components/kit";
+import { PageHead } from "@/components/Page";
+
+const MIN = { media: "15rem", spec: "19rem", rows: "20rem", sets: "15rem", cheats: "21rem" };
+const SKELETON = { media: "aspect-[4/5]", spec: "h-64", rows: "h-44", sets: "h-48", cheats: "h-56" };
+const NONE = [];
+
+export default function Catalog({ route }) {
+  const category = route.entity;
+  const c = cat(category);
+  const preset = route.preset || NONE;
+  const locked = preset.map((f) => f.split(":")[0]);
+  usePage(route.title, route.theme);
+  const [params, setParams] = useSearchParams();
+  const [prefs, setPrefs] = usePrefs();
+  const { data: meta } = useApi("/meta");
+  const [sheet, setSheet] = useState(false);
+  const top = useRef(null);
+
+  const q = params.get("q") || "";
+  const sort = params.get("sort") || "default";
+  const page = Math.max(1, Number(params.get("page")) || 1);
+  const filters = params.getAll("f");
+  const [draft, setDraft] = useState(q);
+  useEffect(() => setDraft(q), [q]);
+
+  const patch = (fn) => setParams((prev) => { const n = new URLSearchParams(prev); fn(n); return n; }, { replace: true });
+  useEffect(() => {
+    if (draft === q) return undefined;
+    const t = setTimeout(() => patch((n) => {
+      if (draft) n.set("q", draft);
+      else n.delete("q");
+      n.delete("page");
+    }), 280);
+    return () => clearTimeout(t);
+  }, [draft]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const setFilter = (key, value, single) => patch((n) => {
+    const tag = `${key}:${value}`;
+    const all = n.getAll("f");
+    const rest = all.filter((f) => (single ? !f.startsWith(`${key}:`) : f !== tag));
+    n.delete("f");
+    rest.forEach((f) => n.append("f", f));
+    if (value != null && !all.includes(tag)) n.append("f", tag);
+    n.delete("page");
+  });
+  const clear = () => patch((n) => { n.delete("f"); n.delete("q"); n.delete("page"); });
+  const onSort = (value) => patch((n) => {
+    if (value === "default") n.delete("sort");
+    else n.set("sort", value);
+    n.delete("page");
+  });
+  const onPage = (p) => {
+    patch((n) => (p > 1 ? n.set("page", String(p)) : n.delete("page")));
+    window.scrollTo({ top: (top.current?.getBoundingClientRect().top || 0) + window.scrollY - 140, behavior: "smooth" });
+  };
+
+  const api = new URLSearchParams({ page: String(page), limit: "24", sort, spoilers: String(prefs.spoilers) });
+  if (q) api.set("q", q);
+  [...preset, ...filters.filter((f) => !locked.includes(f.split(":")[0]))].forEach((f) => api.append("f", f));
+  if (c.layout === "cheats") api.set("full", "true");
+  const { data } = useApi(`/catalog/${category}?${api}`);
+  const fresh = data && (!data.items.length || data.items[0].category === category) ? data : null;
+
+  const facetMeta = meta?.facets?.[category] || {};
+  const dock = c.dock && !locked.includes(c.dock) ? c.dock : null;
+  const dockValues = dock ? Object.keys(facetMeta[dock] || {}) : NONE;
+  const dockActive = dock ? filters.find((f) => f.startsWith(`${dock}:`))?.slice(dock.length + 1) : null;
+  const facets = c.facets.filter(([key]) => !locked.includes(key) && Object.keys(facetMeta[key] || {}).length > 1);
+
+  return (
+    <>
+      <div className="wrap page-head" data-testid="catalog-page">
+        <PageHead route={route} count={route.count} />
+        {route.note && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{route.note}</Notice>}
+        {c.partial && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{c.partial}</Notice>}
+
+        <div ref={top} className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]">
+          <label className="relative flex-1 min-w-[13rem] max-w-[28rem]">
+            <span className="sr-only">Search {route.title}</span>
+            <Search className="absolute left-[1.1rem] top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--t-300)]" aria-hidden="true" />
+            <input type="search" className="input !pl-11" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder={`Search ${route.title.toLowerCase()}`} data-testid="catalog-search-input" />
+          </label>
+          <label>
+            <span className="sr-only">Sort {route.title}</span>
+            <select className="select" value={sort} onChange={(e) => onSort(e.target.value)} data-testid="catalog-sort-select">
+              <option value="default">Featured order</option>
+              <option value="name">Name A–Z</option>
+              <option value="-name">Name Z–A</option>
+              {(c.sorts || []).map(([v, label]) => <option key={v} value={v}>{label}</option>)}
+            </select>
+          </label>
+          {facets.length > 0 && (
+            <button type="button" className="btn btn--ghost" onClick={() => setSheet(true)} data-testid="catalog-filters-button">
+              <SlidersHorizontal aria-hidden="true" /> Filters{filters.length > 0 && <span className="count" data-testid="catalog-filters-count">{filters.length}</span>}
+            </button>
+          )}
+          {c.spoilers && (
+            <button type="button" className="btn btn--ghost" aria-pressed={prefs.spoilers} onClick={() => setPrefs({ spoilers: !prefs.spoilers })} data-testid="catalog-spoilers-toggle">
+              {prefs.spoilers ? <Eye aria-hidden="true" /> : <EyeOff aria-hidden="true" />} {prefs.spoilers ? "Spoilers shown" : "Spoilers hidden"}
+            </button>
+          )}
+          {c.layout === "cheats" && <PlatformToggle />}
+        </div>
+
+        {(filters.length > 0 || q) && (
+          <div className="flex flex-wrap items-center gap-2 mt-[calc(var(--u)*4)]" data-testid="catalog-active-filters">
+            {filters.map((f) => {
+              const [key, ...rest] = f.split(":");
+              const value = rest.join(":");
+              return (
+                <button key={f} type="button" className="chip chip--on" onClick={() => setFilter(key, value)} aria-label={`Remove filter ${value}`} data-testid={`active-filter-${key}-${slugify(value)}`}>
+                  {value} <X aria-hidden="true" />
+                </button>
+              );
+            })}
+            <button type="button" className="chip" style={{ background: "transparent" }} onClick={clear} data-testid="catalog-clear-filters">Clear all</button>
+          </div>
+        )}
+        <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" aria-live="polite" data-testid="catalog-result-count">
+          {fresh ? `${fresh.total.toLocaleString()} ${fresh.total === 1 ? "result" : "results"}` : "Loading…"}
+          {q && c.spoilers && !prefs.spoilers ? " · entries hidden as spoilers are left out of search" : ""}
+        </p>
+
+        {!fresh && (
+          <div className="grid-auto" style={{ "--min": MIN[c.layout] }}>
+            {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${SKELETON[c.layout]}`} />)}
+          </div>
+        )}
+        {fresh && fresh.total === 0 && (
+          <Empty title="Nothing matches" action={<button type="button" className="btn mt-2" onClick={clear} data-testid="catalog-empty-clear">Clear search and filters</button>}>
+            Nothing in {route.title} matches the current search and filters.
+          </Empty>
+        )}
+        {fresh && fresh.total > 0 && (
+          <div className="grid-auto" style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
+            {fresh.items.map((e) => <EntityCard key={e.slug} e={e} />)}
+          </div>
+        )}
+        {fresh && <Pager page={fresh.page} pages={fresh.pages} onPage={onPage} />}
+      </div>
+
+      {dockValues.length > 1 && (
+        <nav className="dock no-scrollbar" aria-label={`Filter ${route.title}`} data-testid="catalog-dock">
+          <button type="button" aria-pressed={!dockActive} onClick={() => setFilter(dock, null, true)} data-testid="dock-all">All</button>
+          {dockValues.map((v) => (
+            <button key={v} type="button" aria-pressed={dockActive === v} onClick={() => setFilter(dock, v, true)} data-testid={`dock-${slugify(v)}`}>{v}</button>
+          ))}
+        </nav>
+      )}
+
+      <Dialog.Root open={sheet} onOpenChange={setSheet}>
+        <Dialog.Portal>
+          <Dialog.Overlay className="scrim" />
+          <Dialog.Content className="sheet" aria-describedby={undefined} data-testid="catalog-filter-sheet">
+            <div className="flex items-center justify-between mb-[calc(var(--u)*6)]">
+              <Dialog.Title className="d3 m-0">Filters</Dialog.Title>
+              <Dialog.Close className="icon-btn" aria-label="Close filters" data-testid="filter-sheet-close"><X /></Dialog.Close>
+            </div>
+            {facets.map(([key, label]) => (
+              <fieldset key={key} className="mb-[calc(var(--u)*7)] p-0 m-0 border-0">
+                <legend className="d4 mb-3 p-0">{label}</legend>
+                <div className="flex flex-wrap gap-2 max-h-64 overflow-y-auto">
+                  {Object.entries(facetMeta[key]).map(([v, n]) => (
+                    <button key={v} type="button" className="chip" aria-pressed={filters.includes(`${key}:${v}`)} onClick={() => setFilter(key, v)} data-testid={`filter-${key}-${slugify(v)}`}>
+                      {v} <span className="opacity-60 tabular-nums">{n}</span>
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+            ))}
+            <div className="sticky bottom-0 flex gap-3 pt-4 pb-1 bg-[var(--t-800)]">
+              <button type="button" className="btn btn--ghost" onClick={clear} data-testid="filter-sheet-clear">Clear all</button>
+              <Dialog.Close className="btn flex-1" data-testid="filter-sheet-apply">Show {fresh ? fresh.total.toLocaleString() : ""} results</Dialog.Close>
+            </div>
+          </Dialog.Content>
+        </Dialog.Portal>
+      </Dialog.Root>
+    </>
+  );
+}
