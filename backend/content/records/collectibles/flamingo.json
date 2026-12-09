@@ -1,347 +1,355 @@
 {
- "key": "collectibles",
- "slug": "flamingo",
- "name": "Cocaine Flamingos",
- "kicker": null,
- "summary": "GTA 6 has 125 Cocaine Flamingos; 113 are on the map, spread over 5 counties, most in Vice-Dale County. You need 100 of the 125 for 100% completion.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/collectibles/cocaine-flamingos",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "0/113",
-   "found"
+  "key": "collectibles",
+  "slug": "flamingo",
+  "name": "Cocaine Flamingos",
+  "kicker": null,
+  "summary": "Any 100 of the 125 destructible pink flamingo figures count toward 100% completion.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/collectibles/cocaine-flamingos",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [
+    [
+      "125",
+      "in game"
+    ],
+    [
+      "100",
+      "needed for 100%"
+    ]
   ],
-  [
-   "113/125",
-   "mapped"
-  ],
-  [
-   "100",
-   "needed for 100%"
-  ]
- ],
- "sections": [
-  {
-   "title": "At a glance",
-   "blocks": [
+  "sections": [
     {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Vice-Dale 0/39",
-       "count": 39,
-       "rows": [
-        [
-         "1 Cocaine Flamingo",
-         "Tisha-Wocka"
-        ],
-        [
-         "2 Cocaine Flamingo",
-         "Tisha-Wocka"
-        ],
-        [
-         "3 Cocaine Flamingo",
-         "Tisha-Wocka"
-        ],
-        [
-         "Tisha-Wocka",
-         ""
-        ],
-        [
-         "5 Cocaine Flamingo",
-         "Hamlet"
-        ],
-        [
-         "6 Cocaine Flamingo",
-         "Hamlet"
-        ],
-        [
-         "7 Cocaine Flamingo",
-         "Hamlet"
-        ],
-        [
-         "8 Cocaine Flamingo",
-         "La Perle"
-        ],
-        [
-         "9 Cocaine Flamingo",
-         "La Perle"
-        ],
-        [
-         "La Perle",
-         ""
-        ]
-       ]
-      },
-      {
-       "name": "Kelly 0/18",
-       "count": 18,
-       "rows": [
-        [
-         "40 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "41 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "42 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "43 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "44 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "45 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "46 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "47 Cocaine Flamingo",
-         "Port Gellhorn"
-        ],
-        [
-         "48 Cocaine Flamingo",
-         "Ambrosia"
-        ],
-        [
-         "49 Cocaine Flamingo",
-         "Ambrosia"
-        ]
-       ]
-      },
-      {
-       "name": "Mariana 0/34",
-       "count": 34,
-       "rows": [
-        [
-         "58 Cocaine Flamingo",
-         "Belpoint"
-        ],
-        [
-         "59 Cocaine Flamingo",
-         "Belpoint"
-        ],
-        [
-         "60 Cocaine Flamingo",
-         "Belpoint"
-        ],
-        [
-         "61 Cocaine Flamingo",
-         "Belpoint"
-        ],
-        [
-         "Belpoint",
-         ""
-        ],
-        [
-         "63 Lighthouse",
-         "Belpoint"
-        ],
-        [
-         "64 Cocaine Flamingos (dock)",
-         "Belpoint"
-        ],
-        [
-         "65 Cocaine Flamingo",
-         "Capri"
-        ],
-        [
-         "66 Cocaine Flamingo",
-         "Capri"
-        ],
-        [
-         "67 Cocaine Flamingo",
-         "Capri"
-        ]
-       ]
-      },
-      {
-       "name": "Leonard 0/10",
-       "count": 10,
-       "rows": [
-        [
-         "Waning Sands",
-         "",
-         [
-          "locations",
-          "waning-sands"
-         ]
-        ],
-        [
-         "Waning Sands",
-         "",
-         [
-          "locations",
-          "waning-sands"
-         ]
-        ],
-        [
-         "Waning Sands",
-         "",
-         [
-          "locations",
-          "waning-sands"
-         ]
-        ],
-        [
-         "95 Cocaine Flamingo",
-         "Belville"
-        ],
-        [
-         "Belville",
-         ""
-        ],
-        [
-         "97 Cocaine Flamingo",
-         "Vinewood Beach"
-        ],
-        [
-         "Vinewood Beach",
-         ""
-        ],
-        [
-         "Lake Leonida",
-         ""
-        ],
-        [
-         "100 Cocaine Flamingo",
-         "Little Hardin Island"
-        ],
-        [
-         "101 Cocaine Flamingos (2)",
-         "Richard Barebone State Park"
-        ]
-       ]
-      },
-      {
-       "name": "Lummox 0/12",
-       "count": 12,
-       "rows": [
-        [
-         "102 Cocaine Flamingo",
-         "Featherstone Islands"
-        ],
-        [
-         "103 Cocaine Flamingo",
-         "Featherstone Islands"
-        ],
-        [
-         "104 Cocaine Flamingo",
-         "Featherstone Islands"
-        ],
-        [
-         "105 Cocaine Flamingo",
-         "Featherstone Islands"
-        ],
-        [
-         "106 Cocaine Flamingo",
-         "Featherstone Islands"
-        ],
-        [
-         "107 Cocaine Flamingo",
-         "Featherstone Islands"
-        ],
-        [
-         "108 Shipwreck container",
-         "Featherstone Islands"
-        ],
-        [
-         "109 Cocaine Flamingo",
-         "Bonanza"
-        ],
-        [
-         "110 Cocaine Flamingo",
-         "Frampton, Hyde & Saint Attaway Islands"
-        ],
-        [
-         "111 Cocaine Flamingo",
-         "Grayson"
-        ]
-       ]
-      }
-     ]
+      "title": "At a glance",
+      "blocks": [
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Vice-Dale",
+              "count": 39,
+              "rows": [
+                [
+                  "1 Cocaine Flamingo",
+                  "Tisha-Wocka"
+                ],
+                [
+                  "2 Cocaine Flamingo",
+                  "Tisha-Wocka"
+                ],
+                [
+                  "3 Cocaine Flamingo",
+                  "Tisha-Wocka"
+                ],
+                [
+                  "Tisha-Wocka",
+                  ""
+                ],
+                [
+                  "5 Cocaine Flamingo",
+                  "Hamlet"
+                ],
+                [
+                  "6 Cocaine Flamingo",
+                  "Hamlet"
+                ],
+                [
+                  "7 Cocaine Flamingo",
+                  "Hamlet"
+                ],
+                [
+                  "8 Cocaine Flamingo",
+                  "La Perle"
+                ],
+                [
+                  "9 Cocaine Flamingo",
+                  "La Perle"
+                ],
+                [
+                  "La Perle",
+                  ""
+                ]
+              ]
+            },
+            {
+              "name": "Kelly",
+              "count": 18,
+              "rows": [
+                [
+                  "40 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "41 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "42 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "43 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "44 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "45 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "46 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "47 Cocaine Flamingo",
+                  "Port Gellhorn"
+                ],
+                [
+                  "48 Cocaine Flamingo",
+                  "Ambrosia"
+                ],
+                [
+                  "49 Cocaine Flamingo",
+                  "Ambrosia"
+                ]
+              ]
+            },
+            {
+              "name": "Mariana",
+              "count": 34,
+              "rows": [
+                [
+                  "58 Cocaine Flamingo",
+                  "Belpoint"
+                ],
+                [
+                  "59 Cocaine Flamingo",
+                  "Belpoint"
+                ],
+                [
+                  "60 Cocaine Flamingo",
+                  "Belpoint"
+                ],
+                [
+                  "61 Cocaine Flamingo",
+                  "Belpoint"
+                ],
+                [
+                  "Belpoint",
+                  ""
+                ],
+                [
+                  "63 Lighthouse",
+                  "Belpoint"
+                ],
+                [
+                  "64 Cocaine Flamingos (dock)",
+                  "Belpoint"
+                ],
+                [
+                  "65 Cocaine Flamingo",
+                  "Capri"
+                ],
+                [
+                  "66 Cocaine Flamingo",
+                  "Capri"
+                ],
+                [
+                  "67 Cocaine Flamingo",
+                  "Capri"
+                ]
+              ]
+            },
+            {
+              "name": "Leonard",
+              "count": 10,
+              "rows": [
+                [
+                  "Waning Sands",
+                  "",
+                  [
+                    "locations",
+                    "waning-sands"
+                  ]
+                ],
+                [
+                  "Waning Sands",
+                  "",
+                  [
+                    "locations",
+                    "waning-sands"
+                  ]
+                ],
+                [
+                  "Waning Sands",
+                  "",
+                  [
+                    "locations",
+                    "waning-sands"
+                  ]
+                ],
+                [
+                  "95 Cocaine Flamingo",
+                  "Belville"
+                ],
+                [
+                  "Belville",
+                  ""
+                ],
+                [
+                  "97 Cocaine Flamingo",
+                  "Vinewood Beach"
+                ],
+                [
+                  "Vinewood Beach",
+                  ""
+                ],
+                [
+                  "Lake Leonida",
+                  ""
+                ],
+                [
+                  "100 Cocaine Flamingo",
+                  "Little Hardin Island"
+                ],
+                [
+                  "101 Cocaine Flamingos (2)",
+                  "Richard Barebone State Park"
+                ]
+              ]
+            },
+            {
+              "name": "Lummox",
+              "count": 12,
+              "rows": [
+                [
+                  "102 Cocaine Flamingo",
+                  "Featherstone Islands"
+                ],
+                [
+                  "103 Cocaine Flamingo",
+                  "Featherstone Islands"
+                ],
+                [
+                  "104 Cocaine Flamingo",
+                  "Featherstone Islands"
+                ],
+                [
+                  "105 Cocaine Flamingo",
+                  "Featherstone Islands"
+                ],
+                [
+                  "106 Cocaine Flamingo",
+                  "Featherstone Islands"
+                ],
+                [
+                  "107 Cocaine Flamingo",
+                  "Featherstone Islands"
+                ],
+                [
+                  "108 Shipwreck container",
+                  "Featherstone Islands"
+                ],
+                [
+                  "109 Cocaine Flamingo",
+                  "Bonanza"
+                ],
+                [
+                  "110 Cocaine Flamingo",
+                  "Frampton, Hyde & Saint Attaway Islands"
+                ],
+                [
+                  "111 Cocaine Flamingo",
+                  "Grayson"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "t": "facts",
+          "items": [
+            [
+              "100% line",
+              "Cocaine Flamingos Destroyed (worth 1% of 100%)"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Any 100 of the 125 destructible pink flamingo figures count toward 100% completion."
+        },
+        {
+          "t": "p",
+          "text": "The ViceOS map currently shows 125 flamingo markers. The county examples below are a reference, not a live tally or a reason to reset your checklist. Check your in-game collection to confirm what has registered."
+        }
+      ]
     },
     {
-     "t": "facts",
-     "items": [
-      [
-       "100% line",
-       "Cocaine Flamingos Destroyed (worth 1% of 100%)"
+      "title": "Cocaine Flamingos questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "How do Cocaine Flamingos work in GTA 6?",
+              "a": "Look for black-and-white beaks; yellow-beaked ones are decoration. Shoot the body; the brick inside is optional but adds to Narcotics Fenced."
+            },
+            {
+              "q": "What do you get for Cocaine Flamingos?",
+              "a": "Destroy 100 of the 125 for the Cocaine Flamingos line of 100%. 50 unlocks the Inflatable Flamingo cheat."
+            },
+            {
+              "q": "How many Cocaine Flamingos are in GTA 6?",
+              "a": "There are 125 Cocaine Flamingos in GTA 6, and 100 of them count toward 100% completion."
+            }
+          ]
+        }
       ]
-     ]
     }
-   ]
-  },
-  {
-   "title": "Cocaine Flamingos questions",
-   "blocks": [
+  ],
+  "sources": [
     {
-     "t": "qa",
-     "items": [
-      {
-       "q": "How do Cocaine Flamingos work in GTA 6?",
-       "a": "Look for black-and-white beaks; yellow-beaked ones are decoration. Shoot the body; the brick inside is optional but adds to Narcotics Fenced."
-      },
-      {
-       "q": "What do you get for Cocaine Flamingos?",
-       "a": "Destroy 100 of the 125 for the Cocaine Flamingos line of 100%. 50 unlocks the Inflatable Flamingo cheat."
-      },
-      {
-       "q": "How many Cocaine Flamingos are in GTA 6?",
-       "a": "There are 125 Cocaine Flamingos in GTA 6, and 100 of them count toward 100% completion."
-      }
-     ]
+      "name": "Push Square: GTA 6: 100% Completion Checklist (WIP)",
+      "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+    },
+    {
+      "name": "Destructoid: GTA 6: Everything you need to do for 100% completion",
+      "url": "https://www.destructoid.com/gta-6-everything-100-percent-completion/"
+    },
+    {
+      "name": "Insider Gaming: GTA 6 100% Completion Walkthrough, A Long Road Trophy & Achievement Guide",
+      "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/"
+    },
+    {
+      "name": "PowerPyx: GTA 6 100% Completion Checklist & Guide",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+    },
+    {
+      "name": "games.gg: GTA 6 100% Completion Checklist and Requirements",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+    },
+    {
+      "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
+      "url": "https://github.com/fbritoferreira/gta6"
+    },
+    {
+      "name": "NotHGM GTA 6 hash database: GTA 6 hash database: collectible tables from story saves",
+      "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/collectibles.tsv"
+    },
+    {
+      "name": "PlanetGTA6: GTA 6 100% completion: Checklist and all collectibles",
+      "url": "https://www.planetgta6.com/en/gta-6-collectibles/"
+    },
+    {
+      "name": "PowerPyx: all flamingo locations",
+      "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Push Square: GTA 6: 100% Completion Checklist (WIP)",
-   "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
-  },
-  {
-   "name": "Destructoid: GTA 6: Everything you need to do for 100% completion",
-   "url": "https://www.destructoid.com/gta-6-everything-100-percent-completion/"
-  },
-  {
-   "name": "Insider Gaming: GTA 6 100% Completion Walkthrough, A Long Road Trophy & Achievement Guide",
-   "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/"
-  },
-  {
-   "name": "PowerPyx: GTA 6 100% Completion Checklist & Guide",
-   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
-  },
-  {
-   "name": "games.gg: GTA 6 100% Completion Checklist and Requirements",
-   "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-  },
-  {
-   "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
-   "url": "https://github.com/fbritoferreira/gta6"
-  },
-  {
-   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: collectible tables from story saves",
-   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/collectibles.tsv"
-  },
-  {
-   "name": "PlanetGTA6: GTA 6 100% completion: Checklist and all collectibles",
-   "url": "https://www.planetgta6.com/en/gta-6-collectibles/"
-  }
- ]
+  ]
 }

@@ -1,440 +1,440 @@
 {
- "key": "vehicles",
- "slug": "albany-hermes-50",
- "name": "'50 Albany Hermes",
- "kicker": null,
- "summary": "The '50 Albany Hermes is a muscle car in GTA 6.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/vehicles/albany-hermes-50",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "Muscle Cars",
-   "class"
+  "key": "vehicles",
+  "slug": "albany-hermes-50",
+  "name": "'50 Albany Hermes",
+  "kicker": null,
+  "summary": "The standard ’50 Albany Hermes and the Cuban Hermes are separate GTA VI catalogue entries. The documented Draper Island container find is the Cuban variant.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/vehicles/albany-hermes-50",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [
+    [
+      "Muscle Cars",
+      "class"
+    ],
+    [
+      "Albany",
+      "maker"
+    ],
+    [
+      "6.1/10",
+      "acceleration"
+    ],
+    [
+      "$21,650",
+      "registration"
+    ]
   ],
-  [
-   "Albany",
-   "maker"
+  "sections": [
+    {
+      "title": "Head to head",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "vs Vapid Dominator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Specifications",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Type",
+              "Car"
+            ],
+            [
+              "Class",
+              "Muscle Cars"
+            ],
+            [
+              "Manufacturer",
+              "Albany"
+            ],
+            [
+              "Registration",
+              "$21,650"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stats",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ranks 6 of 26 base-model muscle cars, overall score 5.1/10. Best: Bravado Gauntlet Hellfire at 7.1. Full ranking"
+        }
+      ]
+    },
+    {
+      "title": "Where it ranks",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "List",
+            "Tier",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Fastest cars",
+              "A",
+              "#36 of 128"
+            ],
+            [
+              "Fastest accelerating cars",
+              "B",
+              "#40 of 128"
+            ],
+            [
+              "Best handling cars",
+              "B",
+              "#72 of 128"
+            ],
+            [
+              "Best off-road cars",
+              "A",
+              "#28 of 128"
+            ],
+            [
+              "Strongest cars",
+              "S",
+              "#8 of 128"
+            ],
+            [
+              "Cheapest cars to register",
+              "C",
+              "#88 of 125"
+            ],
+            [
+              "Fastest vehicles",
+              "B",
+              "#136 of 440"
+            ],
+            [
+              "Fastest accelerating vehicles",
+              "B",
+              "#152 of 440"
+            ],
+            [
+              "Best handling vehicles",
+              "B",
+              "#209 of 440"
+            ],
+            [
+              "Best off-road vehicles",
+              "A",
+              "#118 of 440"
+            ],
+            [
+              "Strongest vehicles",
+              "A",
+              "#122 of 440"
+            ]
+          ],
+          "refs": {}
+        }
+      ]
+    },
+    {
+      "title": "How to get it",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Steal",
+              "text": "Steal from traffic or parking, then register it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where to mod it",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "'50 Albany Hermes: a Hot Rod car. Its specialist shop unlocks its exclusive parts."
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Stockyard Speedshop Vice City",
+              "meta": "On the map"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Parts and prices",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "46 parts, $200 to $6,315."
+        },
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Front bumpers",
+              "count": 3,
+              "rows": [
+                [
+                  "Overriders Removal",
+                  "$225"
+                ],
+                [
+                  "Single Bash Bar",
+                  "$465"
+                ],
+                [
+                  "Double Bash Bar",
+                  "$530"
+                ]
+              ]
+            },
+            {
+              "name": "Rear bumpers",
+              "count": 3,
+              "rows": [
+                [
+                  "Overriders Removal",
+                  "$240"
+                ],
+                [
+                  "Single Rear Bash Bar",
+                  "$465"
+                ],
+                [
+                  "Double Rear Bash Bars",
+                  "$530"
+                ]
+              ]
+            },
+            {
+              "name": "Roof",
+              "count": 2,
+              "rows": [
+                [
+                  "Retro Roof Bars w/ Planks",
+                  "$230"
+                ],
+                [
+                  "Curved Retro Roof Rack",
+                  "$330"
+                ]
+              ]
+            },
+            {
+              "name": "Exhausts",
+              "count": 5,
+              "rows": [
+                [
+                  "Downfacing Pipes",
+                  "$370"
+                ],
+                [
+                  "Stadium Exit Pipes",
+                  "$445"
+                ],
+                [
+                  "Side Facing Exhausts",
+                  "$520"
+                ],
+                [
+                  "Double Side Facing Exhausts",
+                  "$540"
+                ],
+                [
+                  "Simple Side Pipes",
+                  "$800"
+                ]
+              ]
+            },
+            {
+              "name": "Intakes",
+              "count": 7,
+              "rows": [
+                [
+                  "Exposed Pan Filter",
+                  "$875"
+                ],
+                [
+                  "Exposed Air Filter",
+                  "$940"
+                ],
+                [
+                  "Tall Trumpets",
+                  "$1,345"
+                ],
+                [
+                  "Covered Trumpets",
+                  "$1,405"
+                ],
+                [
+                  "Slanted Pipes",
+                  "$1,440"
+                ],
+                [
+                  "Outward Facing Pipes",
+                  "$1,500"
+                ],
+                [
+                  "Crazy Trumpets",
+                  "$1,530"
+                ]
+              ]
+            },
+            {
+              "name": "Blowers",
+              "count": 5,
+              "rows": [
+                [
+                  "Ribbed Supercharger",
+                  "$3,690"
+                ],
+                [
+                  "Double Square Air Filter",
+                  "$4,065"
+                ],
+                [
+                  "Pill Shaped Air Filter",
+                  "$4,375"
+                ],
+                [
+                  "Double Butterfly Blower",
+                  "$5,440"
+                ],
+                [
+                  "Tall Triple Butterfly Blower",
+                  "$6,315"
+                ]
+              ]
+            },
+            {
+              "name": "Liveries",
+              "count": 21,
+              "rows": [
+                [
+                  "Twin Stripe",
+                  "$200"
+                ],
+                [
+                  "Twin Stripe Shaded",
+                  "$225"
+                ],
+                [
+                  "Side Stripe",
+                  "$300"
+                ],
+                [
+                  "Vintage Two Tone 1",
+                  "$800"
+                ],
+                [
+                  "Vintage Two Tone 2",
+                  "$800"
+                ],
+                [
+                  "Mystery Paint Job",
+                  "$995"
+                ],
+                [
+                  "Retro Flames 1",
+                  "$1,050"
+                ],
+                [
+                  "Retro Flames 2",
+                  "$1,050"
+                ],
+                [
+                  "Retro Flames 3",
+                  "$1,050"
+                ],
+                [
+                  "Flame Lick",
+                  "$1,250"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Base model or Cuban Hermes?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Draper Island container is for the Cuban Hermes, the flame-painted throwback documented in a playable GTA VI recording. It is not a confirmed pickup point for the standard ’50 Albany Hermes. This page’s registration cost and comparison figures refer to the standard model."
+        }
+      ]
+    },
+    {
+      "title": "Every Hermes in GTA 6 and where to find them",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'50 Albany Hermes · Muscle Cars",
+              "meta": "Steal"
+            },
+            {
+              "title": "Cuban Hermes · Throwback variant documented on Draper Island",
+              "meta": "Map",
+              "ref": [
+                "vehicles",
+                "cuban-hermes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "'50 Albany Hermes questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "Is the '50 Albany Hermes a good muscle car?",
+              "a": "Its 6.1 acceleration is well above the class average of 4.9."
+            }
+          ]
+        }
+      ]
+    }
   ],
-  [
-   "6.1/10",
-   "acceleration"
-  ],
-  [
-   "$21,650",
-   "registration"
+  "sources": [
+    {
+      "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+      "url": "https://gameta.gg/gta6/vehicles/"
+    },
+    {
+      "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+      "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+    },
+    {
+      "name": "PC Gamer: first-hand Cuban Hermes discovery",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/"
+    }
   ]
- ],
- "sections": [
-  {
-   "title": "Head to head",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "vs Vapid Dominator"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Specifications",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "Type",
-       "Car"
-      ],
-      [
-       "Class",
-       "Muscle Cars"
-      ],
-      [
-       "Manufacturer",
-       "Albany"
-      ],
-      [
-       "Registration",
-       "$21,650"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Stats",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Ranks 6 of 26 base-model muscle cars, overall score 5.1/10. Best: Bravado Gauntlet Hellfire at 7.1. Full ranking"
-    }
-   ]
-  },
-  {
-   "title": "Where it ranks",
-   "blocks": [
-    {
-     "t": "table",
-     "head": [
-      "List",
-      "Tier",
-      "Place"
-     ],
-     "rows": [
-      [
-       "Fastest cars",
-       "A",
-       "#36 of 128"
-      ],
-      [
-       "Fastest accelerating cars",
-       "B",
-       "#40 of 128"
-      ],
-      [
-       "Best handling cars",
-       "B",
-       "#72 of 128"
-      ],
-      [
-       "Best off-road cars",
-       "A",
-       "#28 of 128"
-      ],
-      [
-       "Strongest cars",
-       "S",
-       "#8 of 128"
-      ],
-      [
-       "Cheapest cars to register",
-       "C",
-       "#88 of 125"
-      ],
-      [
-       "Fastest vehicles",
-       "B",
-       "#136 of 440"
-      ],
-      [
-       "Fastest accelerating vehicles",
-       "B",
-       "#152 of 440"
-      ],
-      [
-       "Best handling vehicles",
-       "B",
-       "#209 of 440"
-      ],
-      [
-       "Best off-road vehicles",
-       "A",
-       "#118 of 440"
-      ],
-      [
-       "Strongest vehicles",
-       "A",
-       "#122 of 440"
-      ]
-     ],
-     "refs": {}
-    }
-   ]
-  },
-  {
-   "title": "How to get it",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Steal",
-       "text": "Steal from traffic or parking, then register it."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where to mod it",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "'50 Albany Hermes: a Hot Rod car. Its specialist shop unlocks its exclusive parts."
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Stockyard Speedshop Vice City",
-       "meta": "On the map"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Parts and prices",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "46 parts, $200 to $6,315."
-    },
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Front bumpers",
-       "count": 3,
-       "rows": [
-        [
-         "Overriders Removal",
-         "$225"
-        ],
-        [
-         "Single Bash Bar",
-         "$465"
-        ],
-        [
-         "Double Bash Bar",
-         "$530"
-        ]
-       ]
-      },
-      {
-       "name": "Rear bumpers",
-       "count": 3,
-       "rows": [
-        [
-         "Overriders Removal",
-         "$240"
-        ],
-        [
-         "Single Rear Bash Bar",
-         "$465"
-        ],
-        [
-         "Double Rear Bash Bars",
-         "$530"
-        ]
-       ]
-      },
-      {
-       "name": "Roof",
-       "count": 2,
-       "rows": [
-        [
-         "Retro Roof Bars w/ Planks",
-         "$230"
-        ],
-        [
-         "Curved Retro Roof Rack",
-         "$330"
-        ]
-       ]
-      },
-      {
-       "name": "Exhausts",
-       "count": 5,
-       "rows": [
-        [
-         "Downfacing Pipes",
-         "$370"
-        ],
-        [
-         "Stadium Exit Pipes",
-         "$445"
-        ],
-        [
-         "Side Facing Exhausts",
-         "$520"
-        ],
-        [
-         "Double Side Facing Exhausts",
-         "$540"
-        ],
-        [
-         "Simple Side Pipes",
-         "$800"
-        ]
-       ]
-      },
-      {
-       "name": "Intakes",
-       "count": 7,
-       "rows": [
-        [
-         "Exposed Pan Filter",
-         "$875"
-        ],
-        [
-         "Exposed Air Filter",
-         "$940"
-        ],
-        [
-         "Tall Trumpets",
-         "$1,345"
-        ],
-        [
-         "Covered Trumpets",
-         "$1,405"
-        ],
-        [
-         "Slanted Pipes",
-         "$1,440"
-        ],
-        [
-         "Outward Facing Pipes",
-         "$1,500"
-        ],
-        [
-         "Crazy Trumpets",
-         "$1,530"
-        ]
-       ]
-      },
-      {
-       "name": "Blowers",
-       "count": 5,
-       "rows": [
-        [
-         "Ribbed Supercharger",
-         "$3,690"
-        ],
-        [
-         "Double Square Air Filter",
-         "$4,065"
-        ],
-        [
-         "Pill Shaped Air Filter",
-         "$4,375"
-        ],
-        [
-         "Double Butterfly Blower",
-         "$5,440"
-        ],
-        [
-         "Tall Triple Butterfly Blower",
-         "$6,315"
-        ]
-       ]
-      },
-      {
-       "name": "Liveries",
-       "count": 21,
-       "rows": [
-        [
-         "Twin Stripe",
-         "$200"
-        ],
-        [
-         "Twin Stripe Shaded",
-         "$225"
-        ],
-        [
-         "Side Stripe",
-         "$300"
-        ],
-        [
-         "Vintage Two Tone 1",
-         "$800"
-        ],
-        [
-         "Vintage Two Tone 2",
-         "$800"
-        ],
-        [
-         "Mystery Paint Job",
-         "$995"
-        ],
-        [
-         "Retro Flames 1",
-         "$1,050"
-        ],
-        [
-         "Retro Flames 2",
-         "$1,050"
-        ],
-        [
-         "Retro Flames 3",
-         "$1,050"
-        ],
-        [
-         "Flame Lick",
-         "$1,250"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Every Hermes in GTA 6 and where to find them",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "'50 Albany Hermes · Muscle Cars",
-       "meta": "Steal"
-      },
-      {
-       "title": "Cuban Hermes · Standout: Throwback Free spawn, Steal Draper Island: Shipping container",
-       "meta": "Map",
-       "ref": [
-        "vehicles",
-        "cuban-hermes"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Head to head",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "vs Vapid Dominator"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "'50 Albany Hermes questions",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "Is the '50 Albany Hermes a good muscle car?",
-       "a": "Its 6.1 acceleration is well above the class average of 4.9."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
-   "url": "https://gameta.gg/gta6/vehicles/"
-  },
-  {
-   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
-   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
-  }
- ]
 }

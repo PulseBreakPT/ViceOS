@@ -1,27 +1,59 @@
 {
   "path": "/guides/controls",
   "title": "Controls",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Find the built-in controller layouts, tune sticks and reduce long or repeated button inputs.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Choose a layout before fine-tuning",
+      "status": "official",
+      "body": [
+        "In the pause menu, open Settings and choose Control Scheme. Rockstar lists Default, Classic and Left-Handed layouts. Use the in-game diagrams for the active layout: a control can differ between movement on foot, a vehicle and swimming.",
+        "This guide explains available options rather than presenting a button chart that might not match your controller or chosen scheme."
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Tune the sticks",
+      "status": "official",
+      "body": [
+        "Controller settings let you adjust look and aim sensitivity, and change the deadzone for each stick. If the camera moves without a deliberate input, try a small deadzone increase; too much deadzone can make small movements harder to register.",
+        "Inversion is not limited to the main camera. Rockstar documents separate options for underwater swimming, aircraft and rotating the 3D map."
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Reduce long holds or repeated input",
+      "status": "official",
+      "body": [
+        "Some actions can switch from holding to tapping, and the game can shorten certain holds. Other actions can use a hold instead of repeated taps.",
+        "There are separate input options for reeling while fishing. Simplified minigames can reduce simultaneous inputs where that mode is supported."
+      ]
+    },
+    {
+      "heading": "Adjust feedback or restore defaults",
+      "status": "official",
+      "body": [
+        "You can lower vibration in Settings. On PS5, Rockstar also documents control over DualSense trigger resistance; this does not add adaptive triggers to Xbox controllers.",
+        "Use Restore Default or Restore All from the Settings menu if you want to undo experiments. For subtitles, navigation cues and camera comfort, see the settings guide."
+      ],
+      "links": [
+        [
+          "Readable HUD and camera settings",
+          "/guides/best-settings"
+        ]
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI accessibility features",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+    },
+    {
+      "name": "Rockstar Support: Where to find game settings",
+      "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    }
+  ],
   "fields": [
     "PS5",
     "Xbox"

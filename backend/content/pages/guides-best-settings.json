@@ -1,25 +1,63 @@
 {
   "path": "/guides/best-settings",
   "title": "Best Settings",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Find settings for clearer subtitles, a more readable HUD, a steadier camera and more usable audio.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Start with what is hard to read or hear",
+      "status": "official",
+      "body": [
+        "Open the GTA VI pause menu and select Settings. Rockstar also makes these options available during first launch. The examples below are starting points, not a universal preset."
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Make the HUD and subtitles easier to read",
+      "status": "official",
+      "body": [
+        "In UI settings, increase interface text or minimap size if the standard display is too small. You can independently adjust the size of map blips, on-screen markers and the minimap.",
+        "For dialogue, try bigger subtitles, add a background when the scenery makes the words hard to read, or include speaker names. Closed captions are available separately."
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Reduce visual motion and glare",
+      "status": "official",
+      "body": [
+        "Start with Camera settings if shake, bobbing or sway makes the game uncomfortable. Display has separate controls for motion blur and scene brightness. Changing one setting at a time makes it easier to tell which helps.",
+        "If people or interactable objects are hard to pick out, the high-contrast shader can darken the world and highlight them. Its opacity can be adjusted. The UI also offers color-vision presets; those affect the interface, not every color in the scene."
+      ]
+    },
+    {
+      "heading": "Adjust sound and narration",
+      "status": "official",
+      "body": [
+        "Use the Audio settings to change dialogue, effects and interface volume independently, or switch to mono for one speaker or earbud. Turn indicators can use a spoken cue or a tone if you prefer not to look at the minimap.",
+        "Menu narration covers most menus and audio description covers cinematic content. Rockstar lists English as the only supported language for these narration and description settings."
+      ]
+    },
+    {
+      "heading": "Find controller options",
+      "status": "official",
+      "body": [
+        "For stick drift, button holds or a left-handed layout, change the controls rather than lowering every gameplay setting."
+      ],
+      "links": [
+        [
+          "Controller layouts and input options",
+          "/guides/controls"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI accessibility features",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+    },
+    {
+      "name": "Rockstar Support: Where to find game settings",
+      "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    }
+  ]
 }

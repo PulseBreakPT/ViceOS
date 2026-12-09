@@ -1,42 +1,36 @@
 {
   "path": "/bugs",
   "title": "Bugs",
-  "summary": "Known bugs and workarounds.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Where to check whether a GTA VI issue has been fixed or report one that still occurs.",
+  "status": "official",
+  "updated": "2026-12-08",
   "sections": [
     {
-      "heading": "Latest",
-      "status": "unknown",
-      "body": []
+      "heading": "Check whether your issue was fixed",
+      "status": "official",
+      "body": [
+        "Rockstar’s latest dated entry on these notes is 8 December 2026. ViceOS keeps the confirmed fixes on a separate page so that a resolved issue is not mistaken for an active bug."
+      ],
+      "links": [
+        [
+          "Confirmed fixes",
+          "/fixes"
+        ]
+      ]
     },
     {
-      "heading": "Archive",
-      "status": "unknown",
-      "body": []
+      "heading": "If the problem still occurs",
+      "status": "official",
+      "body": [
+        "A similar symptom can have a different cause. Before reporting it to Rockstar, note your platform, game version, what you were doing and whether the issue repeats. Do not include your account details in public posts."
+      ]
     }
   ],
-  "sources": [],
-  "fields": [
-    "Date",
-    "Summary",
-    "Source link"
-  ],
-  "groups": [],
-  "records": [],
-  "record_template": {
-    "name": "",
-    "summary": "",
-    "status": "community",
-    "image": null,
-    "fields": {
-      "Date": "",
-      "Summary": "",
-      "Source link": ""
-    },
-    "source": {
-      "name": "",
-      "url": ""
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI title update notes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
-  }
+  ],
+  "records": []
 }

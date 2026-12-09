@@ -21,6 +21,15 @@
           "text": "Cisco trains at Ajax Gym and belongs to Kordell Grant’s circle."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Mario D'Leon as Francisco \"Cisco\" Delgado."
+        }
+      ]
     }
   ],
   "sources": [
@@ -31,6 +40,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

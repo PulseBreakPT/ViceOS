@@ -3,9 +3,9 @@
  "slug": "flash-fm",
  "name": "Flash FM",
  "kicker": null,
- "summary": "Pop hits · 80 songs Robyn and Alex",
+ "summary": "Robyn and Alex host Flash FM, Vice City’s pop station. Rockstar lists 80 songs in the station credits.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/more/radio/flash-fm",
@@ -55,8 +55,7 @@
       {
        "title": "oyster chloe moriondo"
       }
-     ],
-     "more": 68
+     ]
     },
     {
      "t": "facts",
@@ -80,7 +79,29 @@
      "text": "Big pop hits from the 2000s to now, plus songs from GTA VI: The Album. Returning Vice City station."
     }
    ]
+  },
+  {
+   "title": "Station credits and preview",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Rockstar credits Robyn and Alex Consani as themselves, and Matt Fogarty separately for station imaging."
+    },
+    {
+     "t": "p",
+     "text": "This guide shows 12 selected track entries. Rockstar lists 80 songs for the station in the full credits. The audio on Rockstar’s music page is a station preview, not the complete playlist."
+    }
+   ]
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Rockstar Games — GTA VI station previews",
+   "url": "https://www.rockstargames.com/VI/music"
+  },
+  {
+   "name": "Rockstar Games — GTA VI music and cast credits",
+   "url": "https://www.rockstargames.com/VI/credits"
+  }
+ ]
 }

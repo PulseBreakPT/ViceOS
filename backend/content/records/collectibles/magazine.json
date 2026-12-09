@@ -1,353 +1,366 @@
 {
- "key": "collectibles",
- "slug": "magazine",
- "name": "Magazines, Books and Comics",
- "kicker": null,
- "summary": null,
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/collectibles/magazines",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "0/34",
-   "found"
-  ],
-  [
-   "34",
-   "in the game"
-  ],
-  [
-   "30",
-   "needed for 100%"
-  ]
- ],
- "sections": [
-  {
-   "title": "At a glance",
-   "blocks": [
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Vice-Dale 0/57",
-       "count": 57,
-       "rows": [
-        [
-         "1 Magazine: Drive Shaft #3 Crosstown",
-         "1:27"
-        ],
-        [
-         "2 Magazine: High Rollerz #3 Crosstown",
-         "3:05"
-        ],
-        [
-         "3 Bombazo!",
-         "Crosstown"
-        ],
-        [
-         "4 Book: Passion B.C.",
-         "Crosstown"
-        ],
-        [
-         "5 Book: Two Pricks in the Bush",
-         "Crosstown"
-        ],
-        [
-         "6 Children of Wizard Zang",
-         "Crosstown"
-        ],
-        [
-         "7 Drive Shaft",
-         "Crosstown"
-        ],
-        [
-         "8 Are You Manifesting",
-         "Stockyard"
-        ],
-        [
-         "9 Lethal By Design",
-         "Stockyard"
-        ],
-        [
-         "10 Lights, Camera, Affirmative Action",
-         "Stockyard"
-        ]
-       ]
-      },
-      {
-       "name": "Kelly 0/20",
-       "count": 20,
-       "rows": [
-        [
-         "58 Magazine: Trigger Happy #3 Port Gellhorn",
-         "0:35"
-        ],
-        [
-         "59 \"Help me, help you, help me\"",
-         "Port Gellhorn"
-        ],
-        [
-         "60 11:59",
-         "Port Gellhorn"
-        ],
-        [
-         "61 Book: Children of Wizard Wang",
-         "Port Gellhorn"
-        ],
-        [
-         "62 Book: Help Me, Help You, Help Me",
-         "Port Gellhorn"
-        ],
-        [
-         "63 Dicked Down in Deep Space",
-         "Port Gellhorn"
-        ],
-        [
-         "64 Foiled",
-         "Port Gellhorn"
-        ],
-        [
-         "65 Off the Hook 3",
-         "Port Gellhorn"
-        ],
-        [
-         "66 Ashes of Glory",
-         "Ambrosia"
-        ],
-        [
-         "67 Book Swap #7: Humanity vs Space Ambrosia",
-         "3:39"
-        ]
-       ]
-      },
-      {
-       "name": "Mariana 0/27",
-       "count": 27,
-       "rows": [
-        [
-         "78 Magazine: Off the Hook #1 Key Lento",
-         "0:03"
-        ],
-        [
-         "79 Magazine: Off the Hook #2 Key Lento",
-         "0:09"
-        ],
-        [
-         "80 Magazine: Trigger Happy #2 Key Lento",
-         "0:29"
-        ],
-        [
-         "81 Magazine: Body Copy #1 Key Lento",
-         "0:55"
-        ],
-        [
-         "82 Magazine: Peche #2 Key Lento",
-         "1:39"
-        ],
-        [
-         "83 Book: An Alien Love Saga",
-         "Key Lento"
-        ],
-        [
-         "84 Book: Dicked Down in Deep Space",
-         "Key Lento"
-        ],
-        [
-         "85 Book: Passion B.C. (Jason's house)",
-         "Key Lento"
-        ],
-        [
-         "86 Off The Hook - America's No. 1 Fishing Magazine",
-         "Key Lento"
-        ],
-        [
-         "87 Off the Hook (boat)",
-         "Key Lento"
-        ]
-       ]
-      },
-      {
-       "name": "Leonard 0/10",
-       "count": 10,
-       "rows": [
-        [
-         "105 Magazine: Endowed #2 Waning Sands",
-         "2:19"
-        ],
-        [
-         "106 Book Swap #6: Outback Gas Junkie Waning Sands",
-         "3:02"
-        ],
-        [
-         "107 Trigger Happy #99",
-         "Waning Sands"
-        ],
-        [
-         "108 Two Pricks in the Bush",
-         "Waning Sands"
-        ],
-        [
-         "109 Magazine: Foiled #2 Belville",
-         "2:05"
-        ],
-        [
-         "110 DriveShaft",
-         "Belville"
-        ],
-        [
-         "111 Pêche #69",
-         "Belville"
-        ],
-        [
-         "112 Book: Ashes of Glory",
-         "Sundown Beach"
-        ],
-        [
-         "113 Book: Orca: A Whole Different Animal",
-         "Sundown Beach"
-        ],
-        [
-         "114 Fire Watch Logbook (Switchback)",
-         "Mount Leonida"
-        ]
-       ]
-      },
-      {
-       "name": "Lummox 0/11",
-       "count": 11,
-       "rows": [
-        [
-         "115 Magazine: Trigger Happy #1 Millport",
-         "0:23"
-        ],
-        [
-         "116 Book: The Cowboy's Prayer",
-         "Millport"
-        ],
-        [
-         "117 Book: The Cowboy's Prayer (bar)",
-         "Millport"
-        ],
-        [
-         "118 Book: The Cowboy's Prayer (motel reception)",
-         "Moreau"
-        ],
-        [
-         "119 Watch guard logbook",
-         "Moreau"
-        ],
-        [
-         "120 Book: The Cowboy's Prayer",
-         "Tallaloko"
-        ],
-        [
-         "121 Remote Strike (Book)",
-         "Tallaloko"
-        ],
-        [
-         "122 Book: Martha and Lyle's Scrapbook",
-         "Bonanza"
-        ],
-        [
-         "123 Watchpost Log Book",
-         "Domed Hills"
-        ],
-        [
-         "124 The Cowboy's Prayer",
-         "Grayson"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
+  "key": "collectibles",
+  "slug": "magazine",
+  "name": "Magazines, Books and Comics",
+  "kicker": null,
+  "summary": "Read 30 unique titles for this 100% requirement. The counter combines 27 other publications with seven book swaps.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/collectibles/magazines",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "Where they are",
-   "blocks": [
+  "metrics": [
+    [
+      "34",
+      "unique reads available"
+    ],
+    [
+      "30",
+      "needed for 100%"
+    ]
+  ],
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "24. Magazine: ¡Bombazo! #2",
-       "meta": "Gameplay via EPICTREASURE at 4:10"
-      },
-      {
-       "title": "34. Magazine: 11:59 #2",
-       "meta": "Gameplay via EPICTREASURE at 5:21"
-      },
-      {
-       "title": "38. Book Swap #5: Goodnight, Dollface, Goodnight",
-       "meta": "Gameplay via Game Guides Channel at 2:27"
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "text": "GTA 6 has 34 magazines, books and comics, spread over 5 counties, most in Vice-Dale County. You need 30 of the 34 for 100% completion."
-    },
-    {
-     "t": "facts",
-     "items": [
-      [
-       "100% line",
-       "Magazines, Books & Comics Found (worth 1% of 100%)"
+      "title": "At a glance",
+      "blocks": [
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Vice-Dale 0/57",
+              "count": 57,
+              "rows": [
+                [
+                  "1 Magazine: Drive Shaft #3 Crosstown",
+                  "1:27"
+                ],
+                [
+                  "2 Magazine: High Rollerz #3 Crosstown",
+                  "3:05"
+                ],
+                [
+                  "3 Bombazo!",
+                  "Crosstown"
+                ],
+                [
+                  "4 Book: Passion B.C.",
+                  "Crosstown"
+                ],
+                [
+                  "5 Book: Two Pricks in the Bush",
+                  "Crosstown"
+                ],
+                [
+                  "6 Children of Wizard Zang",
+                  "Crosstown"
+                ],
+                [
+                  "7 Drive Shaft",
+                  "Crosstown"
+                ],
+                [
+                  "8 Are You Manifesting",
+                  "Stockyard"
+                ],
+                [
+                  "9 Lethal By Design",
+                  "Stockyard"
+                ],
+                [
+                  "10 Lights, Camera, Affirmative Action",
+                  "Stockyard"
+                ]
+              ]
+            },
+            {
+              "name": "Kelly 0/20",
+              "count": 20,
+              "rows": [
+                [
+                  "58 Magazine: Trigger Happy #3 Port Gellhorn",
+                  "0:35"
+                ],
+                [
+                  "59 \"Help me, help you, help me\"",
+                  "Port Gellhorn"
+                ],
+                [
+                  "60 11:59",
+                  "Port Gellhorn"
+                ],
+                [
+                  "61 Book: Children of Wizard Wang",
+                  "Port Gellhorn"
+                ],
+                [
+                  "62 Book: Help Me, Help You, Help Me",
+                  "Port Gellhorn"
+                ],
+                [
+                  "63 Dicked Down in Deep Space",
+                  "Port Gellhorn"
+                ],
+                [
+                  "64 Foiled",
+                  "Port Gellhorn"
+                ],
+                [
+                  "65 Off the Hook 3",
+                  "Port Gellhorn"
+                ],
+                [
+                  "66 Ashes of Glory",
+                  "Ambrosia"
+                ],
+                [
+                  "67 Book Swap #7: Humanity vs Space Ambrosia",
+                  "3:39"
+                ]
+              ]
+            },
+            {
+              "name": "Mariana 0/27",
+              "count": 27,
+              "rows": [
+                [
+                  "78 Magazine: Off the Hook #1 Key Lento",
+                  "0:03"
+                ],
+                [
+                  "79 Magazine: Off the Hook #2 Key Lento",
+                  "0:09"
+                ],
+                [
+                  "80 Magazine: Trigger Happy #2 Key Lento",
+                  "0:29"
+                ],
+                [
+                  "81 Magazine: Body Copy #1 Key Lento",
+                  "0:55"
+                ],
+                [
+                  "82 Magazine: Peche #2 Key Lento",
+                  "1:39"
+                ],
+                [
+                  "83 Book: An Alien Love Saga",
+                  "Key Lento"
+                ],
+                [
+                  "84 Book: Dicked Down in Deep Space",
+                  "Key Lento"
+                ],
+                [
+                  "85 Book: Passion B.C. (Jason's house)",
+                  "Key Lento"
+                ],
+                [
+                  "86 Off The Hook - America's No. 1 Fishing Magazine",
+                  "Key Lento"
+                ],
+                [
+                  "87 Off the Hook (boat)",
+                  "Key Lento"
+                ]
+              ]
+            },
+            {
+              "name": "Leonard 0/10",
+              "count": 10,
+              "rows": [
+                [
+                  "105 Magazine: Endowed #2 Waning Sands",
+                  "2:19"
+                ],
+                [
+                  "106 Book Swap #6: Outback Gas Junkie Waning Sands",
+                  "3:02"
+                ],
+                [
+                  "107 Trigger Happy #99",
+                  "Waning Sands"
+                ],
+                [
+                  "108 Two Pricks in the Bush",
+                  "Waning Sands"
+                ],
+                [
+                  "109 Magazine: Foiled #2 Belville",
+                  "2:05"
+                ],
+                [
+                  "110 DriveShaft",
+                  "Belville"
+                ],
+                [
+                  "111 Pêche #69",
+                  "Belville"
+                ],
+                [
+                  "112 Book: Ashes of Glory",
+                  "Sundown Beach"
+                ],
+                [
+                  "113 Book: Orca: A Whole Different Animal",
+                  "Sundown Beach"
+                ],
+                [
+                  "114 Fire Watch Logbook (Switchback)",
+                  "Mount Leonida"
+                ]
+              ]
+            },
+            {
+              "name": "Lummox 0/11",
+              "count": 11,
+              "rows": [
+                [
+                  "115 Magazine: Trigger Happy #1 Millport",
+                  "0:23"
+                ],
+                [
+                  "116 Book: The Cowboy's Prayer",
+                  "Millport"
+                ],
+                [
+                  "117 Book: The Cowboy's Prayer (bar)",
+                  "Millport"
+                ],
+                [
+                  "118 Book: The Cowboy's Prayer (motel reception)",
+                  "Moreau"
+                ],
+                [
+                  "119 Watch guard logbook",
+                  "Moreau"
+                ],
+                [
+                  "120 Book: The Cowboy's Prayer",
+                  "Tallaloko"
+                ],
+                [
+                  "121 Remote Strike (Book)",
+                  "Tallaloko"
+                ],
+                [
+                  "122 Book: Martha and Lyle's Scrapbook",
+                  "Bonanza"
+                ],
+                [
+                  "123 Watchpost Log Book",
+                  "Domed Hills"
+                ],
+                [
+                  "124 The Cowboy's Prayer",
+                  "Grayson"
+                ]
+              ]
+            }
+          ]
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Magazines, books and comics questions",
-   "blocks": [
+    },
     {
-     "t": "qa",
-     "items": [
-      {
-       "q": "How do magazines, books and comics work in GTA 6?",
-       "a": "Pick up and read; duplicates do not count. Copies in story buildings that close later also turn up elsewhere."
-      },
-      {
-       "q": "What do you get for magazines, books and comics?",
-       "a": "Read 30 of the 34 for the Magazines, Books and Comics line of 100%."
-      },
-      {
-       "q": "How many magazines, books and comics are in GTA 6?",
-       "a": "There are 34 magazines, books and comics in GTA 6, and 30 of them count toward 100% completion."
-      }
-     ]
+      "title": "Where they are",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "24. Magazine: ¡Bombazo! #2",
+              "meta": "Gameplay via EPICTREASURE at 4:10"
+            },
+            {
+              "title": "34. Magazine: 11:59 #2",
+              "meta": "Gameplay via EPICTREASURE at 5:21"
+            },
+            {
+              "title": "38. Book Swap #5: Goodnight, Dollface, Goodnight",
+              "meta": "Gameplay via Game Guides Channel at 2:27"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "GTA 6 has 34 magazines, books and comics, spread over 5 counties, most in Vice-Dale County. You need 30 of the 34 for 100% completion."
+        },
+        {
+          "t": "facts",
+          "items": [
+            [
+              "100% line",
+              "Magazines, Books & Comics Found (worth 1% of 100%)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Magazines, books and comics questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "How do magazines, books and comics work in GTA 6?",
+              "a": "Pick up and read; duplicates do not count. Copies in story buildings that close later also turn up elsewhere."
+            },
+            {
+              "q": "What do you get for magazines, books and comics?",
+              "a": "Read 30 of the 34 for the Magazines, Books and Comics line of 100%."
+            },
+            {
+              "q": "How many magazines, books and comics are in GTA 6?",
+              "a": "There are 34 magazines, books and comics in GTA 6, and 30 of them count toward 100% completion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "If a story location closes",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Some titles appear in more than one place. If an earlier story location is no longer accessible, look for a documented alternate copy or choose another unread title. You can leave four titles unread and still clear this line."
+        },
+        {
+          "t": "p",
+          "text": "The map covers possible pickup points, not a list of distinct titles. Read the title in game and check the total under Progress › Collections › Exploration; opening a marker here does not update the game."
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Push Square: GTA 6: 100% Completion Checklist (WIP)",
-   "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
-  },
-  {
-   "name": "Destructoid: GTA 6: Everything you need to do for 100% completion",
-   "url": "https://www.destructoid.com/gta-6-everything-100-percent-completion/"
-  },
-  {
-   "name": "Insider Gaming: GTA 6 100% Completion Walkthrough, A Long Road Trophy & Achievement Guide",
-   "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/"
-  },
-  {
-   "name": "PowerPyx: GTA 6 100% Completion Checklist & Guide",
-   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
-  },
-  {
-   "name": "games.gg: GTA 6 100% Completion Checklist and Requirements",
-   "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-  },
-  {
-   "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
-   "url": "https://github.com/fbritoferreira/gta6"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "Push Square: GTA 6: 100% Completion Checklist (WIP)",
+      "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+    },
+    {
+      "name": "Destructoid: GTA 6: Everything you need to do for 100% completion",
+      "url": "https://www.destructoid.com/gta-6-everything-100-percent-completion/"
+    },
+    {
+      "name": "Insider Gaming: GTA 6 100% Completion Walkthrough, A Long Road Trophy & Achievement Guide",
+      "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/"
+    },
+    {
+      "name": "PowerPyx: GTA 6 100% Completion Checklist & Guide",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+    },
+    {
+      "name": "games.gg: GTA 6 100% Completion Checklist and Requirements",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+    },
+    {
+      "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
+      "url": "https://github.com/fbritoferreira/gta6"
+    },
+    {
+      "name": "PowerPyx: reading locations and alternate copies",
+      "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+    }
+  ]
 }

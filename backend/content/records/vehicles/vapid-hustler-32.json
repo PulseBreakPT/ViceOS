@@ -1,449 +1,461 @@
 {
- "key": "vehicles",
- "slug": "vapid-hustler-32",
- "name": "'32 Vapid Hustler",
- "kicker": null,
- "summary": "The '32 Vapid Hustler is a 1930s muscle coupe that ranks last of 14 on the Best coupe list.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/vehicles/vapid-hustler-32",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "Coupes",
-   "class"
+  "key": "vehicles",
+  "slug": "vapid-hustler-32",
+  "name": "'32 Vapid Hustler",
+  "kicker": null,
+  "summary": "The ’32 Vapid Hustler is the base hot rod, distinct from the Red Hot and DriveShaft variants. Gameplay records a story pickup in Ambrosia.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/vehicles/vapid-hustler-32",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [
+    [
+      "Coupes",
+      "class"
+    ],
+    [
+      "Vapid",
+      "maker"
+    ],
+    [
+      "3.3/10",
+      "handling"
+    ],
+    [
+      "$21,900",
+      "registration"
+    ]
   ],
-  [
-   "Vapid",
-   "maker"
+  "sections": [
+    {
+      "title": "Specifications",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Type",
+              "Car"
+            ],
+            [
+              "Class",
+              "Coupes"
+            ],
+            [
+              "Manufacturer",
+              "Vapid"
+            ],
+            [
+              "Registration",
+              "$21,900"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stats",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ranks 18 of 18 base-model coupes, overall score 3.1/10. Best: Benefactor Schutzen at 6.6. Full ranking"
+        }
+      ]
+    },
+    {
+      "title": "Where it ranks",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "List",
+            "Tier",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Fastest cars",
+              "D",
+              "#118 of 128"
+            ],
+            [
+              "Fastest accelerating cars",
+              "D",
+              "#124 of 128"
+            ],
+            [
+              "Best handling cars",
+              "C",
+              "#99 of 128"
+            ],
+            [
+              "Best off-road cars",
+              "D",
+              "#125 of 128"
+            ],
+            [
+              "Strongest cars",
+              "S",
+              "#8 of 128"
+            ],
+            [
+              "Cheapest cars to register",
+              "C",
+              "#90 of 125"
+            ],
+            [
+              "Fastest vehicles",
+              "C",
+              "#354 of 440"
+            ],
+            [
+              "Fastest accelerating vehicles",
+              "D",
+              "#378 of 440"
+            ],
+            [
+              "Best handling vehicles",
+              "C",
+              "#285 of 440"
+            ],
+            [
+              "Best off-road vehicles",
+              "C",
+              "#361 of 440"
+            ],
+            [
+              "Strongest vehicles",
+              "A",
+              "#122 of 440"
+            ]
+          ],
+          "refs": {}
+        }
+      ]
+    },
+    {
+      "title": "How to get it",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ambrosia pickup: a story sequence gives you access to an open storage bay with the base Hustler inside. Recorded runs show different paint colours, so check the in-game model name before leaving. A repeatable return to the bay outside the story sequence has not been verified. See the marked walkthrough for the exact sequence if you want spoilers."
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Steal",
+              "text": "Steal from traffic or parking, then register it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where it can be parked",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The '32 Vapid Hustler can be parked here, but it is not always there."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Capri, by La Costa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where to mod it",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "'32 Vapid Hustler: a Hot Rod car. Its specialist shop unlocks its exclusive parts."
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Stockyard Speedshop Vice City",
+              "meta": "On the map"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Parts and prices",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "41 parts, $200 to $6,315."
+        },
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Front bumpers",
+              "count": 2,
+              "rows": [
+                [
+                  "Single Bash Bar",
+                  "$465"
+                ],
+                [
+                  "Double Bash Bar",
+                  "$530"
+                ]
+              ]
+            },
+            {
+              "name": "Rear bumpers",
+              "count": 2,
+              "rows": [
+                [
+                  "Single Rear Bash Bar",
+                  "$465"
+                ],
+                [
+                  "Double Rear Bash Bars",
+                  "$530"
+                ]
+              ]
+            },
+            {
+              "name": "Roof",
+              "count": 2,
+              "rows": [
+                [
+                  "Retro Roof Bars w/ Planks",
+                  "$230"
+                ],
+                [
+                  "Curved Retro Roof Rack",
+                  "$330"
+                ]
+              ]
+            },
+            {
+              "name": "Exhausts",
+              "count": 7,
+              "rows": [
+                [
+                  "Downfacing Pipes",
+                  "$370"
+                ],
+                [
+                  "Stadium Exit Pipes",
+                  "$445"
+                ],
+                [
+                  "Hot Rod Blast Pipes",
+                  "$1,440"
+                ],
+                [
+                  "Custom Blast Pipes",
+                  "$1,490"
+                ],
+                [
+                  "Extended Blast Pipes",
+                  "$1,740"
+                ],
+                [
+                  "Tall Blast Pipes",
+                  "$1,890"
+                ],
+                [
+                  "Classic Muscle Exhaust",
+                  "$1,990"
+                ]
+              ]
+            },
+            {
+              "name": "Intakes",
+              "count": 5,
+              "rows": [
+                [
+                  "Tall Trumpets",
+                  "$1,345"
+                ],
+                [
+                  "Slanted Pipes",
+                  "$1,440"
+                ],
+                [
+                  "Ordered Pipes",
+                  "$1,470"
+                ],
+                [
+                  "Outward Facing Pipes",
+                  "$1,500"
+                ],
+                [
+                  "Crazy Trumpets",
+                  "$1,530"
+                ]
+              ]
+            },
+            {
+              "name": "Blowers",
+              "count": 5,
+              "rows": [
+                [
+                  "Boxed Filter",
+                  "$4,690"
+                ],
+                [
+                  "Bug Catcher",
+                  "$4,940"
+                ],
+                [
+                  "Three Butterfly Blower",
+                  "$5,250"
+                ],
+                [
+                  "Double Butterfly Blower",
+                  "$5,440"
+                ],
+                [
+                  "Tall Triple Butterfly Blower",
+                  "$6,315"
+                ]
+              ]
+            },
+            {
+              "name": "Lights",
+              "count": 1,
+              "rows": [
+                [
+                  "Stock Headlights",
+                  "$200"
+                ]
+              ]
+            },
+            {
+              "name": "Liveries",
+              "count": 17,
+              "rows": [
+                [
+                  "V Stripe 3",
+                  "$350"
+                ],
+                [
+                  "V Stripe 1",
+                  "$375"
+                ],
+                [
+                  "V Stripe 2",
+                  "$375"
+                ],
+                [
+                  "V Stripe 4",
+                  "$375"
+                ],
+                [
+                  "Two Tone",
+                  "$800"
+                ],
+                [
+                  "Zig Zag Outline 1",
+                  "$800"
+                ],
+                [
+                  "Zig Zag Outline 2",
+                  "$800"
+                ],
+                [
+                  "Dash Lines 1",
+                  "$950"
+                ],
+                [
+                  "Dash Lines 2",
+                  "$950"
+                ],
+                [
+                  "Mystery Paint Job",
+                  "$995"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Every Hustler in GTA 6 and where to find them",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'32 Vapid Hustler · Coupes",
+              "meta": "Steal"
+            },
+            {
+              "title": "DriveShaft Hustler · Standout: DriveShaft Famous Free spawn Key Lento, Mariana County",
+              "meta": "Map",
+              "ref": [
+                "vehicles",
+                "driveshaft-hustler"
+              ]
+            },
+            {
+              "title": "Red Hot Hustler · Standout: Hot Rods Free spawn Leonida Keys: Capri beach hotel",
+              "meta": "Map",
+              "ref": [
+                "vehicles",
+                "red-hot-hustler"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "'32 Vapid Hustler questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "Is the '32 Vapid Hustler fast?",
+              "a": "The catalogue’s stock rating is 3.2 out of 10. That is a menu rating, not a measured top speed."
+            }
+          ]
+        }
+      ]
+    }
   ],
-  [
-   "3.3/10",
-   "handling"
-  ],
-  [
-   "$21,900",
-   "registration"
+  "sources": [
+    {
+      "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
+      "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
+    },
+    {
+      "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+      "url": "https://game8.jp/gta6/843851"
+    },
+    {
+      "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+      "url": "https://gameta.gg/gta6/vehicles/"
+    },
+    {
+      "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+      "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+    },
+    {
+      "name": "Leonida Motor Club: recorded Ambrosia pickups (story spoilers)",
+      "url": "https://leonidamotorclub.com/gta-6/cars/vapid-hustler-32/"
+    },
+    {
+      "name": "PowerPyx: recorded mission pickup (story spoilers)",
+      "url": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+    }
   ]
- ],
- "sections": [
-  {
-   "title": "Specifications",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "Type",
-       "Car"
-      ],
-      [
-       "Class",
-       "Coupes"
-      ],
-      [
-       "Manufacturer",
-       "Vapid"
-      ],
-      [
-       "Registration",
-       "$21,900"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Stats",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Ranks 18 of 18 base-model coupes, overall score 3.1/10. Best: Benefactor Schutzen at 6.6. Full ranking"
-    }
-   ]
-  },
-  {
-   "title": "Where it ranks",
-   "blocks": [
-    {
-     "t": "table",
-     "head": [
-      "List",
-      "Tier",
-      "Place"
-     ],
-     "rows": [
-      [
-       "Fastest cars",
-       "D",
-       "#118 of 128"
-      ],
-      [
-       "Fastest accelerating cars",
-       "D",
-       "#124 of 128"
-      ],
-      [
-       "Best handling cars",
-       "C",
-       "#99 of 128"
-      ],
-      [
-       "Best off-road cars",
-       "D",
-       "#125 of 128"
-      ],
-      [
-       "Strongest cars",
-       "S",
-       "#8 of 128"
-      ],
-      [
-       "Cheapest cars to register",
-       "C",
-       "#90 of 125"
-      ],
-      [
-       "Fastest vehicles",
-       "C",
-       "#354 of 440"
-      ],
-      [
-       "Fastest accelerating vehicles",
-       "D",
-       "#378 of 440"
-      ],
-      [
-       "Best handling vehicles",
-       "C",
-       "#285 of 440"
-      ],
-      [
-       "Best off-road vehicles",
-       "C",
-       "#361 of 440"
-      ],
-      [
-       "Strongest vehicles",
-       "A",
-       "#122 of 440"
-      ]
-     ],
-     "refs": {}
-    }
-   ]
-  },
-  {
-   "title": "How to get it",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Steal",
-       "text": "Steal from traffic or parking, then register it."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where it can be parked",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "The '32 Vapid Hustler can be parked here, but it is not always there."
-    },
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Capri, by La Costa"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where to mod it",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "'32 Vapid Hustler: a Hot Rod car. Its specialist shop unlocks its exclusive parts."
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Stockyard Speedshop Vice City",
-       "meta": "On the map"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Parts and prices",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "41 parts, $200 to $6,315."
-    },
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Front bumpers",
-       "count": 2,
-       "rows": [
-        [
-         "Single Bash Bar",
-         "$465"
-        ],
-        [
-         "Double Bash Bar",
-         "$530"
-        ]
-       ]
-      },
-      {
-       "name": "Rear bumpers",
-       "count": 2,
-       "rows": [
-        [
-         "Single Rear Bash Bar",
-         "$465"
-        ],
-        [
-         "Double Rear Bash Bars",
-         "$530"
-        ]
-       ]
-      },
-      {
-       "name": "Roof",
-       "count": 2,
-       "rows": [
-        [
-         "Retro Roof Bars w/ Planks",
-         "$230"
-        ],
-        [
-         "Curved Retro Roof Rack",
-         "$330"
-        ]
-       ]
-      },
-      {
-       "name": "Exhausts",
-       "count": 7,
-       "rows": [
-        [
-         "Downfacing Pipes",
-         "$370"
-        ],
-        [
-         "Stadium Exit Pipes",
-         "$445"
-        ],
-        [
-         "Hot Rod Blast Pipes",
-         "$1,440"
-        ],
-        [
-         "Custom Blast Pipes",
-         "$1,490"
-        ],
-        [
-         "Extended Blast Pipes",
-         "$1,740"
-        ],
-        [
-         "Tall Blast Pipes",
-         "$1,890"
-        ],
-        [
-         "Classic Muscle Exhaust",
-         "$1,990"
-        ]
-       ]
-      },
-      {
-       "name": "Intakes",
-       "count": 5,
-       "rows": [
-        [
-         "Tall Trumpets",
-         "$1,345"
-        ],
-        [
-         "Slanted Pipes",
-         "$1,440"
-        ],
-        [
-         "Ordered Pipes",
-         "$1,470"
-        ],
-        [
-         "Outward Facing Pipes",
-         "$1,500"
-        ],
-        [
-         "Crazy Trumpets",
-         "$1,530"
-        ]
-       ]
-      },
-      {
-       "name": "Blowers",
-       "count": 5,
-       "rows": [
-        [
-         "Boxed Filter",
-         "$4,690"
-        ],
-        [
-         "Bug Catcher",
-         "$4,940"
-        ],
-        [
-         "Three Butterfly Blower",
-         "$5,250"
-        ],
-        [
-         "Double Butterfly Blower",
-         "$5,440"
-        ],
-        [
-         "Tall Triple Butterfly Blower",
-         "$6,315"
-        ]
-       ]
-      },
-      {
-       "name": "Lights",
-       "count": 1,
-       "rows": [
-        [
-         "Stock Headlights",
-         "$200"
-        ]
-       ]
-      },
-      {
-       "name": "Liveries",
-       "count": 17,
-       "rows": [
-        [
-         "V Stripe 3",
-         "$350"
-        ],
-        [
-         "V Stripe 1",
-         "$375"
-        ],
-        [
-         "V Stripe 2",
-         "$375"
-        ],
-        [
-         "V Stripe 4",
-         "$375"
-        ],
-        [
-         "Two Tone",
-         "$800"
-        ],
-        [
-         "Zig Zag Outline 1",
-         "$800"
-        ],
-        [
-         "Zig Zag Outline 2",
-         "$800"
-        ],
-        [
-         "Dash Lines 1",
-         "$950"
-        ],
-        [
-         "Dash Lines 2",
-         "$950"
-        ],
-        [
-         "Mystery Paint Job",
-         "$995"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Every Hustler in GTA 6 and where to find them",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "'32 Vapid Hustler · Coupes",
-       "meta": "Steal"
-      },
-      {
-       "title": "DriveShaft Hustler · Standout: DriveShaft Famous Free spawn Key Lento, Mariana County",
-       "meta": "Map",
-       "ref": [
-        "vehicles",
-        "driveshaft-hustler"
-       ]
-      },
-      {
-       "title": "Red Hot Hustler · Standout: Hot Rods Free spawn Leonida Keys: Capri beach hotel",
-       "meta": "Map",
-       "ref": [
-        "vehicles",
-        "red-hot-hustler"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "'32 Vapid Hustler questions",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "Is the '32 Vapid Hustler fast?",
-       "a": "No. Its speed is 3.2 out of 10 against a coupe average of 5.1."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
-   "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
-  },
-  {
-   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
-   "url": "https://game8.jp/gta6/843851"
-  },
-  {
-   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
-   "url": "https://gameta.gg/gta6/vehicles/"
-  },
-  {
-   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
-   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
-  }
- ]
 }

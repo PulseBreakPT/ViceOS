@@ -1,42 +1,58 @@
 {
   "path": "/fixes",
   "title": "Fixes",
-  "summary": "Bugs that have been fixed, and in which update.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Official GTA VI fixes on PS5 and Xbox Series X|S, newest first. Story details are omitted.",
+  "status": "official",
+  "updated": "2026-12-08",
   "sections": [
     {
-      "heading": "Latest",
-      "status": "unknown",
-      "body": []
+      "heading": "8 December 2026 · Mission progression",
+      "status": "official",
+      "body": [
+        "Rockstar reports three progression fixes. One addresses a duplicated mission entry and a crash at its finish. Another repairs objective photography and an unresponsive whiteboard. The third restores required mission items after a failed attempt. Mission names are omitted here to avoid spoilers."
+      ]
     },
     {
-      "heading": "Archive",
-      "status": "unknown",
-      "body": []
-    }
-  ],
-  "sources": [],
-  "fields": [
-    "Date",
-    "Summary",
-    "Source link"
-  ],
-  "groups": [],
-  "records": [],
-  "record_template": {
-    "name": "",
-    "summary": "",
-    "status": "community",
-    "image": null,
-    "fields": {
-      "Date": "",
-      "Summary": "",
-      "Source link": ""
+      "heading": "8 December 2026 · Saving and player controls",
+      "status": "official",
+      "body": [
+        "The notes report improvements to autosaving. Rockstar also fixed an issue that could trap the player in Joey’s Mod Shop, a case where opening the in-game phone could put the player through the map, and incorrect application of wanted levels."
+      ]
     },
-    "source": {
-      "name": "",
-      "url": ""
+    {
+      "heading": "8 December 2026 · Graphics and display",
+      "status": "official",
+      "body": [
+        "The update notes address heat distortion, overlapping or invisible player models, and abrupt changes in detail on distant objects."
+      ]
+    },
+    {
+      "heading": "8 December 2026 · Store and text",
+      "status": "official",
+      "body": [
+        "Rockstar corrected destinations on Store tiles and repaired text issues in supported languages."
+      ]
+    },
+    {
+      "heading": "30 November 2026 · Earlier fixes",
+      "status": "official",
+      "body": [
+        "The earlier entry covers blocked story and optional missions, crashes, sound and GPS problems, among other fixes. If you are checking a specific symptom, consult the full Rockstar notes below."
+      ]
+    },
+    {
+      "heading": "About build numbers",
+      "status": "official",
+      "body": [
+        "The support article labels the notes 930.087.001 and includes the dated December entry. It does not identify a separate December build number in that entry. A fix in the notes is not a guarantee that every similar symptom is resolved."
+      ]
     }
-  }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI title update notes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    }
+  ],
+  "records": []
 }

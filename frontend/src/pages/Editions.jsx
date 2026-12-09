@@ -50,6 +50,21 @@ const Pack = ({ ed, id, eyebrow }) => (
   </section>
 );
 
+const BuyerGuide = ({ guide }) => guide?.items?.length ? (
+  <section className="section wrap" aria-label="Edition and upgrade guide" data-testid="edition-buyer-guide">
+    <SectionHead title="Choose the right edition" />
+    <div className="grid-auto" style={{ "--min": "17rem" }}>
+      {guide.items.map((item) => (
+        <article className="card h-full p-[calc(var(--u)*6)]" key={item.title}>
+          <h3 className="h3">{item.title}</h3>
+          <p className="sm soft m-0 mt-2">{item.text}</p>
+        </article>
+      ))}
+    </div>
+    <a className="credit inline-block mt-[calc(var(--u)*5)]" href={guide.source} target="_blank" rel="noopener noreferrer">Edition and redemption details: Rockstar Support</a>
+  </section>
+) : null;
+
 export default function Editions({ route }) {
   usePage(route.title, route.theme);
   const { data: off } = useApi("/official");
@@ -61,10 +76,11 @@ export default function Editions({ route }) {
         <PageHead route={route}>
           <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*6)]">
             <Status value="official" testid="editions-status" />
-            <a className="credit" href={editions.source} target="_blank" rel="noopener noreferrer">Text and images © Rockstar Games</a>
+            <a className="credit" href={editions.source} target="_blank" rel="noopener noreferrer">Edition details and imagery: Rockstar Games</a>
           </div>
         </PageHead>
       </div>
+      <BuyerGuide guide={editions.buyerGuide} />
       <Pack ed={editions.ultimate} id="ultimate" eyebrow="Premium edition" />
       <Pack ed={editions.vintage} id="vintage" eyebrow="Digital add-on" />
       <section className="section wrap" data-testid="edition-gtaplus">

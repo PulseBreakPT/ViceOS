@@ -3,9 +3,9 @@
  "slug": "cocoteo-fm",
  "name": "Cocoteo FM",
  "kicker": null,
- "summary": "Reggaeton, dembow · 30 songs El Martillo and La Gata",
+ "summary": "El Martillo and La Gata host Cocoteo FM’s modern Latin programming. Rockstar lists 30 songs in the station credits.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/more/radio/cocoteo-fm",
@@ -55,8 +55,7 @@
       {
        "title": "Besito Judeline"
       }
-     ],
-     "more": 16
+     ]
     },
     {
      "t": "facts",
@@ -80,7 +79,29 @@
      "text": "Current Latin party music: reggaeton, dembow, bachata and more, plus a few 90s and 2000s classics."
     }
    ]
+  },
+  {
+   "title": "Station credits and preview",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Bad Bunny and RaiNao voice the two hosts. Issa Lopez receives a separate credit for the voice heard in station imaging."
+    },
+    {
+     "t": "p",
+     "text": "This guide shows 12 selected track entries. Rockstar lists 30 songs for the station in the full credits. The audio on Rockstar’s music page is a station preview, not the complete playlist."
+    }
+   ]
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Rockstar Games — GTA VI station previews",
+   "url": "https://www.rockstargames.com/VI/music"
+  },
+  {
+   "name": "Rockstar Games — GTA VI music and cast credits",
+   "url": "https://www.rockstargames.com/VI/credits"
+  }
+ ]
 }

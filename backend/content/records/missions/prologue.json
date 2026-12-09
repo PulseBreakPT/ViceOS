@@ -1,252 +1,249 @@
 {
- "key": "missions",
- "slug": "prologue",
- "name": "Prologue",
- "kicker": null,
- "summary": "A short opening job that teaches you the controls. It starts in a prison cell and takes Lucia through a hold-up and a chase.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/track/missions/prologue",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "What you do",
-   "blocks": [
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Talk to your cellmate Yolanda"
-      },
-      {
-       "title": "Follow the guard to the counselor"
-      },
-      {
-       "title": "Hold up the store clerk"
-      },
-      {
-       "title": "Knock out the customer who jumps you"
-      },
-      {
-       "title": "Lose the two cops"
-      },
-      {
-       "title": "Go back to the coffee shop"
-      }
-     ]
-    }
-   ]
+  "key": "missions",
+  "slug": "prologue",
+  "name": "Prologue",
+  "kicker": null,
+  "summary": "Lucia’s opening chapter moves between a conversation with her prison counsellor and a playable recollection. The flashback has a fixed ending.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/track/missions/prologue",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "Rewards",
-   "blocks": [
+  "metrics": [],
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Unlocks Gone Fishing"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Tips",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Talking to inmates in the prison, like your cellmate, is optional."
-      },
-      {
-       "title": "Getting caught by the cops after the robbery still moves the story on, so the chase cannot really fail."
-      },
-      {
-       "title": "The dye packs in the cash bag always go off at the coffee shop; the arrest cannot be avoided."
-      },
-      {
-       "title": "Treat it as practice and try the controls freely, because nothing here can go wrong for the rest of the game."
-      },
-      {
-       "title": "Run from the cops on foot or grab a car. Either way works, so use whichever you want to practice."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "What happens",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Lucia sits down with her counselor Stefanie Gates in Leonida Penitentiary. The game flashes back to the store robbery that got her locked up. She holds up the clerk, beats the customer who jumps her and runs from two cops. Back at the coffee shop she is arrested."
-    }
-   ]
-  },
-  {
-   "title": "Full walkthrough",
-   "blocks": [
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Show all 6 steps",
-       "count": 6,
-       "rows": [
-        [
-         "Talk to cellmate Yolanda",
-         ""
-        ],
-        [
-         "Follow the guard to the counselor",
-         "0:05"
-        ],
-        [
-         "Flash back to the store robbery and hold up the clerk",
-         ""
-        ],
-        [
-         "Knock out the customer who jumps you",
-         ""
-        ],
-        [
-         "Escape the two cops on foot or by car",
-         ""
-        ],
-        [
-         "Return to the coffee shop for the cutscene arrest",
-         ""
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where it starts",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Starts on a new game, Lucia in her cell at Leonida Penitentiary."
-    }
-   ]
-  },
-  {
-   "title": "What it opens",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Gone Fishing",
-       "ref": [
-        "missions",
-        "gone-fishing"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Details",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "Chapter",
-       "Chapter 1: Just Like Paradise"
-      ],
-      [
-       "Story order",
-       "#1"
-      ],
-      [
-       "Play as",
-       "Lucia"
+      "title": "What you do",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Talk to your cellmate Yolanda"
+            },
+            {
+              "title": "Follow the guard to the counselor"
+            },
+            {
+              "title": "Hold up the store clerk"
+            },
+            {
+              "title": "Knock out the customer who jumps you"
+            },
+            {
+              "title": "Continue until the scripted chase ends"
+            },
+            {
+              "title": "Go back to the coffee shop"
+            }
+          ]
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Characters",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Lucia Caminos",
-       "meta": "Manni L. Perez",
-       "ref": [
-        "characters",
-        "lucia-caminos"
-       ]
-      },
-      {
-       "title": "Stefanie Gates",
-       "meta": "Kimberly S. Fairbanks"
-      },
-      {
-       "title": "Tommy"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Trophies and achievements",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "No trophy or achievement is tied to this mission. All 55 trophies show where each one unlocks."
     },
     {
-     "t": "p",
-     "text": "Chapter 1 walkthrough: every mission of the chapter on one page, in order."
+      "title": "Rewards",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Unlocks Gone Fishing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tips",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "The chase is scripted",
+              "text": "The game returns to the counsellor scene on its own. You have not failed if you cannot shake the pursuit."
+            },
+            {
+              "title": "Follow the next marker",
+              "text": "When control returns, follow the marker to the coffee shop to continue the story."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What happens",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A meeting with Stefanie Gates frames the opening around Lucia’s account of how she ended up in prison. The tutorial is part of that recollection: the shift back to the counselling scene and the arrest are story beats, not a result you can change."
+        }
+      ]
+    },
+    {
+      "title": "Full walkthrough",
+      "blocks": [
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Show all 6 steps",
+              "count": 6,
+              "rows": [
+                [
+                  "Talk to cellmate Yolanda",
+                  ""
+                ],
+                [
+                  "Follow the guard to the counselor",
+                  "0:05"
+                ],
+                [
+                  "Flash back to the store robbery and hold up the clerk",
+                  ""
+                ],
+                [
+                  "Knock out the customer who jumps you",
+                  ""
+                ],
+                [
+                  "Continue until the story returns to the counsellor",
+                  ""
+                ],
+                [
+                  "Return to the coffee shop for the cutscene arrest",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where it starts",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Starts on a new game, Lucia in her cell at Leonida Penitentiary."
+        }
+      ]
+    },
+    {
+      "title": "What it opens",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Gone Fishing",
+              "ref": [
+                "missions",
+                "gone-fishing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Details",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Chapter",
+              "Chapter 1: Just Like Paradise"
+            ],
+            [
+              "Story order",
+              "#1"
+            ],
+            [
+              "Play as",
+              "Lucia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Characters",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Lucia Caminos",
+              "meta": "Manni L. Perez",
+              "ref": [
+                "characters",
+                "lucia-caminos"
+              ]
+            },
+            {
+              "title": "Stefanie Gates",
+              "meta": "Kimberly S. Fairbanks"
+            },
+            {
+              "title": "Tommy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trophies and achievements",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "No trophy or achievement is tied to this mission. All 55 trophies show where each one unlocks."
+        },
+        {
+          "t": "p",
+          "text": "Chapter 1 walkthrough: every mission of the chapter on one page, in order."
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "PC Gamer: GTA 6 mission list: All chapters and missions",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
-  },
-  {
-   "name": "PowerPyx: GTA 6 Full Walkthrough - All Missions",
-   "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-  },
-  {
-   "name": "KeenGamer: GTA 6 Walkthrough: All Chapters and Story Missions in Order",
-   "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
-  },
-  {
-   "name": "IGN: Prologue Walkthrough",
-   "url": "https://www.ign.com/wikis/gta-6/Prologue_Walkthrough"
-  },
-  {
-   "name": "gta.guide: Prologue in GTA 6: walkthrough",
-   "url": "https://gta.guide/gta-6/missions/prologue"
-  },
-  {
-   "name": "GTA Bites: GTA 6 Missions List: All 91 Story Missions and Side Missions",
-   "url": "https://www.gtabites.com/missions"
-  },
-  {
-   "name": "u/anmol_112: Rob the Payday loan store from the prologue",
-   "url": "https://www.reddit.com/r/GTAVI/comments/1y57kkv/rob_the_payday_loan_store_from_the_prologue_for_a/"
-  },
-  {
-   "name": "PowerPyx: Prologue mission video",
-   "url": "https://www.youtube.com/watch?v=N5chdGZVzGQ&t=0s"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "PC Gamer: GTA 6 mission list: All chapters and missions",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+    },
+    {
+      "name": "PowerPyx: GTA 6 Full Walkthrough - All Missions",
+      "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+    },
+    {
+      "name": "KeenGamer: GTA 6 Walkthrough: All Chapters and Story Missions in Order",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+      "name": "IGN: Prologue Walkthrough",
+      "url": "https://www.ign.com/wikis/gta-6/Prologue_Walkthrough"
+    },
+    {
+      "name": "gta.guide: Prologue in GTA 6: walkthrough",
+      "url": "https://gta.guide/gta-6/missions/prologue"
+    },
+    {
+      "name": "GTA Bites: GTA 6 Missions List: All 91 Story Missions and Side Missions",
+      "url": "https://www.gtabites.com/missions"
+    },
+    {
+      "name": "u/anmol_112: Rob the Payday loan store from the prologue",
+      "url": "https://www.reddit.com/r/GTAVI/comments/1y57kkv/rob_the_payday_loan_store_from_the_prologue_for_a/"
+    },
+    {
+      "name": "PowerPyx: Prologue mission video",
+      "url": "https://www.youtube.com/watch?v=N5chdGZVzGQ&t=0s"
+    },
+    {
+      "name": "PowerPyx: Prologue gameplay walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-prologue-walkthrough/"
+    }
+  ]
 }

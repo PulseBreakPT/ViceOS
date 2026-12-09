@@ -1,603 +1,620 @@
 {
- "key": "vehicles",
- "slug": "bravado-buffalo-19",
- "name": "'19 Bravado Buffalo",
- "kicker": null,
- "summary": "The '19 Bravado Buffalo is a sedan in GTA 6.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/vehicles/bravado-buffalo-19",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "Sedans",
-   "class"
+  "key": "vehicles",
+  "slug": "bravado-buffalo-19",
+  "name": "'19 Bravado Buffalo",
+  "kicker": null,
+  "summary": "This Bravado sedan has its own catalogue entry, separate from the ’07 Buffalo.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/vehicles/bravado-buffalo-19",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [
+    [
+      "Sedans",
+      "class"
+    ],
+    [
+      "Bravado",
+      "maker"
+    ],
+    [
+      "6.4/10",
+      "acceleration"
+    ],
+    [
+      "$11,250",
+      "registration"
+    ]
   ],
-  [
-   "Bravado",
-   "maker"
+  "sections": [
+    {
+      "title": "Head to head",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "vs Ocelot Jugular"
+            },
+            {
+              "title": "vs '20 Declasse Impaler"
+            },
+            {
+              "title": "vs Albany Primo"
+            },
+            {
+              "title": "vs Karin Intruder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Specifications",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Type",
+              "Car"
+            ],
+            [
+              "Class",
+              "Sedans"
+            ],
+            [
+              "Manufacturer",
+              "Bravado"
+            ],
+            [
+              "Seats",
+              "4"
+            ],
+            [
+              "Drive",
+              "RWD"
+            ],
+            [
+              "Registration",
+              "$11,250"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stats",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ranks 4 of 29 base-model sedans, overall score 5.5/10. Best: Ocelot Jugular at 6.5. Full ranking"
+        }
+      ]
+    },
+    {
+      "title": "Where it ranks",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "List",
+            "Tier",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Fastest cars",
+              "A",
+              "#36 of 128"
+            ],
+            [
+              "Fastest accelerating cars",
+              "A",
+              "#31 of 128"
+            ],
+            [
+              "Best handling cars",
+              "A",
+              "#31 of 128"
+            ],
+            [
+              "Best off-road cars",
+              "B",
+              "#49 of 128"
+            ],
+            [
+              "Strongest cars",
+              "S",
+              "#8 of 128"
+            ],
+            [
+              "Cheapest cars to register",
+              "B",
+              "#64 of 125"
+            ],
+            [
+              "Fastest vehicles",
+              "B",
+              "#136 of 440"
+            ],
+            [
+              "Fastest accelerating vehicles",
+              "A",
+              "#122 of 440"
+            ],
+            [
+              "Best handling vehicles",
+              "B",
+              "#136 of 440"
+            ],
+            [
+              "Best off-road vehicles",
+              "B",
+              "#156 of 440"
+            ],
+            [
+              "Strongest vehicles",
+              "A",
+              "#122 of 440"
+            ]
+          ],
+          "refs": {}
+        }
+      ]
+    },
+    {
+      "title": "How to get it",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Steal",
+              "text": "Steal from traffic or parking, then register it. 7 fixed parking spots.",
+              "meta": "Capri, Mariana County: Car park."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where it can be parked",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The '19 Bravado Buffalo can be parked at these spots, but it is not always there."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Belville, by Melinda Goode Divorce Lawyer"
+            },
+            {
+              "title": "Capri, by Capri Police Station"
+            },
+            {
+              "title": "Gellhorn, by Gellhorn International Raceway"
+            },
+            {
+              "title": "Ocean Beach West, by Sixth & Harper"
+            },
+            {
+              "title": "Peacock Bay, by Bayview Apartments"
+            },
+            {
+              "title": "Vinewood Beach, by Leith River"
+            },
+            {
+              "title": "Washington Beach, by Vice Beach Police"
+            },
+            {
+              "title": "West Bluegrass, by Marshland Animal Park"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where to mod it",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "'19 Bravado Buffalo: a Tuner car. Its specialist shop unlocks its exclusive parts."
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Vice Auto Customs Vice City",
+              "meta": "On the map"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Parts and prices",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "55 parts, $135 to $3,150."
+        },
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Front bumpers",
+              "count": 5,
+              "rows": [
+                [
+                  "High Angled Canards",
+                  "$215"
+                ],
+                [
+                  "Winged Double Canards",
+                  "$320"
+                ],
+                [
+                  "Angular Double Canards",
+                  "$335"
+                ],
+                [
+                  "Single Bash Bar",
+                  "$370"
+                ],
+                [
+                  "Double Bash Bar",
+                  "$425"
+                ]
+              ]
+            },
+            {
+              "name": "Rear bumpers",
+              "count": 2,
+              "rows": [
+                [
+                  "Single Rear Bash Bar",
+                  "$370"
+                ],
+                [
+                  "Double Rear Bash Bars",
+                  "$425"
+                ]
+              ]
+            },
+            {
+              "name": "Spoilers",
+              "count": 5,
+              "rows": [
+                [
+                  "Small Ducktail",
+                  "$230"
+                ],
+                [
+                  "Ducktail",
+                  "$245"
+                ],
+                [
+                  "Lipped Wing",
+                  "$530"
+                ],
+                [
+                  "GT Wing",
+                  "$590"
+                ],
+                [
+                  "Tall Curved Wing",
+                  "$710"
+                ]
+              ]
+            },
+            {
+              "name": "Splitters",
+              "count": 3,
+              "rows": [
+                [
+                  "Custom Splitter",
+                  "$375"
+                ],
+                [
+                  "Race Splitter",
+                  "$420"
+                ],
+                [
+                  "Competition Splitter",
+                  "$555"
+                ]
+              ]
+            },
+            {
+              "name": "Diffusers",
+              "count": 3,
+              "rows": [
+                [
+                  "Street Diffuser",
+                  "$375"
+                ],
+                [
+                  "Large Bolt-on Diffuser",
+                  "$405"
+                ],
+                [
+                  "Race Diffuser",
+                  "$510"
+                ]
+              ]
+            },
+            {
+              "name": "Side skirts",
+              "count": 5,
+              "rows": [
+                [
+                  "Custom Skirts",
+                  "$230"
+                ],
+                [
+                  "Street Skirts",
+                  "$245"
+                ],
+                [
+                  "Small Winged Skirts",
+                  "$280"
+                ],
+                [
+                  "Square Winged Skirts",
+                  "$310"
+                ],
+                [
+                  "Skirts w/ Bolted Splitter Element",
+                  "$380"
+                ]
+              ]
+            },
+            {
+              "name": "Hoods",
+              "count": 2,
+              "rows": [
+                [
+                  "Stripped Hood",
+                  "$500"
+                ],
+                [
+                  "Vented Hood",
+                  "$650"
+                ]
+              ]
+            },
+            {
+              "name": "Roof",
+              "count": 9,
+              "rows": [
+                [
+                  "Sill Mounted Roof bars",
+                  "$135"
+                ],
+                [
+                  "Vacuum Mounted Roof Bars",
+                  "$150"
+                ],
+                [
+                  "Retro Roof Bars w/ Planks",
+                  "$190"
+                ],
+                [
+                  "Bolted Retro Roof Bars w/ Planks",
+                  "$195"
+                ],
+                [
+                  "Rally Roof Scoop",
+                  "$225"
+                ],
+                [
+                  "Modern Piped Roof Rack",
+                  "$235"
+                ],
+                [
+                  "Angled Roof Scoop",
+                  "$300"
+                ],
+                [
+                  "Curved Roof Scoop",
+                  "$315"
+                ],
+                [
+                  "Modern Roof Box",
+                  "$330"
+                ]
+              ]
+            },
+            {
+              "name": "Exhausts",
+              "count": 3,
+              "rows": [
+                [
+                  "Small Bore Exhaust",
+                  "$300"
+                ],
+                [
+                  "Street Exhaust",
+                  "$540"
+                ],
+                [
+                  "Tuner Exhaust",
+                  "$570"
+                ]
+              ]
+            },
+            {
+              "name": "Towing",
+              "count": 2,
+              "rows": [
+                [
+                  "Tow Hook",
+                  "$270"
+                ],
+                [
+                  "Tow Hitch",
+                  "$475"
+                ]
+              ]
+            },
+            {
+              "name": "Liveries",
+              "count": 16,
+              "rows": [
+                [
+                  "Twin Stripe",
+                  "$150"
+                ],
+                [
+                  "Twin Stripe Shaded",
+                  "$170"
+                ],
+                [
+                  "Twin Stripe Outlined",
+                  "$190"
+                ],
+                [
+                  "Side Stripe",
+                  "$225"
+                ],
+                [
+                  "Upper Stripe",
+                  "$275"
+                ],
+                [
+                  "Accent Stripes",
+                  "$300"
+                ],
+                [
+                  "Top Tone",
+                  "$340"
+                ],
+                [
+                  "24 Sports Drift Racer",
+                  "$865"
+                ],
+                [
+                  "46 Sports Drift Racer",
+                  "$865"
+                ],
+                [
+                  "Grand Heifer 1",
+                  "$940"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Every Buffalo in GTA 6 and where to find them",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'07 Bravado Buffalo · Sedans",
+              "text": "Steal, Other",
+              "meta": "Vice City, Vice-Dale County: At the roadside.",
+              "ref": [
+                "vehicles",
+                "bravado-buffalo-07"
+              ]
+            },
+            {
+              "title": "'19 Bravado Buffalo · Sedans",
+              "text": "Steal",
+              "meta": "Capri, Mariana County: Car park."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Head to head",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "vs Ocelot Jugular"
+            },
+            {
+              "title": "vs '20 Declasse Impaler"
+            },
+            {
+              "title": "vs Albany Primo"
+            },
+            {
+              "title": "vs Karin Intruder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "'19 Bravado Buffalo questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "Is the '19 Bravado Buffalo a good sedan?",
+              "a": "Ocelot Jugular is ranked first."
+            },
+            {
+              "q": "Where is the '19 Bravado Buffalo parked?",
+              "a": "It has 7 fixed parking spots. One is in a car park in Capri, Mariana County."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Distinguish the two Buffalos",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A recorded PS5 field guide found this variant around a white house with a red heart in Port Gellhorn and a boatyard on the north side of Capri. Treat those sightings as places to check, not a guarantee of a spawn."
+        },
+        {
+          "t": "p",
+          "text": "Read the model year on the in-game label before marking it. The ’07 Buffalo is a separate catalogue entry."
+        }
+      ]
+    }
   ],
-  [
-   "6.4/10",
-   "acceleration"
-  ],
-  [
-   "$11,250",
-   "registration"
+  "sources": [
+    {
+      "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
+      "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
+    },
+    {
+      "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+      "url": "https://game8.jp/gta6/843851"
+    },
+    {
+      "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+      "url": "https://gameta.gg/gta6/vehicles/"
+    },
+    {
+      "name": "GTABase: Bravado Buffalo '19 | GTA 6 Sedan Stats, Price, How To Get",
+      "url": "https://www.gtabase.com/gta-6/vehicles/buffalo-stx"
+    },
+    {
+      "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+      "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+    },
+    {
+      "name": "GTA Playbook: observed Buffalo sightings",
+      "url": "https://gtaplaybook.com/gta6/answers/bravado-buffalo/"
+    }
   ]
- ],
- "sections": [
-  {
-   "title": "Head to head",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "vs Ocelot Jugular"
-      },
-      {
-       "title": "vs '20 Declasse Impaler"
-      },
-      {
-       "title": "vs Albany Primo"
-      },
-      {
-       "title": "vs Karin Intruder"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Specifications",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "Type",
-       "Car"
-      ],
-      [
-       "Class",
-       "Sedans"
-      ],
-      [
-       "Manufacturer",
-       "Bravado"
-      ],
-      [
-       "Seats",
-       "4"
-      ],
-      [
-       "Drive",
-       "RWD"
-      ],
-      [
-       "Registration",
-       "$11,250"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Stats",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Ranks 4 of 29 base-model sedans, overall score 5.5/10. Best: Ocelot Jugular at 6.5. Full ranking"
-    }
-   ]
-  },
-  {
-   "title": "Where it ranks",
-   "blocks": [
-    {
-     "t": "table",
-     "head": [
-      "List",
-      "Tier",
-      "Place"
-     ],
-     "rows": [
-      [
-       "Fastest cars",
-       "A",
-       "#36 of 128"
-      ],
-      [
-       "Fastest accelerating cars",
-       "A",
-       "#31 of 128"
-      ],
-      [
-       "Best handling cars",
-       "A",
-       "#31 of 128"
-      ],
-      [
-       "Best off-road cars",
-       "B",
-       "#49 of 128"
-      ],
-      [
-       "Strongest cars",
-       "S",
-       "#8 of 128"
-      ],
-      [
-       "Cheapest cars to register",
-       "B",
-       "#64 of 125"
-      ],
-      [
-       "Fastest vehicles",
-       "B",
-       "#136 of 440"
-      ],
-      [
-       "Fastest accelerating vehicles",
-       "A",
-       "#122 of 440"
-      ],
-      [
-       "Best handling vehicles",
-       "B",
-       "#136 of 440"
-      ],
-      [
-       "Best off-road vehicles",
-       "B",
-       "#156 of 440"
-      ],
-      [
-       "Strongest vehicles",
-       "A",
-       "#122 of 440"
-      ]
-     ],
-     "refs": {}
-    }
-   ]
-  },
-  {
-   "title": "How to get it",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Steal",
-       "text": "Steal from traffic or parking, then register it. 7 fixed parking spots.",
-       "meta": "Capri, Mariana County: Car park."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where it can be parked",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "The '19 Bravado Buffalo can be parked at these spots, but it is not always there."
-    },
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Belville, by Melinda Goode Divorce Lawyer"
-      },
-      {
-       "title": "Capri, by Capri Police Station"
-      },
-      {
-       "title": "Gellhorn, by Gellhorn International Raceway"
-      },
-      {
-       "title": "Ocean Beach West, by Sixth & Harper"
-      },
-      {
-       "title": "Peacock Bay, by Bayview Apartments"
-      },
-      {
-       "title": "Vinewood Beach, by Leith River"
-      },
-      {
-       "title": "Washington Beach, by Vice Beach Police"
-      },
-      {
-       "title": "West Bluegrass, by Marshland Animal Park"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where to mod it",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "'19 Bravado Buffalo: a Tuner car. Its specialist shop unlocks its exclusive parts."
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Vice Auto Customs Vice City",
-       "meta": "On the map"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Parts and prices",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "55 parts, $135 to $3,150."
-    },
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Front bumpers",
-       "count": 5,
-       "rows": [
-        [
-         "High Angled Canards",
-         "$215"
-        ],
-        [
-         "Winged Double Canards",
-         "$320"
-        ],
-        [
-         "Angular Double Canards",
-         "$335"
-        ],
-        [
-         "Single Bash Bar",
-         "$370"
-        ],
-        [
-         "Double Bash Bar",
-         "$425"
-        ]
-       ]
-      },
-      {
-       "name": "Rear bumpers",
-       "count": 2,
-       "rows": [
-        [
-         "Single Rear Bash Bar",
-         "$370"
-        ],
-        [
-         "Double Rear Bash Bars",
-         "$425"
-        ]
-       ]
-      },
-      {
-       "name": "Spoilers",
-       "count": 5,
-       "rows": [
-        [
-         "Small Ducktail",
-         "$230"
-        ],
-        [
-         "Ducktail",
-         "$245"
-        ],
-        [
-         "Lipped Wing",
-         "$530"
-        ],
-        [
-         "GT Wing",
-         "$590"
-        ],
-        [
-         "Tall Curved Wing",
-         "$710"
-        ]
-       ]
-      },
-      {
-       "name": "Splitters",
-       "count": 3,
-       "rows": [
-        [
-         "Custom Splitter",
-         "$375"
-        ],
-        [
-         "Race Splitter",
-         "$420"
-        ],
-        [
-         "Competition Splitter",
-         "$555"
-        ]
-       ]
-      },
-      {
-       "name": "Diffusers",
-       "count": 3,
-       "rows": [
-        [
-         "Street Diffuser",
-         "$375"
-        ],
-        [
-         "Large Bolt-on Diffuser",
-         "$405"
-        ],
-        [
-         "Race Diffuser",
-         "$510"
-        ]
-       ]
-      },
-      {
-       "name": "Side skirts",
-       "count": 5,
-       "rows": [
-        [
-         "Custom Skirts",
-         "$230"
-        ],
-        [
-         "Street Skirts",
-         "$245"
-        ],
-        [
-         "Small Winged Skirts",
-         "$280"
-        ],
-        [
-         "Square Winged Skirts",
-         "$310"
-        ],
-        [
-         "Skirts w/ Bolted Splitter Element",
-         "$380"
-        ]
-       ]
-      },
-      {
-       "name": "Hoods",
-       "count": 2,
-       "rows": [
-        [
-         "Stripped Hood",
-         "$500"
-        ],
-        [
-         "Vented Hood",
-         "$650"
-        ]
-       ]
-      },
-      {
-       "name": "Roof",
-       "count": 9,
-       "rows": [
-        [
-         "Sill Mounted Roof bars",
-         "$135"
-        ],
-        [
-         "Vacuum Mounted Roof Bars",
-         "$150"
-        ],
-        [
-         "Retro Roof Bars w/ Planks",
-         "$190"
-        ],
-        [
-         "Bolted Retro Roof Bars w/ Planks",
-         "$195"
-        ],
-        [
-         "Rally Roof Scoop",
-         "$225"
-        ],
-        [
-         "Modern Piped Roof Rack",
-         "$235"
-        ],
-        [
-         "Angled Roof Scoop",
-         "$300"
-        ],
-        [
-         "Curved Roof Scoop",
-         "$315"
-        ],
-        [
-         "Modern Roof Box",
-         "$330"
-        ]
-       ]
-      },
-      {
-       "name": "Exhausts",
-       "count": 3,
-       "rows": [
-        [
-         "Small Bore Exhaust",
-         "$300"
-        ],
-        [
-         "Street Exhaust",
-         "$540"
-        ],
-        [
-         "Tuner Exhaust",
-         "$570"
-        ]
-       ]
-      },
-      {
-       "name": "Towing",
-       "count": 2,
-       "rows": [
-        [
-         "Tow Hook",
-         "$270"
-        ],
-        [
-         "Tow Hitch",
-         "$475"
-        ]
-       ]
-      },
-      {
-       "name": "Liveries",
-       "count": 16,
-       "rows": [
-        [
-         "Twin Stripe",
-         "$150"
-        ],
-        [
-         "Twin Stripe Shaded",
-         "$170"
-        ],
-        [
-         "Twin Stripe Outlined",
-         "$190"
-        ],
-        [
-         "Side Stripe",
-         "$225"
-        ],
-        [
-         "Upper Stripe",
-         "$275"
-        ],
-        [
-         "Accent Stripes",
-         "$300"
-        ],
-        [
-         "Top Tone",
-         "$340"
-        ],
-        [
-         "24 Sports Drift Racer",
-         "$865"
-        ],
-        [
-         "46 Sports Drift Racer",
-         "$865"
-        ],
-        [
-         "Grand Heifer 1",
-         "$940"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Every Buffalo in GTA 6 and where to find them",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "'07 Bravado Buffalo · Sedans",
-       "text": "Steal, Other",
-       "meta": "Vice City, Vice-Dale County: At the roadside.",
-       "ref": [
-        "vehicles",
-        "bravado-buffalo-07"
-       ]
-      },
-      {
-       "title": "'19 Bravado Buffalo · Sedans",
-       "text": "Steal",
-       "meta": "Capri, Mariana County: Car park."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Head to head",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "vs Ocelot Jugular"
-      },
-      {
-       "title": "vs '20 Declasse Impaler"
-      },
-      {
-       "title": "vs Albany Primo"
-      },
-      {
-       "title": "vs Karin Intruder"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "'19 Bravado Buffalo questions",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "Is the '19 Bravado Buffalo a good sedan?",
-       "a": "Ocelot Jugular is ranked first."
-      },
-      {
-       "q": "Where is the '19 Bravado Buffalo parked?",
-       "a": "It has 7 fixed parking spots. One is in a car park in Capri, Mariana County."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
-   "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
-  },
-  {
-   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
-   "url": "https://game8.jp/gta6/843851"
-  },
-  {
-   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
-   "url": "https://gameta.gg/gta6/vehicles/"
-  },
-  {
-   "name": "GTABase: Bravado Buffalo '19 | GTA 6 Sedan Stats, Price, How To Get",
-   "url": "https://www.gtabase.com/gta-6/vehicles/buffalo-stx"
-  },
-  {
-   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
-   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
-  }
- ]
 }

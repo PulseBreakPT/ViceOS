@@ -30,6 +30,15 @@
           "text": "An earlier collaboration with DWNPLY helped establish the duo. Their partnership with Only Raw Records represents another chance to succeed."
         }
       ]
+    },
+    {
+      "title": "Cast credits",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar lists the two performers separately: Hood Brat is credited as Bae-Luxe and Krissy Celess as Roxy Rashad."
+        }
+      ]
     }
   ],
   "sources": [
@@ -44,6 +53,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ]
 }

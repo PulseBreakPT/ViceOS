@@ -1,144 +1,166 @@
 {
- "key": "animals",
- "slug": "black-drum-fish",
- "name": "Black Drum",
- "kicker": null,
- "summary": "Catch the Black Drum in GTA 6 around Draper Bay (Kelly County): it is a saltwater fish.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/wildlife/black-drum",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "Where to catch the Black Drum in GTA 6?",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Hotspot:",
-       "meta": "Draper Bay, Kelly County"
-      },
-      {
-       "title": "Also reported: Okchiloha Bay, NW Lummox County"
-      }
-     ]
-    }
-   ]
+  "key": "animals",
+  "slug": "black-drum-fish",
+  "name": "Black Drum",
+  "kicker": null,
+  "summary": "The Black Drum is a saltwater fish. The northern coast is a better-documented search lead than the existing Draper Bay marker; the lure is not verified.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/wildlife/black-drum",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "What does the Black Drum count toward?",
-   "blocks": [
+  "metrics": [],
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Pro Angler",
-       "meta": ": catch every fish species (35)",
-       "ref": [
-        "challenges",
-        "pro-angler"
-       ]
-      },
-      {
-       "title": "Angler",
-       "text": ": catch 4 different fish species within 6 minutes",
-       "ref": [
-        "challenges",
-        "angler"
-       ]
-      },
-      {
-       "title": "Big Fish",
-       "meta": ": catch a fish of 20 lb or heavier",
-       "ref": [
-        "challenges",
-        "big-fish"
-       ]
-      },
-      {
-       "title": "Zoologist",
-       "meta": ": study 20 different animal species",
-       "ref": [
-        "challenges",
-        "zoologist"
-       ]
-      },
-      {
-       "title": "Encyclopedia",
-       "text": ": discover 100 animals, vehicles and weapons (combined)",
-       "ref": [
-        "challenges",
-        "encyclopedia"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Key facts",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "County",
-       "Kelly County"
-      ],
-      [
-       "Water",
-       "Salt"
-      ],
-      [
-       "Compendium tab",
-       "Fishing"
-      ],
-      [
-       "How to study",
-       "Catch one"
+      "title": "Where to catch the Black Drum in GTA 6?",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Where to look",
+              "text": "Open Leonida reports the northern coast around Okchiloha Bay and nearby waters."
+            },
+            {
+              "title": "Older marker",
+              "text": "Draper Bay remains a map reference, not a verified fixed catch spot."
+            },
+            {
+              "title": "Lure",
+              "text": "Not confirmed. The fishing guide suggests trying a large saltwater lure, but treats it as a lead."
+            }
+          ]
+        }
       ]
-     ]
+    },
+    {
+      "title": "What does the Black Drum count toward?",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Pro Angler",
+              "meta": ": catch every fish species (35)",
+              "ref": [
+                "challenges",
+                "pro-angler"
+              ]
+            },
+            {
+              "title": "Angler",
+              "text": ": catch 4 different fish species within 6 minutes",
+              "ref": [
+                "challenges",
+                "angler"
+              ]
+            },
+            {
+              "title": "Big Fish",
+              "meta": ": catch a fish of 20 lb or heavier",
+              "ref": [
+                "challenges",
+                "big-fish"
+              ]
+            },
+            {
+              "title": "Zoologist",
+              "meta": ": study 20 different animal species",
+              "ref": [
+                "challenges",
+                "zoologist"
+              ]
+            },
+            {
+              "title": "Encyclopedia",
+              "text": ": discover 100 animals, vehicles and weapons (combined)",
+              "ref": [
+                "challenges",
+                "encyclopedia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Key facts",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "County",
+              "Kelly County (existing map point)"
+            ],
+            [
+              "Water",
+              "Salt"
+            ],
+            [
+              "Compendium tab",
+              "Fishing"
+            ],
+            [
+              "How to study",
+              "Study underwater or land a catch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Catch versus study",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "To log this species without testing lures, study it in the water. Land it with the rod if you need an actual catch for the separate fishing activity."
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Skycoach: GTA 6 Fishing Guide: All Fish Types, Lures, and Locations",
-   "url": "https://skycoach.gg/blog/gta-6/articles/gta6-fishing-guide"
-  },
-  {
-   "name": "Previously: GTA VI Side Content: Fish Species",
-   "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-fish-species/"
-  },
-  {
-   "name": "TotalGTA: GTA VI Fishing Spots: All 35 Fishing Hotspots",
-   "url": "https://totalgta.com/gta-6-fishing-spots-and-how-to-fish/"
-  },
-  {
-   "name": "GTABase: GTA 6 Animals Guide: All Animals, Birds & Fish (+255 per-species pages)",
-   "url": "https://gtabase.com/gta-6/animals"
-  },
-  {
-   "name": "Whee.games: GTA 6 Fishing Tracker Tool: All 35 Fish, Lures & Locations",
-   "url": "https://whee.games/gta-6/fishing-locations"
-  },
-  {
-   "name": "Game Checklists: All 35 Fish & Fishing Spots Checklist + Map - GTA 6",
-   "url": "https://game-checklists.com/gta6/fishing-checklist/"
-  },
-  {
-   "name": "GTABase: How to Fish in GTA 6: Controls, Lures & All 35 Fish",
-   "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6"
-  },
-  {
-   "name": "fbritoferreira / Open GTA 6 Map: Open GTA 6 Map data (locations.json, CC BY 4.0)",
-   "url": "https://github.com/fbritoferreira/gta6"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "Skycoach: GTA 6 Fishing Guide: All Fish Types, Lures, and Locations",
+      "url": "https://skycoach.gg/blog/gta-6/articles/gta6-fishing-guide"
+    },
+    {
+      "name": "Previously: GTA VI Side Content: Fish Species",
+      "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-fish-species/"
+    },
+    {
+      "name": "TotalGTA: GTA VI Fishing Spots: All 35 Fishing Hotspots",
+      "url": "https://totalgta.com/gta-6-fishing-spots-and-how-to-fish/"
+    },
+    {
+      "name": "GTABase: GTA 6 Animals Guide: All Animals, Birds & Fish (+255 per-species pages)",
+      "url": "https://gtabase.com/gta-6/animals"
+    },
+    {
+      "name": "Whee.games: GTA 6 Fishing Tracker Tool: All 35 Fish, Lures & Locations",
+      "url": "https://whee.games/gta-6/fishing-locations"
+    },
+    {
+      "name": "Game Checklists: All 35 Fish & Fishing Spots Checklist + Map - GTA 6",
+      "url": "https://game-checklists.com/gta6/fishing-checklist/"
+    },
+    {
+      "name": "GTABase: How to Fish in GTA 6: Controls, Lures & All 35 Fish",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6"
+    },
+    {
+      "name": "fbritoferreira / Open GTA 6 Map: Open GTA 6 Map data (locations.json, CC BY 4.0)",
+      "url": "https://github.com/fbritoferreira/gta6"
+    },
+    {
+      "name": "PowerPyx: in-game fish log and study mechanics",
+      "url": "https://www.powerpyx.com/gta-6-all-fish-fishing/"
+    },
+    {
+      "name": "Open Leonida: fishing guide and documented areas",
+      "url": "https://openleonida.com/guides/gta-vi-fishing-guide/"
+    }
+  ]
 }

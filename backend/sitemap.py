@@ -57,10 +57,11 @@ r("/collectibles/collectible-cards", "Collectible Cards", "progress", "detail", 
 r("/collectibles/hidden-stashes", "Hidden Stashes", "progress", "detail", "Every hidden package pin.", fixed=["collectibles", "package"])
 r("/collectibles/tour", "Collectible Route Planner", "progress", "tour", "Pick a set and get a short route through every pin you have not found yet.")
 r("/garage/collections", "Vehicle Collections", "progress", "collections", "Vehicle classes and standout sets, with a tick-list for each.")
-r("/wildlife", "Wildlife", "progress", "catalog", "Fish species and hunting grounds mapped by the community.", entity="animals")
+r("/wildlife", "Wildlife", "progress", "catalog", "Fish species and hunting grounds mapped by the community.", entity="animals",
+  note="The in-game 100% checklist asks for 100 animal studies, not 100 map pins. The same animal can appear at more than one hunting ground here. Use binoculars to study land wildlife, or swim near aquatic wildlife until the study prompt appears. You do not have to hunt or catch it. Ticking a pin in ViceOS does not update your game.")
 r("/track/trophies", "Trophies", "progress", "catalog", "Every PlayStation trophy, with missable flags.", entity="trophies")
 r("/track/achievements", "Achievements", "progress", "catalog", "The achievement list for Xbox players.", entity="trophies",
-  note="The database holds one list for both platforms. Gamerscore values and any Xbox-specific differences are not in the source data, so they are not shown here.")
+  note="Xbox Series has 55 achievements for 1,000 Gamerscore in the platform list tracked by Exophase. This catalogue uses the shared checklist and still shows PlayStation grades. Those grades are not Xbox points. Vice Got a Price! is listed on Xbox for 0 Gamerscore; Platinum is a PS5 grade.")
 r("/track/missable", "Missable Trophies", "progress", "catalog", "Trophies you can miss if you move on.", entity="trophies", preset=["missable:Missable"])
 r("/track/platinum", "Platinum Roadmap", "progress", "detail", "The trophy list at a glance.", fixed=["guides", "trophy-roadmap"])
 r("/challenges", "Challenges", "progress", "catalog", "Every in-game challenge and what it asks for.", entity="challenges")
@@ -98,7 +99,7 @@ r("/guides", "Guides", "guides", "catalog", "Short, sourced explainers built fro
 r("/cheats", "Cheats", "guides", "catalog", "Button codes for PS5 and Xbox. Codes not yet published are marked unknown.", entity="cheats")
 r("/money", "Money Making", "guides", "money", "Known takes for every mapped robbery target, and a calculator for your cash goal.")
 r("/answers", "Questions & Answers", "guides", "answers", "Quick answers computed from the database, each one linked to its source.")
-r("/editions", "Game Editions", "guides", "editions", "What the Ultimate Edition, the Vintage Vice City Pack and GTA+ add, in Rockstar's own words.")
+r("/editions", "Game Editions", "guides", "editions", "Compare Standard and Ultimate, check the boxed release, and see what the separate Vintage Vice City Pack adds.")
 r("/online", "GTA Online", "guides", "online", "What is confirmed for the online side of Grand Theft Auto VI, and what is not.")
 for _slug, _title, _kw in [("beginners-guide", "Beginner's Guide", {}), ("gear", "Equipment", {"fields": ["Use", "How to get it"]}), ("controls", "Controls", {"fields": ["PS5", "Xbox"]}),
                            ("best-settings", "Best Settings", {}), ("saving", "Saving", {}), ("phone-apps", "Phone Apps", {"fields": ["What it does", "Unlocked"]}), ("fast-travel", "Fast Travel", {}),
@@ -107,7 +108,12 @@ for _slug, _title, _kw in [("beginners-guide", "Beginner's Guide", {}), ("gear",
                            ("focus", "Focus", {}), ("aircraft", "Aircraft", {"src": "/guides/flying", "related": ["/garage/vehicles"]}), ("pc-version", "PC Version", {}),
                            ("enterable-buildings", "Enterable Buildings", {"src": "/guides/which-buildings-can-you-enter", "related": ["/locations/landmarks"]}),
                            ("nightclubs", "Nightclubs", {"fields": ["Area", "Music", "Activities"], "related": ["/locations/businesses"]}), ("glitches", "Glitches", {})]:
-    sheet(f"/guides/{_slug}", _title, "guides", "guide", **_kw)
+    guide_leads = {
+        "best-settings": "Find settings for clearer subtitles, a more readable HUD, a steadier camera and more usable audio.",
+        "controls": "Find the built-in controller layouts, tune sticks and reduce long or repeated button inputs.",
+        "pc-version": "Rockstar lists PS5 and Xbox Series X|S. See how streaming differs from running GTA VI natively on a PC.",
+    }
+    sheet(f"/guides/{_slug}", _title, "guides", "guide", guide_leads.get(_slug, ""), **_kw)
 # ---- STORY
 r("/story", "Story", "story", "story", "Two protagonists, five chapters. A spoiler-safe overview.")
 r("/walkthrough", "Walkthrough", "story", "walkthrough", "The campaign in order, chapter by chapter, with a tick for every mission.")
@@ -136,7 +142,7 @@ for _path, _title, _blurb in [("/updates", "Updates", "Title updates and what ea
                               ("/bugs", "Bugs", "Known bugs and workarounds."), ("/fixes", "Fixes", "Bugs that have been fixed, and in which update."),
                               ("/news/rumours", "Rumours", "Leaks and rumours, always labelled as speculative."), ("/reviews", "Reviews", "Critic and user scores."),
                               ("/sales", "Sales", "Copies sold and revenue."), ("/records", "Records", "Launch and industry records."),
-                              ("/news/community", "Community", "Stories from the community."), ("/news/industry", "Industry", "Industry coverage.")]:
+                              ("/news/community", "Community", "Stories from the community."), ("/news/industry", "Industry", "Platform announcements and verified availability updates for Grand Theft Auto VI.")]:
     sheet(_path, _title, "news", "feed", _blurb, fields=["Date", "Summary", "Source link"])
 # ---- TOOLS
 r("/tools", "Tools", "tools", "hub", "Every interactive tool in one place.",
@@ -160,11 +166,8 @@ r("/creators", "Creator Kit", "creators", "hub", "Sources, media and tools for v
 r("/media", "Screenshots & Videos", "creators", "media", "Official trailers, screenshots and artwork, loaded straight from Rockstar Games.")
 r("/media/wallpapers", "Wallpapers", "creators", "media", "Official artwork with download links from Rockstar Games.", only="artwork")
 r("/creators/data", "Data Downloads", "creators", "article", "Where the companion's data comes from, and the reports it generates.", content=[
-    S("Source datasets", "Vehicles, weapons, cheats, trophies, missions and challenges come from GTA Town's public data files. Their licence does not allow republishing them as a standalone dataset, so download the files from GTA Town directly.",
-      "Map geometry and pins come from Open GTA 6 Map, published under CC BY 4.0.", links=[["GTA Town data files", "https://gtatown.com/creators/data"], ["Open GTA 6 Map on GitHub", "https://github.com/fbritoferreira/gta6"]]),
-    S("Generated reports", "The companion generates its own machine-readable reports from the central route registry. They are free to use.",
-      links=[["route-manifest.json", "api:/reports/route-manifest"], ["navigation-tree.json", "api:/reports/navigation-tree"], ["entity-relations.json", "api:/reports/entity-relations"],
-             ["route-coverage.json", "api:/reports/route-coverage"], ["source-sitemap.json", "api:/reports/source-sitemap"], ["sitemap.xml", "api:/sitemap.xml"]])])
+    S("Upstream datasets", "Use the original source for datasets and check its terms first. GTA Town’s website licence permits credited display but not distribution as a standalone file.", "Open GTA 6 Map publishes its own map data under CC BY 4.0. That licence does not cover Rockstar images.", links=[["GTA Town data files", "https://gtatown.com/creators/data"], ["Open GTA 6 Map on GitHub", "https://github.com/fbritoferreira/gta6"], ["Data licences", "/licence/data"]]),
+    S("ViceOS diagnostic reports", "These reports show route, navigation and coverage metadata for this companion. Some cite third-party references. The reports are not game-data downloads and do not grant rights to the underlying data.", links=[["route-manifest.json", "api:/reports/route-manifest"], ["navigation-tree.json", "api:/reports/navigation-tree"], ["entity-relations.json", "api:/reports/entity-relations"], ["route-coverage.json", "api:/reports/route-coverage"], ["source-sitemap.json", "api:/reports/source-sitemap"], ["sitemap.xml", "api:/sitemap.xml"]])])
 r("/creators/map-tools", "Map Tools", "creators", "article", "Export the map and link straight to a pin.", content=[
     S("Export an image", "Open the interactive map, frame the area you want and choose Export image. The file keeps the Open GTA 6 Map credit, which CC BY 4.0 requires.", links=[["Open the map", "/map"]]),
     S("Link to a pin or a layer", "Select any pin and choose Copy link to share it.", "Add ?layers= and one or more layer keys, separated by commas, to a map link to open the map with only those layers switched on.")])
@@ -196,20 +199,19 @@ r("/editorial-policy", "Editorial Policy", "site", "article", "What gets publish
     S("No invented facts", "Pages without a licensed source are published as open sheets: the structure is there, the facts are added only when a source exists."),
     S("Spoilers", "Entries flagged as spoilers by their source stay masked until you switch Spoilers on.")])
 r("/methodology", "Methodology", "site", "article", "How the database is built and kept current.", content=[
-    S("Sources", "Official text and media are read from Rockstar's public Grand Theft Auto VI pages.", "Game data is read from GTA Town's public data files and from Open GTA 6 Map."),
-    S("Sync", "Sources are re-checked weekly. Records that disappear from a source are retired, never silently rewritten."),
-    S("Computed pages", "Tier lists, best-for rankings, answers and games are computed from stat bars and counts in the database. Each one says so on the page."),
-    S("One registry", "Every page comes from a single route registry that also produces the menus, breadcrumbs, the SEO sitemap and the coverage report.", links=[["Sitemap & coverage", "/sitemap"]])])
+    S("Sources and evidence", "Read the source on the record. Rockstar announcements and documentation are primary evidence; community catalogues and map records are attributed separately. A community marker is a reference point, not proof of an official objective.", links=[["Data licence and credits", "/licence/data"]]),
+    S("Freshness", "An editorial review and a source catalogue refresh are different events. A page’s checked date applies to that review; it does not mean every dataset was refreshed on that date. GTA Town sets its own resync rules on its licence page.", links=[["GTA Town resync requirements", "https://gtatown.com/licence/data"]]),
+    S("Computed pages", "Tier lists and comparisons use recorded stats, not independently measured live gameplay. Some answers and quizzes are derived from the catalogue. When a source has no value, do not treat an omitted value as zero."),
+    S("Route registry", "The route registry produces navigation, breadcrumbs and reports. The coverage report compares ViceOS routes with a reference sitemap; it is not a completeness score for GTA VI itself.", links=[["Sitemap and coverage", "/sitemap"]])])
 r("/corrections", "Corrections", "site", "article", "Tell us what is wrong and where.", form="correction", content=[
     S("Report an error", "Paste the address of the page, say what is wrong and, if you can, link a source. Community-sourced entries are corrected at their source first, then re-synced here.")])
 r("/community-rules", "Community Rules", "site", "article", "How to take part.", content=[
     S("Today", "The companion has no accounts, comments or public profiles, so there is nothing to moderate yet. Favorites, progress and scores stay on your device."),
     S("Corrections", "Corrections are welcome from anyone. Be specific, link a source and keep it civil.", links=[["Send a correction", "/corrections"]])])
 r("/licence/data", "Data License", "site", "article", "The licences behind the data shown here.", content=[
-    S("GTA Town", "Vehicles, weapons, cheats, trophies, missions and challenges are used under the GTA Town data licence. Every record links to its page on GTA Town with a “Data: GTA Town” credit. The files are not re-hosted here.",
-      links=[["GTA Town data licence", "https://gtatown.com/licence/data"]]),
-    S("Open GTA 6 Map", "Coastlines, roads, districts and map pins are by fbritoferreira, licensed CC BY 4.0. Geometry is simplified.", links=[["Repository", "https://github.com/fbritoferreira/gta6"]]),
-    S("Rockstar Games", "Official text, images, video and audio previews remain © Rockstar Games and are loaded directly from Rockstar's servers.")])
+    S("GTA Town and catalogue data", "GTA Town is a source for vehicles, weapons, cheats, trophies, missions and challenges. Its website licence requires visible, record-specific attribution and does not grant permission to redistribute the data as a standalone file or dataset.", "ViceOS’s static build currently exports catalogue data for the site to read. A source credit, or the fact that a file is publicly reachable, does not give a new right to redistribute that data.", links=[["Read the GTA Town data licence", "https://gtatown.com/licence/data"]]),
+    S("Open GTA 6 Map", "ViceOS credits Open GTA 6 Map (fbritoferreira) for the map geometry and community points imported from that project. ViceOS simplifies the geometry for display. If you reuse the project’s CC BY 4.0 data, credit the author, link the licence and disclose any changes.", links=[["Open GTA 6 Map on GitHub", "https://github.com/fbritoferreira/gta6"], ["CC BY 4.0 licence", "https://creativecommons.org/licenses/by/4.0/"]]),
+    S("Rockstar Games", "Rockstar’s official game imagery and audiovisual material are separate from community map data. A map-data licence does not grant reuse rights for Rockstar artwork or footage.", links=[["Rockstar Games GTA VI", "https://www.rockstargames.com/VI"]])])
 r("/credits", "Credits", "site", "article", "Who made what.", content=[
     S("Data and media", "Rockstar Games — characters, regions, radio, music, editions, news and all official media.", "GTA Town — vehicles, weapons, cheats, trophies, missions and challenges.",
       "Open GTA 6 Map (fbritoferreira) — map geometry and pins, CC BY 4.0."),
@@ -435,7 +437,7 @@ def answers(ents, pins, off, meta):
     mt, tg = f["missions"]["type"], f["trophies"]["grade"]
     fast, hard = top("vehicles", "speed"), top("weapons", "damage")
     qa = [("When did Grand Theft Auto VI come out?", f"Rockstar lists a release date of {off['home']['release']} for {' and '.join(off['home']['platforms'])}.", "/news", rs, "official"),
-          ("Is Grand Theft Auto VI on PC?", f"Rockstar's site lists {' and '.join(off['home']['platforms'])}. A PC version is not listed in the sources tracked here.", "/guides/pc-version", rs, "unknown"),
+          ("Is Grand Theft Auto VI on PC?", "Rockstar lists PS5 and Xbox Series X|S. Remote Play or cloud streaming can use other screens but does not confirm a native PC release.", "/guides/pc-version", rs, "official"),
           ("Who are the protagonists?", "Jason Duval and Lucia Caminos.", "/more/characters", rs, "official"),
           ("What regions make up Leonida?", ", ".join(x["name"] for x in off["regions"]) + ".", "/locations/region", rs, "official"),
           ("How many vehicles are in the game?", f"The database lists {c['vehicles']} vehicles across {len(f['vehicles']['type'])} types and {len(f['vehicles']['class'])} classes.", "/garage/vehicles", gt, "community"),

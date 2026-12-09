@@ -3,9 +3,9 @@
  "slug": "back-country-radio",
  "name": "Back Country Radio",
  "kicker": null,
- "summary": "Outlaw country · 24 songs MW, Delta Dawne and Mud Dog Mike",
+ "summary": "MW and Delta Dawne lead Back Country Radio’s mix of classic and outlaw country. Rockstar lists 24 songs in the station credits.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/more/radio/back-country-radio",
@@ -55,8 +55,7 @@
       {
        "title": "Someone to Give My Love To Johnny Paycheck"
       }
-     ],
-     "more": 12
+     ]
     },
     {
      "t": "facts",
@@ -80,7 +79,29 @@
      "text": "Old-school and outlaw country for rural Leonida, with a roving airboat reporter."
     }
    ]
+  },
+  {
+   "title": "Station credits and preview",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Rockstar’s web preview introduces MW and Delta Dawne. Its full credits also name Mud Dog Mike as a host, voiced by Jeremy Dufrene, and list Morgan Taylor separately for station imaging."
+    },
+    {
+     "t": "p",
+     "text": "This guide shows 12 selected track entries. Rockstar lists 24 songs for the station in the full credits. The audio on Rockstar’s music page is a station preview, not the complete playlist."
+    }
+   ]
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Rockstar Games — GTA VI station previews",
+   "url": "https://www.rockstargames.com/VI/music"
+  },
+  {
+   "name": "Rockstar Games — GTA VI music and cast credits",
+   "url": "https://www.rockstargames.com/VI/credits"
+  }
+ ]
 }

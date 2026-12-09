@@ -30,6 +30,15 @@
           "text": "His obsession takes him into Leonida’s swamplands."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Jim Burke as Kirk."
+        }
+      ]
     }
   ],
   "sources": [
@@ -40,6 +49,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

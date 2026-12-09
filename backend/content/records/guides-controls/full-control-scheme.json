@@ -3,9 +3,9 @@
  "slug": "full-control-scheme",
  "name": "Full control scheme",
  "kicker": null,
- "summary": "[L2 trigger] aims, [R2 trigger] shoots, [L3, press the left stick] runs, [R1 bumper] takes cover, [D-pad Up] opens the phone. Every GTA 6 button on PS5 and Xbox.",
+ "summary": "A community quick reference for PlayStation and Xbox controls in GTA VI. Bindings depend on the active layout and what you are doing in the game; check the Control Scheme menu if a listed input does not match your controller.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/guides/controls",
@@ -1195,7 +1195,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "GTA 6 launched on PS5 and Xbox Series X|S only. Rockstar has not announced a PC version. PC keys here are the GTA V defaults: a guide to expect, not confirmed. Unknown where GTA V had no match."
+     "text": "Rockstar lists GTA VI for PS5 and Xbox Series X|S. It has not published a GTA VI keyboard and mouse control scheme in the linked documentation. GTA V keyboard bindings are not a reference for GTA VI."
     }
    ]
   },
@@ -1207,7 +1207,7 @@
      "items": [
       {
        "q": "What are the GTA 6 controls?",
-       "a": "[L2 trigger] aims, [R2 trigger] shoots, [L3, press the left stick] runs, [R1 bumper] takes cover, [D-pad Up] opens the phone. Every GTA 6 button on PS5 and Xbox."
+       "a": "Check Settings, then Control Scheme, for the current layout. The lists above are a community reference for console inputs and can differ with the chosen scheme or in-game situation."
       },
       {
        "q": "How do you sprint in GTA 6?",
@@ -1227,7 +1227,7 @@
       },
       {
        "q": "Is GTA 6 on PC?",
-       "a": "Not yet. It launched on 19 November 2026 for PS5 and Xbox Series X|S only, and Rockstar has not announced a PC version. The PC keys on this page are what to expect from GTA V on PC, not confirmed bindings."
+       "a": "Rockstar lists only PS5 and Xbox Series X|S in its GTA VI platform guide. The GTA VI controls page does not list a PC layout."
       },
       {
        "q": "How do you turn off aim assist in GTA 6?",
@@ -1252,10 +1252,6 @@
    "url": "https://www.technobezz.com/will-gta-6-be-on-pc"
   },
   {
-   "name": "PCGamingWiki: Grand Theft Auto V",
-   "url": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_V"
-  },
-  {
    "name": "All Things How: GTA 6 accessibility options",
    "url": "https://allthings.how/gta-6-accessibility-options/"
   },
@@ -1268,8 +1264,12 @@
    "url": "https://www.bgr.com/2321914/how-to-adjust-aim-assist-gta-6-guide/"
   },
   {
-   "name": "GTA BOOM: GTA 5 controls: PC keyboard, PlayStation and Xbox",
-   "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox-ec1a"
+   "name": "Rockstar Support: GTA VI accessibility features",
+   "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+  },
+  {
+   "name": "Rockstar Support: GTA VI platforms and versions",
+   "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
   }
  ]
 }

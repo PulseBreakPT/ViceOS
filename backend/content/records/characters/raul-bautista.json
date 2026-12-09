@@ -18,7 +18,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Raul is an experienced bank robber who looks for capable people to join his operations."
+          "text": "Raul’s confidence comes from experience. Rockstar introduces him as a seasoned bank robber who is always looking for people willing to take on a bigger gamble."
         }
       ]
     },
@@ -27,7 +27,16 @@
       "blocks": [
         {
           "t": "p",
-          "text": "He recruits Jason and Lucia, drawing them into a more ambitious criminal circle. His appetite for risk creates tension within the crew."
+          "text": "The official profile stresses a contradiction: he presents himself as a professional, but each success makes him more willing to take risks. For his crew, working with him means eventually having to decide where to draw the line."
+        }
+      ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Manny Perez as Raul Bautista."
         }
       ]
     }
@@ -44,6 +53,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ]
 }

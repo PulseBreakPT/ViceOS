@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Check, Lock } from "lucide-react";
-import { API } from "@/lib/api";
+import { API, STATIC_MODE } from "@/lib/api";
 import { CATS, SECTION_ICONS, TEMPLATE_ICONS, slugify } from "@/lib/categories";
 import { crumbsFor, sectionOf, siblings, tid } from "@/lib/routes";
 import { useProgress } from "@/lib/store";
@@ -66,7 +66,10 @@ export const LinkList = ({ links = [], id = "link" }) =>
       {links.map(([label, href]) => {
         const testid = `${id}-${slugify(label)}`;
         if (href.startsWith("/")) return <Link key={href} to={href} className="btn btn--ghost btn--sm" data-testid={testid}>{label}</Link>;
-        const url = href.startsWith("api:") ? `${API}${href.slice(4)}` : href;
+        if (STATIC_MODE && href === "api:/sitemap.xml") return <Link key={href} to="/sitemap" className="btn btn--ghost btn--sm" data-testid={testid}>Sitemap &amp; coverage</Link>;
+        const apiPath = href.startsWith("api:") ? href.slice(4) : null;
+        const suffix = STATIC_MODE && apiPath?.startsWith("/reports/") && !apiPath.endsWith(".json") ? ".json" : "";
+        const url = apiPath ? `${API}${apiPath}${suffix}` : href;
         return <a key={href} href={url} target="_blank" rel="noopener noreferrer" className="btn btn--ghost btn--sm" data-testid={testid}>{label} <ArrowUpRight aria-hidden="true" /></a>;
       })}
     </div>

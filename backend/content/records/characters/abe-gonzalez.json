@@ -30,6 +30,15 @@
           "text": "Valentina introduces Jason and Lucia to the lawyer when they need legal assistance."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Nick Pupo as Abraham Gonzalez."
+        }
+      ]
     }
   ],
   "sources": [
@@ -40,6 +49,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

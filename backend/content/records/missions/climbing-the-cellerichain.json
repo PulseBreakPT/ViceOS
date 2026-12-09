@@ -1,275 +1,291 @@
 {
- "key": "missions",
- "slug": "climbing-the-cellerichain",
- "name": "Andy missions",
- "kicker": null,
- "summary": "5 side missions, from Chapter 3.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/track/side-missions/andy",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "At a glance",
-   "blocks": [
+  "key": "missions",
+  "slug": "climbing-the-cellerichain",
+  "name": "Andy missions",
+  "kicker": null,
+  "summary": "Andy’s Chapter 3 calls lead Lucia through an optional five-mission story, with three deliveries in its opening chapter and its own completion trophy.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/track/side-missions/andy",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [],
+  "sections": [
     {
-     "t": "facts",
-     "items": [
-      [
-       "Missions",
-       "5"
-      ],
-      [
-       "Opens",
-       "Chapter 3"
-      ],
-      [
-       "Play as",
-       "Lucia"
-      ],
-      [
-       "Trophy",
-       "Does not count"
-      ],
-      [
-       "Missable",
-       "No"
-      ],
-      [
-       "Character",
-       "Andy"
+      "title": "At a glance",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Missions",
+              "5"
+            ],
+            [
+              "Opens",
+              "Chapter 3"
+            ],
+            [
+              "Play as",
+              "Lucia"
+            ],
+            [
+              "Completion trophy",
+              "Road to Rehabilitation"
+            ],
+            [
+              "Missable",
+              "No"
+            ],
+            [
+              "Character",
+              "Andy"
+            ]
+          ]
+        }
       ]
-     ]
+    },
+    {
+      "title": "Andy walkthrough",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Stay on Lucia once Chapter 3 opens. Andy calls and then texts her Belville address; playing as Jason will not trigger her invitation."
+        },
+        {
+          "t": "sub",
+          "text": "1. Climbing the Cellerichain"
+        },
+        {
+          "t": "p",
+          "text": "The walkthrough author received the call after Mami Knows Best and Car Service. The opening job takes three deliveries, with another message between each."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "As Lucia, take Andy's call and go to her new house in Belville"
+            },
+            {
+              "title": "Meet Andy and her mentor Bailey, then open the welcome kit"
+            },
+            {
+              "title": "Deliver the first box to the backyard table at the Waning Sands house"
+            },
+            {
+              "title": "When Andy calls back, film or photograph her promo in the living room"
+            },
+            {
+              "title": "Pick up the next box and drop it at the Cellerica stall in the North Vice City market"
+            },
+            {
+              "title": "Grab the third box from Andy's garage and drive to Lakewood Way in Ambrosia"
+            },
+            {
+              "title": "Refuse the man at the door, then put the box in the real owner's garage"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Reward: Pure Manifestick, Cellerica Cap"
+        },
+        {
+          "t": "sub",
+          "text": "2. Pay the Cellerica Fee"
+        },
+        {
+          "t": "p",
+          "text": "Andy asks Lucia to pay the Cellerica initiation fee via BuckMe."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Finish all three Climbing the Cellerichain deliveries"
+            },
+            {
+              "title": "Keep playing as Lucia until Andy calls about the fee"
+            },
+            {
+              "title": "Find the task under Map > Story; it has no map marker"
+            },
+            {
+              "title": "Open BuckMe on Lucia's phone and send Andy $5,000"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Cost: $5,000 in-game; this is a fee, not a payout."
+        },
+        {
+          "t": "sub",
+          "text": "3. Peach!"
+        },
+        {
+          "t": "p",
+          "text": "Meet Andy at the Cellerica campus ahead of the initiation."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "After Andy's text, go to the Cellerica campus in Belville as Lucia and use the bench to make Andy appear"
+            },
+            {
+              "title": "Follow Andy's tour into the yoga-mat initiation room"
+            },
+            {
+              "title": "Go through the white side door and use the box of clothes to change"
+            },
+            {
+              "title": "Sit through the initiation, choosing to vape and defuse or not"
+            },
+            {
+              "title": "Ride the golf cart with Andy to a contact's mansion"
+            },
+            {
+              "title": "Go in past a contact and sit on the lobby sofa for a contact's video call"
+            },
+            {
+              "title": "Leave and return to Andy; Lucia hands her the Cloud Manifestick"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Reward: Lucia becomes a Cellerica member"
+        },
+        {
+          "t": "sub",
+          "text": "4. Read the Label"
+        },
+        {
+          "t": "p",
+          "text": "After the initiation, stay on Lucia until Cecilia gets in touch. Take the van to the marked Belville warehouse."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Visit a contact's mansion and meet a contact"
+            },
+            {
+              "title": "Take a contact's video call"
+            },
+            {
+              "title": "Recover the van from two junkies"
+            },
+            {
+              "title": "Drop it at the Belville warehouse"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Reward: Cloud Manifestick, $1,800 via BuckMe"
+        },
+        {
+          "t": "sub",
+          "text": "5. Puff Puff Pass"
+        },
+        {
+          "t": "p",
+          "text": "Cecilia’s next call opens the final job at the Paper Boys warehouse."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Meet a contact at the warehouse"
+            },
+            {
+              "title": "See how the Manifesticks are made"
+            },
+            {
+              "title": "Free Andy from the locked room"
+            },
+            {
+              "title": "Fight off the cultists"
+            },
+            {
+              "title": "Go to a contact's mansion and take her down"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Reward: $10,000 in-game and the Road to Rehabilitation trophy or achievement."
+        }
+      ]
+    },
+    {
+      "title": "What is the Andy questline about?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "An old acquaintance pulls Lucia into a wellness-product pyramid scheme."
+        }
+      ]
+    },
+    {
+      "title": "What do you get for the Andy missions?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Completing the last mission unlocks Road to Rehabilitation. The $1,800 and $10,000 in-game payouts come later in the chain; the $5,000 BuckMe payment goes out first."
+        }
+      ]
+    },
+    {
+      "title": "Does Andy count for the Strangers and Freaks trophy?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "No. The Andy chain unlocks its own trophy and does not replace one of the questlines required for Strangers & Freaks."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Andy walkthrough",
-   "blocks": [
+  ],
+  "sources": [
     {
-     "t": "p",
-     "text": "Where it starts: Belville (call and text)"
+      "name": "PowerPyx: GTA 6 All Strangers & Freaks Side Missions",
+      "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
     },
     {
-     "t": "sub",
-     "text": "1. Climbing the Cellerichain"
+      "name": "OutputLag: GTA 6 Side Missions and Strangers & Freaks List",
+      "url": "https://outputlag.com/guides/gta-6-side-missions-strangers-freaks/"
     },
     {
-     "t": "p",
-     "text": "After Mami Knows Best and Car Service, Andy texts her new Belville address."
+      "name": "GMTreks: Strangers and Freaks Guide: All Side Mission Questlines",
+      "url": "https://gmtreks.com/gta6/page/01M7QVGK6BDTA8232FS0MEXMBE"
     },
     {
-     "t": "steps",
-     "items": [
-      {
-       "title": "As Lucia, take Andy's call and go to her new house in Belville"
-      },
-      {
-       "title": "Meet Andy and her Pillar a contact, then open the Essentials Kit on the kitchen counter"
-      },
-      {
-       "title": "Deliver the first box to the backyard table at the Waning Sands house"
-      },
-      {
-       "title": "When Andy calls back, film or photograph her promo in the living room"
-      },
-      {
-       "title": "Pick up the next box and drop it at the Cellerica stall in the North Vice City market"
-      },
-      {
-       "title": "Grab the third box from Andy's garage and drive to Lakewood Way in Ambrosia"
-      },
-      {
-       "title": "Refuse the man at the door, then put the box in the real owner's garage"
-      }
-     ]
+      "name": "Grand Leonida: GTA 6 Strangers & Freaks: All Side Missions",
+      "url": "https://grandleonida.com/guides/gta-6-strangers-and-freaks/"
     },
     {
-     "t": "p",
-     "text": "Reward: Pure Manifestick, Cellerica Cap"
+      "name": "Game Checklists: All Side Missions Checklist - GTA 6",
+      "url": "https://game-checklists.com/gta6/side-missions-checklist/"
     },
     {
-     "t": "sub",
-     "text": "2. Pay the Cellerica Fee"
+      "name": "PowerPyx: Andy’s three deliveries",
+      "url": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
     },
     {
-     "t": "p",
-     "text": "Andy asks Lucia to pay the Cellerica initiation fee via BuckMe."
+      "name": "PowerPyx: BuckMe fee and call",
+      "url": "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/"
     },
     {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Finish all three Climbing the Cellerichain deliveries"
-      },
-      {
-       "title": "Keep playing as Lucia until Andy calls about the fee"
-      },
-      {
-       "title": "Find the task under Map > Story; it has no map marker"
-      },
-      {
-       "title": "Open BuckMe on Lucia's phone and send Andy $5,000"
-      }
-     ]
+      "name": "PowerPyx: Read the Label walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/"
     },
     {
-     "t": "p",
-     "text": "Reward: Costs $5,000"
-    },
-    {
-     "t": "sub",
-     "text": "3. Peach!"
-    },
-    {
-     "t": "p",
-     "text": "Meet Andy at the Cellerica campus ahead of the initiation."
-    },
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "After Andy's text, go to the Cellerica campus in Belville as Lucia and use the bench to make Andy appear"
-      },
-      {
-       "title": "Follow Andy's tour into the yoga-mat initiation room"
-      },
-      {
-       "title": "Go through the white side door and use the box of clothes to change"
-      },
-      {
-       "title": "Sit through the initiation, choosing to vape and defuse or not"
-      },
-      {
-       "title": "Ride the golf cart with Andy to a contact's mansion"
-      },
-      {
-       "title": "Go in past a contact and sit on the lobby sofa for a contact's video call"
-      },
-      {
-       "title": "Leave and return to Andy; Lucia hands her the Cloud Manifestick"
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "text": "Reward: Lucia becomes a Cellerica member"
-    },
-    {
-     "t": "sub",
-     "text": "4. Read the Label"
-    },
-    {
-     "t": "p",
-     "text": "a contact calls Lucia to her Belville mansion, then sends her after a stolen van."
-    },
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Visit a contact's mansion and meet a contact"
-      },
-      {
-       "title": "Take a contact's video call"
-      },
-      {
-       "title": "Recover the van from two junkies"
-      },
-      {
-       "title": "Drop it at the Belville warehouse"
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "text": "Reward: Cloud Manifestick, $1,800 via BuckMe"
-    },
-    {
-     "t": "sub",
-     "text": "5. Puff Puff Pass"
-    },
-    {
-     "t": "p",
-     "text": "a contact asks Lucia to fix a problem at the Paper Boys warehouse."
-    },
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Meet a contact at the warehouse"
-      },
-      {
-       "title": "See how the Manifesticks are made"
-      },
-      {
-       "title": "Free Andy from the locked room"
-      },
-      {
-       "title": "Fight off the cultists"
-      },
-      {
-       "title": "Go to a contact's mansion and take her down"
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "text": "Reward: $10,000, Hidden trophy 12"
+      "name": "PowerPyx: Final mission and trophy",
+      "url": "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"
     }
-   ]
-  },
-  {
-   "title": "What is the Andy questline about?",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "An old acquaintance pulls Lucia into a wellness-product pyramid scheme."
-    }
-   ]
-  },
-  {
-   "title": "What do you get for the Andy missions?",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Hidden trophy 12; $1,800 and $10,000 payouts; you pay a $5,000 fee"
-    }
-   ]
-  },
-  {
-   "title": "Does Andy count for the Strangers and Freaks trophy?",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "It does not count for the Strangers and Freaks trophy. Which questlines count"
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "PowerPyx: GTA 6 All Strangers & Freaks Side Missions",
-   "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
-  },
-  {
-   "name": "OutputLag: GTA 6 Side Missions and Strangers & Freaks List",
-   "url": "https://outputlag.com/guides/gta-6-side-missions-strangers-freaks/"
-  },
-  {
-   "name": "GMTreks: Strangers and Freaks Guide: All Side Mission Questlines",
-   "url": "https://gmtreks.com/gta6/page/01M7QVGK6BDTA8232FS0MEXMBE"
-  },
-  {
-   "name": "Grand Leonida: GTA 6 Strangers & Freaks: All Side Missions",
-   "url": "https://grandleonida.com/guides/gta-6-strangers-and-freaks/"
-  },
-  {
-   "name": "Game Checklists: All Side Missions Checklist - GTA 6",
-   "url": "https://game-checklists.com/gta6/side-missions-checklist/"
-  }
- ]
+  ]
 }

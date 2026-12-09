@@ -18,7 +18,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Lucia learned to defend herself from childhood. After serving time in prison, she wants to build a better life for herself and her family."
+          "text": "Lucia’s father taught her to fight when she was young. Her family’s ties to Liberty City still matter to her: her mother wanted a better life, and Lucia comes out of Leonida Penitentiary determined to pursue it on her own terms."
         }
       ]
     },
@@ -27,7 +27,16 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Her romantic and criminal partnership with Jason is at the centre of the story. Her determination to take control of her circumstances shapes their choices."
+          "text": "Rockstar frames life with Jason as a possibility Lucia can build on, not a rescue she waits for. That leaves two motives in play from the start: figuring out whether to trust him and refusing to leave her future to chance."
+        }
+      ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Manni L. Perez as Lucia Caminos."
         }
       ]
     }
@@ -44,6 +53,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ]
 }

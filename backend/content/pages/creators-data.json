@@ -3,13 +3,13 @@
   "title": "Data Downloads",
   "summary": "Where the companion's data comes from, and the reports it generates.",
   "status": "live",
-  "updated": null,
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Source datasets",
+      "heading": "Upstream datasets",
       "body": [
-        "Vehicles, weapons, cheats, trophies, missions and challenges come from GTA Town's public data files. Their licence does not allow republishing them as a standalone dataset, so download the files from GTA Town directly.",
-        "Map geometry and pins come from Open GTA 6 Map, published under CC BY 4.0."
+        "Use the original source for datasets and check its terms first. GTA Town’s website licence permits credited display but not distribution as a standalone file.",
+        "Open GTA 6 Map publishes its own map data under CC BY 4.0. That licence does not cover Rockstar images."
       ],
       "links": [
         [
@@ -19,13 +19,17 @@
         [
           "Open GTA 6 Map on GitHub",
           "https://github.com/fbritoferreira/gta6"
+        ],
+        [
+          "Data licences",
+          "/licence/data"
         ]
       ]
     },
     {
-      "heading": "Generated reports",
+      "heading": "ViceOS diagnostic reports",
       "body": [
-        "The companion generates its own machine-readable reports from the central route registry. They are free to use."
+        "These reports show route, navigation and coverage metadata for this companion. Some cite third-party references. The reports are not game-data downloads and do not grant rights to the underlying data."
       ],
       "links": [
         [

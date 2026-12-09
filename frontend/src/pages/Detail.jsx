@@ -26,7 +26,10 @@ const eyebrowFor = (e, c) => {
 export default function Detail({ route, category, slug, dynamic }) {
   const c = cat(category);
   const [prefs, setPrefs] = usePrefs();
-  const { data, error } = useApi(`/catalog/${category}/${encodeURIComponent(slug)}?spoilers=${prefs.spoilers}`);
+  const { data, error } = useApi(
+    `/catalog/${category}/${encodeURIComponent(slug)}?spoilers=${prefs.spoilers}`,
+    { keepPreviousData: false },
+  );
   const e = data?.entity?.slug === slug && data.entity.category === category ? data.entity : null;
   usePage(e ? (dynamic ? e.name : route.title) : null, e?.extra?.theme || route.theme);
   const home = dynamic ? route.path : catalogPath(category);
@@ -75,9 +78,9 @@ export default function Detail({ route, category, slug, dynamic }) {
   }
 
   const size = e.name.length <= 14 ? "d1" : e.name.length <= 30 ? "d2" : "d3";
-  const lead = e.category === "characters" ? e.subtitle : e.category === "news" ? null : e.summary;
+  const rec = e.masked ? null : data.record;
+  const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
   const block = blockFor(e);
-  const rec = data.record;
   const hasStats = c.stats && Object.keys(e.stats || {}).length > 0;
   const facets = Object.entries(e.facets || {}).filter(([k, v]) => v && c.facets.some(([key]) => key === k));
   const related = (data.related || []).filter((r) => !r.masked).slice(0, 8);
