@@ -201,6 +201,13 @@ export default function Detail({ route, category, slug, dynamic }) {
         </section>
       )}
       <VehiclePhoto key={e.slug} entity={e} record={rec} />
+      {rec?.configuration_gallery?.length > 0 && (
+        <section className="grid gap-3" aria-label="Pictured configuration">
+          <h2 className="h3">Pictured configuration</h2>
+          <Gallery images={rec.configuration_gallery} id="vehicle-configuration-gallery" cols="grid-cols-1" feature={false} />
+          <p className="xs mute m-0">{rec.configuration_gallery[0].caption} · Image © Rockstar Games</p>
+        </section>
+      )}
       <RecordSections rec={story} />
       {!story && <p className="sm soft m-0">No verified vehicle guide.</p>}
       {vehicleReference}
