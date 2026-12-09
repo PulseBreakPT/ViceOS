@@ -1,0 +1,85 @@
+{
+ "key": "vehicles",
+ "slug": "endurance-mamba-gt",
+ "name": "Endurance Mamba GT",
+ "kicker": null,
+ "summary": "The Endurance Mamba GT is Wyman’s red competition-style rebuild of the ’64 Declasse Mamba GT. A number 36 roundel and the contrasting stripes make this reward easy to tell apart from the standard coupe.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/endurance-mamba-gt",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_04.05ku1csui.4h6.jpg",
+   "alt": "Endurance Mamba GT in Rockstar’s Classic Car Collection gallery"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Find four Mamba donors",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "This is the third restoration. PowerPyx records three donor wrecks in Kelly County and a fourth in Lummox County. Several are easy to miss because they are off the road, including two search spots by water. Look for the wreck itself before opening WAiNK."
+    }
+   ]
+  },
+  {
+   "title": "Do not confuse the two listings",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "You collect the finished Endurance model from Wyman, after the scan and payment stages. The base ’64 Mamba GT entry remains useful for comparing the model, but is not the collection reward or a substitute for its four donor scans."
+    }
+   ]
+  },
+  {
+   "title": "Related model and collection",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'64 Declasse Mamba GT",
+       "text": "Base model entry",
+       "ref": [
+        "vehicles",
+        "declasse-mamba-gt-64"
+       ]
+      },
+      {
+       "title": "’67 Vapid Dominator Buggy",
+       "text": "Earlier Ultimate Edition reward that opens Wyman’s collection",
+       "ref": [
+        "vehicles",
+        "vapid-dominator-buggy-67"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: Classic Car Collection artwork",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: Wyman’s Classic Car Collection",
+   "url": "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+  },
+  {
+   "name": "PowerPyx: Find Cars for Wyman walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations"
+  },
+  {
+   "name": "Leonida Motor Club: gameplay evidence and variant names",
+   "url": "https://leonidamotorclub.com/gta-6/cars/wymans-cars/"
+  }
+ ]
+}

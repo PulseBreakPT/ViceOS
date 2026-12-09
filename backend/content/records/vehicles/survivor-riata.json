@@ -1,0 +1,85 @@
+{
+ "key": "vehicles",
+ "slug": "survivor-riata",
+ "name": "Survivor Riata",
+ "kicker": null,
+ "summary": "The Survivor Riata is the restored Vapid with a weathered cream finish and warm stripes along its doors. Wyman turns the Riata’s utility body into a named standout, not a different underlying pickup.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/survivor-riata",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_03.0~0maq32u-4ai.jpg",
+   "alt": "Survivor Riata in Rockstar’s Classic Car Collection gallery"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Trace the donor vehicles",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "In the collection, the Riata follows the Transgressor. The walkthroughs document three Riata scans in Mariana County, around Southwind, Key Lento and the Grassrivers area. One of the leads is beside an abandoned service station. Use the collection’s markers and scan the matching wrecks rather than checking unrelated Riata spawns."
+    }
+   ]
+  },
+  {
+   "title": "Finish the handoff",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Watch for Wyman’s payment request after the scans, then pick up the Survivor at the yard. Keep the reconstructed version and the ’70 base Riata separate in your garage checklist."
+    }
+   ]
+  },
+  {
+   "title": "Related model and collection",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'70 Vapid Riata",
+       "text": "Base model entry",
+       "ref": [
+        "vehicles",
+        "vapid-riata-70"
+       ]
+      },
+      {
+       "title": "’67 Vapid Dominator Buggy",
+       "text": "Earlier Ultimate Edition reward that opens Wyman’s collection",
+       "ref": [
+        "vehicles",
+        "vapid-dominator-buggy-67"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: Classic Car Collection artwork",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: Wyman’s Classic Car Collection",
+   "url": "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+  },
+  {
+   "name": "PowerPyx: Find Cars for Wyman walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations"
+  },
+  {
+   "name": "Leonida Motor Club: gameplay evidence and variant names",
+   "url": "https://leonidamotorclub.com/gta-6/cars/wymans-cars/"
+  }
+ ]
+}

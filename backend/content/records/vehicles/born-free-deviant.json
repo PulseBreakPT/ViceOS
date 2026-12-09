@@ -1,0 +1,85 @@
+{
+ "key": "vehicles",
+ "slug": "born-free-deviant",
+ "name": "Born Free Deviant",
+ "kicker": null,
+ "summary": "The Born Free Deviant closes Wyman’s collection. Its stars and red-and-white stripes make the restoration unmistakable; the Deviant script on the side links it to the ’72 Schyster base model.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/born-free-deviant",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_06.0ikq3r8wnrayv.jpg",
+   "alt": "Born Free Deviant in Rockstar’s Classic Car Collection gallery"
+  }
+ ],
+ "sections": [
+  {
+   "title": "No fifth batch of wrecks",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "This final car works differently from the preceding four. The walkthroughs document a later call from Wyman with an in-game payment request for the completed car, rather than a list of Deviant wrecks to scan. Check the message and the amount shown in your save before paying."
+    }
+   ]
+  },
+  {
+   "title": "Collect it at the yard",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "After the message and payment, collect the Born Free at Wyman’s yard. If the car is waiting but is not yet in your personal collection, follow the in-game prompt to store or register it. The standard ’72 Deviant does not count as this named restoration."
+    }
+   ]
+  },
+  {
+   "title": "Related model and collection",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'72 Schyster Deviant",
+       "text": "Base model entry",
+       "ref": [
+        "vehicles",
+        "schyster-deviant-72"
+       ]
+      },
+      {
+       "title": "’67 Vapid Dominator Buggy",
+       "text": "Earlier Ultimate Edition reward that opens Wyman’s collection",
+       "ref": [
+        "vehicles",
+        "vapid-dominator-buggy-67"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: Classic Car Collection artwork",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: Wyman’s Classic Car Collection",
+   "url": "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+  },
+  {
+   "name": "PowerPyx: Find Cars for Wyman walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations"
+  },
+  {
+   "name": "Leonida Motor Club: gameplay evidence and variant names",
+   "url": "https://leonidamotorclub.com/gta-6/cars/wymans-cars/"
+  }
+ ]
+}
