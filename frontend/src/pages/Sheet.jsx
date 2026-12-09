@@ -4,7 +4,8 @@ import { Link, useSearchParams } from "react-router-dom";
 import { Eye, Send } from "lucide-react";
 import { toast } from "sonner";
 import { http, useApi } from "@/lib/api";
-import { slugify } from "@/lib/categories";
+import { cat, slugify } from "@/lib/categories";
+import { CatalogueCard } from "@/components/EntityCard";
 import { useManifest } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
@@ -86,22 +87,21 @@ export function Sheet({ route }) {
                   )}
                 </div>
               ) : (
-                <div className="grid-auto" style={{ "--min": "19rem" }}>
+                <div className="grid-auto vehicle-grid">
                   {records.map((rec) => {
                     const slug = rec.slug || slugify(rec.name);
+                    const facts = Object.entries(rec.fields || {}).filter(([, v]) => v).slice(0, 3);
+                    const link = route.detail ? <Link to={`${route.path}/${slug}`} className="card__link" aria-label={rec.name} data-testid={`sheet-record-link-${slug}`} /> : null;
                     return (
-                      <article key={slug} className="card card--hover" data-testid={`sheet-record-${slug}`}>
-                        {rec.image && <div className="card__media aspect-[16/10]"><Img src={rec.image} w={720} alt="" className="absolute inset-0" /></div>}
-                        <div className="card__body flex-1">
-                          <div className="flex flex-wrap items-center justify-between gap-2"><Status value={rec.status || "community"} />{rec.record && <span className="chip chip--on">Full record</span>}</div>
-                          <h3 className="h3 !text-white">{rec.name}</h3>
-                          {rec.summary && <p className="sm soft line-clamp-3 m-0">{rec.summary}</p>}
-                          <div className="flex flex-wrap gap-2 mt-auto pt-2">
-                            {Object.entries(rec.fields || {}).filter(([, v]) => v).slice(0, 3).map(([k, v]) => <span key={k} className="chip chip--wrapping">{k}: {v}</span>)}
-                          </div>
+                      <CatalogueCard key={slug} name={rec.name} image={rec.image} icon={cat(route.rkey).icon}
+                        eyebrow={route.title} testId={`sheet-record-${slug}`} link={link}>
+                        {rec.summary && <p className="sm soft line-clamp-2 m-0 universal-card__summary">{rec.summary}</p>}
+                        <div className="universal-card__facts">
+                          <Status value={rec.status || "community"} />
+                          {rec.record && <span className="chip chip--on">Full record</span>}
+                          {facts.map(([k, v]) => <span key={k} className="chip chip--wrapping">{k}: {v}</span>)}
                         </div>
-                        {route.detail && <Link to={`${route.path}/${slug}`} className="card__link" aria-label={rec.name} data-testid={`sheet-record-link-${slug}`} />}
-                      </article>
+                      </CatalogueCard>
                     );
                   })}
                 </div>
