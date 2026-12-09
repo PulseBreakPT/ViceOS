@@ -31,7 +31,8 @@ export default function Catalog({ route }) {
   const category = route.entity;
   const c = cat(category);
   const paired = PAIR_CATALOGUES.has(category);
-  const gridClass = paired ? "grid-auto catalog-grid--paired" : "grid-auto";
+  const vehicles = category === "vehicles";
+  const gridClass = vehicles ? "grid-auto vehicle-grid" : paired ? "grid-auto catalog-grid--paired" : "grid-auto";
   const preset = route.preset || NONE;
   const locked = preset.map((f) => f.split(":")[0]);
   usePage(route.title, route.theme);
@@ -101,14 +102,23 @@ export default function Catalog({ route }) {
   const dockActive = dock ? filters.find((f) => f.startsWith(`${dock}:`))?.slice(dock.length + 1) : null;
   const facets = c.facets.filter(([key]) => !locked.includes(key) && Object.keys(facetMeta[key] || {}).length > 1);
 
+  const dockNav = dockValues.length > 1 && (
+    <nav className={vehicles ? "vehicle-dock" : "dock no-scrollbar"} aria-label={`Filter ${route.title}`} data-testid="catalog-dock">
+      <button type="button" aria-pressed={!dockActive} onClick={() => setFilter(dock, null, true)} data-testid="dock-all">All</button>
+      {dockValues.map((v) => (
+        <button key={v} type="button" aria-pressed={dockActive === v} onClick={() => setFilter(dock, v, true)} data-testid={`dock-${slugify(v)}`}>{v}</button>
+      ))}
+    </nav>
+  );
+
   return (
     <>
-      <div className="wrap page-head" data-testid="catalog-page">
+      <div className={`wrap page-head${vehicles ? " vehicle-catalogue" : ""}`} data-testid="catalog-page">
         <PageHead route={route} count={route.count} />
         {route.note && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{route.note}</Notice>}
         {c.partial && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{c.partial}</Notice>}
 
-        <div ref={top} className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]">
+        <div ref={top} className={`flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]${vehicles ? " vehicle-toolbar" : ""}`}>
           <label className="relative flex-1 min-w-[13rem] max-w-[28rem]">
             <span className="sr-only">Search {route.title}</span>
             <Search className="absolute left-[1.1rem] top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--t-300)]" aria-hidden="true" />
@@ -143,6 +153,7 @@ export default function Catalog({ route }) {
             <button type="button" className="chip" style={{ background: "transparent" }} onClick={clear} data-testid="catalog-clear-filters">Clear all</button>
           </div>
         )}
+        {vehicles && dockNav}
         <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" aria-live="polite" data-testid="catalog-result-count">
           {fresh ? `${fresh.total.toLocaleString()} ${fresh.total === 1 ? "result" : "results"}` : "Loading…"}
           {q && c.spoilers && !prefs.spoilers ? " · entries hidden as spoilers are left out of search" : ""}
@@ -150,7 +161,7 @@ export default function Catalog({ route }) {
 
         {!fresh && (
           <div className={gridClass} style={{ "--min": MIN[c.layout] }}>
-            {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${SKELETON[c.layout]}`} />)}
+            {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${vehicles ? "vehicle-skeleton" : SKELETON[c.layout]}`} />)}
           </div>
         )}
         {fresh && fresh.total === 0 && (
@@ -166,14 +177,7 @@ export default function Catalog({ route }) {
         {fresh && <Pager page={fresh.page} pages={fresh.pages} onPage={onPage} />}
       </div>
 
-      {dockValues.length > 1 && (
-        <nav className="dock no-scrollbar" aria-label={`Filter ${route.title}`} data-testid="catalog-dock">
-          <button type="button" aria-pressed={!dockActive} onClick={() => setFilter(dock, null, true)} data-testid="dock-all">All</button>
-          {dockValues.map((v) => (
-            <button key={v} type="button" aria-pressed={dockActive === v} onClick={() => setFilter(dock, v, true)} data-testid={`dock-${slugify(v)}`}>{v}</button>
-          ))}
-        </nav>
-      )}
+      {!vehicles && dockNav}
 
       <Dialog.Root open={sheet} onOpenChange={setSheet}>
         <Dialog.Portal>
