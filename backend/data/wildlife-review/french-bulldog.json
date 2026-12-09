@@ -1,0 +1,21 @@
+{
+  "name": "French Bulldog",
+  "slug": "french-bulldog",
+  "group": "Cats & Dogs",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-cats-dogs/",
+      "locus": "Cats & Dogs roster: French Bulldog"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Cats & Dogs: French Bulldog"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Belgian Malinois",
+  "slug": "belgian-malinois",
+  "group": "Cats & Dogs",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-cats-dogs/",
+      "locus": "Cats & Dogs roster: Belgian Malinois"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Cats & Dogs: Belgian Malinois"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

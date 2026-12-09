@@ -1,0 +1,21 @@
+{
+  "name": "Green Tree Frog",
+  "slug": "green-tree-frog",
+  "group": "Reptiles & Amphibians",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-reptiles-amphibians/",
+      "locus": "Reptiles & Amphibians roster: Green Tree Frog"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Reptiles & Amphibians: Green Tree Frog"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

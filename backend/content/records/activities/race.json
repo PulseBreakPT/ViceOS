@@ -1,0 +1,60 @@
+{
+  "key": "activities",
+  "slug": "race",
+  "name": "Races",
+  "kicker": "Racing",
+  "summary": "Unique race wins and gold challenge medals are tracked separately in the 100% checklist.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Unique Races Won",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "locus": "Unique Races Won",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Win 30 distinct races",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The documented race target is any 30 of the 40 unique events. The Activities map filter helps find races, but an event appearing on the map is not equivalent to a recorded win.",
+          "claim_source": {
+            "name": "PowerPyx: Unique Races Won",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Unique Races Won",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Chase gold separately",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The gold-medal objective is 10 out of 13 Race Challenge golds. Check both goals independently instead of assuming ordinary wins complete the medal requirement.",
+          "claim_source": {
+            "name": "PowerPyx: Race Challenge Gold Medals",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Race Challenge Gold Medals",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Unique Races Won",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "locus": "Unique Races Won",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

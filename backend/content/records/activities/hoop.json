@@ -1,0 +1,44 @@
+{
+  "key": "activities",
+  "slug": "hoop",
+  "name": "Basketball hoops",
+  "kicker": "Sports",
+  "summary": "The checklist asks for 90 successful hoops out of 100 locations.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Basketball Hoops completion",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "locus": "Basketball Hoops completion",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Keep the location distinct from the hoop",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the markers to find the spots, then check the in-game counter after you score. Repeating shots on a hoop already credited is not a substitute for finding a new one.",
+          "claim_source": {
+            "name": "PowerPyx: Basketball Hoops completion",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Basketball Hoops completion",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Basketball Hoops completion",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "locus": "Basketball Hoops completion",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

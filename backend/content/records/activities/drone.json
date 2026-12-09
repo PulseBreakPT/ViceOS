@@ -1,0 +1,67 @@
+{
+  "key": "activities",
+  "slug": "drone",
+  "name": "Drone time trials",
+  "kicker": "Exploration",
+  "summary": "The documented 100% target is to finish all 42 Top Fun Drone time trials.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Top Fun race locations and par times",
+    "url": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
+    "locus": "Top Fun race locations and par times",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Confirm a completed run",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A discovered race marker only tells you where to begin. Fly the course and check the event result so you do not mistake discovering its marker for completing it.",
+          "claim_source": {
+            "name": "PowerPyx: Top Fun race locations and par times",
+            "url": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
+            "locus": "Top Fun race locations and par times",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Read the right counter",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The drone requirement is separate from the Unique Races and gold race challenges. Completing a road, off-road or sea race does not fill the drone counter.",
+          "claim_source": {
+            "name": "PowerPyx: Drone Time Trials and Unique Races",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Drone Time Trials and Unique Races",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Top Fun race locations and par times",
+      "url": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
+      "locus": "Top Fun race locations and par times",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: Drone Time Trials and Unique Races",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "locus": "Drone Time Trials and Unique Races",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}
