@@ -1,26 +1,34 @@
 {
   "path": "/news/industry",
   "title": "Industry",
-  "summary": "Industry coverage.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Platform announcements and verified availability updates for Grand Theft Auto VI.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Latest",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "Archive",
-      "status": "unknown",
-      "body": []
+      "heading": "December 8: GTA VI streaming reaches Samsung TVs",
+      "status": "official",
+      "body": [
+        "Xbox announced that GTA VI can be played through the Xbox app on selected Samsung TVs without connecting a console. Its guidance covers compatible models from 2021 onward; not every Samsung TV from that period is supported.",
+        "Players need an Xbox copy of the game, a compatible controller and an internet connection. If the account already owns the Xbox version, the TV does not need a second game purchase. Cloud options depend on the device and market; Xbox’s ad-supported option does not include ownership of the game."
+      ],
+      "links": [
+        [
+          "Compare cloud, Remote Play and native versions",
+          "/guides/pc-version"
+        ],
+        [
+          "Read the Xbox announcement",
+          "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+        ]
+      ]
     }
   ],
-  "sources": [],
-  "fields": [
-    "Date",
-    "Summary",
-    "Source link"
+  "sources": [
+    {
+      "name": "Xbox Wire: Samsung streaming announcement, December 8, 2026",
+      "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+    }
   ],
   "groups": [],
   "records": [],

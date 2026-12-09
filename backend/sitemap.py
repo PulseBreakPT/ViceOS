@@ -111,6 +111,7 @@ for _slug, _title, _kw in [("beginners-guide", "Beginner's Guide", {}), ("gear",
     guide_leads = {
         "best-settings": "Find settings for clearer subtitles, a more readable HUD, a steadier camera and more usable audio.",
         "controls": "Find the built-in controller layouts, tune sticks and reduce long or repeated button inputs.",
+        "pc-version": "Rockstar lists PS5 and Xbox Series X|S. See how streaming differs from running GTA VI natively on a PC.",
     }
     sheet(f"/guides/{_slug}", _title, "guides", "guide", guide_leads.get(_slug, ""), **_kw)
 # ---- STORY
@@ -141,7 +142,7 @@ for _path, _title, _blurb in [("/updates", "Updates", "Title updates and what ea
                               ("/bugs", "Bugs", "Known bugs and workarounds."), ("/fixes", "Fixes", "Bugs that have been fixed, and in which update."),
                               ("/news/rumours", "Rumours", "Leaks and rumours, always labelled as speculative."), ("/reviews", "Reviews", "Critic and user scores."),
                               ("/sales", "Sales", "Copies sold and revenue."), ("/records", "Records", "Launch and industry records."),
-                              ("/news/community", "Community", "Stories from the community."), ("/news/industry", "Industry", "Industry coverage.")]:
+                              ("/news/community", "Community", "Stories from the community."), ("/news/industry", "Industry", "Platform announcements and verified availability updates for Grand Theft Auto VI.")]:
     sheet(_path, _title, "news", "feed", _blurb, fields=["Date", "Summary", "Source link"])
 # ---- TOOLS
 r("/tools", "Tools", "tools", "hub", "Every interactive tool in one place.",
@@ -440,7 +441,7 @@ def answers(ents, pins, off, meta):
     mt, tg = f["missions"]["type"], f["trophies"]["grade"]
     fast, hard = top("vehicles", "speed"), top("weapons", "damage")
     qa = [("When did Grand Theft Auto VI come out?", f"Rockstar lists a release date of {off['home']['release']} for {' and '.join(off['home']['platforms'])}.", "/news", rs, "official"),
-          ("Is Grand Theft Auto VI on PC?", f"Rockstar's site lists {' and '.join(off['home']['platforms'])}. A PC version is not listed in the sources tracked here.", "/guides/pc-version", rs, "unknown"),
+          ("Is Grand Theft Auto VI on PC?", "Rockstar lists PS5 and Xbox Series X|S. Remote Play or cloud streaming can use other screens but does not confirm a native PC release.", "/guides/pc-version", rs, "official"),
           ("Who are the protagonists?", "Jason Duval and Lucia Caminos.", "/more/characters", rs, "official"),
           ("What regions make up Leonida?", ", ".join(x["name"] for x in off["regions"]) + ".", "/locations/region", rs, "official"),
           ("How many vehicles are in the game?", f"The database lists {c['vehicles']} vehicles across {len(f['vehicles']['type'])} types and {len(f['vehicles']['class'])} classes.", "/garage/vehicles", gt, "community"),

@@ -1,25 +1,77 @@
 {
   "path": "/guides/pc-version",
   "title": "PC Version",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Rockstar lists PS5 and Xbox Series X|S. See how streaming differs from running GTA VI natively on a PC.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Native PC release",
+      "status": "official",
+      "body": [
+        "Rockstar lists PS5 and Xbox Series X|S for GTA VI. As of December 9, 2026, the official platform guide does not list a native Windows version, release date or PC specs. A stream playing on a laptop is not a Windows installation."
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Stream from a console you own",
+      "status": "official",
+      "body": [
+        "With PlayStation Remote Play or Xbox Remote Play, your own PS5 or Xbox Series X|S runs the console game and sends the picture to a supported device. Setup depends on your console and network.",
+        "A laptop or handheld PC can be the receiving screen. It does not need a native GTA VI install for this method."
+      ],
+      "links": [
+        [
+          "Xbox Remote Play setup",
+          "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/"
+        ],
+        [
+          "PlayStation Remote Play setup",
+          "https://www.playstation.com/en-us/remote-play/"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Stream from the cloud",
+      "status": "official",
+      "body": [
+        "Xbox Cloud Gaming runs the game on Microsoft’s servers. Check whether GTA VI is available to stream on your device and account. Xbox lists cloud play on Xbox One, but that is not a native Xbox One release.",
+        "PlayStation lists GTA VI cloud streaming on PS5 and PlayStation Portal with PlayStation Plus Premium. This is separate from using Remote Play to stream from your own PS5. Library eligibility and regional availability still apply."
+      ]
+    },
+    {
+      "heading": "Supported Samsung TVs",
+      "status": "official",
+      "body": [
+        "On December 8, Xbox announced that some Samsung Smart TVs can stream GTA VI through the Xbox app without a console. Ownership of the Xbox game is still required. Supported TV models, regional access and cloud-play options can differ."
+      ],
+      "links": [
+        [
+          "Read the industry update",
+          "/news/industry"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI platforms and versions",
+      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+      "name": "Xbox Wire: Cloud Gaming and Remote Play",
+      "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/"
+    },
+    {
+      "name": "PlayStation: GTA VI platform features",
+      "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+    },
+    {
+      "name": "PlayStation Support: Portal cloud streaming",
+      "url": "https://www.playstation.com/en-us/support/subscriptions/psportal-cloud-game-streaming/"
+    },
+    {
+      "name": "Xbox Wire: GTA VI on Samsung Smart TVs",
+      "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+    }
+  ]
 }
