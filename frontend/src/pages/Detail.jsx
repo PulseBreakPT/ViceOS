@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { VehiclePhoto } from "@/components/VehiclePhoto";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
@@ -306,7 +307,7 @@ export default function Detail({ route, category, slug, dynamic }) {
       <header className="wrap page-head head">
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
         <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
-        <h1 className={`${size} mt-[calc(var(--u)*3)] max-w-[18ch]`} data-testid="detail-title">{e.name}</h1>
+        <div className="flex items-start justify-between gap-3 mt-[calc(var(--u)*3)]"><h1 className={`${size} max-w-[18ch] min-w-0`} data-testid="detail-title">{e.name}</h1><TierBadge entity={e} large /></div>
         {!vehicle && lead && <p className="lead mt-[calc(var(--u)*6)] max-w-[30ch]" data-testid="detail-lead">{lead}</p>}
         <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
           {!e.masked && <FavButton entity={e} size="md" />}
