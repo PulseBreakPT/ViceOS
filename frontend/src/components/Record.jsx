@@ -139,7 +139,7 @@ export const RecordSource = ({ rec }) =>
   rec ? (
     <div className="card p-[calc(var(--u)*5)] gap-3" data-testid="record-source">
       <Status value={rec.status} testid="record-source-status" />
-      <p className="sm soft m-0">{rec.status === "speculative" ? "Reported, not confirmed. Treat everything on this record as a claim." : "Community-sourced record. It can be corrected over time."}</p>
+      <p className="sm soft m-0">{rec.verification_note || (rec.status === "official" ? "Confirmed by an official source." : rec.status === "speculative" ? "Reported, not confirmed. Treat everything on this record as a claim." : "Community-sourced record. It can be corrected over time.")}</p>
       <Credit source={rec.source} />
       {(rec.credits || []).map((c) => <a key={c.url} className="credit" href={c.url} target="_blank" rel="noopener noreferrer">{c.name} · {c.licence}</a>)}
       {rec.checked && <span className="xs mute">Checked {rec.checked}</span>}
