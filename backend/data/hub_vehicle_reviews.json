@@ -1,0 +1,1366 @@
+{
+  "schema_version": 1,
+  "game": "gta-vi",
+  "checked": "2026-12-09",
+  "hub_commit": "fa199cc412d1ef2db51bf594ffde01d658455d64",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "licensed_source": "https://leonidabay.com/datos/vehiculos.json",
+  "licensed_snapshot": "2026-12-08",
+  "licensed_sha256": "9413b544f6b03388891eacf505a49327571ef7c5e69bc29edc82963cb2b8d92f",
+  "vehicles": [
+    {
+      "slug": "airgator-airboat-09",
+      "name": "Airgator Airboat 09",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/airgator-airboat-09",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+    },
+    {
+      "slug": "albany-buccaneer-65",
+      "name": "'65 Albany Buccaneer",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/albany-buccaneer-65",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "albany-devanity-59",
+      "name": "'59 Albany Devanity",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/albany-devanity-59",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "albany-emperor-85",
+      "name": "'85 Albany Emperor",
+      "group": "Sedans",
+      "hub_path": "/vehicles/albany-emperor-85",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "slug": "albany-manana-77",
+      "name": "'77 Albany Manana",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/albany-manana-77",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "annis-elegy-90",
+      "name": "'90 Annis Elegy",
+      "group": "Coupes",
+      "hub_path": "/vehicles/annis-elegy-90",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "annis-hellion-95",
+      "name": "'95 Annis Hellion",
+      "group": "SUVs",
+      "hub_path": "/vehicles/annis-hellion-95",
+      "roster": "https://www.powerpyx.com/gta-6-all-suvs/"
+    },
+    {
+      "slug": "ascot-paragon",
+      "name": "Ascot Paragon",
+      "group": "Coupes",
+      "hub_path": "/vehicles/ascot-paragon",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/paragon-r-2",
+        "location": "Bayside, Gloriana Key, Southside",
+        "inspiration": "2018 Bentley Continental GT",
+        "fee": 31400
+      }
+    },
+    {
+      "slug": "b3000-excavator",
+      "name": "B3000 Excavator",
+      "group": "Industrial Vehicles",
+      "hub_path": "/vehicles/b3000-excavator",
+      "roster": "https://www.powerpyx.com/gta-6-all-industrial-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/b3000-excavator",
+        "location": "Waning Sands, Hamlet, Mariana County",
+        "inspiration": "Liebherr R954B HD-S and Samsung SE280LC-2",
+        "fee": null
+      }
+    },
+    {
+      "slug": "benefactor-schutzen",
+      "name": "Benefactor Schutzen",
+      "group": "Coupes",
+      "hub_path": "/vehicles/benefactor-schutzen",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/schutzen",
+        "location": null,
+        "inspiration": "Vision Mercedes-Maybach 6 Cabriolet",
+        "fee": 31750
+      }
+    },
+    {
+      "slug": "bf-bandito-77",
+      "name": "'77 BF Bandito",
+      "group": "Off-Road Vehicles",
+      "hub_path": "/vehicles/bf-bandito-77",
+      "roster": "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+    },
+    {
+      "slug": "bf-injection-73",
+      "name": "'73 BF Injection",
+      "group": "Off-Road Vehicles",
+      "hub_path": "/vehicles/73-bf-injection",
+      "roster": "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+    },
+    {
+      "slug": "blade-500",
+      "name": "Blade 500",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/blade-500",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+    },
+    {
+      "slug": "bottcher-015a",
+      "name": "Bottcher 015A",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/bottcher-015a",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/015a",
+        "location": "VC International Airport, Goose Key",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "bottcher-020",
+      "name": "Bottcher 020",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/bottcher-020",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/020",
+        "location": "VC International Airport",
+        "inspiration": "Boeing 747-400, 747-8I",
+        "fee": null
+      }
+    },
+    {
+      "slug": "bottcher-buzzard",
+      "name": "Bottcher Buzzard",
+      "group": "Military Vehicles",
+      "hub_path": "/vehicles/bottcher-buzzard",
+      "roster": "https://www.powerpyx.com/gta-6-all-military-vehicles/"
+    },
+    {
+      "slug": "bottcher-duster",
+      "name": "Bottcher Duster",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/bottcher-duster",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "slug": "bravado-aphid",
+      "name": "Bravado Aphid",
+      "group": "Bikes",
+      "hub_path": "/vehicles/bravado-aphid",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/aphid",
+        "location": "Thrillbilly Mud Club",
+        "inspiration": null,
+        "fee": 900
+      }
+    },
+    {
+      "slug": "bravado-bison-900-95",
+      "name": "'95 Bravado Bison 900",
+      "group": "Pickups",
+      "hub_path": "/vehicles/bravado-bison-900-95",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/"
+    },
+    {
+      "slug": "bravado-gauntlet-custom-69",
+      "name": "'69 Bravado Gauntlet Custom",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/bravado-gauntlet-custom-69",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "bravado-youga-74",
+      "name": "'74 Bravado Youga",
+      "group": "Vans",
+      "hub_path": "/vehicles/bravado-youga-74",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/"
+    },
+    {
+      "slug": "bravado-youga-xl-79",
+      "name": "'79 Bravado Youga XL",
+      "group": "Vans",
+      "hub_path": "/vehicles/bravado-youga-xl-79",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/"
+    },
+    {
+      "slug": "brute-rental-bus",
+      "name": "Brute Rental Bus",
+      "group": "Transport Vehicles",
+      "hub_path": "/vehicles/brute-rental-bus",
+      "roster": "https://www.powerpyx.com/gta-6-all-transport-vehicles/"
+    },
+    {
+      "slug": "brute-ripley",
+      "name": "Brute Ripley",
+      "group": "Utility Vehicles",
+      "hub_path": "/vehicles/brute-ripley",
+      "roster": "https://www.powerpyx.com/gta-6-all-utility-vehicles/"
+    },
+    {
+      "slug": "brute-taco-van",
+      "name": "Brute Taco Van",
+      "group": "Utility Vehicles",
+      "hub_path": "/vehicles/brute-taco-van",
+      "roster": "https://www.powerpyx.com/gta-6-all-utility-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/taco-van",
+        "location": "VC International Airport",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "buckingham-jubilee",
+      "name": "Buckingham Jubilee",
+      "group": "SUVs",
+      "hub_path": "/vehicles/buckingham-jubilee",
+      "roster": "https://www.powerpyx.com/gta-6-all-suvs/"
+    },
+    {
+      "slug": "buckingham-maverick",
+      "name": "Buckingham Maverick",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/buckingham-maverick",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "slug": "buckingham-shamal",
+      "name": "Buckingham Shamal",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/buckingham-shamal",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/shamal",
+        "location": "VC International Airport, Belville",
+        "inspiration": "Learjet 45",
+        "fee": null
+      }
+    },
+    {
+      "slug": "buckingham-supervolito",
+      "name": "Buckingham SuperVolito",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/buckingham-supervolito",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/supervolito",
+        "location": "Tequesta, Vice Beach",
+        "inspiration": "Eurocopter EC145",
+        "fee": null
+      }
+    },
+    {
+      "slug": "buckingham-swift",
+      "name": "Buckingham Swift",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/buckingham-swift",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "slug": "buckingham-windsor-drop",
+      "name": "Buckingham Windsor Drop",
+      "group": "Coupes",
+      "hub_path": "/vehicles/buckingham-windsor-drop",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "calder-marquis",
+      "name": "Calder Marquis",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/calder-marquis",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+    },
+    {
+      "slug": "canis-crawler-82",
+      "name": "'82 Canis Crawler",
+      "group": "SUVs",
+      "hub_path": "/vehicles/canis-crawler-82",
+      "roster": "https://www.powerpyx.com/gta-6-all-suvs/"
+    },
+    {
+      "slug": "cartright-biff",
+      "name": "Cartright Biff",
+      "group": "Trucks",
+      "hub_path": "/vehicles/cartright-biff",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/"
+    },
+    {
+      "slug": "cartright-hauler",
+      "name": "Cartright Hauler",
+      "group": "Trucks",
+      "hub_path": "/vehicles/cartright-hauler",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/"
+    },
+    {
+      "slug": "classique-stallion-68",
+      "name": "'68 Classique Stallion",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/classique-stallion-68",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "decker-crake",
+      "name": "Decker Crake",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/decker-crake",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/crake",
+        "location": "Downtown, Peacock Bay, Washington Beach",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "declasse-ambulance",
+      "name": "Declasse Ambulance",
+      "group": "Emergency Vehicles",
+      "hub_path": "/vehicles/declasse-ambulance",
+      "roster": "https://www.powerpyx.com/gta-6-all-emergency-vehicles/"
+    },
+    {
+      "slug": "declasse-bobcat-500-55",
+      "name": "'55 Declasse Bobcat 500",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/declasse-bobcat-500-55",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "declasse-bobcat-xl-84",
+      "name": "'84 Declasse Bobcat XL",
+      "group": "Pickups",
+      "hub_path": "/vehicles/declasse-bobcat-xl-84",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/"
+    },
+    {
+      "slug": "declasse-burrito-98",
+      "name": "'98 Declasse Burrito",
+      "group": "Vans",
+      "hub_path": "/vehicles/declasse-burrito-98",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/"
+    },
+    {
+      "slug": "declasse-granger",
+      "name": "Declasse Granger",
+      "group": "SUVs",
+      "hub_path": "/vehicles/declasse-granger",
+      "roster": "https://www.powerpyx.com/gta-6-all-suvs/"
+    },
+    {
+      "slug": "declasse-granger-3600lx",
+      "name": "Declasse Granger 3600LX",
+      "group": "SUVs",
+      "hub_path": "/vehicles/declasse-granger-3600lx",
+      "roster": "https://www.powerpyx.com/gta-6-all-suvs/"
+    },
+    {
+      "slug": "declasse-mamba-gt-64",
+      "name": "'64 Declasse Mamba GT",
+      "group": "Sports Cars",
+      "hub_path": "/vehicles/declasse-mamba-gt-64",
+      "roster": "https://www.powerpyx.com/gta-6-all-sports-cars/"
+    },
+    {
+      "slug": "declasse-parkland-71",
+      "name": "'71 Declasse Parkland",
+      "group": "Sedans",
+      "hub_path": "/vehicles/declasse-parkland-71",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "slug": "declasse-picador-72",
+      "name": "'72 Declasse Picador",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/declasse-picador-72",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "declasse-rancher-86",
+      "name": "'86 Declasse Rancher",
+      "group": "Pickups",
+      "hub_path": "/vehicles/declasse-rancher-86",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/"
+    },
+    {
+      "slug": "declasse-tulip-72",
+      "name": "'72 Declasse Tulip",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/declasse-tulip-72",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "declasse-tulip-m-100-78",
+      "name": "'78 Declasse Tulip M-100",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/declasse-tulip-m-100-78",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "declasse-vamos-74",
+      "name": "'74 Declasse Vamos",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/declasse-vamos-74",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "declasse-walton-81",
+      "name": "'81 Declasse Walton",
+      "group": "Pickups",
+      "hub_path": "/vehicles/declasse-walton-81",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/"
+    },
+    {
+      "slug": "declasse-yosemite-67",
+      "name": "'67 Declasse Yosemite",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/declasse-yosemite-67",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "del-perro-scorcher",
+      "name": "Del Perro Scorcher",
+      "group": "Bikes",
+      "hub_path": "/vehicles/del-perro-scorcher",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "dingus-como",
+      "name": "Dingus Como",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/dingus-como",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+    },
+    {
+      "slug": "dinka-blista-85",
+      "name": "'85 Dinka Blista",
+      "group": "Coupes",
+      "hub_path": "/vehicles/dinka-blista-85",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "dump",
+      "name": "Dump",
+      "group": "Industrial Vehicles",
+      "hub_path": "/vehicles/dump",
+      "roster": "https://www.powerpyx.com/gta-6-all-industrial-vehicles/"
+    },
+    {
+      "slug": "dundreary-arcturus-93",
+      "name": "'93 Dundreary Arcturus",
+      "group": "Coupes",
+      "hub_path": "/vehicles/dundreary-arcturus-93",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "dundreary-chino-65",
+      "name": "'65 Dundreary Chino",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/dundreary-chino-65",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "emperor-sultan",
+      "name": "Emperor Sultan",
+      "group": "Sports Cars",
+      "hub_path": "/vehicles/emperor-sultan",
+      "roster": "https://www.powerpyx.com/gta-6-all-sports-cars/"
+    },
+    {
+      "slug": "endurex-aerobike",
+      "name": "Endurex Aerobike",
+      "group": "Bikes",
+      "hub_path": "/vehicles/endurex-aerobike",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/aerobike",
+        "location": "Downtown, Vice Beach, Port Vice City",
+        "inspiration": "Pinarello Dogma",
+        "fee": null
+      }
+    },
+    {
+      "slug": "gallivanter-baller",
+      "name": "Gallivanter Baller",
+      "group": "SUVs",
+      "hub_path": "/vehicles/gallivanter-baller",
+      "roster": "https://www.powerpyx.com/gta-6-all-suvs/"
+    },
+    {
+      "slug": "granforma-zorrusso",
+      "name": "Granforma Zorrusso",
+      "group": "Supercars",
+      "hub_path": "/vehicles/granforma-zorrusso",
+      "roster": "https://www.powerpyx.com/gta-6-all-supercars/"
+    },
+    {
+      "slug": "hauners-apc",
+      "name": "Hauners APC",
+      "group": "Military Vehicles",
+      "hub_path": "/vehicles/hauners-apc",
+      "roster": "https://www.powerpyx.com/gta-6-all-military-vehicles/"
+    },
+    {
+      "slug": "hauners-brigade",
+      "name": "Hauners Brigade",
+      "group": "Emergency Vehicles",
+      "hub_path": "/vehicles/hauners-brigade",
+      "roster": "https://www.powerpyx.com/gta-6-all-emergency-vehicles/"
+    },
+    {
+      "slug": "hauners-cargobob",
+      "name": "Hauners Cargobob",
+      "group": "Military Vehicles",
+      "hub_path": "/vehicles/hauners-cargobob",
+      "roster": "https://www.powerpyx.com/gta-6-all-military-vehicles/"
+    },
+    {
+      "slug": "hauners-p-996-lazer",
+      "name": "Hauners P-996 LAZER",
+      "group": "Military Vehicles",
+      "hub_path": "/vehicles/hauners-p-996-lazer",
+      "roster": "https://www.powerpyx.com/gta-6-all-military-vehicles/"
+    },
+    {
+      "slug": "hauners-ridgway",
+      "name": "Hauners Ridgway",
+      "group": "Military Vehicles",
+      "hub_path": "/vehicles/hauners-ridgway",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/ridgway",
+        "location": "Mariana County",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "hulls-pontoon",
+      "name": "Hulls Pontoon",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/hulls-pontoon",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/pontoon",
+        "location": "Balsero, Goose Key, Dalton Island",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "hulls-seacab",
+      "name": "Hulls Seacab",
+      "group": "Transport Vehicles",
+      "hub_path": "/vehicles/hulls-seacab",
+      "roster": "https://www.powerpyx.com/gta-6-all-transport-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/seacab",
+        "location": "Kelly County, Grassrivers",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "hvy-wastelander",
+      "name": "HVY Wastelander",
+      "group": "Off-Road Vehicles",
+      "hub_path": "/vehicles/hvy-wastelander",
+      "roster": "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+    },
+    {
+      "slug": "imponte-phoenix-77",
+      "name": "'77 Imponte Phoenix",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/imponte-phoenix-77",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "imponte-ruiner-82",
+      "name": "'82 Imponte Ruiner",
+      "group": "Coupes",
+      "hub_path": "/vehicles/imponte-ruiner-82",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "interstate-stockade-99",
+      "name": "'99 Interstate Stockade",
+      "group": "Emergency Vehicles",
+      "hub_path": "/vehicles/interstate-stockade-99",
+      "roster": "https://www.powerpyx.com/gta-6-all-emergency-vehicles/"
+    },
+    {
+      "slug": "interstate-yankee-80",
+      "name": "'80 Interstate Yankee",
+      "group": "Utility Vehicles",
+      "hub_path": "/vehicles/interstate-yankee-80",
+      "roster": "https://www.powerpyx.com/gta-6-all-utility-vehicles/"
+    },
+    {
+      "slug": "invetero-coquette",
+      "name": "Invetero Coquette",
+      "group": "Sports Cars",
+      "hub_path": "/vehicles/invetero-coquette",
+      "roster": "https://www.powerpyx.com/gta-6-all-sports-cars/"
+    },
+    {
+      "slug": "invetero-coquette-64",
+      "name": "'64 Invetero Coquette",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/invetero-coquette-64",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "invetero-coquette-d10",
+      "name": "Invetero Coquette D10",
+      "group": "Sports Cars",
+      "hub_path": "/vehicles/invetero-coquette-d10",
+      "roster": "https://www.powerpyx.com/gta-6-all-sports-cars/"
+    },
+    {
+      "slug": "jack-sheepe-fieldmaster-99",
+      "name": "'99 Jack Sheepe Fieldmaster",
+      "group": "Industrial Vehicles",
+      "hub_path": "/vehicles/jack-sheepe-fieldmaster-99",
+      "roster": "https://www.powerpyx.com/gta-6-all-industrial-vehicles/"
+    },
+    {
+      "slug": "jobuilt-mb2-10",
+      "name": "JoBuilt MB2-10",
+      "group": "Trucks",
+      "hub_path": "/vehicles/jobuilt-mb2-10",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/mb2-10",
+        "location": "Leonard County, Ambrosia, Stockyard",
+        "inspiration": "Freightliner M2",
+        "fee": null
+      }
+    },
+    {
+      "slug": "jobuilt-phantom-custom-81",
+      "name": "'81 JoBuilt Phantom Custom",
+      "group": "Trucks",
+      "hub_path": "/vehicles/jobuilt-phantom-custom-81",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/"
+    },
+    {
+      "slug": "jobuilt-rubble",
+      "name": "JoBuilt Rubble",
+      "group": "Trucks",
+      "hub_path": "/vehicles/jobuilt-rubble",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/rubble",
+        "location": "Mariana County, VC International Airport, Waning Sands",
+        "inspiration": "Peterbilt 359 EXHD",
+        "fee": null
+      }
+    },
+    {
+      "slug": "karin-contender",
+      "name": "Karin Contender",
+      "group": "Pickups",
+      "hub_path": "/vehicles/karin-contender",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/"
+    },
+    {
+      "slug": "karin-feroci-98",
+      "name": "'98 Karin Feroci",
+      "group": "Sedans",
+      "hub_path": "/vehicles/karin-feroci-98",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "slug": "karin-futo-85",
+      "name": "'85 Karin Futo",
+      "group": "Coupes",
+      "hub_path": "/vehicles/karin-futo-85",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "karin-rebel-84",
+      "name": "'84 Karin Rebel",
+      "group": "Pickups",
+      "hub_path": "/vehicles/karin-rebel-84",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/"
+    },
+    {
+      "slug": "lapwing-300-h",
+      "name": "Lapwing 300-H",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/lapwing-300-h",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "slug": "lapwing-mallard",
+      "name": "Lapwing Mallard",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/lapwing-mallard",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "slug": "lapwing-mammatus",
+      "name": "Lapwing Mammatus",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/lapwing-mammatus",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "slug": "lapwing-nimbus",
+      "name": "Lapwing Nimbus",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/lapwing-nimbus",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "slug": "lapwing-streamer-216-c",
+      "name": "Lapwing Streamer 216-C",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/lapwing-streamer-216-c",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/streamer216-2",
+        "location": "VC International Airport, Leonard County",
+        "inspiration": "de Havilland Canada DHC-6 Twin Otter",
+        "fee": null
+      }
+    },
+    {
+      "slug": "lcc-avarus",
+      "name": "LCC Avarus",
+      "group": "Bikes",
+      "hub_path": "/vehicles/lcc-avarus",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "lifta",
+      "name": "Lifta",
+      "group": "Utility Vehicles",
+      "hub_path": "/vehicles/lifta",
+      "roster": "https://www.powerpyx.com/gta-6-all-utility-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/lifta",
+        "location": "Port Gellhorn, Port Vice City, Balsero",
+        "inspiration": "Yale Forklift truck model (Yale GLP060VX)",
+        "fee": null
+      }
+    },
+    {
+      "slug": "lure-predator-l20s",
+      "name": "Lure Predator L20S",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/lure-predator-l20s",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+    },
+    {
+      "slug": "lure-predator-l35p",
+      "name": "Lure Predator L35P",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/lure-predator-l35p",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/l35p",
+        "location": "Peacock Bay, Vice-Dale County, Bayside",
+        "inspiration": "Contender 25T and Contender 24S boat",
+        "fee": null
+      }
+    },
+    {
+      "slug": "maibatsu-caddy",
+      "name": "Maibatsu Caddy",
+      "group": "Utility Vehicles",
+      "hub_path": "/vehicles/maibatsu-caddy",
+      "roster": "https://www.powerpyx.com/gta-6-all-utility-vehicles/"
+    },
+    {
+      "slug": "maibatsu-caddy-82",
+      "name": "'82 Maibatsu Caddy",
+      "group": "Utility Vehicles",
+      "hub_path": "/vehicles/maibatsu-caddy-82",
+      "roster": "https://www.powerpyx.com/gta-6-all-utility-vehicles/"
+    },
+    {
+      "slug": "maibatsu-iota",
+      "name": "Maibatsu Iota",
+      "group": "Trucks",
+      "hub_path": "/vehicles/maibatsu-iota",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/iota",
+        "location": "Goose Key, Vice-Dale County, Balsero",
+        "inspiration": "Isuzu Elf 250",
+        "fee": null
+      }
+    },
+    {
+      "slug": "maibatsu-mule",
+      "name": "Maibatsu Mule",
+      "group": "Trucks",
+      "hub_path": "/vehicles/maibatsu-mule",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/mule",
+        "location": "Rockridge, Waning Sands, Balsero",
+        "inspiration": "Mitsubishi Fuso Canter (7th gen)",
+        "fee": null
+      }
+    },
+    {
+      "slug": "maibatsu-penumbra-ff-97",
+      "name": "'97 Maibatsu Penumbra FF",
+      "group": "Coupes",
+      "hub_path": "/vehicles/maibatsu-penumbra-ff-97",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "mammoth-dodo",
+      "name": "Mammoth Dodo",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/mammoth-dodo",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/dodo",
+        "location": "Capri, Mariana County, Vice City",
+        "inspiration": "De Havilland Canada DHC-2 Beaver",
+        "fee": null
+      }
+    },
+    {
+      "slug": "mammoth-patriot-92",
+      "name": "'92 Mammoth Patriot",
+      "group": "Military Vehicles",
+      "hub_path": "/vehicles/mammoth-patriot-92",
+      "roster": "https://www.powerpyx.com/gta-6-all-military-vehicles/"
+    },
+    {
+      "slug": "mer-can-outlaw",
+      "name": "Mer-Can Outlaw",
+      "group": "Off-Road Vehicles",
+      "hub_path": "/vehicles/mer-can-outlaw",
+      "roster": "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+    },
+    {
+      "slug": "mtl-cr5013",
+      "name": "MTL CR5013",
+      "group": "Industrial Vehicles",
+      "hub_path": "/vehicles/mtl-cr5013",
+      "roster": "https://www.powerpyx.com/gta-6-all-industrial-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/cr5013",
+        "location": "Port Gellhorn, Lummox County, Hamlet",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "mtl-packer",
+      "name": "MTL Packer",
+      "group": "Trucks",
+      "hub_path": "/vehicles/mtl-packer",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/packer",
+        "location": "Port Gellhorn, Ambrosia, Vice-Dale County",
+        "inspiration": "1994 International 9000/9200",
+        "fee": null
+      }
+    },
+    {
+      "slug": "mtl-pumper",
+      "name": "MTL Pumper",
+      "group": "Emergency Vehicles",
+      "hub_path": "/vehicles/mtl-pumper",
+      "roster": "https://www.powerpyx.com/gta-6-all-emergency-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/pumper",
+        "location": "VC International Airport, Vice Beach, Hamlet",
+        "inspiration": "2012 Pierce Arrow XT Rescue Pumper",
+        "fee": null
+      }
+    },
+    {
+      "slug": "nagasaki-sea-sparrow",
+      "name": "Nagasaki Sea Sparrow",
+      "group": "Aircraft",
+      "hub_path": "/vehicles/nagasaki-sea-sparrow",
+      "roster": "https://www.powerpyx.com/gta-6-all-aircraft/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/sea-sparrow",
+        "location": "Grassrivers, Lake Leonida, Hamlet",
+        "inspiration": "Sikorsky S-300 (formerly Hughes 300 and Schweizer 300), Aérospatiale Alouette II",
+        "fee": null
+      }
+    },
+    {
+      "slug": "nagasaki-sfb-1000",
+      "name": "Nagasaki SFB 1000",
+      "group": "Bikes",
+      "hub_path": "/vehicles/nagasaki-sfb-1000",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/sfb-1000",
+        "location": "Gellhorn International Raceway",
+        "inspiration": "Suzuki GSX-R1000 (front) and Ducati Panigale V2 (rear)",
+        "fee": 10500
+      }
+    },
+    {
+      "slug": "nagasaki-tao",
+      "name": "Nagasaki Tao",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/nagasaki-tao",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+    },
+    {
+      "slug": "osprey-journey-78",
+      "name": "'78 Osprey Journey",
+      "group": "Vans",
+      "hub_path": "/vehicles/osprey-journey-78",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/"
+    },
+    {
+      "slug": "pegassi-infernus-96",
+      "name": "'96 Pegassi Infernus",
+      "group": "Supercars",
+      "hub_path": "/vehicles/pegassi-infernus-96",
+      "roster": "https://www.powerpyx.com/gta-6-all-supercars/"
+    },
+    {
+      "slug": "pfister-comet-88",
+      "name": "'88 Pfister Comet",
+      "group": "Sports Cars",
+      "hub_path": "/vehicles/pfister-comet-88",
+      "roster": "https://www.powerpyx.com/gta-6-all-sports-cars/"
+    },
+    {
+      "slug": "piccia-furia",
+      "name": "Piccia Furia",
+      "group": "Supercars",
+      "hub_path": "/vehicles/piccia-furia",
+      "roster": "https://www.powerpyx.com/gta-6-all-supercars/"
+    },
+    {
+      "slug": "principe-esskey",
+      "name": "Principe Esskey",
+      "group": "Bikes",
+      "hub_path": "/vehicles/principe-esskey",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "principe-lectro",
+      "name": "Principe Lectro",
+      "group": "Bikes",
+      "hub_path": "/vehicles/principe-lectro",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/lectro",
+        "location": "Gellhorn International Raceway, Stockyard, Rockridge",
+        "inspiration": "Ducati Streetfighter S, MV Agusta Brutale S",
+        "fee": 5400
+      }
+    },
+    {
+      "slug": "rugger-fortune",
+      "name": "Rugger Fortune",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/rugger-fortune",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/fortune",
+        "location": "Watson Bay, Key Lento, Leonida Keys",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "rugger-hemming",
+      "name": "Rugger Hemming",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/rugger-hemming",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/hemming",
+        "location": "Watson Bay, Salton, Port Gellhorn",
+        "inspiration": "Steiger Craft 31 Miami",
+        "fee": null
+      }
+    },
+    {
+      "slug": "rugger-rhode",
+      "name": "Rugger Rhode",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/rugger-rhode",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/rhode",
+        "location": "Peacock Bay, Vice City",
+        "inspiration": "Contender 39ST",
+        "fee": null
+      }
+    },
+    {
+      "slug": "schyster-deviant-72",
+      "name": "'72 Schyster Deviant",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/schyster-deviant-72",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "schyster-pmp-700",
+      "name": "Schyster PMP 700",
+      "group": "Sedans",
+      "hub_path": "/vehicles/schyster-pmp-700",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/pmp-700",
+        "location": "Belville",
+        "inspiration": "Second-generation Chrysler 300 (LD)",
+        "fee": 5400
+      }
+    },
+    {
+      "slug": "schyster-woodland-85",
+      "name": "'85 Schyster Woodland",
+      "group": "Sedans",
+      "hub_path": "/vehicles/schyster-woodland-85",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "slug": "seashark-azure",
+      "name": "Seashark Azure",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/seashark-azure",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/azure",
+        "location": "Key Lento, Downtown",
+        "inspiration": "Sea-Doo Spark",
+        "fee": null
+      }
+    },
+    {
+      "slug": "seashark-hydroblast",
+      "name": "Seashark Hydroblast",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/seashark-hydroblast",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+    },
+    {
+      "slug": "seashark-sedna",
+      "name": "Seashark Sedna",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/seashark-sedna",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/sedna",
+        "location": "Vice Beach, Downtown, Key Lento",
+        "inspiration": "Sea-Doo RXT-X 300",
+        "fee": null
+      }
+    },
+    {
+      "slug": "shift-e-fan-e",
+      "name": "Shift-E FAN-E",
+      "group": "Bikes",
+      "hub_path": "/vehicles/shift-e-fan-e",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/fan-e",
+        "location": "Downtown, Ocean Beach, Tequesta",
+        "inspiration": "BIRD One rental e-scooter",
+        "fee": 250
+      }
+    },
+    {
+      "slug": "sirius-sungrazer-61",
+      "name": "'61 Sirius Sungrazer",
+      "group": "Sedans",
+      "hub_path": "/vehicles/sirius-sungrazer-61",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "slug": "sirius-transgressor-67",
+      "name": "'67 Sirius Transgressor",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/sirius-transgressor-67",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "speeder-700-gt",
+      "name": "Speeder 700 GT",
+      "group": "Watercraft",
+      "hub_path": "/vehicles/speeder-700-gt",
+      "roster": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/700-gt",
+        "location": "Peacock Bay",
+        "inspiration": "Frauscher 1017 GT",
+        "fee": null
+      }
+    },
+    {
+      "slug": "stanley-furrow-tc-2350",
+      "name": "Stanley Furrow TC 2350",
+      "group": "Industrial Vehicles",
+      "hub_path": "/vehicles/stanley-furrow-tc-2350",
+      "roster": "https://www.powerpyx.com/gta-6-all-industrial-vehicles/"
+    },
+    {
+      "slug": "taxi",
+      "name": "Taxi",
+      "group": "Transport Vehicles",
+      "hub_path": "/vehicles/taxi",
+      "roster": "https://www.powerpyx.com/gta-6-all-transport-vehicles/"
+    },
+    {
+      "slug": "th42-telehandler",
+      "name": "TH42 Telehandler",
+      "group": "Utility Vehicles",
+      "hub_path": "/vehicles/th42-telehandler",
+      "roster": "https://www.powerpyx.com/gta-6-all-utility-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/th42-telehandler",
+        "location": "Port Vice City, Port Gellhorn",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "truffade-thrax",
+      "name": "Truffade Thrax",
+      "group": "Supercars",
+      "hub_path": "/vehicles/thrax",
+      "roster": "https://www.powerpyx.com/gta-6-all-supercars/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/thrax",
+        "location": "Gloriana Key, Vice City",
+        "inspiration": "Bugatti Divo, Italdesign Zerouno",
+        "fee": 100000
+      }
+    },
+    {
+      "slug": "tuff-bmx",
+      "name": "Tuff BMX",
+      "group": "Bikes",
+      "hub_path": "/vehicles/tuff-bmx",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "ubermacht-fcr-1000",
+      "name": "Übermacht FCR 1000",
+      "group": "Bikes",
+      "hub_path": "/vehicles/ubermacht-fcr-1000",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "ubermacht-sentinel-85",
+      "name": "'85 Übermacht Sentinel",
+      "group": "Sports Cars",
+      "hub_path": "/vehicles/ubermacht-sentinel-85",
+      "roster": "https://www.powerpyx.com/gta-6-all-sports-cars/"
+    },
+    {
+      "slug": "vapid-dominator-65",
+      "name": "'65 Vapid Dominator",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/vapid-dominator-65",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "vapid-guardian-tx2",
+      "name": "Vapid Guardian TX2",
+      "group": "Trucks",
+      "hub_path": "/vehicles/vapid-guardian-tx2",
+      "roster": "https://www.powerpyx.com/gta-6-all-service-trucks/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/guardian-tx2",
+        "location": "Port Gellhorn, Port Vice City, Balsero",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "vapid-marshall",
+      "name": "Vapid Marshall",
+      "group": "Off-Road Vehicles",
+      "hub_path": "/vehicles/vapid-marshall",
+      "roster": "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+    },
+    {
+      "slug": "vapid-reclaimer-70",
+      "name": "'70 Vapid Reclaimer",
+      "group": "Pickups",
+      "hub_path": "/vehicles/vapid-reclaimer-70",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/"
+    },
+    {
+      "slug": "vapid-riata",
+      "name": "Vapid Riata",
+      "group": "Pickups",
+      "hub_path": "/vehicles/vapid-riata",
+      "roster": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/riata",
+        "location": null,
+        "inspiration": null,
+        "fee": 11250
+      }
+    },
+    {
+      "slug": "vapid-rumpo",
+      "name": "Vapid Rumpo",
+      "group": "Vans",
+      "hub_path": "/vehicles/vapid-rumpo",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/"
+    },
+    {
+      "slug": "vapid-shuttle",
+      "name": "Vapid Shuttle",
+      "group": "Vans",
+      "hub_path": "/vehicles/vapid-shuttle",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/shuttle",
+        "location": "VC International Airport, Goose Key, Southside",
+        "inspiration": "Ford Transit (4th Gen)",
+        "fee": null
+      }
+    },
+    {
+      "slug": "vapid-slamvan-56",
+      "name": "'56 Vapid Slamvan",
+      "group": "Muscle Cars",
+      "hub_path": "/vehicles/vapid-slamvan-56",
+      "roster": "https://www.powerpyx.com/gta-6-all-muscle-cars/"
+    },
+    {
+      "slug": "vapid-stanier-98",
+      "name": "'98 Vapid Stanier",
+      "group": "Sedans",
+      "hub_path": "/vehicles/vapid-stanier-98",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "slug": "walter-cruiser",
+      "name": "Walter Cruiser",
+      "group": "Bikes",
+      "hub_path": "/vehicles/walter-cruiser",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "walter-crusher",
+      "name": "Walter Crusher",
+      "group": "Bikes",
+      "hub_path": "/vehicles/walter-crusher",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "walter-lombike",
+      "name": "Walter Lombike",
+      "group": "Bikes",
+      "hub_path": "/vehicles/walter-lombike",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/lombike",
+        "location": "Ocean Beach, Peacock Bay",
+        "inspiration": "CitiBike Miami E-Bikes",
+        "fee": null
+      }
+    },
+    {
+      "slug": "western-cliffhanger-72",
+      "name": "'72 Western Cliffhanger",
+      "group": "Bikes",
+      "hub_path": "/vehicles/western-cliffhanger-72",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "western-nightblade",
+      "name": "Western Nightblade",
+      "group": "Bikes",
+      "hub_path": "/vehicles/western-nightblade",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "western-sovereign-107",
+      "name": "Western Sovereign 107",
+      "group": "Bikes",
+      "hub_path": "/vehicles/western-sovereign-107",
+      "roster": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "slug": "whiffler-airport-bus",
+      "name": "Whiffler Airport Bus",
+      "group": "Transport Vehicles",
+      "hub_path": "/vehicles/whiffler-airport-bus",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/airport-bus",
+        "location": "VC International Airport",
+        "inspiration": null,
+        "fee": null
+      }
+    },
+    {
+      "slug": "whiffler-bus",
+      "name": "Whiffler Bus",
+      "group": "Transport Vehicles",
+      "hub_path": "/vehicles/whiffler-bus",
+      "roster": "https://www.powerpyx.com/gta-6-all-transport-vehicles/"
+    },
+    {
+      "slug": "whiffler-dashound",
+      "name": "Whiffler Dashound",
+      "group": "Transport Vehicles",
+      "hub_path": "/vehicles/whiffler-dashound",
+      "roster": "https://www.powerpyx.com/gta-6-all-transport-vehicles/",
+      "licensed": {
+        "url": "https://leonidabay.com/en/vehicles/dashound",
+        "location": "Salton, Port Vice City, Downtown",
+        "inspiration": "MCI Renaissance E series bus, Greyhound Lines",
+        "fee": null
+      }
+    },
+    {
+      "slug": "willard-grouse-92",
+      "name": "'92 Willard Grouse",
+      "group": "Sedans",
+      "hub_path": "/vehicles/willard-grouse-92",
+      "roster": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "slug": "willard-lasso-90",
+      "name": "'90 Willard Lasso",
+      "group": "Coupes",
+      "hub_path": "/vehicles/willard-lasso-90",
+      "roster": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "slug": "willard-moocher-83",
+      "name": "'83 Willard Moocher",
+      "group": "Vans",
+      "hub_path": "/vehicles/willard-moocher-83",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/"
+    },
+    {
+      "slug": "willard-trotter-95",
+      "name": "'95 Willard Trotter",
+      "group": "Vans",
+      "hub_path": "/vehicles/willard-trotter-95",
+      "roster": "https://www.powerpyx.com/gta-6-all-vans/"
+    }
+  ]
+}
