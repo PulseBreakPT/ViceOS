@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/rolux/gtadb.org/blob/12a297d7fabe492437eb124c4fb9388a9ca7b432/map/data/6/landmarks.json",
+  "checked": "2026-12-09",
+  "additions": [
+    {
+      "source_id": "L38",
+      "name": "Elliott Design Museum",
+      "area": "Ocean Beach, Vice Beach",
+      "game_x": 2009.9895222286364,
+      "game_y": 605.2790948655968,
+      "description": "A community-mapped building in Ocean Beach. GTADB identifies Miami Beach’s Art Deco Welcome Center as its real-world counterpart. This pin marks the exterior; it does not confirm that the building can be entered."
+    }
+  ],
+  "existing": [
+    {
+      "id": "waink-landmark-026",
+      "source_id": "L430",
+      "description": "Also indexed as the Experimental Dome Houses. GTADB connects the design to Cape Romano’s Dome House in Florida. Use this existing WAiNK point rather than looking for a separate scan under the alternate name."
+    },
+    {
+      "id": "waink-sculpture-002",
+      "source_id": "L890",
+      "description": "Nearby landmark: the Motorcycle Memorial. Community maps place that reference close to this sculpture, so use this WAiNK marker for your scan rather than counting a second objective."
+    },
+    {
+      "id": "place-L2598",
+      "source_id": "L2598",
+      "description": "GTADB lists this site as Overkeel Boatyard & Marina. The longer name is useful for cross-reference; it does not establish that the boatyard offers an in-game service."
+    }
+  ]
+}
