@@ -164,11 +164,25 @@ export function Songs({ route }) {
   const { data: off } = useApi("/official");
   const [q, setQ] = useState("");
   const [shown, setShown] = useState(40);
-  const tracks = useMemo(() => (off ? [
-    ...off.album.tracks.map((t) => ({ title: t.title, artist: t.artist, where: off.album.title, href: t.href, tag: t.deluxe === true || t.deluxe === "True" ? "Bonus" : null })),
-    ...off.score.singles.map((s) => ({ title: s.title, artist: off.score.artist, where: off.score.title, href: s.href })),
-    ...off.radio.flatMap((st) => (st.tracks || []).map((t) => ({ title: t.title, artist: t.artist, where: st.name, to: `/more/radio/${st.slug}` }))),
-  ] : []), [off]);
+  const tracks = useMemo(() => {
+    if (!off) return [];
+    const albums = off.album.tracks.map(t => ({
+      title: t.title, artist: t.artist, where: off.album.title, href: t.href,
+      tag: t.deluxe === true || t.deluxe === "True" ? "Bonus" : null,
+    }));
+    const singles = new Map(off.score.singles.map(s => [s.title, s]));
+    for (const track of albums) {
+      // Merge identical releases by the full publisher title and artist, not smart-link URL.
+      if (!singles.has(track.title) || track.artist !== off.score.artist) continue;
+      track.where += " · " + off.score.title;
+      singles.delete(track.title);
+    }
+    return [
+      ...albums,
+      ...Array.from(singles.values(), s => ({ title: s.title, artist: off.score.artist, where: off.score.title, href: s.href })),
+      ...off.radio.flatMap(st => (st.tracks || []).map(t => ({ title: t.title, artist: t.artist, where: st.name, to: `/more/radio/${st.slug}` }))),
+    ];
+  }, [off]);
   if (!off) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
   const needle = q.trim().toLowerCase();
   const list = tracks.filter((t) => !needle || `${t.title} ${t.artist} ${t.where}`.toLowerCase().includes(needle));
