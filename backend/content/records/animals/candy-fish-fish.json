@@ -1,156 +1,174 @@
 {
- "key": "animals",
- "slug": "candy-fish-fish",
- "name": "Candy Fish",
- "kicker": null,
- "summary": "Catch the Candy Fish in GTA 6 around Breakwater Quarry (Mariana County) with a candy cane lure: it is a freshwater fish.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/wildlife/candy-fish",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "Where to catch the Candy Fish in GTA 6?",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Hotspot:",
-       "meta": "Breakwater Quarry, Mariana County"
-      },
-      {
-       "title": "Also reported: Lake Leonida"
-      },
-      {
-       "title": "Lure: Candy Cane (",
-       "text": "all lures",
-       "meta": ")"
-      },
-      {
-       "title": "Needs the found Candy Cane Lure (desk in a house south-west of Ambrosia)"
-      }
-     ]
-    }
-   ]
+  "key": "animals",
+  "slug": "candy-fish-fish",
+  "name": "Candy Fish",
+  "kicker": null,
+  "summary": "A recorded catch places the Candy Fish in Lake Leonida near Ambrosia. Pick up the Candy Cane Lure before heading onto the lake.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/wildlife/candy-fish",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "What does the Candy Fish count toward?",
-   "blocks": [
+  "metrics": [],
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Pro Angler",
-       "meta": ": catch every fish species (35)",
-       "ref": [
-        "challenges",
-        "pro-angler"
-       ]
-      },
-      {
-       "title": "Angler",
-       "text": ": catch 4 different fish species within 6 minutes",
-       "ref": [
-        "challenges",
-        "angler"
-       ]
-      },
-      {
-       "title": "Big Fish",
-       "meta": ": catch a fish of 20 lb or heavier",
-       "ref": [
-        "challenges",
-        "big-fish"
-       ]
-      },
-      {
-       "title": "Zoologist",
-       "meta": ": study 20 different animal species",
-       "ref": [
-        "challenges",
-        "zoologist"
-       ]
-      },
-      {
-       "title": "Encyclopedia",
-       "text": ": discover 100 animals, vehicles and weapons (combined)",
-       "ref": [
-        "challenges",
-        "encyclopedia"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Key facts",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "County",
-       "Mariana County"
-      ],
-      [
-       "Water",
-       "Fresh"
-      ],
-      [
-       "Lure",
-       "Candy Cane"
-      ],
-      [
-       "Compendium tab",
-       "Fishing"
-      ],
-      [
-       "How to study",
-       "Catch one"
+      "title": "Where to catch the Candy Fish in GTA 6?",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Pick up the lure first",
+              "text": "The recorded route shows it on a workbench in a garage southwest of Ambrosia, not in a shop."
+            },
+            {
+              "title": "Fish Lake Leonida",
+              "text": "Match the recorded lake area from the linked footage and equip the Candy Cane Lure."
+            },
+            {
+              "title": "Older marker",
+              "text": "Breakwater Quarry is a catalogue map reference; the linked catch does not establish a spawn there."
+            }
+          ]
+        }
       ]
-     ]
+    },
+    {
+      "title": "What does the Candy Fish count toward?",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Pro Angler",
+              "meta": ": catch every fish species (35)",
+              "ref": [
+                "challenges",
+                "pro-angler"
+              ]
+            },
+            {
+              "title": "Angler",
+              "text": ": catch 4 different fish species within 6 minutes",
+              "ref": [
+                "challenges",
+                "angler"
+              ]
+            },
+            {
+              "title": "Big Fish",
+              "meta": ": catch a fish of 20 lb or heavier",
+              "ref": [
+                "challenges",
+                "big-fish"
+              ]
+            },
+            {
+              "title": "Zoologist",
+              "meta": ": study 20 different animal species",
+              "ref": [
+                "challenges",
+                "zoologist"
+              ]
+            },
+            {
+              "title": "Encyclopedia",
+              "text": ": discover 100 animals, vehicles and weapons (combined)",
+              "ref": [
+                "challenges",
+                "encyclopedia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Key facts",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "County",
+              "Mariana County (existing map point)"
+            ],
+            [
+              "Water",
+              "Fresh"
+            ],
+            [
+              "Lure",
+              "Candy Cane"
+            ],
+            [
+              "Compendium tab",
+              "Fishing"
+            ],
+            [
+              "How to study",
+              "Study underwater or land a catch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Catch versus study",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The documented catch registers the Candy Fish in the Fishing tab. Search the lake with the lure if you are working on catch-based progress; studying a fish does not count as reeling it in."
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "All of Leonida: GTA 6 wildlife compendium, fishing and hunting",
-   "url": "https://allofleonida.com/collectibles/wildlife/"
-  },
-  {
-   "name": "Skycoach: GTA 6 Fishing Guide: All Fish Types, Lures, and Locations",
-   "url": "https://skycoach.gg/blog/gta-6/articles/gta6-fishing-guide"
-  },
-  {
-   "name": "Previously: GTA VI Side Content: Fish Species",
-   "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-fish-species/"
-  },
-  {
-   "name": "TotalGTA: GTA VI Fishing Spots: All 35 Fishing Hotspots",
-   "url": "https://totalgta.com/gta-6-fishing-spots-and-how-to-fish/"
-  },
-  {
-   "name": "GTABase: GTA 6 Animals Guide: All Animals, Birds & Fish (+255 per-species pages)",
-   "url": "https://gtabase.com/gta-6/animals"
-  },
-  {
-   "name": "MeowDB: GTA VI wildlife",
-   "url": "https://meowdb.com/gta6/wildlife"
-  },
-  {
-   "name": "Whee.games: GTA 6 Fishing Tracker Tool: All 35 Fish, Lures & Locations",
-   "url": "https://whee.games/gta-6/fishing-locations"
-  },
-  {
-   "name": "Game Checklists: All 35 Fish & Fishing Spots Checklist + Map - GTA 6",
-   "url": "https://game-checklists.com/gta6/fishing-checklist/"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "All of Leonida: GTA 6 wildlife compendium, fishing and hunting",
+      "url": "https://allofleonida.com/collectibles/wildlife/"
+    },
+    {
+      "name": "Skycoach: GTA 6 Fishing Guide: All Fish Types, Lures, and Locations",
+      "url": "https://skycoach.gg/blog/gta-6/articles/gta6-fishing-guide"
+    },
+    {
+      "name": "Previously: GTA VI Side Content: Fish Species",
+      "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-fish-species/"
+    },
+    {
+      "name": "TotalGTA: GTA VI Fishing Spots: All 35 Fishing Hotspots",
+      "url": "https://totalgta.com/gta-6-fishing-spots-and-how-to-fish/"
+    },
+    {
+      "name": "GTABase: GTA 6 Animals Guide: All Animals, Birds & Fish (+255 per-species pages)",
+      "url": "https://gtabase.com/gta-6/animals"
+    },
+    {
+      "name": "MeowDB: GTA VI wildlife",
+      "url": "https://meowdb.com/gta6/wildlife"
+    },
+    {
+      "name": "Whee.games: GTA 6 Fishing Tracker Tool: All 35 Fish, Lures & Locations",
+      "url": "https://whee.games/gta-6/fishing-locations"
+    },
+    {
+      "name": "Game Checklists: All 35 Fish & Fishing Spots Checklist + Map - GTA 6",
+      "url": "https://game-checklists.com/gta6/fishing-checklist/"
+    },
+    {
+      "name": "PowerPyx: in-game fish log and study mechanics",
+      "url": "https://www.powerpyx.com/gta-6-all-fish-fishing/"
+    },
+    {
+      "name": "Open Leonida: fishing guide and documented areas",
+      "url": "https://openleonida.com/guides/gta-vi-fishing-guide/"
+    },
+    {
+      "name": "All GTA World: lure pickup and recorded Candy Fish catch",
+      "url": "https://allgtaworld.com/guides/gta-6-candy-fish-candy-cane-lure-lake-leonida"
+    }
+  ]
 }

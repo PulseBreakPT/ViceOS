@@ -1,153 +1,170 @@
 {
- "key": "animals",
- "slug": "atlantic-spadefish-fish",
- "name": "Atlantic Spadefish",
- "kicker": null,
- "summary": "Catch the Atlantic Spadefish in GTA 6 around Atlantic Ocean (Mariana County) with a medium saltwater lure: it is a saltwater fish.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/wildlife/atlantic-spadefish",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "Where to catch the Atlantic Spadefish in GTA 6?",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Hotspot:",
-       "meta": "Atlantic Ocean, Mariana County"
-      },
-      {
-       "title": "Also reported: Leonida Straits south of Mariana County"
-      },
-      {
-       "title": "Lure: Medium saltwater (",
-       "text": "all lures",
-       "meta": ")"
-      }
-     ]
-    }
-   ]
+  "key": "animals",
+  "slug": "atlantic-spadefish-fish",
+  "name": "Atlantic Spadefish",
+  "kicker": null,
+  "summary": "Try a medium saltwater lure in the Leonida Straits, south of the Keys. The straits are a search area, not a guaranteed spawn.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/wildlife/atlantic-spadefish",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "What does the Atlantic Spadefish count toward?",
-   "blocks": [
+  "metrics": [],
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Pro Angler",
-       "meta": ": catch every fish species (35)",
-       "ref": [
-        "challenges",
-        "pro-angler"
-       ]
-      },
-      {
-       "title": "Angler",
-       "text": ": catch 4 different fish species within 6 minutes",
-       "ref": [
-        "challenges",
-        "angler"
-       ]
-      },
-      {
-       "title": "Big Fish",
-       "meta": ": catch a fish of 20 lb or heavier",
-       "ref": [
-        "challenges",
-        "big-fish"
-       ]
-      },
-      {
-       "title": "Zoologist",
-       "meta": ": study 20 different animal species",
-       "ref": [
-        "challenges",
-        "zoologist"
-       ]
-      },
-      {
-       "title": "Encyclopedia",
-       "text": ": discover 100 animals, vehicles and weapons (combined)",
-       "ref": [
-        "challenges",
-        "encyclopedia"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Key facts",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "County",
-       "Mariana County"
-      ],
-      [
-       "Water",
-       "Salt"
-      ],
-      [
-       "Lure",
-       "Medium saltwater"
-      ],
-      [
-       "Compendium tab",
-       "Fishing"
-      ],
-      [
-       "How to study",
-       "Catch one"
+      "title": "Where to catch the Atlantic Spadefish in GTA 6?",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Where to look",
+              "text": "Leonida Straits, south of the Keys"
+            },
+            {
+              "title": "What to use",
+              "text": "Medium saltwater lure"
+            },
+            {
+              "title": "Fishing dare",
+              "text": "Open Leonida reports a later dare for this fish near the offshore lighthouse south of Key Lento. Follow the active in-game marker if you have the dare."
+            }
+          ]
+        }
       ]
-     ]
+    },
+    {
+      "title": "What does the Atlantic Spadefish count toward?",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Pro Angler",
+              "meta": ": catch every fish species (35)",
+              "ref": [
+                "challenges",
+                "pro-angler"
+              ]
+            },
+            {
+              "title": "Angler",
+              "text": ": catch 4 different fish species within 6 minutes",
+              "ref": [
+                "challenges",
+                "angler"
+              ]
+            },
+            {
+              "title": "Big Fish",
+              "meta": ": catch a fish of 20 lb or heavier",
+              "ref": [
+                "challenges",
+                "big-fish"
+              ]
+            },
+            {
+              "title": "Zoologist",
+              "meta": ": study 20 different animal species",
+              "ref": [
+                "challenges",
+                "zoologist"
+              ]
+            },
+            {
+              "title": "Encyclopedia",
+              "text": ": discover 100 animals, vehicles and weapons (combined)",
+              "ref": [
+                "challenges",
+                "encyclopedia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Key facts",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "County",
+              "Mariana County"
+            ],
+            [
+              "Water",
+              "Salt"
+            ],
+            [
+              "Lure",
+              "Medium saltwater"
+            ],
+            [
+              "Compendium tab",
+              "Fishing"
+            ],
+            [
+              "How to study",
+              "Study underwater or land a catch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Catch versus study",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Land the fish if a dare asks for a catch; a study registers the species but does not land it. The Fishing tab under Progress › Animals is the place to check whether the species is logged."
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Dexerto: GTA 6 Animals wiki index + class pages (hunting-animals, birds, fish, mammals, cats-dogs, aquatic-ani",
-   "url": "https://www.dexerto.com/wikis/gta-6/animals/"
-  },
-  {
-   "name": "Skycoach: GTA 6 Fishing Guide: All Fish Types, Lures, and Locations",
-   "url": "https://skycoach.gg/blog/gta-6/articles/gta6-fishing-guide"
-  },
-  {
-   "name": "Previously: GTA VI Side Content: Fish Species",
-   "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-fish-species/"
-  },
-  {
-   "name": "TotalGTA: GTA VI Fishing Spots: All 35 Fishing Hotspots",
-   "url": "https://totalgta.com/gta-6-fishing-spots-and-how-to-fish/"
-  },
-  {
-   "name": "GameSpot: All GTA 6 Animals And Wildlife Spawn Locations",
-   "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
-  },
-  {
-   "name": "GTABase: GTA 6 Animals Guide: All Animals, Birds & Fish (+255 per-species pages)",
-   "url": "https://gtabase.com/gta-6/animals"
-  },
-  {
-   "name": "MeowDB: GTA VI wildlife",
-   "url": "https://meowdb.com/gta6/wildlife"
-  },
-  {
-   "name": "Whee.games: GTA 6 Fishing Tracker Tool: All 35 Fish, Lures & Locations",
-   "url": "https://whee.games/gta-6/fishing-locations"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "Dexerto: GTA 6 Animals wiki index + class pages (hunting-animals, birds, fish, mammals, cats-dogs, aquatic-ani",
+      "url": "https://www.dexerto.com/wikis/gta-6/animals/"
+    },
+    {
+      "name": "Skycoach: GTA 6 Fishing Guide: All Fish Types, Lures, and Locations",
+      "url": "https://skycoach.gg/blog/gta-6/articles/gta6-fishing-guide"
+    },
+    {
+      "name": "Previously: GTA VI Side Content: Fish Species",
+      "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-fish-species/"
+    },
+    {
+      "name": "TotalGTA: GTA VI Fishing Spots: All 35 Fishing Hotspots",
+      "url": "https://totalgta.com/gta-6-fishing-spots-and-how-to-fish/"
+    },
+    {
+      "name": "GameSpot: All GTA 6 Animals And Wildlife Spawn Locations",
+      "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+    },
+    {
+      "name": "GTABase: GTA 6 Animals Guide: All Animals, Birds & Fish (+255 per-species pages)",
+      "url": "https://gtabase.com/gta-6/animals"
+    },
+    {
+      "name": "MeowDB: GTA VI wildlife",
+      "url": "https://meowdb.com/gta6/wildlife"
+    },
+    {
+      "name": "Whee.games: GTA 6 Fishing Tracker Tool: All 35 Fish, Lures & Locations",
+      "url": "https://whee.games/gta-6/fishing-locations"
+    },
+    {
+      "name": "PowerPyx: in-game fish log and study mechanics",
+      "url": "https://www.powerpyx.com/gta-6-all-fish-fishing/"
+    },
+    {
+      "name": "Open Leonida: fishing guide and documented areas",
+      "url": "https://openleonida.com/guides/gta-vi-fishing-guide/"
+    }
+  ]
 }

@@ -1,490 +1,495 @@
 {
- "key": "vehicles",
- "slug": "declasse-impaler-20",
- "name": "'20 Declasse Impaler",
- "kicker": null,
- "summary": "The '20 Declasse Impaler is a sedan with 17 fixed parking spots, including a car park on Gloriana Key.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/vehicles/declasse-impaler-20",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "Sedans",
-   "class"
+  "key": "vehicles",
+  "slug": "declasse-impaler-20",
+  "name": "'20 Declasse Impaler",
+  "kicker": null,
+  "summary": "A four-door Declasse sedan that has been photographed in a Gloriana Key car park. Check the in-game model name to distinguish it from the older ’95 Impaler SZ.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/vehicles/declasse-impaler-20",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [
+    [
+      "Sedans",
+      "class"
+    ],
+    [
+      "Declasse",
+      "maker"
+    ],
+    [
+      "5.3/10",
+      "acceleration"
+    ],
+    [
+      "$5,400",
+      "registration"
+    ]
   ],
-  [
-   "Declasse",
-   "maker"
+  "sections": [
+    {
+      "title": "Head to head",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "vs Ocelot Jugular"
+            },
+            {
+              "title": "vs '19 Bravado Buffalo"
+            },
+            {
+              "title": "vs Albany Primo"
+            },
+            {
+              "title": "vs Willard Transient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Specifications",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Type",
+              "Car"
+            ],
+            [
+              "Class",
+              "Sedans"
+            ],
+            [
+              "Manufacturer",
+              "Declasse"
+            ],
+            [
+              "Registration",
+              "$5,400"
+            ],
+            [
+              "Real life",
+              "Chevrolet Impala (tenth generation), Chevrolet Malibu (ninth generation)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stats",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ranks 15 of 29 base-model sedans, overall score 4.6/10. Best: Ocelot Jugular at 6.5. Full ranking"
+        }
+      ]
+    },
+    {
+      "title": "Where it ranks",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "List",
+            "Tier",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Fastest cars",
+              "B",
+              "#74 of 128"
+            ],
+            [
+              "Fastest accelerating cars",
+              "B",
+              "#70 of 128"
+            ],
+            [
+              "Best handling cars",
+              "B",
+              "#65 of 128"
+            ],
+            [
+              "Best off-road cars",
+              "B",
+              "#58 of 128"
+            ],
+            [
+              "Strongest cars",
+              "S",
+              "#8 of 128"
+            ],
+            [
+              "Cheapest cars to register",
+              "A",
+              "#28 of 125"
+            ],
+            [
+              "Fastest vehicles",
+              "B",
+              "#227 of 440"
+            ],
+            [
+              "Fastest accelerating vehicles",
+              "B",
+              "#241 of 440"
+            ],
+            [
+              "Best handling vehicles",
+              "B",
+              "#193 of 440"
+            ],
+            [
+              "Best off-road vehicles",
+              "B",
+              "#178 of 440"
+            ],
+            [
+              "Strongest vehicles",
+              "A",
+              "#122 of 440"
+            ]
+          ],
+          "refs": {}
+        }
+      ]
+    },
+    {
+      "title": "How to get it",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Gloriana Key parking sighting",
+              "meta": "On the map",
+              "text": "Start with the row beside the building with diagonal supports. The sighting does not establish a guaranteed spawn. Use WAiNK to distinguish the ’20 sedan from other parked cars."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where it can be parked",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The '20 Declasse Impaler can be parked at these spots, but it is not always there."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Little Cuba, by Rosita's Cuban Cafe"
+            },
+            {
+              "title": "Ocean Beach East, by Slice City"
+            },
+            {
+              "title": "Rialto Islands"
+            },
+            {
+              "title": "South Gellhorn Hills"
+            },
+            {
+              "title": "Southside, by Marlin Motors"
+            },
+            {
+              "title": "Tallaloko, by Ranchers"
+            },
+            {
+              "title": "Tisha-Wocka"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Parts and prices",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "32 parts, $150 to $995."
+        },
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Front bumpers",
+              "count": 4,
+              "rows": [
+                [
+                  "Angled Canards",
+                  "$200"
+                ],
+                [
+                  "Angular Canards",
+                  "$230"
+                ],
+                [
+                  "Single Bash Bar",
+                  "$370"
+                ],
+                [
+                  "Double Bash Bar",
+                  "$425"
+                ]
+              ]
+            },
+            {
+              "name": "Rear bumpers",
+              "count": 2,
+              "rows": [
+                [
+                  "Single Rear Bash Bar",
+                  "$370"
+                ],
+                [
+                  "Double Rear Bash Bars",
+                  "$425"
+                ]
+              ]
+            },
+            {
+              "name": "Spoilers",
+              "count": 2,
+              "rows": [
+                [
+                  "Small Ducktail",
+                  "$230"
+                ],
+                [
+                  "Street Ducktail",
+                  "$245"
+                ]
+              ]
+            },
+            {
+              "name": "Splitters",
+              "count": 2,
+              "rows": [
+                [
+                  "Standard Splitter",
+                  "$345"
+                ],
+                [
+                  "Custom Splitter",
+                  "$375"
+                ]
+              ]
+            },
+            {
+              "name": "Diffusers",
+              "count": 2,
+              "rows": [
+                [
+                  "Bolt-on Diffuser",
+                  "$345"
+                ],
+                [
+                  "Simple Diffuser",
+                  "$390"
+                ]
+              ]
+            },
+            {
+              "name": "Side skirts",
+              "count": 2,
+              "rows": [
+                [
+                  "Large Profile Skirts",
+                  "$255"
+                ],
+                [
+                  "Curved Skirt",
+                  "$265"
+                ]
+              ]
+            },
+            {
+              "name": "Hoods",
+              "count": 1,
+              "rows": [
+                [
+                  "Vented Hood",
+                  "$500"
+                ]
+              ]
+            },
+            {
+              "name": "Roof",
+              "count": 3,
+              "rows": [
+                [
+                  "Small Roof Scoop",
+                  "$180"
+                ],
+                [
+                  "Bolted Retro Roof Bars w/ Planks",
+                  "$195"
+                ],
+                [
+                  "Curved Retro Roof Rack",
+                  "$265"
+                ]
+              ]
+            },
+            {
+              "name": "Exhausts",
+              "count": 2,
+              "rows": [
+                [
+                  "Street Small Bore Exhaust",
+                  "$345"
+                ],
+                [
+                  "Downwards Facing Exhausts",
+                  "$375"
+                ]
+              ]
+            },
+            {
+              "name": "Liveries",
+              "count": 12,
+              "rows": [
+                [
+                  "Twin Stripe",
+                  "$150"
+                ],
+                [
+                  "Twin Stripe Shaded",
+                  "$170"
+                ],
+                [
+                  "Twin Stripe Outlined",
+                  "$190"
+                ],
+                [
+                  "Wide Stripe",
+                  "$205"
+                ],
+                [
+                  "Side Stripe",
+                  "$225"
+                ],
+                [
+                  "Two Tone Bottom Fill 1",
+                  "$600"
+                ],
+                [
+                  "Two Tone Bottom Fill 2",
+                  "$600"
+                ],
+                [
+                  "Two Tone Bottom Fill 3",
+                  "$600"
+                ],
+                [
+                  "Two Tone Top Fill 1",
+                  "$600"
+                ],
+                [
+                  "Two Tone Top Fill 2",
+                  "$600"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Every Impaler in GTA 6 and where to find them",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'20 Declasse Impaler · Sedans Steal Gloriana Key, Vice-Dale County: Car park.",
+              "meta": "Map"
+            },
+            {
+              "title": "'80 Declasse Impaler · Sedans Steal, Other",
+              "meta": "Map",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-80"
+              ]
+            },
+            {
+              "title": "'95 Declasse Impaler SZ · Sedans",
+              "text": "Steal",
+              "meta": "Watson Bay, Mariana County: By a building.",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-sz-95"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Head to head",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "vs Ocelot Jugular"
+            },
+            {
+              "title": "vs '19 Bravado Buffalo"
+            },
+            {
+              "title": "vs Albany Primo"
+            },
+            {
+              "title": "vs Willard Transient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "'20 Declasse Impaler questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "Where can I find the '20 Declasse Impaler?",
+              "a": "Gloriana Key is a documented sighting. The 17 spots reported in the catalogue are not 17 independently checked or guaranteed spawns."
+            }
+          ]
+        }
+      ]
+    }
   ],
-  [
-   "5.3/10",
-   "acceleration"
-  ],
-  [
-   "$5,400",
-   "registration"
+  "sources": [
+    {
+      "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+      "url": "https://game8.jp/gta6/843851"
+    },
+    {
+      "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+      "url": "https://gameta.gg/gta6/vehicles/"
+    },
+    {
+      "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+      "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+    },
+    {
+      "name": "Leonida Motor Club: Gloriana Key photographs, map and gameplay evidence",
+      "url": "https://leonidamotorclub.com/gta-6/cars/declasse-impaler-20/"
+    }
   ]
- ],
- "sections": [
-  {
-   "title": "Head to head",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "vs Ocelot Jugular"
-      },
-      {
-       "title": "vs '19 Bravado Buffalo"
-      },
-      {
-       "title": "vs Albany Primo"
-      },
-      {
-       "title": "vs Willard Transient"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Specifications",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "Type",
-       "Car"
-      ],
-      [
-       "Class",
-       "Sedans"
-      ],
-      [
-       "Manufacturer",
-       "Declasse"
-      ],
-      [
-       "Registration",
-       "$5,400"
-      ],
-      [
-       "Real life",
-       "Chevrolet Impala (tenth generation), Chevrolet Malibu (ninth generation)"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Stats",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Ranks 15 of 29 base-model sedans, overall score 4.6/10. Best: Ocelot Jugular at 6.5. Full ranking"
-    }
-   ]
-  },
-  {
-   "title": "Where it ranks",
-   "blocks": [
-    {
-     "t": "table",
-     "head": [
-      "List",
-      "Tier",
-      "Place"
-     ],
-     "rows": [
-      [
-       "Fastest cars",
-       "B",
-       "#74 of 128"
-      ],
-      [
-       "Fastest accelerating cars",
-       "B",
-       "#70 of 128"
-      ],
-      [
-       "Best handling cars",
-       "B",
-       "#65 of 128"
-      ],
-      [
-       "Best off-road cars",
-       "B",
-       "#58 of 128"
-      ],
-      [
-       "Strongest cars",
-       "S",
-       "#8 of 128"
-      ],
-      [
-       "Cheapest cars to register",
-       "A",
-       "#28 of 125"
-      ],
-      [
-       "Fastest vehicles",
-       "B",
-       "#227 of 440"
-      ],
-      [
-       "Fastest accelerating vehicles",
-       "B",
-       "#241 of 440"
-      ],
-      [
-       "Best handling vehicles",
-       "B",
-       "#193 of 440"
-      ],
-      [
-       "Best off-road vehicles",
-       "B",
-       "#178 of 440"
-      ],
-      [
-       "Strongest vehicles",
-       "A",
-       "#122 of 440"
-      ]
-     ],
-     "refs": {}
-    }
-   ]
-  },
-  {
-   "title": "How to get it",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Steal Steal from traffic or parking, then register it. 17 fixed parking spots, 1 on the map. Gloriana Key, Vice-Dale County: Car park.",
-       "meta": "On the map"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where it can be parked",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "The '20 Declasse Impaler can be parked at these spots, but it is not always there."
-    },
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Little Cuba, by Rosita's Cuban Cafe"
-      },
-      {
-       "title": "Ocean Beach East, by Slice City"
-      },
-      {
-       "title": "Rialto Islands"
-      },
-      {
-       "title": "South Gellhorn Hills"
-      },
-      {
-       "title": "Southside, by Marlin Motors"
-      },
-      {
-       "title": "Tallaloko, by Ranchers"
-      },
-      {
-       "title": "Tisha-Wocka"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Parts and prices",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "32 parts, $150 to $995."
-    },
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Front bumpers",
-       "count": 4,
-       "rows": [
-        [
-         "Angled Canards",
-         "$200"
-        ],
-        [
-         "Angular Canards",
-         "$230"
-        ],
-        [
-         "Single Bash Bar",
-         "$370"
-        ],
-        [
-         "Double Bash Bar",
-         "$425"
-        ]
-       ]
-      },
-      {
-       "name": "Rear bumpers",
-       "count": 2,
-       "rows": [
-        [
-         "Single Rear Bash Bar",
-         "$370"
-        ],
-        [
-         "Double Rear Bash Bars",
-         "$425"
-        ]
-       ]
-      },
-      {
-       "name": "Spoilers",
-       "count": 2,
-       "rows": [
-        [
-         "Small Ducktail",
-         "$230"
-        ],
-        [
-         "Street Ducktail",
-         "$245"
-        ]
-       ]
-      },
-      {
-       "name": "Splitters",
-       "count": 2,
-       "rows": [
-        [
-         "Standard Splitter",
-         "$345"
-        ],
-        [
-         "Custom Splitter",
-         "$375"
-        ]
-       ]
-      },
-      {
-       "name": "Diffusers",
-       "count": 2,
-       "rows": [
-        [
-         "Bolt-on Diffuser",
-         "$345"
-        ],
-        [
-         "Simple Diffuser",
-         "$390"
-        ]
-       ]
-      },
-      {
-       "name": "Side skirts",
-       "count": 2,
-       "rows": [
-        [
-         "Large Profile Skirts",
-         "$255"
-        ],
-        [
-         "Curved Skirt",
-         "$265"
-        ]
-       ]
-      },
-      {
-       "name": "Hoods",
-       "count": 1,
-       "rows": [
-        [
-         "Vented Hood",
-         "$500"
-        ]
-       ]
-      },
-      {
-       "name": "Roof",
-       "count": 3,
-       "rows": [
-        [
-         "Small Roof Scoop",
-         "$180"
-        ],
-        [
-         "Bolted Retro Roof Bars w/ Planks",
-         "$195"
-        ],
-        [
-         "Curved Retro Roof Rack",
-         "$265"
-        ]
-       ]
-      },
-      {
-       "name": "Exhausts",
-       "count": 2,
-       "rows": [
-        [
-         "Street Small Bore Exhaust",
-         "$345"
-        ],
-        [
-         "Downwards Facing Exhausts",
-         "$375"
-        ]
-       ]
-      },
-      {
-       "name": "Liveries",
-       "count": 12,
-       "rows": [
-        [
-         "Twin Stripe",
-         "$150"
-        ],
-        [
-         "Twin Stripe Shaded",
-         "$170"
-        ],
-        [
-         "Twin Stripe Outlined",
-         "$190"
-        ],
-        [
-         "Wide Stripe",
-         "$205"
-        ],
-        [
-         "Side Stripe",
-         "$225"
-        ],
-        [
-         "Two Tone Bottom Fill 1",
-         "$600"
-        ],
-        [
-         "Two Tone Bottom Fill 2",
-         "$600"
-        ],
-        [
-         "Two Tone Bottom Fill 3",
-         "$600"
-        ],
-        [
-         "Two Tone Top Fill 1",
-         "$600"
-        ],
-        [
-         "Two Tone Top Fill 2",
-         "$600"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Every Impaler in GTA 6 and where to find them",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "'20 Declasse Impaler · Sedans Steal Gloriana Key, Vice-Dale County: Car park.",
-       "meta": "Map"
-      },
-      {
-       "title": "'80 Declasse Impaler · Sedans Steal, Other",
-       "meta": "Map",
-       "ref": [
-        "vehicles",
-        "declasse-impaler-80"
-       ]
-      },
-      {
-       "title": "'95 Declasse Impaler SZ · Sedans",
-       "text": "Steal",
-       "meta": "Watson Bay, Mariana County: By a building.",
-       "ref": [
-        "vehicles",
-        "declasse-impaler-sz-95"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Head to head",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "vs Ocelot Jugular"
-      },
-      {
-       "title": "vs '19 Bravado Buffalo"
-      },
-      {
-       "title": "vs Albany Primo"
-      },
-      {
-       "title": "vs Willard Transient"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "'20 Declasse Impaler questions",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "Where can I find the '20 Declasse Impaler?",
-       "a": "It has 17 fixed parking spots. One is in a car park on Gloriana Key, Vice-Dale County."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
-   "url": "https://game8.jp/gta6/843851"
-  },
-  {
-   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
-   "url": "https://gameta.gg/gta6/vehicles/"
-  },
-  {
-   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
-   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
-  }
- ]
 }
