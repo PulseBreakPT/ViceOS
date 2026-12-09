@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { X } from "lucide-react";
@@ -62,7 +63,7 @@ export default function Favorites({ route }) {
                             {f.subtitle && <span className="xs mute block truncate mt-1">{f.subtitle}</span>}
                           </span>
                           <Link to={entityPath(f)} className="card__link" aria-label={f.name} data-testid={`favorite-link-${key}-${f.slug}`} />
-                          <button type="button" className="icon-btn icon-btn--sm relative z-[2]" onClick={() => toggle(f)} aria-label={`Remove ${f.name} from favorites`} data-testid={`favorite-remove-${key}-${f.slug}`}><X /></button>
+                          <TierBadge entity={f} /><button type="button" className="icon-btn icon-btn--sm relative z-[2]" onClick={() => toggle(f)} aria-label={`Remove ${f.name} from favorites`} data-testid={`favorite-remove-${key}-${f.slug}`}><X /></button>
                         </article>
                       ))}
                     </div>
