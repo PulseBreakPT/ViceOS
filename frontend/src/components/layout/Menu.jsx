@@ -63,6 +63,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus }) => {
               <nav aria-label="Primary" className="menu-nav menu-nav--compact">
                 <ul className="list-none m-0 p-0">
                   <li className="rise"><Link to="/" onClick={close} className={pathname === "/" ? "is-active" : ""} data-testid="menu-link-home">Home</Link></li>
+                  <li className="rise"><Link to="/gta6-statistics" onClick={close} className={pathname === "/gta6-statistics" ? "is-active" : ""} aria-current={pathname === "/gta6-statistics" ? "page" : undefined} data-testid="menu-link-statistics">GTA6 statistics</Link></li>
                   {groups.map((s, i) => {
                     const [count, unit] = groupCount(s, s.entries, meta);
                     return (
