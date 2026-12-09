@@ -54,6 +54,9 @@ def main():
     ogm.add_argument("input", type=Path)
     ogm.add_argument("--approve-id", action="append", default=[])
     ogm.add_argument("--output", type=Path)
+    landmarks = cmds.add_parser("gtadb-review", help="Verify an editorial landmark plan against pinned GTADB evidence.")
+    landmarks.add_argument("input", type=Path)
+    landmarks.add_argument("review", type=Path)
     args = parser.parse_args()
     registry, _ = engine.read_document(ROOT / "backend/data/source_registry.json")
     engine.validate_registry(registry)
@@ -78,6 +81,15 @@ def main():
             results[kind] = result
         summary["files"] = results
         summary["rows_written"] = 0
+    elif args.command == "gtadb-review":
+        source = next(item for item in registry["sources"] if item["id"] == "gtadb")
+        snapshot, digest = engine.read_document(args.input)
+        if source["policy"] != "conditional" or digest != source.get("landmarks_sha256"):
+            raise engine.DataError("GTADB snapshot not pinned in the registry")
+        review, _ = engine.read_document(args.review)
+        origin = f"{source['url']}/blob/{source['revision']}/map/data/6/landmarks.json"
+        report = engine.verify_gtadb_review(snapshot, review, engine.PlaceIndex(pins), origin)
+        summary.update({"landmark_review": report, "sha256": digest, "rows_written": 0})
     else:
         source = next(item for item in registry["sources"] if item["id"] == "open-gta-map")
         incoming, digest = engine.read_document(args.input)

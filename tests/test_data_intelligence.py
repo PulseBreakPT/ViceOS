@@ -125,3 +125,18 @@ class DataEngineTests(unittest.TestCase):
         doc={"schema_version":1,"sources":[{"id":"arbitrary","name":"Other","policy":"guessed"}]}
         with self.assertRaises(d.DataError):
             d.validate_registry(doc)
+
+    def test_curated_landmark_plan_is_repeatable(self):
+        origin = "https://github.com/example/data"
+        snapshot = {"L1":["Museum, Beach",[0,0],[],"",[],[],["public"]]}
+        claim = {"source_id":"L1","name":"Museum","game_x":0,"game_y":0,"description":"Exterior landmark."}
+        review = {"source":origin,"checked":"2026-12-09","additions":[claim],"existing":[]}
+        pins = [location("park", "Park")]
+        report = d.verify_gtadb_review(snapshot, review, d.PlaceIndex(pins), origin)
+        self.assertEqual(report[0]["status"], "addition_verified")
+        self.assertEqual(
+            d.verify_gtadb_review(snapshot, review, d.PlaceIndex(pins + [location("place-L1", "Museum", 512, 512)]), origin)[0]["status"],
+            "already_added",
+        )
+        with self.assertRaises(d.DataError):
+            d.verify_gtadb_review(snapshot, review, d.PlaceIndex(pins + [location("place-L1", "Unrelated", 512, 512)]), origin)

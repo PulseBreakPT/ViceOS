@@ -261,3 +261,68 @@ def assert_distinct_selection(old_index, selected, all_pins):
             raise DataError("Selected candidates overlap; review manually")
         seen_names.add(name)
         seen_xy.append((x, y))
+
+
+def project_game_xy(gx, gy):
+    """The documented Open GTA 6 Map game-to-canvas conversion."""
+    result = []
+    for value, orientation in ((gx, 1), (gy, -1)):
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not -16384 <= value <= 16384:
+            raise DataError("Unrecognized GTADB game coordinate")
+        result.append((16384 + orientation * value) / 32)
+    return tuple(result)
+
+
+def verify_gtadb_review(snapshot, review, index, origin):
+    """Validate a reviewed, attributed plan against its original licensed evidence."""
+    if not isinstance(snapshot, dict) or not isinstance(review, dict) or review.get("source") != origin:
+        raise DataError("GTADB review source mismatch")
+    try:
+        date.fromisoformat(review.get("checked"))
+    except (ValueError, TypeError) as err:
+        raise DataError("GTADB review requires a checked date") from err
+    results = []
+    seen = set()
+    for group in ("additions", "existing"):
+        batch = review.get(group)
+        if not isinstance(batch, list) or len(batch) > 200:
+            raise DataError("Unbounded GTADB review batch")
+        for claim in batch:
+            if not isinstance(claim, dict):
+                raise DataError("Malformed landmark claim")
+            ref = identifier(claim.get("source_id"))
+            if not re.fullmatch(r"L\d+", ref) or ref in seen:
+                raise DataError("Ambiguous GTADB source ID")
+            seen.add(ref)
+            entry = snapshot.get(ref)
+            if not isinstance(entry, list) or len(entry) < 7 or not isinstance(entry[1], list) or len(entry[1]) != 2:
+                raise DataError("GTADB record missing original coordinates")
+            label = text(entry[0])
+            x, y = project_game_xy(*entry[1])
+            text(claim.get("description"), 1000)
+            if group == "additions":
+                name = text(claim.get("name"))
+                if name_key(name) != name_key(label.split(",")[0]) or [claim.get("game_x"), claim.get("game_y")] != entry[1]:
+                    raise DataError("Addition is not an exact source match")
+                if not isinstance(entry[6], list) or any(t in entry[6] for t in ("unconfirmed", "demolished")):
+                    raise DataError("GTADB flags this addition for manual review")
+                pid = f"place-{ref}"
+                old = index.by_id.get(pid)
+                if old:
+                    if name_key(old["name"]) != name_key(name) or math.hypot(old["x"] - x, old["y"] - y) > 0.1:
+                        raise DataError("Existing pin ID conflicts with the original")
+                    outcome = "already_added"
+                elif index.by_name[name_key(name)]:
+                    raise DataError("Name already present under a different map ID")
+                else:
+                    outcome = "addition_verified"
+            else:
+                pid = identifier(claim.get("id"))
+                old = index.by_id.get(pid)
+                if not old or pid not in index.near(x, y):
+                    raise DataError("Reviewed reference is not close to the right map pin")
+                outcome = "reference_verified"
+            results.append({"pin": pid, "external_id": ref, "status": outcome, "source": origin,
+                            "game_coordinates": entry[1], "reviewed_fields": ["name", "coordinates", "description"] if group == "additions" else ["description"],
+                            "evidence": "Community landmark dataset; commentary is reviewed separately."})
+    return results

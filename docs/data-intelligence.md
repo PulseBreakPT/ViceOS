@@ -9,6 +9,7 @@ existing catalogue, search index, slugs, save keys and published site unchanged.
 | Compare the supplied creator files | `python scripts/data_intelligence.py audit /private/vehicles.json /private/collectibles.json` |
 | Compare an approved upstream revision | `python scripts/data_intelligence.py ogm locations /private/locations.json` |
 | Stage selected distinct map candidates only | `python scripts/data_intelligence.py ogm locations /private/locations.json --approve-id REVIEWED_ID --output /private/new-plan.json` |
+| Validate a curated GTADB landmark plan | `python scripts/data_intelligence.py gtadb-review /private/landmarks.json /private/review.json` |
 | Check the standing static release gate | `python scripts/data_intelligence.py --check-release audit` |
 | Run offline tests and build | `python scripts/validate_data.py && python scripts/export_static.py` |
 

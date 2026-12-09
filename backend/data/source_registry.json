@@ -56,10 +56,12 @@
       "url": "https://github.com/rolux/gtadb.org",
       "policy": "conditional",
       "checked": "2026-12-09",
-      "attribution": "Verify the specific source before use.",
+      "attribution": "GTADB.ORG and contributors, licence link and changes required.",
       "limitation": "Licence verified for repository landmark data; current engine has no GTADB mass importer. Check attribution and coordinate conversion.",
       "licence": "CC BY 4.0 for data unless stated otherwise",
-      "licence_url": "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA"
+      "licence_url": "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA",
+      "revision": "12a297d7fabe492437eb124c4fb9388a9ca7b432",
+      "landmarks_sha256": "143c0e5a32386a6a038211b0d7b096b30b4024b0037023371eb4c6874c2d2faa"
     },
     {
       "id": "durtyfree",
