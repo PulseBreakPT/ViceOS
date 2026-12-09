@@ -56,8 +56,12 @@ def gt_entities(raw):
     out = []
     for v in raw["vehicles"]:
         cls = v["class"] or "Other"
+        # The inflatable is a spawnable item, not a model in the in-game vehicle list.
+        kind = "Special item" if v["slug"] == "inflatable-flamingo" else (
+            "Standout" if cls.startswith("Standout: ") else "Base model" if v["class"] else "Unclassified"
+        )
         out.append(E("vehicles", v["slug"], v["name"], subtitle=v["manufacturer"], summary=v["summary"], spoiler=v["spoiler"],
-                     facets={"type": v["type"].title(), "class": cls.replace("Standout: ", ""), "kind": "Standout" if cls.startswith("Standout") else "Base model",
+                     facets={"type": v["type"].title(), "class": cls.replace("Standout: ", ""), "kind": kind,
                              "manufacturer": v["manufacturer"], "drivetrain": v["drivetrain"], "edition": edition(v["edition"])},
                      stats={k: v[k] for k in ("speed", "acceleration", "handling", "offroad", "strength") if v.get(k) is not None},
                      fields=fields(("Seats", v["seats"]), ("Drivetrain", v["drivetrain"]), ("Top speed", v["top_speed_mph"] and f"{v['top_speed_mph']} mph"),

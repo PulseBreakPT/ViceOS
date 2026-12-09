@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Eye, EyeOff, Search, SlidersHorizontal, X } from "lucide-react";
@@ -14,6 +14,15 @@ import { PageHead } from "@/components/Page";
 const MIN = { media: "15rem", spec: "21rem", rows: "20rem", sets: "15rem", cheats: "21rem" };
 const SKELETON = { media: "aspect-[4/5]", spec: "h-64", rows: "h-44", sets: "h-48", cheats: "h-56" };
 const NONE = [];
+
+// Framer Motion keeps the outgoing screen mounted briefly. Read the actual browser
+// route so an outgoing catalogue never writes its pending query to another page.
+const browserRoute = () => {
+  const { pathname, hash } = window.location;
+  return process.env.REACT_APP_ROUTER_MODE === "hash"
+    ? pathname + "#" + hash.slice(1).split(/[?#]/, 1)[0]
+    : pathname;
+};
 
 export default function Catalog({ route }) {
   const category = route.entity;
@@ -34,16 +43,24 @@ export default function Catalog({ route }) {
   const [draft, setDraft] = useState(q);
   useEffect(() => setDraft(q), [q]);
 
-  const patch = (fn) => setParams((prev) => { const n = new URLSearchParams(prev); fn(n); return n; }, { replace: true });
+  const patch = useCallback((fn) => setParams((prev) => {
+    const n = new URLSearchParams(prev);
+    fn(n);
+    return n;
+  }, { replace: true }), [setParams]);
+  const ownRoute = useRef(browserRoute());
   useEffect(() => {
     if (draft === q) return undefined;
-    const t = setTimeout(() => patch((n) => {
-      if (draft) n.set("q", draft);
-      else n.delete("q");
-      n.delete("page");
-    }), 280);
+    const t = setTimeout(() => {
+      if (browserRoute() !== ownRoute.current) return;
+      patch((n) => {
+        if (draft) n.set("q", draft);
+        else n.delete("q");
+        n.delete("page");
+      });
+    }, 280);
     return () => clearTimeout(t);
-  }, [draft]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [draft, patch, q]);
 
   const setFilter = (key, value, single) => patch((n) => {
     const tag = `${key}:${value}`;
