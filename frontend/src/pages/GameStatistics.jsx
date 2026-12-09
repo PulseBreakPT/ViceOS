@@ -4,16 +4,13 @@ import { PageHead, Stat } from "@/components/Page";
 import { usePage } from "@/lib/page";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import dataset from "@/data/game-statistics.json";
+import { prioritizeStatistics, statisticsHighlights } from "@/lib/statisticsPriority.mjs";
 
 const KINDS = { official: "Official scope", progress: "Reported game progress", catalogue: "Catalogue / map estimate", technical: "Technical asset count" };
 const format = value => String(value).replace(/\d+/g, n => Number(n).toLocaleString("en-US"));
 const total = dataset.groups.reduce((n, group) => n + group.rows.length, 0);
-const highlights = [
-  ["Playable protagonists", "2"], ["Progress vehicle entries", "557"],
-  ["Progress weapon entries", "196"], ["Animal progress entries", "255"],
-  ["Mapped ATMs", "192–227"], ["Catalogued hairstyles", "412"],
-  ["Collectible cards", "480"], ["Technical asset hashes", "1731544"]
-];
+const groups = prioritizeStatistics(dataset.groups);
+const highlights = statisticsHighlights(groups);
 
 function Filter({ label, value, onChange, options }) {
   return <div className="min-w-0">
@@ -50,7 +47,7 @@ export default function GameStatistics({ route }) {
   const [sort, setSort] = useState("default");
   const filtered = useMemo(() => {
     const term = query.trim().toLowerCase();
-    return dataset.groups.filter(g => category === "all" || category === g.id).map(g => ({
+    return groups.filter(g => category === "all" || category === g.id).map(g => ({
       ...g, rows: g.rows.filter(r => (kind === "all" || kind === r.kind) &&
         (!term || [r.label, r.value, g.title, KINDS[r.kind]].join(" ").toLowerCase().includes(term)))
         .sort((a, b) => sort === "az" ? a.label.localeCompare(b.label) : sort === "largest" ? Number(b.value.match(/\d+/)?.[0] || 0) - Number(a.value.match(/\d+/)?.[0] || 0) : 0)
@@ -64,7 +61,7 @@ export default function GameStatistics({ route }) {
     <PageHead route={route} />
     <p className="xs mute mt-3">Research snapshot · 9 December 2026 · {total} measures · {dataset.groups.length} categories</p>
     <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
-      {highlights.map(([label, value], i) => <Stat key={label} id={`game-stat-highlight-${i}`} label={label} value={format(value)} />)}
+      {highlights.map(({ label, value }, i) => <Stat key={label} id={`game-stat-highlight-${i}`} label={label} value={format(value)} />)}
     </div>
     <div className="card p-4 sm:p-5 mt-6">
       <p className="sm soft m-0 leading-relaxed">These figures are a historical research snapshot, not an exhaustive official game census. Reported progress, catalogue estimates and technical definitions use different counting rules. Ranges, variants and overlapping categories must not be added together. Counts have not been independently reverified for this release. Some totals and subdivisions disagree.</p>
@@ -78,9 +75,9 @@ export default function GameStatistics({ route }) {
             <input id="game-stat-query" type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="ATMs, vehicles, hair…" className="w-full min-w-0 bg-transparent outline-none text-sm" />
           </div>
         </div>
-        <Filter label="Category" value={category} onChange={setCategory} options={[["all","All categories"], ...dataset.groups.map(g => [g.id,g.title])]} />
+        <Filter label="Category" value={category} onChange={setCategory} options={[["all","All categories"], ...groups.map(g => [g.id,g.title])]} />
         <Filter label="Count type" value={kind} onChange={setKind} options={[["all","All count types"], ...Object.entries(KINDS)]} />
-        <Filter label="Sort within category" value={sort} onChange={setSort} options={[["default","Default order"],["az","Alphabetical"],["largest","Largest first (lower bound)"]]} />
+        <Filter label="Sort within category" value={sort} onChange={setSort} options={[["default","Most important"],["az","Alphabetical"],["largest","Largest first (lower bound)"]]} />
       </div>
       <div className="flex flex-wrap items-center justify-between gap-3 mt-4">
         <p className="xs soft m-0" role="status">{shown} of {total} measures</p>

@@ -32,3 +32,22 @@ test("dedicated route is registered, lazy-loaded and navigable", () => {
   assert.match(read("../src/App.js"), /"game-statistics": lazy\(\(\) => import\("@\/pages\/GameStatistics"\)\)/);
   assert.match(read("../src/lib/menuGroups.js"), /featured: \["\/gta6-statistics"/);
 });
+
+test("priorities put core scope before specialist counts and preserve every measure", async () => {
+  const { prioritizeStatistics, statisticsHighlights } = await import("../src/lib/statisticsPriority.mjs");
+  const groups = prioritizeStatistics(dataset.groups);
+  assert.deepEqual(groups.slice(0, 5).map(g => g.id), ["story-characters", "world-geography", "vehicles", "weapons-gear", "collectibles-exploration"]);
+  assert.equal(groups.at(-1).id, "game-assets-engine");
+  assert.deepEqual(groups[0].rows.slice(0, 3).map(r => r.label), ["Playable protagonists", "Story chapters", "Main missions"]);
+  assert.equal(groups[3].rows[0].label, "Total progress weapon entries");
+  for (const original of dataset.groups) {
+    const ordered = groups.find(g => g.id === original.id);
+    assert.deepEqual(new Set(ordered.rows), new Set(original.rows));
+    assert.equal(ordered.rows.length, original.rows.length);
+  }
+  const highlights = statisticsHighlights(groups);
+  assert.equal(highlights.length, 8);
+  assert.ok(highlights.every(r => r.kind !== "technical"));
+  assert.equal(highlights.find(r => r.label === "Main missions (reported range)").value,
+    dataset.groups[0].rows.find(r => r.label === "Main missions").value);
+});
