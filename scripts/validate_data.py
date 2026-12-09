@@ -53,8 +53,9 @@ for slug, rec in character_records.items():
 print(f"Character coverage: {len(character_records)} records; {len(used_portraits)} sourced portraits; {len(character_records)-len(used_portraits)} pending.")
 
 # These deterministic offline checks run in the existing CI validation step.
-engine_tests = unittest.defaultTestLoader.discover(
-    start_dir=str(ROOT / "tests"), pattern="test_data_intelligence.py",
+engine_tests = unittest.TestSuite(
+    unittest.defaultTestLoader.discover(start_dir=str(ROOT / "tests"), pattern=module)
+    for module in ("test_data_intelligence.py", "test_release_scope.py")
 )
 if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
     sys.exit(1)

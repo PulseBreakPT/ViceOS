@@ -35,3 +35,21 @@ records a standing blocker. Recording a source's URL or demonstrating a green
 CI does not grant redistribution rights. This phase doesn't change production
 workflows or credentials. Public API adapters, image matching, independent
 per-claim confirmation and publication changes are not enabled in this phase.
+
+## Release exposure and isolated editorial proof
+
+`python scripts/release_scope.py --artifact /private/exported-data` reports
+which of the known JSON surfaces carry rows matching a creator snapshot's
+category, identifier, label and exact source URL. It also distinguishes
+collection-index references and authored records that need their own review.
+The check does not declare publisher permission or scan transpiled JavaScript,
+HTML, other hosts or Git history.
+
+Add `--preview /private/new-local-data` to generate a separate, one-article
+dataset from curated prose and a direct Rockstar reference rather than from
+the existing catalogue. It can be opened in an isolated ViceOS test build at
+`#/garage/vehicles/venturas-blvd-elegy`. It intentionally omits the technical
+statistics, comparisons, map, collections, progress catalogues, full navigation
+and third-party artwork. This demonstrates separation, **not** release parity.
+Never replace the live data folder with this proof. Existing source licensing
+and public copies still have to be resolved separately.
