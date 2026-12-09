@@ -31,6 +31,22 @@
   ],
   "sections": [
     {
+      "title": "Paradise Garage in the Ultimate Upgrade",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar pairs the ’67 Vapid Dominator Buggy with this Watson Bay garage. It names a weapon locker and a drop-off for goods to be fenced, but does not state the capacity or establish that other garages share both features.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition",
+            "locus": "Paradise Garage in the Ultimate Upgrade",
+            "status": "official",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
       "title": "Garages for sale",
       "blocks": [
         {
@@ -199,6 +215,10 @@
     {
       "name": "Game Rant",
       "url": "https://gamerant.com/gta-6-store-cars-garage-little-boxes/"
+    },
+    {
+      "name": "Rockstar Games: Ultimate Edition Upgrade",
+      "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
     }
   ]
 }

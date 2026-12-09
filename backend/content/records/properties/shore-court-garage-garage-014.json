@@ -1,0 +1,38 @@
+{
+  "key": "properties",
+  "slug": "shore-court-garage-garage-014",
+  "name": "Shore Court Garage",
+  "summary": "The Vintage Vice City Pack pairs this Ocean Beach garage with the ’55 Vapid Stanier.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+  },
+  "metrics": [],
+  "gallery": [],
+  "sections": [
+    {
+      "title": "Shore Court in the Vintage Pack",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This personal garage is near Ocean Beach. The publisher describes vehicle storage, a weapon locker and a place to leave goods for fencing. The source does not establish a parking capacity or a separate purchase price.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city",
+            "locus": "Shore Court in the Vintage Pack",
+            "status": "official",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games: Vintage Vice City Pack",
+      "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+    }
+  ]
+}
