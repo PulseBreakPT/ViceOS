@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "game": "gta-vi",
+  "editorials": [
+    {
+      "category": "vehicles",
+      "slug": "venturas-blvd-elegy",
+      "claims": [
+        {
+          "id": "name",
+          "field": "name",
+          "status": "official",
+          "text": "Venturas BLVD Elegy",
+          "source_id": "rockstar-gta-plus",
+          "locus": "GTA+ benefits: Venturas BLVD Elegy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "manufacturer",
+          "field": "manufacturer",
+          "status": "official",
+          "text": "Annis",
+          "source_id": "rockstar-gta-plus",
+          "locus": "GTA+ benefits: Venturas BLVD Elegy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "type",
+          "field": "type",
+          "status": "official",
+          "text": "Car",
+          "source_id": "rockstar-gta-plus",
+          "locus": "GTA+ benefits: Venturas BLVD Elegy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "edition",
+          "field": "edition",
+          "status": "official",
+          "text": "GTA+",
+          "source_id": "rockstar-gta-plus",
+          "locus": "GTA+ benefits: Venturas BLVD Elegy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "summary",
+          "field": "summary",
+          "status": "official",
+          "text": "Annis’s widebody Elegy is a GTA+ story reward. The membership benefit also includes a garage in Crosstown.",
+          "source_id": "rockstar-gta-plus",
+          "locus": "GTA+ benefits: Venturas BLVD Elegy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "story",
+          "field": "story",
+          "status": "official",
+          "text": "Rockstar opens the claim from Chapter 3. Treat story progress and active membership as separate requirements: reaching the chapter does not, on its own, grant the car and garage.",
+          "source_id": "rockstar-gta-plus",
+          "locus": "GTA+ benefits: Venturas BLVD Elegy",
+          "checked": "2026-12-09",
+          "title": "The Chapter 3 reward"
+        },
+        {
+          "id": "top-speed",
+          "field": "story",
+          "status": "unverified"
+        }
+      ]
+    },
+    {
+      "category": "vehicles",
+      "slug": "grotti-cheetah-95",
+      "claims": [
+        {
+          "id": "name",
+          "field": "name",
+          "status": "official",
+          "text": "’95 Grotti Cheetah",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’95 Grotti Cheetah",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "manufacturer",
+          "field": "manufacturer",
+          "status": "official",
+          "text": "Grotti",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’95 Grotti Cheetah",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "type",
+          "field": "type",
+          "status": "official",
+          "text": "Car",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’95 Grotti Cheetah",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "edition",
+          "field": "edition",
+          "status": "official",
+          "text": "Ultimate Edition",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’95 Grotti Cheetah",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "summary",
+          "field": "summary",
+          "status": "official",
+          "text": "Grotti’s ’95 Cheetah is the named car in the Ultimate Edition showcase.",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’95 Grotti Cheetah",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "story",
+          "field": "story",
+          "status": "official",
+          "text": "Use the ’95 name when checking the edition contents. Rockstar features the Cheetah on its own, separately from the other rewards in the same edition. This listing describes the included configuration, not every Cheetah that may appear in Leonida.",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’95 Grotti Cheetah",
+          "checked": "2026-12-09",
+          "title": "Which Cheetah is listed?"
+        },
+        {
+          "id": "retail-price",
+          "field": "story",
+          "status": "conflicting"
+        }
+      ]
+    },
+    {
+      "category": "vehicles",
+      "slug": "shitzu-squalo",
+      "claims": [
+        {
+          "id": "name",
+          "field": "name",
+          "status": "official",
+          "text": "Shitzu Squalo",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: Shitzu Squalo",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "manufacturer",
+          "field": "manufacturer",
+          "status": "official",
+          "text": "Shitzu",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: Shitzu Squalo",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "type",
+          "field": "type",
+          "status": "official",
+          "text": "Boat",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: Shitzu Squalo",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "edition",
+          "field": "edition",
+          "status": "official",
+          "text": "Ultimate Edition",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: Shitzu Squalo",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "summary",
+          "field": "summary",
+          "status": "official",
+          "text": "The Squalo represents the watercraft side of the Ultimate Edition’s vehicle rewards.",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: Shitzu Squalo",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "story",
+          "field": "story",
+          "status": "official",
+          "text": "Look for the Squalo on the edition’s own list rather than among its road cars. The listing confirms the featured Shitzu is included; it does not, by itself, establish where a regular Squalo can be found.",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: Shitzu Squalo",
+          "checked": "2026-12-09",
+          "title": "A boat, not a garage car"
+        }
+      ]
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-dominator-buggy-67",
+      "claims": [
+        {
+          "id": "name",
+          "field": "name",
+          "status": "official",
+          "text": "’67 Vapid Dominator Buggy",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’67 Vapid Dominator Buggy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "manufacturer",
+          "field": "manufacturer",
+          "status": "official",
+          "text": "Vapid",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’67 Vapid Dominator Buggy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "type",
+          "field": "type",
+          "status": "official",
+          "text": "Car",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’67 Vapid Dominator Buggy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "edition",
+          "field": "edition",
+          "status": "official",
+          "text": "Ultimate Edition",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’67 Vapid Dominator Buggy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "summary",
+          "field": "summary",
+          "status": "official",
+          "text": "The ’67 Vapid on Rockstar’s Ultimate Edition list is the Dominator Buggy, not an unspecified Dominator.",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’67 Vapid Dominator Buggy",
+          "checked": "2026-12-09"
+        },
+        {
+          "id": "story",
+          "field": "story",
+          "status": "official",
+          "text": "Rockstar lists the Buggy as a named bonus in its own right. Retain the full model label when comparing rewards; the separately listed Classic Car Collection is not an alternate label for this buggy.",
+          "source_id": "rockstar-ultimate",
+          "locus": "Ultimate Edition contents: ’67 Vapid Dominator Buggy",
+          "checked": "2026-12-09",
+          "title": "Keep the Buggy name"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "grotti-cheetah-95",
+      "to": "shitzu-squalo",
+      "type": "same-edition"
+    },
+    {
+      "from": "grotti-cheetah-95",
+      "to": "vapid-dominator-buggy-67",
+      "type": "same-edition"
+    }
+  ]
+}

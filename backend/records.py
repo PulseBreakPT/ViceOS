@@ -12,7 +12,9 @@ def load():
         out[(rec["key"], rec["slug"])] = rec
     # Curated editorial overlay, shared by live API and offline export.
     from character_editorial import enrich
+    from editorial_evidence import overlay_existing
     enrich(out)
+    overlay_existing(out)
     return out
 
 

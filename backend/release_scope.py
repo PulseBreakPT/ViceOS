@@ -5,9 +5,10 @@ from pathlib import Path
 import tempfile
 
 from data_intelligence import CORE, DataError, index_rows, read_document
+from editorial_evidence import generate, load_review
 
 PREVIEW_SLUG = "venturas-blvd-elegy"
-PRIMARY_SOURCE = "https://www.rockstargames.com/VI/gta-plus"
+
 
 
 def legacy_index(data_directory):
@@ -83,31 +84,22 @@ def inspect_artifact(folder, known):
 
 
 def original_editorial():
-    """Manually reviewed original prose limited to one primary-source reward."""
-    lead = "Annis’s Venturas BLVD Elegy is a widebody sports coupe tied to the GTA+ story benefit. The reward includes a garage in Crosstown and is available from Chapter 3."
-    evidence = {"name": "Rockstar Games", "url": PRIMARY_SOURCE, "licence": "Primary source"}
-    entity = {"category": "vehicles", "slug": PREVIEW_SLUG, "name": "Venturas BLVD Elegy", "subtitle": "Annis",
-              "summary": lead, "editorial_summary": lead, "status": "official", "spoiler": False, "image": None,
-              "tags": [], "facets": {"type": "Car", "manufacturer": "Annis", "edition": "GTA+"}, "stats": {},
-              "fields": [], "extra": {}, "order": 0, "source": evidence, "record": True, "pin": 0,
-              "search": "venturas blvd elegy annis gta+"}
-    record = {"key": "vehicles", "slug": PREVIEW_SLUG, "name": entity["name"], "summary": lead, "status": "official",
-              "source": evidence, "metrics": [], "gallery": [],
-              "sections": [{"title": "The Chapter 3 reward", "blocks": [{"t": "p",
-                  "text": "The two parts of the reward are the Annis and a place to keep it. Rockstar makes the claim available from Chapter 3. Check that the membership is active before looking for the Crosstown garage in a story save."}]}],
-              "sources": [{"name": "Rockstar Games: GTA+ benefits in GTA VI", "url": PRIMARY_SOURCE}]}
-    return entity, record
+    """Return one reviewed profile for the legacy release-scope smoke test."""
+    entities, dossiers, _ = generate(load_review())
+    return entities[PREVIEW_SLUG], dossiers[PREVIEW_SLUG]
 
 
 def preview_payloads():
-    entity, record = original_editorial()
+    entities, records, _ = generate(load_review())
     path = "/garage/vehicles"
-    note = "Local editorial preview · one independently sourced article. Not the full ViceOS catalogue."
+    note = "Local editorial preview · independently sourced articles. Not the full ViceOS catalogue."
     route = {"path": path, "title": "Vehicles", "blurb": note, "section": "garage", "template": "catalog",
-             "entity": "vehicles", "status": "live", "count": 1, "theme": "teal", "detail": True}
-    return {"catalog/vehicles.json": [entity], "search-index.json": [entity],
-            "records.json": {f"vehicles/{PREVIEW_SLUG}": record},
-            "meta.json": {"counts": {"vehicles": 1}, "pins": 0, "facets": {"vehicles": {}}, "kinds": []},
+             "entity": "vehicles", "status": "live", "count": len(entities), "theme": "teal", "detail": True}
+    rows = list(entities.values())
+    facets = {k: dict(Counter(e["facets"][k] for e in rows)) for k in ("type", "manufacturer", "edition")}
+    return {"catalog/vehicles.json": rows, "search-index.json": rows,
+            "records.json": {f"vehicles/{slug}": dossier for slug, dossier in records.items()},
+            "meta.json": {"counts": {"vehicles": len(entities)}, "pins": 0, "facets": {"vehicles": facets}, "kinds": []},
             "routes.json": {"routes": [route], "sections": [{"id": "garage", "label": "Editorial preview",
                        "hub": path, "theme": "teal", "routes": [path]}]},
             "pages.json": {}}

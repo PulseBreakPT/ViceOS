@@ -158,7 +158,7 @@ export default function Detail({ route, category, slug, dynamic }) {
       <RecordSource rec={rec} />
       <div className="card p-[calc(var(--u)*5)] gap-3" data-testid="detail-source">
         <Status value={e.status} testid="detail-status" />
-        <p className="sm soft m-0">{SOURCE_TEXT[e.status] || SOURCE_TEXT.community}</p>
+        <p className="sm soft m-0">{e.verification_note || SOURCE_TEXT[e.status] || SOURCE_TEXT.community}</p>
         <Credit source={e.source} />
         {e.image && e.status !== "official" && <span className="xs mute">Images © Rockstar Games</span>}
       </div>

@@ -22,6 +22,19 @@ const useChecks = () => {
   return { checks, toggle };
 };
 
+const ClaimSource = ({ value }) => {
+  if (value?.status !== "official" || !value.name || !value.locus) return null;
+  let url;
+  try { url = new URL(value.url); } catch { return null; }
+  if (url.protocol !== "https:" || url.hostname !== "www.rockstargames.com" || url.port || url.username || url.password) return null;
+  return (
+    <a className="credit xs inline-block mt-2" href={url.href} target="_blank" rel="noopener noreferrer"
+      title={value.locus} data-testid="claim-source">
+      {value.name}<span className="sr-only">: {value.locus}</span>
+    </a>
+  );
+};
+
 const Rows = ({ items, ordered, id }) => {
   const { checks, toggle } = useChecks();
   const done = id ? items.filter((_, n) => checks[`${id}:${n}`]).length : 0;
@@ -47,6 +60,7 @@ const Rows = ({ items, ordered, id }) => {
               <span className="min-w-0 flex-1">
                 {to ? <Link to={to} className="rec-link block font-medium" data-testid={`record-link-${i.ref[0]}-${i.ref[1]}-${n}`}>{i.title}</Link> : <span className="block font-medium text-white">{i.title}</span>}
                 {i.text && <span className="sm soft block mt-1">{i.text}</span>}
+                <ClaimSource value={i.claim_source} />
               </span>
               {i.meta && <span className="rec-row__meta">{i.meta}</span>}
             </li>
@@ -65,7 +79,10 @@ const More = ({ n }) => (n ? <p className="xs mute m-0">+ {n} more at the source
 const tick_id = (tick, id, b) => `${b.key}`;
 
 const Block = ({ b, id, tick }) => {
-  if (b.t === "p") return <p className="body soft max-w-[62ch] m-0">{b.text}</p>;
+  if (b.t === "p") {
+    const paragraph = <p className="body soft max-w-[62ch] m-0">{b.text}</p>;
+    return b.claim_source ? <div>{paragraph}<ClaimSource value={b.claim_source} /></div> : paragraph;
+  }
   if (b.t === "sub") return <h3 className="d4 mt-2">{b.text}</h3>;
   if (b.t === "facts") return <dl className="grid gap-2 m-0 sm:grid-cols-2">{b.items.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>;
   if (b.t === "list" || b.t === "steps") return <><Rows items={b.items} ordered={b.t === "steps"} id={tick && (b.t === "steps" || tick === "all") ? tick_id(tick, id, b) : null} /><More n={b.more} /></>;
@@ -141,6 +158,16 @@ export const RecordSource = ({ rec }) =>
       <Status value={rec.status} testid="record-source-status" />
       <p className="sm soft m-0">{rec.verification_note || (rec.status === "official" ? "Confirmed by an official source." : rec.status === "speculative" ? "Reported, not confirmed. Treat everything on this record as a claim." : "Community-sourced record. It can be corrected over time.")}</p>
       <Credit source={rec.source} />
+      {rec.field_provenance && (
+        <details className="rec-fold rec-fold--flat">
+          <summary data-testid="record-field-provenance"><span className="xs font-semibold flex-1">Evidence by field</span><ChevronDown aria-hidden="true" /></summary>
+          <ul className="grid gap-2 list-none m-0 p-0 pt-2">
+            {Object.entries(rec.field_provenance).map(([field, source]) => (
+              <li key={field} className="xs soft"><span className="capitalize">{field}</span>{source.value && <span>{": "}{source.value}</span>}{" · "}<ClaimSource value={source} /></li>
+            ))}
+          </ul>
+        </details>
+      )}
       {(rec.credits || []).map((c) => <a key={c.url} className="credit" href={c.url} target="_blank" rel="noopener noreferrer">{c.name} · {c.licence}</a>)}
       {rec.checked && <span className="xs mute">Checked {rec.checked}</span>}
       {rec.sources?.length > 0 && (

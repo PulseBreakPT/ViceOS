@@ -45,7 +45,7 @@ collection-index references and authored records that need their own review.
 The check does not declare publisher permission or scan transpiled JavaScript,
 HTML, other hosts or Git history.
 
-Add `--preview /private/new-local-data` to generate a separate, one-article
+Add `--preview /private/new-local-data` to generate a separate, curated
 dataset from curated prose and a direct Rockstar reference rather than from
 the existing catalogue. It can be opened in an isolated ViceOS test build at
 `#/garage/vehicles/venturas-blvd-elegy`. It intentionally omits the technical
@@ -53,3 +53,25 @@ statistics, comparisons, map, collections, progress catalogues, full navigation
 and third-party artwork. This demonstrates separation, **not** release parity.
 Never replace the live data folder with this proof. Existing source licensing
 and public copies still have to be resolved separately.
+
+## Reviewed evidence and typed links
+
+The isolated preview uses `backend/data/editorial_evidence_review.json`.
+Each emitted field has a registered publisher, a locator on the source page,
+a checked date and a verification state. The visible article exposes evidence
+next to each sourced paragraph and under **Evidence by field**. Conflicting
+or unverified values are not exported or indexed. A conflict with an active
+singleton field blocks staging. The appearance of a model in an edition
+listing does not establish a regular spawn, purchase price or measured speed.
+
+The initial four reviewed entries reuse existing catalogue identities. The two
+reviewed same-edition relationships are written in both directions. Target,
+entitlement and source mismatches are rejected rather than inferred. This
+preview does not promote game artwork, technical tables or third-party exports.
+
+The normal application export receives a narrower metadata overlay on those
+same four existing dossiers. It verifies the publisher's name, maker, type and
+listed reward without overwriting existing prose, edition filters or technical
+figures. The reward label refers to the publisher's configuration, not every
+instance of the base model. The isolated preview alone demonstrates the new
+bidirectional edition links.
