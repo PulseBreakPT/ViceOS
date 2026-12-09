@@ -3,7 +3,7 @@
   "slug": "brian-heder",
   "name": "Brian Heder",
   "kicker": "Main cast",
-  "summary": "Brian is a veteran of the Keys smuggling scene. He operates a boatyard with his wife Lori and lets Jason occupy one of his properties.",
+  "summary": "Brian Heder runs a boatyard with Lori in the Leonida Keys. He lets Jason stay at one of his properties in return for helping with local jobs.",
   "status": "official",
   "checked": "2026-12-09",
   "source": {
@@ -18,7 +18,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Brian is a veteran of the Keys smuggling scene. He operates a boatyard with his wife Lori and lets Jason occupy one of his properties."
+          "text": "The boatyard is the centre of Brian’s business in the Keys, a trade he has been in for years. He runs it with his wife Lori. By the time Jason comes into the picture, Brian has properties of his own and people he can call on when a job needs doing."
         }
       ]
     },
@@ -27,7 +27,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Jason undertakes work for Brian in return for accommodation. Brian's operation connects several characters in the Leonida Keys."
+          "text": "Brian’s rent-free arrangement gives Jason a home in Key Lento, but it comes with an obligation to help him. The opening boat job brings Jason and Cal back to Brian’s marina and shows how quickly an ordinary favour can turn into a bigger commitment."
         }
       ]
     },
@@ -57,6 +57,10 @@
     {
       "name": "Rockstar Games: GTA VI credits",
       "url": "https://www.rockstargames.com/VI/credits"
+    },
+    {
+      "name": "PowerPyx: Gone Fishing gameplay walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/"
     }
   ]
 }
