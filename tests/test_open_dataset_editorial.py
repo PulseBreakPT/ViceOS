@@ -76,5 +76,44 @@ class Wave2Tests(unittest.TestCase):
         self.assertEqual(len(mission["sections"]),1)
         self.assertEqual(len(mission["open_dataset_references"]),1)
 
+class ConsensusTests(unittest.TestCase):
+    def test_complete_snapshots_create_only_new_cross_provider_identities(self):
+        import open_dataset_consensus as consensus
+        records={}
+        result=consensus.overlay(records,[])
+        self.assertEqual(result["consensus_candidates"],23)
+        self.assertEqual(result["created"],23)
+        self.assertEqual(result["blocked_existing"],0)
+        self.assertEqual(len(records),23)
+        self.assertIn(("animals","nine-banded-armadillo"),records)
+        for rec in records.values():
+            self.assertEqual(rec["status"],"community")
+            self.assertEqual({r["provider"] for r in rec["open_dataset_references"]},{"gta6gang","atlas"})
+            self.assertEqual(len(rec["sections"]),2)
+
+    def test_existing_name_slug_alias_and_provider_disagreement_are_blocked(self):
+        import open_dataset_consensus as consensus
+        datasets=[
+            ("gta6gang","animals",[
+                {"id":"same","name":"Same Animal","group":"Mammal"},
+                {"id":"alias-animal","name":"Alias Animal","group":"Mammal"},
+                {"id":"different-a","name":"Different Slug","group":"Mammal"},
+            ]),
+            ("atlas","animals",[
+                {"slug":"same","name":"Same Animal","class":"mammal"},
+                {"slug":"alias-animal","name":"Alias Animal","class":"mammal"},
+                {"slug":"different-b","name":"Different Slug","class":"mammal"},
+            ]),
+        ]
+        base=[{"category":"animals","slug":"existing","name":"Existing","aliases":["Alias Animal"]}]
+        records={}
+        result=consensus.overlay(records,base,datasets)
+        self.assertEqual(result["created"],1)
+        self.assertEqual(result["blocked_existing"],1)
+        self.assertEqual(result["blocked_disagreement"],1)
+        self.assertIn(("animals","same"),records)
+        consensus.overlay(records,base,datasets)
+        self.assertEqual(len(records),1)
+
 if __name__=="__main__":
     unittest.main()
