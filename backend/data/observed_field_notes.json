@@ -1,0 +1,254 @@
+[
+  {
+    "category": "animals",
+    "slug": "double-crested-cormorant",
+    "title": "A dock sighting at the start",
+    "text": "The docks on the opening swamp route are a place to try the binoculars early. Nicholas Lund logged a Double-Crested Cormorant there during his first mission; that establishes a sighting, not a requirement to replay the mission or a particular dock that always has one.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Opening swamp mission, dock observation",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "eastern-brown-pelican",
+    "title": "Scan from the safehouse deck",
+    "text": "Jason’s first back deck gives you a vantage point for this entry without first taking a boat out. Lund saw the bird he calls a Brown Pelican there; look for Eastern Brown Pelican, the name used in the Birds log, when checking whether it registered.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "First safehouse, back-deck observations",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "laughing-gull",
+    "title": "The first safehouse waterfront",
+    "text": "The waterfront right behind Jason’s first safehouse is worth checking before leaving the area. Lund recorded a Laughing Gull from the back deck, separate from the Herring Gull he picked out on a neighbouring dock. Use the study prompt to distinguish the two.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "First safehouse waterfront; separate gull sightings",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "american-crow",
+    "title": "Look inland from the deck",
+    "text": "Turn from the waterfront toward the yard at Jason’s first safehouse. Lund found an American Crow in the yard itself, so this one can be checked in the same early outing as the local waterbirds without treating the shoreline as the only place to look.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "First safehouse backyard",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "house-sparrow",
+    "title": "A safehouse-yard sighting",
+    "text": "You do not need to start your House Sparrow search out in the marsh. It was one of the birds Lund found around Jason’s first backyard; check the yard and its immediate surroundings before making a longer trip for this entry.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "First safehouse backyard",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "monk-parakeet",
+    "title": "An early sighting outside captivity",
+    "text": "Lund found a Monk Parakeet around the first safehouse yard. That gives you an early outdoor lead for this species independently of the zoo, where he found other birds later in the same run.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "First safehouse backyard; later zoo observations",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "herring-gull",
+    "title": "Sweep the next dock south",
+    "text": "From Jason’s first back deck, point the binoculars south and look at the neighbouring dock, not just the water off your own deck. Lund logged a perched Herring Gull there; the Laughing Gull was a separate waterfront observation.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Herring Gull on an adjoining dock",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "caspian-tern",
+    "title": "Open water along the early swamp route",
+    "text": "On returning to the marsh near the opening seaplane sequence, Lund identified a Caspian Tern among the open-water birds. Use that stretch as a first search area for this entry; no individual landing spot or mission condition was established.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Marsh and open-water survey",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "sanderling",
+    "title": "Look along the marsh margins",
+    "text": "Lund’s early pass through the marshes turned up Sanderlings as well as Spotted Sandpipers. The wet margins are an observation lead for both, so confirm the Sanderling name in the binocular prompt rather than filing the first small shorebird you see under this entry.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Marsh survey, two named shorebirds",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "spotted-sandpiper",
+    "title": "Separate it from the Sanderling",
+    "text": "The early marsh survey recorded both Spotted Sandpiper and Sanderling. A sighting of one does not fill the other’s log slot. When surveying the shallows around that opening swamp route, wait for the binoculars to identify the Spotted Sandpiper before registering it.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Marsh survey, Spotted Sandpiper observation",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "great-blue-heron",
+    "title": "A heron from the marsh outing",
+    "text": "This heron was among the birds Lund recorded across the open-water and marsh stretch near the early seaplane route. Include that stretch in a heron search, but let the study prompt distinguish Great Blue Heron from the other heron entries.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Marsh survey, Great Blue Heron observation",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "glossy-ibis",
+    "title": "Two ibis entries in one outing",
+    "text": "Lund saw Glossy Ibis and White Ibis on the same marsh trip. If you have already logged the American White Ibis there, keep checking the wetland birds rather than assuming it covers the Glossy Ibis too.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Marsh survey, two distinct ibis observations",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "american-white-ibis",
+    "title": "Check the early wetlands",
+    "text": "The White Ibis in Lund’s early marsh observations corresponds to the Birds log’s American White Ibis. It is a different entry from the Glossy Ibis also reported on that outing, so check which one the study prompt is offering.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Marsh survey, White Ibis observation",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "whooping-crane",
+    "title": "Look for groups over the marsh",
+    "text": "Lund encountered flocks of Whooping Cranes while surveying the early marsh and its open water. Scan for groups as well as solitary birds. The observation describes the game, not the bird’s real-world abundance or a fixed in-game spawn.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Marsh survey; recorded flock footage",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "golden-eagle",
+    "title": "Above Mount Kalaga",
+    "text": "Lift the binoculars above the skyline around Mount Kalaga. Lund saw his Golden Eagle in flight over that area; looking only at the ground or waiting at a single perch would miss the useful part of his observation.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Golden Eagle observed soaring near Mount Kalaga",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "red-bellied-woodpecker",
+    "title": "Explore the north of Leonida",
+    "text": "Lund placed the Red-Bellied Woodpecker among the birds he found farther north. Add it to a northern birding circuit instead of relying on the first safehouse’s coastal surroundings. His account does not identify a particular tree or a named spawn point.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Northern birding observations",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "wood-stork",
+    "title": "A record from farther north",
+    "text": "The Wood Stork was among Lund’s northern observations, despite the broader concentration of many wading birds to the south. If the coastal circuit leaves this entry unchecked, include northern water edges without treating the north as its exclusive range.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Northern birding observations, Wood Stork",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "american-robin",
+    "title": "Add it to a northern circuit",
+    "text": "Lund found American Robins farther north than his early coastal sightings. A northbound circuit gives you a documented search direction for the robin; the account does not pin it to a specific town or an hour of the day.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Northern birding observations, American Robin",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "american-barn-owl",
+    "title": "Inspect rooftops and tanks after dark",
+    "text": "Lund completed the bird log with an American Barn Owl perched on a water tank in a northern town. The town was not named. Checking elevated structures after dark is a better lead than guessing a single map pin from that account.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Final sighting on a northern town’s water tank",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "roseate-spoonbill",
+    "title": "Search the Grassrivers",
+    "text": "Audubon singles out Roseate Spoonbills in the Grassrivers. Add that wetland to your survey if the Spoonbill is still missing, and wait for the binocular study prompt before logging another wading bird as this entry. No particular pond or time window is established.",
+    "source": {
+      "name": "Nicholas Lund · Audubon",
+      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "locus": "Audubon article’s Roseate Spoonbill observation in the Grassrivers",
+      "status": "observed"
+    }
+  },
+  {
+    "category": "collectibles",
+    "slug": "underwater",
+    "title": "Plan the Kenton dives around the markers",
+    "text": "The wreck visited during Island Dreams is a tutorial stop, not one of Kenton’s seven sets. After the mission, use the purple chest markers to distinguish genuine sets and check the recovered-item count before leaving each wreck. Progress under Kenton’s contact entry tracks cleared sets; the underwater exploration checklist separately tracks visits. The later Bobcat and Belpoint sites are west of the early set locations, so it is worth starting with a boat equipped for diving on that side of the coast when those markers are available.",
+    "source": {
+      "name": "Archavia · PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "locus": "The tutorial wreck, progress markers and the final two sets",
+      "status": "reported"
+    }
+  }
+]
