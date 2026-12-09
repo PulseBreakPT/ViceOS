@@ -11,6 +11,7 @@ import { usePage } from "@/lib/page";
 import { Credit, Empty, Img, Notice, SectionHead, ShareButton, Status } from "@/components/kit";
 import { LinkList, PageHead, RouteCard } from "@/components/Page";
 import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
+import { Gallery } from "@/components/Lightbox";
 
 const usePageDoc = (route) => {
   const { data, error } = useApi(`/page?path=${encodeURIComponent(route.path)}`);
@@ -150,6 +151,12 @@ export function SheetRecord({ route, slug }) {
         <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">
           {rec.image && <div className="card"><div className="card__media aspect-[16/10]"><Img src={rec.image} w={1280} alt={rec.name} className="absolute inset-0" /></div></div>}
           {rec.record && !dossier && <Loading />}
+          {dossier?.gallery?.length > 0 && (
+            <section aria-label="Official record gallery" className="grid gap-3">
+              <Gallery images={dossier.gallery} id="sheet-record-gallery" cols={dossier.gallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
+              <p className="xs mute m-0">Image © Rockstar Games</p>
+            </section>
+          )}
           <RecordSections rec={dossier} />
         </div>
         <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">

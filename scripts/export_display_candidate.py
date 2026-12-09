@@ -128,6 +128,8 @@ def prepare(out):
     for overlay in (media, locations, wyman, landmarks, cast, gallery, portraits, cast_parity, sections):
         overlay(out)
     apply_widget_links(out, EXPECTED_WIDGETS)
+    from stage_official_configurations import apply as configurations
+    configurations(out)
 
 
 def main():
