@@ -34,10 +34,53 @@
       ]
     },
     {
-      "heading": "30 November 2026 · Earlier fixes",
+      "heading": "30 November 2026 · Mission and partner progression",
       "status": "official",
       "body": [
-        "The earlier entry covers blocked story and optional missions, crashes, sound and GPS problems, among other fixes. If you are checking a specific symptom, consult the full Rockstar notes below."
+        "Rockstar addressed story missions not appearing, optional missions stalling and character swaps being blocked or triggered unexpectedly. The notes also cover a black screen that could prevent continued play."
+      ]
+    },
+    {
+      "heading": "30 November 2026 · Saving, GPS and audio",
+      "status": "official",
+      "body": [
+        "The notes list erroneous autosave alerts, missing or desynchronized game audio and navigation that pointed to the wrong destination. GPS fixes also covered announcing turns too soon and the route line disappearing from the minimap. Xbox Series X|S had a separate frame-rate correction after resuming."
+      ]
+    },
+    {
+      "heading": "30 November 2026 · Shops, wardrobe and banking",
+      "status": "official",
+      "body": [
+        "Rockstar reports fixes for absent store staff, incorrect prices, inaccessible Pay ’n’ Sprays and purchased clothing disappearing from the wardrobe. A separate fix restored interest payments for affected BuckMe balances."
+      ]
+    },
+    {
+      "heading": "30 November 2026 · Activities and rewards",
+      "status": "official",
+      "body": [
+        "Stunt jumps could register incorrectly and block the reward even after completion. The patch also addresses targets returning at the range, aiming in pool and mini golf, falling from a fishing boat and running out of oxygen while wearing scuba gear."
+      ]
+    },
+    {
+      "heading": "30 November 2026 · Traffic, wildlife and display",
+      "status": "official",
+      "body": [
+        "The notes cover vehicles intersecting, vanishing or falling through terrain, and problems with their weight or traffic speed. Separate fixes address animals that stopped moving, fish appearing above the water, and static directional-audio indicators under HDR."
+      ]
+    },
+    {
+      "heading": "30 November 2026 · Phone and map prompts",
+      "status": "official",
+      "body": [
+        "Rockstar reports fixes for apps being incorrectly marked unavailable, the camera gallery showing as full and mission markers vanishing. Prompts missing after a character swap were also addressed."
+      ]
+    },
+    {
+      "heading": "23 November 2026 · Launch fixes",
+      "status": "official",
+      "body": [
+        "Rockstar’s launch note reports fixes for crashes, weather that stayed unchanged, and autosaves that did not work correctly. It also covers missing phone calls that could delay story progress or prevent mission content from unlocking.",
+        "Other fixes addressed wanted levels that would not clear, an unusable gym deadlift bar and partners failing to hand over bags for sale to fences. Rockstar did not list a separate build number for these launch fixes."
       ]
     },
     {
@@ -52,6 +95,10 @@
     {
       "name": "Rockstar Support: GTA VI title update notes",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Rockstar Support: GTA VI launch updates",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
     }
   ],
   "records": []
