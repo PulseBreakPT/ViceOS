@@ -57,10 +57,11 @@ r("/collectibles/collectible-cards", "Collectible Cards", "progress", "detail", 
 r("/collectibles/hidden-stashes", "Hidden Stashes", "progress", "detail", "Every hidden package pin.", fixed=["collectibles", "package"])
 r("/collectibles/tour", "Collectible Route Planner", "progress", "tour", "Pick a set and get a short route through every pin you have not found yet.")
 r("/garage/collections", "Vehicle Collections", "progress", "collections", "Vehicle classes and standout sets, with a tick-list for each.")
-r("/wildlife", "Wildlife", "progress", "catalog", "Fish species and hunting grounds mapped by the community.", entity="animals")
+r("/wildlife", "Wildlife", "progress", "catalog", "Fish species and hunting grounds mapped by the community.", entity="animals",
+  note="The in-game 100% checklist asks for 100 animal studies, not 100 map pins. The same animal can appear at more than one hunting ground here. Use binoculars to study land wildlife, or swim near aquatic wildlife until the study prompt appears. You do not have to hunt or catch it. Ticking a pin in ViceOS does not update your game.")
 r("/track/trophies", "Trophies", "progress", "catalog", "Every PlayStation trophy, with missable flags.", entity="trophies")
 r("/track/achievements", "Achievements", "progress", "catalog", "The achievement list for Xbox players.", entity="trophies",
-  note="The database holds one list for both platforms. Gamerscore values and any Xbox-specific differences are not in the source data, so they are not shown here.")
+  note="Xbox Series has 55 achievements for 1,000 Gamerscore in the platform list tracked by Exophase. This catalogue uses the shared checklist and still shows PlayStation grades. Those grades are not Xbox points. Vice Got a Price! is listed on Xbox for 0 Gamerscore; Platinum is a PS5 grade.")
 r("/track/missable", "Missable Trophies", "progress", "catalog", "Trophies you can miss if you move on.", entity="trophies", preset=["missable:Missable"])
 r("/track/platinum", "Platinum Roadmap", "progress", "detail", "The trophy list at a glance.", fixed=["guides", "trophy-roadmap"])
 r("/challenges", "Challenges", "progress", "catalog", "Every in-game challenge and what it asks for.", entity="challenges")

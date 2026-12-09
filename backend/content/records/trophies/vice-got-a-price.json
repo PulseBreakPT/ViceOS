@@ -60,6 +60,10 @@
               "Stage 5"
             ]
           ]
+        },
+        {
+          "t": "p",
+          "text": "On Xbox Series, the same award name is listed at 0 Gamerscore. Platinum is the PlayStation grade, not an Xbox rank. This guide’s unlock instructions describe the PS5 trophy."
         }
       ]
     }
@@ -92,6 +96,14 @@
     {
       "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
       "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
+    },
+    {
+      "name": "Exophase: Xbox Series achievement list",
+      "url": "https://www.exophase.com/game/grand-theft-auto-vi-xbox/achievements/"
+    },
+    {
+      "name": "Exophase: PS5 trophy list",
+      "url": "https://www.exophase.com/game/grand-theft-auto-vi-psn/trophies/"
     }
   ]
 }
