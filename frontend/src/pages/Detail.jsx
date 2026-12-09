@@ -180,7 +180,7 @@ export default function Detail({ route, category, slug, dynamic }) {
       {gallery.length > 0 && (
         <section className="grid gap-3" aria-label="Vehicle gallery">
           <Gallery images={gallery} id="vehicle-gallery" cols={gallery.length === 1 ? "grid-cols-1" : undefined} feature={gallery.length > 1} />
-          <p className="xs mute m-0">Rockstar Games edition imagery. The gallery shows the pictured edition configuration.</p>
+          <p className="xs mute m-0">{gallery[0].credit || "Rockstar Games edition imagery. The gallery shows the pictured edition configuration."}</p>
         </section>
       )}
       <RecordSections rec={story} />

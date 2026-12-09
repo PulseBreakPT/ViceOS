@@ -1,11 +1,12 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { useApi } from "@/lib/api";
 import { usePage } from "@/lib/page";
 import { Img, Reveal, SectionHead, Status } from "@/components/kit";
 import { Lightbox } from "@/components/Lightbox";
 import { PageHead } from "@/components/Page";
 
-const Item = ({ item, id }) => {
+const Item = ({ item, id, article }) => {
   const [index, setIndex] = useState(null);
   const images = (item.images || (item.image ? [item.image] : [])).map((src) => ({ src, alt: item.name }));
   return (
@@ -21,6 +22,7 @@ const Item = ({ item, id }) => {
         {item.kind && <p className="d4">{item.kind}</p>}
         <h3 className="d3">{item.name}</h3>
         <p className="sm soft m-0 mt-1">{item.text}</p>
+        {article && <Link className="textlink self-start" to={article}>Read the vehicle profile</Link>}
       </div>
       <Lightbox images={images} index={index} onIndex={setIndex} />
     </article>
@@ -87,7 +89,7 @@ export default function Editions({ route }) {
         <SectionHead title="GTA+ benefits in GTA VI" count={gtaplus.benefits.length} />
         <p className="body soft max-w-[60ch] -mt-2 mb-[calc(var(--u)*6)]">{gtaplus.intro}</p>
         <div className="grid-auto" style={{ "--min": "17rem" }}>
-          {gtaplus.benefits.map((b, i) => <Reveal key={b.name} delay={i * 0.05}><Item item={b} id={`gtaplus-${i}`} /></Reveal>)}
+          {gtaplus.benefits.map((b, i) => <Reveal key={b.name} delay={i * 0.05}><Item item={b} id={`gtaplus-${i}`} article={b.image?.includes("/benefit-car.") ? "/garage/vehicles/venturas-blvd-elegy" : null} /></Reveal>)}
         </div>
         <a className="credit inline-block mt-[calc(var(--u)*5)]" href={gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</a>
       </section>

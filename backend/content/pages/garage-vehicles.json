@@ -1,9 +1,18 @@
 {
   "path": "/garage/vehicles",
   "title": "Vehicles",
-  "summary": "Every car, bike, boat and aircraft with in-game stat bars and real-life counterparts.",
+  "summary": "Explore Leonida’s base vehicles, one-off builds and special items. The catalogue total is not the in-game WAiNK progress count.",
   "status": "live",
   "updated": null,
   "sections": [],
-  "sources": []
+  "sources": [
+    {
+      "name": "GTA Town: catalogue coverage",
+      "url": "https://gtatown.com/creators/data"
+    },
+    {
+      "name": "PowerPyx: in-game launch progress checklist",
+      "url": "https://www.powerpyx.com/gta-6-all-vehicles-cars/"
+    }
+  ]
 }

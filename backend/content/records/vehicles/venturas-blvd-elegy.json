@@ -1,0 +1,116 @@
+{
+  "key": "vehicles",
+  "slug": "venturas-blvd-elegy",
+  "name": "Venturas BLVD Elegy",
+  "kicker": null,
+  "summary": "Annis takes the ’90 Elegy in a different direction for its Venturas BLVD build: a widebody coupe with a high rear wing, a bold livery and its own GTA+ garage to claim in Vice City.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/gta-plus",
+    "licence": "Source: Rockstar Games"
+  },
+  "metrics": [],
+  "gallery": [
+    {
+      "src": "/VI/_next/static/media/benefit-car.018spofrgq78n.jpg",
+      "alt": "Venturas BLVD Elegy from the rear, with four round lights, a raised wing and a patterned livery",
+      "credit": "Rockstar Games GTA+ artwork. Shown in the membership configuration."
+    }
+  ],
+  "sections": [
+    {
+      "title": "The widebody Elegy",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look first at the back. Four illuminated round lamps frame the tail, but the raised wing and deep rear bumper are what distinguish the car in Rockstar’s photograph. The rear quarter carries Venturas lettering above the wheel, and the pattern wraps across the door rather than stopping at the fender. This is the GTA+ build, not a reference photograph for every Elegy wearing the ’90 badge."
+        },
+        {
+          "t": "p",
+          "text": "The shape has the compact proportions and round rear lamps often associated with the R32 Skyline GT-R. That is a visual comparison, not a claim that the Annis has the Nissan’s engine, transmission ratios or tested top speed. The official image does not show enough of the cabin to identify the interior or its available upgrades."
+        }
+      ]
+    },
+    {
+      "title": "Claiming the car in Chapter 3",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar lists the car and a garage in Crosstown as a GTA+ benefit available from Chapter 3. Treat chapter progress and the membership as separate requirements. The car is presented as a story-mode claim, not as the same item as a rotating GTA Online dealership reward."
+        },
+        {
+          "t": "p",
+          "text": "Gameplay documentation shows the in-game business label as Caledonia Boulevard Garage. Use the garage notification in your own save to identify the claim. An ordinary Elegy, or a separately named Street Racer such as the Chameleon, does not identify this reward."
+        }
+      ]
+    },
+    {
+      "title": "Reading the performance figures",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Technical reference for the catalogue’s reported in-game bars. They show ratings for the pictured variant, not elapsed times or a road-speed test. The publisher does not give a measured top speed on the benefit page. A larger wing visible in the photo is not evidence that the game models additional downforce."
+        }
+      ]
+    },
+    {
+      "title": "Which Elegy are you looking at?",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "’90 Annis Elegy",
+              "text": "The base coupe, separate from the membership build.",
+              "ref": [
+                "vehicles",
+                "annis-elegy-90"
+              ]
+            },
+            {
+              "title": "Chameleon Elegy",
+              "text": "Another named Street Racer in the catalogue.",
+              "ref": [
+                "vehicles",
+                "chameleon-elegy"
+              ]
+            },
+            {
+              "title": "Drifter Elegy",
+              "text": "A distinct build, not an alternate name for Venturas.",
+              "ref": [
+                "vehicles",
+                "drifter-elegy"
+              ]
+            },
+            {
+              "title": "Pixel Elegy",
+              "text": "A separate catalogue variant.",
+              "ref": [
+                "vehicles",
+                "pixel-elegy"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games: official reward, district, chapter and artwork",
+      "url": "https://www.rockstargames.com/VI/gta-plus"
+    },
+    {
+      "name": "Caledonia Boulevard Garage: documented in-game claim",
+      "url": "https://allthings.how/gta-6-venturas-blvd-elegy/"
+    },
+    {
+      "name": "GTA Town: variant classification, visual inspiration and in-game ratings",
+      "url": "https://gtatown.com/garage/vehicles/venturas-blvd-elegy"
+    }
+  ],
+  "verification_note": "Rockstar confirms the reward, claim chapter, district and pictured build. The garage label is documented in gameplay. Catalogue ratings are community-sourced."
+}
