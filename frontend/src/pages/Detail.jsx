@@ -244,7 +244,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           </dl>
         </section>
       )}
-      {showVehicleLead && <section className="grid gap-3"><h2 className="h2">Overview</h2><p className="body soft max-w-[62ch] m-0" data-testid="detail-lead">{lead}</p></section>}
+      {showVehicleLead && <section className="grid gap-3">{!overviewSections.length && <h2 className="h2">Overview</h2>}<p className="body soft max-w-[62ch] m-0" data-testid="detail-lead">{lead}</p></section>}
       <RecordSections rec={storyPart(overviewSections)} />
       {hasStats && (
         <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
