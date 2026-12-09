@@ -108,10 +108,10 @@ def overlay(out, manifest=None, raw=None, media=None):
         if not sections:
             raise ValueError(f"Missing substantive details: {slug}")
         sources.append({"name": "Leonida Companion (research lead)", "url": HUB + item["hub_path"]})
+        if slug in photos:
+            sources.append({"name": "Vehicle photo on GTA Town", "url": "https://gtatown.com/embed/w/vehicle/" + slug})
         out["vehicles", slug] = {"key": "vehicles", "slug": slug, "name": name,
             "status": "community", "checked": checked, "summary": summary, "source": sources[0],
             "sections": sections, "sources": sources, "metrics": [],
             "verification_note": "Original ViceOS editorial based on individually checked community references. No new performance measurements were established."}
-        if slug in photos:
-            out["vehicles", slug]["vehicle_media"] = {"provider": "gtatown", "slug": slug}
     return out

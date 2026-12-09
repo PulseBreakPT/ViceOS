@@ -7,7 +7,6 @@ import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { blockFor } from "@/components/DetailBlocks";
 import { Gallery } from "@/components/Lightbox";
-import { VehiclePhoto } from "@/components/VehiclePhoto";
 import { ClaimSource, RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { EntityCard } from "@/components/EntityCard";
 import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Notice, Rail, ShareButton, Status } from "@/components/kit";
@@ -198,9 +197,6 @@ export default function Detail({ route, category, slug, dynamic }) {
           <Gallery images={gallery} id="vehicle-gallery" cols={gallery.length === 1 ? "grid-cols-1" : undefined} feature={gallery.length > 1} />
           <p className="xs mute m-0">{gallery[0].credit || "Rockstar Games edition imagery. The gallery shows the pictured edition configuration."}</p>
         </section>
-      )}
-      {!gallery.length && rec?.vehicle_media?.provider === "gtatown" && rec.vehicle_media.slug === e.slug && (
-        <VehiclePhoto key={e.slug} slug={e.slug} name={e.name} />
       )}
       <RecordSections rec={story} />
       {!story && <p className="sm soft m-0">This vehicle has a catalogue entry. See its source for details; no separate editorial guide has been verified yet.</p>}

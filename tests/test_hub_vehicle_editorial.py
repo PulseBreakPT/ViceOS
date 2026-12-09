@@ -59,9 +59,15 @@ class HubVehicleEditorialTests(unittest.TestCase):
         self.assertIn("ascot-paragon", slugs)
         self.assertNotIn("declasse-bobcat-500-55", slugs)
         result = overlay({}, self.manifest, self.raw, media)
-        self.assertEqual({slug for (_, slug), article in result.items() if "vehicle_media" in article}, slugs)
+        targets = {slug for (_, slug), article in result.items()
+                   if any(src["name"] == "Vehicle photo on GTA Town" for src in article["sources"])}
+        self.assertEqual(targets, slugs)
         for slug in slugs:
-            self.assertEqual(result["vehicles", slug]["vehicle_media"], {"provider": "gtatown", "slug": slug})
+            entry = result["vehicles", slug]
+            self.assertNotIn("vehicle_media", entry)
+            self.assertNotIn("gallery", entry)
+            self.assertIn({"name": "Vehicle photo on GTA Town", "url": f"https://gtatown.com/embed/w/vehicle/{slug}"},
+                          entry["sources"])
         for injected in (["../../x"], ["ascot-paragon", "ascot-paragon"]):
             with self.assertRaises(ValueError):
                 review_media(self.manifest, {**media, "slugs": injected})
