@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, MapPin, Play } from "lucide-react";
@@ -116,7 +117,7 @@ const Brand = ({ e, x }) => {
       <h2 className="h2 flex items-center gap-3 mb-[calc(var(--u)*4)]">Line-up <span className="count">{e.count}</span></h2>
       <div className="grid-auto" style={{ "--min": "14rem" }}>
         {x.models.map((m) => (
-          <Link key={m.slug} to={`${catalogPath(m.category)}/${m.slug}`} className="hit" data-testid={`brand-model-${m.slug}`}><span className="truncate">{m.name}</span></Link>
+          <Link key={m.slug} to={`${catalogPath(m.category)}/${m.slug}`} className="hit" data-testid={`brand-model-${m.slug}`}><span className="truncate">{m.name}</span><TierBadge entity={m} /></Link>
         ))}
       </div>
       <Link to={`${catalogPath(kind)}?f=${encodeURIComponent(`manufacturer:${e.name}`)}`} className="btn btn--ghost w-fit mt-[calc(var(--u)*6)]" data-testid="brand-catalog-link">
