@@ -1,0 +1,1756 @@
+{
+  "schema_version": 1,
+  "hub_revision": "fa199cc412d1ef2db51bf594ffde01d658455d64",
+  "entries": [
+    {
+      "key": "animals",
+      "slug": "largemouth-bass",
+      "aliases": [
+        "largemouth-bass-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L7",
+      "article": {
+        "lede": "Tallaloko is the Hub’s marked stop for this bass. If you’re working inland rather than along the Keys, put the **Small Freshwater Lure** on before casting.",
+        "sections": [
+          [
+            "A freshwater stop at Tallaloko",
+            "Think of the mark as a place to try, not a reason to wait indefinitely. A landed bass is what advances the catch list."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "atlantic-spanish-mackerel",
+      "aliases": [
+        "atlantic-spanish-mackerel-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L8",
+      "article": {
+        "lede": "Of the fish documented around Key Lento, this one has an unusually convenient starting point: Jason’s own dock. A launch-week catch was recorded there with the **Small Saltwater Lure**.",
+        "sections": [
+          [
+            "A first cast from Jason’s dock",
+            "You can try it before making a shopping trip for larger tackle. Look at the name on the catch screen before counting it toward Pro Angler."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "american-eel",
+      "aliases": [
+        "american-eel-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L9",
+      "article": {
+        "lede": "The imported map places the American Eel near Abismo and Maroon Keys; another guide points to Cottonmouth Lake. The point both agree on is the **Medium Freshwater Lure**.",
+        "sections": [
+          [
+            "Freshwater tackle, despite the Keys label",
+            "Those references aren’t the same spot. Start with the guide location that fits your route, and use the fishing cues in the game to decide where to cast."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "atlantic-spadefish",
+      "aliases": [
+        "atlantic-spadefish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L10",
+      "article": {
+        "lede": "The spadefish is a reason to keep the **Medium Saltwater Lure** on hand even after you’ve passed Cal’s first fishing challenge.",
+        "sections": [
+          [
+            "Cal’s challenge after the parrotfish",
+            "A documented rivalry asks for a fish over six pounds in the Leonida Straits. A smaller spadefish still belongs in the species log, just not in that submission."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "atlantic-tarpon",
+      "aliases": [
+        "atlantic-tarpon-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L11",
+      "article": {
+        "lede": "One published guide points players northwest of Port Gellhorn with a **Large Saltwater Lure**. The Hub has not matched that report to an exact map marker.",
+        "sections": [
+          [
+            "A lead off Port Gellhorn, not a pin",
+            "Use the region as a starting point and the in-game fishing prompt as confirmation. The different community locations don’t establish a single fixed spawn."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "atlantic-thread-herring",
+      "aliases": [
+        "atlantic-thread-herring-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L12",
+      "article": {
+        "lede": "The **Large Saltwater Lure** is the recommendation here, even if the name makes you think of a smaller fish. The Hub keeps the community marker in the southern Grassrivers.",
+        "sections": [
+          [
+            "Heavy tackle for the herring",
+            "Another guide points offshore near Vice Beach. Keep the lure and treat the two locations as separate leads, not two versions of the fish."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "black-drum",
+      "aliases": [
+        "black-drum-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L13",
+      "article": {
+        "lede": "Draper Bay is the linked community spot for Black Drum. **Saltwater** is the useful tackle clue; the evidence here doesn’t establish that one particular size is required.",
+        "sections": [
+          [
+            "Try saltwater tackle without buying a size on trust",
+            "If you already have a saltwater lure, try it before changing your setup. Check the game’s hotspot prompt rather than relying on an exact size claim."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "black-grouper",
+      "aliases": [
+        "black-grouper-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L14",
+      "article": {
+        "lede": "A recorded Black Grouper catch used the **Medium Saltwater Lure**. Buying the biggest lure isn’t a prerequisite for trying this species.",
+        "sections": [
+          [
+            "The medium lure, not the largest one",
+            "The waters north of Mile Zero are one guide’s lead. Follow the in-game prompt if it shows you a more precise stretch than the broad Hub map label."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "bluegill",
+      "aliases": [
+        "bluegill-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L15",
+      "article": {
+        "lede": "North Mariana County’s Nehrling River is the lead to follow if the Hub’s broad map label doesn’t tell you where to begin. Pack the **Small Freshwater Lure**.",
+        "sections": [
+          [
+            "A small-lure search on the Nehrling River",
+            "Use the catch name to distinguish Bluegill from other fish that bite on the same tackle, especially if several are still missing from your log."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "bluestriped-grunt",
+      "aliases": [
+        "bluestriped-grunt-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L16",
+      "article": {
+        "lede": "A **Small Saltwater Lure** has landed this fish in documented play. The community marker is in Leonida Bay; Abismo Key is another guide’s reference for the same species.",
+        "sections": [
+          [
+            "Start with the tackle already in your kit",
+            "Treat the blue-striped grunt as a name to check on the results screen, not as evidence that any fish visible from shore is the one you need."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "candy-fish",
+      "aliases": [
+        "candy-fish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L17",
+      "article": {
+        "lede": "The Candy Fish is the one to leave until you’ve picked up the **Candy Cane Lure**. It isn’t a size upgrade from the shop; the linked tackle guide points to a house southwest of Ambrosia.",
+        "sections": [
+          [
+            "A special lure changes the search",
+            "The Hub marker labels Breakwater Quarry, while another guide points to Lake Leonida. Verify the prompt where you cast, and don’t confuse the lure pickup with the fishing spot."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "channel-catfish",
+      "aliases": [
+        "channel-catfish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L18",
+      "article": {
+        "lede": "Fish with the **Medium Freshwater Lure** rather than carrying your saltwater setup over from the coast. The Hub’s linked catfish marker is at Lake Leonida.",
+        "sections": [
+          [
+            "A medium freshwater option for the inland trip",
+            "Buckskin Swamp is another documented search area. Check the game’s prompt if your goal is a particular fish for Cal rather than just a new species in the log."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "cobia",
+      "aliases": [
+        "cobia-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L19",
+      "article": {
+        "lede": "The Hub retains the Buckskin Swamp map reference, but a separate guide points to Atlantic waters off Vice Beach. Both classify the tackle as **Large Saltwater**.",
+        "sections": [
+          [
+            "Look offshore, even if the imported label says swamp",
+            "Use the conflicting locations as alternate leads. A pin and the water-type label are not enough to call any one bay a guaranteed Cobia spawn."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "common-snook",
+      "aliases": [
+        "common-snook-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L20",
+      "article": {
+        "lede": "The **Medium Saltwater Lure** is backed by a recorded snook catch. Another guide suggests starting north of the Starfish and Waxman islands.",
+        "sections": [
+          [
+            "Put the medium lure on before crossing the bay",
+            "That area is a starting point, not a fixed spot. The name on the landed fish is a better check than the silhouette or the water around the boat."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "great-barracuda",
+      "aliases": [
+        "great-barracuda-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L21",
+      "article": {
+        "lede": "Start with a **Large Saltwater Lure**. The Hub’s community point carries the West Bluegrass label, while another guide sends you toward the straits near Key Lento.",
+        "sections": [
+          [
+            "Big tackle around the straits",
+            "Keep the two leads separate. If the nearby prompt names a different fish, don’t mistake it for confirmation that the Barracuda is at that exact point."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "greater-amberjack",
+      "aliases": [
+        "greater-amberjack-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L22",
+      "article": {
+        "lede": "The reported pairing for Greater Amberjack is the **Small Saltwater Lure**, not a recommendation to buy larger tackle. A guide places its search offshore southeast of Dalton Island.",
+        "sections": [
+          [
+            "Try the small saltwater setup first",
+            "Open the existing marker for a second reference, but keep the guide’s offshore suggestion distinct from whatever the current in-game map reveals."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "green-moray-eel",
+      "aliases": [
+        "green-moray-eel-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L23",
+      "article": {
+        "lede": "Set out with the **Large Saltwater Lure**. Millport Basin in eastern Lummox County is one published lead for the green moray.",
+        "sections": [
+          [
+            "Bring the bigger lure for the green moray",
+            "Check the word Green on the catch screen. The spotted moray belongs to a different entry and has a documented catch on medium saltwater tackle."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "hogfish",
+      "aliases": [
+        "hogfish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L24",
+      "article": {
+        "lede": "A published guide sends Hogfish hunters northeast of Key Lento with a **Medium Saltwater Lure**. The Hub’s imported marker uses a broader area name.",
+        "sections": [
+          [
+            "A medium-lure stop near Key Lento",
+            "If you’re already making a Key Lento fishing trip, look for the specific species prompt before switching gear or marking the fish caught."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "lake-chubsucker",
+      "aliases": [
+        "lake-chubsucker-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L25",
+      "article": {
+        "lede": "The **Small Freshwater Lure** is the common guide recommendation. Lake Tallaloko is one named lead, even though the retained community marker has only a broad location label.",
+        "sections": [
+          [
+            "Leave the saltwater lure off for this one",
+            "If you put this fish on an inland run, check it off only after the game actually names a landed Lake Chubsucker."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "leonida-gar",
+      "aliases": [
+        "leonida-gar-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L26",
+      "article": {
+        "lede": "Try the Grassrivers west of Hamlet with a **Medium Freshwater Lure**, as one published guide suggests. The Hub kept the older marker labelled Florida Gar separate.",
+        "sections": [
+          [
+            "Where to look without borrowing the Florida Gar pin",
+            "A likely alias is not enough to attach that pin to this exact catch. Use the water and lure as a lead and let the game confirm what you landed."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "littlehead-porgy",
+      "aliases": [
+        "littlehead-porgy-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L27",
+      "article": {
+        "lede": "The **Small Saltwater Lure** landed a Littlehead Porgy in recorded play. Southern Grassrivers is the Hub map’s label, while a separate guide points south of the Crude Islands.",
+        "sections": [
+          [
+            "A small-lure target in southern waters",
+            "You can try both references without changing tackle. Other species bite on the same lure, so confirm the catch name before marking the fiche."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "mahi-mahi",
+      "aliases": [
+        "mahi-mahi-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L28",
+      "article": {
+        "lede": "Equip the **Large Saltwater Lure** before heading toward the Sandbars and Crude Islands marker. A separate guide reports waters south of the Riquezas Keys.",
+        "sections": [
+          [
+            "An offshore trip with the large lure",
+            "Use whichever lead fits your route. Neither source identifies a unique guaranteed coordinate, so finding the right water is more useful than fixating on one dot."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "northern-red-snapper",
+      "aliases": [
+        "northern-red-snapper-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L29",
+      "article": {
+        "lede": "Recorded play shows the **Medium Saltwater Lure** working for Northern Red Snapper. One guide points to the northwest side of Leonida Bay.",
+        "sections": [
+          [
+            "A medium lure and a named bay to try",
+            "Maps may reverse the words Red and Northern. That naming difference doesn’t create another species; don’t confuse either wording with Yellowtail Snapper."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "permit",
+      "aliases": [
+        "permit-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L30",
+      "article": {
+        "lede": "The **Large Saltwater Lure** is the guide pairing for Permit. The Hub’s community reference is in Leonida Bay; a separate report points to the straits south of Vice-Dale County.",
+        "sections": [
+          [
+            "Bring large tackle to the straits",
+            "If you fish for one of Cal’s reported rivalries, check its own prompt. A catch recorded in the species list need not meet the task’s separate conditions."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "red-lionfish",
+      "aliases": [
+        "red-lionfish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L31",
+      "article": {
+        "lede": "Rockstar’s reef screenshot is useful for recognizing the red lionfish’s striped fins. For landing one, a documented catch used the **Medium Saltwater Lure**.",
+        "sections": [
+          [
+            "The reef photo identifies the fish, not the casting spot",
+            "One guide points to the Gulf near Bobcat Key and Tola Bay. Don’t turn the screenshot into a location pin, or confuse an underwater study with a catch."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "redbreast-sunfish",
+      "aliases": [
+        "redbreast-sunfish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L32",
+      "article": {
+        "lede": "The Hub marker says Leonida Bay, but a guide points inland to the northern Emerald River in Kelly County. Both describe **Small Freshwater** tackle.",
+        "sections": [
+          [
+            "A freshwater alternative to the bay pin",
+            "That difference is worth knowing before setting out from the coast. Start with the reported waters that match your trip, then check the in-game fishing cues."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "redfin-pickerel",
+      "aliases": [
+        "redfin-pickerel-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L33",
+      "article": {
+        "lede": "Emerald Springs is the named Hub reference for Redfin Pickerel. The recommended line carries the **Small Freshwater Lure**.",
+        "sections": [
+          [
+            "Take the small lure to Emerald Springs",
+            "Another guide describes a broader area southwest of Buckskin Swamp. If you’re already fishing there, confirm the catch by name instead of assuming you need to reach a single marker."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "rock-sea-bass",
+      "aliases": [
+        "rock-sea-bass-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L34",
+      "article": {
+        "lede": "A Lake Leonida marker and a separate report west of Watson Bay point to different waters. Both list this fish with the **Small Saltwater Lure**.",
+        "sections": [
+          [
+            "Read the lure before trusting the place name",
+            "The alternate name Sea Rock Bass is a map label, not a second entry to chase. Your catch screen is what settles the match."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "salt-fish",
+      "aliases": [
+        "salt-fish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L35",
+      "article": {
+        "lede": "Despite the name Salt Fish, the two guides report a **Medium Freshwater Lure**. The Hub marker says Buckskin, while another guide points to Lake Leonida.",
+        "sections": [
+          [
+            "The name is a poor clue to the lure",
+            "Use the water and tackle information rather than swapping to a saltwater lure because of the name on the fiche."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "spotted-moray-eel",
+      "aliases": [
+        "spotted-moray-eel-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L36",
+      "article": {
+        "lede": "The **Medium Saltwater Lure** landed the spotted moray in recorded play. One guide points to the Atlantic east of Leonard County; the Hub marker is less specific.",
+        "sections": [
+          [
+            "A different setup from the green moray",
+            "Don’t carry over the large-lure recommendation from the green moray just because the two share a name. The catch screen lists them separately."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "stoplight-parrotfish",
+      "aliases": [
+        "stoplight-parrotfish-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L37",
+      "article": {
+        "lede": "At Gambit Bay, the first challenge is not simply to catch a parrotfish. Cal’s text calls for a Stoplight Parrotfish **over two pounds**, and a Small Saltwater Lure has been documented for it.",
+        "sections": [
+          [
+            "The two-pound line that matters to Cal",
+            "A lighter fish still counts as a species catch. To clear Cal’s task, check the displayed weight and submit the qualifying result through his challenge."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "striped-bass",
+      "aliases": [
+        "striped-bass-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L38",
+      "article": {
+        "lede": "Gambit Bay is the community map reference for Striped Bass, and the guide pairing is **Medium Saltwater**. There is also a published lead at Partridge Bay in north Lummox County.",
+        "sections": [
+          [
+            "A saltwater lure for the Gambit Bay lead",
+            "If your usual bass setup is freshwater tackle, switch before casting for this entry. The Striped Bass and the Largemouth Bass are separate catches."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "tiger-grouper",
+      "aliases": [
+        "tiger-grouper-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L39",
+      "article": {
+        "lede": "A recorded Tiger Grouper catch used **Medium Saltwater** tackle. The Hub links the community islands marker, while a separate guide points to western Draper Bay.",
+        "sections": [
+          [
+            "A documented middle-weight tackle choice",
+            "Choose a search area that fits your route and confirm the fish on the results screen. The photo or map label alone does not distinguish it from Black Grouper."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "yellowfin-tuna",
+      "aliases": [
+        "yellowfin-tuna-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L40",
+      "article": {
+        "lede": "The **Large Saltwater Lure** is the recommended setup for Yellowfin Tuna. The Hub lists the Sandbars and Crude Islands marker; a separate guide describes the Gulf west of Tola Bay.",
+        "sections": [
+          [
+            "One more reason to pack the large lure",
+            "Do not confuse that broad offshore lead with a pinned guaranteed spawn. Look for an in-game indication before committing to a long stop."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "slug": "yellowtail-snapper",
+      "aliases": [
+        "yellowtail-snapper-fish"
+      ],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L41",
+      "article": {
+        "lede": "A documented Yellowtail Snapper catch came on the **Small Saltwater Lure**. A guide narrows the area to water between Mile Zero Air Station and Abismo Key.",
+        "sections": [
+          [
+            "Stay with the small lure between the islands",
+            "It’s a different catch from Northern Red Snapper, which has a documented medium-lure pairing. Read the name before moving on."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-frogswater-orace024",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L42",
+      "article": {
+        "lede": "The Ambrosia trial is about a clean lap, not beating other drivers. For gold the walkthrough gives an **under-15-second** target.",
+        "sections": [
+          [
+            "One fast lap at Ambrosia",
+            "PowerPyx shows a quick sports bike doing the job. See the run from its opening frame, or use the existing venue map to return to the start."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-hamlet-orace050",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L43",
+      "article": {
+        "lede": "The Hamlet BMX run asks for **3,000 air-time points**, not a fast finish. Reaching the time rings first gives you room to use the ramps.",
+        "sections": [
+          [
+            "Trade rings for time, then score in the air",
+            "If the clock keeps ending the attempt, change the route to gather time before trying longer jumps. The recorded example begins at 1:08."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-hamlet-orace051",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L44",
+      "article": {
+        "lede": "A published table puts gold at **21 seconds**. PowerPyx shows that the off-road buggies parked near Boone Speedway can be enough; a bespoke setup is not the first thing to try.",
+        "sections": [
+          [
+            "Use the buggy before shopping for a build",
+            "Carry momentum through the turn rather than steering as if this were the Speedway’s elimination race. The walkthrough chapter starts at 3:24."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-gellhorn-orace036",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L45",
+      "article": {
+        "lede": "A **3:15** gold target and a full circuit make this a very different task from the nearby drag strip. A heavily upgraded in-game superbike is one recorded approach.",
+        "sections": [
+          [
+            "The long Gellhorn lap is optional for 100%",
+            "You only need ten golds. If this lap is holding up your completion run, you can leave it for later. The recorded attempt starts at 4:30."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-gellhorn-orace026",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L46",
+      "article": {
+        "lede": "The sources don’t give the same number: GAMES.GG lists **0:11**, while PowerPyx describes 0:12. Aim below the stricter mark and check what your in-game medal screen shows.",
+        "sections": [
+          [
+            "Aim for eleven seconds at the drag strip",
+            "Acceleration matters more than a circuit setup here. The linked run at 8:21 shows the strip rather than the separate long Raceway Trial."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-mount-kalaga-orace001",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L47",
+      "article": {
+        "lede": "The published gold target is **1:05** for the downhill ride. A bicycle is reported at the trial start, so try the supplied option before bringing one from elsewhere.",
+        "sections": [
+          [
+            "Down Mount Kalaga by bicycle",
+            "A clean descent matters more than recovering after a crash. Open the recorded run at 9:11 to preview the route."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-frogswater-orace014",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L48",
+      "article": {
+        "lede": "The Air Time trial gives you **30 seconds to score 1,600 points**. The recorded dirt-bike run uses repeated jumps over the main ramp rather than circling the whole venue.",
+        "sections": [
+          [
+            "Build the score over the big ramp",
+            "If you keep landing well but run out of time, focus on getting back into position for the next jump. The chapter begins at 10:50."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-frogswater-orace010",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L49",
+      "article": {
+        "lede": "The published gold table puts the Mud Club’s drag trial at **0:08**. The recorded Sanchez run stays out of the water instead of following the soggier tracks.",
+        "sections": [
+          [
+            "Eight seconds across the muddy straight",
+            "Keep this sprint separate from Gellhorn’s asphalt dragway and from the club’s longer time trials. The example begins at 11:38."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-frogswater-orace015",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L50",
+      "article": {
+        "lede": "Gold means reaching the top within **20 seconds**. In the recorded Sanchez run, the climb is the part that benefits from acceleration.",
+        "sections": [
+          [
+            "Save momentum for the uphill run",
+            "Choose a clear approach and avoid losing speed before the steep stretch. PowerPyx’s Hill Climb chapter begins at 12:22."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-frogswater-orace025",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L51",
+      "article": {
+        "lede": "The Dirt Track trial puts its gold line at **2:45**. This one rewards completing the route smoothly, not piling up jump or drift points.",
+        "sections": [
+          [
+            "Stay tidy over the full dirt route",
+            "A dirt bike that suits the surface is more useful here than a stunt-focused line. See the full route in the recorded run from 13:18."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-frogswater-orace009",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L52",
+      "article": {
+        "lede": "The Mud Club’s short oval asks for a **20-second lap**. The documented gold run uses a dirt bike and sets up the turns so it can accelerate out.",
+        "sections": [
+          [
+            "Keep speed through a twenty-second lap",
+            "It has its own medal even if you have already won races at the club. The Oval Trial chapter starts at 16:19."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-frogswater-orace013",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L53",
+      "article": {
+        "lede": "The walkthrough gets gold by **finishing first on foot**. Another published table lists a time, so prioritize the position requirement shown by the event rather than treating it as a motorcycle time trial.",
+        "sections": [
+          [
+            "Leave the bike behind for the Swamp Run",
+            "If you arrive with a dirt bike for the other challenges, park it before starting this one. The recorded footrace starts at 16:58."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "activities",
+      "slug": "race-challenge-sabal-palms-orace008",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L54",
+      "article": {
+        "lede": "Gold here is **3,000 stunt points**, not a lap time. The recorded route uses rings to extend the clock and works in jumps and drifts between them.",
+        "sections": [
+          [
+            "Make time for tricks at Waning Sands",
+            "If the run expires before you can build a score, start by changing which rings you visit. The motocross chapter starts at 17:50."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "jasons-safehouse",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L55",
+      "article": {
+        "lede": "Jason’s Key Lento home is there from **Chapter 1**. The first reason to return isn’t a purchase: the dock is an early point of access to fishing, with a rod and a boat reported nearby.",
+        "sections": [
+          [
+            "Start from the dock, not the property app",
+            "Treat this as a story location rather than one of the garages sold later. If you’re setting out on the water, the fishing guide explains which tackle to try first."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "mitchel-auto-center",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L56",
+      "article": {
+        "lede": "If all you need is a place to register one more car, Mitchell Auto Center is the cheapest of the eight app listings: **$5,000 normally, $4,000 with BuckMe Gold**.",
+        "sections": [
+          [
+            "The least expensive extra slot",
+            "The garage is on Historic Route 628 in Kelly County, not in central Vice City. It gives the same single slot as the pricier listings, so its value is the low entry price rather than larger capacity."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "persistence-road-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L57",
+      "article": {
+        "lede": "Persistence Road offers a single registration slot in Belville for **$9,500 normally, $7,600 with BuckMe Gold**. It’s a better fit than the cheapest listing if you already spend a lot of time in Leonard County.",
+        "sections": [
+          [
+            "A Belville base without the coastal price",
+            "Buy it from Vice City Real Estate after the app appears in Chapter 2. Compare the price on your save before planning the rest of the Little Boxes purchases."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "7th-avenue-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L58",
+      "article": {
+        "lede": "The 7th Avenue Garage is the app purchase in Salton: **$15,000 normally, $12,000 with BuckMe Gold**, for one slot. Don’t confuse it with Southside Storage, which also serves this part of Vice City.",
+        "sections": [
+          [
+            "Storage in Salton without chasing a mural reward",
+            "That distinction matters for Little Boxes. Buying 7th Avenue counts toward the trophy; picking up the separate reward garage does not."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "store-n-bolt",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L59",
+      "article": {
+        "lede": "Store n’ Bolt gives one spot in Ambrosia for **$21,000 normally, $16,800 with BuckMe Gold**. It costs less than Wyatt Motors despite offering the same number of slots.",
+        "sections": [
+          [
+            "The less expensive of Ambrosia’s two app garages",
+            "If you only need one garage in the area, use the map to compare the two locations first. Buy both only if you want both slots or are working toward Little Boxes."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "wyatt-motors",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L60",
+      "article": {
+        "lede": "Wyatt Motors places a saved vehicle near Allied Crystal in Ambrosia. The app prices reported are **$27,000 normally, $21,600 with BuckMe Gold**.",
+        "sections": [
+          [
+            "One slot near Allied Crystal",
+            "Choosing Wyatt over Store n’ Bolt won’t get you a larger garage. The reason to pay more is if this side of Ambrosia is more convenient for where you actually drive."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "vela-rota-driver-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L61",
+      "article": {
+        "lede": "Vela Rota Driver Garage is the one-slot app listing in Capri, at **$30,000 normally, $24,000 with BuckMe Gold**.",
+        "sections": [
+          [
+            "A Capri address, not a bulk-storage upgrade",
+            "It fills a geographical gap if your other garages are inland or around Vice Beach. If you just need a single extra slot anywhere, cheaper listings do the same job."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "bonita-court-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L62",
+      "article": {
+        "lede": "Bonita Court’s single slot costs **$42,500 normally, $34,000 with BuckMe Gold**. The existing map record labels the area Washington Island within the wider Vice Beach reference.",
+        "sections": [
+          [
+            "Pay for the Vice Beach location",
+            "It’s near the expensive end of the app list. Before buying it for convenience, compare the pinned location with Atlantic Court rather than assuming that a higher price buys more room."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "atlantic-court-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L63",
+      "article": {
+        "lede": "Atlantic Court costs **$50,000 normally, $40,000 with BuckMe Gold**, the highest price in the compared schedules. It still gives just one slot, on the Ocean Beach side.",
+        "sections": [
+          [
+            "The most expensive of the eight purchases",
+            "For Little Boxes it counts like any other app purchase. If you are not collecting all eight, it only makes sense to pay the premium if the location serves you."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "port-gellhorn-station-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L64",
+      "article": {
+        "lede": "The Port Gellhorn Station Garage becomes available after **Daily Driver in Chapter 2**. It has one reported registration slot and does not require buying a listing.",
+        "sections": [
+          [
+            "Take the story slot before buying another",
+            "The same story point introduces the property app, which makes the two easy to confuse. Use this garage if you only need space; use app purchases for the Little Boxes tally."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "southside-storage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L65",
+      "article": {
+        "lede": "Finding the **five 1010 Murals** unlocks Southside Storage and the 1010 Cheetah. The garage gives one reported slot in Salton.",
+        "sections": [
+          [
+            "A garage you earn by finding murals",
+            "The reward takes a different route from the 7th Avenue purchase nearby. Use the existing map and collection links to find it rather than looking for a price in the app."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "caledonia-boulevard-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L66",
+      "article": {
+        "lede": "The documented path to Caledonia Boulevard is **Chapter 3 with an active GTA+ membership**, not a payment through Vice City Real Estate.",
+        "sections": [
+          [
+            "The Crosstown garage is a membership benefit",
+            "Check the entitlement on your own save if it doesn’t appear. The membership garage is separate from the eight ordinary purchases used by the trophy."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "paradise-garage-property",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L67",
+      "article": {
+        "lede": "Paradise Garage is listed in Watson Bay as an **Ultimate Edition** benefit. It is not a property you can decide to buy with in-game cash.",
+        "sections": [
+          [
+            "Check your edition before making the trip",
+            "If you’re coming from the standard edition or chasing Little Boxes, check the app list instead. This fiche doesn’t infer an exact map point from the area name."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "properties",
+      "slug": "shore-court-garage",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L68",
+      "article": {
+        "lede": "Rockstar names Shore Court on Shore Drive near Ocean Beach as part of the **Vintage Vice City Pack**. It describes a weapon locker and space to hold goods before taking them to a fence in Story Mode.",
+        "sections": [
+          [
+            "The Ocean Beach garage comes with the Vintage Pack",
+            "Check that the pack entitlement is active on your game account. Rockstar’s add-on page doesn’t give a registration slot count, and this garage does not count as an app purchase."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "lure-small-freshwater",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L69",
+      "article": {
+        "lede": "The game’s small freshwater option is available in the **starting inventory**. Five linked fish have guide recommendations for it, including Bluegill and Largemouth Bass.",
+        "sections": [
+          [
+            "The lure to keep on for an inland first pass",
+            "Try it before buying heavier gear for an inland trip. If you’re tracking Catch of the Day, log these under small freshwater, not under the similarly named saltwater lure."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "lure-medium-freshwater",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L70",
+      "article": {
+        "lede": "The **Medium Freshwater Lure** is linked to four fish: American Eel, Channel Catfish, Leonida Gar and Salt Fish. The reports put it at $45, though the counter in your own game is the price to trust.",
+        "sections": [
+          [
+            "The freshwater upgrade has a short target list",
+            "Ammu-Nation counters differ. Check the map’s fish icon or the linked Key Lento shop instead of assuming every branch sells tackle."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "lure-small-saltwater",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L71",
+      "article": {
+        "lede": "The **Small Saltwater Lure** sits in the starting kit. A recorded catch landed an Atlantic Spanish Mackerel from Jason’s dock; the same size is documented for Cal’s first parrotfish challenge.",
+        "sections": [
+          [
+            "Start on the coast with what you already have",
+            "The seven linked species make this a useful first pass on the coast. Check Cal’s weight requirement separately if you are trying to finish his challenge."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "lure-medium-saltwater",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L72",
+      "article": {
+        "lede": "Recorded catches on the **Medium Saltwater Lure** include Black Grouper and Red Lionfish. It is one of the paid tackle choices, with $56 in the current reported price list.",
+        "sections": [
+          [
+            "The middle option covers nine linked species",
+            "Use the linked fish list to plan your trip before going to a tackle counter. For Catch of the Day, these count separately from small and large saltwater catches."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "lure-large-saltwater",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L73",
+      "article": {
+        "lede": "The **Large Saltwater Lure** has eight linked recommendations, including Yellowfin Tuna and Atlantic Tarpon. The published price for this size is $125.",
+        "sections": [
+          [
+            "Pack this for the larger-tackle offshore search",
+            "It is not the final step of a freshwater upgrade path. Match the destination and species before buying, and use the in-game counter to check availability on your save."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "lure-candy-cane",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L74",
+      "article": {
+        "lede": "The **Candy Cane Lure** is a special pickup in a house southwest of Ambrosia, not part of the normal store selection. Its one linked fish is the Candy Fish.",
+        "sections": [
+          [
+            "Find the lure; don’t buy another size",
+            "Keep the pickup and the fishing spot separate. The Candy Fish fiche explains why the source guides give different water references, and the special lure doesn’t replace a standard category for Catch of the Day."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "metro-station-big-pine-opublictransport035",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L75",
+      "article": {
+        "lede": "In Mariana County, the game map calls this Big Pine-area stop **Amloco Railway**, not Big Pine. The Hub keeps the existing Big Pine marker so a name search does not turn it into a second station.",
+        "sections": [
+          [
+            "Read the county before the line name",
+            "There are two references in Mariana in the gameplay directory. Capri is the one named for its town; this entry is the other. Compare the location in the source map before heading for the platform."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "train-station",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L76",
+      "article": {
+        "lede": "The rail stop at **Capri** has a useful name in the game but a generic station name on the Hub map. It belongs to the Amloco network in Mariana County, not one of Vice City's Mule lines.",
+        "sections": [
+          [
+            "Look for Capri, not the generic marker title",
+            "Use the pin to start from the right town. Once you reach the platform, wait for the train and check the destinations on offer rather than treating the catalogue order as a service schedule."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "tequesta-station",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L77",
+      "article": {
+        "lede": "On a map with several entries called Mule City Line, **Tequesta** is one of the stops you can identify by name. It sits on the city network in Vice-Dale County, separate from the long-distance Amloco ride used for Rail Tour.",
+        "sections": [
+          [
+            "A city stop with a name of its own",
+            "Select Train Stations in the game's vehicle filters and look for the Tequesta label. Other Mule points in the directory are separate references, not extra entrances to this stop."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "vice-city-arts-center-metro-station",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L78",
+      "article": {
+        "lede": "**Vice City Arts Center** is a named Mule City Line stop. It is not the same entry as the Central Line references or the stop called Vice City Central, despite all of them appearing under the train filter.",
+        "sections": [
+          [
+            "Use the Arts Center name when the map gets busy",
+            "Match the full Arts Center label before setting a waypoint. Open the source map if you are comparing this pin with the other Vice-Dale stations, some of which are listed without Hub pins."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "metro-station-salton-opublictransport039",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L79",
+      "article": {
+        "lede": "The pin this guide matches to **Vice City Airport Village** uses Salton in its older identifier. In the game's station list, Airport Village and Airport Central are two different references on the Mule Airport Line.",
+        "sections": [
+          [
+            "Village and Central are different airport stops",
+            "Use the Village pin only for this stop. Airport Central stays a separate source reference in the transport directory; this page does not claim both station locations or give instructions for a terminal transfer."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "train-station-waning-sands",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L80",
+      "article": {
+        "lede": "At **Waning Sands**, the railway is more than a shortcut across Leonard County. PowerPyx used this Amloco stop as one of two starting points for an uninterrupted ride through all five counties in Rail Tour.",
+        "sections": [
+          [
+            "An early boarding point for a long ride",
+            "If you are chasing the challenge, board with enough time left in the in-game day and let the train run instead of skipping. For an ordinary trip, use the destinations offered by the train when it arrives."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "ambrosia-station",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L81",
+      "article": {
+        "lede": "**Ambrosia** has its own Amloco station, one of three documented rail references in Kelly County. It is a separate starting point from Port Gellhorn and Draper Island even though they share a county and line label.",
+        "sections": [
+          [
+            "The Ambrosia pin is not the Port Gellhorn stop",
+            "If you are already in Ambrosia, use the station pin here and check the boardable service at the platform. For Rail Tour, the published walkthrough specifically tested Port Gellhorn and Waning Sands rather than this departure."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "port-gellhorn-train-station",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L82",
+      "article": {
+        "lede": "**Port Gellhorn** is one of the places where the Rail Tour walkthrough starts the continuous Amloco ride. The challenge tracks distance in each county, so skipping to a faraway destination is not equivalent to staying on board.",
+        "sections": [
+          [
+            "Stay in your seat beyond Kelly County",
+            "On an ordinary trip, choose the stop you actually want. On a Rail Tour attempt, let the train cover the route and check challenge progress rather than getting off as soon as the county name changes."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "metro-station-draper-island-opublictransport040",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L83",
+      "article": {
+        "lede": "Look for **Draper Island** under Train Stations. The gameplay list puts it on Amloco in Kelly County, not on the Waxman–Dalton crossing listed under the separate Transport filter.",
+        "sections": [
+          [
+            "An island stop on the railway, not the ferry",
+            "The island name helps distinguish this marker from Port Gellhorn and Ambrosia. Use the blue rail symbol as your in-game cross-check instead of searching for a boat icon."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "metro-station-grayson-opublictransport026",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L84",
+      "article": {
+        "lede": "**Grayson** is one of the two Lummox stations in the walkthrough. The older Hub identifier includes “metro”, but the matched gameplay reference belongs to Amloco, the wider railway network.",
+        "sections": [
+          [
+            "Follow the station name through Lummox County",
+            "If you meant to head for Millport, use its separate pin. The two entries share a county, but their listing beside one another does not establish a direct service or timetable."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "train-station-millport",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L85",
+      "article": {
+        "lede": "**Millport** is the last entry in the published station inventory. That makes it easy to find in the list, but it does not prove that the train terminates there. The matched pin is for the named Lummox stop.",
+        "sections": [
+          [
+            "A named stop, not the end of the line",
+            "Check the destination offered once the train arrives. The other documented Lummox station is Grayson, with its own map reference; use both names rather than assuming a single county stop."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "ferry-terminal-ferry-island-rf0",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L86",
+      "article": {
+        "lede": "Start at the **Waxman Island** terminal for the crossing to Dalton. Older Hub links call the same departure Ferry Island; the station on the other shore is a separate marker.",
+        "sections": [
+          [
+            "From Waxman Island to Dalton for $50",
+            "The crossing costs $50 in game. Look for the white boat symbol under Transport; at the pier, use the prompt near the ferry or interact with the sign. Use the opposite-terminal link if you are already on Dalton."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "ferry-terminal-dalton-island-rf1",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L87",
+      "article": {
+        "lede": "The **Dalton Island** terminal takes you back to Waxman. It has its own white boat marker and the same $50 in-game fare as the outward trip, not a second destination or a separate route.",
+        "sections": [
+          [
+            "The return trip starts here",
+            "Use the ferry prompt or the terminal sign before trying to travel from the map itself. The opposite-terminal link brings up the departure marked Ferry Island in older Hub links."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "public-transport-guide",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L88",
+      "article": {
+        "lede": "The in-game map separates **25 rail stops and two ferry terminals**. Start with the blue train symbols for rail or the white boat symbols for the Waxman–Dalton crossing. The taxi is separate: the walkthrough reports a $100 skip after Gone Fishing in Chapter 1; set a destination marker first.",
+        "sections": [
+          [
+            "Choose a ride, then find the right kind of marker",
+            "The Hub's rail and ferry directory has 13 matched pins and 14 source-only references; the latter still help when several names repeat. Use the directory to compare lines and counties. Treat the order as an inventory, not as the order a train calls at the stops."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "airfield-port-gellhorn",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L89",
+      "article": {
+        "lede": "The printed Leonida map names **Wild Hog Airfield** near Port Gellhorn. The airfield has its own marker in the Hub, so a waypoint to the town is not a substitute for the landing field.",
+        "sections": [
+          [
+            "Look for Wild Hog, not the town pin",
+            "Open the named aviation entry when planning that side of Port Gellhorn. This marker establishes which site you are looking at, not whether an aircraft or an open hangar will be there."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "henry-j-edwards-airport",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L90",
+      "article": {
+        "lede": "**Henry J Edwards Airport** appears on Rockstar’s Leonida poster. In the Hub, its map point is filed under Watson Bay in Mariana County, not under Vice City International Airport.",
+        "sections": [
+          [
+            "Watson Bay has a separate airport reference",
+            "Use the full airport name to tell the two complexes apart. The pin identifies a place on the map rather than a particular runway entrance or a guaranteed plane."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "mile-zero-air-station",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L91",
+      "article": {
+        "lede": "Rockstar marks **Mile Zero Air Station** on Goose Key. In the Hub, the site has a dedicated aviation pin as well as being part of the wider island geography.",
+        "sections": [
+          [
+            "The air station and Goose Key are separate map references",
+            "If you only need the air station, pick the named pin. Its appearance on the official map does not settle whether you can walk in or find an aircraft inside."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "guides",
+      "slug": "aviation-map-guide",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L92",
+      "article": {
+        "lede": "Use **airfields** for named places such as Wild Hog and Mile Zero, or the **helipad layer** when the landmark is a rooftop or a landing site. Runways and hangars can have separate pins in the same airport complex.",
+        "sections": [
+          [
+            "Pick the layer that matches the trip",
+            "The Hub’s current collection has 56 helipad markers, including six newer references in Vice-Dale. The total does not say how many pads count for the game’s timed challenge. A pad is not the same thing as a reported helicopter sighting."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-frogswater-ohelipad001",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L93",
+      "article": {
+        "lede": "The imported map files this pad under Frogswater and names the facility **Ambrosia Medical Center**. The two labels lead to the same marker in Kelly County.",
+        "sections": [
+          [
+            "The hospital name is more useful than the district alone",
+            "If you are looking for the hospital pad, search for the building rather than placing a waypoint in the middle of Frogswater. The marker does not tell you an aircraft will be waiting."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-west-bluegrass-ohelipad002",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L94",
+      "article": {
+        "lede": "The **Mariana Sheriff** helipad is the law-enforcement landmark listed for this West Bluegrass point. That name is more specific than the county label when you have several pads open.",
+        "sections": [
+          [
+            "Look for the sheriff’s station in West Bluegrass",
+            "Use the linked pin to locate the site. Keep it separate from other Mariana County landing markers, including the fire station at Key Lento."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-key-lento-ohelipad003",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L95",
+      "article": {
+        "lede": "Look for the **fire station** rather than a generic landing icon when comparing Key Lento map references. The Hub keeps this pad under the station’s full name.",
+        "sections": [
+          [
+            "The Key Lento fire station is its own stop",
+            "This entry is for an existing landmark marker. It does not show you where to get a helicopter, and it is not the wider Key Lento location entry."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-tequesta-ohelipad004",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L96",
+      "article": {
+        "lede": "The source lists **two police station pad references** in Tequesta. This fiche is the first of them, so search results with the same building name are not necessarily duplicates.",
+        "sections": [
+          [
+            "The first police station pad has its own map point",
+            "Check the marker you opened before switching between the two. The number here distinguishes community map points, not an order the game requires you to follow."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-tequesta-ohelipad005",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L97",
+      "article": {
+        "lede": "The **second Tequesta police station reference** uses the same building name but a separate map position. It is not a copy of the first pin.",
+        "sections": [
+          [
+            "Use the second pin for the other side of the listing",
+            "Keep the two records distinct when planning a route. The source does not establish that the suffix is related to the game’s flyover counter."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-ocean-beach-west-ohelipad006",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L98",
+      "article": {
+        "lede": "This pad is recorded at the **Vice Beach Police Station** in Ocean Beach West. The district is where to look, but the station is the landmark to match.",
+        "sections": [
+          [
+            "Follow the police station, not an Ocean Beach hotel",
+            "A different rooftop in the beach area is not evidence that an aircraft appears on this pad. Use the existing marker instead of relying on the district name alone."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "starlet-motel-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L99",
+      "article": {
+        "lede": "Rockstar’s Port Gellhorn gallery shows the **Starlet Motel sign** lit at dusk, with the motel itself visible in the same frame. The Hub keeps a separate Kelly County pin for the sign.",
+        "sections": [
+          [
+            "The sign beside the motel",
+            "If you are looking for the building rather than the roadside lettering, choose the Starlet Motel fiche. The official image helps identify the sign in the street; its map position comes from the community reference."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "vice-city-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L100",
+      "article": {
+        "lede": "In Rockstar’s **Vice City 01** still, a passenger jet crosses above the large lettering near Vice City International Airport. This fiche marks the landmark shown in that gallery image.",
+        "sections": [
+          [
+            "The airport has two different sign references",
+            "For a WAiNK checklist, choose the separate Vice City Sign entry in the collectibles layer. Use the airport landmark here to recognise the scene rather than treating it as the collectible’s marker."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "welcome-to-port-gellhorn-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L101",
+      "article": {
+        "lede": "The community map records **Welcome to Port Gellhorn** as its own sign in Kelly County. It shares a district label with the roadside businesses but not their map points.",
+        "sections": [
+          [
+            "Look for the town’s name, not the roadhouse",
+            "If you are trying to match the town sign, use the lettering rather than a search for Port Gellhorn alone. The separate Gellhorn Roadhouse sign points to a different landmark."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "gellhorn-roadhouse-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L102",
+      "article": {
+        "lede": "The **Gellhorn Roadhouse sign** has a pin of its own. It is not the welcome sign for Port Gellhorn, and the Hub also lists the roadhouse itself separately.",
+        "sections": [
+          [
+            "Two names to search for in Port Gellhorn",
+            "Search for the sign when matching the roadside landmark. Switch to the building entry if the roadhouse is your destination; the signs index only establishes the marker."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "welcome-to-the-keys-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L103",
+      "article": {
+        "lede": "The community map places **Welcome to the Keys** on Route 1 in Mariana County. The wording refers to the Keys as a whole; the Key Lento sign is a distinct marker.",
+        "sections": [
+          [
+            "The Keys reference sits on Route 1",
+            "When comparing the two, start with the wording you saw on the road. Use this fiche for the Route 1 reference rather than the pin named for Key Lento."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "key-lento-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L104",
+      "article": {
+        "lede": "Look for **Key Lento** on this Mariana County marker, rather than the broader welcome to the Keys. Both are map landmarks, but only this one is filed under Key Lento itself.",
+        "sections": [
+          [
+            "Use the place name to tell the signs apart",
+            "The place name is the useful clue when search results show several Keys signs. For other local pins, search Key Lento as a place rather than relying on this single waypoint."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "welcome-to-hamlet-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L105",
+      "article": {
+        "lede": "This **Hamlet** entry marks the town’s welcome sign in Vice-Dale County, not a general waypoint for the settlement. The current source identifies the sign rather than an attraction or an interior.",
+        "sections": [
+          [
+            "A dedicated pin for Hamlet’s welcome sign",
+            "Use the name on the sign to recognise the spot. If you are collecting all the roadside landmarks, keep this entry separate from the other town greetings in the index."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "evergreen-mall-sign",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L106",
+      "article": {
+        "lede": "In **Waning Sands**, the community index lists the Evergreen Mall sign independently of the mall. The Hub carries both references under Leonard County.",
+        "sections": [
+          [
+            "The mall’s name identifies a separate landmark",
+            "Choose the sign for the landmark and the mall entry if you need the building. A sign on the map is not evidence that the shops are open or that the interior is accessible."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-penmarch-isle-ohelipad051",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L107",
+      "article": {
+        "lede": "In Penmarch Isle, this community marker sits by **St. Vitus Medical Center**. The map also has a Maverick sighting nearby, listed as an aircraft report rather than as part of the pad record.",
+        "sections": [
+          [
+            "Use the hospital name to pick the island pad",
+            "Use the hospital marker to find the building and the landing marker for this pad. The separate aircraft sighting does not establish a guaranteed pickup."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-peacock-bay-ohelipad052",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L108",
+      "article": {
+        "lede": "The **Peacock Bay Luxury Condominiums** provide the landmark for this SW 5th Avenue marker. Its source name is plural, but the Hub has one published position from the map for this entry.",
+        "sections": [
+          [
+            "Look for the towers on SW 5th Avenue",
+            "Use this point to find the complex. Do not turn the name into two distinct pins without a source showing both positions."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-port-vice-city-ohelipad053",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L109",
+      "article": {
+        "lede": "This is the **cruise ship** helipad reference in Port Vice City. It belongs with the port landmarks, separate from the two rooftop pads assigned to Vice City International Airport.",
+        "sections": [
+          [
+            "A ship landmark instead of an airport pad",
+            "Choose the named ship marker when comparing port map entries. The fixed position in this directory does not establish whether the ship is always accessible."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-south-vice-dale-ohelipad054",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L110",
+      "article": {
+        "lede": "The community map places the **T.H. Powerstation** pad in South Vice-Dale. A separate SuperVolito report sits nearby, which explains why this map area can have two aviation-related results.",
+        "sections": [
+          [
+            "The power station is the landmark",
+            "Use the pad pin for the landing landmark and the distinct report if you are looking for an aircraft. Neither gives a guaranteed spawn."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-southside-ohelipad055",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L111",
+      "article": {
+        "lede": "The **Southside Hospital** reference is filed by Brooks Health Care. It is not the hospital pad on Penmarch Isle, which has a different building name and waypoint.",
+        "sections": [
+          [
+            "Match the Brooks healthcare building in Southside",
+            "Search Southside when several hospital pins are on the screen. The marked location does not tell you an aircraft or access to the building will be available."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "helipad-ocean-beach-east-ohelipad056",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L112",
+      "article": {
+        "lede": "The **Crystal Beach Club** identifies this community landing marker in Ocean Beach East. The Vice Beach Police Station pad belongs to the west district instead.",
+        "sections": [
+          [
+            "The beach club is the reference on the east side",
+            "Use the club landmark to distinguish the two before setting a waypoint. The marker alone does not establish whether the pad counts for Helipad Flyovers."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "southpoint-airfield",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L113",
+      "article": {
+        "lede": "Southpoint is a named **airfield in Mariana County**. The map also lists a stunt jump just to the south; that is a different marker, so use the jump fiche if the stunt is what brought you here.",
+        "sections": [
+          [
+            "One waypoint for the airfield, another for the stunt",
+            "There is also a separate **Sea Sparrow** report in the nearby water. Treat it as a lead rather than reading the airfield pin as proof of a helicopter parked on land."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "sundown-private-airfield",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L114",
+      "article": {
+        "lede": "This is the **private airfield at Sundown**. Two nearby map records are for Black Dragon variants: the Mallard for knife flights and the Maverick for under-the-bridge stunts, as reported by the community source.",
+        "sections": [
+          [
+            "Read the aircraft listings as rewards, not ordinary spawns",
+            "Check the required stunt category against the aircraft fiche before setting a waypoint. The airfield marker on its own does not show that either variant is available without the corresponding progress."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "vice-dale-vice-city-international-airport",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L115",
+      "article": {
+        "lede": "Vice City International Airport covers more than one map pin. The **airfield, Allied Air Hangar and metro station** have separate entries; start with the one that matches where you actually want to go.",
+        "sections": [
+          [
+            "A district overview, not a waypoint for every facility",
+            "Rockstar’s gallery shows the large airport-side Vice City sign. Its separately listed landmark helps identify the scene, but it does not mark a hangar or a station entrance."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "airfield-vice-city-international-airport-ra2",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L116",
+      "article": {
+        "lede": "This is the **general airfield reference** for Vice City International Airport. The same airport also has a marker by the control tower; the two labels do not establish two different airports.",
+        "sections": [
+          [
+            "Use the general airfield marker for the complex",
+            "For a specific airport facility, use the runway, hangar or pad link rather than treating this marker as an aircraft spawn or an entrance."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "airfield-vice-city-international-airport-opublictransport005",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L117",
+      "article": {
+        "lede": "The community map files this under **VCIA Control Tower**. Choose it when matching the tower-side reference, instead of the general airfield pin for the whole airport.",
+        "sections": [
+          [
+            "The control tower is the distinguishing landmark",
+            "There is a separate parking marker near the tower. If you are mapping a road arrival rather than the airfield itself, use that reference instead."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "locations",
+      "slug": "allied-air-hangar",
+      "aliases": [],
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/field_articles.py#L118",
+      "article": {
+        "lede": "**Allied Air Hangar** is filed as a facility within Vice City International Airport. The map also has parking labelled for the hangar, so there are two useful but distinct waypoints.",
+        "sections": [
+          [
+            "A hangar marker and a parking marker are not interchangeable",
+            "Use the hangar entry for the building and the parking entry for the approach from the road. The marker does not establish access to the hangar interior or a specific aircraft pickup."
+          ]
+        ]
+      }
+    }
+  ]
+}

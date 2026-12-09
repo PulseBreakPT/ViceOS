@@ -295,7 +295,7 @@ def guide_entities(raw, counts):
             for i, (s, n, th, summ, secs, links) in enumerate(guides)]
 
 
-def build():
+def base_entities():
     raw = {n: load(f"gtatown_{n}.json")["entries"] for n in GT_FILES}
     raw.update({n: load(f"ogm_{n}.json") for n in OGM_FILES})
     off = load("official.json")
@@ -312,8 +312,13 @@ def build():
             ents.append(E("locations", slugify(d["name"]), d["name"], subtitle="District", summary=f"{area_counts.get(d['name'], 0)} mapped places in this district.",
                           order=50, facets={"type": "District"}, map={"x": d["x"], "y": d["y"]}, source=SRC_OGM))
     ents += guide_entities(raw, {"pins": len(pins), "kinds": sum(1 for k in kinds if k["count"])})
+    return ents, pins, kinds, off
+
+
+def build():
+    ents, pins, kinds, off = base_entities()
     have = {(e["category"], e["slug"]): e for e in ents}
-    for (key, slug), rec in records.load().items():
+    for (key, slug), rec in records.load(ents).items():
         if (key, slug) in have:
             have[(key, slug)]["record"] = True
             if key == "characters":
