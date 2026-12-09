@@ -1,0 +1,21 @@
+{
+  "name": "Peregrine Falcon",
+  "slug": "peregrine-falcon",
+  "group": "Birds",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-birds/",
+      "locus": "Birds roster: Peregrine Falcon"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Birds: Peregrine Falcon"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

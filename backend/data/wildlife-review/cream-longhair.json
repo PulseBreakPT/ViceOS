@@ -1,0 +1,21 @@
+{
+  "name": "Cream Longhair",
+  "slug": "cream-longhair",
+  "group": "Cats & Dogs",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-cats-dogs/",
+      "locus": "Cats & Dogs roster: Cream Longhair"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Cats & Dogs: Cream Longhair"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

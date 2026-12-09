@@ -1,0 +1,21 @@
+{
+  "name": "American White Pelican",
+  "slug": "american-white-pelican",
+  "group": "Birds",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-birds/",
+      "locus": "Birds roster: American White Pelican"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Birds: American White Pelican"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

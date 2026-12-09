@@ -1,0 +1,21 @@
+{
+  "name": "Great Hammerhead Shark",
+  "slug": "great-hammerhead-shark",
+  "group": "Aquatic",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
+      "locus": "Aquatic roster: Great Hammerhead Shark"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Aquatic: Great Hammerhead Shark"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}
