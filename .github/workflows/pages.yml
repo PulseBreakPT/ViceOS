@@ -1,0 +1,77 @@
+name: Deploy ViceOS to Pages
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: viceos-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && vars.VICEOS_API_URL != '' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      REACT_APP_BACKEND_URL: ${{ vars.VICEOS_API_URL }}
+      REACT_APP_ROUTER_MODE: hash
+      PUBLIC_URL: /ViceOS/
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - name: Check API configuration and CORS
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os
+          from urllib.parse import urlparse
+          url = os.environ["REACT_APP_BACKEND_URL"]
+          parsed = urlparse(url)
+          if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment or parsed.path not in ("",):
+              raise SystemExit("VICEOS_API_URL must be an HTTPS origin without a trailing slash or /api suffix")
+          PY
+          curl --fail --silent --show-error --retry 3 --max-time 30 -H 'Origin: https://pulsebreakpt.github.io' -D "$RUNNER_TEMP/api-headers" "$REACT_APP_BACKEND_URL/api/" -o "$RUNNER_TEMP/api-response"
+          grep -Eiq '^access-control-allow-origin: (https://pulsebreakpt\.github\.io|\*)[[:space:]]*$' "$RUNNER_TEMP/api-headers"
+          python -c 'import json, os; d=json.load(open(os.path.join(os.environ["RUNNER_TEMP"],"api-response"))); assert d.get("unofficial") is True'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global yarn@1.22.22
+      - name: Install dependencies
+        working-directory: frontend
+        run: |
+          if [ -f yarn.lock ]; then
+            yarn install --frozen-lockfile --non-interactive
+          else
+            echo "::warning::No yarn.lock committed; dependency resolution is not reproducible."
+            yarn install --non-interactive
+          fi
+      - name: Build frontend
+        working-directory: frontend
+        run: |
+          yarn build
+          test -s build/index.html
+          touch build/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: frontend/build
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

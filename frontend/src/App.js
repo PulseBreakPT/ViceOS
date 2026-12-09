@@ -1,6 +1,6 @@
 import { lazy } from "react";
 import "@/App.css";
-import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, HashRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AudioProvider } from "@/lib/audio";
 import { catalogPath, resolve, useManifest } from "@/lib/routes";
 import { Layout } from "@/components/layout/Layout";
@@ -98,8 +98,9 @@ function Resolver() {
 }
 
 export default function App() {
+  const Router = process.env.REACT_APP_ROUTER_MODE === "hash" ? HashRouter : BrowserRouter;
   return (
-    <BrowserRouter>
+    <Router>
       <AudioProvider>
         <Layout>
           {(location) => (
@@ -110,6 +111,6 @@ export default function App() {
           )}
         </Layout>
       </AudioProvider>
-    </BrowserRouter>
+    </Router>
   );
 }

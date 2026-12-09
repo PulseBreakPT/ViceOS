@@ -1,0 +1,55 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  backend-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate Python and catalogue data
+        run: |
+          python -m compileall -q backend tests
+          python scripts/validate_data.py
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: frontend
+    env:
+      CI: 'true'
+      REACT_APP_BACKEND_URL: http://127.0.0.1:8001
+      DISABLE_EMERGENT_OVERLAY: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Yarn Classic
+        run: npm install --global yarn@1.22.22
+      - name: Install dependencies
+        run: |
+          if [ -f yarn.lock ]; then
+            yarn install --frozen-lockfile --non-interactive
+          else
+            echo "::warning::No yarn.lock committed; dependency resolution is not reproducible."
+            yarn install --non-interactive
+          fi
+      - name: Run frontend tests
+        run: yarn test --watchAll=false --passWithNoTests
+      - name: Build production bundle
+        run: yarn build
+      - name: Check build output
+        run: test -s build/index.html
