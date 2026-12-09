@@ -24,6 +24,8 @@ def load(base=None):
         from catalog import base_entities
         base = base_entities()[0]
     overlay(out, base)
+    from hub_dossier_refs import overlay as dossier_overlay
+    dossier_overlay(out, base)
     return out
 
 
