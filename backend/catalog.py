@@ -272,8 +272,13 @@ def build():
     for (key, slug), rec in records.load().items():
         if (key, slug) in have:
             have[(key, slug)]["record"] = True
-            if key == "characters" and rec.get("kicker"):
-                have[(key, slug)]["facets"]["role"] = rec["kicker"]
+            if key == "characters":
+                target = have[(key, slug)]
+                if rec.get("kicker"):
+                    target["facets"]["role"] = rec["kicker"]
+                target["summary"] = rec.get("summary") or target["summary"]
+                target["extra"].update({k: v for k, v in rec.get("entity", {}).get("extra", {}).items() if k != "images"})
+                target["search"] += " " + str(target["extra"].get("actor") or "").lower()
             if key == "vehicles" and rec.get("summary"):
                 have[(key, slug)]["editorial_summary"] = rec["summary"]
             if key == "vehicles" and rec.get("gallery") and not have[(key, slug)].get("image"):

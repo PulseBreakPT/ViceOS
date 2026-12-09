@@ -1,0 +1,2781 @@
+{
+  "jason-duval": {
+    "name": "Jason Duval",
+    "role": "Protagonist",
+    "actor": "Dylan Rourke",
+    "biography": "Jason's childhood exposed him to people who made a living through deception and crime. He joined the Army in an effort to leave his troubled adolescence behind, but later settled in the Leonida Keys and returned to the criminal world. Brian Heder provides him with a place to live in exchange for work. His experience gives him a practical understanding of the people and dangers surrounding the Keys.",
+    "story": "His partnership with Lucia supplies the central dramatic conflict: both want a secure future, yet the opportunities available to them repeatedly put that future at risk. Brian and Cal connect him to the life he already knows; Lucia offers the possibility of something different.",
+    "analysis": "Jason's wish for an uncomplicated existence is in tension with the increasingly complicated assignments he accepts. His story explores the difference between surviving a dangerous situation and escaping the economic relationships that keep producing those situations.",
+    "relations": [
+      "lucia-caminos",
+      "brian-heder",
+      "cal-hampton",
+      "drequan-priest",
+      "bret-vogel"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "lucia-caminos": {
+    "name": "Lucia Caminos",
+    "role": "Protagonist",
+    "actor": "Manni L. Perez",
+    "biography": "Lucia learned to defend herself from her father as a child. Defending her family eventually brought her into conflict with the law, and she served time in Leonida's penitentiary. Upon release she is determined to make more carefully considered decisions. Her mother's aspirations and the possibility of a materially better life remain powerful influences.",
+    "story": "Lucia and Jason's shared criminal partnership is the narrative's central relationship. The game places her in situations where personal freedom, ambition and family obligations compete for her attention. Her previous imprisonment gives her a particularly immediate reason to consider the consequences of their choices.",
+    "analysis": "Lucia's ambition is tied to agency. Money matters because it can offer control over her circumstances, but the methods available to her may undermine the stability she wants. Her story examines this contradiction without reducing her to Jason's companion.",
+    "relations": [
+      "jason-duval",
+      "mia-caminos",
+      "katerina-rosselli",
+      "stefanie-gates"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "cal-hampton": {
+    "name": "Cal Hampton",
+    "role": "Main cast",
+    "actor": "Bobby Moynihan",
+    "biography": "Cal lives in the Keys and works within Brian Heder's circle. A close friend of Jason, he prefers familiar surroundings, beer and monitoring maritime communications to pursuing larger criminal ambitions.",
+    "story": "Cal offers Jason a relationship that is not solely defined by employment. His fascination with unusual explanations and intercepted communications adds a distinctive voice to their early encounters.",
+    "analysis": "Cal's preference for a quiet life provides a contrast to the escalating scale of the protagonists' story.",
+    "relations": [
+      "jason-duval",
+      "brian-heder"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "brian-heder": {
+    "name": "Brian Heder",
+    "role": "Main cast",
+    "actor": "Stephen Root",
+    "biography": "Brian belongs to an older generation of Keys smugglers. He continues to use his boatyard with his third wife Lori and has accumulated the property and connections needed to delegate much of his work.",
+    "story": "Jason's rent arrangement ties his home to Brian's criminal business. The relationship brings together employment, housing and loyalty, establishing the circumstances from which the protagonist begins.",
+    "analysis": "Brian illustrates the difference between an established criminal with assets and a younger associate dependent upon those assets.",
+    "relations": [
+      "jason-duval",
+      "lori-heder",
+      "cal-hampton",
+      "donnie-carter"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "boobie-ike": {
+    "name": "Boobie Ike",
+    "role": "Main cast",
+    "actor": "Mike Forbs",
+    "biography": "Boobie has turned his street background into ownership of property, a nightclub and recording facilities. He enjoys a prominent reputation in Vice City and approaches commercial negotiations with considerable seriousness.",
+    "story": "His partnership with Dre'Quan connects nightlife, property and Only Raw Records. Their investment in Real Dimez brings the protagonists into the entertainment economy.",
+    "analysis": "Boobie's diversified commercial interests illustrate how street-level influence can be transformed into longer-term ownership and access to opportunity.",
+    "relations": [
+      "drequan-priest",
+      "real-dimez"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "drequan-priest": {
+    "name": "Dre'Quan Priest",
+    "role": "Main cast",
+    "actor": "Naiqui Macabroad",
+    "biography": "Dre'Quan pursued music even while supporting himself through street hustling. His experience organising entertainment and working alongside Boobie provides the foundation for a more ambitious professional career.",
+    "story": "His work with Only Raw Records centres on the development of Real Dimez. Success depends on recording, promotion, performance opportunities and the relationships behind them.",
+    "analysis": "Dre'Quan's professional goal distinguishes him from contacts who view criminal advancement as an end in itself.",
+    "relations": [
+      "boobie-ike",
+      "bae-luxe",
+      "roxy-rashad",
+      "real-dimez",
+      "dwnply"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "real-dimez": {
+    "name": "Real Dimez",
+    "role": "Music group",
+    "actor": "Hood Brat and Krissy Celess",
+    "biography": "Real Dimez is a rap partnership formed by longtime friends Bae-Luxe and Roxy Rashad. Their experiences hustling on the streets inform a musical identity amplified by social media. An early collaboration with DWNPLY brought attention before their later signing with Only Raw Records.",
+    "story": "The duo's relationship with its label makes the economics of entertainment part of the central story. Management, publicity and live opportunities shape the next stage of their career.",
+    "analysis": "This is a collective record, separate from the individual biographies of its two members. Their story explores the difficulty of turning short-lived attention into enduring commercial success.",
+    "relations": [
+      "bae-luxe",
+      "roxy-rashad",
+      "drequan-priest",
+      "dwnply"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "raul-bautista": {
+    "name": "Raul Bautista",
+    "role": "Main cast",
+    "actor": "Manny Perez",
+    "biography": "Raul is an experienced bank robber who seeks people capable of taking on ambitious assignments. His confidence and ability to assemble a crew give him access to opportunities that smaller criminal groups cannot pursue.",
+    "story": "The protagonists enter a more organised criminal environment through Raul. His associates bring different forms of expertise, and his ambitions expose the crew to increasingly serious conflicts.",
+    "analysis": "Raul's combination of charisma, experience and appetite for risk makes him a useful illustration of the dangers of confusing professional competence with sound judgement.",
+    "relations": [
+      "andrea",
+      "karim",
+      "felipe",
+      "nicole-park",
+      "valentina"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": null
+  },
+  "bae-luxe": {
+    "name": "Bae-Luxe",
+    "role": "Main cast",
+    "actor": "Hood Brat",
+    "biography": "Bae-Luxe forms one half of Real Dimez alongside her school friend Roxy Rashad. Their street experiences became part of the duo's artistic identity, which mixes rap music with social-media promotion.",
+    "story": "Her career is connected to Dre'Quan and Boobie's record business. A previous collaboration with DWNPLY and the search for renewed exposure establish the commercial stakes of the duo's storyline.",
+    "analysis": "Her character illustrates the work required to maintain visibility in a competitive music market.",
+    "relations": [
+      "roxy-rashad",
+      "real-dimez",
+      "drequan-priest"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": {
+      "src": "https://www.rockstargames.com/VI/_next/static/media/Real_Dimez_01.0djwwboo8-glx.jpg",
+      "alt": "Bae-Luxe in Grand Theft Auto VI",
+      "source": "https://www.rockstargames.com/VI/only-in-leonida",
+      "credit": "Rockstar Games official artwork"
+    }
+  },
+  "roxy-rashad": {
+    "name": "Roxy Rashad",
+    "role": "Main cast",
+    "actor": "Krissy Celess",
+    "biography": "Roxy is Bae-Luxe's longtime friend and collaborator. Together they built a public identity around music, street credibility and online attention before joining Only Raw Records.",
+    "story": "The group's earlier connection to DWNPLY becomes important as the performers compete for opportunities. Roxy's frustration with the industry makes the duo's professional difficulties personal.",
+    "analysis": "Her storyline connects artistic ambition with unequal access to promotion and performance venues.",
+    "relations": [
+      "bae-luxe",
+      "real-dimez",
+      "dwnply"
+    ],
+    "source": "https://www.rockstargames.com/VI/only-in-leonida",
+    "image": {
+      "src": "https://www.rockstargames.com/VI/_next/static/media/Real_Dimez_03.02o2si7.op.ye.jpg",
+      "alt": "Roxy Rashad in Grand Theft Auto VI",
+      "source": "https://www.rockstargames.com/VI/only-in-leonida",
+      "credit": "Rockstar Games official artwork"
+    }
+  },
+  "lori-heder": {
+    "name": "Lori Heder",
+    "role": "Main cast",
+    "actor": "Orlagh Cassidy",
+    "biography": "Lori is Brian Heder's third wife and participates in the boatyard business in the Leonida Keys. Her connection to Jason arises through Brian's established employment and housing arrangements.",
+    "story": "The Heder household is part of the protagonists' early social environment. Lori's presence makes the personal relationships behind Brian's business visible.",
+    "analysis": "Her role illustrates how an established family life can coexist with the dangers of a criminal enterprise.",
+    "relations": [
+      "brian-heder",
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/lori-heder.DQshRHjH_22DBT2.webp",
+      "alt": "Lori Heder in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "donnie-carter": {
+    "name": "Donnie Carter",
+    "role": "Main cast",
+    "actor": "Brad Carter",
+    "biography": "Donnie is a pilot associated with Brian Heder's smuggling network. Aviation is an important part of the business's connection to isolated areas of the Keys.",
+    "story": "He belongs to the group Jason and Cal know before the central conspiracy unfolds. Difficulties within the network help destabilise their familiar circumstances.",
+    "analysis": "Donnie's position emphasises how dependent a small criminal network can be on a few trusted associates.",
+    "relations": [
+      "brian-heder",
+      "cal-hampton",
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kenton-rees": {
+    "name": "Kenton Rees",
+    "role": "Main cast",
+    "actor": "Machel Montano",
+    "biography": "An old acquaintance of Brian Heder, Kenton operates in the waters of the Keys and pursues valuable finds through diving and treasure hunting.",
+    "story": "His optional storyline introduces Jason to underwater exploration and the competitive salvage economy, including his rivalry with Todd Bancroft.",
+    "analysis": "Kenton broadens the game's maritime identity beyond the conventional smuggling story.",
+    "relations": [
+      "brian-heder",
+      "sir-todd-bancroft"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/kenton-rees.hUVyhq5H_ZL7BGe.webp",
+      "alt": "Kenton Rees in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "pilot-pete": {
+    "name": "Pilot Pete",
+    "role": "Main cast",
+    "actor": "Carl Palmer",
+    "biography": "Pete is a pilot whose relationship with Brian's circle gives Jason access to aviation-related assignments.",
+    "story": "He contacts Jason about airborne deliveries later in the story, extending the network of contacts established in the Keys.",
+    "analysis": "His value comes from specialised experience rather than control of a large organisation.",
+    "relations": [
+      "brian-heder",
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/pilot-pete.Da35Vf02_ZKbjxl.webp",
+      "alt": "Pilot Pete in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "katerina-rosselli": {
+    "name": "Katerina “Kat” Rosselli",
+    "role": "Main cast",
+    "actor": "Edwina Rai",
+    "biography": "Kat shared a prison cell with Lucia. Following release, she became involved with the wealthy Mattia Tauro and maintained contact with her former cellmate.",
+    "story": "She and Mattia reconnect with Lucia and Jason around the time of Lucia's release. Later, Kat's pregnancy and hospital storyline add personal stakes to their association with Mattia.",
+    "analysis": "Her relationship with Lucia shows how a friendship formed during incarceration may continue to shape opportunities and risks outside it.",
+    "relations": [
+      "lucia-caminos",
+      "mattia-tauro"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-kat-character/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/kat-rosselli.DRFZBRhZ_Z2jK4P8.webp",
+      "alt": "Katerina “Kat” Rosselli in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "mattia-tauro": {
+    "name": "Mattia Tauro",
+    "role": "Main cast",
+    "actor": "Massi Pregoni",
+    "biography": "Mattia is Kat's partner and has access to a wealthy criminal employer, Giorgio Gallo. His lifestyle appears far removed from the protagonists' initial economic circumstances.",
+    "story": "His proposed work draws Jason and Lucia into a dangerous wider conflict. His dependency on Giorgio and concern for his family complicate his apparent position of privilege.",
+    "analysis": "Mattia's circumstances mirror the protagonists' struggle to escape relationships that offer money at the expense of independence.",
+    "relations": [
+      "katerina-rosselli",
+      "giorgio-gallo",
+      "jason-duval",
+      "lucia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/mattia-tauro.BIbDi7Jk_ZCfd2m.webp",
+      "alt": "Mattia Tauro in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "aldo-mendez": {
+    "name": "Captain Aldo Méndez",
+    "role": "Main cast",
+    "actor": "Chris McKinney",
+    "biography": "Méndez is a police captain whose position gives him access to the institutional power of Vice City's law-enforcement system. His corrupt activities are central to the danger confronting the protagonists.",
+    "story": "The pursuit of sensitive evidence turns a criminal dispute into a confrontation involving law enforcement. His influence complicates the distinction between lawful authority and private criminal interests.",
+    "analysis": "Méndez represents the particular danger posed by abuse of official power. His position gives him leverage unavailable to most of the protagonists' criminal contacts.",
+    "relations": [
+      "jason-duval",
+      "lucia-caminos",
+      "sarah-fitzroy"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/aldo-mendez.6wDH5Gzy_462Wm.webp",
+      "alt": "Captain Aldo Méndez in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "linda": {
+    "name": "Linda",
+    "role": "Main cast",
+    "actor": "Lisa Emery",
+    "biography": "Linda manages the Starlet Motel, where Jason and Lucia stay during a difficult period in Port Gellhorn.",
+    "story": "Her insistence on payment brings the protagonists' immediate financial pressures into focus, particularly as Jason recovers.",
+    "analysis": "The motel storyline makes basic accommodation and economic insecurity part of the wider criminal narrative.",
+    "relations": [
+      "vicki",
+      "jason-duval",
+      "lucia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/linda.D_FEyfLS_1P3epa.webp",
+      "alt": "Linda in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "vicki": {
+    "name": "Vicki",
+    "role": "Main cast",
+    "actor": "Taryn Manning",
+    "biography": "Vicki lives at the Starlet Motel and works at Delights Cabaret. She becomes an important contact for Lucia when the protagonists arrive in Port Gellhorn.",
+    "story": "Her connection with Dunk and her proposal involving her employer Frankie Delight introduce further opportunities. Her own family responsibilities give those decisions a personal dimension.",
+    "analysis": "Her circumstances parallel Lucia's attempts to secure a better future through unstable opportunities.",
+    "relations": [
+      "dunk-porter",
+      "frankie-delight",
+      "lucia-caminos",
+      "jordy"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/vicki.s9fZuE8T_1cy1Iq.webp",
+      "alt": "Vicki in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "dunk-porter": {
+    "name": "Dunk Porter",
+    "role": "Main cast",
+    "actor": "Brad Fleischer",
+    "biography": "Dunk is a Port Gellhorn dealer connected with Doctor Bill and Vicki. His initial significance arises from Lucia's search for help during Jason's recovery.",
+    "story": "His storyline develops into an ongoing relationship involving the purchase of stolen goods. He connects the protagonists to a smaller, specialised local criminal market.",
+    "analysis": "Dunk demonstrates the role of intermediaries in converting goods into income.",
+    "relations": [
+      "vicki",
+      "doctor-bill",
+      "lucia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/dunk.FmVhJSDt_1Ogwsl.webp",
+      "alt": "Dunk Porter in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "moses-watkins": {
+    "name": "Moses “Mo” Watkins",
+    "role": "Main cast",
+    "actor": "Aaron Morton",
+    "biography": "Moses operates an automotive workshop in Port Gellhorn. His commercial activities include buying selected vehicles, and he becomes acquainted with Lucia through local contacts.",
+    "story": "The work he offers introduces an ongoing automotive strand that combines vehicle acquisition with his knowledge of the local market.",
+    "analysis": "Moses illustrates the overlap between mechanical expertise and the underground vehicle economy.",
+    "relations": [
+      "vicki",
+      "lucia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/moses-watkins.BALLy-gH_Z1NNuUa.webp",
+      "alt": "Moses “Mo” Watkins in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "wyman": {
+    "name": "Wyman",
+    "role": "Main cast",
+    "actor": "David Stishan",
+    "biography": "Wyman is a mechanic and vehicle enthusiast associated with Wyman's World Auto Salvage Co. His interests encompass restoration and performance cars.",
+    "story": "His activities connect the protagonists to the regional automotive community and the Thrillbilly Mud Club, with additional car-related work in the Ultimate Edition.",
+    "analysis": "Wyman represents Leonida's enthusiast culture outside the luxury vehicles of Vice City.",
+    "relations": [
+      "billy"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/wyman.CfuPt5fz_ScCSn.webp",
+      "alt": "Wyman in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "billy": {
+    "name": "Billy",
+    "role": "Main cast",
+    "actor": "Spenser Granese",
+    "biography": "Billy leads the Thrillbillies and is associated with the Thrillbilly Mud Club. The group combines a shared automotive culture with criminal activity.",
+    "story": "His optional strand follows the crew as its ambitions expose its members to serious consequences. The Lone Rider trophy is associated with its conclusion.",
+    "analysis": "The story shows how escalating criminal risks can destroy the social relationships from which a group originally developed.",
+    "relations": [
+      "wyman",
+      "brittney",
+      "ian",
+      "ricardo"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/billy.DFTIEOeY_1lUUO9.webp",
+      "alt": "Billy in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "bret-vogel": {
+    "name": "Bret Vogel",
+    "role": "Main cast",
+    "actor": "Jariko Denman",
+    "biography": "Bret previously served alongside Jason in the Army and subsequently established Killtelligence, a hunting-oriented business.",
+    "story": "He introduces Jason to hunting in northern Leonida, linking their shared past to a new set of activities.",
+    "analysis": "His civilian career provides an alternative to the path Jason took following military service.",
+    "relations": [
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "tyrone-russo": {
+    "name": "Tyrone Russo",
+    "role": "Main cast",
+    "actor": "Taylor Novak",
+    "biography": "Tyrone operates within Vice City's underground market, purchasing and distributing narcotics and other stolen goods.",
+    "story": "His connections to Dre'Quan and Boobie create access to a specialised network distinct from the recording business. His optional strand is associated with the Spin On This! trophy.",
+    "analysis": "He illustrates the importance of reputation and trusted relationships in the informal economy.",
+    "relations": [
+      "boobie-ike",
+      "drequan-priest",
+      "dook",
+      "roscoe"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/tyrone-russo.8onFOAeC_1ISPvU.webp",
+      "alt": "Tyrone Russo in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "mia-caminos": {
+    "name": "Mia Caminos",
+    "role": "Main cast",
+    "actor": "Roselyn Sanchez",
+    "biography": "Mia is Lucia's mother and has developed a career selling real estate in Vice City. Her ambition for a better life is an important influence on Lucia.",
+    "story": "Her introduction through Mami Knows Best exposes Lucia to her mother's business and the difficulties surrounding it.",
+    "analysis": "Mia provides a contrast between entrepreneurial advancement and the criminal opportunities her daughter pursues.",
+    "relations": [
+      "lucia-caminos",
+      "lorena-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/mia-caminos.D9wKgvVX_z2fim.webp",
+      "alt": "Mia Caminos in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "papa-audacity": {
+    "name": "Papa Audacity",
+    "role": "Main cast",
+    "actor": "Brian Furey",
+    "biography": "Papa Audacity combines stunt performance, self-promotion and a public entrepreneurial persona.",
+    "story": "The protagonists encounter him through promotional activities involving spectacular performances.",
+    "analysis": "His storyline satirises the conversion of public attention and online visibility into commercial value. His legal name is not established by the available sources.",
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "yago-jimenez": {
+    "name": "Yago Jiménez",
+    "role": "Main cast",
+    "actor": "Victor Almanzar",
+    "biography": "Yago is a street racer associated with the Hit 'n' Run VC community.",
+    "story": "Jason meets him through the racing strand introduced via Manuel and Dre'Quan's contacts.",
+    "analysis": "Yago gives Jason a relationship centred on driving ability and competition rather than a conventional employer arrangement.",
+    "relations": [
+      "jason-duval",
+      "manuel"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/yago-jimenez.C3xSAjuu_ZoYku3.webp",
+      "alt": "Yago Jiménez in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "yasmani-cabrera": {
+    "name": "Yasmani Cabrera",
+    "role": "Main cast",
+    "actor": "Hiram Delgado",
+    "biography": "Yasmani is a Vice City criminal intermediary who offers optional work associated with valuables and stolen goods.",
+    "story": "His relationship with the protagonists expands their access to the underground market from Chapter 3 onward.",
+    "analysis": "His role shows that the economic value of stolen property depends on connections capable of purchasing it.",
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "randy-kozlov": {
+    "name": "Randy Kozlov",
+    "role": "Main cast",
+    "actor": "Serge Didenko",
+    "biography": "Randy is a vehicle-market contact associated with a list of desirable cars.",
+    "story": "His assignments culminate in the Supply & Demand strand, introducing a more specialised automotive market than the protagonists encounter early in Port Gellhorn.",
+    "analysis": "His position demonstrates the different branches of Leonida's informal economy.",
+    "relations": [
+      "raul-bautista",
+      "moses-watkins"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/randy-kozlov.BvM2a9Q9_203buv.webp",
+      "alt": "Randy Kozlov in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "benedict-halifax": {
+    "name": "Benedict Halifax",
+    "role": "Main cast",
+    "actor": "Ian Scott McGregor",
+    "biography": "Benedict is an antiques dealer who works within the same commercial environment as Evelyn Andrews in Capri.",
+    "story": "He offers to examine the protagonists' unusual statuette privately, making his professional expertise inseparable from his financial interest in the item.",
+    "analysis": "The encounter explores the uncertainty of assigning value to objects in an underground market.",
+    "relations": [
+      "evelyn-andrews"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/benedict-halifax.B4hNx3Wk_20GG6z.webp",
+      "alt": "Benedict Halifax in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "karim": {
+    "name": "Karim",
+    "role": "Main cast",
+    "actor": "Rafi Silver",
+    "biography": "Karim handles technical equipment for Raul's crew. His expertise distinguishes him from associates whose contributions are primarily physical or social.",
+    "story": "He helps the crew prepare for more complicated criminal operations and is connected to the technological problems surrounding their work.",
+    "analysis": "The character demonstrates the importance of technology and specialisation in a modern criminal organisation.",
+    "relations": [
+      "raul-bautista",
+      "andrea",
+      "felipe"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/karim.D0zz4puL_1vVwg6.webp",
+      "alt": "Karim in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "andrea": {
+    "name": "Andrea",
+    "role": "Main cast",
+    "actor": "Christine Spang",
+    "biography": "Andrea is a member of Raul Bautista's crew who works with Lucia during the preparations surrounding the Sinfrontera storyline.",
+    "story": "She contributes to the coordination of contacts and the crew's activities. Her role is distinct from Andy, Lucia's friend.",
+    "analysis": "Andrea illustrates how the organisational work behind a crew matters alongside its more visible members.",
+    "relations": [
+      "raul-bautista",
+      "lucia-caminos",
+      "karim"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/andrea.B43MQ-uf_1tkd9q.webp",
+      "alt": "Andrea in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "dwnply": {
+    "name": "DWNPLY",
+    "role": "Main cast",
+    "actor": "Denzel Curry",
+    "biography": "DWNPLY is a rapper whose collaboration with Real Dimez helped establish the duo's early recognition.",
+    "story": "His later place in the same music scene creates competition for professional opportunities.",
+    "analysis": "His character contributes to the portrayal of artistic visibility and the instability of commercial relationships.",
+    "relations": [
+      "real-dimez",
+      "roxy-rashad",
+      "drequan-priest"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "raymond": {
+    "name": "Raymond",
+    "role": "Main cast",
+    "actor": "Jaime Lincoln Smith",
+    "biography": "Raymond is associated with San4San and the drug-distribution environment of Vice City.",
+    "story": "His activities become significant in the storyline involving a police task force and Méndez.",
+    "analysis": "The character connects the street-level narcotics economy to the broader institutional conflict.",
+    "relations": [
+      "ernesto",
+      "aldo-mendez"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gtabites.b-cdn.net/images/characters/2026/scenes/raymond-ext-holding.jpg",
+      "alt": "Raymond in Grand Theft Auto VI",
+      "source": "https://www.gtabites.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA Bites"
+    }
+  },
+  "felipe": {
+    "name": "Felipe",
+    "role": "Main cast",
+    "actor": "Alfredo Diaz",
+    "biography": "Felipe is associated with Raul's crew and its automotive requirements. His garage and driving-related role make him useful during preparations.",
+    "story": "His relationship with the group becomes a source of tension as the narrative advances.",
+    "analysis": "The character illustrates the difficulties of maintaining trust within a high-risk professional partnership.",
+    "relations": [
+      "raul-bautista",
+      "karim"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/felipe.BWkD3K56_1xGObd.webp",
+      "alt": "Felipe in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "valentina": {
+    "name": "Valentina",
+    "role": "Main cast",
+    "actor": "Josephine Phoenix",
+    "biography": "Valentina is a financially connected individual associated with Raul's crew and influential business clients. She also appears in GTA Online's Money Fronts content according to post-release accounts.",
+    "story": "Her links to Andrés de León connect the protagonists to the private-security and wealthy media environment.",
+    "analysis": "Valentina's importance comes from access to institutions and people outside the protagonists' immediate criminal circle.",
+    "relations": [
+      "raul-bautista",
+      "andres-de-leon"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/valentina.DucOGxnU_ZM7fuH.webp",
+      "alt": "Valentina in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "nicole-park": {
+    "name": "Nicole Park",
+    "role": "Main cast",
+    "actor": "Sierra Katow",
+    "biography": "Nicole is a security specialist with detailed familiarity with Sinfrontera National Bank's systems.",
+    "story": "Raul considers her expertise valuable and involves the protagonists in bringing her into the crew.",
+    "analysis": "Her role shows that technical knowledge can give an individual value to powerful criminal associates while also exposing them to pressure.",
+    "relations": [
+      "raul-bautista",
+      "andrea",
+      "karim"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/nicole-park.C-Cut1xj_2omD7M.webp",
+      "alt": "Nicole Park in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "abe-gonzalez": {
+    "name": "Abraham “Abe” Gonzalez",
+    "role": "Main cast",
+    "actor": "Nick Pupo",
+    "biography": "Abe works at Lucretia Law Group in Vice City and is recommended through Valentina's connections.",
+    "story": "His services become increasingly important as Jason and Lucia try to resolve their legal circumstances. He offers arrangements that put their loyalty and financial resources under pressure.",
+    "analysis": "The lawyer's storyline links the protagonists' accumulated savings to their ability to pursue a future outside their current circumstances.",
+    "relations": [
+      "valentina",
+      "jason-duval",
+      "lucia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-abraham-gonzalez-abe-gonzalez-character/",
+    "image": null
+  },
+  "francisco-delgado": {
+    "name": "Francisco “Cisco” Delgado",
+    "role": "Main cast",
+    "actor": "Mario D'Leon",
+    "biography": "Cisco is a bodybuilder and member of Kordell Grant's group at Ajax Gym.",
+    "story": "He is part of the existing social network Lucia encounters through the gym storyline.",
+    "analysis": "His character contributes to the portrayal of a criminal crew organised around a shared fitness culture.",
+    "relations": [
+      "kordell-grant",
+      "nate-bozer",
+      "raina-koleva"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "nate-bozer": {
+    "name": "Nathan “Nate” Bozer",
+    "role": "Main cast",
+    "actor": "Brendan Sagalow",
+    "biography": "Nate trains at Ajax Gym and belongs to Kordell's established circle.",
+    "story": "He becomes an important connection as Lucia encounters the group during the later story.",
+    "analysis": "His relationship with Lucia illustrates the vulnerability introduced when an organisation's security depends on interpersonal trust.",
+    "relations": [
+      "kordell-grant",
+      "lucia-caminos",
+      "francisco-delgado"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "raina-koleva": {
+    "name": "Raina Koleva",
+    "role": "Main cast",
+    "actor": "Oksana Grishina",
+    "biography": "Raina is a bodybuilder associated with Kordell Grant's group.",
+    "story": "Her interactions with Lucia form part of the conflicts surrounding the protagonists' involvement with the crew.",
+    "analysis": "She represents the existing relationships and loyalties within the gym-based group.",
+    "relations": [
+      "kordell-grant",
+      "nate-bozer",
+      "francisco-delgado"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kordell-grant": {
+    "name": "Kordell Grant",
+    "role": "Main cast",
+    "actor": "Michael Jai White",
+    "biography": "Kordell leads a group connected to Ajax Gym in Washington Beach, with members sharing an interest in bodybuilding.",
+    "story": "His criminal relationships become important to the protagonists' work with Raul, placing Lucia in a difficult position involving competing loyalties.",
+    "analysis": "The group shows how criminal cooperation can develop from an existing social community.",
+    "relations": [
+      "raul-bautista",
+      "nate-bozer",
+      "francisco-delgado",
+      "raina-koleva"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "andres-de-leon": {
+    "name": "Andrés de León",
+    "role": "Main cast",
+    "actor": "J. Eddie Martinez",
+    "biography": "Andrés is a wealthy entertainment figure associated with Megamundo and the Navarro family. His public and professional position creates a need for private security.",
+    "story": "Jason and Lucia are hired to protect him through Valentina. His family's subsequent difficulties give their security assignments greater personal significance.",
+    "analysis": "His story examines the limitations of commercial influence and wealth when confronted by threats to personal safety.",
+    "relations": [
+      "petra-navarro",
+      "cesar-navarro",
+      "rafa-de-leon-navarro",
+      "valentina"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/andres-de-leon.CIvBbnfa_klSGc.webp",
+      "alt": "Andrés de León in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "petra-navarro": {
+    "name": "Petra Navarro",
+    "role": "Main cast",
+    "actor": "Elaine Del Valle",
+    "biography": "Petra is an executive at Megamundo, the daughter of César Navarro and wife of Andrés de León.",
+    "story": "Her work brings the protagonists into the company's professional environment while family circumstances become increasingly central to the storyline.",
+    "analysis": "Her corporate responsibilities distinguish her character from the other members of the family.",
+    "relations": [
+      "andres-de-leon",
+      "cesar-navarro",
+      "rafa-de-leon-navarro"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/petra-navarro._HjDAi7k_1vcD5z.webp",
+      "alt": "Petra Navarro in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "cesar-navarro": {
+    "name": "César Navarro",
+    "role": "Main cast",
+    "actor": "Anthony Ruiz",
+    "biography": "César is a senior figure within Megamundo and the father of Petra Navarro.",
+    "story": "The difficulties affecting his grandson Rafa expose the distinction between the family's public wealth and the resources available during a crisis.",
+    "analysis": "His role connects family influence to corporate power.",
+    "relations": [
+      "petra-navarro",
+      "andres-de-leon",
+      "rafa-de-leon-navarro"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "gustavo-herrera": {
+    "name": "Gustavo Herrera",
+    "role": "Main cast",
+    "actor": "Josue Gutierrez",
+    "biography": "Gustavo is associated with the private-security arrangements of the Navarro family.",
+    "story": "His role becomes important when the reliability of the family's protection is called into question.",
+    "analysis": "His storyline illustrates the risk created by conflicting loyalties within trusted organisations.",
+    "relations": [
+      "cesar-navarro",
+      "andres-de-leon"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kd": {
+    "name": "KD",
+    "role": "Main cast",
+    "actor": "Jordan J. Adams",
+    "biography": "KD is a nightlife and entertainment contact associated with the music-related storyline.",
+    "story": "His work connects performers to the social and commercial environment surrounding Vice City's events.",
+    "analysis": "Promoters and intermediaries have influence because they determine which performers gain access to audiences.",
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "rafa-de-leon-navarro": {
+    "name": "Rafa de León Navarro",
+    "role": "Main cast",
+    "actor": "Sebastian Montañez",
+    "biography": "Rafa is the son of Andrés de León and Petra Navarro and grandson of César.",
+    "story": "His kidnapping creates a major personal crisis within the Megamundo storyline and involves Jason and Lucia in his recovery.",
+    "analysis": "His role demonstrates the consequences that adult criminal disputes can have for family members who did not create them.",
+    "relations": [
+      "andres-de-leon",
+      "petra-navarro",
+      "cesar-navarro"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "omar-dawoud": {
+    "name": "Omar Dawoud",
+    "role": "Main cast",
+    "actor": "Barzin Akhavan",
+    "biography": "Omar is associated with the Vice City airport environment.",
+    "story": "His knowledge of the institution becomes relevant to the crew's later work.",
+    "analysis": "The character illustrates how ordinary commercial infrastructure can become significant to the story's criminal networks.",
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "dardan": {
+    "name": "Dardan",
+    "role": "Main cast",
+    "actor": "Jake Ventimiglia",
+    "biography": "Dardan belongs to the criminal circle monitoring Giorgio Gallo's activities on behalf of Albanian associates.",
+    "story": "His presence demonstrates the obligations behind Giorgio's apparent wealth and influence. His relationships with other criminals connect later conflicts to the Keys storyline.",
+    "analysis": "He represents the interests of an organisation whose leverage over Giorgio limits the latter's independence.",
+    "relations": [
+      "giorgio-gallo",
+      "alexi",
+      "burim"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "giorgio-gallo": {
+    "name": "Giorgio Gallo",
+    "role": "Main cast",
+    "actor": "Sergio Castellitto",
+    "biography": "Giorgio is a wealthy Italian crime figure associated with the Bilgeco shipping business. Known as Gigi, he lives in luxurious surroundings and uses international commercial connections to support his illicit business.",
+    "story": "Mattia's employment connects the protagonists to him. A lost shipment leaves Giorgio under pressure from Albanian associates, and his offers of assistance to Jason and Lucia become entangled with those obligations.",
+    "analysis": "Giorgio's story exposes the fragility of apparently unlimited wealth when it is tied to dangerous debts and conflicting relationships.",
+    "relations": [
+      "mattia-tauro",
+      "dardan",
+      "niko-bellic",
+      "vinny-capsik"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-giorgio-gallo-character/",
+    "image": {
+      "src": "https://gtabites.b-cdn.net/images/characters/2026/launch/giorgio-gallo.jpg",
+      "alt": "Giorgio Gallo in Grand Theft Auto VI",
+      "source": "https://www.gtabites.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA Bites"
+    }
+  },
+  "vinny-capsik": {
+    "name": "Vinny Capsik",
+    "role": "Main cast",
+    "actor": "Roger Wayne",
+    "biography": "Vinny is a specialist associated with Giorgio Gallo's private training environment and later operations.",
+    "story": "He works with Liz Jackson and Kevin Kueh during the later story.",
+    "analysis": "His position reflects Giorgio's access to individuals with specialised professional experience.",
+    "relations": [
+      "giorgio-gallo",
+      "liz-jackson",
+      "kevin-kueh"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "liz-jackson": {
+    "name": "Liz Jackson",
+    "role": "Main cast",
+    "actor": "Tifané Williams",
+    "biography": "Liz belongs to the specialist team associated with Giorgio Gallo.",
+    "story": "She works alongside Vinny Capsik and Kevin Kueh during the later campaign.",
+    "analysis": "Her individual background is not sufficiently documented to establish a complete service or sporting record.",
+    "relations": [
+      "giorgio-gallo",
+      "vinny-capsik",
+      "kevin-kueh"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kevin-kueh": {
+    "name": "Kevin Kueh",
+    "role": "Main cast",
+    "actor": "Abraham Lim",
+    "biography": "Kevin is associated with Giorgio Gallo's specialist team. Rockstar credits him as Kevin Kueh; some walkthroughs use another surname.",
+    "story": "He works alongside Vinny and Liz in the later story. The alternative name is retained as a research discrepancy rather than a separate identity.",
+    "analysis": "His exact prior service and personal background remain undocumented.",
+    "relations": [
+      "vinny-capsik",
+      "liz-jackson",
+      "giorgio-gallo"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "niko-bellic": {
+    "name": "Niko Bellic (The Hitman)",
+    "role": "Main cast",
+    "actor": "Michael Hollick",
+    "biography": "Niko was the protagonist of Grand Theft Auto IV, whose earlier story involved military conflict, migration to Liberty City and organised crime. Rockstar's GTA VI credits name Michael Hollick as The Hitman; post-release walkthroughs identify this role as Niko.",
+    "story": "His appearance is connected to Giorgio's outstanding obligations. The intervening years are not fully documented, so this profile does not invent an uninterrupted career history.",
+    "analysis": "The returning figure offers a thematic connection with Jason through their military backgrounds and experiences of criminal dependency.",
+    "relations": [
+      "giorgio-gallo",
+      "dardan"
+    ],
+    "source": "https://www.gtabites.com/news/gta-6-niko-bellic-returns",
+    "image": null
+  },
+  "sarah-fitzroy": {
+    "name": "Deputy Sarah Fitzroy",
+    "role": "Main cast",
+    "actor": "Kelly Grago",
+    "biography": "Sarah is a deputy who becomes relevant to Jason's legal circumstances in the later campaign.",
+    "story": "Her involvement in Protective Custody contrasts with the corruption surrounding Méndez.",
+    "analysis": "She helps distinguish individual law-enforcement officers from the broader abuse of institutional authority.",
+    "relations": [
+      "aldo-mendez",
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "andy": {
+    "name": "Andy",
+    "role": "Main cast",
+    "actor": "Mallory Wu",
+    "biography": "Andy is a friend of Lucia and becomes associated with Cellerica, a commercial group with an elaborate internal hierarchy.",
+    "story": "Her relationship with Lucia introduces the organisation's optional storyline, which culminates in Road to Rehabilitation.",
+    "analysis": "Her storyline explores recruitment through personal relationships and the commercial exploitation of belonging.",
+    "relations": [
+      "lucia-caminos",
+      "cecilia-richardson",
+      "bailey"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/andy.B9nOOZ-R_Z1ouaEl.webp",
+      "alt": "Andy in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "jimmy-de-santa": {
+    "name": "Jimmy De Santa",
+    "role": "Returning character",
+    "actor": "Danny Tamberelli",
+    "biography": "Jimmy is Michael and Amanda's son from GTA V. His earlier story was associated with gaming, family conflicts and online culture.",
+    "story": "The GTA VI credits confirm his returning performance. The brief Vice City appearance does not establish a comprehensive history of his life after GTA V.",
+    "analysis": "The cameo links Leonida to the established modern Grand Theft Auto universe.",
+    "relations": [],
+    "source": "https://www.gtabites.com/news/gta-6-returning-characters",
+    "image": null
+  },
+  "royce-jones": {
+    "name": "Royce Jones",
+    "role": "Supporting cast",
+    "actor": "Charles S. Holt",
+    "biography": "Royce is a nightlife businessman associated with the music and performance environment of Vice City.",
+    "story": "The protagonists encounter his circle as Dre'Quan and Real Dimez pursue greater professional opportunities.",
+    "analysis": "His importance derives from access to venues and audiences rather than being a performer himself.",
+    "relations": [
+      "drequan-priest",
+      "real-dimez"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "stefanie-gates": {
+    "name": "Counselor Stefanie Gates",
+    "role": "Supporting cast",
+    "actor": "Kimberly S. Fairbanks",
+    "biography": "Stefanie is the corrections counsellor seen talking with Lucia during her incarceration.",
+    "story": "Her appearance establishes the legal and institutional circumstances of Lucia's release.",
+    "analysis": "She provides context for the protagonist's previous imprisonment without supplying an independent criminal storyline.",
+    "relations": [
+      "lucia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/stefanie-gates.BjqJ2TEb_p5c1p.webp",
+      "alt": "Counselor Stefanie Gates in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "shirley": {
+    "name": "Shirley Baker",
+    "role": "Supporting cast",
+    "actor": "Carolee Carmello",
+    "biography": "Shirley lives near Jason's home in Key Lento.",
+    "story": "She offers optional errands during Chapter 1, introducing the neighbourhood and its ordinary social relationships.",
+    "analysis": "Her interactions show a more domestic side of Jason's life before the central conflict escalates.",
+    "relations": [
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/shirley-baker.B5yQpl7T_Z1lSoLf.webp",
+      "alt": "Shirley Baker in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "mandy": {
+    "name": "Mandy",
+    "role": "Supporting cast",
+    "actor": "Lexie Shoaibi",
+    "biography": "Mandy rents one of Brian Heder's properties in the Keys.",
+    "story": "Jason encounters her through the property-related work he undertakes for Brian, including Pipework.",
+    "analysis": "Her role illustrates the ordinary obligations attached to Jason's criminal employment.",
+    "relations": [
+      "brian-heder",
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/mandy.BZeEXlcJ_1C3oui.webp",
+      "alt": "Mandy in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "arnold": {
+    "name": "Arnold",
+    "role": "Supporting cast",
+    "actor": "Caesar Samayoa",
+    "biography": "Arnold is a broker associated with Brian's network.",
+    "story": "His lack of cooperation creates a conflict addressed through Hey Arnold!; the player can influence his fate.",
+    "analysis": "The encounter exposes the fragility of established relationships within the Keys' criminal economy.",
+    "relations": [
+      "brian-heder"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kirk": {
+    "name": "Kirk",
+    "role": "Strangers & Freaks",
+    "actor": "Jim Burke",
+    "biography": "Kirk is a hunter obsessed with the legendary Skunk Ape, which he also calls Mr. Mangrove.",
+    "story": "His optional encounters revolve around unusual discoveries and investigations in Leonida's wilderness.",
+    "analysis": "The storyline draws on regional folklore and the game's eccentric stranger encounters.",
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kyle-mckittrick": {
+    "name": "Kyle McKittrick",
+    "role": "Strangers & Freaks",
+    "actor": "Jared Canfield",
+    "biography": "Kyle runs McKittrick Farm and is associated with agricultural aviation.",
+    "story": "His optional activities begin through a request for help near the Starlet Motel.",
+    "analysis": "The character introduces the agricultural setting and its unusual side activities.",
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "sir-todd-bancroft": {
+    "name": "Sir Todd Bancroft",
+    "role": "Supporting cast",
+    "actor": "Seán Mahon",
+    "biography": "Todd is associated with maritime exploration and treasure hunting.",
+    "story": "His rivalry with Kenton Rees provides conflict within the underwater exploration strand.",
+    "analysis": "He illustrates competition over valuable finds in the waters surrounding Leonida.",
+    "relations": [
+      "kenton-rees"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "rosebud": {
+    "name": "Dodo Rosebud",
+    "role": "Strangers & Freaks",
+    "actor": "Alexandra Zellerbach",
+    "biography": "Rosebud is an animal-rights activist associated with Dodos Rising.",
+    "story": "Her storyline involves the aquarium and the group's campaign concerning marine animals.",
+    "analysis": "The character represents the game's satirical exploration of activist organisations.",
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "frankie-delight": {
+    "name": "Frankie Delight",
+    "role": "Supporting cast",
+    "actor": "Eric William Morris",
+    "biography": "Frankie owns Delights in Port Gellhorn, where Vicki works.",
+    "story": "His club becomes important to the optional criminal opportunity proposed by Vicki.",
+    "analysis": "His role establishes the economic relationship between a nightlife employer and his employees.",
+    "relations": [
+      "vicki"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "doctor-bill": {
+    "name": "Doctor Bill",
+    "role": "Supporting cast",
+    "actor": "J. Anthony Crane",
+    "biography": "Bill is a retired physician associated with Dunk's earlier supply of prescription medication.",
+    "story": "He becomes relevant when Lucia and Dunk investigate the local drug network.",
+    "analysis": "His involvement links Port Gellhorn's informal economy with access to pharmaceuticals.",
+    "relations": [
+      "dunk-porter"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "evelyn-andrews": {
+    "name": "Evelyn Andrews",
+    "role": "Supporting cast",
+    "actor": "Anne Carney",
+    "biography": "Evelyn owns an antiques business in Capri.",
+    "story": "The protagonists consult her business while trying to establish the value and provenance of an unusual statue.",
+    "analysis": "Her professional role provides context for Benedict Halifax's interest in the same object.",
+    "relations": [
+      "benedict-halifax"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/evelyn-andrews.tM4_veKt_2idsAx.webp",
+      "alt": "Evelyn Andrews in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "ernesto": {
+    "name": "Ernesto",
+    "role": "Supporting cast",
+    "actor": "Ed Trucco",
+    "biography": "Ernesto is associated with San4San and Raymond's drug operation.",
+    "story": "His role connects the local group to the conflict surrounding the police task force.",
+    "analysis": "He belongs to the network behind Raymond's operation rather than a separate documented organisation.",
+    "relations": [
+      "raymond"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "lorena-caminos": {
+    "name": "Lorena Caminos",
+    "role": "Family",
+    "actor": "Yadira Correa",
+    "biography": "Lorena is Lucia's aunt and cares for Tomás during Lucia's incarceration.",
+    "story": "Her involvement gives the protagonists a family connection outside their criminal work.",
+    "analysis": "She represents the extended family responsibilities created by the protagonists' circumstances.",
+    "relations": [
+      "lucia-caminos",
+      "tomas",
+      "mia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "tomas": {
+    "name": "Tomás “Tommy”",
+    "role": "Family",
+    "actor": null,
+    "biography": "Tomás is identified in story guides as Jason and Lucia's young son. His care during Lucia's incarceration is a significant part of their family circumstances.",
+    "story": "His existence introduces parental responsibilities and gives the protagonists' plans for financial security an additional personal dimension.",
+    "analysis": "The child's role concerns the future consequences of his parents' choices rather than participation in their criminal activities.",
+    "relations": [
+      "jason-duval",
+      "lucia-caminos",
+      "lorena-caminos"
+    ],
+    "source": "https://www.gtabites.com/news/gta-6-spoiler-jason-lucia-son-tomas",
+    "image": null
+  },
+  "jordy": {
+    "name": "Jordy",
+    "role": "Family",
+    "actor": null,
+    "biography": "Jordy is Vicki's young daughter, mentioned in accounts of Vicki's storyline.",
+    "story": "Her circumstances provide context for Vicki's wish to improve her financial position.",
+    "analysis": "Jordy's role creates a thematic parallel with Lucia's family responsibilities.",
+    "relations": [
+      "vicki"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "alexi": {
+    "name": "Alexi",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Alexi is a criminal associate connected to the conflict involving Jason and Lucia's residence in the Keys.",
+    "story": "His association with Burim and Dardan connects early events to later story developments.",
+    "analysis": null,
+    "relations": [
+      "burim",
+      "dardan"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "burim": {
+    "name": "Burim",
+    "role": "Supporting cast",
+    "actor": "Nickola Shreli",
+    "biography": "Burim is associated with the protagonists' early encounters following Lucia's release.",
+    "story": "His later hostility ties the early story to the broader network surrounding Dardan.",
+    "analysis": null,
+    "relations": [
+      "alexi",
+      "dardan"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "pete-galeki": {
+    "name": "Sergeant Pete Galeki",
+    "role": "Law enforcement",
+    "actor": "Corey Sorenson",
+    "biography": "Galeki is a law-enforcement officer involved in the protagonists' interrogation.",
+    "story": "His appearance is part of the institutional conflict surrounding Méndez.",
+    "analysis": null,
+    "relations": [
+      "aldo-mendez"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "parole-officer-walsh": {
+    "name": "Parole Officer Walsh",
+    "role": "Law enforcement",
+    "actor": "Brian Dykstra",
+    "biography": "Walsh is a credited parole officer associated with the legal supervision surrounding release from custody.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "danica-howard": {
+    "name": "Danica Howard",
+    "role": "Law enforcement",
+    "actor": "Lana Autumn Schupbach",
+    "biography": "Danica is associated with the legal negotiations during the later campaign.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "camila-fuentes": {
+    "name": "Senator Camila Fuentes",
+    "role": "Supporting cast",
+    "actor": "Annie Henk",
+    "biography": "Camila Fuentes is a credited senator connected to sensitive information in the later story.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "terro": {
+    "name": "Terro",
+    "role": "Supporting cast",
+    "actor": "G.K. Umeh",
+    "biography": "Terro leads M7 and becomes involved in the property conflict surrounding Mia Caminos.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "mia-caminos",
+      "viper",
+      "bones"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "viper": {
+    "name": "Viper",
+    "role": "Supporting cast",
+    "actor": "Maria Del Mar Gonzalez",
+    "biography": "Viper is associated with M7 and the dispute concerning Mia's property business.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "terro",
+      "mia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "bones": {
+    "name": "Bones",
+    "role": "Supporting cast",
+    "actor": "Sebastián Arroyo",
+    "biography": "Bones is associated with Terro's protective circle.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "terro"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "pedro": {
+    "name": "Pedro",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Pedro is a café employee encountered through Mia's storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "mia-caminos",
+      "lucia-caminos"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "monterossa": {
+    "name": "Monterossa “Monty”",
+    "role": "Supporting cast",
+    "actor": "Raymond Neil Hernandez",
+    "biography": "Monty is a criminal contact connected to Raul's wider storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "raul-bautista"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "dook": {
+    "name": "Dook",
+    "role": "Supporting cast",
+    "actor": "Maleek Rae",
+    "biography": "Dook belongs to Tyrone Russo's circle and is acquainted with Dre'Quan.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "tyrone-russo",
+      "drequan-priest"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "roscoe": {
+    "name": "Roscoe",
+    "role": "Supporting cast",
+    "actor": "Quaz Degraft",
+    "biography": "Roscoe is an associate within Tyrone Russo's criminal network.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "tyrone-russo"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "cecilia-richardson": {
+    "name": "Cecilia Richardson",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Cecilia is the central figure associated with Cellerica. The credits distinguish real and fake portrayals of Cecilia. The distinction does not by itself establish two unrelated identities.",
+    "story": "Lucia encounters the organisation through Andy's optional storyline.",
+    "analysis": null,
+    "relations": [
+      "andy",
+      "bailey",
+      "felix"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "bailey": {
+    "name": "Bailey the Pillar",
+    "role": "Supporting cast",
+    "actor": "Tess Marshall",
+    "biography": "Bailey is associated with Cellerica's recruitment and mentoring structure.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "andy",
+      "cecilia-richardson"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "felix": {
+    "name": "Felix the Ten",
+    "role": "Supporting cast",
+    "actor": "Eli Kennedy",
+    "biography": "Felix is associated with Cecilia and Cellerica's internal hierarchy.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "cecilia-richardson"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "jenna": {
+    "name": "Jenna the Whisper",
+    "role": "Supporting cast",
+    "actor": "Emily Dayton Evans",
+    "biography": "Jenna is a member of the Cellerica organisation.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "cecilia-richardson"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "lauren-the-whisper": {
+    "name": "Lauren the Whisper",
+    "role": "Supporting cast",
+    "actor": "Kelsey Lea Jones",
+    "biography": "Lauren holds a credited title associated with Cellerica.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "cecilia-richardson"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "cassie-the-pillar": {
+    "name": "Cassie the Pillar",
+    "role": "Supporting cast",
+    "actor": "Alexandra Templer",
+    "biography": "Cassie holds a credited title associated with Cellerica.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "cecilia-richardson"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "megan-the-pillar": {
+    "name": "Megan the Pillar",
+    "role": "Supporting cast",
+    "actor": "Cilda Shaur",
+    "biography": "Megan holds a credited title associated with Cellerica.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "cecilia-richardson"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "natalie-the-pillar": {
+    "name": "Natalie the Pillar",
+    "role": "Supporting cast",
+    "actor": "Grasie Mercedes",
+    "biography": "Natalie holds a credited title associated with Cellerica.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "cecilia-richardson"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "alvan-west": {
+    "name": "Alvan West",
+    "role": "Supporting cast",
+    "actor": "David Beach",
+    "biography": "Alvan is associated with Port Gellhorn's missing-person investigation.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "andrew-chucks": {
+    "name": "Andrew (Chuck's Gun Shop)",
+    "role": "Supporting cast",
+    "actor": "Ryan Lee Dunlap",
+    "biography": "Andrew works in the commercial environment of Chuck's Gun Shop.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "joey": {
+    "name": "Joey",
+    "role": "Supporting cast",
+    "actor": "Michael S. King",
+    "biography": "Joey works at Coastal Auto Care and is encountered when Jason brings in his Ganado.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "jason-duval"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kodak-black": {
+    "name": "Kodak Black",
+    "role": "Celebrity appearance",
+    "actor": "Himself",
+    "biography": "The rapper appears as himself in Vice City's entertainment environment.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": {
+      "src": "https://gta6launch.com/_astro/kodak-black.Mi0HWRj0_ZwPIRR.webp",
+      "alt": "Kodak Black in Grand Theft Auto VI",
+      "source": "https://gta6launch.com/characters",
+      "credit": "Rockstar Games screenshot, via GTA6Launch / GTABase"
+    }
+  },
+  "freddie": {
+    "name": "Freddie",
+    "role": "Celebrity appearance",
+    "actor": "Freddie Gibbs",
+    "biography": "Freddie is a credited entertainment character.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "sexyy-red": {
+    "name": "Sexyy Red",
+    "role": "Celebrity appearance",
+    "actor": "Herself",
+    "biography": "Sexyy Red appears as herself in the entertainment storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "dante-fresh": {
+    "name": "Dante Fresh",
+    "role": "Supporting cast",
+    "actor": "Haas Manning",
+    "biography": "Dante is a celebrity associated with the wealthy residential environment of Starfish Island.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "brittney": {
+    "name": "Brittney",
+    "role": "Supporting cast",
+    "actor": "Clarissa Thibeaux",
+    "biography": "Brittney is associated with the Thrillbillies' optional story.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "billy"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "ian": {
+    "name": "Ian",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Ian is associated with the Thrillbillies' criminal activities.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "billy"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "ricardo": {
+    "name": "Ricardo “Ricky”",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Ricardo is a member of the Thrillbillies' social circle.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "billy"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "arlo": {
+    "name": "Arlo",
+    "role": "Supporting cast",
+    "actor": "Dada 5000",
+    "biography": "Arlo appears in the underground fighting storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "dice": {
+    "name": "Dice",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Dice is associated with underground fighting.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "jalen-wang": {
+    "name": "Jalen Wang",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Jalen is associated with Ajax Gym.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "kordell-grant"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "janice": {
+    "name": "Janice",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Janice appears in the later story involving a shipment.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "bledar": {
+    "name": "Bledar",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Bledar is an associate encountered in Giorgio's environment.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "giorgio-gallo"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "elonzo": {
+    "name": "Elonzo",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Elonzo is associated with the conflict involving Andrés de León.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "andres-de-leon"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "emelda": {
+    "name": "Emelda",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Emelda is associated with Andrés's household.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "andres-de-leon"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "paulo-jimenez": {
+    "name": "Paulo Jimenez",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Paulo is connected with the private-security environment.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "hector": {
+    "name": "Hector",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Hector is associated with Vice City's nightclub environment.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "marti": {
+    "name": "Marti",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Marti appears in the nightlife-related story.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "martin": {
+    "name": "Martin",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Martin is associated with Delights Cabaret.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "frankie-delight"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "santiago": {
+    "name": "Santiago",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Santiago is a street-racing contact.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "yago-jimenez"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "nico": {
+    "name": "Nico",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Nico is a contact associated with Yasmani's business.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "yasmani-cabrera"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "rob": {
+    "name": "Rob",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Rob is associated with the exotic-vehicle market.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "sandy": {
+    "name": "Sandy",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Sandy is associated with Lucretia Law Group.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "abe-gonzalez"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "jaylah": {
+    "name": "Jaylah",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Jaylah is a resident encountered at Bayside Apartments.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "marv": {
+    "name": "Marv",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Marv is a resident encountered at Bayside Apartments.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "vanessa": {
+    "name": "Vanessa",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Vanessa is associated with the apartment storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "zach": {
+    "name": "Zach",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Zach is encountered at the Starlet Motel.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "linda"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "raph": {
+    "name": "Raph",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Raph is associated with Shayna's storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "shayna"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "celine": {
+    "name": "Celine",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Celine is encountered during the hotel storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "officer-jackson": {
+    "name": "Officer Jackson",
+    "role": "Law enforcement",
+    "actor": "Almeria Campbell",
+    "biography": "Jackson is a credited law-enforcement character.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "dumpster-lawyer": {
+    "name": "Dumpster Lawyer",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "This character is associated with an unusual stranger encounter in the later story.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "eddie-acosta": {
+    "name": "Eddie Acosta",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Eddie is associated with an investment-themed party at the Y Hotel.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "bush": {
+    "name": "Bush",
+    "role": "Supporting cast",
+    "actor": "David the OH Oliver",
+    "biography": "Bush is connected to DWNPLY's professional environment.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "dwnply"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "lavaughn": {
+    "name": "LeVaughn",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "LeVaughn appears in DWNPLY's social circle.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "dwnply"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "briana": {
+    "name": "Briana",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Briana is associated with Royce Jones's business.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "royce-jones"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "jacki": {
+    "name": "Jacki",
+    "role": "Supporting cast",
+    "actor": "Devin Kessler",
+    "biography": "Jacki appears during Roxy's storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "roxy-rashad"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "kamal": {
+    "name": "Kamal",
+    "role": "Supporting cast",
+    "actor": "Arron Lloyd",
+    "biography": "Kamal is associated with Roxy's party encounter.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "roxy-rashad"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "levi": {
+    "name": "Levi",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Levi appears within the music storyline's backstage environment.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "pooch": {
+    "name": "Pooch",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Pooch appears during Real Dimez's entertainment storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "real-dimez"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "stevie-j": {
+    "name": "Stevie J",
+    "role": "Supporting cast",
+    "actor": null,
+    "biography": "Stevie J is associated with the music and nightlife storyline.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "tip-dollaz": {
+    "name": "Tip Dollaz",
+    "role": "Supporting cast",
+    "actor": "Barron B. Bass",
+    "biography": "Tip Dollaz is a credited DJ and nightlife contact.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "donatello-lambrini": {
+    "name": "Donatello Lambrini",
+    "role": "Supporting cast",
+    "actor": "Alex Boniello",
+    "biography": "Donatello is a celebrity associated with the Vice City entertainment environment.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "donatellos-assistant": {
+    "name": "Donatello's Assistant",
+    "role": "Credited role",
+    "actor": "Aaron Vargas",
+    "biography": "A credited role associated with Donatello Lambrini.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "donatello-lambrini"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "mitico-mario": {
+    "name": "Mitico Mario",
+    "role": "Celebrity appearance",
+    "actor": "Bad Bunny",
+    "biography": "A credited character performed by Bad Bunny.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "maleek-rivers": {
+    "name": "Maleek Rivers",
+    "role": "Celebrity appearance",
+    "actor": "Tyreek Hill",
+    "biography": "A credited celebrity character.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "big-mike": {
+    "name": "Big Mike",
+    "role": "Celebrity appearance",
+    "actor": "Himself",
+    "biography": "Big Mike is credited as appearing as himself.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "bodega": {
+    "name": "Bodega",
+    "role": "Celebrity appearance",
+    "actor": "Bodega the DJ",
+    "biography": "A credited music-industry character.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "wax": {
+    "name": "Wax",
+    "role": "Celebrity appearance",
+    "actor": "Cardo Got Wings",
+    "biography": "A credited music-related character.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "gil-reynolds": {
+    "name": "Gil Reynolds",
+    "role": "Supporting cast",
+    "actor": "Davram Stiefler",
+    "biography": "Gil is associated with the BootyBang business.",
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "bootybang-director": {
+    "name": "BootyBang Director",
+    "role": "Credited role",
+    "actor": "David Ebert",
+    "biography": "A credited role associated with the fictional entertainment business.",
+    "story": null,
+    "analysis": null,
+    "relations": [
+      "gil-reynolds"
+    ],
+    "source": "https://www.powerpyx.com/gta-6-all-characters/",
+    "image": null
+  },
+  "abel": {
+    "name": "Abel",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "ali": {
+    "name": "Ali",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "alicia": {
+    "name": "Alicia",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "andre-ye": {
+    "name": "Andre Ye",
+    "role": "Credited role",
+    "actor": "Bobby Lee",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "annabelle": {
+    "name": "Annabelle",
+    "role": "Credited role",
+    "actor": "Alix Elias",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "bert": {
+    "name": "Bert",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "bianca-celestino": {
+    "name": "Bianca Celestino",
+    "role": "Credited role",
+    "actor": "Belén Cusi",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "cameron": {
+    "name": "Cameron",
+    "role": "Credited role",
+    "actor": "Anthony Dasilva",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "cerise": {
+    "name": "Cerise",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "chester": {
+    "name": "Chester",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "cullen": {
+    "name": "Cullen",
+    "role": "Credited role",
+    "actor": "Brandon Zelman",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "danny-night-manager": {
+    "name": "Danny the Night Manager",
+    "role": "Credited role",
+    "actor": "Adrián Alvarado",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "debora": {
+    "name": "Debora",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "dodo-jeff": {
+    "name": "Dodo Jeff",
+    "role": "Credited role",
+    "actor": "Ben Fine",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "dodo-jeremy": {
+    "name": "Dodo Jeremy",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "dorean": {
+    "name": "Dorean",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "doug": {
+    "name": "Doug",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "drunk-aussie": {
+    "name": "Drunk Aussie",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "ej": {
+    "name": "EJ",
+    "role": "Credited role",
+    "actor": "Christian Clements",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "erjon": {
+    "name": "Erjon",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "hank": {
+    "name": "Hank",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "hugo-el-capitan": {
+    "name": "Hugo el Capitan",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "isabella-brady": {
+    "name": "Isabella Brady",
+    "role": "Credited role",
+    "actor": "Anna Eilinsfeld",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "jasir": {
+    "name": "Jasir",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "jerry-turner": {
+    "name": "Jerry Turner",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "joe-laurino": {
+    "name": "Joe Laurino",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "judd-beaven": {
+    "name": "Judd Beaven",
+    "role": "Credited role",
+    "actor": "Brian Hansbury",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "kai": {
+    "name": "Kai",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "kent-andrews": {
+    "name": "Kent Andrews",
+    "role": "Credited role",
+    "actor": "Alex Emanuel",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "leif-aland": {
+    "name": "Leif Åland",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "little-sam": {
+    "name": "Little Sam",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "lucky": {
+    "name": "Lucky",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "manny-muscles": {
+    "name": "Manny Muscles",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "marcel": {
+    "name": "Marcel",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "marco": {
+    "name": "Marco",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "maryam-ansari": {
+    "name": "Maryam Ansari",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "nayib": {
+    "name": "Nayib",
+    "role": "Credited role",
+    "actor": "Christopher Tramantana",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "peewees-squatter": {
+    "name": "Peewees Squatter",
+    "role": "Credited role",
+    "actor": "Amen Igbinosun",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "peggy": {
+    "name": "Peggy",
+    "role": "Credited role",
+    "actor": "Cheryl Stern",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "percy": {
+    "name": "Percy",
+    "role": "Credited role",
+    "actor": "Anthony Robert Grasso",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "pineapples": {
+    "name": "Pineapples",
+    "role": "Credited role",
+    "actor": "Danny Bolero",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "rocky-chavez": {
+    "name": "Rocky Chavez",
+    "role": "Credited role",
+    "actor": "Alain Uy",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "rodney": {
+    "name": "Rodney",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "rolo-cristobal": {
+    "name": "Rolo Cristóbal",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "sam": {
+    "name": "Sam",
+    "role": "Credited role",
+    "actor": "Betsy Helmer",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "sam-the-bookie": {
+    "name": "Sam the Bookie",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "samantha": {
+    "name": "Samantha",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "sasha": {
+    "name": "Sasha",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "shanese": {
+    "name": "Shanese",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "sparky": {
+    "name": "Sparky",
+    "role": "Credited role",
+    "actor": "Daniel Walton",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "vypertec-100": {
+    "name": "Vypertec-100",
+    "role": "Credited role",
+    "actor": null,
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "zeek": {
+    "name": "Zeek",
+    "role": "Credited role",
+    "actor": "David J. Cork",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "zaria-luckett": {
+    "name": "Zaria “Ri Ri” Luckett",
+    "role": "Credited role",
+    "actor": "Brigitte Madera",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "marissa-tercio": {
+    "name": "Marissa Tercio",
+    "role": "Credited role",
+    "actor": "Ali Hoffmann",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "lexy-campbell": {
+    "name": "Lexy Campbell",
+    "role": "Credited role",
+    "actor": "Viviana Cleveland",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "priscilla-pace": {
+    "name": "Priscilla Pace",
+    "role": "Credited role",
+    "actor": "Oriana Lada",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "monalisa": {
+    "name": "MonaLi$a",
+    "role": "Credited role",
+    "actor": "Ivana Barnes",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "the-pianist": {
+    "name": "The Pianist",
+    "role": "Credited role",
+    "actor": "Scott Storch",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  },
+  "dj-pretzel": {
+    "name": "DJ Pretzel",
+    "role": "Credited role",
+    "actor": "Sandro Isaack",
+    "biography": null,
+    "story": null,
+    "analysis": null,
+    "relations": [],
+    "source": "https://www.rockstargames.com/VI/credits",
+    "image": null
+  }
+}
