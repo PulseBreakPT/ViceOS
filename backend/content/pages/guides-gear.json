@@ -1,27 +1,31 @@
 {
   "path": "/guides/gear",
   "title": "Equipment",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Use binoculars to study wildlife without hunting.",
+  "status": "community",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Binoculars: register an animal",
+      "status": "community",
+      "body": [
+        "Select the binoculars from the weapon wheel and use D-pad Up to zoom in. When the animal is in view, hold R1 on PlayStation or RB on Xbox to log the study."
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "A study is not a hunt",
+      "status": "community",
+      "body": [
+        "For animal-study progress, you only need to observe the animal. You do not need to hunt it. Vehicle scans are a different task and use WAiNK instead."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "PowerPyx: study and scan walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-how-to-study-animals-scan-vehicles/"
+    }
+  ],
   "fields": [
     "Use",
     "How to get it"
