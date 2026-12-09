@@ -5,5 +5,141 @@
   "status": "live",
   "updated": null,
   "sections": [],
-  "sources": []
+  "sources": [],
+  "video_editorial": {
+    "sections": [
+      {
+        "title": "The first reveal",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The December 2023 debut introduces Leonida. Use the official People & Places profiles for names and biographies rather than inferring them solely from the first look.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/trailer-1",
+              "locus": "The first reveal",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Jason and Lucia in Trailer 2",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The May 2025 trailer puts Jason and Lucia at the centre of a story that begins with a job going wrong. That story setup does not establish a mission name or an unlock condition.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/trailer-2",
+              "locus": "Jason and Lucia in Trailer 2",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The extended preview",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Rockstar labels the 26-minute preview captured on PS5 as in-game footage. It presents a longer look at Leonida than the reveal trailers; that does not make every sequence interactive.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/an-extended-look",
+              "locus": "The extended preview",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Launch trailer and release-day spot",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The October 15 launch trailer uses Justice’s “Flower in a Hurricane”. The separate 30-second release-day spot is listed as Out Now, not as a second launch trailer.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/launch-trailer",
+              "locus": "Launch trailer and release-day spot",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Official character clips",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The official media catalogue also has clips for Jason Duval, Lucia Caminos, Cal Hampton, Boobie Ike, Dre’Quan Priest, Real Dimez, Raul Bautista and Brian Heder. The cover-art animation is listed separately from those profiles.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/media/videos",
+              "locus": "Official character clips",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Match scenes to official profiles",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Rockstar connects Jason and Brian Heder to the Keys. The Vice City music profiles explain why Boobie Ike, Dre’Quan Priest and Real Dimez appear together in coverage of the game’s music scene. Lucia’s biography names Leonida Penitentiary; it is not a map reference.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/only-in-leonida",
+              "locus": "Match scenes to official profiles",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "gallery_editorial": {
+    "sections": [
+      {
+        "title": "What the official screenshot labels establish",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A Rockstar label can identify a character or region. It does not by itself establish the exact street, a mission, a usable interior or a map coordinate.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/media/screenshots",
+              "locus": "What the official screenshot labels establish",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Screenshots not indexed here",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The remaining 29 labels are Jason and Lucia 01–13, Jason Duval 07–10, Lucia Caminos 07–10, Vice City 10–12, Grassrivers 05–06, and image 06 for each of Ambrosia, Leonida Keys and Port Gellhorn. The publisher gallery remains the place to view these; no new images are copied into ViceOS.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/launch-gallery",
+              "locus": "Screenshots not indexed here",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -45,13 +45,31 @@ def batch_claims():
     return claims
 
 
+@lru_cache(maxsize=1)
+def additional_claims():
+    path = Path(__file__).parent / "data" / "cast_evidence_round_two.json"
+    doc, _ = read_document(path)
+    claims = doc.get("claims")
+    if doc.get("schema_version") != 1 or doc.get("game") != "gta-vi" or doc.get("source") != CREDITS:
+        raise DataError("Invalid additional cast evidence schema")
+    if not isinstance(claims, dict) or set(claims) & (set(MAIN_CAST) | set(batch_claims())):
+        raise DataError("Additional cast evidence cannot replace an existing credit")
+    for slug, claim in claims.items():
+        identifier(slug)
+        text(claim["label"], 180)
+        text(claim["performer"], 180)
+        if claim["section"] != "Full Cast":
+            raise DataError("Invalid additional credit section")
+    return claims
+
+
 def reviewed_cast_source(slug, performer):
     credit = MAIN_CAST.get(slug)
     if credit:
         label, actor = credit
         section = "Main Cast"
     else:
-        claim = batch_claims().get(slug)
+        claim = batch_claims().get(slug) or additional_claims().get(slug)
         if not claim:
             return None
         label, actor, section = claim["label"], claim["performer"], claim["section"]

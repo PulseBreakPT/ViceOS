@@ -2692,6 +2692,36 @@
         "path": "/editions",
         "label": "Compare editions"
       }
+    },
+    {
+      "slug": "launch-gallery-official",
+      "title": "Explore the GTA VI Launch Gallery",
+      "date": "2026-11-05",
+      "image": null,
+      "href": "https://www.rockstargames.com/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery",
+      "source": "Rockstar Newswire",
+      "summary": "Rockstar announced its launch gallery, a separate collection of screenshots from Vice City and other parts of Leonida. The ViceOS media index explains which official screenshots it covers and how to interpret the publisher’s labels.",
+      "related": {"path": "/media", "label": "Explore the screenshot index"}
+    },
+    {
+      "slug": "justice-original-score-announcement",
+      "title": "GTA VI Original Score by Justice",
+      "date": "2026-10-29",
+      "image": null,
+      "href": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice",
+      "source": "Rockstar Newswire",
+      "summary": "Rockstar announced the original score by Justice. The publisher’s Music page distinguishes the adaptive score from the separate compilation soundtrack, and the game credits document contributions that are not presented as a complete album tracklist.",
+      "related": {"path": "/music", "label": "Read about the soundtrack and score"}
+    },
+    {
+      "slug": "extended-look-now-playing",
+      "title": "GTA VI: An Extended Look Is Now Playing",
+      "date": "2026-08-27",
+      "image": null,
+      "href": "https://www.rockstargames.com/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing",
+      "source": "Rockstar Newswire",
+      "summary": "Rockstar released its 26-minute extended preview. Its official player identifies the footage as captured in the game on PS5. The preview is distinct from the shorter launch trailer.",
+      "related": {"path": "/media", "label": "See the official video guide"}
     }
   ],
   "timeline": [

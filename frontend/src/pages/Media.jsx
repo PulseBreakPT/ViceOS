@@ -9,6 +9,7 @@ import { slugify } from "@/lib/categories";
 import { usePage } from "@/lib/page";
 import { Img, Reveal, SectionHead } from "@/components/kit";
 import { Gallery } from "@/components/Lightbox";
+import { RecordSections } from "@/components/Record";
 import { PageHead } from "@/components/Page";
 
 const TABS = [["videos", "Videos"], ["screenshots", "Screenshots"], ["artwork", "Artwork"]];
@@ -17,6 +18,7 @@ const STEP = 24;
 export default function Media({ route }) {
   usePage(route.title, route.theme);
   const { data: off } = useApi("/official");
+  const { data: editorial } = useApi("/page?path=%2Fmedia");
   const [video, setVideo] = useState(null);
   const videoFocus = useDialogReturnFocus();
   const [group, setGroup] = useState("All");
@@ -62,6 +64,13 @@ export default function Media({ route }) {
           </section>
         )}
 
+        {show("videos") && editorial?.video_editorial?.sections?.length > 0 && (
+          <section className="section" aria-label="Trailer guide" data-testid="media-video-editorial">
+            <SectionHead title="Trailer guide" />
+            <RecordSections rec={editorial.video_editorial} />
+          </section>
+        )}
+
         {show("screenshots") && (
           <section id="screenshots" className="section scroll-mt-24">
             <SectionHead title="Screenshots" count={shots.length} />
@@ -90,6 +99,13 @@ export default function Media({ route }) {
                 <button type="button" className="btn btn--ghost" onClick={() => setShown((n) => n + STEP)} data-testid="media-show-more">Show more ({shots.length - shown} left)</button>
               </div>
             )}
+          </section>
+        )}
+
+        {show("screenshots") && editorial?.gallery_editorial?.sections?.length > 0 && (
+          <section className="section" aria-label="Screenshot source notes" data-testid="media-gallery-editorial">
+            <SectionHead title="Screenshot source notes" />
+            <RecordSections rec={editorial.gallery_editorial} />
           </section>
         )}
 
