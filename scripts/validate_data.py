@@ -107,3 +107,13 @@ print(f"Verified mass cast evidence batch: {len(batch_claims())} distinct existi
 vehicle_batch = catalog.load("vehicle_batch_100_review.json")
 assert all(("vehicles", row["slug"]) in set(identities) for row in vehicle_batch["records"])
 print("Verified 100 licensed vehicle dossiers, including 81 reported registration fees and 100 reported location references.")
+
+# Count actually linked records separately from source rows, including wave 2.
+from collections import Counter
+linked = Counter()
+for rec in records.load().values():
+    for ref in rec.get("open_dataset_references", []):
+        linked[(ref["provider"], ref["dataset"])] += 1
+print("Open dataset evidence:", dict(sorted(linked.items())))
+print("Open dataset linked rows:", sum(linked.values()))
+print("Open dataset enriched sheets:", sum(bool(rec.get("open_dataset_references")) for rec in records.load().values()))
