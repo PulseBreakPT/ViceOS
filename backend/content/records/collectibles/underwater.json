@@ -1,0 +1,67 @@
+{
+  "key": "collectibles",
+  "slug": "underwater",
+  "name": "Underwater discoveries",
+  "kicker": "Exploration",
+  "summary": "The 33 underwater discoveries and Kenton’s treasure sets are separate objectives, even when they share the same dive site.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Registering the underwater discoveries",
+    "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+    "locus": "Registering the underwater discoveries",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Register a discovery",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For a discovery, visiting the site is the documented requirement. You do not need to recover the entire treasure collection just to record that visit.",
+          "claim_source": {
+            "name": "PowerPyx: Registering the underwater discoveries",
+            "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+            "locus": "Registering the underwater discoveries",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "When the dive also counts for Kenton",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For a Kenton set, recover the required treasures at the site; a visit alone is not enough. The completion checklist asks for all 33 discoveries but only five of the seven sets.",
+          "claim_source": {
+            "name": "PowerPyx: Kenton Sets versus underwater discovery sites",
+            "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+            "locus": "Kenton Sets versus underwater discovery sites",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Registering the underwater discoveries",
+      "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+      "locus": "Registering the underwater discoveries",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: Kenton Sets versus underwater discovery sites",
+      "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+      "locus": "Kenton Sets versus underwater discovery sites",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

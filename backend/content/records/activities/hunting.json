@@ -1,0 +1,67 @@
+{
+  "key": "activities",
+  "slug": "hunting",
+  "name": "Hunting",
+  "kicker": "Wildlife",
+  "summary": "Bret’s requests and the wildlife study checklist are separate. One can advance without the other.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Unlocking and following Bret’s Target Decks",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "locus": "Unlocking and following Bret’s Target Decks",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Unlock the Target Decks",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Jason receives the follow-up requests after Veteran Hunted. Check the active deck for the required animals and do not assume a common animal satisfies a named variant.",
+          "claim_source": {
+            "name": "PowerPyx: Unlocking and following Bret’s Target Decks",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+            "locus": "Unlocking and following Bret’s Target Decks",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study wildlife separately",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Using the binoculars and Study prompt registers entries in the Hunting tab. That does not turn in a target to Bret, and you do not need to complete his request just to log a study.",
+          "claim_source": {
+            "name": "PowerPyx: Registering wildlife in the Hunting tab",
+            "url": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+            "locus": "Registering wildlife in the Hunting tab",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Unlocking and following Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+      "locus": "Unlocking and following Bret’s Target Decks",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: Registering wildlife in the Hunting tab",
+      "url": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "locus": "Registering wildlife in the Hunting tab",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

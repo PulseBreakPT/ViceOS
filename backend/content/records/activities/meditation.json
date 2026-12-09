@@ -1,0 +1,67 @@
+{
+  "key": "activities",
+  "slug": "meditation",
+  "name": "Meditation spots",
+  "kicker": "Exploration",
+  "summary": "Count completed sessions, not locations: the guide documents 18 sessions across 10 sites, and the 100% checklist asks for 15.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Meditation sites and sessions",
+    "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+    "locus": "Meditation sites and sessions",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Why the totals differ",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A site can account for more than one session. If the total in Progress is lower than you expected, revisit sites with remaining sessions before looking for a new marker.",
+          "claim_source": {
+            "name": "PowerPyx: Meditation sites and sessions",
+            "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+            "locus": "Meditation sites and sessions",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What to count for 100%",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Aim for 15 completed sessions for game completion. The final site opens after the others; it is not needed just to hit the 15-session target.",
+          "claim_source": {
+            "name": "PowerPyx: Meditation checklist",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Meditation checklist",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Meditation sites and sessions",
+      "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "locus": "Meditation sites and sessions",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: Meditation checklist",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "locus": "Meditation checklist",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}
