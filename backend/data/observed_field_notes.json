@@ -250,5 +250,25 @@
       "locus": "The tutorial wreck, progress markers and the final two sets",
       "status": "reported"
     }
+  },
+  {
+    "category": "guides",
+    "slug": "completion-reference-kenton-sets",
+    "title": "Choose which wrecks to clear for 100%",
+    "text": "For 100%, five complete Kenton sets are enough. Ética Laxa and de la Noche are the first two named sets. PowerPyx's playthrough reports that returning their finds and taking Kenton's follow-up brings up Cinco Torres, Lujuriosa and Santa Sierra. Clearing those five is one route to the requirement. Bobcat and Belpoint are later alternatives; if their markers have not appeared yet, that is not a reason to repeat an earlier dive.",
+    "source": {
+      "name": "PowerPyx: Kenton Sets walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+    }
+  },
+  {
+    "category": "collectibles",
+    "slug": "x-shipwreck",
+    "title": "Match the chest to the wreck",
+    "text": "Check the name and the recovered-item count on the purple chest before diving. PowerPyx recorded five items at Ética Laxa, including the Golden Chalice, and seven at de la Noche, including the Ivory Saint. Cinco Torres, Lujuriosa and Santa Sierra each have six; the ship's bell belongs to Santa Sierra. The two western sites are not interchangeable: Bobcat has six finds including the Naval Hourglass, while Belpoint has five including the Ancient Bracelet. The names matter if you are down to one missing item and deciding which wreck to revisit.",
+    "source": {
+      "name": "PowerPyx: Kenton Sets walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+    }
   }
 ]

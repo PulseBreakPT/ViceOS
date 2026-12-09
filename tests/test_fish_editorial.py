@@ -3,7 +3,7 @@ import json
 import unittest
 
 import catalog
-from fish_editorial import MANIFEST, overlay
+from fish_editorial import MANIFEST, overlay, restore_display_dossiers
 
 
 class TestFishEditorial(unittest.TestCase):
@@ -41,3 +41,26 @@ class TestFishEditorial(unittest.TestCase):
         self.review["records"][0]["pin"] = self.review["records"][1]["pin"]
         with self.assertRaises(ValueError):
             overlay({}, self.locations, self.review)
+
+    def test_existing_display_only_fish_restored_with_claim_sources(self):
+        base, _, _, _ = catalog.base_entities(include_legacy=False)
+        out = {("animals", "black-drum-fish"): {"summary": "Existing publishable editorial"}}
+        keys = restore_display_dossiers(out, base)
+        self.assertEqual(len(keys), 6)
+        self.assertEqual(out[("animals", "black-drum-fish")]["summary"], "Existing publishable editorial")
+        for key in keys - {("animals", "black-drum-fish")}:
+            dossier = out[key]
+            self.assertNotIn("entity", dossier)
+            self.assertNotIn("gallery", dossier)
+            self.assertEqual(dossier["status"], "community")
+            self.assertGreaterEqual(len(dossier["sections"]), 2)
+            for section in dossier["sections"]:
+                self.assertIn(section["blocks"][0]["claim_source"]["url"],
+                              {r["url"] for r in dossier["sources"]})
+        before = copy.deepcopy(out)
+        restore_display_dossiers(out, base)
+        self.assertEqual(out, before)
+
+    def test_refuses_unmatched_display_only_identities(self):
+        with self.assertRaises(ValueError):
+            restore_display_dossiers({}, [])

@@ -1,0 +1,60 @@
+{
+  "checked": "2026-12-09",
+  "records": [
+    {
+      "slug": "american-eel-fish",
+      "name": "American Eel",
+      "summary": "For this Fishing log entry, head inland to the Cottonmouth Lake area and try medium freshwater tackle. The similarly named morays are separate entries.",
+      "sections": [
+        ["An inland search", "Open Leonida puts the American Eel in the swamp and freshwater group around Cottonmouth Lake, Gullet Marsh and Grassrivers. Begin at Cottonmouth Lake with the medium freshwater lure. The legacy Keys marker is a separate map reference, not a confirmed catch spot for this route.", "o", "Fishing guide: medium freshwater lure and swamp search areas"],
+        ["A separate line in Fishing Progress", "An American Eel does not complete either moray entry. In Progress → Animals → Fishing, the Green Moray Eel and Spotted Moray Eel have their own slots. Studying an American Eel underwater can fill this slot; for a catch-based activity, land one instead.", "roster", "Separate named roster entries and study versus catch"]
+      ]
+    },
+    {
+      "slug": "atlantic-spadefish-fish",
+      "name": "Atlantic Spadefish",
+      "summary": "Take medium saltwater tackle into the Leonida Straits for a Spadefish. The lighthouse south of Key Lento matters when Cal's size-based dare is active.",
+      "sections": [
+        ["The Strait and the lighthouse", "Open Leonida identifies the waters south of the Keys as a place to try for the Spadefish. Cal's later dare is more specific: cast near the metal lighthouse south of Key Lento with a medium saltwater lure. Treat the active in-game marker as the route for the dare, not a fixed spawn for ordinary fishing.", "o", "Fishing guide: Leonida Straits and Cal's Spadefish dare"],
+        ["When weight matters", "The guide reports a target of over six pounds for the lighthouse dare. That figure describes Cal's request, not the size needed for an ordinary Spadefish catch.", "o", "Cal's dares: reported target above 6 lb"]
+      ]
+    },
+    {
+      "slug": "black-drum-fish",
+      "name": "Black Drum",
+      "summary": "Okchiloha Bay and the north coast are documented search leads. The Black Drum's exact lure remains unconfirmed.",
+      "sections": [
+        ["Where to start looking", "Open Leonida lists Black Drum among the fish along Leonida's north coast, in the group that includes Okchiloha Bay. The Draper Bay pin points to a different area; neither the pin nor the north-coast report guarantees a bite.", "o", "Fishing guide: north-coast fish and Black Drum"],
+        ["A lead, not a required lure", "A large saltwater lure is the guide's suggested first attempt, not a confirmed requirement. If your aim is the Fishing log rather than a catch, a study works once you identify the fish underwater.", "o", "Fishing guide: Black Drum lure expressly unconfirmed"],
+        ["Check the correct log", "Black Drum has its own entry under Progress → Animals → Fishing. Log discovery and catch-based Sports objectives are not interchangeable.", "roster", "Fishing roster and activity distinction"]
+      ]
+    },
+    {
+      "slug": "bluegill-fish",
+      "name": "Bluegill",
+      "summary": "The Nehrling River is the freshwater lead for Bluegill. Use the small freshwater lure rather than buying a larger rig specifically for it.",
+      "sections": [
+        ["Start in the river", "Open Leonida lists Bluegill with the northern freshwater catches and the small freshwater lure, one of the starting lures. The Nehrling River is the search lead; the older offshore marker is not a reason to switch to a saltwater setup.", "o", "Fishing guide: northern fresh water and starter lure table"],
+        ["Make the stop count", "Use the same tackle when you head for Lake Chubsucker at Lake Tallaloko, but treat the lake as a separate stop. Sharing a lure does not make the two species interchangeable.", "o", "Fishing guide: Bluegill and Lake Chubsucker share small freshwater tackle"]
+      ]
+    },
+    {
+      "slug": "candy-fish-fish",
+      "name": "Candy Fish",
+      "summary": "The Candy Cane Lure is the reason to stop southwest of Ambrosia before fishing Lake Leonida for Candy Fish.",
+      "sections": [
+        ["Pick up the lure before launching", "Open Leonida places the Candy Cane Lure in a house garage in the grassland southwest of Ambrosia. It is a free pickup, not an item to look for at a tackle counter. Equip it when fishing Lake Leonida; the guide identifies it as the Candy Fish's only lure.", "o", "Fishing guide: Candy Cane pickup and Candy Fish lure"],
+        ["An early clue", "Off the Hook, the magazine in the shed under Jason's house, is worth reading before Chapter 1 ends. Candy Fish is among the hotspots it can mark. The magazine is a map clue, not a substitute for collecting the lure.", "o", "Fishing guide: Off the Hook marks the Candy Fish hotspot"]
+      ]
+    },
+    {
+      "slug": "channel-catfish-fish",
+      "name": "Channel Catfish",
+      "summary": "Try the medium freshwater lure in Kelly County before relying on the older Lake Leonida marker. Cal also names this species in a later fishing dare.",
+      "sections": [
+        ["A Kelly County starting point", "Start around Buckskin Swamp or the Emerald River, the freshwater area that Open Leonida associates with Channel Catfish. Try medium freshwater tackle for the catfish, rather than the small lure the same guide lists for the area's Redfin Pickerel and Redbreast Sunfish.", "o", "Fishing guide: Kelly County species and their different lures"],
+        ["Save the dare for its own marker", "The Channel Catfish is also one of Cal's later requests. If the text has arrived, use its purple search circle rather than treating a free-roam map pin as the dare location. The guide does not establish a catfish weight threshold.", "o", "Fishing guide: later Cal requests and purple map circles"]
+      ]
+    }
+  ]
+}

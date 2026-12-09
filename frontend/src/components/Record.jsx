@@ -32,6 +32,7 @@ export const ClaimSource = ({ value }) => {
     (url.hostname === "store.playstation.com" && url.pathname === "/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001/"));
   const reported = value.status === "reported" && (
     (url.hostname === "www.powerpyx.com" && /^\/gta-6-[a-z0-9-]+\/$/.test(url.pathname)) ||
+    (url.origin === "https://openleonida.com" && url.pathname === "/guides/gta-vi-fishing-guide/" && !url.search && !url.hash) ||
     (url.hostname === "www.gtabase.com" && /^\/(?:gta-6\/vehicles|vehicles\/gta-6)\/[a-z0-9-]+\/?$/.test(url.pathname)) ||
     (url.hostname === "leonidabay.com" && /^\/en\/vehicles\/[a-z0-9-]+$/.test(url.pathname))
   );

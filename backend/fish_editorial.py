@@ -64,3 +64,33 @@ def overlay(records, map_locations=None, review=None):
             metrics=[], sections=body, sources=references,
         )
     return targets
+
+
+def restore_display_dossiers(records, base):
+    """Fill existing Fish routes missing an independently sourced dossier."""
+    review = json.loads(MANIFEST.with_name("fish_display_dossiers.json").read_text(encoding="utf-8"))
+    fish = {("animals", row["slug"]): row["name"] for row in base
+            if row["category"] == "animals" and row["facets"].get("type") == "Fish"}
+    seen = set()
+    for row in review["records"]:
+        key = ("animals", row["slug"])
+        if key in seen or fish.get(key) != row["name"]:
+            raise ValueError(f"Unresolved display-only fish identity: {key}")
+        seen.add(key)
+        if key in records:
+            continue
+        roster = dict(zip(("name", "url"), SOURCES["roster"]),
+                      locus=f"Fishing Progress entry: {row['name']}", status="reported", checked=review["checked"])
+        references = {roster["url"]: roster}
+        sections = []
+        for heading, prose, source_id, locus in row["sections"]:
+            if not all((heading, prose, locus)) or source_id not in {"o", "roster", "c"}:
+                raise ValueError(f"Unverified display-only fish section: {key}, {heading}")
+            name, url = SOURCES[source_id]
+            evidence = dict(name=name, url=url, locus=locus, status="reported", checked=review["checked"])
+            references.setdefault(url, evidence)
+            sections.append({"title": heading, "blocks": [{"t": "p", "text": prose, "claim_source": evidence}]})
+        records[key] = dict(key=key[0], slug=key[1], name=row["name"], kicker="Fishing",
+                            summary=row["summary"], status="community", checked=review["checked"],
+                            source=roster, metrics=[], sections=sections, sources=list(references.values()))
+    return seen
