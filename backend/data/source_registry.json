@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "legacy_static_release_blockers": [
+    "gta-town-core"
+  ],
+  "sources": [
+    {
+      "id": "rockstar",
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Primary evidence for claims; official pages do not grant bulk media reuse."
+    },
+    {
+      "id": "gta-town-core",
+      "name": "GTA Town creator catalogues",
+      "url": "https://gtatown.com/creators/data",
+      "policy": "permission_required",
+      "checked": "2026-12-09",
+      "attribution": "Visible record-specific Data: GTA Town link; resync within 30 days.",
+      "limitation": "Attributed site display does not grant standalone dataset redistribution.",
+      "licence": "GTA Town data licence v1.1",
+      "licence_url": "https://gtatown.com/licence/data"
+    },
+    {
+      "id": "gta-town-map",
+      "name": "GTA Town compiled map leads",
+      "url": "https://gtatown.com/creators/data",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Use the original per-record map source and its licence; this compilation does not grant permission.",
+      "licence_url": "https://gtatown.com/licence/data"
+    },
+    {
+      "id": "open-gta-map",
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "policy": "reviewed_import",
+      "checked": "2026-12-09",
+      "attribution": "Open GTA 6 Map (fbritoferreira), link to source and licence, disclose changes.",
+      "limitation": "Map data only. No game screenshots or other artwork are imported.",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://github.com/fbritoferreira/gta6/blob/4ac970d24ca88791a4cf143f098ac2c745e7fe89/LICENSE",
+      "revision": "4ac970d24ca88791a4cf143f098ac2c745e7fe89",
+      "sha256": {
+        "locations": "8d6670b2bb778515143bb72e00bc3300d10c6260dab27559bdfd3bb2a23b55a4",
+        "places": "aeb79b2fd5f89cda1dcdf8c9fe78a459cbae6744729f402ea77cd19f27f60f0a"
+      }
+    },
+    {
+      "id": "gtadb",
+      "name": "GTADB.ORG",
+      "url": "https://github.com/rolux/gtadb.org",
+      "policy": "conditional",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Licence verified for repository landmark data; current engine has no GTADB mass importer. Check attribution and coordinate conversion.",
+      "licence": "CC BY 4.0 for data unless stated otherwise",
+      "licence_url": "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA"
+    },
+    {
+      "id": "durtyfree",
+      "name": "DurtyFree GTA VI Data Dumps",
+      "url": "https://github.com/DurtyFree/gta-vi-data-dumps",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "No clear permission verified to republish extracted game data; a model identifier is not evidence of availability."
+    },
+    {
+      "id": "nothgm",
+      "name": "GTA VI Hash Database",
+      "url": "https://github.com/NotHGM/gta6-hash-database",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "MIT, GPL and third-party material have different terms. No bulk import and no playable status inferred from hashes."
+    },
+    {
+      "id": "outlawdb",
+      "name": "OutlawDB",
+      "url": "https://github.com/outlawdb/datasets",
+      "policy": "conditional",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Verify specific GTA VI files and third-party rights; keep any ShareAlike adaptation separate. No import enabled.",
+      "licence": "CC BY-SA 3.0 as declared by repository"
+    },
+    {
+      "id": "spawn-atlas",
+      "name": "GTA VI Car Spawn Maps",
+      "url": "https://github.com/Zia-ullah-khan/gta6-car-spawn-maps",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Origin and permission of extracted data require review; zone distribution is not a guaranteed spawn."
+    },
+    {
+      "id": "vehicle-master",
+      "name": "GTA VI Vehicles Master Database",
+      "url": "https://github.com/peyton78hockey-rgb/gta6-vehicles-master",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Community vehicle compilation; licence and original evidence require per-file verification."
+    },
+    {
+      "id": "leonida-price",
+      "name": "LeonidaLab price index",
+      "url": "https://github.com/LeonidaLab/gta6-price-index",
+      "policy": "conditional",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Record platform, edition, currency, market and observation date separately. No price importer in this phase.",
+      "licence": "CC BY 4.0 as declared by repository"
+    },
+    {
+      "id": "leonida-mcp",
+      "name": "LeonidaLab GTA VI MCP",
+      "url": "https://github.com/LeonidaLab/gta6-mcp",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "MIT for software does not establish third-party source reuse rights; cite each underlying fact."
+    },
+    {
+      "id": "vice-city-api",
+      "name": "Vice-City.app developer API",
+      "url": "https://vice-city.app/developers",
+      "policy": "conditional",
+      "checked": "2026-12-09",
+      "attribution": "Free key requires visible linked Data: vice-city.app credit.",
+      "limitation": "No key provisioned. Free key has non-commercial terms, visible credit and five calls per day. No automated requests enabled.",
+      "licence_url": "https://vice-city.app/developers#terms-of-use",
+      "endpoint": "https://vice-city.app/api/v1/"
+    },
+    {
+      "id": "newswire",
+      "name": "Rockstar Newswire",
+      "url": "https://www.rockstargames.com/newswire",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "gtabase",
+      "name": "GTABase",
+      "url": "https://www.gtabase.com/gta-6/",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "powerpyx",
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-vehicles-cars/",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "gta-wiki",
+      "name": "GTA Wiki",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "gta-scoop",
+      "name": "GTA Scoop",
+      "url": "https://gtascoop.com/wiki/vehicles/",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "vice-tracker",
+      "name": "Vice City Tracker",
+      "url": "https://www.vicecitytracker.com/vehicles",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "leonida-payouts",
+      "name": "Leonida Payouts",
+      "url": "https://www.leonidapayouts.com/vehicles/",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "ign",
+      "name": "IGN",
+      "url": "https://www.ign.com/games/grand-theft-auto-vi",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "gamespot",
+      "name": "GameSpot",
+      "url": "https://www.gamespot.com/games/grand-theft-auto-vi/",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the specific source before use.",
+      "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    }
+  ]
+}
