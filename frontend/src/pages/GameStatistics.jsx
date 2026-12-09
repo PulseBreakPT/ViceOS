@@ -102,7 +102,7 @@ export default function GameStatistics({ route }) {
     {showComparisons && <>
       <Comparison title="Catalogue count comparison" headings={["Inventory","Vehicles","Weapons","Missions"]} rows={dataset.comparisons.catalogues} />
       <Comparison title="Map catalogue comparison" headings={["Inventory","Markers"]} rows={dataset.comparisons.maps} />
-      <p className="xs mute mt-3">Comparison letters distinguish independent reported catalogues. Technical definitions, variants and map markers are not interchangeable.</p>
+      <p className="xs mute mt-3">Comparison letters distinguish separate reported catalogues; some may share upstream data. Technical definitions, variants and map markers are not interchangeable.</p>
     </>}
   </div>;
 }
