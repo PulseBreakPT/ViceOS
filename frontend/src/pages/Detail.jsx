@@ -7,11 +7,12 @@ import { cat, mapPath } from "@/lib/categories";
 import { catalogPath, crumbsFor } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
+import { orderCategoryRecord, isTechnicalSection } from "@/lib/categoryDetail.mjs";
 import { blockFor } from "@/components/DetailBlocks";
 import { Gallery } from "@/components/Lightbox";
 import { ClaimSource, RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { EntityCard } from "@/components/EntityCard";
-import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Notice, Rail, ShareButton, Status } from "@/components/kit";
+import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Img, Notice, Rail, ShareButton, Status } from "@/components/kit";
 
 const SOURCE_TEXT = {
   official: "Text and images on this page come from Rockstar Games' public Grand Theft Auto VI website.",
@@ -94,7 +95,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   }
 
   if (category === "characters" && !e.masked) {
-    const record = data.record;
+    const record = orderCategoryRecord(data.record, category);
     const images = e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [];
     const sections = (record?.sections || []).filter(s => prefs.spoilers || !s.spoiler).map(s => ({ ...s, blocks: s.blocks.filter(b => b.t === "p") })).filter(s => s.blocks.length);
     const relations = new Map();
@@ -137,11 +138,15 @@ export default function Detail({ route, category, slug, dynamic }) {
   }
 
   const size = e.name.length <= 14 ? "d1" : e.name.length <= 30 ? "d2" : "d3";
-  const rec = e.masked ? null : data.record;
+  const rec = e.masked ? null : orderCategoryRecord(data.record, category);
   const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
   const vehicle = e.category === "vehicles" && !e.masked;
-  const editorialEquipment = vehicle || (e.category === "weapons" && rec?.liveEditorial);
-  const [story, reference] = editorialEquipment ? splitVehicleRecord(rec, vehicle) : [rec, null];
+  const weapon = e.category === "weapons" && !e.masked;
+  const editorialEquipment = vehicle || weapon;
+  const [story, reference] = vehicle ? splitVehicleRecord(rec, true) : weapon && rec
+    ? [ {...rec, sections: (rec.sections || []).filter(s => !isTechnicalSection(s))},
+        {...rec, sections: (rec.sections || []).filter(isTechnicalSection)} ]
+    : [rec, null];
   const fields = (e.fields || []).filter(([label]) => !(rec?.liveEditorialFields || []).includes(label));
   const quickFields = vehicle ? fields.filter(([label, value]) => QUICK_FIELD.test(label) && value != null && value !== "") : [];
   const technicalFields = vehicle ? fields.filter((field) => !quickFields.includes(field)) : fields;
@@ -158,9 +163,9 @@ export default function Detail({ route, category, slug, dynamic }) {
   const links = data.links || [];
   const areas = data.areas || [];
 
-  const specs = ((!vehicle && hasStats) || technicalFields.length > 0) && (
+  const specs = ((!editorialEquipment && hasStats) || technicalFields.length > 0) && (
     <>
-      {!vehicle && hasStats && (
+      {!editorialEquipment && hasStats && (
         <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
           <h2 className="h3 mb-4">In-game stats</h2>
           <Bars stats={e.stats} defs={c.stats} />
@@ -214,11 +219,11 @@ export default function Detail({ route, category, slug, dynamic }) {
           </div>
         </div>
       )}
-      {!vehicle && sourceCards}
+      {e.masked && sourceCards}
     </>
   );
 
-  const vehicleReference = editorialEquipment && (specs || reference || rec?.metrics?.length > 0) ? (
+  const vehicleReference = editorialEquipment && (specs || reference?.sections?.length > 0 || rec?.metrics?.length > 0) ? (
     <details className="card p-[calc(var(--u)*5)] gap-3" data-testid={vehicle ? "vehicle-technical" : "weapon-technical"}>
       <summary className="cursor-pointer sm font-semibold">Technical reference</summary>
       <div className="grid gap-3 pt-4">
@@ -228,6 +233,9 @@ export default function Detail({ route, category, slug, dynamic }) {
       </div>
     </details>
   ) : null;
+  const leadBlock = ["cheats", "radio", "news", "guides", "locations", "outfits"].includes(category);
+  const cover = !e.masked && !block && !rec?.gallery?.length && e.image;
+  const hasSidebar = Boolean((block && specs) || facets.length || links.length || areas.length || e.masked);
   const lane = vehicle ? (
     <div className="grid gap-[calc(var(--u)*5)]" data-testid="vehicle-editorial">
       {gallery.length > 0 ? (
@@ -272,14 +280,25 @@ export default function Detail({ route, category, slug, dynamic }) {
       <RecordSections rec={storyPart(finalSections)} startIndex={overviewSections.length + mainSections.length} />
       {vehicleReference}
     </div>
-  ) : (block || specs || rec) && <>
+  ) : (block || specs || rec || cover || (weapon && hasStats)) && <>
     {!e.masked && rec?.gallery?.length > 0 && (
       <section className="grid gap-3" aria-label="Dossier images" data-testid="detail-official-gallery">
         <Gallery images={rec.gallery} id="detail-official-gallery" cols={rec.gallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
         {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
       </section>
     )}
-    {editorialEquipment ? <><RecordSections rec={story} />{vehicleReference}</> : rec?.progressEditorial ? <><RecordSections rec={rec} />{block || specs}</> : <>{block || specs}<RecordSections rec={rec} /></>}
+    {cover && <div className="card"><div className="card__media aspect-[16/10]"><Img src={e.image} w={1280} alt={e.name} className="absolute inset-0 w-full h-full object-contain" /></div></div>}
+    {leadBlock && block}
+    {weapon && hasStats && (
+      <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
+        <h2 className="h3 mb-4">Performance</h2>
+        <Bars stats={e.stats} defs={c.stats} />
+        <p className="xs mute mt-4 mb-0">Stat bars use the game's 0 to 10 scale.</p>
+      </div>
+    )}
+    <RecordSections rec={story} />
+    {!leadBlock && block}
+    {weapon ? vehicleReference : !block && specs}
   </>;
 
   return (
@@ -306,12 +325,12 @@ export default function Detail({ route, category, slug, dynamic }) {
       </header>
 
       {lane ? (
-        <div className="wrap grid gap-[var(--space-block)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] mt-[var(--space-block)]">
+        <div className={`wrap grid gap-[var(--space-block)] ${hasSidebar ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)]" : ""} mt-[var(--space-block)]`}>
           <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">{lane}</div>
-          <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">{block && specs}{meta}</aside>
+          {hasSidebar && <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">{block && specs}{meta}</aside>}
         </div>
       ) : (
-        <div className="wrap mt-[var(--space-block)]"><div className="grid gap-[calc(var(--u)*3)] content-start max-w-[64rem]">{meta}</div></div>
+        hasSidebar && <div className="wrap mt-[var(--space-block)]"><div className="grid gap-[calc(var(--u)*3)] content-start max-w-[64rem]">{meta}</div></div>
       )}
 
       {related.length > 0 && (
@@ -321,8 +340,8 @@ export default function Detail({ route, category, slug, dynamic }) {
           </Rail>
         </section>
       )}
-      {vehicle && (
-        <footer className="wrap section" data-testid="vehicle-sources">
+      {!e.masked && (
+        <footer className="wrap section" data-testid={vehicle ? "vehicle-sources" : "category-sources"}>
           <h2 className="h2 mb-4">Sources &amp; references</h2>
           <div className="grid gap-[calc(var(--u)*3)] sm:grid-cols-2">{sourceCards}</div>
         </footer>
