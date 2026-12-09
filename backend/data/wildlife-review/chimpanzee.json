@@ -1,0 +1,21 @@
+{
+  "name": "Chimpanzee",
+  "slug": "chimpanzee",
+  "group": "Mammals",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-mammals/",
+      "locus": "Mammals roster: Chimpanzee"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Mammals: Chimpanzee"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

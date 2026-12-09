@@ -1,0 +1,21 @@
+{
+  "name": "North Atlantic Swordfish",
+  "slug": "north-atlantic-swordfish",
+  "group": "Aquatic",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
+      "locus": "Aquatic roster: North Atlantic Swordfish"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Aquatic: North Atlantic Swordfish"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

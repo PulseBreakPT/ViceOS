@@ -1,0 +1,21 @@
+{
+  "name": "Northern Cardinal",
+  "slug": "northern-cardinal",
+  "group": "Birds",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-birds/",
+      "locus": "Birds roster: Northern Cardinal"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Birds: Northern Cardinal"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

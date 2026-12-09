@@ -1,0 +1,21 @@
+{
+  "name": "Atlantic Sailfish",
+  "slug": "atlantic-sailfish",
+  "group": "Aquatic",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
+      "locus": "Aquatic roster: Atlantic Sailfish"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Aquatic: Atlantic Sailfish"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

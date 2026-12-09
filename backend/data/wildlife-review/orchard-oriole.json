@@ -1,0 +1,21 @@
+{
+  "name": "Orchard Oriole",
+  "slug": "orchard-oriole",
+  "group": "Birds",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-birds/",
+      "locus": "Birds roster: Orchard Oriole"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Birds: Orchard Oriole"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

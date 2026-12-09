@@ -1,0 +1,21 @@
+{
+  "name": "Standard Poodle",
+  "slug": "standard-poodle",
+  "group": "Cats & Dogs",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-cats-dogs/",
+      "locus": "Cats & Dogs roster: Standard Poodle"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Cats & Dogs: Standard Poodle"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "House Mouse",
+  "slug": "house-mouse",
+  "group": "Mammals",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-mammals/",
+      "locus": "Mammals roster: House Mouse"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Mammals: House Mouse"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}
