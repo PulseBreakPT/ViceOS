@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Plus, Search, X } from "lucide-react";
@@ -67,7 +68,7 @@ export default function Compare({ route }) {
                   <li key={e.slug}>
                     <button type="button" className="layer" aria-pressed="true" disabled={inList} onClick={() => { toggle(e); setQ(""); }} data-testid={`compare-add-${e.slug}`}>
                       <span className="min-w-0 flex-1"><span className="block truncate">{e.name}</span><span className="xs mute block truncate">{e.facets.class} · {e.subtitle}</span></span>
-                      {inList ? <span className="xs mute">Added</span> : <Plus className="w-4 h-4" aria-hidden="true" />}
+                      <TierBadge entity={e} />{inList ? <span className="xs mute">Added</span> : <Plus className="w-4 h-4" aria-hidden="true" />}
                     </button>
                   </li>
                 );
@@ -99,7 +100,7 @@ export default function Compare({ route }) {
                       <h2 className="d3 mt-2 break-words"><Link to={entityPath(e)} className="no-underline text-inherit hover:underline" data-testid={`compare-link-${e.slug}`}>{e.name}</Link></h2>
                       {e.subtitle && <p className="sm soft mt-1 mb-0">{e.subtitle}</p>}
                     </div>
-                    <button type="button" className="icon-btn icon-btn--sm" onClick={() => toggle(e)} aria-label={`Remove ${e.name}`} data-testid={`compare-remove-${e.slug}`}><X /></button>
+                    <div className="flex items-center gap-2"><TierBadge entity={e} /><button type="button" className="icon-btn icon-btn--sm" onClick={() => toggle(e)} aria-label={`Remove ${e.name}`} data-testid={`compare-remove-${e.slug}`}><X /></button></div>
                   </div>
                   {ents.length > 1 && <span className={`chip w-fit ${wins ? "chip--on" : ""}`} data-testid={`compare-wins-${e.slug}`}>Leads in {wins} of {c.stats.length} stats</span>}
                   {e.masked ? <p className="sm soft m-0">Hidden as a spoiler. Switch Spoilers on in the menu to compare it.</p> : <Bars stats={e.stats} defs={c.stats} best={flags} />}
