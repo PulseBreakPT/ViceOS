@@ -10,7 +10,7 @@ import { useHistory, usePrefs, useStored } from "@/lib/store";
 const NONE = [];
 const QUICK = ["/garage/vehicles", "/garage/weapons", "/cheats", "/walkthrough", "/map", "/track", "/play"];
 
-export const SearchOverlay = ({ open, onOpenChange }) => {
+export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   const [q, setQ] = useState("");
   const [term, setTerm] = useState("");
   const [prefs, setPrefs] = usePrefs();
@@ -51,7 +51,7 @@ export const SearchOverlay = ({ open, onOpenChange }) => {
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
-        <Dialog.Content className="search" aria-describedby={undefined} data-testid="search-overlay">
+        <Dialog.Content className="search" onCloseAutoFocus={onCloseAutoFocus} aria-describedby={undefined} data-testid="search-overlay">
           <div className="wrap pb-[calc(var(--u)*16)]" ref={box} onKeyDown={onKey}>
             <div className="menu__bar">
               <Dialog.Title className="d4 m-0">Universal search</Dialog.Title>
@@ -72,7 +72,7 @@ export const SearchOverlay = ({ open, onOpenChange }) => {
                   <div>
                     <p className="d4 mb-3">Recent searches</p>
                     <div className="flex flex-wrap gap-2">
-                      {recent.map((r) => <button key={r} type="button" className="chip" onClick={() => setQ(r)} data-testid={`search-recent-${r.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`}>{r}</button>)}
+                      {recent.map((r) => <button key={r} type="button" className="chip chip--wrapping" onClick={() => setQ(r)} data-testid={`search-recent-${r.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`}>{r}</button>)}
                       <button type="button" className="chip" style={{ background: "transparent" }} onClick={() => setRecent(NONE)} data-testid="search-recent-clear">Clear</button>
                     </div>
                   </div>
@@ -123,7 +123,7 @@ export const SearchOverlay = ({ open, onOpenChange }) => {
               </div>
             )}
             {active && !results && isLoading && <p className="soft mt-[calc(var(--u)*10)]" data-testid="search-loading">Searching…</p>}
-            {empty && <p className="lead mt-[calc(var(--u)*10)]" data-testid="search-empty">Nothing in the companion matches “{term}”.</p>}
+            {empty && <p className="lead mt-[calc(var(--u)*10)] [overflow-wrap:anywhere]" data-testid="search-empty">Nothing in the companion matches “{term}”.</p>}
             {results && results.total > 0 && (
               <div className="mt-[calc(var(--u)*8)]" data-testid="search-results">
                 <p className="sm soft mb-[calc(var(--u)*5)]" data-testid="search-total">{results.total >= 600 ? "600+" : results.total} database entries</p>

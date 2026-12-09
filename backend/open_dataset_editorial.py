@@ -134,7 +134,7 @@ def overlay(records,base,datasets=None):
         spoiler=target[0] in SPOILER_CATEGORIES or bool(by_id.get(target,{}).get("spoiler")) or bool(rec.get("entity",{}).get("spoiler"))
         title=label+" · "+kind.replace("_"," ").title()
         if not any(s.get("title")==title for s in rec["sections"]):
-            blocks=[{"t":"p","text":"Community dataset evidence, attributed to "+label+". Source-reported values have not been independently re-tested by ViceOS. Existing specifications and editorial conclusions are unchanged."}]
+            blocks=[{"t":"p","text":"Reported by "+label+"; not independently tested by ViceOS."}]
             if items:
                 blocks.append({"t":"facts","items":items})
             rec["sections"].append({"title":title,"spoiler":spoiler,"blocks":blocks})

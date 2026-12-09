@@ -93,7 +93,7 @@ const Cheat = ({ x }) => {
           {has && <PlatformToggle />}
         </div>
         <CheatCode extra={x} platform={prefs.platform} large />
-        {!has && <p className="sm soft m-0">No button code has been published for this cheat yet. It is listed as unknown rather than guessed.</p>}
+        {!has && <p className="sm soft m-0">No confirmed button code.</p>}
       </div>
       <div className="card p-[calc(var(--u)*6)]">
         <h2 className="h3 mb-3">How to enter it</h2>

@@ -1,13 +1,16 @@
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
-import { fmtDate, useApi } from "@/lib/api";
+import { fmtDate, rs, useApi } from "@/lib/api";
 import { CATS, SECTION_ICONS } from "@/lib/categories";
 import { catalogPath, tid, useManifest } from "@/lib/routes";
 import { usePage } from "@/lib/page";
 import { StationButton } from "@/lib/audio";
 import { EntityCard } from "@/components/EntityCard";
 import { CountUp, Img, Rail, Reveal, SectionHead } from "@/components/kit";
+
+const HERO_SCREENSHOT = "vi_downloads_screenshots_jason_and_lucia_14";
+const HERO_SIZES = "(min-width: 1440px) 750px, (min-width: 1024px) 52vw, 94vw";
 
 const GROUPS = ["Database", "World", "Story", "Guides", "Media"];
 const TOOLS = [
@@ -20,18 +23,31 @@ const TOOLS = [
 ];
 
 const Hero = ({ off, meta }) => {
+  const shot = off.gallery?.find((item) => item.officialMediaId === HERO_SCREENSHOT);
   const total = Object.values(meta.counts).reduce((a, b) => a + b, 0);
   const out = new Date(`${off.home.release}T00:00:00Z`) <= new Date();
   return (
     <section className="home-hero wrap" data-testid="home-hero">
       <div className="home-hero__grid">
         <div className="home-hero__art" data-testid="home-hero-art">
-          <Img src={off.home.cover || off.home.hero} w={1920} alt="Official Grand Theft Auto VI cover artwork by Rockstar Games" eager />
+          {shot ? (
+            <>
+              <img src={rs(shot.src, 1280)}
+                srcSet={[640, 768, 1024, 1440, 1920].map((width) => `${rs(shot.src, width)} ${width}w`).join(", ")}
+                sizes={HERO_SIZES} width={shot.mediaWidth} height={shot.mediaHeight}
+                alt="Lucia Caminos and Jason Duval together under blue and violet lights"
+                loading="eager" fetchPriority="high" decoding="async" />
+              <ReferenceLink href="https://www.rockstargames.com/VI/media/screenshots"
+                title={shot.mediaTitle} target="_blank" rel="noopener noreferrer" data-testid="home-hero-photo-source">
+                Rockstar Games · Jason and Lucia 14
+              </ReferenceLink>
+            </>
+          ) : <Img src={off.home.hero} w={1920} alt="Grand Theft Auto VI artwork" eager />}
         </div>
         <div className="home-hero__copy" data-testid="home-hero-copy">
-          <p className="d4">The unofficial Grand Theft Auto VI companion</p>
-          <h1 className="d1 home-hero__title">Know Leonida <span className="grad-text">inside out</span></h1>
-          <p className="home-hero__lead" data-testid="home-hero-lead">Explore Leonida. Discover the details. Track your progress.</p>
+          <p className="d4">Unofficial companion</p>
+          <h1 className="d1 home-hero__title">Grand Theft Auto VI <span className="grad-text">Guide</span></h1>
+          <p className="home-hero__lead" data-testid="home-hero-lead">Find places on the map, compare vehicles and track collectibles.</p>
           <p className="home-hero__stats"><strong>{total.toLocaleString()}</strong> entries <span aria-hidden="true">·</span> <strong>{meta.pins.toLocaleString()}</strong> map pins</p>
           <div className="home-actions">
             <Link to="/map" className="btn" data-testid="hero-map-cta">Open the map <ArrowRight className="nudge" aria-hidden="true" /></Link>

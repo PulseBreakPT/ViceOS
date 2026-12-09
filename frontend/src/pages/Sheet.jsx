@@ -41,7 +41,7 @@ export function Sheet({ route }) {
       {page && !filled && (
         <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]"
           action={<Link to={`/corrections?page=${encodeURIComponent(route.path)}`} className="btn btn--sm" data-testid="sheet-contribute-link">Suggest a source</Link>}>
-          This sheet is open. Its structure is ready, and its facts will be filled in from a licensed source — nothing on it is guessed.
+          No sourced entries yet.
         </Notice>
       )}
       {hidden && (
@@ -62,7 +62,7 @@ export function Sheet({ route }) {
                     <h2 className="d3">{s.heading}</h2>
                     <Status value={s.body?.length ? s.status || page.status : "unknown"} />
                   </div>
-                  {s.body?.length ? <Body section={s} /> : <p className="sm mute m-0">Not documented yet.</p>}
+                  {s.body?.length ? <Body section={s} /> : <p className="sm mute m-0">Not documented.</p>}
                   <LinkList links={s.links} id="sheet-link" />
                 </section>
               ))}
@@ -74,7 +74,7 @@ export function Sheet({ route }) {
               <SectionHead title="Entries" count={records.length} />
               {records.length === 0 ? (
                 <div className="card p-[calc(var(--u)*6)] gap-4 max-w-[64rem]" data-testid="sheet-schema">
-                  <p className="body soft m-0">No entries yet. Each entry on this page gets its own record with these fields:</p>
+                  <p className="body soft m-0">Fields tracked for this catalogue:</p>
                   <div className="flex flex-wrap gap-2">{["Name", ...page.fields, "Status", "Source"].map((f) => <span key={f} className="chip">{f}</span>)}</div>
                   {page.groups?.length > 0 && (
                     <>
@@ -91,11 +91,11 @@ export function Sheet({ route }) {
                       <article key={slug} className="card card--hover" data-testid={`sheet-record-${slug}`}>
                         {rec.image && <div className="card__media aspect-[16/10]"><Img src={rec.image} w={720} alt="" className="absolute inset-0" /></div>}
                         <div className="card__body flex-1">
-                          <div className="flex items-center justify-between gap-2"><Status value={rec.status || "community"} />{rec.record && <span className="chip chip--on">Full record</span>}</div>
+                          <div className="flex flex-wrap items-center justify-between gap-2"><Status value={rec.status || "community"} />{rec.record && <span className="chip chip--on">Full record</span>}</div>
                           <h3 className="h3 !text-white">{rec.name}</h3>
                           {rec.summary && <p className="sm soft line-clamp-3 m-0">{rec.summary}</p>}
                           <div className="flex flex-wrap gap-2 mt-auto pt-2">
-                            {Object.entries(rec.fields || {}).filter(([, v]) => v).slice(0, 3).map(([k, v]) => <span key={k} className="chip">{k}: {v}</span>)}
+                            {Object.entries(rec.fields || {}).filter(([, v]) => v).slice(0, 3).map(([k, v]) => <span key={k} className="chip chip--wrapping">{k}: {v}</span>)}
                           </div>
                         </div>
                         {route.detail && <Link to={`${route.path}/${slug}`} className="card__link" aria-label={rec.name} data-testid={`sheet-record-link-${slug}`} />}

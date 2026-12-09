@@ -1,3 +1,5 @@
+import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
+import { ChoicePicker } from "@/components/ChoicePicker";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -37,6 +39,7 @@ export default function Catalog({ route }) {
   const [prefs, setPrefs] = usePrefs();
   const { data: meta } = useApi("/meta");
   const [sheet, setSheet] = useState(false);
+  const sheetFocus = useDialogReturnFocus();
   const top = useRef(null);
 
   const q = params.get("q") || "";
@@ -111,17 +114,10 @@ export default function Catalog({ route }) {
             <Search className="absolute left-[1.1rem] top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--t-300)]" aria-hidden="true" />
             <input type="search" className="input !pl-11" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder={`Search ${route.title.toLowerCase()}`} data-testid="catalog-search-input" />
           </label>
-          <label>
-            <span className="sr-only">Sort {route.title}</span>
-            <select className="select" value={sort} onChange={(e) => onSort(e.target.value)} data-testid="catalog-sort-select">
-              <option value="default">Featured order</option>
-              <option value="name">Name A–Z</option>
-              <option value="-name">Name Z–A</option>
-              {(c.sorts || []).map(([v, label]) => <option key={v} value={v}>{label}</option>)}
-            </select>
-          </label>
+          <ChoicePicker label={`Sort ${route.title}`} value={sort} onChange={onSort} testId="catalog-sort-select"
+            options={[["default", "Featured order"], ["name", "Name A–Z"], ["-name", "Name Z–A"], ...(c.sorts || [])]} />
           {facets.length > 0 && (
-            <button type="button" className="btn btn--ghost" onClick={() => setSheet(true)} data-testid="catalog-filters-button">
+            <button type="button" className="btn btn--ghost" onClick={(event) => { sheetFocus.remember(event.currentTarget); setSheet(true); }} aria-haspopup="dialog" data-testid="catalog-filters-button">
               <SlidersHorizontal aria-hidden="true" /> Filters{filters.length > 0 && <span className="count" data-testid="catalog-filters-count">{filters.length}</span>}
             </button>
           )}
@@ -139,7 +135,7 @@ export default function Catalog({ route }) {
               const [key, ...rest] = f.split(":");
               const value = rest.join(":");
               return (
-                <button key={f} type="button" className="chip chip--on" onClick={() => setFilter(key, value)} aria-label={`Remove filter ${value}`} data-testid={`active-filter-${key}-${slugify(value)}`}>
+                <button key={f} type="button" className="chip chip--on chip--wrapping" onClick={() => setFilter(key, value)} aria-label={`Remove filter ${value}`} data-testid={`active-filter-${key}-${slugify(value)}`}>
                   {value} <X aria-hidden="true" />
                 </button>
               );
@@ -182,7 +178,7 @@ export default function Catalog({ route }) {
       <Dialog.Root open={sheet} onOpenChange={setSheet}>
         <Dialog.Portal>
           <Dialog.Overlay className="scrim" />
-          <Dialog.Content className="sheet" aria-describedby={undefined} data-testid="catalog-filter-sheet">
+          <Dialog.Content className="sheet" onCloseAutoFocus={sheetFocus.restore} aria-describedby={undefined} data-testid="catalog-filter-sheet">
             <div className="flex items-center justify-between mb-[calc(var(--u)*6)]">
               <Dialog.Title className="d3 m-0">Filters</Dialog.Title>
               <Dialog.Close className="icon-btn" aria-label="Close filters" data-testid="filter-sheet-close"><X /></Dialog.Close>
@@ -192,7 +188,7 @@ export default function Catalog({ route }) {
                 <legend className="d4 mb-3 p-0">{label}</legend>
                 <div className="flex flex-wrap gap-2 max-h-64 overflow-y-auto">
                   {Object.entries(facetMeta[key]).map(([v, n]) => (
-                    <button key={v} type="button" className="chip" aria-pressed={filters.includes(`${key}:${v}`)} onClick={() => setFilter(key, v)} data-testid={`filter-${key}-${slugify(v)}`}>
+                    <button key={v} type="button" className="chip chip--wrapping" aria-pressed={filters.includes(`${key}:${v}`)} onClick={() => setFilter(key, v)} data-testid={`filter-${key}-${slugify(v)}`}>
                       {v} <span className="opacity-60 tabular-nums">{n}</span>
                     </button>
                   ))}

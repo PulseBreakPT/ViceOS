@@ -85,8 +85,8 @@ export const EntityCard = ({ e, layout, compact = false }) => {
     return (
       <article className={cardClass} data-testid={`card-${id}`}>
         <div className="card__body flex-1">
-          <div className="flex items-start justify-between gap-3">
-            <span className="d2" style={{ color: e.colour }}>{e.count}</span>
+          <div className="set-card__head">
+            <span className="d2 set-card__count tabular-nums" style={{ color: e.colour }}>{e.count}</span>
             {fav}
           </div>
           <h3 className="h3 !text-white">{e.name}</h3>
