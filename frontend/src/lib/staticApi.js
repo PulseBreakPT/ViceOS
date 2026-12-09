@@ -1,6 +1,7 @@
 import { createGtaTownClient } from "./gtatownLive.mjs";
 import { createDisplayProjection } from "./gtatownDisplay.mjs";
 import { makeLiveEditorial } from "./liveEditorial.mjs";
+import { progressEditorial } from "./progressEditorial.mjs";
 // Read-only GitHub Pages transport. Uses the same source snapshots as FastAPI.
 export const STATIC_DATA_BASE = (process.env.PUBLIC_URL || "").replace(/\/+$/, "") + "/data";
 const cache = new Map();
@@ -102,7 +103,7 @@ async function request(path) {
       if(!entity)throw fail(404,"Not found");
       const key=["class","type","chapter","category","grade","region","genre","group","source"].find(k=>k in entity.facets);
       const related=key?rows.filter(e=>e.slug!==id&&e.facets[key]===entity.facets[key]).sort(rank).slice(0,8).map(e=>mask(e,spoilers,false)):[];
-      const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&["vehicles","weapons"].includes(cat)))?{}:await json("records");
+      const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&["vehicles","weapons","missions","challenges","trophies"].includes(cat)))?{}:await json("records");
       const links=[], areas=[];
       if(!shown.masked){
         const f=entity.facets, want=[];
@@ -115,7 +116,12 @@ async function request(path) {
         if(cat==="locations"){const area=entity.extra?.district||entity.name, counts={};for(const e of all)if(e.facets.area===area)counts[e.category]=(counts[e.category]||0)+1;for(const [category,count] of Object.entries(counts))areas.push({category,count,area});areas.sort((a,b)=>b.count-a.count);}
       }
       const original=own(records,cat+"/"+id)||null;
-      const record=live&&!shown.masked?makeLiveEditorial(entity,rows,original):original;
+      let record=live&&!shown.masked?makeLiveEditorial(entity,rows,original):original;
+      if(live&&!shown.masked&&["missions","challenges","trophies"].includes(cat)){
+        const crossCategory=cat==="missions"?"trophies":cat==="trophies"?"missions":null;
+        const cross=crossCategory?await json("catalog/"+crossCategory).catch(()=>[]):[];
+        record=progressEditorial(entity,rows,cross,record,spoilers);
+      }
       return {entity:shown,record,related,links,areas};
     }
     const filters=new Map();
