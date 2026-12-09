@@ -4,7 +4,7 @@ import unittest
 
 import catalog
 import records
-from hub_vehicle_editorial import MANIFEST, overlay
+from hub_vehicle_editorial import MANIFEST, MEDIA, overlay, review_media
 
 
 class HubVehicleEditorialTests(unittest.TestCase):
@@ -51,3 +51,17 @@ class HubVehicleEditorialTests(unittest.TestCase):
                         self.assertTrue(prov["url"].startswith("https://leonidabay.com/en/vehicles/"), slug)
                         self.assertEqual(prov["licence"], self.manifest["licence"])
                         self.assertIn("licence", prov)
+
+    def test_widget_is_explicit_reviewed_and_same_model_only(self):
+        media = json.loads(MEDIA.read_text(encoding="utf-8"))
+        slugs = review_media(self.manifest, media)
+        self.assertEqual(len(slugs), 123)
+        self.assertIn("ascot-paragon", slugs)
+        self.assertNotIn("declasse-bobcat-500-55", slugs)
+        result = overlay({}, self.manifest, self.raw, media)
+        self.assertEqual({slug for (_, slug), article in result.items() if "vehicle_media" in article}, slugs)
+        for slug in slugs:
+            self.assertEqual(result["vehicles", slug]["vehicle_media"], {"provider": "gtatown", "slug": slug})
+        for injected in (["../../x"], ["ascot-paragon", "ascot-paragon"]):
+            with self.assertRaises(ValueError):
+                review_media(self.manifest, {**media, "slugs": injected})

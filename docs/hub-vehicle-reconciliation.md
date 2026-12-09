@@ -19,8 +19,13 @@ are not silently labelled verified or given placeholder articles.
   `python scripts/validate_data.py` and `python scripts/export_static.py` locally.
   Tests verify ID/class matching, duplicate rejection, source links, retention
   of all 560 catalogue entries and idempotent application.
-- No new gallery assets were added. The Hub's vehicle images reviewed here
-  point to third-party game imagery, with no transferable reuse permission
-  established. Keep the existing cover fallback until an exact, authorised
-  image is available.
+- No photographs are downloaded for redistribution. The provider explicitly
+  offers [website widgets](https://gtatown.com/embed). All 156 widget responses
+  were checked for the exact canonical route and title, frame permission, and
+  an exact standard vehicle image reference. 123 matched; 33 lacked a matching
+  non-user-submitted image and were held back. An explicit button loads one
+  isolated third-party iframe, without running the provider's scripts on
+  ViceOS. The provider retains the photo and credit, and a direct link remains
+  available if the widget can't load. No embeds are injected into catalogue
+  cards, search results, hidden entries or existing galleries.
 - This change does not clear the legacy release gate or change how Pages ships.

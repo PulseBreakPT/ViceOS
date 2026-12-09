@@ -11,6 +11,7 @@ MANIFEST = Path(__file__).parent / "data" / "hub_vehicle_reviews.json"
 CATALOGUE = MANIFEST.with_name("gtatown_vehicles.json")
 HUB = "https://pulsebreakpt.github.io/hub"
 SCAN_HOWTO = "https://www.powerpyx.com/gta-6-how-to-study-animals-scan-vehicles/"
+MEDIA = MANIFEST.with_name("hub_vehicle_media.json")
 CC = "https://creativecommons.org/licenses/by/4.0/"
 LICENSED_DATA = "https://leonidabay.com/datos/vehiculos.json"
 
@@ -32,13 +33,26 @@ def ref(name, url, locus, checked, **extra):
     return {"name": name, "url": url, "locus": locus, "checked": checked,
             "status": "reported", **extra}
 
-def overlay(out, manifest=None, raw=None):
+def review_media(manifest, document):
+    slugs = document["slugs"]
+    candidates = {row["slug"] for row in manifest["vehicles"]}
+    if (document["provider"] != "gtatown" or document["embed_terms"] != "https://gtatown.com/embed"
+            or len(slugs) != len(set(slugs)) or not set(slugs) <= candidates
+            or not all(re.fullmatch(r"[a-z0-9-]+", slug) for slug in slugs)):
+        raise ValueError("Invalid vehicle embed review")
+    return set(slugs)
+
+
+def overlay(out, manifest=None, raw=None, media=None):
     if manifest is None:
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     if raw is None:
         raw = json.loads(CATALOGUE.read_text(encoding="utf-8"))["entries"]
     if (manifest["schema_version"], manifest["game"], manifest["licence"], manifest["licensed_source"]) != (1, "gta-vi", CC, LICENSED_DATA):
         raise ValueError("Unexpected Hub review manifest or licence")
+    if media is None:
+        media = json.loads(MEDIA.read_text(encoding="utf-8"))
+    photos = review_media(manifest, media)
     by_slug = {v["slug"]: v for v in raw}
     seen = set()
     for item in manifest["vehicles"]:
@@ -97,5 +111,7 @@ def overlay(out, manifest=None, raw=None):
         out["vehicles", slug] = {"key": "vehicles", "slug": slug, "name": name,
             "status": "community", "checked": checked, "summary": summary, "source": sources[0],
             "sections": sections, "sources": sources, "metrics": [],
-            "verification_note": "Original ViceOS editorial based on individually checked community references. No new performance measurements or image permissions were established."}
+            "verification_note": "Original ViceOS editorial based on individually checked community references. No new performance measurements were established."}
+        if slug in photos:
+            out["vehicles", slug]["vehicle_media"] = {"provider": "gtatown", "slug": slug}
     return out
