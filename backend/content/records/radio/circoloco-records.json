@@ -1,0 +1,86 @@
+{
+ "key": "radio",
+ "slug": "circoloco-records",
+ "name": "CircoLoco Records Radio",
+ "kicker": null,
+ "summary": "House, techno · 27 songs DJ Seth and DJ Antonio",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/radio/circoloco-records-radio",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Tracklist",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Silver Lines ANOTR ft. Emily Warren"
+      },
+      {
+       "title": "Positive Jamback"
+      },
+      {
+       "title": "Turbo Rosso Jimi Jules"
+      },
+      {
+       "title": "MYSTERY OF RAW Michael Bibi & KETTAMA"
+      },
+      {
+       "title": "COLLECT THE COMMAS PAWSA"
+      },
+      {
+       "title": "This Rhythm Prospa ft. RAHH"
+      },
+      {
+       "title": "Baby Prospa & Murda Beatz"
+      },
+      {
+       "title": "The Attention Deficit Track Skream & Jackmaster"
+      },
+      {
+       "title": "Floral Skream"
+      },
+      {
+       "title": "CLOWN The Ghostbusters"
+      },
+      {
+       "title": "Home Now Aline Umber & Krol ft. Tillmann Ostendarp"
+      },
+      {
+       "title": "Coming Back To Life Aline Umber, Maxime dB ft. André Baum"
+      }
+     ],
+     "more": 13
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Host",
+       "DJ Seth and DJ Antonio"
+      ],
+      [
+       "Voiced by",
+       "Seth Troxler (DJ Seth); Antonio Carbonaro (DJ Antonio)"
+      ],
+      [
+       "Genre",
+       "House and techno"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Club music from CircoLoco Records, the label Rockstar co-runs. Mostly new 2025 and 2026 house."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

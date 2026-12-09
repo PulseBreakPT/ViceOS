@@ -1,0 +1,172 @@
+{
+ "key": "shops",
+ "slug": "euroform-automotive-vehicle-mod-shop-005",
+ "name": "Euroform Automotive",
+ "kicker": null,
+ "summary": "Building Little Cuba, Vice City",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/euroform-automotive",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Right next to it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Magazine: ¡Bombazo! #1 Magazine",
+       "meta": "90 m"
+      },
+      {
+       "title": "Delights Dancers card #4: Kandi (Standard) Collectible card",
+       "meta": "90 m"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Building"
+      ],
+      [
+       "District",
+       "Little Cuba"
+      ],
+      [
+       "County",
+       "Vice-Dale"
+      ],
+      [
+       "Inside",
+       "Enterable"
+      ],
+      [
+       "Coordinates",
+       "-1164, -119"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Getting there",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Bus Stop",
+       "meta": "80 m N"
+      },
+      {
+       "title": "Bus stop",
+       "meta": "90 m S"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What you can do here",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Mod shop",
+       "text": "Performance upgrades, cosmetics, liveries (Cosmetics tab), repairs"
+      },
+      {
+       "title": "Go inside",
+       "meta": "Enterable interior"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Around it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Nine1Nine Dancers card #1: Clarissa (Bronze) Collectible card",
+       "meta": "100 m"
+      },
+      {
+       "title": "Los Santos Panic card: Jackson Belton Collectible card",
+       "meta": "150 m"
+      },
+      {
+       "title": "Vice City Flamingos card: Charlie Spears Collectible card",
+       "meta": "170 m"
+      },
+      {
+       "title": "Stunt jump 18/130: Valdemar on the River Parking North #18 Stunt jump",
+       "meta": "180 m"
+      },
+      {
+       "title": "Base jump 12/25: Valdemar on the River #12 Base jump",
+       "meta": "180 m"
+      },
+      {
+       "title": "Under-the-bridge flight 42/202: West Royale Street #42 Under the bridge",
+       "meta": "180 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next door",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "El Gabeto Center Public building",
+       "meta": "90 m"
+      },
+      {
+       "title": "Farmacia Building",
+       "meta": "90 m"
+      },
+      {
+       "title": "Café Coyote Building",
+       "meta": "130 m"
+      },
+      {
+       "title": "El Rincón Notorio Building",
+       "meta": "140 m"
+      },
+      {
+       "title": "Little Cuba Souvenir Shop Shop",
+       "meta": "150 m"
+      },
+      {
+       "title": "Vice City River Natural spot",
+       "meta": "150 m"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

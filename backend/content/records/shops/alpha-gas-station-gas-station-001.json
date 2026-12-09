@@ -1,0 +1,184 @@
+{
+ "key": "shops",
+ "slug": "alpha-gas-station-gas-station-001",
+ "name": "Alpha Gas Station",
+ "kicker": null,
+ "summary": "Gas station Historic Route 628, Kelly County",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/alpha-gas-station",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Right next to it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Stunt jump 95/130: Starlet Motel Construction #95 Stunt jump",
+       "meta": "100 m"
+      },
+      {
+       "title": "Los Santos Corkers card: Victor Maravilla Collectible card",
+       "meta": "160 m"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Gas station"
+      ],
+      [
+       "District",
+       "North Gellhorn Hills"
+      ],
+      [
+       "County",
+       "Kelly"
+      ],
+      [
+       "Chain",
+       "Alpha Gas, 2 locations"
+      ],
+      [
+       "Inside",
+       "Enterable"
+      ],
+      [
+       "Coordinates",
+       "-5281, 3588"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Getting there",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Port Gellhorn Train Station",
+       "meta": "1.3 km W"
+      },
+      {
+       "title": "Bus stop",
+       "meta": "1.3 km W"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What you can do here",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Gas station",
+       "meta": "Fuel, minor repairs, shop inside (robbable)"
+      },
+      {
+       "title": "Convenience store",
+       "text": "Food and drink, Zombix medicine (ask the clerk; rarely on shelves), protein bars, energy drinks, soda"
+      },
+      {
+       "title": "ATM",
+       "meta": "Deposits into BuckMe"
+      },
+      {
+       "title": "Go inside",
+       "meta": "Enterable interior"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Around it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Book: Children of Wizard Wang Magazine",
+       "meta": "170 m"
+      },
+      {
+       "title": "Stunt jump 97/130: Gellhorn Roadworks East #97 Stunt jump",
+       "meta": "220 m"
+      },
+      {
+       "title": "WAiNK Landmark: Howe Dairy Farm's Big Udder WAiNK landmark",
+       "meta": "360 m"
+      },
+      {
+       "title": "Stunt jump 91/130: Howe Dairy #91 Stunt jump",
+       "meta": "420 m"
+      },
+      {
+       "title": "Jack of Hearts Dancers card #2: Kadisha (Purple) Collectible card",
+       "meta": "470 m"
+      },
+      {
+       "title": "Jack of Hearts Dancers card #36: Jada Watts (Gold) Collectible card",
+       "meta": "510 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next door",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Taco Bomb Restaurant",
+       "meta": "70 m"
+      },
+      {
+       "title": "Starlet Motel Sign Motel",
+       "meta": "80 m"
+      },
+      {
+       "title": "Starlet Motel Motel",
+       "meta": "140 m"
+      },
+      {
+       "title": "Akery Inn Hotel",
+       "meta": "990 m"
+      },
+      {
+       "title": "Gellhorn Roadhouse Building",
+       "meta": "1.0 km"
+      },
+      {
+       "title": "Gellhorn Roadhouse Sign Landmark",
+       "meta": "1.1 km"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

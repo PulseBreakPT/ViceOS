@@ -1,0 +1,86 @@
+{
+ "key": "radio",
+ "slug": "afrobank-fm",
+ "name": "AfroBank FM",
+ "kicker": null,
+ "summary": "Afrobeats, highlife · 31 songs Burna and Palmsy",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/radio/afrobank-fm",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Tracklist",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Assanssan Alafia"
+      },
+      {
+       "title": "Accuse Alaska"
+      },
+      {
+       "title": "Joha Asake"
+      },
+      {
+       "title": "Government Balcony Mix Africa, Lady Du, Focalistic, Major League DJz, LuuDadeejay, Aunty Gelato"
+      },
+      {
+       "title": "Giza Burna Boy ft. Seyi Vibez"
+      },
+      {
+       "title": "Isaka (6am) Ciza, Jazzwrld, Thukuthela"
+      },
+      {
+       "title": "Oe Batla Kae De Mogul Sa ft. Ms Mo & Makhensa"
+      },
+      {
+       "title": "Shay'sana DJ Lag, Robot Boii, Kamo Mphela"
+      },
+      {
+       "title": "Kakalika DopeNation"
+      },
+      {
+       "title": "YAWA Fireboy DML"
+      },
+      {
+       "title": "Run No More (A Vuo Mo) Hugh Masekela"
+      },
+      {
+       "title": "Keep On Dancing Kiki Gyan"
+      }
+     ],
+     "more": 16
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Host",
+       "Burna and Palmsy"
+      ],
+      [
+       "Voiced by",
+       "Burna Boy (Burna); Jay Donaldson, aka Palms Trax (Palmsy)"
+      ],
+      [
+       "Genre",
+       "African music (highlife, Afrobeat, Afrobeats, amapiano, 3-step)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "African music across the decades: 70s and 80s highlife and Afro-disco to Afrobeats and amapiano."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

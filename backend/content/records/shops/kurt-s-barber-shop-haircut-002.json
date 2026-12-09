@@ -1,0 +1,239 @@
+{
+ "key": "shops",
+ "slug": "kurt-s-barber-shop-haircut-002",
+ "name": "Kurt's Barber Shop",
+ "kicker": null,
+ "summary": "Barber Route 61, Hamlet",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/kurt-s-barber-shop",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Right next to it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Hamlet Pawn Smash 'n' Grab",
+       "meta": "70 m"
+      },
+      {
+       "title": "Marabunta Grande Hobo (unique shotgun) Weapon pickup",
+       "meta": "90 m"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Barber"
+      ],
+      [
+       "District",
+       "Hamlet"
+      ],
+      [
+       "County",
+       "Vice-Dale"
+      ],
+      [
+       "Real life",
+       "Krome Barbershop"
+      ],
+      [
+       "Inside",
+       "Enterable"
+      ],
+      [
+       "Coordinates",
+       "-2573, -3556"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Getting there",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Bus stop",
+       "meta": "110 m NW"
+      },
+      {
+       "title": "Bus stop",
+       "meta": "890 m N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hair, beards and makeup at Kurt's Barber Shop",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Black Web Fade & Mohawk Creative style · Jason",
+       "meta": "$82 Only here"
+      },
+      {
+       "title": "Intense Bleach Blonde Hair colour · Jason",
+       "meta": "$55 Only here"
+      },
+      {
+       "title": "Intense Platinum Flat Top Creative style · Jason",
+       "meta": "$112 Only here"
+      },
+      {
+       "title": "Pastel Lilac Hair colour · Lucia",
+       "meta": "$90 Only here"
+      },
+      {
+       "title": "Pastel Pink Hair colour · Lucia",
+       "meta": "$75 Only here"
+      },
+      {
+       "title": "Pink Hair colour · Jason",
+       "meta": "$120 Only here"
+      },
+      {
+       "title": "Platinum Surgical Line Buzz Cut Creative style · Jason",
+       "meta": "$38 Only here"
+      },
+      {
+       "title": "Platinum-Pink Ombré Straight Lob Creative style · Lucia",
+       "meta": "$190 Only here"
+      },
+      {
+       "title": "Wavy Mullet Hairstyle · Jason 17 colours from $32",
+       "meta": "$43 Only here"
+      },
+      {
+       "title": "Bleached Flames Buzz Cut Creative style · Jason and Lucia",
+       "meta": "$70 to $80 Here + 1 more"
+      },
+      {
+       "title": "Choppy Mullet Hairstyle · Lucia 17 colours from $35",
+       "meta": "$55 Here + 1 more"
+      },
+      {
+       "title": "Ear Web Buzz Cut Creative style · Jason",
+       "meta": "$56 Here + 1 more"
+      }
+     ],
+     "more": 12
+    }
+   ]
+  },
+  {
+   "title": "What you can do here",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Clothing store",
+       "text": "Tops, bottoms, hats and sunglasses, footwear (mostly at shoe stores)"
+      },
+      {
+       "title": "Hair salon",
+       "text": "Haircuts, facial hair, salon-only signature styles, makeup and nail colour for Lucia (beauty salons)"
+      },
+      {
+       "title": "Go inside",
+       "meta": "Enterable interior"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Around it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Quick Buck - Hamlet Payday loan store",
+       "meta": "90 m"
+      },
+      {
+       "title": "Under-the-bridge flight 30/202: Hamlet Overpass #30 Under the bridge",
+       "meta": "120 m"
+      },
+      {
+       "title": "Liberty City Penetrators card: Lamont Berry Collectible card",
+       "meta": "170 m"
+      },
+      {
+       "title": "Nova Auto Junkyard (M7 illegal operation) Illegal operation",
+       "meta": "180 m"
+      },
+      {
+       "title": "Los Santos Corkers card: Jesus De Fuente Collectible card",
+       "meta": "270 m"
+      },
+      {
+       "title": "Backyard Wrestling card: Chico Bonez Collectible card",
+       "meta": "320 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next door",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Te Invito Restaurant",
+       "meta": "20 m"
+      },
+      {
+       "title": "Treasured Trash Shop",
+       "meta": "60 m"
+      },
+      {
+       "title": "LTD Gas Station Gas station",
+       "meta": "60 m"
+      },
+      {
+       "title": "Hamlet Police Department Police station",
+       "meta": "80 m"
+      },
+      {
+       "title": "Beacon Leisure spot",
+       "meta": "100 m"
+      },
+      {
+       "title": "Sara's Unisex Salon Barber",
+       "meta": "140 m"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

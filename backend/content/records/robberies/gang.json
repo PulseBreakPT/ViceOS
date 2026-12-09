@@ -333,6 +333,7 @@
        "Office safe, The Guardian ES18 Pistol, Dundreary Cherry Bomb Chino"
       ]
      ],
+     "refs": {},
      "more": 27
     }
    ]
@@ -383,7 +384,8 @@
        "Kamar Devon Community Center PTT Youngin$",
        "Boobie points you to it."
       ]
-     ]
+     ],
+     "refs": {}
     }
    ]
   },
@@ -395,15 +397,27 @@
      "items": [
       {
        "title": "San4San",
-       "meta": "5 sites"
+       "meta": "5 sites",
+       "ref": [
+        "gangs",
+        "san4san"
+       ]
       },
       {
        "title": "PTT Youngin$",
-       "meta": "2 sites"
+       "meta": "2 sites",
+       "ref": [
+        "gangs",
+        "ptt-youngin"
+       ]
       },
       {
        "title": "The Guardia Brothers",
-       "meta": "3 sites"
+       "meta": "3 sites",
+       "ref": [
+        "gangs",
+        "the-guardia-brothers"
+       ]
       },
       {
        "title": "M7",
@@ -411,15 +425,27 @@
       },
       {
        "title": "La Polilla Negra",
-       "meta": "2 sites"
+       "meta": "2 sites",
+       "ref": [
+        "gangs",
+        "la-polilla-negra"
+       ]
       },
       {
        "title": "Kingfishers",
-       "meta": "3 sites"
+       "meta": "3 sites",
+       "ref": [
+        "gangs",
+        "kingfishers"
+       ]
       },
       {
        "title": "Kolt & Associates",
-       "meta": "5 sites"
+       "meta": "5 sites",
+       "ref": [
+        "gangs",
+        "kolt-associates"
+       ]
       },
       {
        "title": "Final Chapter",

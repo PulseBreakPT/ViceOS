@@ -144,7 +144,11 @@
      "t": "list",
      "items": [
       {
-       "title": "Gone Fishing"
+       "title": "Gone Fishing",
+       "ref": [
+        "missions",
+        "gone-fishing"
+       ]
       }
      ]
     }

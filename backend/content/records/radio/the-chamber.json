@@ -1,0 +1,86 @@
+{
+ "key": "radio",
+ "slug": "the-chamber",
+ "name": "The Chamber 106.6",
+ "kicker": null,
+ "summary": "Metal, thrash · 22 songs · 106.6 FM DJ Kerry and DJ Tom, with Big Fan Brian",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/radio/the-chamber-106-6",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Tracklist",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "I Am the Law Anthrax"
+      },
+      {
+       "title": "I Black Sabbath"
+      },
+      {
+       "title": "We Rock Dio"
+      },
+      {
+       "title": "Bonded by Blood Exodus"
+      },
+      {
+       "title": "Hammerhead Flotsam & Jetsam"
+      },
+      {
+       "title": "The Trooper Iron Maiden"
+      },
+      {
+       "title": "Freewheel Burning Judas Priest"
+      },
+      {
+       "title": "Blood and Thunder Mastodon"
+      },
+      {
+       "title": "Symphony of Destruction Megadeth"
+      },
+      {
+       "title": "Master of Puppets Metallica"
+      },
+      {
+       "title": "Seek & Destroy Metallica"
+      },
+      {
+       "title": "Rotten to the Core Overkill"
+      }
+     ],
+     "more": 10
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Host",
+       "DJ Kerry and DJ Tom, with Big Fan Brian"
+      ],
+      [
+       "Voiced by",
+       "Kerry King (DJ Kerry); Tom Araya (DJ Tom); Brian Posehn (Big Fan Brian)"
+      ],
+      [
+       "Genre",
+       "Heavy metal and thrash"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Thrash and classic metal from the 80s onward, hosted by two members of Slayer."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

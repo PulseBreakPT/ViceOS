@@ -49,7 +49,11 @@
       },
       {
        "title": "Kurt's Barber Shop",
-       "meta": "Barber"
+       "meta": "Barber",
+       "ref": [
+        "shops",
+        "kurt-s-barber-shop-haircut-002"
+       ]
       },
       {
        "title": "LTD Gas Station",
@@ -65,7 +69,11 @@
       },
       {
        "title": "Sara's Unisex Salon",
-       "meta": "Barber"
+       "meta": "Barber",
+       "ref": [
+        "shops",
+        "sara-s-unisex-salon-haircut-001"
+       ]
       }
      ],
      "more": 20

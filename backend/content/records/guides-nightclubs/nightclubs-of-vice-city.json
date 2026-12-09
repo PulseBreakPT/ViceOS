@@ -62,7 +62,13 @@
        "Port Gellhorn",
        "Club and strip club"
       ]
-     ]
+     ],
+     "refs": {
+      "Port Gellhorn": [
+       "locations",
+       "port-gellhorn"
+      ]
+     }
     },
     {
      "t": "p",

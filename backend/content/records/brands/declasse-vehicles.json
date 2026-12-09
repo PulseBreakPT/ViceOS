@@ -186,6 +186,56 @@
        "Chevrolet C/K (third generation)"
       ]
      ],
+     "refs": {
+      "'20 Declasse Impaler": [
+       "vehicles",
+       "declasse-impaler-20"
+      ],
+      "'55 Declasse Bobcat 500": [
+       "vehicles",
+       "declasse-bobcat-500-55"
+      ],
+      "'64 Declasse Mamba GT": [
+       "vehicles",
+       "declasse-mamba-gt-64"
+      ],
+      "'67 Declasse Yosemite": [
+       "vehicles",
+       "declasse-yosemite-67"
+      ],
+      "'71 Declasse Parkland": [
+       "vehicles",
+       "declasse-parkland-71"
+      ],
+      "'72 Declasse Picador": [
+       "vehicles",
+       "declasse-picador-72"
+      ],
+      "'72 Declasse Tulip": [
+       "vehicles",
+       "declasse-tulip-72"
+      ],
+      "'74 Declasse Vamos": [
+       "vehicles",
+       "declasse-vamos-74"
+      ],
+      "'78 Declasse Tulip M-100": [
+       "vehicles",
+       "declasse-tulip-m-100-78"
+      ],
+      "'80 Declasse Impaler": [
+       "vehicles",
+       "declasse-impaler-80"
+      ],
+      "'81 Declasse Walton": [
+       "vehicles",
+       "declasse-walton-81"
+      ],
+      "'84 Declasse Bobcat XL": [
+       "vehicles",
+       "declasse-bobcat-xl-84"
+      ]
+     },
      "more": 36
     }
    ]

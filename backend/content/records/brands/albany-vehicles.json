@@ -1,0 +1,319 @@
+{
+ "key": "brands",
+ "slug": "albany-vehicles",
+ "name": "Albany",
+ "kicker": null,
+ "summary": "Albany is a vehicle maker in GTA 6, based on Cadillac, with 17 vehicles.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/brands/albany",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "17",
+   "vehicles"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'59 Albany Devanity",
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "albany-devanity-59"
+       ]
+      },
+      {
+       "title": "'65 Albany Buccaneer",
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "albany-buccaneer-65"
+       ]
+      },
+      {
+       "title": "'77 Albany Manana",
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "albany-manana-77"
+       ]
+      },
+      {
+       "title": "'85 Albany Emperor",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "albany-emperor-85"
+       ]
+      },
+      {
+       "title": "Albany Cavalcade XL",
+       "meta": "SUVs",
+       "ref": [
+        "vehicles",
+        "albany-cavalcade-xl"
+       ]
+      },
+      {
+       "title": "Albany Primo",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "albany-primo"
+       ]
+      },
+      {
+       "title": "Albany V-STR",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "albany-v-str"
+       ]
+      },
+      {
+       "title": "Booty Bang Cavalcade",
+       "meta": "Standout: Clout Chaser",
+       "ref": [
+        "vehicles",
+        "booty-bang-cavalcade"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What kind of vehicles does Albany make?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Albany has 17 vehicles in GTA 6, 4 in Muscle Cars, 4 in Lowriders, 3 in Sedans, 2 in Clout Chaser and 4 other classes. Ways to get them: steal and free spawn."
+    }
+   ]
+  },
+  {
+   "title": "Every Albany vehicle in GTA",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Vehicle",
+      "Class",
+      "How to get it",
+      "Real-life model"
+     ],
+     "rows": [
+      [
+       "'50 Albany Hermes",
+       "Muscle Cars",
+       "Steal",
+       "-"
+      ],
+      [
+       "'59 Albany Devanity",
+       "Muscle Cars",
+       "Steal",
+       "1959 Cadillac Coupe de Ville, 1959 Cadillac Series 62 coupe, 1958 Edsel Pacer"
+      ],
+      [
+       "'65 Albany Buccaneer",
+       "Muscle Cars",
+       "Steal",
+       "Ford Fairlane, Buick Riviera, Ford Fairlane, Buick Riviera"
+      ],
+      [
+       "'77 Albany Manana",
+       "Muscle Cars",
+       "Steal, Other",
+       "Cadillac Eldorado, Buick LeSabre"
+      ],
+      [
+       "'85 Albany Emperor",
+       "Sedans",
+       "Steal, Other",
+       "-"
+      ],
+      [
+       "Albany Cavalcade XL",
+       "SUVs",
+       "Steal",
+       "Cadillac Escalade-V"
+      ],
+      [
+       "Albany Primo",
+       "Sedans",
+       "Steal",
+       "Pontiac Bonneville"
+      ],
+      [
+       "Albany V-STR",
+       "Sedans",
+       "Steal",
+       "Cadillac CTS-V"
+      ],
+      [
+       "Booty Bang Cavalcade",
+       "Standout: Clout Chaser",
+       "Free spawn, Steal",
+       "Cadillac Escalade-V"
+      ],
+      [
+       "Cereza Manana",
+       "Standout: Lowriders",
+       "Free spawn, Steal",
+       "Cadillac Eldorado, Buick LeSabre"
+      ],
+      [
+       "Cotton Candy Devanity",
+       "Standout: Girlypop",
+       "Free spawn, Steal",
+       "1959 Cadillac Coupe de Ville, 1959 Cadillac Series 62 coupe, 1958 Edsel Pacer"
+      ],
+      [
+       "Cuban Hermes",
+       "Standout: Throwback",
+       "Free spawn, Steal",
+       "-"
+      ]
+     ],
+     "refs": {
+      "'50 Albany Hermes": [
+       "vehicles",
+       "albany-hermes-50"
+      ],
+      "'59 Albany Devanity": [
+       "vehicles",
+       "albany-devanity-59"
+      ],
+      "'65 Albany Buccaneer": [
+       "vehicles",
+       "albany-buccaneer-65"
+      ],
+      "'77 Albany Manana": [
+       "vehicles",
+       "albany-manana-77"
+      ],
+      "'85 Albany Emperor": [
+       "vehicles",
+       "albany-emperor-85"
+      ],
+      "Albany Cavalcade XL": [
+       "vehicles",
+       "albany-cavalcade-xl"
+      ],
+      "Albany Primo": [
+       "vehicles",
+       "albany-primo"
+      ],
+      "Albany V-STR": [
+       "vehicles",
+       "albany-v-str"
+      ],
+      "Booty Bang Cavalcade": [
+       "vehicles",
+       "booty-bang-cavalcade"
+      ],
+      "Cereza Manana": [
+       "vehicles",
+       "cereza-manana"
+      ],
+      "Cotton Candy Devanity": [
+       "vehicles",
+       "cotton-candy-devanity"
+      ],
+      "Cuban Hermes": [
+       "vehicles",
+       "cuban-hermes"
+      ]
+     },
+     "more": 5
+    }
+   ]
+  },
+  {
+   "title": "What real brand is Albany based on?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Cadillac. 10 of the 13 Albany models with a known real-life match copy a Cadillac, the same way Rockstar has parodied real brands since GTA 3."
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Vehicle maker"
+      ],
+      [
+       "Based on",
+       "Cadillac"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is Albany a real brand?",
+       "a": "No. It is Rockstar's made-up brand, styled on Cadillac."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+   "url": "https://game8.jp/gta6/843851"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+  },
+  {
+   "name": "vice-city.app: Albany DeVanity &#x27;59: GTA 6 vehicle, everything we know",
+   "url": "https://vice-city.app/vehicles/albany-devanity-59"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Standout Vehicles List",
+   "url": "https://gameta.gg/gta6/vehicles/standout/"
+  },
+  {
+   "name": "GTABase: Albany Cereza Manana | GTA 6 Muscle Car Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/cereza-manana"
+  },
+  {
+   "name": "GTABase: Albany Cotton Candy Devanity | GTA 6 Muscle Car Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/cotton-candy-devanity"
+  },
+  {
+   "name": "GTABase: Albany Cuban Hermes | GTA 6 Muscle Car Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/cuban-hermes"
+  }
+ ]
+}

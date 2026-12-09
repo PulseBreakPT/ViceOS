@@ -1,0 +1,319 @@
+{
+ "key": "brands",
+ "slug": "maibatsu-vehicles",
+ "name": "Maibatsu",
+ "kicker": null,
+ "summary": "Maibatsu is a vehicle maker in GTA 6, based on Yamaha, with 42 vehicles.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/brands/maibatsu",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "42",
+   "vehicles"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'82 Maibatsu Caddy",
+       "meta": "Utility Vehicles",
+       "ref": [
+        "vehicles",
+        "maibatsu-caddy-82"
+       ]
+      },
+      {
+       "title": "'97 Maibatsu Penumbra FF",
+       "meta": "Coupes",
+       "ref": [
+        "vehicles",
+        "maibatsu-penumbra-ff-97"
+       ]
+      },
+      {
+       "title": "Blue Drake Penumbra",
+       "meta": "Standout: Stock Car",
+       "ref": [
+        "vehicles",
+        "blue-drake-penumbra"
+       ]
+      },
+      {
+       "title": "Cellerica Caddy",
+       "meta": "Standout: Leonida Man",
+       "ref": [
+        "vehicles",
+        "cellerica-caddy"
+       ]
+      },
+      {
+       "title": "Glamor Caddy",
+       "meta": "Standout: Blinged Up",
+       "ref": [
+        "vehicles",
+        "glamor-caddy"
+       ]
+      },
+      {
+       "title": "Highwayman Sanchez",
+       "meta": "Standout: Race Bikes",
+       "ref": [
+        "vehicles",
+        "highwayman-sanchez"
+       ]
+      },
+      {
+       "title": "Independence Boomazoom",
+       "meta": "Standout: Patriot",
+       "ref": [
+        "vehicles",
+        "independence-boomazoom"
+       ]
+      },
+      {
+       "title": "Maibatsu Boomazoom",
+       "meta": "Bikes",
+       "ref": [
+        "vehicles",
+        "maibatsu-boomazoom"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What kind of vehicles does Maibatsu make?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Maibatsu has 42 vehicles in GTA 6, 13 in Leonida Man, 6 in Race Bikes, 3 in Swamp Style, 3 in Bikes and 10 other classes. The fastest measured one is the '97 Maibatsu Penumbra FF at 155 mph. Ways to get them: steal, free spawn, reward, cheat, buy and edition bonus."
+    }
+   ]
+  },
+  {
+   "title": "Every Maibatsu vehicle in GTA",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Vehicle",
+      "Class",
+      "How to get it",
+      "Real-life model"
+     ],
+     "rows": [
+      [
+       "'82 Maibatsu Caddy",
+       "Utility Vehicles",
+       "Steal",
+       "Club Car Precedent"
+      ],
+      [
+       "'97 Maibatsu Penumbra FF",
+       "Coupes",
+       "Steal, Other",
+       "1995 Mitsubishi Eclipse (Brian O'Conner, The Fast and the Furious), Mitsubishi Eclipse Mk2, Eagle Talon"
+      ],
+      [
+       "AudaCity Sanchez",
+       "Standout: Leonida Man",
+       "Free spawn, Steal",
+       "Yamaha YZ450F (fourth generation), Kawasaki KX450F (first generation), Honda CRF450X (first generation)"
+      ],
+      [
+       "Berserker Sanchez",
+       "Standout: Leonida Man",
+       "Reward, Steal",
+       "Yamaha YZ450F (fourth generation), Kawasaki KX450F (first generation), Honda CRF450X (first generation)"
+      ],
+      [
+       "Blue Drake Penumbra",
+       "Standout: Stock Car",
+       "Free spawn",
+       "1995 Mitsubishi Eclipse (Brian O'Conner, The Fast and the Furious), Mitsubishi Eclipse Mk2, Eagle Talon"
+      ],
+      [
+       "Camo Caddy",
+       "Standout: Swamp Style",
+       "Free spawn",
+       "Club Car Precedent"
+      ],
+      [
+       "Celebration Caddy",
+       "Standout: Leonida Man",
+       "Free spawn, Steal",
+       "Club Car Precedent"
+      ],
+      [
+       "Cellerica Caddy",
+       "Standout: Leonida Man",
+       "Free spawn",
+       "Club Car Precedent"
+      ],
+      [
+       "Donk Boomazoom",
+       "Standout: Leonida Man",
+       "Free spawn, Steal",
+       "Pride Maxima 3"
+      ],
+      [
+       "Donk Caddy",
+       "Standout: Leonida Man",
+       "Free spawn, Steal",
+       "Club Car Precedent"
+      ],
+      [
+       "Glamor Caddy",
+       "Standout: Blinged Up",
+       "Free spawn, Steal",
+       "Club Car Precedent"
+      ],
+      [
+       "Highwayman Sanchez",
+       "Standout: Race Bikes",
+       "Free spawn",
+       "Yamaha YZ450F (fourth generation), Kawasaki KX450F (first generation), Honda CRF450X (first generation)"
+      ]
+     ],
+     "refs": {
+      "'82 Maibatsu Caddy": [
+       "vehicles",
+       "maibatsu-caddy-82"
+      ],
+      "'97 Maibatsu Penumbra FF": [
+       "vehicles",
+       "maibatsu-penumbra-ff-97"
+      ],
+      "AudaCity Sanchez": [
+       "vehicles",
+       "audacity-sanchez"
+      ],
+      "Berserker Sanchez": [
+       "vehicles",
+       "berserker-sanchez"
+      ],
+      "Blue Drake Penumbra": [
+       "vehicles",
+       "blue-drake-penumbra"
+      ],
+      "Camo Caddy": [
+       "vehicles",
+       "camo-caddy"
+      ],
+      "Celebration Caddy": [
+       "vehicles",
+       "celebration-caddy"
+      ],
+      "Cellerica Caddy": [
+       "vehicles",
+       "cellerica-caddy"
+      ],
+      "Donk Boomazoom": [
+       "vehicles",
+       "donk-boomazoom"
+      ],
+      "Donk Caddy": [
+       "vehicles",
+       "donk-caddy"
+      ],
+      "Glamor Caddy": [
+       "vehicles",
+       "glamor-caddy"
+      ],
+      "Highwayman Sanchez": [
+       "vehicles",
+       "highwayman-sanchez"
+      ]
+     },
+     "more": 30
+    }
+   ]
+  },
+  {
+   "title": "What real brand is Maibatsu based on?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Yamaha. 9 of the 38 Maibatsu models with a known real-life match copy a Yamaha, the same way Rockstar has parodied real brands since GTA 3."
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Vehicle maker"
+      ],
+      [
+       "Based on",
+       "Yamaha"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is Maibatsu a real brand?",
+       "a": "No. It is Rockstar's made-up brand, styled on Yamaha."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dexerto: GTA 6 Best Bikes: Tier List & Overall Ranking",
+   "url": "https://www.dexerto.com/wikis/gta-6/best-bikes/"
+  },
+  {
+   "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
+   "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
+  },
+  {
+   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+   "url": "https://game8.jp/gta6/843851"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Standout Vehicles List",
+   "url": "https://gameta.gg/gta6/vehicles/standout/"
+  },
+  {
+   "name": "GTABase: Maibatsu AudaCity Sanchez | GTA 6 Bike Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/audacity-sanchez"
+  },
+  {
+   "name": "GTABase: Maibatsu Donk Boomazoom | GTA 6 Bike Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/donk-boomazoom"
+  },
+  {
+   "name": "GTABase: Maibatsu Independence Boomazoom | GTA 6 Bike Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/independence-boomazoom"
+  }
+ ]
+}

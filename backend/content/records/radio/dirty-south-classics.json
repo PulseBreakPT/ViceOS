@@ -1,0 +1,86 @@
+{
+ "key": "radio",
+ "slug": "dirty-south-classics",
+ "name": "Dirty South Classics",
+ "kicker": null,
+ "summary": "Southern rap · 39 songs Trick Daddy and Trina, with Gucci Mane on The Tap In",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/radio/dirty-south-classics",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Tracklist",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "No Lie 2 Chainz, Drake"
+      },
+      {
+       "title": "Bling Bling B.G. ft. Hot Boys & Big Tymers"
+      },
+      {
+       "title": "#1 Stunna Big Tymers, Juvenile, Lil Wayne"
+      },
+      {
+       "title": "Pop Bottles Birdman, Lil Wayne"
+      },
+      {
+       "title": "Bitch I'm Me Brisco"
+      },
+      {
+       "title": "Holidae In Chingy, Ludacris, Snoop Dogg"
+      },
+      {
+       "title": "Choppa Style Choppa Style ft. Master P"
+      },
+      {
+       "title": "Knuck If You Buck Crime Mob ft. Lil Scrappy"
+      },
+      {
+       "title": "Like A Pimp David Banner, Lil' Flip"
+      },
+      {
+       "title": "White Tee Dem Franchize Boyz"
+      },
+      {
+       "title": "Born N Raised DJ Khaled, Trick Daddy, Rick Ross, Pitbull"
+      },
+      {
+       "title": "Step In The Arena Gang Starr"
+      }
+     ],
+     "more": 26
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Host",
+       "Trick Daddy and Trina, with Gucci Mane on The Tap In"
+      ],
+      [
+       "Voiced by",
+       "Trick Daddy (himself); Trina (herself); Gucci Mane (himself, The Tap In segment)"
+      ],
+      [
+       "Genre",
+       "Southern hip-hop classics"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Southern rap from the 90s, 2000s and early 2010s, with Miami and Atlanta front and centre."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

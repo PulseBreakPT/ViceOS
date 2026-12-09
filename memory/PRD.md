@@ -24,6 +24,9 @@ certainty labels (official / community / speculative / unknown), device-local fa
   List items carry `ref: [category, slug]` and render as links to the local record (193 links). Steps in every record, plus lists in collectibles/activities/guides/robberies,
   are tickable with a progress bar; state in localStorage `vi.checks` (included in export/import). Smoke-tested by screenshot script only.
 
+- 2026-12-09 (3): 31 more records (5 each for brands, radio, animals, shops, collectibles; 5 new secrets created as new entities via `entity`); 120 total.
+  Tables carry `refs: {cellText: [category, slug]}` and accordion rows an optional third element `[category, slug]`, matched by unique entity name at build time (64 table links, 8 accordion links). Smoke-tested by screenshot script only.
+
 ## Backlog
 - P1: `/progress/collections/aircraft` and `/progress/collections/all-terrain` render Not Found.
 - P1: map search result tap times out in automation.

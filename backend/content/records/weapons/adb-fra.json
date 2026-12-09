@@ -29,7 +29,11 @@
       },
       {
        "title": "Hamlet",
-       "meta": "Big Shots gun store (Expanded stock)"
+       "meta": "Big Shots gun store (Expanded stock)",
+       "ref": [
+        "locations",
+        "hamlet"
+       ]
       }
      ]
     }
@@ -378,7 +382,8 @@
        "B",
        "#45 of 146"
       ]
-     ]
+     ],
+     "refs": {}
     }
    ]
   },

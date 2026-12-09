@@ -1,0 +1,86 @@
+{
+ "key": "radio",
+ "slug": "flash-fm",
+ "name": "Flash FM",
+ "kicker": null,
+ "summary": "Pop hits · 80 songs Robyn and Alex",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/radio/flash-fm",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Tracklist",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Fame is a Gun Addison Rae"
+      },
+      {
+       "title": "Mine O' Mine Aluna, Jayda G"
+      },
+      {
+       "title": "Break Free Ariana Grande, Zedd"
+      },
+      {
+       "title": "LUNCH Billie Eilish"
+      },
+      {
+       "title": "Shine Booty Luv"
+      },
+      {
+       "title": "Prove It To You Brittany Howard"
+      },
+      {
+       "title": "Feels Calvin Harris, Pharrell Williams, Katy Perry, Big Sean"
+      },
+      {
+       "title": "Cola CamelPhat, Elderbrook"
+      },
+      {
+       "title": "Run Away With Me Carly Rae Jepsen"
+      },
+      {
+       "title": "HOT TO GO! Chappell Roan"
+      },
+      {
+       "title": "Good Ones Charli xcx"
+      },
+      {
+       "title": "oyster chloe moriondo"
+      }
+     ],
+     "more": 68
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Host",
+       "Robyn and Alex"
+      ],
+      [
+       "Voiced by",
+       "Robyn (herself); Alex Consani (herself)"
+      ],
+      [
+       "Genre",
+       "Pop"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Big pop hits from the 2000s to now, plus songs from GTA VI: The Album. Returning Vice City station."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

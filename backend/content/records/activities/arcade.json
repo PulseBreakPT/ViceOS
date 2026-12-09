@@ -113,7 +113,21 @@
        "Double Hole in One",
        "Get two holes in one back to back in one round at King Gator or Frontier Adventure Golf."
       ]
-     ]
+     ],
+     "refs": {
+      "Golf Rookie": [
+       "challenges",
+       "golf-rookie"
+      ],
+      "Golf Pro": [
+       "challenges",
+       "golf-pro"
+      ],
+      "Double Hole in One": [
+       "challenges",
+       "double-hole-in-one"
+      ]
+     }
     }
    ]
   },
@@ -152,7 +166,8 @@
        "GTA Online",
        "Full rounds at the Los Santos Golf Club."
       ]
-     ]
+     ],
+     "refs": {}
     },
     {
      "t": "p",

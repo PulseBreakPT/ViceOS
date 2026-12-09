@@ -139,7 +139,11 @@
      "t": "list",
      "items": [
       {
-       "title": "Gear Up"
+       "title": "Gear Up",
+       "ref": [
+        "missions",
+        "gear-up"
+       ]
       },
       {
        "title": "Three Chapter 1 jobs: car repair, Brian's rent, a trip with Cal"

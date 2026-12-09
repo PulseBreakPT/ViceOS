@@ -25,11 +25,19 @@
      "items": [
       {
        "title": "Hamlet",
-       "meta": "Big Shots gun store (Expanded stock)"
+       "meta": "Big Shots gun store (Expanded stock)",
+       "ref": [
+        "locations",
+        "hamlet"
+       ]
       },
       {
        "title": "Capri",
-       "meta": "Woodhatch gun store (Expanded stock)"
+       "meta": "Woodhatch gun store (Expanded stock)",
+       "ref": [
+        "locations",
+        "capri"
+       ]
       },
       {
        "title": "Southside, Vice City Phil's Ammu-Nation gun store (Expanded stock)",
@@ -356,7 +364,8 @@
        "S",
        "#1 of 146"
       ]
-     ]
+     ],
+     "refs": {}
     }
    ]
   },

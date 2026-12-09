@@ -69,7 +69,11 @@
      "items": [
       {
        "title": "Collectible Cards",
-       "meta": "0/430"
+       "meta": "0/430",
+       "ref": [
+        "challenges",
+        "collectible-cards"
+       ]
       },
       {
        "title": "Backyard Wrestling Cards",

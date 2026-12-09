@@ -132,7 +132,11 @@
      "items": [
       {
        "title": "Body Armor",
-       "meta": "$250 to $275 · Jason and Lucia"
+       "meta": "$250 to $275 · Jason and Lucia",
+       "ref": [
+        "cheats",
+        "body-armor"
+       ]
       },
       {
        "title": "Lightweight Tactical Boots",

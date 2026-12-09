@@ -33,7 +33,11 @@
       },
       {
        "title": "Hamlet",
-       "meta": "31 places · 291 pins"
+       "meta": "31 places · 291 pins",
+       "ref": [
+        "locations",
+        "hamlet"
+       ]
       },
       {
        "title": "Crosstown",

@@ -1,0 +1,149 @@
+{
+ "key": "animals",
+ "slug": "bluegill-fish",
+ "name": "Bluegill",
+ "kicker": null,
+ "summary": "Catch the Bluegill in GTA 6 around Leonida Straits with a small freshwater lure: it is a freshwater fish.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/wildlife/bluegill",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Where to catch the Bluegill in GTA 6?",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Hotspot:",
+       "meta": "Leonida Straits"
+      },
+      {
+       "title": "Also reported: Nehrling River, North Mariana County"
+      },
+      {
+       "title": "Lure: Small freshwater (",
+       "text": "all lures",
+       "meta": ")"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What does the Bluegill count toward?",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Pro Angler",
+       "meta": ": catch every fish species (35)",
+       "ref": [
+        "challenges",
+        "pro-angler"
+       ]
+      },
+      {
+       "title": "Angler",
+       "text": ": catch 4 different fish species within 6 minutes",
+       "ref": [
+        "challenges",
+        "angler"
+       ]
+      },
+      {
+       "title": "Big Fish",
+       "meta": ": catch a fish of 20 lb or heavier",
+       "ref": [
+        "challenges",
+        "big-fish"
+       ]
+      },
+      {
+       "title": "Zoologist",
+       "meta": ": study 20 different animal species",
+       "ref": [
+        "challenges",
+        "zoologist"
+       ]
+      },
+      {
+       "title": "Encyclopedia",
+       "text": ": discover 100 animals, vehicles and weapons (combined)",
+       "ref": [
+        "challenges",
+        "encyclopedia"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Water",
+       "Fresh"
+      ],
+      [
+       "Lure",
+       "Small freshwater"
+      ],
+      [
+       "Compendium tab",
+       "Fishing"
+      ],
+      [
+       "How to study",
+       "Catch one"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dexerto: GTA 6 Animals wiki index + class pages (hunting-animals, birds, fish, mammals, cats-dogs, aquatic-ani",
+   "url": "https://www.dexerto.com/wikis/gta-6/animals/"
+  },
+  {
+   "name": "Skycoach: GTA 6 Fishing Guide: All Fish Types, Lures, and Locations",
+   "url": "https://skycoach.gg/blog/gta-6/articles/gta6-fishing-guide"
+  },
+  {
+   "name": "Previously: GTA VI Side Content: Fish Species",
+   "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-fish-species/"
+  },
+  {
+   "name": "TotalGTA: GTA VI Fishing Spots: All 35 Fishing Hotspots",
+   "url": "https://totalgta.com/gta-6-fishing-spots-and-how-to-fish/"
+  },
+  {
+   "name": "GTABase: GTA 6 Animals Guide: All Animals, Birds & Fish (+255 per-species pages)",
+   "url": "https://gtabase.com/gta-6/animals"
+  },
+  {
+   "name": "Whee.games: GTA 6 Fishing Tracker Tool: All 35 Fish, Lures & Locations",
+   "url": "https://whee.games/gta-6/fishing-locations"
+  },
+  {
+   "name": "Game Checklists: All 35 Fish & Fishing Spots Checklist + Map - GTA 6",
+   "url": "https://game-checklists.com/gta6/fishing-checklist/"
+  },
+  {
+   "name": "GTABase: How to Fish in GTA 6: Controls, Lures & All 35 Fish",
+   "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6"
+  }
+ ]
+}

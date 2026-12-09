@@ -1,0 +1,286 @@
+{
+ "key": "collectibles",
+ "slug": "meteorite",
+ "name": "Meteorite Fragments",
+ "kicker": null,
+ "summary": "315 meteorite fragments are on the map in GTA 6, spread over 5 counties, most in Leonida.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/collectibles/meteorites",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "0/315",
+   "found"
+  ],
+  [
+   "315",
+   "mapped"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Kelly 0/59",
+       "count": 59,
+       "rows": [
+        [
+         "1 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "2 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "3 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "4 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "5 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "6 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "7 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "8 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "9 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ],
+        [
+         "10 Meteorite Fragment",
+         "Sandbars & Crude Islands"
+        ]
+       ]
+      },
+      {
+       "name": "Mariana 0/58",
+       "count": 58,
+       "rows": [
+        [
+         "60 Meteorite",
+         "Leonida Bay"
+        ],
+        [
+         "61 Meteorite (Dudz Island)",
+         "Leonida Bay"
+        ],
+        [
+         "62 Meteorite Fragment",
+         "Leonida Bay"
+        ],
+        [
+         "63 Meteorite Fragment",
+         "Leonida Bay"
+        ],
+        [
+         "64 Meteorite Fragment",
+         "Leonida Bay"
+        ],
+        [
+         "65 Meteorite Fragment",
+         "Leonida Bay"
+        ],
+        [
+         "66 Meteorite Fragment",
+         "Leonida Bay"
+        ],
+        [
+         "67 Meteorite Fragment",
+         "Leonida Bay"
+        ],
+        [
+         "68 Meteorite Fragment",
+         "Leonida Bay"
+        ],
+        [
+         "69 Meteorite Fragment",
+         "Leonida Bay"
+        ]
+       ]
+      },
+      {
+       "name": "Leonard 0/14",
+       "count": 14,
+       "rows": [
+        [
+         "118 Meteorite Fragment",
+         "Mount Leonida"
+        ],
+        [
+         "119 Meteorite Fragment",
+         "Mount Leonida"
+        ],
+        [
+         "120 Behind the waterfall",
+         "Mount Leonida"
+        ],
+        [
+         "121 Meteorite Fragment: Mount Kalaga #9",
+         "Mount Leonida"
+        ],
+        [
+         "122 Meteorite Fragment",
+         "Little Hardin Island"
+        ],
+        [
+         "123 Meteorite Fragment",
+         "Little Hardin Island"
+        ],
+        [
+         "124 Tree",
+         "Little Hardin Island"
+        ],
+        [
+         "125 Office",
+         "Sundown Beach"
+        ],
+        [
+         "126 Pool",
+         "Sundown Beach"
+        ],
+        [
+         "127 Roof",
+         "Sundown Beach"
+        ]
+       ]
+      },
+      {
+       "name": "Lummox 0/85",
+       "count": 85,
+       "rows": [
+        [
+         "132 Meteorite",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "133 Meteorite fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "134 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "135 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "136 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "137 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "138 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "139 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "140 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ],
+        [
+         "141 Meteorite Fragment",
+         "Frampton, Hyde & Saint Attaway Islands"
+        ]
+       ]
+      },
+      {
+       "name": "Leonida 0/99",
+       "count": 99,
+       "rows": [
+        [
+         "217 Burg base meteorites",
+         "Leonida"
+        ],
+        [
+         "218 Meteorite",
+         "Leonida"
+        ],
+        [
+         "219 Meteorite",
+         "Leonida"
+        ],
+        [
+         "220 Meteorite",
+         "Leonida"
+        ],
+        [
+         "221 Meteorite",
+         "Leonida"
+        ],
+        [
+         "222 Meteorite",
+         "Leonida"
+        ],
+        [
+         "223 Meteorite",
+         "Leonida"
+        ],
+        [
+         "224 Meteorite",
+         "Leonida"
+        ],
+        [
+         "225 Meteorite Fragment",
+         "Leonida"
+        ],
+        [
+         "226 Meteorite Fragment",
+         "Leonida"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Meteorite fragments questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How do meteorite fragments work in GTA 6?",
+       "a": "Walk up and pick it up. Many sit off-road: bring a bike or 4x4."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
+   "url": "https://github.com/fbritoferreira/gta6"
+  }
+ ]
+}

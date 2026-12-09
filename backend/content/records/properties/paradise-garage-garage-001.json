@@ -88,7 +88,11 @@
      "items": [
       {
        "title": "Shore Court Garage",
-       "text": "Shore Drive, Ocean Beach · 1 space Vintage Vice City Pack. Claim the ’55 Vapid Stanier in Chapter 3."
+       "text": "Shore Drive, Ocean Beach · 1 space Vintage Vice City Pack. Claim the ’55 Vapid Stanier in Chapter 3.",
+       "ref": [
+        "properties",
+        "shore-court-garage-garage-014"
+       ]
       },
       {
        "title": "Paradise Garage",

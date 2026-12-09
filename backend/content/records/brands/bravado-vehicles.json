@@ -1,0 +1,315 @@
+{
+ "key": "brands",
+ "slug": "bravado-vehicles",
+ "name": "Bravado",
+ "kicker": null,
+ "summary": "Bravado is a vehicle maker in GTA 6, based on Dodge, with 35 vehicles.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/brands/bravado",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "35",
+   "vehicles"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'07 Bravado Buffalo",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "bravado-buffalo-07"
+       ]
+      },
+      {
+       "title": "'19 Bravado Buffalo",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "bravado-buffalo-19"
+       ]
+      },
+      {
+       "title": "'74 Bravado Youga",
+       "meta": "Vans",
+       "ref": [
+        "vehicles",
+        "bravado-youga-74"
+       ]
+      },
+      {
+       "title": "'79 Bravado Youga XL",
+       "meta": "Vans",
+       "ref": [
+        "vehicles",
+        "bravado-youga-xl-79"
+       ]
+      },
+      {
+       "title": "'95 Bravado Bison 900",
+       "meta": "Pickups",
+       "ref": [
+        "vehicles",
+        "bravado-bison-900-95"
+       ]
+      },
+      {
+       "title": "Acid Youga",
+       "meta": "Standout: Fine Art",
+       "ref": [
+        "vehicles",
+        "acid-youga"
+       ]
+      },
+      {
+       "title": "Bravado Banshee",
+       "meta": "Sports Cars",
+       "ref": [
+        "vehicles",
+        "bravado-banshee"
+       ]
+      },
+      {
+       "title": "Bravado Bison",
+       "meta": "Pickups",
+       "ref": [
+        "vehicles",
+        "bravado-bison"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What kind of vehicles does Bravado make?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Bravado has 35 vehicles in GTA 6, 7 in Fine Art, 4 in Pickups, 3 in Sedans, 3 in Vans and 12 other classes. Ways to get them: steal, free spawn and cheat."
+    }
+   ]
+  },
+  {
+   "title": "Every Bravado vehicle in GTA",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Vehicle",
+      "Class",
+      "How to get it",
+      "Real-life model"
+     ],
+     "rows": [
+      [
+       "'07 Bravado Buffalo",
+       "Sedans",
+       "Steal, Other",
+       "Dodge Charger"
+      ],
+      [
+       "'19 Bravado Buffalo",
+       "Sedans",
+       "Steal",
+       "-"
+      ],
+      [
+       "'69 Bravado Gauntlet Custom",
+       "Muscle Cars",
+       "Steal",
+       "-"
+      ],
+      [
+       "'74 Bravado Youga",
+       "Vans",
+       "Steal",
+       "Dodge Ram Van"
+      ],
+      [
+       "'79 Bravado Youga XL",
+       "Vans",
+       "Steal",
+       "Dodge Ram Van (second generation)"
+      ],
+      [
+       "'95 Bravado Bison 900",
+       "Pickups",
+       "Steal, Other",
+       "Dodge Ram (second generation), Chevrolet C/K Sportside (fourth generation)"
+      ],
+      [
+       "Acid Youga",
+       "Standout: Fine Art",
+       "Free spawn, Steal",
+       "Dodge Ram Van (second generation)"
+      ],
+      [
+       "Allegiance Dorado",
+       "Standout: Patriot",
+       "Free spawn",
+       "Dodge Durango"
+      ],
+      [
+       "Alpha Bison",
+       "Standout: Law & Order",
+       "Free spawn",
+       "Ram 1500 (fifth generation), Ford Ranger (T6) front bumper"
+      ],
+      [
+       "Bravado Aphid",
+       "Bikes",
+       "Steal",
+       "-"
+      ],
+      [
+       "Bravado Banshee",
+       "Sports Cars",
+       "Steal, Cheat",
+       "Dodge"
+      ],
+      [
+       "Bravado Bison",
+       "Pickups",
+       "Steal",
+       "Dodge Ram"
+      ]
+     ],
+     "refs": {
+      "'07 Bravado Buffalo": [
+       "vehicles",
+       "bravado-buffalo-07"
+      ],
+      "'19 Bravado Buffalo": [
+       "vehicles",
+       "bravado-buffalo-19"
+      ],
+      "'69 Bravado Gauntlet Custom": [
+       "vehicles",
+       "bravado-gauntlet-custom-69"
+      ],
+      "'74 Bravado Youga": [
+       "vehicles",
+       "bravado-youga-74"
+      ],
+      "'79 Bravado Youga XL": [
+       "vehicles",
+       "bravado-youga-xl-79"
+      ],
+      "'95 Bravado Bison 900": [
+       "vehicles",
+       "bravado-bison-900-95"
+      ],
+      "Acid Youga": [
+       "vehicles",
+       "acid-youga"
+      ],
+      "Allegiance Dorado": [
+       "vehicles",
+       "allegiance-dorado"
+      ],
+      "Alpha Bison": [
+       "vehicles",
+       "alpha-bison"
+      ],
+      "Bravado Aphid": [
+       "vehicles",
+       "bravado-aphid"
+      ],
+      "Bravado Bison": [
+       "vehicles",
+       "bravado-bison"
+      ]
+     },
+     "more": 23
+    }
+   ]
+  },
+  {
+   "title": "What real brand is Bravado based on?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Dodge. 25 of the 28 Bravado models with a known real-life match copy a Dodge, the same way Rockstar has parodied real brands since GTA 3."
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Vehicle maker"
+      ],
+      [
+       "Based on",
+       "Dodge"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is Bravado a real brand?",
+       "a": "No. It is Rockstar's made-up brand, styled on Dodge."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+   "url": "https://game8.jp/gta6/843851"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "GTABase: Bravado Gauntlet Custom '69 | GTA 6 Muscle Car Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/gauntlet-classic"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Standout Vehicles List",
+   "url": "https://gameta.gg/gta6/vehicles/standout/"
+  },
+  {
+   "name": "GTABase: Bravado Bullion Gauntlet | GTA 6 Muscle Car Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet"
+  },
+  {
+   "name": "vicecitydb.org: GTA 6 Standout Vehicles Locations",
+   "url": "https://vicecitydb.org/collectibles/standout-vehicles"
+  },
+  {
+   "name": "GTABase: Bravado Gauntlet Hellfire | GTA 6 Muscle Car Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/gauntlet-hellfire"
+  },
+  {
+   "name": "GTABase: Bravado Gator Shack Bison | GTA 6 Vehicle Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/gator-shack-bison"
+  }
+ ]
+}

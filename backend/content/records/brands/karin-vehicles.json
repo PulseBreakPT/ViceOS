@@ -1,0 +1,311 @@
+{
+ "key": "brands",
+ "slug": "karin-vehicles",
+ "name": "Karin",
+ "kicker": null,
+ "summary": "Karin is a vehicle maker in GTA 6, based on Toyota, with 13 vehicles.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/brands/karin",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "13",
+   "vehicles"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'84 Karin Rebel",
+       "meta": "Pickups",
+       "ref": [
+        "vehicles",
+        "karin-rebel-84"
+       ]
+      },
+      {
+       "title": "'85 Karin Futo",
+       "meta": "Coupes",
+       "ref": [
+        "vehicles",
+        "karin-futo-85"
+       ]
+      },
+      {
+       "title": "'98 Karin Feroci",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "karin-feroci-98"
+       ]
+      },
+      {
+       "title": "Karin Allander",
+       "meta": "SUVs",
+       "ref": [
+        "vehicles",
+        "karin-allander"
+       ]
+      },
+      {
+       "title": "Karin Contender",
+       "meta": "Pickups",
+       "ref": [
+        "vehicles",
+        "karin-contender"
+       ]
+      },
+      {
+       "title": "Karin Intruder",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "karin-intruder"
+       ]
+      },
+      {
+       "title": "Karin Vivanite",
+       "meta": "Vans",
+       "ref": [
+        "vehicles",
+        "karin-vivanite"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What kind of vehicles does Karin make?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Karin has 13 vehicles in GTA 6, 3 in Sedans, 2 in Pickups, 2 in Leonida Man, 2 in Demolition Derby and 4 other classes. Ways to get them: steal, reward and free spawn."
+    }
+   ]
+  },
+  {
+   "title": "Every Karin vehicle in GTA",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Vehicle",
+      "Class",
+      "How to get it",
+      "Real-life model"
+     ],
+     "rows": [
+      [
+       "'84 Karin Rebel",
+       "Pickups",
+       "Steal",
+       "Toyota Hilux"
+      ],
+      [
+       "'85 Karin Futo",
+       "Coupes",
+       "Steal",
+       "Toyota Corolla AE86 Levin"
+      ],
+      [
+       "'98 Karin Feroci",
+       "Sedans",
+       "Steal",
+       "Toyota Aristo"
+      ],
+      [
+       "Bret's Rebel",
+       "Standout: All-Terrain",
+       "Reward, Steal",
+       "Toyota Hilux"
+      ],
+      [
+       "Busted Cheater Rebel",
+       "Standout: Leonida Man",
+       "Free spawn",
+       "Toyota Hilux"
+      ],
+      [
+       "Cheshire Rebel",
+       "Standout: Demolition Derby",
+       "Free spawn, Steal",
+       "Toyota Hilux"
+      ],
+      [
+       "Karin Allander",
+       "SUVs",
+       "Steal, Other",
+       "Toyota RAV4 (fifth generation)"
+      ],
+      [
+       "Karin Asterope GZ",
+       "Sedans",
+       "Steal",
+       "Toyota Camry"
+      ],
+      [
+       "Karin Contender",
+       "Pickups",
+       "Steal",
+       "Toyota Tundra, Ford Raptor"
+      ],
+      [
+       "Karin Intruder",
+       "Sedans",
+       "Steal",
+       "Infiniti Q45"
+      ],
+      [
+       "Karin Vivanite",
+       "Vans",
+       "Steal",
+       "Toyota Sienna (fourth generation, XSE)"
+      ],
+      [
+       "Monster Futo",
+       "Standout: Leonida Man",
+       "Free spawn, Steal",
+       "Toyota Corolla AE86 Levin"
+      ]
+     ],
+     "refs": {
+      "'84 Karin Rebel": [
+       "vehicles",
+       "karin-rebel-84"
+      ],
+      "'85 Karin Futo": [
+       "vehicles",
+       "karin-futo-85"
+      ],
+      "'98 Karin Feroci": [
+       "vehicles",
+       "karin-feroci-98"
+      ],
+      "Bret's Rebel": [
+       "vehicles",
+       "brets-rebel"
+      ],
+      "Busted Cheater Rebel": [
+       "vehicles",
+       "busted-cheater-rebel"
+      ],
+      "Cheshire Rebel": [
+       "vehicles",
+       "cheshire-rebel"
+      ],
+      "Karin Allander": [
+       "vehicles",
+       "karin-allander"
+      ],
+      "Karin Asterope GZ": [
+       "vehicles",
+       "karin-asterope-gz"
+      ],
+      "Karin Contender": [
+       "vehicles",
+       "karin-contender"
+      ],
+      "Karin Intruder": [
+       "vehicles",
+       "karin-intruder"
+      ],
+      "Karin Vivanite": [
+       "vehicles",
+       "karin-vivanite"
+      ],
+      "Monster Futo": [
+       "vehicles",
+       "monster-futo"
+      ]
+     },
+     "more": 1
+    }
+   ]
+  },
+  {
+   "title": "What real brand is Karin based on?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Toyota. 12 of the 13 Karin models with a known real-life match copy a Toyota, the same way Rockstar has parodied real brands since GTA 3."
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Vehicle maker"
+      ],
+      [
+       "Based on",
+       "Toyota"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is Karin a real brand?",
+       "a": "No. It is Rockstar's made-up brand, styled on Toyota."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
+   "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
+  },
+  {
+   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+   "url": "https://game8.jp/gta6/843851"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Standout Vehicles List",
+   "url": "https://gameta.gg/gta6/vehicles/standout/"
+  },
+  {
+   "name": "GTABase: Karin Bret's Rebel | GTA 6 Vehicle Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/brets-rebel"
+  },
+  {
+   "name": "vicecitydb.org: GTA 6 Standout Vehicles Locations",
+   "url": "https://vicecitydb.org/collectibles/standout-vehicles"
+  },
+  {
+   "name": "GTABase: Karin Monster Futo | GTA 6 Coupe Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/monster-futo"
+  },
+  {
+   "name": "Trophy Tom: Demolition Derby standout vehicle 2 of 6",
+   "url": "https://www.youtube.com/watch?v=rTIrWoo1aB0&t=61s"
+  }
+ ]
+}

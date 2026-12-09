@@ -151,23 +151,43 @@
        "rows": [
         [
          "Get Lucia's Clothes",
-         ""
+         "",
+         [
+          "missions",
+          "get-lucias-clothes"
+         ]
         ],
         [
          "Find the Lost Drugs",
-         ""
+         "",
+         [
+          "missions",
+          "find-the-lost-drugs"
+         ]
         ],
         [
          "Clock Out",
-         ""
+         "",
+         [
+          "missions",
+          "clock-out"
+         ]
         ],
         [
          "Search the Dive Sites",
-         ""
+         "",
+         [
+          "missions",
+          "search-the-dive-sites"
+         ]
         ],
         [
          "Catch a Bigger Fish",
-         ""
+         "",
+         [
+          "missions",
+          "catch-a-bigger-fish"
+         ]
         ]
        ]
       }
@@ -215,7 +235,11 @@
       },
       {
        "title": "Dre'Quan Priest",
-       "meta": "Old school friend"
+       "meta": "Old school friend",
+       "ref": [
+        "characters",
+        "drequan-priest"
+       ]
       }
      ]
     }

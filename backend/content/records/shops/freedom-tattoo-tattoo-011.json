@@ -1,0 +1,227 @@
+{
+ "key": "shops",
+ "slug": "freedom-tattoo-tattoo-011",
+ "name": "Freedom Tattoo",
+ "kicker": null,
+ "summary": "Tattoo parlour Port Gellhorn, Kelly County",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/freedom-tattoo",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Right next to it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Delights Dancers card #16: Jason (Standard) Collectible card",
+       "meta": "50 m"
+      },
+      {
+       "title": "Delights Dancers card #15: Harley (Standard) Collectible card",
+       "meta": "60 m"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Tattoo parlour"
+      ],
+      [
+       "District",
+       "Port Gellhorn"
+      ],
+      [
+       "County",
+       "Kelly"
+      ],
+      [
+       "Coordinates",
+       "-6390, 3633"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Getting there",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Port Gellhorn Train Station",
+       "meta": "220 m W"
+      },
+      {
+       "title": "Bus stop",
+       "meta": "230 m W"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tattoos at Freedom Tattoo",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Amphiptere Torso · Lucia",
+       "meta": "$220 Only here"
+      },
+      {
+       "title": "Barbed Rose Right Arm · Lucia",
+       "meta": "$235 Only here"
+      },
+      {
+       "title": "Barbed Wire Skull Head & Neck · Jason",
+       "meta": "$170 Only here"
+      },
+      {
+       "title": "Budding Rose Head & Neck · Lucia",
+       "meta": "$195 Only here"
+      },
+      {
+       "title": "Collared Dog Torso · Lucia",
+       "meta": "$270 Only here"
+      },
+      {
+       "title": "Corruption Patchwork Left Leg · Jason",
+       "meta": "$970 Only here"
+      },
+      {
+       "title": "Danse Macabre Back · Jason",
+       "meta": "$3,290 Only here"
+      },
+      {
+       "title": "Deathly Weapons Left Arm · Jason",
+       "meta": "$230 Only here"
+      },
+      {
+       "title": "Demise of Venus Back · Lucia",
+       "meta": "$2,610 Only here"
+      },
+      {
+       "title": "Dicing with Death Patchwork Left Arm · Lucia",
+       "meta": "$1,090 Only here"
+      },
+      {
+       "title": "Fire-Breathing Dragon Back · Lucia",
+       "meta": "$2,860 Only here"
+      },
+      {
+       "title": "Life is My Enemy Patchwork Torso · Jason",
+       "meta": "$2,650 Only here"
+      }
+     ],
+     "more": 12
+    }
+   ]
+  },
+  {
+   "title": "What you can do here",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Tattoo parlor",
+       "text": "Tattoos for Jason and Lucia, unique designs per studio"
+      },
+      {
+       "title": "ATM",
+       "meta": "Deposits into BuckMe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Around it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Couch Potato Mustang.357 (unique revolver) #12 Unique weapon",
+       "meta": "80 m"
+      },
+      {
+       "title": "Vice City Flamingos card: Sammy Woodsworth Collectible card",
+       "meta": "90 m"
+      },
+      {
+       "title": "Del Perro Candyman Scorcher Standout vehicle",
+       "meta": "150 m"
+      },
+      {
+       "title": "Partytime Caddy Standout vehicle",
+       "meta": "170 m"
+      },
+      {
+       "title": "Stunt jump 108/130: Prairie Court #108 Stunt jump",
+       "meta": "190 m"
+      },
+      {
+       "title": "Avery Pawn Smash 'n' Grab",
+       "meta": "210 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next door",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Delights Leisure spot",
+       "meta": "60 m"
+      },
+      {
+       "title": "Dunk's Trailer Building",
+       "meta": "100 m"
+      },
+      {
+       "title": "Akery Inn Hotel",
+       "meta": "120 m"
+      },
+      {
+       "title": "Complete Tools Building",
+       "meta": "160 m"
+      },
+      {
+       "title": "Juice Fruit Sign Building",
+       "meta": "170 m"
+      },
+      {
+       "title": "Lucky Plucker Restaurant",
+       "meta": "200 m"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

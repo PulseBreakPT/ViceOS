@@ -1,0 +1,184 @@
+{
+ "key": "brands",
+ "slug": "vapid-vehicles",
+ "name": "Vapid",
+ "kicker": null,
+ "summary": "Vapid is a vehicle maker in GTA 6, based on Ford, with 56 vehicles.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/brands/vapid",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "56",
+   "vehicles"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'32 Vapid Hustler",
+       "meta": "Coupes",
+       "ref": [
+        "vehicles",
+        "vapid-hustler-32"
+       ]
+      },
+      {
+       "title": "'55 Vapid Stanier",
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "vapid-stanier-55"
+       ]
+      },
+      {
+       "title": "'65 Vapid Dominator",
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "vapid-dominator-65"
+       ]
+      },
+      {
+       "title": "'67 Vapid Dominator Buggy",
+       "meta": "Off-Road Vehicles",
+       "ref": [
+        "vehicles",
+        "vapid-dominator-buggy-67"
+       ]
+      },
+      {
+       "title": "'70 Vapid Ganado",
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "vapid-ganado-70"
+       ]
+      },
+      {
+       "title": "'70 Vapid Reclaimer",
+       "meta": "Pickups",
+       "ref": [
+        "vehicles",
+        "vapid-reclaimer-70"
+       ]
+      },
+      {
+       "title": "'70 Vapid Riata",
+       "meta": "SUVs",
+       "ref": [
+        "vehicles",
+        "vapid-riata-70"
+       ]
+      },
+      {
+       "title": "'98 Vapid Stanier",
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "vapid-stanier-98"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What kind of vehicles does Vapid make?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Vapid has 56 vehicles in GTA 6, 7 in Muscle Cars, 7 in Pickups, 4 in SUVs, 4 in Vans and 18 other classes. The fastest measured one is the Firebug Dominator at 155 mph. Ways to get them: steal, edition bonus, cheat, reward and free spawn."
+    },
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Every Vapid vehicle in GTA 6",
+       "a": "Vehicle Class How to get it Real-life model '32 Vapid Golfer Utility Vehicles Steal - '32 Vapid Hustler Coupes Steal - '55 Vapid Stanier Muscle Cars Steal, Edition bonus, Other 1955 Ford Crown Victoria, 1955 Ford Fairlane '56 Vapid Slamvan Muscle Cars Steal 1950s Ford F-Series '65 Vapid Dominator Muscle Cars Steal, Other, Cheat Ford Mustang convertible (first generation) '67 Vapid Dominator Buggy Off-Road Vehicles Steal, Edition bonus 1967 Ford Mustang dune buggy '70 Vapid Ganado Muscle Cars Steal, Other, Edition bonus Ford Ranchero, Mercury Cougar '70 Vapid Reclaimer Pickups Steal Ford F-Series (sixth generation) '70 Vapid Riata SUVs Steal, Reward Ford Bronco (sixth generation), Ford Bronco Concept by Bronco6G.com '98 Vapid Stanier Sedans Steal, Other Ford Crown Victoria Anarchist Dominator Standout: Ripped & Shredded Free spawn Ford Mustang convertible (first generation) AudaCity Sandk"
+      },
+      {
+       "q": "What real brand is Vapid based on?",
+       "a": "Ford. 46 of the 47 Vapid models with a known real-life match copy a Ford, the same way Rockstar has parodied real brands since GTA 3."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Vehicle maker"
+      ],
+      [
+       "Based on",
+       "Ford"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is Vapid a real brand?",
+       "a": "No. It is Rockstar's made-up brand, styled on Ford."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Tab: Every single car in GTA 6 and their real-life equivalents",
+   "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics"
+  },
+  {
+   "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
+   "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
+  },
+  {
+   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+   "url": "https://game8.jp/gta6/843851"
+  },
+  {
+   "name": "PowerPyx: GTA 6 How to Get Ultimate Edition Rewards",
+   "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Standout Vehicles List",
+   "url": "https://gameta.gg/gta6/vehicles/standout/"
+  },
+  {
+   "name": "vice-city.app: Vapid Dominator: GTA 6 vehicle, everything we know",
+   "url": "https://vice-city.app/vehicles/vapid-dominator"
+  }
+ ]
+}

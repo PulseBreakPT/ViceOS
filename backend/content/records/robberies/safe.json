@@ -74,7 +74,13 @@
        "Port Gellhorn",
        "6969"
       ]
-     ]
+     ],
+     "refs": {
+      "Port Gellhorn": [
+       "locations",
+       "port-gellhorn"
+      ]
+     }
     }
    ]
   },

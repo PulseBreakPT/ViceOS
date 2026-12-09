@@ -60,7 +60,11 @@
      "items": [
       {
        "title": "Dre'Quan Priest",
-       "meta": "Shares the most missions with him"
+       "meta": "Shares the most missions with him",
+       "ref": [
+        "characters",
+        "drequan-priest"
+       ]
       },
       {
        "title": "Jason Duval",

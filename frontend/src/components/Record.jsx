@@ -57,6 +57,9 @@ const Rows = ({ items, ordered, id }) => {
   );
 };
 
+const Ref = ({ r, children }) =>
+  r ? <Link to={entityPath({ category: r[0], slug: r[1] })} className="rec-link" data-testid={`record-link-${r[0]}-${r[1]}`}>{children}</Link> : children;
+
 const More = ({ n }) => (n ? <p className="xs mute m-0">+ {n} more at the source</p> : null);
 
 const tick_id = (tick, id, b) => `${b.key}`;
@@ -72,7 +75,7 @@ const Block = ({ b, id, tick }) => {
         <div className="rec-table no-scrollbar">
           <table>
             <thead><tr>{b.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
-            <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{TIER.test(c) ? <span className={`rec-tier rec-tier--${c}`}>{c}</span> : c}</td>)}</tr>)}</tbody>
+            <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{TIER.test(c) ? <span className={`rec-tier rec-tier--${c}`}>{c}</span> : <Ref r={b.refs?.[c]}>{c}</Ref>}</td>)}</tr>)}</tbody>
           </table>
         </div>
         <More n={b.more} />
@@ -85,7 +88,7 @@ const Block = ({ b, id, tick }) => {
         {b.items.map((g, i) => (
           <details key={g.name} className="rec-fold" open={i === 0}>
             <summary data-testid={`${id}-group-${slugify(g.name)}`}><span className="font-medium">{g.name}</span><span className="count">{g.count}</span><ChevronDown aria-hidden="true" /></summary>
-            <ul className="rec-prices">{g.rows.map(([k, v]) => <li key={k}><span>{k}</span><b>{v}</b></li>)}</ul>
+            <ul className="rec-prices">{g.rows.map(([k, v, r]) => <li key={k}><span><Ref r={r}>{k}</Ref></span><b>{v}</b></li>)}</ul>
           </details>
         ))}
       </div>

@@ -1,0 +1,86 @@
+{
+ "key": "radio",
+ "slug": "cocoteo-fm",
+ "name": "Cocoteo FM",
+ "kicker": null,
+ "summary": "Reggaeton, dembow · 30 songs El Martillo and La Gata",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/radio/cocoteo-fm",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Tracklist",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Amanece Anuel AA, Haze"
+      },
+      {
+       "title": "Otra Noche en Miami Bad Bunny"
+      },
+      {
+       "title": "EoO Bad Bunny"
+      },
+      {
+       "title": "Malvada Bb Trickz"
+      },
+      {
+       "title": "Dumbai CA7RIEL & Paco Amoroso"
+      },
+      {
+       "title": "Se Me Nota (Agarrame) (Prod by B-One) Chimbala, Omega"
+      },
+      {
+       "title": "Intocable Don a contact"
+      },
+      {
+       "title": "La Mamá de la Mamá El Alfa, CJ, Chael Produciendo, El Cherry Scom"
+      },
+      {
+       "title": "Nuestra Canción Elvis Crespo"
+      },
+      {
+       "title": "Pepas Farruko"
+      },
+      {
+       "title": "CHORRITO PA LAS ANIMAS FEID"
+      },
+      {
+       "title": "Besito Judeline"
+      }
+     ],
+     "more": 16
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Host",
+       "El Martillo and La Gata"
+      ],
+      [
+       "Voiced by",
+       "Bad Bunny (El Martillo); RaiNao (La Gata)"
+      ],
+      [
+       "Genre",
+       "Modern Latin (reggaeton, dembow, bachata, merengue)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Current Latin party music: reggaeton, dembow, bachata and more, plus a few 90s and 2000s classics."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}
