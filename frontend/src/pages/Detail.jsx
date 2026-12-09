@@ -1,3 +1,4 @@
+import { VehiclePhoto } from "@/components/VehiclePhoto";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { Eye, MapPin } from "lucide-react";
@@ -199,6 +200,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           <p className="xs mute m-0">{gallery[0].credit || "Rockstar Games edition imagery. The gallery shows the pictured edition configuration."}</p>
         </section>
       )}
+      <VehiclePhoto key={e.slug} entity={e} record={rec} />
       <RecordSections rec={story} />
       {!story && <p className="sm soft m-0">No verified vehicle guide.</p>}
       {vehicleReference}
