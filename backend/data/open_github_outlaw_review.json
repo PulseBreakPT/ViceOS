@@ -1,0 +1,3662 @@
+{
+  "provider": "outlawdb",
+  "revision": "ed23b877eae7897554fef8edd09a48235535c746",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "scope": "Pre-release source identity index; reference only, no statistics, images or automatic publication.",
+  "datasets": [
+    {
+      "section": "businesses",
+      "source": "https://outlawdb.com/en/gta-6/businesses",
+      "attribution": "Data from outlawdb (https://outlawdb.com/en/gta-6/businesses), derived from GTA Wiki, CC BY-SA 3.0.",
+      "generated": "2026-09-13T11:52:20.109Z",
+      "rows": [
+        {
+          "slug": "24-7",
+          "name": "24/7",
+          "wikiUrl": "https://gta.fandom.com/wiki/24%2F7_(HD_Universe)"
+        },
+        {
+          "slug": "420-rolling-papers",
+          "name": "420 Rolling Papers",
+          "wikiUrl": "https://gta.fandom.com/wiki/420_Rolling_Papers"
+        },
+        {
+          "slug": "after-shaft",
+          "name": "After Shaft",
+          "wikiUrl": "https://gta.fandom.com/wiki/After_Shaft"
+        },
+        {
+          "slug": "air-herler",
+          "name": "Air Herler",
+          "wikiUrl": "https://gta.fandom.com/wiki/Air_Herler"
+        },
+        {
+          "slug": "airaide",
+          "name": "Airaide",
+          "wikiUrl": "https://gta.fandom.com/wiki/Airaide"
+        },
+        {
+          "slug": "airgator-airboats",
+          "name": "Airgator Airboats",
+          "wikiUrl": "https://gta.fandom.com/wiki/Airgator_Airboats"
+        },
+        {
+          "slug": "albany",
+          "name": "Albany",
+          "wikiUrl": "https://gta.fandom.com/wiki/Albany"
+        },
+        {
+          "slug": "allied-crystal",
+          "name": "Allied Crystal",
+          "wikiUrl": "https://gta.fandom.com/wiki/Allied_Crystal"
+        },
+        {
+          "slug": "alpha",
+          "name": "Alpha",
+          "wikiUrl": "https://gta.fandom.com/wiki/Alpha_(sports_store_chain)"
+        },
+        {
+          "slug": "ambrosia-county-sheriff",
+          "name": "Ambrosia County Sheriff",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ambrosia_County_Sheriff"
+        },
+        {
+          "slug": "american-football-federation",
+          "name": "American Football Federation",
+          "wikiUrl": "https://gta.fandom.com/wiki/American_Football_Federation"
+        },
+        {
+          "slug": "ammu-nation",
+          "name": "Ammu-Nation",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ammu-Nation_(HD_Universe)"
+        },
+        {
+          "slug": "annis",
+          "name": "Annis",
+          "wikiUrl": "https://gta.fandom.com/wiki/Annis"
+        },
+        {
+          "slug": "arrow-gasoline",
+          "name": "Arrow Gasoline",
+          "wikiUrl": "https://gta.fandom.com/wiki/Arrow_Gasoline"
+        },
+        {
+          "slug": "artek",
+          "name": "Artek",
+          "wikiUrl": "https://gta.fandom.com/wiki/Artek"
+        },
+        {
+          "slug": "atomic",
+          "name": "Atomic",
+          "wikiUrl": "https://gta.fandom.com/wiki/Atomic"
+        },
+        {
+          "slug": "autograph",
+          "name": "Autograph",
+          "wikiUrl": "https://gta.fandom.com/wiki/Autograph"
+        },
+        {
+          "slug": "backside-skateboards",
+          "name": "Backside Skateboards",
+          "wikiUrl": "https://gta.fandom.com/wiki/Backside_Skateboards"
+        },
+        {
+          "slug": "ballfin",
+          "name": "Ballfin",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ballfin"
+        },
+        {
+          "slug": "beast",
+          "name": "Beast",
+          "wikiUrl": "https://gta.fandom.com/wiki/Beast_(brand)"
+        },
+        {
+          "slug": "benedict-light-beer",
+          "name": "Benedict Light Beer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Benedict_Light_Beer"
+        },
+        {
+          "slug": "benefactor",
+          "name": "Benefactor",
+          "wikiUrl": "https://gta.fandom.com/wiki/Benefactor"
+        },
+        {
+          "slug": "bilgeco",
+          "name": "Bilgeco",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bilgeco"
+        },
+        {
+          "slug": "bite",
+          "name": "Bite!",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bite!"
+        },
+        {
+          "slug": "blarneys-stout",
+          "name": "Blarneys Stout",
+          "wikiUrl": "https://gta.fandom.com/wiki/Blarneys_Stout"
+        },
+        {
+          "slug": "blick",
+          "name": "Blick",
+          "wikiUrl": "https://gta.fandom.com/wiki/Blick"
+        },
+        {
+          "slug": "bobby-hurricanes",
+          "name": "Bobby Hurricane's",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bobby_Hurricane's"
+        },
+        {
+          "slug": "bocadillos",
+          "name": "Bocadillos",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bocadillos"
+        },
+        {
+          "slug": "boxtrax",
+          "name": "Boxtrax",
+          "wikiUrl": "https://gta.fandom.com/wiki/Boxtrax"
+        },
+        {
+          "slug": "bravado",
+          "name": "Bravado",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bravado"
+        },
+        {
+          "slug": "brute",
+          "name": "Brute",
+          "wikiUrl": "https://gta.fandom.com/wiki/Brute_(HD_Universe)"
+        },
+        {
+          "slug": "buckingham",
+          "name": "Buckingham",
+          "wikiUrl": "https://gta.fandom.com/wiki/Buckingham"
+        },
+        {
+          "slug": "callus",
+          "name": "Callus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Callus"
+        },
+        {
+          "slug": "canis",
+          "name": "Canis",
+          "wikiUrl": "https://gta.fandom.com/wiki/Canis"
+        },
+        {
+          "slug": "capo",
+          "name": "Capo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Capo_(manufacturer)"
+        },
+        {
+          "slug": "cerveza-barracho",
+          "name": "Cerveza Barracho",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cerveza_Barracho"
+        },
+        {
+          "slug": "cerveza-lavazas",
+          "name": "Cerveza Lavazas",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lavazas"
+        },
+        {
+          "slug": "chaceys",
+          "name": "Chacey's",
+          "wikiUrl": "https://gta.fandom.com/wiki/Chacey's"
+        },
+        {
+          "slug": "chepalle",
+          "name": "Chepalle",
+          "wikiUrl": "https://gta.fandom.com/wiki/Chepalle"
+        },
+        {
+          "slug": "cherenkov-vodka",
+          "name": "Cherenkov Vodka",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cherenkov_Vodka"
+        },
+        {
+          "slug": "classique",
+          "name": "Classique",
+          "wikiUrl": "https://gta.fandom.com/wiki/Classique"
+        },
+        {
+          "slug": "conglomerated-national-television",
+          "name": "Conglomerated National Television",
+          "wikiUrl": "https://gta.fandom.com/wiki/Conglomerated_National_Television"
+        },
+        {
+          "slug": "crest-kayaks",
+          "name": "Crest Kayaks",
+          "wikiUrl": "https://gta.fandom.com/wiki/Crest_Kayaks"
+        },
+        {
+          "slug": "crowex",
+          "name": "Crowex",
+          "wikiUrl": "https://gta.fandom.com/wiki/Crowex"
+        },
+        {
+          "slug": "daewang",
+          "name": "Daewang",
+          "wikiUrl": "https://gta.fandom.com/wiki/Daewang"
+        },
+        {
+          "slug": "declasse",
+          "name": "Declasse",
+          "wikiUrl": "https://gta.fandom.com/wiki/Declasse"
+        },
+        {
+          "slug": "demonoil",
+          "name": "Demonoil",
+          "wikiUrl": "https://gta.fandom.com/wiki/Demonoil"
+        },
+        {
+          "slug": "dignity",
+          "name": "Dignity",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dignity_(brand)"
+        },
+        {
+          "slug": "dinka",
+          "name": "Dinka",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dinka"
+        },
+        {
+          "slug": "dreich",
+          "name": "Dreich",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dreich"
+        },
+        {
+          "slug": "dreyfuss-productions",
+          "name": "Dreyfuss Productions",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dreyfuss_Productions"
+        },
+        {
+          "slug": "duke-arms-company",
+          "name": "Duke Arms Company",
+          "wikiUrl": "https://gta.fandom.com/wiki/Duke_Arms_Company"
+        },
+        {
+          "slug": "dundreary",
+          "name": "Dundreary",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dundreary"
+        },
+        {
+          "slug": "ecola",
+          "name": "eCola",
+          "wikiUrl": "https://gta.fandom.com/wiki/ECola_(HD_Universe)"
+        },
+        {
+          "slug": "emperor-motors",
+          "name": "Emperor Motors",
+          "wikiUrl": "https://gta.fandom.com/wiki/Emperor_(manufacturer)"
+        },
+        {
+          "slug": "enus",
+          "name": "Enus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Enus"
+        },
+        {
+          "slug": "eris",
+          "name": "Eris",
+          "wikiUrl": "https://gta.fandom.com/wiki/Eris_(HD_Universe)"
+        },
+        {
+          "slug": "facade",
+          "name": "Facade",
+          "wikiUrl": "https://gta.fandom.com/wiki/Facade"
+        },
+        {
+          "slug": "farshtunken-international",
+          "name": "Farshtunken International",
+          "wikiUrl": "https://gta.fandom.com/wiki/Farshtunken_International"
+        },
+        {
+          "slug": "ferruccio-tucci",
+          "name": "Ferruccio Tucci",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ferruccio_Tucci"
+        },
+        {
+          "slug": "final-chapter-motorcycle-club",
+          "name": "Final Chapter Motorcycle Club",
+          "wikiUrl": "https://gta.fandom.com/wiki/Final_Chapter_MC"
+        },
+        {
+          "slug": "fizzazz",
+          "name": "FizzAzz",
+          "wikiUrl": "https://gta.fandom.com/wiki/FizzAzz"
+        },
+        {
+          "slug": "flaming-os",
+          "name": "Flaming-Os",
+          "wikiUrl": "https://gta.fandom.com/wiki/Flaming-Os"
+        },
+        {
+          "slug": "flow-water",
+          "name": "Flow Water",
+          "wikiUrl": "https://gta.fandom.com/wiki/Flow_Water"
+        },
+        {
+          "slug": "fruit",
+          "name": "Fruit",
+          "wikiUrl": "https://gta.fandom.com/wiki/Fruit_(HD_Universe)"
+        },
+        {
+          "slug": "gainz",
+          "name": "Gainz",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gainz"
+        },
+        {
+          "slug": "gallivanter",
+          "name": "Gallivanter",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gallivanter"
+        },
+        {
+          "slug": "gas-stop",
+          "name": "Gas Stop",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gas_Stop"
+        },
+        {
+          "slug": "globe-oil",
+          "name": "Globe Oil",
+          "wikiUrl": "https://gta.fandom.com/wiki/Globe_Oil"
+        },
+        {
+          "slug": "gopostal",
+          "name": "GoPostal",
+          "wikiUrl": "https://gta.fandom.com/wiki/GoPostal"
+        },
+        {
+          "slug": "gorge",
+          "name": "Gorge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gorge_(brand)"
+        },
+        {
+          "slug": "grease-nation",
+          "name": "Grease Nation",
+          "wikiUrl": "https://gta.fandom.com/wiki/Grease_Nation"
+        },
+        {
+          "slug": "grotti-automobile",
+          "name": "Grotti Automobile",
+          "wikiUrl": "https://gta.fandom.com/wiki/Grotti_(HD_Universe)"
+        },
+        {
+          "slug": "guffy",
+          "name": "Güffy",
+          "wikiUrl": "https://gta.fandom.com/wiki/G%C3%BCffy"
+        },
+        {
+          "slug": "halt",
+          "name": "Halt",
+          "wikiUrl": "https://gta.fandom.com/wiki/Halt"
+        },
+        {
+          "slug": "hawx",
+          "name": "Hawx",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hawx"
+        },
+        {
+          "slug": "hinterland",
+          "name": "Hinterland",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hinterland"
+        },
+        {
+          "slug": "hornys-burgers",
+          "name": "Horny's Burgers",
+          "wikiUrl": "https://gta.fandom.com/wiki/Horny's_Burgers"
+        },
+        {
+          "slug": "household-order-bin-operations-inc",
+          "name": "Household Order Bin Operations Inc.",
+          "wikiUrl": "https://gta.fandom.com/wiki/Household_Order_Bin_Operations"
+        },
+        {
+          "slug": "hvy",
+          "name": "HVY",
+          "wikiUrl": "https://gta.fandom.com/wiki/HVY"
+        },
+        {
+          "slug": "imponte",
+          "name": "Imponte",
+          "wikiUrl": "https://gta.fandom.com/wiki/Imponte_(HD_Universe)"
+        },
+        {
+          "slug": "impure",
+          "name": "Impure",
+          "wikiUrl": "https://gta.fandom.com/wiki/Impure"
+        },
+        {
+          "slug": "invetero",
+          "name": "Invetero",
+          "wikiUrl": "https://gta.fandom.com/wiki/Invetero"
+        },
+        {
+          "slug": "jack-of-hearts",
+          "name": "Jack of Hearts",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jack_of_Hearts"
+        },
+        {
+          "slug": "jacked",
+          "name": "Jacked",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jacked"
+        },
+        {
+          "slug": "jesters",
+          "name": "Jester's",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jester's"
+        },
+        {
+          "slug": "jetsam",
+          "name": "Jetsam",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jetsam"
+        },
+        {
+          "slug": "jobuilt",
+          "name": "JoBuilt",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jobuilt"
+        },
+        {
+          "slug": "john-samuels",
+          "name": "John Samuels",
+          "wikiUrl": "https://gta.fandom.com/wiki/John_Samuels"
+        },
+        {
+          "slug": "karin",
+          "name": "Karin",
+          "wikiUrl": "https://gta.fandom.com/wiki/Karin"
+        },
+        {
+          "slug": "kinetline",
+          "name": "Kinetline",
+          "wikiUrl": "https://gta.fandom.com/wiki/Kinetline"
+        },
+        {
+          "slug": "kowalski",
+          "name": "Kowalski",
+          "wikiUrl": "https://gta.fandom.com/wiki/Kowalski"
+        },
+        {
+          "slug": "lampadati",
+          "name": "Lampadati",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lampadati"
+        },
+        {
+          "slug": "lando-corp",
+          "name": "Lando-Corp",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lando-Corp"
+        },
+        {
+          "slug": "leonard-county-sheriff",
+          "name": "Leonard County Sheriff",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leonard_County_Sheriff"
+        },
+        {
+          "slug": "leonida-department-of-corrections",
+          "name": "Leonida Department of Corrections",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leonida_Department_of_Corrections"
+        },
+        {
+          "slug": "leonida-lottery",
+          "name": "Leonida Lottery",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leonida_Lottery"
+        },
+        {
+          "slug": "liberty-city-cycles",
+          "name": "Liberty City Cycles",
+          "wikiUrl": "https://gta.fandom.com/wiki/Liberty_City_Cycles"
+        },
+        {
+          "slug": "limit",
+          "name": "Limit",
+          "wikiUrl": "https://gta.fandom.com/wiki/Limit"
+        },
+        {
+          "slug": "limited-gasoline",
+          "name": "Limited Gasoline",
+          "wikiUrl": "https://gta.fandom.com/wiki/Limited_Gasoline"
+        },
+        {
+          "slug": "lobon-sportswear",
+          "name": "Lobon Sportswear",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lobon_Sportswear"
+        },
+        {
+          "slug": "logger",
+          "name": "Logger",
+          "wikiUrl": "https://gta.fandom.com/wiki/Logger_Beer"
+        },
+        {
+          "slug": "lombank",
+          "name": "Lombank",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lombank"
+        },
+        {
+          "slug": "lpl",
+          "name": "LPL",
+          "wikiUrl": "https://gta.fandom.com/wiki/LPL"
+        },
+        {
+          "slug": "lu-83",
+          "name": "LU-83",
+          "wikiUrl": "https://gta.fandom.com/wiki/LU-83"
+        },
+        {
+          "slug": "lucky-plucker",
+          "name": "Lucky Plucker",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lucky_Plucker"
+        },
+        {
+          "slug": "lucre",
+          "name": "Lucré",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lucr%C3%A9"
+        },
+        {
+          "slug": "lure-predator",
+          "name": "Lure Predator",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lure_Predator"
+        },
+        {
+          "slug": "lure-reel",
+          "name": "Lure & Reel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lure_%26_Reel"
+        },
+        {
+          "slug": "maibatsu-corporation",
+          "name": "Maibatsu Corporation",
+          "wikiUrl": "https://gta.fandom.com/wiki/Maibatsu_Corporation_(HD_Universe)"
+        },
+        {
+          "slug": "mammoth",
+          "name": "Mammoth",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mammoth"
+        },
+        {
+          "slug": "manman",
+          "name": "Manman",
+          "wikiUrl": "https://gta.fandom.com/wiki/Manman"
+        },
+        {
+          "slug": "marbles",
+          "name": "Marbles",
+          "wikiUrl": "https://gta.fandom.com/wiki/Marbles"
+        },
+        {
+          "slug": "mega-noticias",
+          "name": "Mega Noticias",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mega_Noticias"
+        },
+        {
+          "slug": "megamundo",
+          "name": "Megamundo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Megamundo"
+        },
+        {
+          "slug": "mid",
+          "name": "MID",
+          "wikiUrl": "https://gta.fandom.com/wiki/MID"
+        },
+        {
+          "slug": "misfire-games",
+          "name": "Misfire Games",
+          "wikiUrl": "https://gta.fandom.com/wiki/Misfire_Games"
+        },
+        {
+          "slug": "mtl",
+          "name": "MTL",
+          "wikiUrl": "https://gta.fandom.com/wiki/MTL"
+        },
+        {
+          "slug": "music-entertainment-television",
+          "name": "Music Entertainment Television",
+          "wikiUrl": "https://gta.fandom.com/wiki/MeTV"
+        },
+        {
+          "slug": "nagasaki",
+          "name": "Nagasaki",
+          "wikiUrl": "https://gta.fandom.com/wiki/Nagasaki"
+        },
+        {
+          "slug": "navitrak",
+          "name": "Navitrak",
+          "wikiUrl": "https://gta.fandom.com/wiki/Navitrak"
+        },
+        {
+          "slug": "neds",
+          "name": "NEDS",
+          "wikiUrl": "https://gta.fandom.com/wiki/Nitrous_Enhanced_Drive_Systems"
+        },
+        {
+          "slug": "obey",
+          "name": "Obey",
+          "wikiUrl": "https://gta.fandom.com/wiki/Obey"
+        },
+        {
+          "slug": "ocelot",
+          "name": "Ocelot",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ocelot"
+        },
+        {
+          "slug": "oilio",
+          "name": "oilio",
+          "wikiUrl": "https://gta.fandom.com/wiki/Oilio"
+        },
+        {
+          "slug": "old-gen",
+          "name": "Old Gen",
+          "wikiUrl": "https://gta.fandom.com/wiki/Old_Gen"
+        },
+        {
+          "slug": "only-raw-records",
+          "name": "Only Raw Records",
+          "wikiUrl": "https://gta.fandom.com/wiki/Only_Raw_Records"
+        },
+        {
+          "slug": "ono",
+          "name": "ONO",
+          "wikiUrl": "https://gta.fandom.com/wiki/ONO"
+        },
+        {
+          "slug": "patriot-beer",
+          "name": "Patriot Beer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Patriot_Beer"
+        },
+        {
+          "slug": "pegassi",
+          "name": "Pegassi",
+          "wikiUrl": "https://gta.fandom.com/wiki/Pegassi"
+        },
+        {
+          "slug": "perseus",
+          "name": "Perseus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Perseus"
+        },
+        {
+          "slug": "pfister",
+          "name": "Pfister",
+          "wikiUrl": "https://gta.fandom.com/wiki/Pfister_(HD_Universe)"
+        },
+        {
+          "slug": "phat-chips",
+          "name": "Phat Chips",
+          "wikiUrl": "https://gta.fandom.com/wiki/Phat_Chips"
+        },
+        {
+          "slug": "phix",
+          "name": "Phix",
+          "wikiUrl": "https://gta.fandom.com/wiki/Phix"
+        },
+        {
+          "slug": "pi-wasser",
+          "name": "Pißwasser",
+          "wikiUrl": "https://gta.fandom.com/wiki/Pi%C3%9Fwasser"
+        },
+        {
+          "slug": "pilok",
+          "name": "Pîlok",
+          "wikiUrl": "https://gta.fandom.com/wiki/P%C3%AElok"
+        },
+        {
+          "slug": "pindayho-cerveza",
+          "name": "Pindayho Cerveza",
+          "wikiUrl": "https://gta.fandom.com/wiki/Pindayho_Cerveza"
+        },
+        {
+          "slug": "port-gellhorn-police-department",
+          "name": "Port Gellhorn Police Department",
+          "wikiUrl": "https://gta.fandom.com/wiki/Port_Gellhorn_Police_Department"
+        },
+        {
+          "slug": "principe",
+          "name": "Principe",
+          "wikiUrl": "https://gta.fandom.com/wiki/Principe"
+        },
+        {
+          "slug": "protection-of-animals-controlled-hunting",
+          "name": "Protection of Animals & Controlled Hunting",
+          "wikiUrl": "https://gta.fandom.com/wiki/Protection_of_Animals_%26_Controlled_Hunting"
+        },
+        {
+          "slug": "pussycat",
+          "name": "Pussycat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Pussycat"
+        },
+        {
+          "slug": "quickshop",
+          "name": "Quickshop",
+          "wikiUrl": "https://gta.fandom.com/wiki/Quickshop"
+        },
+        {
+          "slug": "ragga-rum",
+          "name": "Ragga Rum",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ragga_Rum"
+        },
+        {
+          "slug": "rearwall",
+          "name": "Rearwall",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rearwall"
+        },
+        {
+          "slug": "redwood-cigarettes",
+          "name": "Redwood Cigarettes",
+          "wikiUrl": "https://gta.fandom.com/wiki/Redwood_Cigarettes"
+        },
+        {
+          "slug": "resaca-extra",
+          "name": "Resaca Extra",
+          "wikiUrl": "https://gta.fandom.com/wiki/Resaca_Extra"
+        },
+        {
+          "slug": "richards-majestic-productions",
+          "name": "Richards Majestic Productions",
+          "wikiUrl": "https://gta.fandom.com/wiki/Richards_Majestic_Productions"
+        },
+        {
+          "slug": "ride-out-customs",
+          "name": "Ride Out Customs",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ride_Out_Customs"
+        },
+        {
+          "slug": "rimm-paint",
+          "name": "Rimm Paint",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rimm_Paint"
+        },
+        {
+          "slug": "rollocks-outboards",
+          "name": "Rollocks Outboards",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rollocks_Outboards"
+        },
+        {
+          "slug": "sahara",
+          "name": "Sahara",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sahara"
+        },
+        {
+          "slug": "san4san",
+          "name": "San4San",
+          "wikiUrl": "https://gta.fandom.com/wiki/San4San"
+        },
+        {
+          "slug": "sauerbreys",
+          "name": "Sauerbrey's",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sauerbrey's"
+        },
+        {
+          "slug": "schlott-construction",
+          "name": "Schlott Construction",
+          "wikiUrl": "https://gta.fandom.com/wiki/Schlott_Construction"
+        },
+        {
+          "slug": "schyster",
+          "name": "Schyster",
+          "wikiUrl": "https://gta.fandom.com/wiki/Schyster"
+        },
+        {
+          "slug": "sera",
+          "name": "SERA",
+          "wikiUrl": "https://gta.fandom.com/wiki/SERA"
+        },
+        {
+          "slug": "sessanta-nove",
+          "name": "Sessanta Nove",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sessanta_Nove"
+        },
+        {
+          "slug": "shark",
+          "name": "Shark",
+          "wikiUrl": "https://gta.fandom.com/wiki/Shark_(company)"
+        },
+        {
+          "slug": "shitzu",
+          "name": "Shitzu",
+          "wikiUrl": "https://gta.fandom.com/wiki/Shitzu"
+        },
+        {
+          "slug": "shorefront",
+          "name": "Shorefront",
+          "wikiUrl": "https://gta.fandom.com/wiki/Shorefront"
+        },
+        {
+          "slug": "shrewsbury",
+          "name": "Shrewsbury",
+          "wikiUrl": "https://gta.fandom.com/wiki/Shrewsbury"
+        },
+        {
+          "slug": "sinfrontera-national-bank",
+          "name": "Sinfrontera National Bank",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sinfrontera_National_Bank"
+        },
+        {
+          "slug": "skala",
+          "name": "Skala",
+          "wikiUrl": "https://gta.fandom.com/wiki/Skala"
+        },
+        {
+          "slug": "sol-sisters",
+          "name": "Sol Sisters",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sol_Sisters"
+        },
+        {
+          "slug": "sound4sound-studio",
+          "name": "Sound4Sound Studio",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sound4Sound"
+        },
+        {
+          "slug": "speedophile",
+          "name": "Speedophile",
+          "wikiUrl": "https://gta.fandom.com/wiki/Speedophile"
+        },
+        {
+          "slug": "stronghold-ammunition",
+          "name": "Stronghold Ammunition",
+          "wikiUrl": "https://gta.fandom.com/wiki/Stronghold_Ammunition"
+        },
+        {
+          "slug": "stronzo",
+          "name": "Stronzo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Stronzo"
+        },
+        {
+          "slug": "sumo",
+          "name": "Sumo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sumo"
+        },
+        {
+          "slug": "t-east",
+          "name": "T-East",
+          "wikiUrl": "https://gta.fandom.com/wiki/T-East"
+        },
+        {
+          "slug": "thaw",
+          "name": "Thaw",
+          "wikiUrl": "https://gta.fandom.com/wiki/Thaw"
+        },
+        {
+          "slug": "this-that",
+          "name": "This/That",
+          "wikiUrl": "https://gta.fandom.com/wiki/This%2FThat"
+        },
+        {
+          "slug": "tiny-frank",
+          "name": "Tiny Frank",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tiny_Frank"
+        },
+        {
+          "slug": "ubermacht",
+          "name": "Übermacht",
+          "wikiUrl": "https://gta.fandom.com/wiki/%C3%9Cbermacht"
+        },
+        {
+          "slug": "uncle-jacks-liquor",
+          "name": "Uncle Jack's Liquor",
+          "wikiUrl": "https://gta.fandom.com/wiki/Uncle_Jack's_Liquor"
+        },
+        {
+          "slug": "unnamed-attacker-group",
+          "name": "Unnamed Attacker group",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_Attacker_group"
+        },
+        {
+          "slug": "unnamed-highway-patrol-agency",
+          "name": "Highway patrol agency",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_highway_patrol_agency"
+        },
+        {
+          "slug": "unnamed-rail-service",
+          "name": "Rail service",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_rail_service"
+        },
+        {
+          "slug": "val-de-grace",
+          "name": "Val-de-Grâce",
+          "wikiUrl": "https://gta.fandom.com/wiki/Val-de-Gr%C3%A2ce"
+        },
+        {
+          "slug": "vapeamin",
+          "name": "Vapeamin",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vapeamin"
+        },
+        {
+          "slug": "vapid-motor-company",
+          "name": "Vapid Motor Company",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vapid"
+        },
+        {
+          "slug": "vice-beach-police-department",
+          "name": "Vice Beach Police Department",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_Beach_Police_Department"
+        },
+        {
+          "slug": "vice-city-mambas",
+          "name": "Vice City Mambas",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Mambas_(HD_Universe)"
+        },
+        {
+          "slug": "vice-city-manatees",
+          "name": "Vice City Manatees",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Manatees"
+        },
+        {
+          "slug": "vice-city-metro-mule",
+          "name": "Vice City Metro Mule",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Metro_Mule"
+        },
+        {
+          "slug": "vice-city-narcos",
+          "name": "Vice City Narcos",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Narcos"
+        },
+        {
+          "slug": "vice-city-police-department",
+          "name": "Vice City Police Department",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Police_Department_(HD_Universe)"
+        },
+        {
+          "slug": "vice-dale-police-department",
+          "name": "Vice-Dale Police Department",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice-Dale_Police_Department"
+        },
+        {
+          "slug": "vinylism",
+          "name": "Vinylism",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vinylism"
+        },
+        {
+          "slug": "visit-leonida",
+          "name": "Visit Leonida",
+          "wikiUrl": "https://gta.fandom.com/wiki/Visit_Leonida"
+        },
+        {
+          "slug": "vulcar",
+          "name": "Vulcar",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vulcar"
+        },
+        {
+          "slug": "vulcar-marine",
+          "name": "Vulcar Marine",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vulcar_Marine"
+        },
+        {
+          "slug": "want",
+          "name": "Want",
+          "wikiUrl": "https://gta.fandom.com/wiki/Want"
+        },
+        {
+          "slug": "waste-transfer-services",
+          "name": "Waste Transfer Services",
+          "wikiUrl": "https://gta.fandom.com/wiki/Waste_Transfer_Services"
+        },
+        {
+          "slug": "we-have-shoes",
+          "name": "We Have Shoes",
+          "wikiUrl": "https://gta.fandom.com/wiki/We_Have_Shoes"
+        },
+        {
+          "slug": "western-company",
+          "name": "Western Company",
+          "wikiUrl": "https://gta.fandom.com/wiki/Western_Company"
+        },
+        {
+          "slug": "western-motorcycle-company",
+          "name": "Western Motorcycle Company",
+          "wikiUrl": "https://gta.fandom.com/wiki/Western_Motorcycle_Company"
+        },
+        {
+          "slug": "whatup",
+          "name": "WhatUp!",
+          "wikiUrl": "https://gta.fandom.com/wiki/WhatUp!"
+        },
+        {
+          "slug": "whirlwind-insurance",
+          "name": "Whirlwind Insurance",
+          "wikiUrl": "https://gta.fandom.com/wiki/Whirlwind_Insurance"
+        },
+        {
+          "slug": "whitewolf-knives-tools",
+          "name": "Whitewolf Knives & Tools",
+          "wikiUrl": "https://gta.fandom.com/wiki/Whitewolf"
+        },
+        {
+          "slug": "whiz-wireless-communication",
+          "name": "Whiz Wireless Communication",
+          "wikiUrl": "https://gta.fandom.com/wiki/Whiz"
+        },
+        {
+          "slug": "willard",
+          "name": "Willard",
+          "wikiUrl": "https://gta.fandom.com/wiki/Willard_(HD_Universe_manufacturer)"
+        },
+        {
+          "slug": "xero-gas",
+          "name": "Xero Gas",
+          "wikiUrl": "https://gta.fandom.com/wiki/Xero"
+        },
+        {
+          "slug": "yukon-tobacco-chew",
+          "name": "Yukon Tobacco Chew",
+          "wikiUrl": "https://gta.fandom.com/wiki/Yukon"
+        },
+        {
+          "slug": "zesta",
+          "name": "Zesta",
+          "wikiUrl": "https://gta.fandom.com/wiki/Zesta"
+        },
+        {
+          "slug": "zirconium",
+          "name": "Zirconium",
+          "wikiUrl": "https://gta.fandom.com/wiki/Zirconium"
+        }
+      ]
+    },
+    {
+      "section": "characters",
+      "source": "https://outlawdb.com/en/gta-6/characters",
+      "attribution": "Data from outlawdb (https://outlawdb.com/en/gta-6/characters), derived from GTA Wiki, CC BY-SA 3.0.",
+      "generated": "2026-09-13T11:52:10.277Z",
+      "rows": [
+        {
+          "slug": "andres-de-leon",
+          "name": "Andrés de León",
+          "wikiUrl": "https://gta.fandom.com/wiki/Andr%C3%A9s_de_Le%C3%B3n"
+        },
+        {
+          "slug": "bae-luxe",
+          "name": "Bae-Luxe",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bae-Luxe"
+        },
+        {
+          "slug": "boobie-ike",
+          "name": "Boobie Ike",
+          "wikiUrl": "https://gta.fandom.com/wiki/Boobie_Ike"
+        },
+        {
+          "slug": "brian-heder",
+          "name": "Brian Heder",
+          "wikiUrl": "https://gta.fandom.com/wiki/Brian_Heder"
+        },
+        {
+          "slug": "cal-hampton",
+          "name": "Cal Hampton",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cal_Hampton"
+        },
+        {
+          "slug": "dolls-of-destruction",
+          "name": "Dolls of Destruction",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dolls_of_Destruction"
+        },
+        {
+          "slug": "drequan-priest",
+          "name": "Dre'Quan Priest",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dre'Quan_Priest"
+        },
+        {
+          "slug": "dwnply",
+          "name": "DWNPLY",
+          "wikiUrl": "https://gta.fandom.com/wiki/DWNPLY"
+        },
+        {
+          "slug": "erin-henshaw",
+          "name": "Erin Henshaw",
+          "wikiUrl": "https://gta.fandom.com/wiki/Erin_Henshaw"
+        },
+        {
+          "slug": "jack-howitzer",
+          "name": "Jack Howitzer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jack_Howitzer_(HD_Universe)"
+        },
+        {
+          "slug": "jason-duval",
+          "name": "Jason Duval",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jason_Duval"
+        },
+        {
+          "slug": "kenny-brewster",
+          "name": "Kenny Brewster",
+          "wikiUrl": "https://gta.fandom.com/wiki/Kenny_Brewster"
+        },
+        {
+          "slug": "lori-heder",
+          "name": "Lori Heder",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lori_Heder"
+        },
+        {
+          "slug": "lucia-caminos",
+          "name": "Lucia Caminos",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lucia_Caminos"
+        },
+        {
+          "slug": "mendez",
+          "name": "Méndez",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mendez"
+        },
+        {
+          "slug": "petra-navarro",
+          "name": "Petra Navarro",
+          "wikiUrl": "https://gta.fandom.com/wiki/Petra_Navarro"
+        },
+        {
+          "slug": "phil",
+          "name": "Phil",
+          "wikiUrl": "https://gta.fandom.com/wiki/Phil_(GTA_VI)"
+        },
+        {
+          "slug": "raul-bautista",
+          "name": "Raul Bautista",
+          "wikiUrl": "https://gta.fandom.com/wiki/Raul_Bautista"
+        },
+        {
+          "slug": "raymond",
+          "name": "Raymond",
+          "wikiUrl": "https://gta.fandom.com/wiki/Raymond_(GTA_VI)"
+        },
+        {
+          "slug": "roxy",
+          "name": "Roxy",
+          "wikiUrl": "https://gta.fandom.com/wiki/Roxy"
+        },
+        {
+          "slug": "rudi",
+          "name": "Rudi",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rudi"
+        },
+        {
+          "slug": "stefanie-g",
+          "name": "Stefanie G.",
+          "wikiUrl": "https://gta.fandom.com/wiki/Stefanie"
+        },
+        {
+          "slug": "unnamed-corrections-officer",
+          "name": "Corrections officer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_corrections_officer"
+        },
+        {
+          "slug": "unnamed-hamlet-woman",
+          "name": "Hamlet woman",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Hamlet_woman"
+        },
+        {
+          "slug": "unnamed-leonida-impertinent",
+          "name": "Leonida impertinent",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Leonida_impertinent"
+        },
+        {
+          "slug": "valentina",
+          "name": "Valentina",
+          "wikiUrl": "https://gta.fandom.com/wiki/Valentina"
+        },
+        {
+          "slug": "wyman",
+          "name": "Wyman",
+          "wikiUrl": "https://gta.fandom.com/wiki/Wyman"
+        }
+      ]
+    },
+    {
+      "section": "places",
+      "source": "https://outlawdb.com/en/gta-6/places",
+      "attribution": "Data from outlawdb (https://outlawdb.com/en/gta-6/places), derived from GTA Wiki, CC BY-SA 3.0.",
+      "generated": "2026-09-13T11:52:20.045Z",
+      "rows": [
+        {
+          "slug": "allied-crystal-sugar-refinery",
+          "name": "Allied Crystal Sugar Refinery",
+          "wikiUrl": "https://gta.fandom.com/wiki/Allied_Crystal_Sugar_Refinery"
+        },
+        {
+          "slug": "ambrosia",
+          "name": "Ambrosia",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ambrosia"
+        },
+        {
+          "slug": "ambrosia-county",
+          "name": "Ambrosia County",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ambrosia_County"
+        },
+        {
+          "slug": "ambrosia-raceway-park",
+          "name": "Ambrosia Raceway Park",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ambrosia_Raceway_Park"
+        },
+        {
+          "slug": "animal-hospital-of-key-lento",
+          "name": "Animal Hospital of Key Lento",
+          "wikiUrl": "https://gta.fandom.com/wiki/Animal_Hospital_of_Key_Lento"
+        },
+        {
+          "slug": "archez-footwear-clothing",
+          "name": "Archez Footwear & Clothing",
+          "wikiUrl": "https://gta.fandom.com/wiki/Archez"
+        },
+        {
+          "slug": "archipelago",
+          "name": "Archipelago",
+          "wikiUrl": "https://gta.fandom.com/wiki/Archipelago_(GTA_VI)"
+        },
+        {
+          "slug": "atlantic-ocean",
+          "name": "Atlantic Ocean",
+          "wikiUrl": "https://gta.fandom.com/wiki/Atlantic_Ocean_(HD_Universe)"
+        },
+        {
+          "slug": "atlantis-hotel",
+          "name": "Atlantis Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Atlantis_Hotel"
+        },
+        {
+          "slug": "bayfront-heights",
+          "name": "Bayfront Heights",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bayfront_Heights"
+        },
+        {
+          "slug": "beacon-theater",
+          "name": "Beacon Theater",
+          "wikiUrl": "https://gta.fandom.com/wiki/Beacon_Theater_(GTA_VI)"
+        },
+        {
+          "slug": "belville",
+          "name": "Belville",
+          "wikiUrl": "https://gta.fandom.com/wiki/Belville"
+        },
+        {
+          "slug": "bite-house",
+          "name": "Bite House",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bite_House"
+        },
+        {
+          "slug": "boardwalk-hotel",
+          "name": "Boardwalk Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Boardwalk_Hotel"
+        },
+        {
+          "slug": "bocamar-bridge",
+          "name": "Bocamar Bridge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bocamar_Bridge"
+        },
+        {
+          "slug": "bohemia",
+          "name": "Bohemia",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bohemia"
+        },
+        {
+          "slug": "boone-speedway",
+          "name": "Boone Speedway",
+          "wikiUrl": "https://gta.fandom.com/wiki/Boone_Speedway"
+        },
+        {
+          "slug": "brians-boat-works-marina",
+          "name": "Brian's Boat Works & Marina",
+          "wikiUrl": "https://gta.fandom.com/wiki/Brian's_Boat_Works_%26_Marina"
+        },
+        {
+          "slug": "burnout-scooters",
+          "name": "Burnout Scooters",
+          "wikiUrl": "https://gta.fandom.com/wiki/Burnout_Scooters"
+        },
+        {
+          "slug": "capri",
+          "name": "Capri",
+          "wikiUrl": "https://gta.fandom.com/wiki/Capri"
+        },
+        {
+          "slug": "car-wash",
+          "name": "Car Wash",
+          "wikiUrl": "https://gta.fandom.com/wiki/Car_Wash_(Port_Gellhorn)"
+        },
+        {
+          "slug": "chips-body-shop",
+          "name": "Chip's Body Shop",
+          "wikiUrl": "https://gta.fandom.com/wiki/Chip's_Body_Shop"
+        },
+        {
+          "slug": "cipher-mall",
+          "name": "Cipher Mall",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cipher_Mall"
+        },
+        {
+          "slug": "city-of-vice",
+          "name": "City of Vice",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_(HD_Universe)"
+        },
+        {
+          "slug": "city-of-vice-beach",
+          "name": "City of Vice Beach",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_Beach_(HD_Universe)"
+        },
+        {
+          "slug": "cordelia-hotel",
+          "name": "Cordelia Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cordelia_Hotel"
+        },
+        {
+          "slug": "cortez-hotel",
+          "name": "Cortez Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cortez_Hotel"
+        },
+        {
+          "slug": "crescent",
+          "name": "Crescent",
+          "wikiUrl": "https://gta.fandom.com/wiki/Crescent_(GTA_VI)"
+        },
+        {
+          "slug": "crossroad-park-minimall",
+          "name": "Crossroad Park Minimall",
+          "wikiUrl": "https://gta.fandom.com/wiki/Crossroad_Park_Minimall"
+        },
+        {
+          "slug": "crosstown",
+          "name": "Crosstown",
+          "wikiUrl": "https://gta.fandom.com/wiki/Crosstown"
+        },
+        {
+          "slug": "daiquiri-republic",
+          "name": "Daiquiri Republic",
+          "wikiUrl": "https://gta.fandom.com/wiki/Daiquiri_Republic"
+        },
+        {
+          "slug": "delights-cabaret",
+          "name": "Delights Cabaret",
+          "wikiUrl": "https://gta.fandom.com/wiki/Delights"
+        },
+        {
+          "slug": "domed-hills",
+          "name": "Domed Hills",
+          "wikiUrl": "https://gta.fandom.com/wiki/Domed_Hills"
+        },
+        {
+          "slug": "dominion-hotel",
+          "name": "Dominion Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dominion_Hotel"
+        },
+        {
+          "slug": "downtown-vice-city",
+          "name": "Downtown Vice City",
+          "wikiUrl": "https://gta.fandom.com/wiki/Downtown_Vice_City_(HD_Universe)"
+        },
+        {
+          "slug": "draper-island",
+          "name": "Draper Island",
+          "wikiUrl": "https://gta.fandom.com/wiki/Draper_Island"
+        },
+        {
+          "slug": "e-eagle",
+          "name": "E. Eagle",
+          "wikiUrl": "https://gta.fandom.com/wiki/E._Eagle"
+        },
+        {
+          "slug": "east-key",
+          "name": "East Key",
+          "wikiUrl": "https://gta.fandom.com/wiki/East_Key"
+        },
+        {
+          "slug": "easy-inn",
+          "name": "Easy Inn",
+          "wikiUrl": "https://gta.fandom.com/wiki/Easy_Inn"
+        },
+        {
+          "slug": "ekanfinaka",
+          "name": "Ekanfinaka",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ekanfinaka"
+        },
+        {
+          "slug": "firefly-plaza",
+          "name": "Firefly Plaza",
+          "wikiUrl": "https://gta.fandom.com/wiki/Firefly_Plaza"
+        },
+        {
+          "slug": "fleeca-field",
+          "name": "Fleeca Field",
+          "wikiUrl": "https://gta.fandom.com/wiki/Fleeca_Field"
+        },
+        {
+          "slug": "gellhorn-international-raceway",
+          "name": "Gellhorn International Raceway",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gellhorn_International_Raceway"
+        },
+        {
+          "slug": "gellhorn-roadhouse",
+          "name": "Gellhorn Roadhouse",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gellhorn_Roadhouse"
+        },
+        {
+          "slug": "grassrivers",
+          "name": "Grassrivers",
+          "wikiUrl": "https://gta.fandom.com/wiki/Grassrivers"
+        },
+        {
+          "slug": "gulf-of-mexico",
+          "name": "Gulf of Mexico",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gulf_of_Mexico"
+        },
+        {
+          "slug": "haitian-american-cultural-center",
+          "name": "Haitian-American Cultural Center",
+          "wikiUrl": "https://gta.fandom.com/wiki/Haitian-American_Cultural_Center"
+        },
+        {
+          "slug": "hamlet",
+          "name": "Hamlet",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hamlet"
+        },
+        {
+          "slug": "hamlet-water-tower",
+          "name": "Hamlet Water Tower",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hamlet_Water_Tower"
+        },
+        {
+          "slug": "hanks-waffles",
+          "name": "Hanks Waffles",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hanks_Waffles"
+        },
+        {
+          "slug": "happy-nails",
+          "name": "Happy Nails",
+          "wikiUrl": "https://gta.fandom.com/wiki/Happy_Nails"
+        },
+        {
+          "slug": "hoodwinks-bar",
+          "name": "Hoodwinks Bar",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hoodwinks_Bar"
+        },
+        {
+          "slug": "hotel-dixon",
+          "name": "Hotel Dixon",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hotel_Dixon"
+        },
+        {
+          "slug": "hotel-valetta",
+          "name": "Hotel Valetta",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hotel_Valetta"
+        },
+        {
+          "slug": "jeudys-food-depot",
+          "name": "Jeudy's Food Depot",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jeudy's_Food_Depot"
+        },
+        {
+          "slug": "kelly-county",
+          "name": "Kelly County",
+          "wikiUrl": "https://gta.fandom.com/wiki/Kelly_County"
+        },
+        {
+          "slug": "key-lento",
+          "name": "Key Lento",
+          "wikiUrl": "https://gta.fandom.com/wiki/Key_Lento"
+        },
+        {
+          "slug": "key-lento-safehouse",
+          "name": "Key Lento Safehouse",
+          "wikiUrl": "https://gta.fandom.com/wiki/Key_Lento_Safehouse"
+        },
+        {
+          "slug": "la-perle",
+          "name": "La Perle",
+          "wikiUrl": "https://gta.fandom.com/wiki/La_Perle"
+        },
+        {
+          "slug": "la-perle-caribbean-market",
+          "name": "La Perle Caribbean Market",
+          "wikiUrl": "https://gta.fandom.com/wiki/La_Perle_Caribbean_Market"
+        },
+        {
+          "slug": "lake-leonida",
+          "name": "Lake Leonida",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lake_Leonida"
+        },
+        {
+          "slug": "leaf-links",
+          "name": "Leaf Links",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leaf_Links_(HD_Universe)"
+        },
+        {
+          "slug": "leonard-county",
+          "name": "Leonard County",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leonard_County"
+        },
+        {
+          "slug": "leonida-keys",
+          "name": "Leonida Keys",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leonida_Keys"
+        },
+        {
+          "slug": "leonida-penitentiary",
+          "name": "Leonida Penitentiary",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leonida_Penitentiary"
+        },
+        {
+          "slug": "little-cuba",
+          "name": "Little Cuba",
+          "wikiUrl": "https://gta.fandom.com/wiki/Little_Cuba"
+        },
+        {
+          "slug": "lombank-building",
+          "name": "Lombank Building",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lombank_Building_(GTA_VI)"
+        },
+        {
+          "slug": "lous",
+          "name": "Lou's",
+          "wikiUrl": "https://gta.fandom.com/wiki/Lou's"
+        },
+        {
+          "slug": "malibu-club",
+          "name": "Malibu Club",
+          "wikiUrl": "https://gta.fandom.com/wiki/Malibu_Club_(HD_Universe)"
+        },
+        {
+          "slug": "marco-wholesale-footwear",
+          "name": "Marco Wholesale Footwear",
+          "wikiUrl": "https://gta.fandom.com/wiki/Marco_Wholesale_Footwear"
+        },
+        {
+          "slug": "mariana-county",
+          "name": "Mariana County",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mariana_County"
+        },
+        {
+          "slug": "masons-shrimp-shack",
+          "name": "Mason's Shrimp Shack",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mason's_Shrimp_Shack"
+        },
+        {
+          "slug": "megamundo-building",
+          "name": "Megamundo Building",
+          "wikiUrl": "https://gta.fandom.com/wiki/Megamundo_Building"
+        },
+        {
+          "slug": "mount-kalaga-national-park",
+          "name": "Mount Kalaga National Park",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mount_Kalaga_National_Park"
+        },
+        {
+          "slug": "navaro-shipping-terminal",
+          "name": "Navaro Shipping Terminal",
+          "wikiUrl": "https://gta.fandom.com/wiki/Navaro_Shipping_Terminal"
+        },
+        {
+          "slug": "neptune-hotel",
+          "name": "Neptune Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Neptune_Hotel"
+        },
+        {
+          "slug": "nine1nine",
+          "name": "NINE1NINE",
+          "wikiUrl": "https://gta.fandom.com/wiki/NINE1NINE"
+        },
+        {
+          "slug": "north-beaches",
+          "name": "North Beaches",
+          "wikiUrl": "https://gta.fandom.com/wiki/North_Beaches"
+        },
+        {
+          "slug": "ocean-beach",
+          "name": "Ocean Beach",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ocean_Beach_(HD_Universe)"
+        },
+        {
+          "slug": "ocean-view-hotel",
+          "name": "Ocean View Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ocean_View_Hotel_(HD_Universe)"
+        },
+        {
+          "slug": "peacock-bay",
+          "name": "Peacock Bay",
+          "wikiUrl": "https://gta.fandom.com/wiki/Peacock_Bay"
+        },
+        {
+          "slug": "peewees",
+          "name": "Peewees",
+          "wikiUrl": "https://gta.fandom.com/wiki/Peewees"
+        },
+        {
+          "slug": "port-gellhorn",
+          "name": "Port Gellhorn",
+          "wikiUrl": "https://gta.fandom.com/wiki/Port_Gellhorn"
+        },
+        {
+          "slug": "port-gellhorn-pawn-gun",
+          "name": "Port Gellhorn Pawn & Gun",
+          "wikiUrl": "https://gta.fandom.com/wiki/Port_Gellhorn_Pawn_%26_Gun"
+        },
+        {
+          "slug": "portvicecity",
+          "name": "PortViceCity",
+          "wikiUrl": "https://gta.fandom.com/wiki/PortViceCity"
+        },
+        {
+          "slug": "rattlers",
+          "name": "Rattlers",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rattlers"
+        },
+        {
+          "slug": "redhill",
+          "name": "Redhill",
+          "wikiUrl": "https://gta.fandom.com/wiki/Redhill"
+        },
+        {
+          "slug": "rialto-islands",
+          "name": "Rialto Islands",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rialto_Islands"
+        },
+        {
+          "slug": "rockridge",
+          "name": "Rockridge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rockridge"
+        },
+        {
+          "slug": "rockridge-community-resource-center",
+          "name": "Rockridge Community Resource Center",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rockridge_Community_Resource_Center"
+        },
+        {
+          "slug": "sahara-arena",
+          "name": "Sahara Arena",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sahara_Arena"
+        },
+        {
+          "slug": "seahorse-hotel",
+          "name": "Seahorse Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Seahorse_Hotel"
+        },
+        {
+          "slug": "seashell-hotel",
+          "name": "Seashell Hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Seashell_Hotel"
+        },
+        {
+          "slug": "shorefront-building",
+          "name": "Shorefront Building",
+          "wikiUrl": "https://gta.fandom.com/wiki/Shorefront_Building"
+        },
+        {
+          "slug": "simons-tires",
+          "name": "Simon's Tires",
+          "wikiUrl": "https://gta.fandom.com/wiki/Simon's_Tires"
+        },
+        {
+          "slug": "southside",
+          "name": "Southside",
+          "wikiUrl": "https://gta.fandom.com/wiki/Southside"
+        },
+        {
+          "slug": "starfish-island",
+          "name": "Starfish Island",
+          "wikiUrl": "https://gta.fandom.com/wiki/Starfish_Island_(HD_Universe)"
+        },
+        {
+          "slug": "starlet-motel",
+          "name": "Starlet Motel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Starlet_Motel"
+        },
+        {
+          "slug": "state-of-gloriana",
+          "name": "State of Gloriana",
+          "wikiUrl": "https://gta.fandom.com/wiki/State_of_Gloriana"
+        },
+        {
+          "slug": "state-of-leonida",
+          "name": "State of Leonida",
+          "wikiUrl": "https://gta.fandom.com/wiki/State_of_Leonida"
+        },
+        {
+          "slug": "stockyard",
+          "name": "Stockyard",
+          "wikiUrl": "https://gta.fandom.com/wiki/Stockyard"
+        },
+        {
+          "slug": "sundown",
+          "name": "Sundown",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sundown"
+        },
+        {
+          "slug": "te-invito",
+          "name": "Te Invito",
+          "wikiUrl": "https://gta.fandom.com/wiki/Te_Invito"
+        },
+        {
+          "slug": "tequesta",
+          "name": "Tequesta",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tequesta"
+        },
+        {
+          "slug": "the-amalfi",
+          "name": "The Amalfi",
+          "wikiUrl": "https://gta.fandom.com/wiki/The_Amalfi"
+        },
+        {
+          "slug": "the-fence",
+          "name": "The Fence",
+          "wikiUrl": "https://gta.fandom.com/wiki/The_Fence"
+        },
+        {
+          "slug": "the-rusty-anchor",
+          "name": "The Rusty Anchor",
+          "wikiUrl": "https://gta.fandom.com/wiki/The_Rusty_Anchor"
+        },
+        {
+          "slug": "the-sumerian",
+          "name": "The Sumerian",
+          "wikiUrl": "https://gta.fandom.com/wiki/The_Sumerian"
+        },
+        {
+          "slug": "tisha-wocka",
+          "name": "Tisha-Wocka",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tisha-Wocka"
+        },
+        {
+          "slug": "tisha-wocka-flea-market",
+          "name": "Tisha-Wocka flea market",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tisha-Wocka_flea_market"
+        },
+        {
+          "slug": "treasured-trash",
+          "name": "Treasured Trash",
+          "wikiUrl": "https://gta.fandom.com/wiki/Treasured_Trash"
+        },
+        {
+          "slug": "unnamed-ambrosia-car-wash",
+          "name": "Ambrosia car wash",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Ambrosia_car_wash"
+        },
+        {
+          "slug": "unnamed-amphitheater",
+          "name": "Amphitheater",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_amphitheater"
+        },
+        {
+          "slug": "unnamed-bahia-honda-inspired-rail-bridge",
+          "name": "Bahia Honda-inspired rail bridge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bahia_Honda-inspired_rail_bridge"
+        },
+        {
+          "slug": "unnamed-brickell-on-the-river-inspired-complex",
+          "name": "Brickell on the River-inspired complex",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Brickell_on_the_River-inspired_complex"
+        },
+        {
+          "slug": "unnamed-coast-guard-station",
+          "name": "Coast guard station",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_coast_guard_station"
+        },
+        {
+          "slug": "unnamed-fontainebleau-miami-beach-inspired-hotel",
+          "name": "Fontainebleau Miami Beach-inspired hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Fontainebleau_Miami_Beach-inspired_hotel"
+        },
+        {
+          "slug": "unnamed-gatorland-inspired-theme-park",
+          "name": "Gatorland-inspired theme park",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Gatorland-inspired_theme_park"
+        },
+        {
+          "slug": "unnamed-hamlet-apartment-complex",
+          "name": "Hamlet apartment complex",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Hamlet_apartment_complex"
+        },
+        {
+          "slug": "unnamed-hamlet-power-plant",
+          "name": "Hamlet power plant",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Hamlet_power_plant"
+        },
+        {
+          "slug": "unnamed-la-perle-auto-shop",
+          "name": "La Perle auto shop",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_La_Perle_auto_shop"
+        },
+        {
+          "slug": "unnamed-la-perle-derelict-warehouse",
+          "name": "La Perle derelict warehouse",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_La_Perle_derelict_warehouse"
+        },
+        {
+          "slug": "unnamed-lummox-county",
+          "name": "Lummox County",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_northern_Leonida_county"
+        },
+        {
+          "slug": "unnamed-miniature-golf-course",
+          "name": "Miniature golf course",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_miniature_golf_course"
+        },
+        {
+          "slug": "unnamed-new-bahia-honda-inspired-bridge",
+          "name": "New Bahia Honda-inspired bridge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_New_Bahia_Honda-inspired_bridge"
+        },
+        {
+          "slug": "unnamed-perez-art-museum-inspired-building",
+          "name": "Perez Art Museum-inspired building",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Perez_Art_Museum-inspired_building"
+        },
+        {
+          "slug": "unnamed-port-gellhorn-abandoned-motel",
+          "name": "Port Gellhorn abandoned motel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Port_Gellhorn_abandoned_motel"
+        },
+        {
+          "slug": "unnamed-port-gellhorn-church",
+          "name": "Port Gellhorn church",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Port_Gellhorn_church"
+        },
+        {
+          "slug": "unnamed-port-gellhorn-rail-bridge",
+          "name": "Port Gellhorn rail bridge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Port_Gellhorn_rail_bridge"
+        },
+        {
+          "slug": "unnamed-port-gellhorn-train-station",
+          "name": "Port Gellhorn train station",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Port_Gellhorn_train_station"
+        },
+        {
+          "slug": "unnamed-prison-complex",
+          "name": "Prison complex",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_prison_complex"
+        },
+        {
+          "slug": "unnamed-scarface-inspired-hotel",
+          "name": "Scarface-inspired hotel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Scarface-inspired_hotel"
+        },
+        {
+          "slug": "unnamed-shopping-mall",
+          "name": "Shopping mall",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_shopping_mall"
+        },
+        {
+          "slug": "unnamed-south-leonida-bay",
+          "name": "South Leonida bay",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_south_Leonida_bay"
+        },
+        {
+          "slug": "unnamed-the-pit-bar-b-q-inspired-restaurant",
+          "name": "The Pit Bar-B-Q-inspired restaurant",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_The_Pit_Bar-B-Q-inspired_restaurant"
+        },
+        {
+          "slug": "unnamed-vice-city-ferris-wheel",
+          "name": "Vice City Ferris wheel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vice_City_Ferris_wheel"
+        },
+        {
+          "slug": "unnamed-vice-city-parking-garage",
+          "name": "Vice City parking garage",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vice_City_parking_garage"
+        },
+        {
+          "slug": "venture-apartments",
+          "name": "Venture Apartments",
+          "wikiUrl": "https://gta.fandom.com/wiki/Venture_Apartments"
+        },
+        {
+          "slug": "vice-city",
+          "name": "vice-city",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_(HD_Universe)"
+        },
+        {
+          "slug": "vice-city-arts-center",
+          "name": "Vice City Arts Center",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Arts_Center"
+        },
+        {
+          "slug": "vice-city-international-airport",
+          "name": "Vice City International Airport",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_International_Airport_(HD_Universe)"
+        },
+        {
+          "slug": "vice-city-pawn",
+          "name": "Vice City Pawn",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Pawn"
+        },
+        {
+          "slug": "vice-city-sign",
+          "name": "Vice City Sign",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_City_Sign"
+        },
+        {
+          "slug": "vice-dale-county",
+          "name": "Vice-Dale County",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice-Dale_County"
+        },
+        {
+          "slug": "vice-memorial-park",
+          "name": "Vice Memorial Park",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vice_Memorial_Park"
+        },
+        {
+          "slug": "waning-sands",
+          "name": "Waning Sands",
+          "wikiUrl": "https://gta.fandom.com/wiki/Waning_Sands"
+        },
+        {
+          "slug": "warren-thacker-manor",
+          "name": "Warren Thacker Manor",
+          "wikiUrl": "https://gta.fandom.com/wiki/Warren_Thacker_Manor"
+        },
+        {
+          "slug": "washington-beach",
+          "name": "Washington Beach",
+          "wikiUrl": "https://gta.fandom.com/wiki/Washington_Beach_(HD_Universe)"
+        },
+        {
+          "slug": "watkins-auto-parts",
+          "name": "Watkins Auto Parts",
+          "wikiUrl": "https://gta.fandom.com/wiki/Watkins_Auto_Parts"
+        },
+        {
+          "slug": "watson-bay",
+          "name": "Watson Bay",
+          "wikiUrl": "https://gta.fandom.com/wiki/Watson_Bay"
+        },
+        {
+          "slug": "whats-cooking",
+          "name": "What's Cooking",
+          "wikiUrl": "https://gta.fandom.com/wiki/What's_Cooking"
+        },
+        {
+          "slug": "wonder-whale",
+          "name": "Wonder Whale",
+          "wikiUrl": "https://gta.fandom.com/wiki/Wonder_Whale"
+        },
+        {
+          "slug": "y-vice-city",
+          "name": "Y Vice City",
+          "wikiUrl": "https://gta.fandom.com/wiki/Y_Vice_City"
+        },
+        {
+          "slug": "yorktown",
+          "name": "Yorktown",
+          "wikiUrl": "https://gta.fandom.com/wiki/Yorktown"
+        }
+      ]
+    },
+    {
+      "section": "vehicles",
+      "source": "https://outlawdb.com/en/gta-6/vehicles",
+      "attribution": "Data from outlawdb (https://outlawdb.com/en/gta-6/vehicles), derived from GTA Wiki, CC BY-SA 3.0.",
+      "generated": "2026-09-13T11:52:39.084Z",
+      "rows": [
+        {
+          "slug": "8f-drafter",
+          "name": "8F Drafter",
+          "wikiUrl": "https://gta.fandom.com/wiki/8F_Drafter"
+        },
+        {
+          "slug": "airboat-09",
+          "name": "Airboat 09",
+          "wikiUrl": "https://gta.fandom.com/wiki/Airboat_09"
+        },
+        {
+          "slug": "aleutian",
+          "name": "Aleutian",
+          "wikiUrl": "https://gta.fandom.com/wiki/Aleutian"
+        },
+        {
+          "slug": "alpha",
+          "name": "Alpha",
+          "wikiUrl": "https://gta.fandom.com/wiki/Alpha_(HD_Universe)"
+        },
+        {
+          "slug": "alvino-v1",
+          "name": "Alvino V1",
+          "wikiUrl": "https://gta.fandom.com/wiki/Alvino_V1"
+        },
+        {
+          "slug": "arcturus",
+          "name": "Arcturus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Arcturus"
+        },
+        {
+          "slug": "asterope-gz",
+          "name": "Asterope GZ",
+          "wikiUrl": "https://gta.fandom.com/wiki/Asterope_GZ"
+        },
+        {
+          "slug": "astron",
+          "name": "Astron",
+          "wikiUrl": "https://gta.fandom.com/wiki/Astron"
+        },
+        {
+          "slug": "avarus",
+          "name": "Avarus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Avarus"
+        },
+        {
+          "slug": "baller-second-generation",
+          "name": "Baller (second generation)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Baller_(second_generation)"
+        },
+        {
+          "slug": "banshee",
+          "name": "Banshee",
+          "wikiUrl": "https://gta.fandom.com/wiki/Banshee_(HD_Universe)"
+        },
+        {
+          "slug": "benson",
+          "name": "Benson",
+          "wikiUrl": "https://gta.fandom.com/wiki/Benson_(HD_Universe)"
+        },
+        {
+          "slug": "biff",
+          "name": "Biff",
+          "wikiUrl": "https://gta.fandom.com/wiki/Biff"
+        },
+        {
+          "slug": "bison",
+          "name": "Bison",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bison"
+        },
+        {
+          "slug": "bison-second-generation",
+          "name": "Bison (second generation)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bison_(second_generation)"
+        },
+        {
+          "slug": "blazer",
+          "name": "Blazer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Blazer"
+        },
+        {
+          "slug": "blista-compact",
+          "name": "Blista Compact",
+          "wikiUrl": "https://gta.fandom.com/wiki/Blista_Compact_(HD_Universe)"
+        },
+        {
+          "slug": "bmx",
+          "name": "BMX",
+          "wikiUrl": "https://gta.fandom.com/wiki/BMX_(HD_Universe)"
+        },
+        {
+          "slug": "boat-trailer",
+          "name": "Boat Trailer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Boat_Trailer"
+        },
+        {
+          "slug": "bobcat-xl",
+          "name": "Bobcat XL",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bobcat_XL"
+        },
+        {
+          "slug": "boxville",
+          "name": "Boxville",
+          "wikiUrl": "https://gta.fandom.com/wiki/Boxville_(HD_Universe)"
+        },
+        {
+          "slug": "btn-delmar",
+          "name": "BTN Delmar",
+          "wikiUrl": "https://gta.fandom.com/wiki/BTN_Delmar"
+        },
+        {
+          "slug": "buccaneer",
+          "name": "Buccaneer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Buccaneer_(HD_Universe)"
+        },
+        {
+          "slug": "buccaneer-custom",
+          "name": "Buccaneer Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Buccaneer_Custom"
+        },
+        {
+          "slug": "buffalo",
+          "name": "Buffalo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Buffalo_(HD_Universe)"
+        },
+        {
+          "slug": "buffalo-stx",
+          "name": "Buffalo STX",
+          "wikiUrl": "https://gta.fandom.com/wiki/Buffalo_STX"
+        },
+        {
+          "slug": "buffalo-stx-pursuit",
+          "name": "Buffalo STX Pursuit",
+          "wikiUrl": "https://gta.fandom.com/wiki/Buffalo_STX_Pursuit"
+        },
+        {
+          "slug": "burrito",
+          "name": "Burrito",
+          "wikiUrl": "https://gta.fandom.com/wiki/Burrito_(HD_Universe)"
+        },
+        {
+          "slug": "buzzard-attack-chopper",
+          "name": "Buzzard Attack Chopper",
+          "wikiUrl": "https://gta.fandom.com/wiki/Buzzard_Attack_Chopper"
+        },
+        {
+          "slug": "caracara-4x4",
+          "name": "Caracara 4x4",
+          "wikiUrl": "https://gta.fandom.com/wiki/Caracara_4x4"
+        },
+        {
+          "slug": "carbon-rs",
+          "name": "Carbon RS",
+          "wikiUrl": "https://gta.fandom.com/wiki/Carbon_RS"
+        },
+        {
+          "slug": "carbonizzare",
+          "name": "Carbonizzare",
+          "wikiUrl": "https://gta.fandom.com/wiki/Carbonizzare"
+        },
+        {
+          "slug": "cheetah-classic",
+          "name": "Cheetah Classic",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cheetah_Classic"
+        },
+        {
+          "slug": "chino",
+          "name": "Chino",
+          "wikiUrl": "https://gta.fandom.com/wiki/Chino"
+        },
+        {
+          "slug": "chino-custom",
+          "name": "Chino Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Chino_Custom"
+        },
+        {
+          "slug": "comet-retro-custom",
+          "name": "Comet Retro Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Comet_Retro_Custom"
+        },
+        {
+          "slug": "comet-s2-cabrio",
+          "name": "Comet S2 Cabrio",
+          "wikiUrl": "https://gta.fandom.com/wiki/Comet_S2_Cabrio"
+        },
+        {
+          "slug": "contender",
+          "name": "Contender",
+          "wikiUrl": "https://gta.fandom.com/wiki/Contender"
+        },
+        {
+          "slug": "coquette",
+          "name": "Coquette",
+          "wikiUrl": "https://gta.fandom.com/wiki/Coquette"
+        },
+        {
+          "slug": "coquette-d10",
+          "name": "Coquette D10",
+          "wikiUrl": "https://gta.fandom.com/wiki/Coquette_D10"
+        },
+        {
+          "slug": "creado",
+          "name": "Creado",
+          "wikiUrl": "https://gta.fandom.com/wiki/Creado"
+        },
+        {
+          "slug": "cruiser-bike",
+          "name": "Cruiser (bike)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cruiser_(bike)"
+        },
+        {
+          "slug": "cypher",
+          "name": "Cypher",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cypher"
+        },
+        {
+          "slug": "dashound",
+          "name": "Dashound",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dashound"
+        },
+        {
+          "slug": "df8-90",
+          "name": "DF8-90",
+          "wikiUrl": "https://gta.fandom.com/wiki/DF8-90"
+        },
+        {
+          "slug": "dinghy",
+          "name": "Dinghy",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dinghy_(HD_Universe)"
+        },
+        {
+          "slug": "dodo",
+          "name": "Dodo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dodo_(HD_Universe)"
+        },
+        {
+          "slug": "dominator",
+          "name": "Dominator",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dominator"
+        },
+        {
+          "slug": "dominator-asp",
+          "name": "Dominator ASP",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dominator_ASP"
+        },
+        {
+          "slug": "dominator-gt",
+          "name": "Dominator GT",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dominator_GT"
+        },
+        {
+          "slug": "dominator-gtx",
+          "name": "Dominator GTX",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dominator_GTX"
+        },
+        {
+          "slug": "dorado",
+          "name": "Dorado",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dorado"
+        },
+        {
+          "slug": "double-t",
+          "name": "Double T",
+          "wikiUrl": "https://gta.fandom.com/wiki/Double_T"
+        },
+        {
+          "slug": "dubsta",
+          "name": "Dubsta",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dubsta"
+        },
+        {
+          "slug": "duster",
+          "name": "Duster",
+          "wikiUrl": "https://gta.fandom.com/wiki/Duster"
+        },
+        {
+          "slug": "elegy-retro-custom",
+          "name": "Elegy Retro Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Elegy_Retro_Custom"
+        },
+        {
+          "slug": "emperor",
+          "name": "Emperor",
+          "wikiUrl": "https://gta.fandom.com/wiki/Emperor_(HD_Universe)"
+        },
+        {
+          "slug": "faggio",
+          "name": "Faggio",
+          "wikiUrl": "https://gta.fandom.com/wiki/Faggio_(HD_Universe)"
+        },
+        {
+          "slug": "feroci",
+          "name": "Feroci",
+          "wikiUrl": "https://gta.fandom.com/wiki/Feroci"
+        },
+        {
+          "slug": "freight-train",
+          "name": "Freight Train",
+          "wikiUrl": "https://gta.fandom.com/wiki/Freight_Train"
+        },
+        {
+          "slug": "furia",
+          "name": "Furia",
+          "wikiUrl": "https://gta.fandom.com/wiki/Furia"
+        },
+        {
+          "slug": "futo",
+          "name": "Futo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Futo"
+        },
+        {
+          "slug": "gauntlet-classic-custom",
+          "name": "Gauntlet Classic Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gauntlet_Classic_Custom"
+        },
+        {
+          "slug": "gauntlet-hellfire",
+          "name": "Gauntlet Hellfire",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gauntlet_Hellfire"
+        },
+        {
+          "slug": "gauntlet-interceptor",
+          "name": "Gauntlet Interceptor",
+          "wikiUrl": "https://gta.fandom.com/wiki/Gauntlet_Interceptor"
+        },
+        {
+          "slug": "granger",
+          "name": "Granger",
+          "wikiUrl": "https://gta.fandom.com/wiki/Granger"
+        },
+        {
+          "slug": "granger-3600lx",
+          "name": "Granger 3600LX",
+          "wikiUrl": "https://gta.fandom.com/wiki/Granger_3600LX"
+        },
+        {
+          "slug": "growler",
+          "name": "Growler",
+          "wikiUrl": "https://gta.fandom.com/wiki/Growler"
+        },
+        {
+          "slug": "hellion",
+          "name": "Hellion",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hellion"
+        },
+        {
+          "slug": "impaler-sz",
+          "name": "Impaler SZ",
+          "wikiUrl": "https://gta.fandom.com/wiki/Impaler_SZ"
+        },
+        {
+          "slug": "infernus-classic",
+          "name": "Infernus Classic",
+          "wikiUrl": "https://gta.fandom.com/wiki/Infernus_Classic"
+        },
+        {
+          "slug": "ingot",
+          "name": "Ingot",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ingot"
+        },
+        {
+          "slug": "intruder",
+          "name": "Intruder",
+          "wikiUrl": "https://gta.fandom.com/wiki/Intruder_(HD_Universe)"
+        },
+        {
+          "slug": "itali-gto",
+          "name": "Itali GTO",
+          "wikiUrl": "https://gta.fandom.com/wiki/Itali_GTO_(HD_Universe)"
+        },
+        {
+          "slug": "jet",
+          "name": "Jet",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jet"
+        },
+        {
+          "slug": "journey-ii",
+          "name": "Journey II",
+          "wikiUrl": "https://gta.fandom.com/wiki/Journey_II"
+        },
+        {
+          "slug": "jubilee",
+          "name": "Jubilee",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jubilee"
+        },
+        {
+          "slug": "jugular",
+          "name": "Jugular",
+          "wikiUrl": "https://gta.fandom.com/wiki/Jugular_(HD_Universe)"
+        },
+        {
+          "slug": "kamacho",
+          "name": "Kamacho",
+          "wikiUrl": "https://gta.fandom.com/wiki/Kamacho"
+        },
+        {
+          "slug": "landstalker-xl",
+          "name": "Landstalker XL",
+          "wikiUrl": "https://gta.fandom.com/wiki/Landstalker_XL"
+        },
+        {
+          "slug": "locust",
+          "name": "Locust",
+          "wikiUrl": "https://gta.fandom.com/wiki/Locust_(HD_Universe)"
+        },
+        {
+          "slug": "lombike",
+          "name": "LomBike",
+          "wikiUrl": "https://gta.fandom.com/wiki/LomBike"
+        },
+        {
+          "slug": "mamba-gt",
+          "name": "Mamba GT",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mamba_GT"
+        },
+        {
+          "slug": "mammatus",
+          "name": "Mammatus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mammatus"
+        },
+        {
+          "slug": "manchez",
+          "name": "Manchez",
+          "wikiUrl": "https://gta.fandom.com/wiki/Manchez"
+        },
+        {
+          "slug": "marquis",
+          "name": "Marquis",
+          "wikiUrl": "https://gta.fandom.com/wiki/Marquis"
+        },
+        {
+          "slug": "maverick",
+          "name": "Maverick",
+          "wikiUrl": "https://gta.fandom.com/wiki/Maverick_(HD_Universe)"
+        },
+        {
+          "slug": "mesa",
+          "name": "Mesa",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mesa_(HD_Universe)"
+        },
+        {
+          "slug": "minivan",
+          "name": "Minivan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Minivan"
+        },
+        {
+          "slug": "mixer-4-axle",
+          "name": "Mixer (4-axle)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mixer_(4-axle)"
+        },
+        {
+          "slug": "moonbeam",
+          "name": "Moonbeam",
+          "wikiUrl": "https://gta.fandom.com/wiki/Moonbeam_(HD_Universe)"
+        },
+        {
+          "slug": "mule",
+          "name": "Mule",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mule"
+        },
+        {
+          "slug": "nimbus",
+          "name": "Nimbus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Nimbus"
+        },
+        {
+          "slug": "novak",
+          "name": "Novak",
+          "wikiUrl": "https://gta.fandom.com/wiki/Novak"
+        },
+        {
+          "slug": "outlaw",
+          "name": "Outlaw",
+          "wikiUrl": "https://gta.fandom.com/wiki/Outlaw"
+        },
+        {
+          "slug": "packer",
+          "name": "Packer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Packer"
+        },
+        {
+          "slug": "paragon-r",
+          "name": "Paragon R",
+          "wikiUrl": "https://gta.fandom.com/wiki/Paragon_R"
+        },
+        {
+          "slug": "penumbra",
+          "name": "Penumbra",
+          "wikiUrl": "https://gta.fandom.com/wiki/Penumbra"
+        },
+        {
+          "slug": "phantom",
+          "name": "Phantom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Phantom"
+        },
+        {
+          "slug": "phantom-custom",
+          "name": "Phantom Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Phantom_Custom"
+        },
+        {
+          "slug": "phoenix",
+          "name": "Phoenix",
+          "wikiUrl": "https://gta.fandom.com/wiki/Phoenix_(HD_Universe)"
+        },
+        {
+          "slug": "pmp-700",
+          "name": "PMP 700",
+          "wikiUrl": "https://gta.fandom.com/wiki/PMP_700"
+        },
+        {
+          "slug": "police-cruiser-buffalo",
+          "name": "Police Cruiser (Buffalo)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Police_Cruiser_(Buffalo)"
+        },
+        {
+          "slug": "police-cruiser-interceptor",
+          "name": "Police Cruiser (interceptor)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Police_Cruiser_(interceptor)"
+        },
+        {
+          "slug": "police-maverick",
+          "name": "Police Maverick",
+          "wikiUrl": "https://gta.fandom.com/wiki/Police_Maverick_(HD_Universe)"
+        },
+        {
+          "slug": "police-riot",
+          "name": "Police Riot",
+          "wikiUrl": "https://gta.fandom.com/wiki/Police_Riot"
+        },
+        {
+          "slug": "primo",
+          "name": "Primo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Primo_(HD_Universe)"
+        },
+        {
+          "slug": "primo-custom",
+          "name": "Primo Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Primo_Custom"
+        },
+        {
+          "slug": "rancher",
+          "name": "Rancher",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rancher_(HD_Universe)"
+        },
+        {
+          "slug": "rebel",
+          "name": "Rebel",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rebel"
+        },
+        {
+          "slug": "rebla-gts",
+          "name": "Rebla GTS",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rebla_GTS"
+        },
+        {
+          "slug": "regina",
+          "name": "Regina",
+          "wikiUrl": "https://gta.fandom.com/wiki/Regina"
+        },
+        {
+          "slug": "riata-classic",
+          "name": "Riata Classic",
+          "wikiUrl": "https://gta.fandom.com/wiki/Riata_Classic"
+        },
+        {
+          "slug": "rubble",
+          "name": "Rubble",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rubble"
+        },
+        {
+          "slug": "ruiner",
+          "name": "Ruiner",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ruiner"
+        },
+        {
+          "slug": "rumpo-custom",
+          "name": "Rumpo Custom",
+          "wikiUrl": "https://gta.fandom.com/wiki/Rumpo_Custom"
+        },
+        {
+          "slug": "s23",
+          "name": "S23",
+          "wikiUrl": "https://gta.fandom.com/wiki/S23"
+        },
+        {
+          "slug": "sabre-gt",
+          "name": "Sabre GT",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sabre_GT_(HD_Universe)"
+        },
+        {
+          "slug": "sadler",
+          "name": "Sadler",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sadler"
+        },
+        {
+          "slug": "sanchez",
+          "name": "Sanchez",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sanchez"
+        },
+        {
+          "slug": "sanchez-livery",
+          "name": "Sanchez (livery)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sanchez_(livery)"
+        },
+        {
+          "slug": "sandking-xl",
+          "name": "Sandking XL",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sandking_XL"
+        },
+        {
+          "slug": "schafter-lwb",
+          "name": "Schafter LWB",
+          "wikiUrl": "https://gta.fandom.com/wiki/Schafter_LWB"
+        },
+        {
+          "slug": "schafter-v12",
+          "name": "Schafter V12",
+          "wikiUrl": "https://gta.fandom.com/wiki/Schafter_V12"
+        },
+        {
+          "slug": "scorcher",
+          "name": "Scorcher",
+          "wikiUrl": "https://gta.fandom.com/wiki/Scorcher"
+        },
+        {
+          "slug": "sea-sparrow",
+          "name": "Sea Sparrow",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sea_Sparrow_(HD_Universe)"
+        },
+        {
+          "slug": "seashark",
+          "name": "Seashark",
+          "wikiUrl": "https://gta.fandom.com/wiki/Seashark"
+        },
+        {
+          "slug": "seashark-second-generation",
+          "name": "Seashark (second generation)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Seashark_(second_generation)"
+        },
+        {
+          "slug": "shamal",
+          "name": "Shamal",
+          "wikiUrl": "https://gta.fandom.com/wiki/Shamal"
+        },
+        {
+          "slug": "sheriff-suv",
+          "name": "Sheriff SUV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sheriff_SUV"
+        },
+        {
+          "slug": "slamvan",
+          "name": "Slamvan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Slamvan_(HD_Universe)"
+        },
+        {
+          "slug": "speedo",
+          "name": "Speedo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Speedo"
+        },
+        {
+          "slug": "squalo",
+          "name": "Squalo",
+          "wikiUrl": "https://gta.fandom.com/wiki/Squalo_(HD_Universe)"
+        },
+        {
+          "slug": "stanier",
+          "name": "Stanier",
+          "wikiUrl": "https://gta.fandom.com/wiki/Stanier"
+        },
+        {
+          "slug": "static-planes",
+          "name": "Static Planes",
+          "wikiUrl": "https://gta.fandom.com/wiki/Static_Planes"
+        },
+        {
+          "slug": "stratum",
+          "name": "Stratum",
+          "wikiUrl": "https://gta.fandom.com/wiki/Stratum_(HD_Universe)"
+        },
+        {
+          "slug": "street-blazer",
+          "name": "Street Blazer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Street_Blazer"
+        },
+        {
+          "slug": "sugoi",
+          "name": "Sugoi",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sugoi"
+        },
+        {
+          "slug": "sultan",
+          "name": "Sultan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sultan_(HD_Universe)"
+        },
+        {
+          "slug": "supervolito",
+          "name": "SuperVolito",
+          "wikiUrl": "https://gta.fandom.com/wiki/SuperVolito"
+        },
+        {
+          "slug": "swift",
+          "name": "Swift",
+          "wikiUrl": "https://gta.fandom.com/wiki/Swift"
+        },
+        {
+          "slug": "tailgater",
+          "name": "Tailgater",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tailgater"
+        },
+        {
+          "slug": "tempesta",
+          "name": "Tempesta",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tempesta"
+        },
+        {
+          "slug": "toros",
+          "name": "Toros",
+          "wikiUrl": "https://gta.fandom.com/wiki/Toros"
+        },
+        {
+          "slug": "towtruck-yankee-based",
+          "name": "Towtruck (Yankee-based)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Towtruck_(Yankee-based)"
+        },
+        {
+          "slug": "trailer-container",
+          "name": "Trailer (container)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Trailer_(container)"
+        },
+        {
+          "slug": "trailer-flatbed",
+          "name": "Trailer (flatbed)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Trailer_(flatbed)"
+        },
+        {
+          "slug": "trailer-tanker",
+          "name": "Trailer (tanker)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Trailer_(tanker)"
+        },
+        {
+          "slug": "transgressor",
+          "name": "Transgressor",
+          "wikiUrl": "https://gta.fandom.com/wiki/Transgressor"
+        },
+        {
+          "slug": "tulip",
+          "name": "Tulip",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tulip"
+        },
+        {
+          "slug": "tulip-m-100",
+          "name": "Tulip M-100",
+          "wikiUrl": "https://gta.fandom.com/wiki/Tulip_M-100"
+        },
+        {
+          "slug": "unnamed-1955-ford-inspired-car",
+          "name": "1955 Ford-inspired car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_1955_Ford-inspired_car"
+        },
+        {
+          "slug": "unnamed-1959-cadillac-inspired-car",
+          "name": "1959 Cadillac-inspired car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_1959_Cadillac-inspired_car"
+        },
+        {
+          "slug": "unnamed-6x6-conversion-van",
+          "name": "6x6 conversion van",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_6x6_conversion_van"
+        },
+        {
+          "slug": "unnamed-audi-q7-inspired-suv",
+          "name": "Audi Q7-inspired SUV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Audi_Q7-inspired_SUV"
+        },
+        {
+          "slug": "unnamed-azimut-85-inspired-yacht",
+          "name": "Azimut 85-inspired yacht",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Azimut_85-inspired_yacht"
+        },
+        {
+          "slug": "unnamed-azimut-atlantis-45-inspired-yacht",
+          "name": "Azimut Atlantis 45-inspired yacht",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Azimut_Atlantis_45-inspired_yacht"
+        },
+        {
+          "slug": "unnamed-benefactor-saloon",
+          "name": "Benefactor saloon",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Benefactor_saloon"
+        },
+        {
+          "slug": "unnamed-bison-police-truck",
+          "name": "Bison police truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bison_police_truck"
+        },
+        {
+          "slug": "unnamed-boat-trailer",
+          "name": "Boat trailer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_boat_trailer"
+        },
+        {
+          "slug": "unnamed-box-trailer",
+          "name": "Box trailer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_box_trailer"
+        },
+        {
+          "slug": "unnamed-bravado-dually-pickup-truck",
+          "name": "Bravado dually pickup truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bravado_dually_pickup_truck"
+        },
+        {
+          "slug": "unnamed-bravado-minivan",
+          "name": "Bravado minivan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bravado_minivan"
+        },
+        {
+          "slug": "unnamed-bravado-minivan-taxi",
+          "name": "Bravado minivan taxi",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bravado_minivan_taxi"
+        },
+        {
+          "slug": "unnamed-bravado-monster-truck",
+          "name": "Bravado monster truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bravado_monster_truck"
+        },
+        {
+          "slug": "unnamed-bravado-pickup-truck",
+          "name": "Bravado pickup truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bravado_pickup_truck"
+        },
+        {
+          "slug": "unnamed-brute-excavator",
+          "name": "Brute excavator",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Brute_excavator"
+        },
+        {
+          "slug": "unnamed-buick-reatta-inspired-convertible",
+          "name": "Buick Reatta-inspired convertible",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Buick_Reatta-inspired_convertible"
+        },
+        {
+          "slug": "unnamed-buick-skylark-inspired-car",
+          "name": "Buick Skylark-inspired car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Buick_Skylark-inspired_car"
+        },
+        {
+          "slug": "unnamed-burrito-shuttle-bus",
+          "name": "Burrito shuttle bus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Burrito_shuttle_bus"
+        },
+        {
+          "slug": "unnamed-canis-pickup-truck",
+          "name": "Canis pickup truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Canis_pickup_truck"
+        },
+        {
+          "slug": "unnamed-carbon-rs-stock-motorcycle",
+          "name": "Carbon RS stock motorcycle",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Carbon_RS_stock_motorcycle"
+        },
+        {
+          "slug": "unnamed-chrysler-lebaron-town-country-inspired-station-wagon",
+          "name": "Chrysler LeBaron Town & Country-inspired station wagon",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Chrysler_LeBaron_Town_%26_Country-inspired_station_wagon"
+        },
+        {
+          "slug": "unnamed-chrysler-sebring-inspired-sedan",
+          "name": "Chrysler Sebring-inspired sedan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Chrysler_Sebring-inspired_sedan"
+        },
+        {
+          "slug": "unnamed-cigarette-38-top-gun-inspired-boat",
+          "name": "Cigarette 38' Top Gun-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Cigarette_38'_Top_Gun-inspired_boat"
+        },
+        {
+          "slug": "unnamed-class-a-motorhome",
+          "name": "Class A motorhome",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Class_A_motorhome"
+        },
+        {
+          "slug": "unnamed-contender-39st-inspired-boat",
+          "name": "Contender 39ST-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Contender_39ST-inspired_boat"
+        },
+        {
+          "slug": "unnamed-contender-39st-inspired-police-boat",
+          "name": "Contender 39ST-inspired police boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Contender_39ST-inspired_police_boat"
+        },
+        {
+          "slug": "unnamed-convertible",
+          "name": "Convertible",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_convertible"
+        },
+        {
+          "slug": "unnamed-crest-kayak",
+          "name": "Crest kayak",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Crest_kayak"
+        },
+        {
+          "slug": "unnamed-crownline-275-ss-inspired-boat",
+          "name": "Crownline 275 SS-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Crownline_275_SS-inspired_boat"
+        },
+        {
+          "slug": "unnamed-cruise-ship",
+          "name": "Cruise ship",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_cruise_ship"
+        },
+        {
+          "slug": "unnamed-declasse-compact-car",
+          "name": "Declasse compact car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Declasse_compact_car"
+        },
+        {
+          "slug": "unnamed-declasse-sedan",
+          "name": "Declasse sedan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Declasse_sedan"
+        },
+        {
+          "slug": "unnamed-dive-boat",
+          "name": "Dive boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_dive_boat"
+        },
+        {
+          "slug": "unnamed-dodge-dakota-inspired-pickup-truck",
+          "name": "Dodge Dakota-inspired pickup truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Dodge_Dakota-inspired_pickup_truck"
+        },
+        {
+          "slug": "unnamed-dodge-durango-inspired-suv",
+          "name": "Dodge Durango-inspired SUV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Dodge_Durango-inspired_SUV"
+        },
+        {
+          "slug": "unnamed-eurocopter-ec135-inspired-police-helicopter",
+          "name": "Eurocopter EC135-inspired police helicopter",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Eurocopter_EC135-inspired_police_helicopter"
+        },
+        {
+          "slug": "unnamed-fishing-boat",
+          "name": "Fishing boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_fishing_boat"
+        },
+        {
+          "slug": "unnamed-flatbed-trailer",
+          "name": "Flatbed trailer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_flatbed_trailer"
+        },
+        {
+          "slug": "unnamed-ford-explorer-sport-trac-inspired-lifeguard-truck",
+          "name": "Ford Explorer Sport Trac-inspired lifeguard truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Ford_Explorer_Sport_Trac-inspired_lifeguard_truck"
+        },
+        {
+          "slug": "unnamed-ford-f-series-inspired-flatbed-truck",
+          "name": "Ford F-Series-inspired flatbed truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Ford_F-Series-inspired_flatbed_truck"
+        },
+        {
+          "slug": "unnamed-ford-mustang-inspired-car",
+          "name": "Ford Mustang-inspired car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Ford_Mustang-inspired_car"
+        },
+        {
+          "slug": "unnamed-ford-ranger-inspired-pickup-truck",
+          "name": "Ford Ranger-inspired pickup truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Ford_Ranger-inspired_pickup_truck"
+        },
+        {
+          "slug": "unnamed-ford-super-duty-inspired-monster-truck",
+          "name": "Ford Super Duty-inspired monster truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Ford_Super_Duty-inspired_monster_truck"
+        },
+        {
+          "slug": "unnamed-frauscher-1017-gt-inspired-boat",
+          "name": "Frauscher 1017 GT-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Frauscher_1017_GT-inspired_boat"
+        },
+        {
+          "slug": "unnamed-ge-genesis-inspired-locomotive",
+          "name": "GE Genesis-inspired locomotive",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_GE_Genesis-inspired_locomotive"
+        },
+        {
+          "slug": "unnamed-highfield-sport-900-inspired-boat",
+          "name": "Highfield Sport 900-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Highfield_Sport_900-inspired_boat"
+        },
+        {
+          "slug": "unnamed-hitachi-rail-inspired-train",
+          "name": "Hitachi Rail-inspired train",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Hitachi_Rail-inspired_train"
+        },
+        {
+          "slug": "unnamed-honda-accord-inspired-sedan",
+          "name": "Honda Accord-inspired sedan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Honda_Accord-inspired_sedan"
+        },
+        {
+          "slug": "unnamed-horizon-pc60-inspired-yacht",
+          "name": "Horizon PC60-inspired yacht",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Horizon_PC60-inspired_yacht"
+        },
+        {
+          "slug": "unnamed-impaler-lx-donked-out-car",
+          "name": "Impaler LX donked-out car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Impaler_LX_donked-out_car"
+        },
+        {
+          "slug": "unnamed-isuzu-elf-inspired-truck",
+          "name": "Isuzu Elf-inspired truck",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Isuzu_Elf-inspired_truck"
+        },
+        {
+          "slug": "unnamed-jet-ski-trailer",
+          "name": "Jet ski trailer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_jet_ski_trailer"
+        },
+        {
+          "slug": "unnamed-lure-predator-boat",
+          "name": "Lure Predator boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Lure_Predator_boat"
+        },
+        {
+          "slug": "unnamed-lurssen-73m-coral-ocean-inspired-yacht",
+          "name": "Lürssen 73m Coral Ocean-inspired yacht",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_L%C3%BCrssen_73m_Coral_Ocean-inspired_yacht"
+        },
+        {
+          "slug": "unnamed-mercedes-benz-sprinter-inspired-van",
+          "name": "Mercedes-Benz Sprinter-inspired van",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Mercedes-Benz_Sprinter-inspired_van"
+        },
+        {
+          "slug": "unnamed-mercedes-benz-w211-inspired-saloon",
+          "name": "Mercedes-Benz W211-inspired saloon",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Mercedes-Benz_W211-inspired_saloon"
+        },
+        {
+          "slug": "unnamed-mercury-cougar-inspired-car",
+          "name": "Mercury Cougar-inspired car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Mercury_Cougar-inspired_car"
+        },
+        {
+          "slug": "unnamed-mobility-scooter",
+          "name": "Mobility scooter",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_mobility_scooter"
+        },
+        {
+          "slug": "unnamed-new-flyer-xcelsior-inspired-bus",
+          "name": "New Flyer Xcelsior-inspired bus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_New_Flyer_Xcelsior-inspired_bus"
+        },
+        {
+          "slug": "unnamed-obey-saloon",
+          "name": "Obey saloon",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Obey_saloon"
+        },
+        {
+          "slug": "unnamed-offshore-supply-ship",
+          "name": "Offshore supply ship",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_offshore_supply_ship"
+        },
+        {
+          "slug": "unnamed-panther-inspired-airboat",
+          "name": "Panther-inspired airboat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Panther-inspired_airboat"
+        },
+        {
+          "slug": "unnamed-panther-inspired-poach-airboat",
+          "name": "Panther-inspired POACH airboat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Panther-inspired_POACH_airboat"
+        },
+        {
+          "slug": "unnamed-pegassi-sports-car",
+          "name": "Pegassi sports car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Pegassi_sports_car"
+        },
+        {
+          "slug": "unnamed-ram-promaster-inspired-van",
+          "name": "Ram ProMaster-inspired van",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Ram_ProMaster-inspired_van"
+        },
+        {
+          "slug": "unnamed-rb-s-ii-inspired-coast-guard-boat",
+          "name": "RB-S II-inspired coast guard boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_RB-S_II-inspired_coast_guard_boat"
+        },
+        {
+          "slug": "unnamed-rb-s-inspired-boat",
+          "name": "RB-S-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_RB-S-inspired_boat"
+        },
+        {
+          "slug": "unnamed-riva-86-domino-inspired-yacht",
+          "name": "Riva 86 Domino-inspired yacht",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Riva_86_Domino-inspired_yacht"
+        },
+        {
+          "slug": "unnamed-rolls-royce-inspired-cabriolet",
+          "name": "Rolls-Royce-inspired cabriolet",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Rolls-Royce-inspired_cabriolet"
+        },
+        {
+          "slug": "unnamed-sailing-yacht",
+          "name": "Sailing yacht",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_sailing_yacht"
+        },
+        {
+          "slug": "unnamed-sea-doo-rxt-x-300-inspired-boat",
+          "name": "Sea-Doo RXT-X 300-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Sea-Doo_RXT-X_300-inspired_boat"
+        },
+        {
+          "slug": "unnamed-sea-ray-350-sundancer-inspired-boat",
+          "name": "Sea Ray 350 Sundancer-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Sea_Ray_350_Sundancer-inspired_boat"
+        },
+        {
+          "slug": "unnamed-self-propelled-barge",
+          "name": "Self-propelled barge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_self-propelled_barge"
+        },
+        {
+          "slug": "unnamed-sentinel-classic-cabriolet",
+          "name": "Sentinel Classic cabriolet",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Sentinel_Classic_cabriolet"
+        },
+        {
+          "slug": "unnamed-sera-minivan",
+          "name": "SERA minivan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_SERA_minivan"
+        },
+        {
+          "slug": "unnamed-shrimp-boat",
+          "name": "Shrimp boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_shrimp_boat"
+        },
+        {
+          "slug": "unnamed-skater-388-inspired-boat",
+          "name": "Skater 388-inspired boat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Skater_388-inspired_boat"
+        },
+        {
+          "slug": "unnamed-sovereign-stock-motorcycle",
+          "name": "Sovereign stock motorcycle",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Sovereign_stock_motorcycle"
+        },
+        {
+          "slug": "unnamed-sports-bike",
+          "name": "Sports bike",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_sports_bike"
+        },
+        {
+          "slug": "unnamed-sports-car",
+          "name": "Sports car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_sports_car"
+        },
+        {
+          "slug": "unnamed-swamp-buggy",
+          "name": "Swamp buggy",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_swamp_buggy"
+        },
+        {
+          "slug": "unnamed-tethered-aerostat-radar-system-inspired-aircraft",
+          "name": "Tethered Aerostat Radar System-inspired aircraft",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Tethered_Aerostat_Radar_System-inspired_aircraft"
+        },
+        {
+          "slug": "unnamed-toyota-rav4-inspired-suv",
+          "name": "Toyota RAV4-inspired SUV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Toyota_RAV4-inspired_SUV"
+        },
+        {
+          "slug": "unnamed-tractor-unit",
+          "name": "Tractor unit",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_tractor_unit"
+        },
+        {
+          "slug": "unnamed-tulip-m-100-donked-out-car",
+          "name": "Tulip M-100 donked-out car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Tulip_M-100_donked-out_car"
+        },
+        {
+          "slug": "unnamed-utility-trailer",
+          "name": "Utility trailer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_utility_trailer"
+        },
+        {
+          "slug": "unnamed-vapid-cargo-van",
+          "name": "Vapid cargo van",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_cargo_van"
+        },
+        {
+          "slug": "unnamed-vapid-donked-out-car",
+          "name": "Vapid donked-out car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_donked-out_car"
+        },
+        {
+          "slug": "unnamed-vapid-ghost-police-car",
+          "name": "Vapid ghost police car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_ghost_police_car"
+        },
+        {
+          "slug": "unnamed-vapid-passenger-van",
+          "name": "Vapid passenger van",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_passenger_van"
+        },
+        {
+          "slug": "unnamed-vapid-police-car",
+          "name": "Vapid police car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_police_car"
+        },
+        {
+          "slug": "unnamed-vapid-police-suv",
+          "name": "Vapid police SUV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_police_SUV"
+        },
+        {
+          "slug": "unnamed-vapid-sedan",
+          "name": "Vapid sedan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_sedan"
+        },
+        {
+          "slug": "unnamed-vapid-suv",
+          "name": "Vapid SUV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_SUV"
+        },
+        {
+          "slug": "unnamed-vapid-suv-second-generation",
+          "name": "Vapid SUV (second generation)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_SUV_(second_generation)"
+        },
+        {
+          "slug": "unnamed-vapid-taxi",
+          "name": "Vapid taxi",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_taxi"
+        },
+        {
+          "slug": "unnamed-vapid-unmarked-suv",
+          "name": "Vapid unmarked SUV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_unmarked_SUV"
+        },
+        {
+          "slug": "unnamed-vcia-train",
+          "name": "VCIA train",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_VCIA_train"
+        },
+        {
+          "slug": "unnamed-vcmm-train",
+          "name": "VCMM train",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_VCMM_train"
+        },
+        {
+          "slug": "unnamed-verus-lifeguard-atv",
+          "name": "Verus lifeguard ATV",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Verus_lifeguard_ATV"
+        },
+        {
+          "slug": "unnamed-viewliner-inspired-railroad-car",
+          "name": "Viewliner-inspired railroad car",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Viewliner-inspired_railroad_car"
+        },
+        {
+          "slug": "unnamed-weazel-news-helicopter",
+          "name": "Weazel News helicopter",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Weazel_News_helicopter"
+        },
+        {
+          "slug": "unnamed-willard-sedan",
+          "name": "Willard sedan",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Willard_sedan"
+        },
+        {
+          "slug": "unnamed-willard-station-wagon",
+          "name": "Willard station wagon",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Willard_station_wagon"
+        },
+        {
+          "slug": "utility-truck-contender-based",
+          "name": "Utility Truck (Contender-based)",
+          "wikiUrl": "https://gta.fandom.com/wiki/Utility_Truck_(Contender-based)"
+        },
+        {
+          "slug": "v-str",
+          "name": "V-STR",
+          "wikiUrl": "https://gta.fandom.com/wiki/V-STR"
+        },
+        {
+          "slug": "vectre",
+          "name": "Vectre",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vectre"
+        },
+        {
+          "slug": "verus",
+          "name": "Verus",
+          "wikiUrl": "https://gta.fandom.com/wiki/Verus"
+        },
+        {
+          "slug": "vigero-zx-convertible",
+          "name": "Vigero ZX Convertible",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vigero_ZX_Convertible"
+        },
+        {
+          "slug": "walton-l35-stock",
+          "name": "Walton L35 Stock",
+          "wikiUrl": "https://gta.fandom.com/wiki/Walton_L35_Stock"
+        },
+        {
+          "slug": "xls",
+          "name": "XLS",
+          "wikiUrl": "https://gta.fandom.com/wiki/XLS"
+        },
+        {
+          "slug": "yosemite-1500",
+          "name": "Yosemite 1500",
+          "wikiUrl": "https://gta.fandom.com/wiki/Yosemite_1500"
+        },
+        {
+          "slug": "youga",
+          "name": "Youga",
+          "wikiUrl": "https://gta.fandom.com/wiki/Youga"
+        },
+        {
+          "slug": "youga-classic",
+          "name": "Youga Classic",
+          "wikiUrl": "https://gta.fandom.com/wiki/Youga_Classic"
+        },
+        {
+          "slug": "zombie",
+          "name": "Zombie",
+          "wikiUrl": "https://gta.fandom.com/wiki/Zombie"
+        },
+        {
+          "slug": "zorrusso",
+          "name": "Zorrusso",
+          "wikiUrl": "https://gta.fandom.com/wiki/Zorrusso"
+        }
+      ]
+    },
+    {
+      "section": "weapons",
+      "source": "https://outlawdb.com/en/gta-6/weapons",
+      "attribution": "Data from outlawdb (https://outlawdb.com/en/gta-6/weapons), derived from GTA Wiki, CC BY-SA 3.0.",
+      "generated": "2026-09-13T11:52:25.187Z",
+      "rows": [
+        {
+          "slug": "baseball-bat",
+          "name": "Baseball Bat",
+          "wikiUrl": "https://gta.fandom.com/wiki/Baseball_Bat"
+        },
+        {
+          "slug": "bolt-action-sniper",
+          "name": "Bolt Action Sniper",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bolt_Action_Sniper"
+        },
+        {
+          "slug": "compact-submachine-gun",
+          "name": "Compact Submachine Gun",
+          "wikiUrl": "https://gta.fandom.com/wiki/Compact_Submachine_Gun"
+        },
+        {
+          "slug": "crowbar",
+          "name": "Crowbar",
+          "wikiUrl": "https://gta.fandom.com/wiki/Crowbar"
+        },
+        {
+          "slug": "fire-bottle",
+          "name": "Fire Bottle",
+          "wikiUrl": "https://gta.fandom.com/wiki/Fire_Bottle"
+        },
+        {
+          "slug": "flashbang",
+          "name": "Flashbang",
+          "wikiUrl": "https://gta.fandom.com/wiki/Flashbangs"
+        },
+        {
+          "slug": "flashlight",
+          "name": "Flashlight",
+          "wikiUrl": "https://gta.fandom.com/wiki/Flashlight"
+        },
+        {
+          "slug": "golf-ball",
+          "name": "Golf Ball",
+          "wikiUrl": "https://gta.fandom.com/wiki/Golf_Balls"
+        },
+        {
+          "slug": "golf-driver",
+          "name": "Golf Driver",
+          "wikiUrl": "https://gta.fandom.com/wiki/Golf_Driver"
+        },
+        {
+          "slug": "golf-iron",
+          "name": "Golf Iron",
+          "wikiUrl": "https://gta.fandom.com/wiki/Golf_Iron"
+        },
+        {
+          "slug": "golf-putter",
+          "name": "Golf Putter",
+          "wikiUrl": "https://gta.fandom.com/wiki/Golf_Putter"
+        },
+        {
+          "slug": "golf-wedge",
+          "name": "Golf Wedge",
+          "wikiUrl": "https://gta.fandom.com/wiki/Golf_Wedge"
+        },
+        {
+          "slug": "grenade",
+          "name": "Grenade",
+          "wikiUrl": "https://gta.fandom.com/wiki/Grenades"
+        },
+        {
+          "slug": "grenade-launcher",
+          "name": "Grenade Launcher",
+          "wikiUrl": "https://gta.fandom.com/wiki/Grenade_Launcher"
+        },
+        {
+          "slug": "hammer",
+          "name": "Hammer",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hammer"
+        },
+        {
+          "slug": "heavy-machine-gun",
+          "name": "Heavy Machine Gun",
+          "wikiUrl": "https://gta.fandom.com/wiki/Heavy_Machine_Gun"
+        },
+        {
+          "slug": "hunter-sniper",
+          "name": "Hunter Sniper",
+          "wikiUrl": "https://gta.fandom.com/wiki/Hunter_Sniper"
+        },
+        {
+          "slug": "knife",
+          "name": "Knife",
+          "wikiUrl": "https://gta.fandom.com/wiki/Knife"
+        },
+        {
+          "slug": "micro-submachine-gun",
+          "name": "Micro Submachine Gun",
+          "wikiUrl": "https://gta.fandom.com/wiki/Micro_Submachine_Gun"
+        },
+        {
+          "slug": "molotov-cocktail",
+          "name": "Molotov Cocktail",
+          "wikiUrl": "https://gta.fandom.com/wiki/Molotov_Cocktails"
+        },
+        {
+          "slug": "mustang-357",
+          "name": "Mustang .357",
+          "wikiUrl": "https://gta.fandom.com/wiki/Mustang_.357"
+        },
+        {
+          "slug": "pistol",
+          "name": "Pistol",
+          "wikiUrl": "https://gta.fandom.com/wiki/Pistol_(HD_Universe)"
+        },
+        {
+          "slug": "polymer-pistol",
+          "name": "Polymer Pistol",
+          "wikiUrl": "https://gta.fandom.com/wiki/Polymer_Pistol"
+        },
+        {
+          "slug": "pool-cue",
+          "name": "Pool Cue",
+          "wikiUrl": "https://gta.fandom.com/wiki/Pool_Cue"
+        },
+        {
+          "slug": "rocket-launcher",
+          "name": "Rocket Launcher",
+          "wikiUrl": "https://gta.fandom.com/wiki/RPG_(HD_Universe)"
+        },
+        {
+          "slug": "smoke-grenade",
+          "name": "Smoke Grenade",
+          "wikiUrl": "https://gta.fandom.com/wiki/Smoke_Grenades"
+        },
+        {
+          "slug": "speargun",
+          "name": "Speargun",
+          "wikiUrl": "https://gta.fandom.com/wiki/Speargun"
+        },
+        {
+          "slug": "unnamed-beretta-92fs-inspired-pistol",
+          "name": "Beretta 92FS-inspired pistol",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Beretta_92FS-inspired_pistol"
+        },
+        {
+          "slug": "unnamed-bersa-thunder-380-inspired-pistol",
+          "name": "Bersa Thunder 380-inspired pistol",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bersa_Thunder_380-inspired_pistol"
+        },
+        {
+          "slug": "unnamed-capo-pistol",
+          "name": "Capo pistol",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Capo_pistol"
+        },
+        {
+          "slug": "unnamed-double-barreled-shotgun",
+          "name": "Double-barreled shotgun",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_double-barreled_shotgun"
+        },
+        {
+          "slug": "unnamed-duke-assault-sniper-rifle",
+          "name": "Duke assault sniper rifle",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Duke_assault_sniper_rifle"
+        },
+        {
+          "slug": "unnamed-duke-carbine",
+          "name": "Duke carbine",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Duke_carbine"
+        },
+        {
+          "slug": "unnamed-duke-special-ops-carbine",
+          "name": "Duke special ops carbine",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Duke_special_ops_carbine"
+        },
+        {
+          "slug": "unnamed-heckler-koch-mp5-40-inspired-submachine-gun",
+          "name": "Heckler & Koch MP5/40-inspired submachine gun",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Heckler_%26_Koch_MP5%2F40-inspired_submachine_gun"
+        },
+        {
+          "slug": "unnamed-mini-golf-club",
+          "name": "Mini golf club",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_mini_golf_club"
+        }
+      ]
+    },
+    {
+      "section": "wildlife",
+      "source": "https://outlawdb.com/en/gta-6/wildlife",
+      "attribution": "Data from outlawdb (https://outlawdb.com/en/gta-6/wildlife), derived from GTA Wiki, CC BY-SA 3.0.",
+      "generated": "2026-09-13T11:52:32.335Z",
+      "rows": [
+        {
+          "slug": "alligators",
+          "name": "Alligators",
+          "wikiUrl": "https://gta.fandom.com/wiki/Alligators"
+        },
+        {
+          "slug": "big-chug",
+          "name": "Big Chug",
+          "wikiUrl": "https://gta.fandom.com/wiki/Big_Chug"
+        },
+        {
+          "slug": "body-camera",
+          "name": "Body Camera",
+          "wikiUrl": "https://gta.fandom.com/wiki/Body_Camera"
+        },
+        {
+          "slug": "bury-me",
+          "name": "Bury Me",
+          "wikiUrl": "https://gta.fandom.com/wiki/Bury_Me"
+        },
+        {
+          "slug": "cats",
+          "name": "Cats",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cats"
+        },
+        {
+          "slug": "cougars",
+          "name": "Cougars",
+          "wikiUrl": "https://gta.fandom.com/wiki/Cougars"
+        },
+        {
+          "slug": "dogs",
+          "name": "Dogs",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dogs"
+        },
+        {
+          "slug": "dolphins",
+          "name": "Dolphins",
+          "wikiUrl": "https://gta.fandom.com/wiki/Dolphins"
+        },
+        {
+          "slug": "double-crested-cormorant",
+          "name": "Double-Crested Cormorant",
+          "wikiUrl": "https://gta.fandom.com/wiki/Double-Crested_Cormorants"
+        },
+        {
+          "slug": "ducks",
+          "name": "Ducks",
+          "wikiUrl": "https://gta.fandom.com/wiki/Ducks"
+        },
+        {
+          "slug": "eels",
+          "name": "Eels",
+          "wikiUrl": "https://gta.fandom.com/wiki/Eels"
+        },
+        {
+          "slug": "exploder-evacuator-part-ii",
+          "name": "Exploder: Evacuator Part II",
+          "wikiUrl": "https://gta.fandom.com/wiki/Exploder%3A_Evacuator_Part_II_(HD_Universe)"
+        },
+        {
+          "slug": "fish",
+          "name": "Fish",
+          "wikiUrl": "https://gta.fandom.com/wiki/Fish"
+        },
+        {
+          "slug": "flamingos",
+          "name": "Flamingos",
+          "wikiUrl": "https://gta.fandom.com/wiki/Flamingos"
+        },
+        {
+          "slug": "foxes",
+          "name": "Foxes",
+          "wikiUrl": "https://gta.fandom.com/wiki/Foxes"
+        },
+        {
+          "slug": "high-rollerz-lifestyle",
+          "name": "High Rollerz Lifestyle",
+          "wikiUrl": "https://gta.fandom.com/wiki/High_Rollerz_Lifestyle"
+        },
+        {
+          "slug": "iguanas",
+          "name": "Iguanas",
+          "wikiUrl": "https://gta.fandom.com/wiki/Iguanas"
+        },
+        {
+          "slug": "meltdown",
+          "name": "Meltdown",
+          "wikiUrl": "https://gta.fandom.com/wiki/Meltdown_(film)"
+        },
+        {
+          "slug": "princess-robot-bubblegum",
+          "name": "Princess Robot Bubblegum",
+          "wikiUrl": "https://gta.fandom.com/wiki/Princess_Robot_Bubblegum"
+        },
+        {
+          "slug": "raccoons",
+          "name": "Raccoons",
+          "wikiUrl": "https://gta.fandom.com/wiki/Raccoons"
+        },
+        {
+          "slug": "sea-turtles",
+          "name": "Sea Turtles",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sea_Turtles"
+        },
+        {
+          "slug": "seagulls",
+          "name": "Seagulls",
+          "wikiUrl": "https://gta.fandom.com/wiki/Seagulls"
+        },
+        {
+          "slug": "seal-of-leonida",
+          "name": "Seal of Leonida",
+          "wikiUrl": "https://gta.fandom.com/wiki/Seal_of_Leonida"
+        },
+        {
+          "slug": "sharks",
+          "name": "Sharks",
+          "wikiUrl": "https://gta.fandom.com/wiki/Sharks_(animal)"
+        },
+        {
+          "slug": "snakes",
+          "name": "Snakes",
+          "wikiUrl": "https://gta.fandom.com/wiki/Snakes"
+        },
+        {
+          "slug": "squirrels",
+          "name": "Squirrels",
+          "wikiUrl": "https://gta.fandom.com/wiki/Squirrels"
+        },
+        {
+          "slug": "state-flag-of-leonida",
+          "name": "State flag of Leonida",
+          "wikiUrl": "https://gta.fandom.com/wiki/Leonida_State_Flag"
+        },
+        {
+          "slug": "unnamed-playstation-5-inspired-console",
+          "name": "PlayStation 5-inspired console",
+          "wikiUrl": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_PlayStation_5-inspired_console"
+        },
+        {
+          "slug": "vain",
+          "name": "Vain",
+          "wikiUrl": "https://gta.fandom.com/wiki/Vain"
+        },
+        {
+          "slug": "weazel-news",
+          "name": "Weazel News",
+          "wikiUrl": "https://gta.fandom.com/wiki/Weazel_News"
+        }
+      ]
+    }
+  ]
+}

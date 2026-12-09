@@ -38,6 +38,8 @@ def load(base=None):
     consensus_overlay(out, base)
     from open_dataset_wave3 import overlay as wave3_overlay
     wave3_overlay(out, base)
+    from open_github_review import overlay as github_overlay
+    github_overlay(out, base)
     return out
 
 
