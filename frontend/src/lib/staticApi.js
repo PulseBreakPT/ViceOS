@@ -1,0 +1,131 @@
+// Read-only GitHub Pages transport. Uses the same source snapshots as FastAPI.
+const base = (process.env.PUBLIC_URL || "").replace(/\/$/, "") + "/data";
+const cache = new Map();
+const fail = (status, message) => Object.assign(new Error(message), { response: { status, data: { detail: message } } });
+const json = (path) => {
+  if (!cache.has(path)) {
+    const promise = fetch(base + "/" + path + ".json").then(r => {
+      if (!r.ok) throw fail(r.status, "Data unavailable: " + path);
+      return r.json();
+    }).catch(e => { cache.delete(path); throw e; });
+    cache.set(path, promise);
+  }
+  return cache.get(path);
+};
+const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key) ? obj[key] : undefined;
+const slugify = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const mask = (entry, spoilers, full = true) => {
+  const { search, rev, retired, masked_name, ...rest } = entry;
+  if (!full) { delete rest.extra; delete rest.fields; }
+  if (entry.spoiler && !spoilers) {
+    Object.assign(rest, { name: masked_name || "Hidden — spoiler", summary: null, masked: true, fields: [], stats: {} });
+    delete rest.extra;
+  }
+  return rest;
+};
+const cmp = (a, b) => a === b ? 0 : a == null ? -1 : b == null ? 1 : a < b ? -1 : 1;
+const rank = (a,b) => cmp(a.pin,b.pin) || cmp(a.order,b.order) || cmp(a.name,b.name);
+const shuffle = (a, rng = Math.random) => {
+  const out = [...a];
+  for(let i=out.length-1;i>0;i--) { const j=Math.floor(rng()*(i+1)); [out[i],out[j]]=[out[j],out[i]]; }
+  return out;
+};
+const seeded = (seed) => {
+  if(!seed) return Math.random;
+  let n=2166136261;
+  for(const c of seed) n=Math.imul(n^c.charCodeAt(0),16777619);
+  return () => { n=(Math.imul(n,1664525)+1013904223)|0; return (n>>>0)/4294967296; };
+};
+async function questions(params) {
+  const [off, vehicles, weapons] = await Promise.all([json("official"), json("catalog/vehicles"), json("catalog/weapons")]);
+  const rng=seeded(params.get("seed")), qs=[];
+  const add=(topic,prompt,pool,correct,explain=null)=>{
+    if(!correct) return;
+    const others=shuffle([...new Set(pool.filter(x=>x&&x!==correct))],rng);
+    if(others.length<3) return;
+    const options=shuffle([...others.slice(0,3),correct],rng);
+    qs.push({topic,prompt,options,answer:options.indexOf(correct),explain});
+  };
+  const chars=off.characters, regions=off.regions, radio=off.radio, tracks=off.album.tracks;
+  for(const c of chars) {
+    if(c.quotes?.length) add("Characters","Who says: “"+c.quotes[0]+"”",chars.map(x=>x.name),c.name,c.tagline);
+    add("Characters","Which character is introduced with: “"+c.tagline+"”",chars.map(x=>x.name),c.name,c.intro);
+  }
+  for(const r of regions) {
+    add("Locations","Which region is described as: “"+r.tagline+"”",regions.map(x=>x.name),r.name,r.body);
+    add("Locations","Which region carries the line “"+r.eyebrow+"”?",regions.map(x=>x.name),r.name,r.tagline);
+  }
+  for(const st of radio) {
+    add("Radio","Which station is hosted by "+st.hosts+"?",radio.map(x=>x.name),st.name,st.description);
+    add("Radio","What does "+st.name+" play?",radio.map(x=>x.genre),st.genre,st.description);
+  }
+  for(const t of tracks) add("Music","Who performs “"+t.title+"”?",tracks.map(x=>x.artist),t.artist);
+  for(const [topic,rows,key] of [["Vehicles",vehicles,"manufacturer"],["Weapons",weapons,"class"]]) {
+    const known=rows.filter(e=>!e.spoiler&&e.facets?.[key]);
+    for(const e of known) add(topic,topic==="Vehicles"?"Which manufacturer makes the "+e.name+"?":"Which weapon class does the "+e.name+" belong to?",known.map(x=>x.facets[key]),e.facets[key]);
+  }
+  const topics=["Characters","Locations","Radio","Music","Vehicles","Weapons"];
+  let selected=shuffle(qs.filter(q=>!params.get("topic")||q.topic===params.get("topic")),rng);
+  const n=Math.max(3,Math.min(20,Number(params.get("n")||10)));
+  const focus=params.get("focus")?.split(",")||[];
+  if(focus.length){const first=selected.filter(q=>focus.includes(q.topic)).slice(0,Math.floor(n/2));selected=shuffle([...first,...selected.filter(q=>!first.includes(q)).slice(0,n-first.length)],rng);}
+  return {questions:selected.slice(0,n),topics};
+}
+async function request(path) {
+  const url = new URL(path, "https://viceos.invalid"), p=url.searchParams;
+  const [kind, cat, id]=url.pathname.split("/").filter(Boolean).map(decodeURIComponent);
+  const spoilers=p.get("spoilers")==="true";
+  if(kind==="catalog"&&cat) {
+    const rows=await json("catalog/"+encodeURIComponent(cat)).catch(e=>{if(e.response?.status===404)return [];throw e;});
+    if(id) {
+      const entity=rows.find(e=>e.slug===id);
+      if(!entity)throw fail(404,"Not found");
+      const key=["class","type","chapter","category","grade","region","genre","group","source"].find(k=>k in entity.facets);
+      const related=key?rows.filter(e=>e.slug!==id&&e.facets[key]===entity.facets[key]).sort(rank).slice(0,8).map(e=>mask(e,spoilers,false)):[];
+      const shown=mask(entity,spoilers), records=shown.masked||!entity.record?{}:await json("records");
+      const links=[], areas=[];
+      if(!shown.masked){
+        const f=entity.facets, want=[];
+        if(["vehicles","weapons"].includes(cat)&&f.manufacturer)want.push(["Manufacturer","brands",slugify(f.manufacturer)+"-"+cat]);
+        if(cat==="characters"&&f.region)want.push(["Region","locations",slugify(f.region)]);
+        if(cat==="missions")for(const [n,s] of [["Jason","jason-duval"],["Lucia","lucia-caminos"]])if([n,"Both","Either"].includes(f.protagonist))want.push(["Played as","characters",s]);
+        if(f.area)want.push(["District","locations",slugify(f.area)]);
+        const all=await json("search-index");
+        for(const [label,c,s] of want){const e=all.find(x=>x.category===c&&x.slug===s);if(e)links.push({label,category:c,slug:s,name:e.name,facets:e.facets});}
+        if(cat==="locations"){const area=entity.extra?.district||entity.name, counts={};for(const e of all)if(e.facets.area===area)counts[e.category]=(counts[e.category]||0)+1;for(const [category,count] of Object.entries(counts))areas.push({category,count,area});areas.sort((a,b)=>b.count-a.count);}
+      }
+      return {entity:shown,record:own(records,cat+"/"+id)||null,related,links,areas};
+    }
+    const filters=new Map();
+    for(const f of p.getAll("f")){const i=f.indexOf(":");if(i>0){const k=f.slice(0,i);if(!filters.has(k))filters.set(k,[]);filters.get(k).push(f.slice(i+1));}}
+    const q=(p.get("q")||"").trim().toLowerCase(),max=p.has("max_price")?Number(p.get("max_price")):null;
+    const list=rows.filter(e=>(!q||((spoilers||!e.spoiler)&&String(e.search||e.name).toLowerCase().includes(q)))&&(max===null||(!e.spoiler&&e.price>0&&e.price<=max))&&[...filters].every(([k,v])=>v.includes(String(e.facets[k]))));
+    const sort=p.get("sort")||"default", field=sort.replace(/^-/,""), direction=sort.startsWith("-")?-1:1;
+    const val=e=>field.startsWith("stats.")?e.stats[field.slice(6)]:e[field];
+    list.sort(["name","count","price"].includes(field)||field.startsWith("stats.")?(a,b)=>direction*cmp(val(a),val(b))||cmp(a.name,b.name):rank);
+    const page=Math.max(1,Number(p.get("page")||1)),limit=Math.max(1,Math.min(100,Number(p.get("limit")||24)));
+    return {items:list.slice((page-1)*limit,page*limit).map(e=>mask(e,spoilers,p.get("full")==="true")),total:list.length,page,pages:Math.max(1,Math.ceil(list.length/limit))};
+  }
+  if(kind==="search"){
+    const q=(p.get("q")||"").trim().toLowerCase(),per=Number(p.get("per")||6),groups=new Map();
+    const matches=(await json("search-index")).filter(e=>(spoilers||!e.spoiler)&&String(e.search||e.name).toLowerCase().includes(q)).slice(0,600);
+    const r=e=>e.name.toLowerCase().startsWith(q)?0:e.name.toLowerCase().includes(q)?1:2;
+    for(const e of matches){if(!groups.has(e.category))groups.set(e.category,[]);groups.get(e.category).push(e);}
+    return {q:p.get("q"),total:matches.length,groups:[...groups].map(([category,items])=>{items.sort((a,b)=>r(a)-r(b)||cmp(a.name,b.name));return {category,total:items.length,best:r(items[0]),items:items.slice(0,per).map(e=>mask(e,spoilers,false))};}).sort((a,b)=>a.best-b.best||b.total-a.total)};
+  }
+  if(kind==="page"){const data=own(await json("pages"),p.get("path"));if(!data)throw fail(404,"Not found");return data;}
+  if(kind==="records"){const data=own(await json("records"),cat+"/"+id);if(!data)throw fail(404,"Not found");return data;}
+  if(kind==="map"&&cat==="pins"&&id){const data=own(await json("map/details"),id);if(!data)throw fail(404,"Not found");return data;}
+  if(kind==="tiers"){const data=own(await json("tiers/"+cat),p.get("by")||"overall");if(!data)throw fail(404,"Unknown stat");return p.get("group")?own(data.groups,p.get("group"))||{total:0,tiers:[]} :data.all;}
+  if(kind==="quiz")return questions(p);
+  if(kind==="play"&&cat==="true-false"){const data=await questions(p);return {statements:data.questions.map(q=>{const truth=Math.random()<.5;const i=truth?q.answer:(q.answer+1)%q.options.length;return {topic:q.topic,statement:q.prompt+" — "+q.options[i],answer:truth,explain:truth?null:q.options[q.answer]};})};}
+  if(kind==="play"&&cat==="rank"){const stats=[["speed","Speed"],["acceleration","Acceleration"],["handling","Handling"],["offroad","Off-road"],["strength","Strength"]];const [stat,label]=shuffle(stats)[0];const seen=new Set(),items=[];for(const e of shuffle(await json("catalog/vehicles"))){const value=e.stats[stat];if(!e.spoiler&&value!=null&&!seen.has(value)){seen.add(value);items.push({slug:e.slug,category:e.category,name:e.name,subtitle:e.subtitle,facets:e.facets,value,source:e.source});if(items.length===4)break;}}return {stat,label,items};}
+  if(["meta","official","routes","coverage","heists","answers","collections"].includes(kind)&&!cat)return json(kind);
+  if(kind==="map"&&["geometry","pins"].includes(cat))return json("map/"+cat);
+  if(kind==="reports"&&cat)return json("reports/"+encodeURIComponent(cat));
+  throw fail(404,"Endpoint not available in static edition");
+}
+export const staticHttp = {
+  get: async path => ({data:await request(path),status:200}),
+  post: async () => { throw fail(503,"Messages require the live API"); }
+};

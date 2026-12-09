@@ -12,11 +12,12 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/main' && vars.VICEOS_API_URL != '' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
       REACT_APP_BACKEND_URL: ${{ vars.VICEOS_API_URL }}
+      REACT_APP_STATIC_MODE: ${{ vars.VICEOS_API_URL == '' }}
       REACT_APP_ROUTER_MODE: hash
       PUBLIC_URL: /ViceOS/
       CI: 'true'
@@ -25,6 +26,7 @@ jobs:
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - name: Check API configuration and CORS
+        if: vars.VICEOS_API_URL != ''
         shell: bash
         run: |
           python - <<'PY'
@@ -38,6 +40,13 @@ jobs:
           curl --fail --silent --show-error --retry 3 --max-time 30 -H 'Origin: https://pulsebreakpt.github.io' -D "$RUNNER_TEMP/api-headers" "$REACT_APP_BACKEND_URL/api/" -o "$RUNNER_TEMP/api-response"
           grep -Eiq '^access-control-allow-origin: (https://pulsebreakpt\.github\.io|\*)[[:space:]]*$' "$RUNNER_TEMP/api-headers"
           python -c 'import json, os; d=json.load(open(os.path.join(os.environ["RUNNER_TEMP"],"api-response"))); assert d.get("unofficial") is True'
+      - uses: actions/setup-python@v5
+        if: vars.VICEOS_API_URL == ''
+        with:
+          python-version: '3.12'
+      - name: Export public data for static Pages hosting
+        if: vars.VICEOS_API_URL == ''
+        run: python scripts/export_static.py
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

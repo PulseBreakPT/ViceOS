@@ -182,6 +182,7 @@ const MessageForm = ({ kind }) => {
       setState("error");
     }
   };
+  if (process.env.REACT_APP_STATIC_MODE === "true") return <div className="card p-[calc(var(--u)*6)]"><p>Direct messages require the live API. Report non-private corrections or issues on GitHub.</p><a className="btn btn--ghost" href="https://github.com/PulseBreakPT/ViceOS/issues" target="_blank" rel="noreferrer">Open GitHub issues</a></div>;
   if (state === "sent") {
     return (
       <div className="card p-[calc(var(--u)*6)] gap-3" role="status" data-testid="message-sent">

@@ -5,7 +5,7 @@
 [![CI](https://github.com/PulseBreakPT/ViceOS/actions/workflows/ci.yml/badge.svg)](https://github.com/PulseBreakPT/ViceOS/actions/workflows/ci.yml)
 [![Pages](https://github.com/PulseBreakPT/ViceOS/actions/workflows/pages.yml/badge.svg)](https://github.com/PulseBreakPT/ViceOS/actions/workflows/pages.yml)
 
-**Website:** [https://pulsebreakpt.github.io/ViceOS/](https://pulsebreakpt.github.io/ViceOS/) (GitHub Pages target; requires a successful deployment and a reachable API).
+**Website:** [https://pulsebreakpt.github.io/ViceOS/](https://pulsebreakpt.github.io/ViceOS/) (GitHub Pages; availability depends on successful deployment).
 
 [Repository](https://github.com/PulseBreakPT/ViceOS) · [Actions](https://github.com/PulseBreakPT/ViceOS/actions) · [Report an issue](https://github.com/PulseBreakPT/ViceOS/issues)
 
@@ -28,7 +28,7 @@ Availability and completeness vary by feature. Source labels distinguish officia
 | Backend | Python, FastAPI, Uvicorn, Motor |
 | Database | MongoDB |
 | Data | JSON source snapshots, individual record sheets, generated route reports |
-| Delivery | GitHub Actions; GitHub Pages for the static frontend; external API hosting required |
+| Delivery | GitHub Actions; GitHub Pages read-only snapshot mode; optional external API hosting |
 
 ```text
 frontend/                 React application
@@ -73,14 +73,16 @@ Some dependencies originate from Emergent and may require access to its package 
 
 ## Deployment
 
-The application requires a live FastAPI service and MongoDB. GitHub Pages serves static files only and cannot run either service.
+GitHub Pages serves a read-only snapshot of the same committed data, generated at build time. Catalogues, search, maps, record sheets and local games work without a hosted database. Direct message submissions and live synchronization require the full FastAPI/MongoDB service.
+
+For optional live mode:
 
 1. Host the backend on a Python-capable service with a persistent MongoDB instance. Set `MONGO_URL`, `DB_NAME` and `CORS_ORIGINS=https://pulsebreakpt.github.io` in the backend environment.
 2. In [Actions variables](https://github.com/PulseBreakPT/ViceOS/settings/variables/actions), create `VICEOS_API_URL` with the public HTTPS backend base URL, without the `/api` suffix. This value is public, not a credential.
 3. In [Pages settings](https://github.com/PulseBreakPT/ViceOS/settings/pages), select **GitHub Actions** as the source.
 4. Run the [Pages deployment workflow](https://github.com/PulseBreakPT/ViceOS/actions/workflows/pages.yml) or push to main.
 
-Pages builds use the `/ViceOS/` asset prefix and hash-based routing for direct links and refreshes. Local and full-stack hosting retain browser routing. Deployment checks API reachability and cross-origin access before publishing. Without the API variable, deployment is intentionally skipped.
+Pages builds use the `/ViceOS/` asset prefix and hash-based routing for direct links and refreshes. Local and full-stack hosting retain browser routing. Deployment checks API reachability and cross-origin access before publishing. Without the API variable, the workflow automatically publishes the read-only snapshot edition. Data is refreshed on each successful deployment; the static quiz implementation may differ from the live API.
 
 ## Quality gates
 
