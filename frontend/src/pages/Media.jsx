@@ -30,6 +30,7 @@ export default function Media({ route }) {
     <>
       <div className="wrap page-head" data-testid="media-page">
         <PageHead route={route} />
+        {!route.only && <Link to="/media/in-game" className="btn btn--ghost btn--sm mt-4" data-testid="media-in-game-link">In-game TV and game credits</Link>}
 
         {show("videos") && (
           <section id="videos" className="section scroll-mt-24">

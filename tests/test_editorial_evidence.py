@@ -78,3 +78,36 @@ class EvidenceTests(unittest.TestCase):
         again = deepcopy(target)
         overlay_existing(again)
         self.assertEqual(target, again)
+
+
+class OfficialEditionEvidenceTests(unittest.TestCase):
+    def test_entitlements_and_internal_item_links(self):
+        from pathlib import Path
+        import catalog
+        root = Path(__file__).resolve().parents[1]
+        official = json.loads((root / 'backend/data/official.json').read_text())
+        data = official['editions']
+        self.assertEqual(len(data['ultimate']['items']), 16)
+        self.assertEqual(len(data['vintage']['items']), 3)
+        self.assertEqual(len(data['buyerGuide']['links']), 4)
+        self.assertIn('Xbox codes are not region-locked', data['buyerGuide']['items'][3]['text'])
+        self.assertIn('one month of GTA+', data['buyerGuide']['items'][4]['text'])
+        self.assertNotEqual(data['ultimate']['source'], data['vintage']['source'])
+        self.assertTrue(all('rockstargames.com/VI/' in link['url'] for link in data['buyerGuide']['links']))
+        identities = {(e['category'], e['slug']) for e in catalog.build()[0]}
+        items = data['ultimate']['items'] + data['vintage']['items'] + official['gtaplus']['benefits']
+        refs = [(r['category'], r['slug']) for item in items for r in item.get('related', [])]
+        self.assertEqual(len(refs), 11)
+        self.assertEqual(len(set(refs)), len(refs))
+        self.assertTrue(set(refs) <= identities)
+        self.assertIn('active membership', official['gtaplus']['conditions'])
+
+    def test_garage_evidence_stays_on_the_matching_property(self):
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        for slug, addon in [('paradise-garage-garage-001','ultimate-edition'), ('shore-court-garage-garage-014','vintage-vice-city')]:
+            rec = json.loads((root / f'backend/content/records/properties/{slug}.json').read_text())
+            self.assertEqual(rec['slug'], slug)
+            b = rec['sections'][0]['blocks'][0]
+            self.assertIn('weapon locker', b['text'])
+            self.assertEqual(b['claim_source']['url'], 'https://www.rockstargames.com/VI/add-ons/' + addon)

@@ -19,9 +19,9 @@ These are leads from the earlier 41-resource discovery, not a claim that every U
 | https://vice-city.app/developers | Access/terms review required |
 | https://github.com/outlawdb/datasets/ | Existing registry; file-specific rights review |
 | https://github.com/fbritoferreira/gta6 | Existing map source |
-| https://www.gta6brands.com/data/ | Pending verification |
+| https://www.gta6brands.com/data/ | 117 sourced in-game observations retained from 551; factual index only; non-commercial terms, source prose excluded |
 | https://mapheist.com/en/data/ | 141 CC BY 4.0 points imported; exact named entities receive references, coordinates remain staged |
-| https://sixbureau.com/pt/data | Pending verification |
+| https://sixbureau.com/pt/data | 1,980 trophy rate rows and 36 player-count observations; credit retained, latest non-hidden exact trophy matches displayed |
 | https://leonidabay.com/en/open-data | Existing reviewed source; no new import |
 | https://gta6.guide/data/ | Pending verification |
 | https://gta6help.com/map/data/ | Index verified; bulk places JSON inaccessible through retrieval; upstream terms and coordinate system need review |
@@ -63,3 +63,6 @@ Five additional complete snapshots, 1,121 source rows, with original attribution
 
 ## Consensus-created sheets
 Eight wildlife identities absent from the existing catalogue are now created as individual community sheets only because GTA6Gang and GTA Atlas use the same normalized name and the same stable slug. The engine blocks an addition when an existing name, slug or alias already covers it, or when providers disagree on the identity. The sheets retain both provider references and licences, carry no guessed image or coordinate, and do not present either catalogue as independent primary confirmation.
+
+## Third wave: brands and trophy statistics
+2,133 factual source observations imported across three snapshots. All 117 in-game brand observations have HTTPS source references; 434 external marketing entries were excluded. The 1,980 rates and 36 population rows describe tracked Exophase players, not the whole game population. Historic series and population counts remain staged; only latest exact non-hidden trophy matches appear in sheets. GTA Town's static redistribution blocker remains in force: permission or a reviewed replacement of restricted data is required before Pages deployment. No bypass or alteration of release policy.

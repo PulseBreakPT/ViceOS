@@ -47,6 +47,11 @@ const Radio = ({ x }) => {
           </div>
         </div>
       </div>
+      <div className="flex flex-wrap gap-3" data-testid="station-sources">
+        <a className="credit" href={x.source} target="_blank" rel="noopener noreferrer">Station preview on Rockstar</a>
+        <a className="credit" href="https://www.rockstargames.com/VI/credits" target="_blank" rel="noopener noreferrer">Full game credits</a>
+        {x.announcement && <a className="credit" href={x.announcement} target="_blank" rel="noopener noreferrer">Vice City Dreamin’ announcement</a>}
+      </div>
       {x.tracks?.length > 0 && (
         <div>
           <h2 className="h2 mb-[calc(var(--u)*4)]">Heard in the preview</h2>
