@@ -554,7 +554,16 @@ export default function MapPage({ route }) {
             </button>
             <button type="button" className="btn btn--ghost btn--sm" onClick={copy} data-testid="map-pin-copy-link"><Link2 aria-hidden="true" /> Copy link</button>
           </div>
-          {sel.source && <Credit source={sel.source} className="inline-block mt-4" />}
+          <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            {sel.source && <Credit source={sel.source} />}
+            {sel.reference_source && <Credit source={sel.reference_source} />}
+            {(sel.reference_source || sel.source)?.licence_url && (
+              <a className="credit" href={(sel.reference_source || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</a>
+            )}
+          </div>
+          {(sel.reference_source || sel.source)?.adaptation && (
+            <p className="xs mute mb-0 mt-1">{(sel.reference_source || sel.source).adaptation}</p>
+          )}
         </section>
       )}
 

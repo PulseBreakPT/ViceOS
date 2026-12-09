@@ -209,6 +209,37 @@ def map_entities(raw):
             ents.append(E("businesses", slug, p["name"], subtitle="Hotel", summary=p.get("real_life") and f"Inspired by {p['real_life']}.", facets={"type": "Hotel", "area": p.get("area")}, fields=fl, **common))
         ents.append(E("landmarks", slug, p["name"], subtitle=p.get("area") or kname, summary=p.get("real_life") and f"Inspired by {p['real_life']}.",
                       facets={"type": kname, "inspiration": "Real-life match" if p.get("real_life") else None}, fields=fl, **common))
+    # Small, reviewed additions from the original CC BY 4.0 source, never the compiled export.
+    # Place and WAiNK identities stay on the original pin IDs, including saved progress.
+    review = load("gtadb_landmark_review.json")
+    gta_credit = {
+        "name": "GTADB.ORG and contributors · CC BY 4.0",
+        "url": "https://map.gtadb.org",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "adaptation": "Names and descriptions adapted; new game coordinates converted to ViceOS map units.",
+    }
+    by_id = {pin["id"]: pin for pin in pins}
+    for ref in review["existing"]:
+        pin = by_id[ref["id"]]
+        pin["description"] = " ".join(filter(None, (pin["description"], ref["description"])))
+        pin["reference_source"] = gta_credit
+    for ref in review["additions"]:
+        pid = f"place-{ref['source_id']}"
+        if pid in by_id:
+            raise ValueError(f"Map landmark already present: {pid}")
+        # Open GTA 6 Map's documented conversion, not the attachment's pixel coordinates.
+        x, y = round((ref["game_x"] + 16384) / 32, 1), round((16384 - ref["game_y"]) / 32, 1)
+        name, area = ref["name"], ref["area"]
+        kind, typ = "building", "Landmark"
+        pin = {"id": pid, "kind": kind, "type": typ, "name": name, "x": x, "y": y,
+               "area": area, "description": ref["description"], "source": gta_credit}
+        pins.append(pin)
+        by_id[pid] = pin
+        kinds[kind]["count"] += 1
+        ents.append(E("landmarks", f"{slugify(name)}-{slugify(ref['source_id'])}", name,
+                      subtitle=area, summary=ref["description"], facets={"type": typ},
+                      map={"x": x, "y": y, "pin": pid}, source=gta_credit))
     for k in kinds.values():
         cat = SET_CATEGORY.get(k["group"])
         if cat and k["count"] and k["key"] != "x-easter-egg":

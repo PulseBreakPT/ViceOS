@@ -35,6 +35,26 @@
       ]
     },
     {
+      "heading": "GTADB landmark references",
+      "body": [
+        "Selected landmark references use original CC BY 4.0 data from GTADB.ORG and contributors. ViceOS writes its own notes, converts game coordinates to map units for new landmarks, and keeps independent WAiNK pin IDs when adding references to them. The map-data licence does not cover game art."
+      ],
+      "links": [
+        [
+          "GTADB landmark data",
+          "https://map.gtadb.org"
+        ],
+        [
+          "Data licence",
+          "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA"
+        ],
+        [
+          "CC BY 4.0",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      ]
+    },
+    {
       "heading": "Rockstar Games",
       "body": [
         "Rockstar’s official game imagery and audiovisual material are separate from community map data. A map-data licence does not grant reuse rights for Rockstar artwork or footage."
