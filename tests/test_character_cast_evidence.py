@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import unittest
 
-from character_cast_evidence import CREDITS, MAIN_CAST, reviewed_cast_source
+from character_cast_evidence import CREDITS, MAIN_CAST, batch_claims, reviewed_cast_source
 import records
 
 
@@ -28,3 +28,21 @@ class CharacterCastEvidenceTests(unittest.TestCase):
         self.assertIsNone(reviewed_cast_source("lucia-caminos", "Manny Perez"))
         self.assertIsNone(reviewed_cast_source("raul-bautista", "Manni L. Perez"))
         self.assertIsNone(reviewed_cast_source("unknown", "Dylan Rourke"))
+
+    def test_mass_batch_has_exactly_100_distinct_existing_profiles(self):
+        claims = batch_claims()
+        self.assertEqual(len(claims), 100)
+        self.assertFalse(set(claims) & set(MAIN_CAST))
+        result = records.load()
+        for slug, claim in claims.items():
+            with self.subTest(slug=slug):
+                rec = result["characters", slug]
+                self.assertEqual(rec["entity"]["extra"]["actor"], claim["performer"])
+                self.assertIsNone(reviewed_cast_source(slug, "Incorrect performer"))
+                credits = [b for s in rec["sections"] if s["title"] == "Cast credit" for b in s["blocks"]]
+                self.assertEqual(len(credits), 1)
+                self.assertEqual(credits[0]["claim_source"]["url"], CREDITS)
+                self.assertEqual(credits[0]["claim_source"]["locus"], f"Cast / {claim['section']} / {claim['label']}")
+                self.assertEqual(credits[0]["claim_source"]["status"], "official")
+                self.assertFalse(any(b.get("claim_source", {}).get("url") == CREDITS
+                                     for s in rec["sections"] if s["title"] != "Cast credit" for b in s["blocks"]))

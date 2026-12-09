@@ -1,5 +1,9 @@
 """Individually checked performer credits for existing ViceOS character IDs."""
 
+from pathlib import Path
+from functools import lru_cache
+from data_intelligence import DataError, read_document, identifier, text
+
 CREDITS = "https://www.rockstargames.com/VI/credits"
 
 # These are credit pairings, not evidence for character biography or appearance.
@@ -23,14 +27,40 @@ MAIN_CAST = {
 }
 
 
+@lru_cache(maxsize=1)
+def batch_claims():
+    path = Path(__file__).parent / "data" / "cast_evidence_batch_100.json"
+    doc, _ = read_document(path)
+    if doc.get("schema_version") != 1 or doc.get("game") != "gta-vi" or doc.get("source") != CREDITS:
+        raise DataError("Invalid cast evidence schema")
+    claims = doc.get("claims")
+    if not isinstance(claims, dict) or len(claims) != 100 or set(claims) & set(MAIN_CAST):
+        raise DataError("Cast batch must contain exactly 100 new, distinct existing identities")
+    for slug, claim in claims.items():
+        identifier(slug)
+        text(claim["label"], 180)
+        text(claim["performer"], 180)
+        if claim["section"] not in {"Main Cast", "Full Cast"}:
+            raise DataError("Invalid credit section")
+    return claims
+
+
 def reviewed_cast_source(slug, performer):
     credit = MAIN_CAST.get(slug)
-    if not credit or credit[1] != performer:
+    if credit:
+        label, actor = credit
+        section = "Main Cast"
+    else:
+        claim = batch_claims().get(slug)
+        if not claim:
+            return None
+        label, actor, section = claim["label"], claim["performer"], claim["section"]
+    if actor != performer:
         return None
     return {
         "name": "Rockstar Games credits",
         "url": CREDITS,
-        "locus": f"Cast / Main Cast / {credit[0]}",
+        "locus": f"Cast / {section} / {label}",
         "checked": "2026-12-09",
         "status": "official",
         "scope": "Performer credit only; does not verify biography, affiliation, or portrait.",

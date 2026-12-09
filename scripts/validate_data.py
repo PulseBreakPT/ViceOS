@@ -100,3 +100,6 @@ for slug in ["bravado-buffalo-19","bravado-buffalo-07","declasse-impaler-20","de
             for block in section["blocks"]:
                 assert all(tuple(item["ref"]) in set(identities) for item in block["items"])
 print("Verified 10 character narratives and 5 vehicle profiles with individual evidence.")
+
+from character_cast_evidence import batch_claims
+print(f"Verified mass cast evidence batch: {len(batch_claims())} distinct existing character dossiers.")
