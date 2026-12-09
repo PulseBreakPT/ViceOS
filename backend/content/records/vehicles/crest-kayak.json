@@ -1,0 +1,51 @@
+{
+ "key": "vehicles",
+ "slug": "crest-kayak",
+ "name": "Crest Kayak",
+ "kicker": null,
+ "summary": "The Crest Kayak is a small paddle craft. The orange boat pictured here is the example used in Rockstar’s Ultimate Edition safehouse gallery.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/crest-kayak",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_03.0c9.qtpdi.tf..jpg",
+   "alt": "Crest Kayak in Rockstar’s edition gallery — image 1"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Where the edition guide sends you",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "GTABase documents an early Chapter 1 instance at Jason’s Leonida Keys safehouse. Look for the kayak by the water when the safehouse bonus is available; this is not a permanent public spawn guarantee."
+    }
+   ]
+  },
+  {
+   "title": "Separate from the Enduro",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Enduro appears in the same edition gallery and guide as a land vehicle, not a second kayak reward. Use the orange hull and Crest branding to distinguish the pictured boat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: edition gallery",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: in-game documentation",
+   "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+  }
+ ]
+}

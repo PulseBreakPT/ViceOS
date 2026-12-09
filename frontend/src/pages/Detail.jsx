@@ -23,6 +23,24 @@ const eyebrowFor = (e, c) => {
   return [c.one, e.subtitle].filter(Boolean).join(" · ");
 };
 
+const VEHICLE_REFERENCE = /^(specifications?|stats|where it ranks|parts and prices|head to head)$/i;
+
+// Keep catalogue facts available without leading a vehicle profile with a spec sheet.
+const splitVehicleRecord = (record) => {
+  if (!record) return [null, null];
+  const editorial = [], technical = [];
+  for (const section of record.sections || []) {
+    const target = VEHICLE_REFERENCE.test(section.title) ? technical : editorial;
+    const previous = target.find((s) => s.title === section.title);
+    if (previous) previous.blocks.push(...section.blocks);
+    else target.push({ ...section, blocks: [...section.blocks] });
+  }
+  return [
+    editorial.length ? { ...record, sections: editorial } : null,
+    technical.length ? { ...record, sections: technical } : null,
+  ];
+};
+
 export default function Detail({ route, category, slug, dynamic }) {
   const c = cat(category);
   const [prefs, setPrefs] = usePrefs();
@@ -80,6 +98,9 @@ export default function Detail({ route, category, slug, dynamic }) {
   const size = e.name.length <= 14 ? "d1" : e.name.length <= 30 ? "d2" : "d3";
   const rec = e.masked ? null : data.record;
   const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
+  const vehicle = e.category === "vehicles" && !e.masked;
+  const [story, reference] = vehicle ? splitVehicleRecord(rec) : [rec, null];
+  const gallery = vehicle ? rec?.gallery || [] : [];
   const block = blockFor(e);
   const hasStats = c.stats && Object.keys(e.stats || {}).length > 0;
   const facets = Object.entries(e.facets || {}).filter(([k, v]) => v && c.facets.some(([key]) => key === k));
@@ -141,7 +162,29 @@ export default function Detail({ route, category, slug, dynamic }) {
     </>
   );
 
-  const lane = (block || specs || rec) && <>{block || specs}<RecordSections rec={rec} /></>;
+  const vehicleReference = vehicle && (specs || reference || rec?.metrics?.length > 0) ? (
+    <details className="card p-[calc(var(--u)*5)] gap-3" data-testid="vehicle-technical">
+      <summary className="cursor-pointer sm font-semibold">Technical reference</summary>
+      <div className="grid gap-3 pt-4">
+        <RecordMetrics rec={rec} />
+        {specs}
+        <RecordSections rec={reference} />
+      </div>
+    </details>
+  ) : null;
+  const lane = vehicle ? (
+    <div className="grid gap-[calc(var(--u)*5)]" data-testid="vehicle-editorial">
+      {gallery.length > 0 && (
+        <section className="grid gap-3" aria-label="Vehicle gallery">
+          <Gallery images={gallery} id="vehicle-gallery" cols={gallery.length === 1 ? "grid-cols-1" : undefined} feature={gallery.length > 1} />
+          <p className="xs mute m-0">Rockstar Games edition imagery. The gallery shows the pictured edition configuration.</p>
+        </section>
+      )}
+      <RecordSections rec={story} />
+      {!story && <p className="sm soft m-0">This vehicle has a catalogue entry. See its source for details; no separate editorial guide has been verified yet.</p>}
+      {vehicleReference}
+    </div>
+  ) : (block || specs || rec) && <>{block || specs}<RecordSections rec={rec} /></>;
 
   return (
     <article data-testid="detail-page">
@@ -156,8 +199,8 @@ export default function Detail({ route, category, slug, dynamic }) {
           {hasStats && <CompareButton entity={e} full />}
           {e.map && <Link to={mapPath(e.map)} className="btn btn--ghost btn--sm" data-testid="detail-map-link"><MapPin aria-hidden="true" /> Show on map</Link>}
         </div>
-        <RecordMetrics rec={rec} />
-        <RecordNav rec={rec} />
+        {!vehicle && <RecordMetrics rec={rec} />}
+        <RecordNav rec={story} />
         {e.masked && (
           <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[60rem]"
             action={<button type="button" className="btn btn--sm" onClick={() => setPrefs({ spoilers: true })} data-testid="detail-reveal-spoilers"><Eye aria-hidden="true" /> Reveal spoilers</button>}>

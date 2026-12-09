@@ -1,0 +1,51 @@
+{
+ "key": "vehicles",
+ "slug": "vapid-ganado-70",
+ "name": "'70 Vapid Ganado",
+ "kicker": null,
+ "summary": "Jason’s ’70 Ganado is the base pickup. The Ultimate Edition’s Retro Build is a customization for that truck, not a second base model or an independent parked variant.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/vapid-ganado-70",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.062dgvkwdynw5.jpg",
+   "alt": "'70 Vapid Ganado in Rockstar’s edition gallery — image 1"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Apply it to Jason’s truck",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "GTABase documents the Chapter 1 build at Coastal Auto Care in Key Lento. Look for its full-kit option in Pro Builds when you have reached the part of the story that opens the shop. The photograph shows the kit, not the original factory look."
+    }
+   ]
+  },
+  {
+   "title": "Other Ganado liveries",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Citrus Ganado and Smush! Ganado are separate standalone entries in the catalogue. The Retro Build instructions apply to Jason’s vehicle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: edition gallery",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: in-game documentation",
+   "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+  }
+ ]
+}

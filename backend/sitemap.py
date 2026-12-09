@@ -84,7 +84,7 @@ sheet("/style/creators", "Creators", "style", "community", "Profiles of people w
 r("/style/wardrobe", "Wardrobe", "style", "checklist", "Tick the looks and clothing pickups Jason and Lucia own.", entity="outfits")
 # ---- GARAGE
 r("/garage", "Garage", "garage", "hub", "Vehicles, weapons, manufacturers and the tools to compare them.")
-r("/garage/vehicles", "Vehicles", "garage", "catalog", "Every car, bike, boat and aircraft with in-game stat bars and real-life counterparts.", entity="vehicles")
+r("/garage/vehicles", "Vehicles", "garage", "catalog", "Explore the cars, bikes, boats and aircraft of Leonida. Read the model profiles and open the technical reference when you need the numbers.", entity="vehicles")
 r("/garage/weapons", "Weapons", "garage", "catalog", "Pistols to launchers: damage, range, attachments and how to unlock each one.", entity="weapons")
 sheet("/garage/builds", "Vehicle Builds", "garage", "community", "Custom vehicle builds with parts and paint.", entity="builds", fields=["Vehicle", "Builder", "Parts", "Paint", "Cost"])
 r("/garage/free-cars", "Free Cars", "garage", "detail", "Where standout vehicles are parked around the map.", fixed=["collectibles", "vehicle"])

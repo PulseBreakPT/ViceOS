@@ -274,6 +274,13 @@ def build():
             have[(key, slug)]["record"] = True
             if key == "characters" and rec.get("kicker"):
                 have[(key, slug)]["facets"]["role"] = rec["kicker"]
+            if key == "vehicles" and rec.get("summary"):
+                have[(key, slug)]["editorial_summary"] = rec["summary"]
+            if key == "vehicles" and rec.get("gallery") and not have[(key, slug)].get("image"):
+                cover = rec["gallery"][0].get("src", "")
+                if cover.startswith("/VI/_next/static/media/"):
+                    have[(key, slug)]["image"] = cover
+                    have[(key, slug)]["image_caption"] = "Official edition image"
         elif rec.get("entity"):
             ents.append(E(key, slug, rec["name"], summary=rec.get("summary"), status=rec.get("status", "community"), source=rec["source"], record=True, **rec["entity"]))
     for e in ents:
