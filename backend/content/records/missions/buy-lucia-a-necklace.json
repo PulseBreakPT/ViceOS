@@ -65,17 +65,12 @@
           "t": "list",
           "items": [
             {
-              "title": "Missable: it can only be bought in Chapter 1"
+              "title": "Budget $475 in-game",
+              "text": "This is the price documented at the counter for the engraved chain."
             },
             {
-              "title": "In Chapter 2 Lucia can leave it with Linda as motel collateral"
-            },
-            {
-              "title": "Have $425 to $450 ready before you walk in."
-            },
-            {
-              "title": "Buy it before Lucia's release in",
-              "meta": ", because the errand has no replay."
+              "title": "Shop during Chapter 1",
+              "text": "The optional marker appears after Feng Shui. If you want the gift, buy it before moving on with Lucia’s release."
             }
           ]
         }
@@ -86,7 +81,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Jason goes to a jewellery shop in Key Lento and buys Lucia a necklace to welcome her home. The necklace comes back later in Chapter 2, where it plays into."
+          "text": "Jason orders a personalised necklace for Lucia. You can finish Chapter 1 without buying it. Having it available gives Lucia an additional choice later in the story; it is not required for progression."
         }
       ]
     },
@@ -101,7 +96,7 @@
               "count": 5,
               "rows": [
                 [
-                  "After, pick Buy Lucia a Necklace from the map",
+                  "After Feng Shui, select Buy Lucia a Necklace on the story map",
                   ""
                 ],
                 [
@@ -131,7 +126,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "The jewellery shop sits next to the barber in Key Lento. Select the gift at the counter to finish the errand."
+          "text": "The Siren’s Chest is beside the barber in southern Key Lento. Talk to the shopkeeper as Jason and place the order."
         }
       ]
     },

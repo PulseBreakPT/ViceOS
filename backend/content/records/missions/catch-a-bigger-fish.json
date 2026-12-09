@@ -1,226 +1,225 @@
 {
- "key": "missions",
- "slug": "catch-a-bigger-fish",
- "name": "Catch a Bigger Fish",
- "kicker": null,
- "summary": "A fishing contest from Jason's best friend Cal Hampton at a spot in Gambit Bay. Cal texts you the challenge after.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/track/missions/catch-a-bigger-fish",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "What you do",
-   "blocks": [
-    {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Go to the marked fishing spot in Gambit Bay"
-      },
-      {
-       "title": "Catch a stoplight parrotfish over 2 lb"
-      },
-      {
-       "title": "Send the catch to Cal"
-      }
-     ]
-    }
-   ]
+  "key": "missions",
+  "slug": "catch-a-bigger-fish",
+  "name": "Catch a Bigger Fish",
+  "kicker": null,
+  "summary": "Cal texts Jason after Feng Shui. A stoplight parrotfish over 2 lb at the marked Gambit Bay spot completes the challenge once Jason sends the catch to Cal.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/track/missions/catch-a-bigger-fish",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "Rewards",
-   "blocks": [
+  "metrics": [],
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Does not count toward Strangers & Freaks"
-      },
-      {
-       "title": "Postmode reports that finishing the mission awards the Baited My Tackle trophy"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Tips",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "After Chapter 1 the house boat is gone; steal one at the docks by The Rusty Anchor"
-      },
-      {
-       "title": "Press both sticks for Focus to spot fish; stop reeling when the rod bends hard or the line snaps"
-      },
-      {
-       "title": "Sharks can bite but cannot be caught"
-      },
-      {
-       "title": "Skip this one if you are chasing Strangers & Freaks, because it does not count toward it."
-      },
-      {
-       "title": "Keep casting until the stoplight parrotfish passes 2 lb, since smaller ones will not do."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "What happens",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Cal dares Jason to out-fish him. Jason heads to the spot in Gambit Bay, lands a stoplight parrotfish over 2 lb and sends the photo to Cal."
-    }
-   ]
-  },
-  {
-   "title": "Full walkthrough",
-   "blocks": [
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Show all 6 steps",
-       "count": 6,
-       "rows": [
-        [
-         "After, open Cal's WhatUp message and accept his challenge",
-         ""
-        ],
-        [
-         "Take a boat to his marked spot in Gambit Bay",
-         ""
-        ],
-        [
-         "Drop anchor from the vehicle menu",
-         ""
-        ],
-        [
-         "Equip the rod (bottom right of the weapon wheel) with the Small Saltwater Lure",
-         ""
-        ],
-        [
-         "Cast and reel until you land a stoplight parrotfish over 2 lb",
-         ""
-        ],
-        [
-         "Take the photo for Cal and throw the fish back",
-         ""
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Where it starts",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "After Jason and Cal fix up the house, Cal texts a fishing challenge in Gambit Bay."
-    }
-   ]
-  },
-  {
-   "title": "Details",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "Chapter",
-       "Chapter 1: Just Like Paradise (side mission)"
-      ],
-      [
-       "Play as",
-       "Jason"
-      ],
-      [
-       "Given by",
-       "Cal Hampton"
+      "title": "What you do",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Go to the marked fishing spot in Gambit Bay"
+            },
+            {
+              "title": "Catch a stoplight parrotfish over 2 lb"
+            },
+            {
+              "title": "Send the catch to Cal"
+            }
+          ]
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Characters",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Jason Duval",
-       "meta": "Dylan Rourke",
-       "ref": [
-        "characters",
-        "jason-duval"
-       ]
-      },
-      {
-       "title": "Cal Hampton",
-       "meta": "Bobby Moynihan",
-       "ref": [
-        "characters",
-        "cal-hampton"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Trophies and achievements",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "No trophy or achievement is tied to this mission. All 55 trophies show where each one unlocks."
     },
     {
-     "t": "p",
-     "text": "Chapter 1 walkthrough: every mission of the chapter on one page, in order."
+      "title": "Rewards",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Baited My Tackle",
+              "text": "Send Cal a qualifying fish to unlock the trophy or achievement. Jason also gains Focus.",
+              "ref": [
+                "trophies",
+                "baited-my-tackle"
+              ]
+            },
+            {
+              "title": "Separate from Strangers & Freaks",
+              "text": "Cal’s catch does not count toward the required questlines for that trophy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tips",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "You can return with a different boat",
+              "text": "If Jason no longer has access to the boat at his house, the docks by The Rusty Anchor are a documented place to look for one."
+            },
+            {
+              "title": "Anchor before casting",
+              "text": "Use the boat menu to stop drifting at the mark. The basic Small Saltwater Lure worked in the documented playthrough."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What happens",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Cal dares Jason to out-fish him. Jason heads to the spot in Gambit Bay, lands a stoplight parrotfish over 2 lb and sends the photo to Cal."
+        }
+      ]
+    },
+    {
+      "title": "Full walkthrough",
+      "blocks": [
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Show all 6 steps",
+              "count": 6,
+              "rows": [
+                [
+                  "After Feng Shui, check Jason’s messages for Cal’s challenge",
+                  ""
+                ],
+                [
+                  "Take a boat to his marked spot in Gambit Bay",
+                  ""
+                ],
+                [
+                  "Drop anchor from the vehicle menu",
+                  ""
+                ],
+                [
+                  "Equip the rod (bottom right of the weapon wheel) with the Small Saltwater Lure",
+                  ""
+                ],
+                [
+                  "Cast and reel until you land a stoplight parrotfish over 2 lb",
+                  ""
+                ],
+                [
+                  "Take the photo for Cal and throw the fish back",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where it starts",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Play as Jason after Feng Shui and check Cal’s message for the fishing spot in Gambit Bay, Mariana County."
+        }
+      ]
+    },
+    {
+      "title": "Details",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Chapter",
+              "Chapter 1: Just Like Paradise (side mission)"
+            ],
+            [
+              "Play as",
+              "Jason"
+            ],
+            [
+              "Given by",
+              "Cal Hampton"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Characters",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Jason Duval",
+              "meta": "Dylan Rourke",
+              "ref": [
+                "characters",
+                "jason-duval"
+              ]
+            },
+            {
+              "title": "Cal Hampton",
+              "meta": "Bobby Moynihan",
+              "ref": [
+                "characters",
+                "cal-hampton"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trophies and achievements",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Baited My Tackle is tied to Cal’s challenge, not just to catching the species elsewhere. The fish must qualify at the marked spot and be sent to Cal."
+        },
+        {
+          "t": "p",
+          "text": "Chapter 1 walkthrough: every mission of the chapter on one page, in order."
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Sportskeeda: GTA 6 walkthrough: How to complete Catch a Bigger Fish side mission (Cal's challenge trophy)",
-   "url": "https://www.sportskeeda.com/esports/gta-6-walkthrough-how-complete-catch-bigger-fish-side-mission-cal-s-challenge"
-  },
-  {
-   "name": "PowerPyx: GTA 6 Full Walkthrough - All Missions",
-   "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-  },
-  {
-   "name": "GMTreks: GTA 6 Strangers & Freaks questlines",
-   "url": "https://gmtreks.com/gta6/page/01M7QVGK6BDTA8232FS0MEXMBE"
-  },
-  {
-   "name": "PowerPyx: GTA 6 Catch A Bigger Fish Walkthrough",
-   "url": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
-  },
-  {
-   "name": "Game8: Catch a Bigger Fish Walkthrough",
-   "url": "https://game8.co/games/GTA-6/archives/637140"
-  },
-  {
-   "name": "GTA Bites: GTA 6 Missions List: All 91 Story Missions and Side Missions",
-   "url": "https://www.gtabites.com/missions"
-  },
-  {
-   "name": "Postmode: Catch a Bigger Fish mission video",
-   "url": "https://www.youtube.com/watch?v=Ntff1zTLZvI&t=0s"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "Sportskeeda: GTA 6 walkthrough: How to complete Catch a Bigger Fish side mission (Cal's challenge trophy)",
+      "url": "https://www.sportskeeda.com/esports/gta-6-walkthrough-how-complete-catch-bigger-fish-side-mission-cal-s-challenge"
+    },
+    {
+      "name": "PowerPyx: GTA 6 Full Walkthrough - All Missions",
+      "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+    },
+    {
+      "name": "GMTreks: GTA 6 Strangers & Freaks questlines",
+      "url": "https://gmtreks.com/gta6/page/01M7QVGK6BDTA8232FS0MEXMBE"
+    },
+    {
+      "name": "PowerPyx: GTA 6 Catch A Bigger Fish Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
+    },
+    {
+      "name": "Game8: Catch a Bigger Fish Walkthrough",
+      "url": "https://game8.co/games/GTA-6/archives/637140"
+    },
+    {
+      "name": "GTA Bites: GTA 6 Missions List: All 91 Story Missions and Side Missions",
+      "url": "https://www.gtabites.com/missions"
+    },
+    {
+      "name": "Postmode: Catch a Bigger Fish mission video",
+      "url": "https://www.youtube.com/watch?v=Ntff1zTLZvI&t=0s"
+    }
+  ]
 }
