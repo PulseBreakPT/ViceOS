@@ -6,7 +6,7 @@ import { catalogPath, tid, useManifest } from "@/lib/routes";
 import { usePage } from "@/lib/page";
 import { StationButton } from "@/lib/audio";
 import { EntityCard } from "@/components/EntityCard";
-import { CountUp, Img, Parallax, Rail, Reveal, SectionHead } from "@/components/kit";
+import { CountUp, Img, Rail, Reveal, SectionHead } from "@/components/kit";
 
 const GROUPS = ["Database", "World", "Story", "Guides", "Media"];
 const TOOLS = [
@@ -22,23 +22,25 @@ const Hero = ({ off, meta }) => {
   const total = Object.values(meta.counts).reduce((a, b) => a + b, 0);
   const out = new Date(`${off.home.release}T00:00:00Z`) <= new Date();
   return (
-    <section className="hero" data-testid="home-hero">
-      <div className="hero__media unveil"><Parallax amount={16}><Img src={off.home.hero} w={1920} alt="Jason and Lucia in official Grand Theft Auto VI artwork by Rockstar Games" eager /></Parallax></div>
-      <div className="hero__veil" />
-      <div className="wrap w-full pt-[calc(var(--header-h)+var(--u)*8)] pb-[calc(var(--u)*12)]">
-        <p className="d4 rise">The unofficial Grand Theft Auto VI companion</p>
-        <h1 className="d1 rise mt-[calc(var(--u)*3)] max-w-[14ch]" style={{ "--i": 1 }}>Know Leonida <span className="grad-text">inside out</span></h1>
-        <p className="lead rise mt-[calc(var(--u)*6)] max-w-[27ch]" style={{ "--i": 2 }} data-testid="home-hero-lead">
-          {total.toLocaleString()} entries and {meta.pins.toLocaleString()} map pins — sourced, searchable and spoiler-safe.
-        </p>
-        <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*8)] rise" style={{ "--i": 3 }}>
-          <Link to="/map" className="btn" data-testid="hero-map-cta">Open the map <ArrowRight className="nudge" aria-hidden="true" /></Link>
-          <Link to="/garage/vehicles" className="btn btn--ghost" data-testid="hero-database-cta">Browse the database</Link>
+    <section className="home-hero wrap" data-testid="home-hero">
+      <div className="home-hero__grid">
+        <div className="home-hero__art" data-testid="home-hero-art">
+          <Img src={off.home.cover || off.home.hero} w={1920} alt="Official Grand Theft Auto VI cover artwork by Rockstar Games" eager />
         </div>
-        <div className="flex flex-wrap gap-2 mt-[calc(var(--u)*8)] rise" style={{ "--i": 4 }} data-testid="home-release-info">
-          <span className="chip chip--on">{out ? "Released" : "Coming"} {fmtDate(off.home.release)}</span>
-          {off.home.platforms.map((p) => <span key={p} className="chip">{p}</span>)}
-          <span className="chip">{off.home.rating}</span>
+        <div className="home-hero__copy" data-testid="home-hero-copy">
+          <p className="d4">The unofficial Grand Theft Auto VI companion</p>
+          <h1 className="d1 home-hero__title">Know Leonida <span className="grad-text">inside out</span></h1>
+          <p className="home-hero__lead" data-testid="home-hero-lead">Explore Leonida. Discover the details. Track your progress.</p>
+          <p className="home-hero__stats"><strong>{total.toLocaleString()}</strong> entries <span aria-hidden="true">·</span> <strong>{meta.pins.toLocaleString()}</strong> map pins</p>
+          <div className="home-actions">
+            <Link to="/map" className="btn" data-testid="hero-map-cta">Open the map <ArrowRight className="nudge" aria-hidden="true" /></Link>
+            <Link to="/garage/vehicles" className="btn btn--ghost" data-testid="hero-database-cta">Browse the database</Link>
+          </div>
+          <div className="home-release" data-testid="home-release-info">
+            <span className="chip chip--on">{out ? "Released" : "Coming"} {fmtDate(off.home.release)}</span>
+            {off.home.platforms.map((p) => <span key={p} className="chip">{p}</span>)}
+            <span className="chip">{off.home.rating}</span>
+          </div>
         </div>
       </div>
     </section>
@@ -59,15 +61,16 @@ const Figures = ({ meta }) => (
 
 const Synopsis = ({ home }) => (
   <section className="section wrap">
-    <Reveal className="card justify-end min-h-[72vh]" data-testid="home-synopsis">
-      <Parallax><Img src={home.synopsis_bg} w={1920} alt="" /></Parallax>
-      <div className="absolute inset-0 media-veil" />
-      <div className="relative p-[calc(var(--u)*7)] lg:p-[calc(var(--u)*16)] max-w-[64rem]">
+    <Reveal as="article" className="card home-feature" data-testid="home-synopsis">
+      <div className="home-feature__art" data-testid="home-synopsis-art">
+        <Img src={home.synopsis_bg} w={1920} alt="Official artwork from the world of Grand Theft Auto VI" />
+      </div>
+      <div className="home-feature__copy">
         <p className="d4">The story</p>
-        <h2 className="d2 mt-3">{home.synopsis_title}</h2>
-        <p className="h3 !text-white mt-[calc(var(--u)*6)]">{home.synopsis}</p>
-        <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*6)]">
-          <Link to="/story" className="btn btn--alt relative z-[2]" data-testid="home-story-link">Open the story hub <ArrowRight className="nudge" aria-hidden="true" /></Link>
+        <h2 className="d2 home-feature__title">{home.synopsis_title}</h2>
+        <p className="home-feature__description" data-testid="home-synopsis-copy">{home.synopsis}</p>
+        <div className="home-feature__actions">
+          <Link to="/story" className="btn btn--alt" data-testid="home-story-link">Open the story hub <ArrowRight className="nudge" aria-hidden="true" /></Link>
           <a className="credit" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Official synopsis and artwork © Rockstar Games</a>
         </div>
       </div>
@@ -142,16 +145,18 @@ const Database = ({ meta }) => (
 
 const MapPromo = ({ home, meta }) => (
   <section className="section wrap">
-    <Reveal className="card card--hover justify-end min-h-[64vh]" data-testid="home-map-promo">
-      <Parallax><Img src={home.cards.map} w={1920} alt="" /></Parallax>
-      <div className="absolute inset-0 media-veil" />
-      <div className="relative p-[calc(var(--u)*7)] lg:p-[calc(var(--u)*14)] max-w-[52rem]">
-        <p className="d4">Interactive map</p>
-        <h2 className="d2 mt-3">{meta.pins.toLocaleString()} pins across {meta.kinds.length} layers</h2>
-        <p className="body mt-[calc(var(--u)*5)] max-w-[44ch]">Collectibles, activities, robberies, shops and landmarks on a pannable map of Leonida, in 2D or tilted in 3D. Mark what you have found and it stays on this device.</p>
-        <span className="btn btn--alt mt-[calc(var(--u)*6)]">Open the map <ArrowRight className="nudge" aria-hidden="true" /></span>
+    <Reveal as="article" className="card home-feature home-feature--map" data-testid="home-map-promo">
+      <div className="home-feature__art" data-testid="home-map-art">
+        <Img src={home.cards.map} w={1920} alt="Interactive map of Leonida" />
       </div>
-      <Link to="/map" className="card__link" aria-label="Open the interactive map" data-testid="home-map-link" />
+      <div className="home-feature__copy">
+        <p className="d4">Interactive map</p>
+        <h2 className="d2 home-feature__title">{meta.pins.toLocaleString()} pins across {meta.kinds.length} layers</h2>
+        <p className="home-feature__description">Collectibles, activities, robberies, shops and landmarks on a pannable map of Leonida, in 2D or tilted in 3D. Mark what you have found and it stays on this device.</p>
+        <div className="home-feature__actions">
+          <Link to="/map" className="btn btn--alt" data-testid="home-map-link">Open the map <ArrowRight className="nudge" aria-hidden="true" /></Link>
+        </div>
+      </div>
     </Reveal>
   </section>
 );

@@ -368,3 +368,121 @@ html[data-motion="off"] :is(.ambient b, .ambient em, .ticker__run, .hero .plx > 
 .rec-check { display: flex; align-items: center; gap: calc(var(--u) * 3); }
 .rec-check__bar { flex: 1; height: 6px; border-radius: 99px; background: var(--t-600); overflow: hidden; }
 .rec-check__bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent-2), var(--accent-1)); transform-origin: left; transition: transform .5s var(--ease); }
+
+
+/* Home editorial composition: artwork and copy occupy independent layout regions.
+   No gradients, captions, buttons or synopsis text cover the artwork. */
+.home-hero {
+    position: relative;
+    padding-top: calc(var(--header-h) + 12px);
+    padding-bottom: clamp(24px, 4vw, 56px);
+    isolation: isolate;
+}
+.home-hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(22px, 4vw, 64px);
+    align-items: center;
+}
+.home-hero__art, .home-feature__art {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    background: var(--t-900);
+}
+.home-hero__art {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-2);
+    border: 1px solid #ffffff12;
+}
+.home-hero__art > img, .home-feature__art > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    object-position: center;
+}
+.home-hero__art > .img-fallback, .home-feature__art > .img-fallback {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+}
+.home-hero__copy, .home-feature__copy {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+.home-hero__copy > *, .home-feature__copy > * { margin: 0; }
+.home-hero__title {
+    max-width: 12ch;
+    font-size: clamp(40px, 10.5vw, 72px);
+    line-height: .96;
+    text-wrap: initial;
+}
+.home-hero__title .grad-text { display: block; }
+.home-hero__lead {
+    max-width: 38ch;
+    font-size: clamp(16px, 2.2vw, 21px);
+    line-height: 1.45;
+    color: var(--t-200);
+}
+.home-hero__stats {
+    font-size: clamp(13px, 1.6vw, 16px);
+    line-height: 1.5;
+    color: var(--t-250);
+}
+.home-hero__stats strong { color: var(--accent-1); font-variant-numeric: tabular-nums; }
+.home-hero__stats span { margin-inline: .35em; }
+.home-actions, .home-release {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+}
+.home-actions { gap: 10px; margin-top: 6px; }
+.home-release { margin-top: 6px; }
+.home-release .chip { font-size: clamp(11px, 1.3vw, 13px); padding: .5em .85em; }
+.home-actions .btn, .home-feature__actions .btn {
+    font-size: clamp(14px, 1.5vw, 16px);
+    min-height: 44px;
+}
+.home-feature.card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    background: var(--t-850);
+    border: 1px solid #ffffff0d;
+    min-height: 0;
+}
+.home-feature__copy { padding: clamp(20px, 4vw, 48px); align-self: center; }
+.home-feature__title { font-size: clamp(32px, 7vw, 58px); line-height: .98; text-wrap: initial; }
+.home-feature__description {
+    max-width: 65ch;
+    color: var(--t-200);
+    font-size: clamp(15px, 1.8vw, 18px);
+    font-weight: 400;
+    line-height: 1.65;
+    text-wrap: pretty;
+}
+.home-feature__actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 4px; }
+.home-feature__actions .credit { font-size: 12px; line-height: 1.5; }
+.home-feature--map .home-feature__art { background: var(--t-950); }
+@media (min-width: 1024px) {
+    .home-hero { padding-top: calc(var(--header-h) + 28px); }
+    .home-hero__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+    .home-hero__art { grid-column: 2; grid-row: 1; }
+    .home-hero__copy { grid-column: 1; grid-row: 1; gap: 20px; }
+    .home-hero__title { font-size: clamp(54px, 6vw, 104px); }
+    .home-feature.card { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+    .home-feature__art { display: grid; align-items: center; }
+    .home-feature__copy { gap: 18px; }
+    .home-feature--map .home-feature__art { grid-column: 2; grid-row: 1; }
+    .home-feature--map .home-feature__copy { grid-column: 1; grid-row: 1; }
+}
+@media (max-width: 479px) {
+    .home-hero__title { font-size: clamp(36px, 11vw, 52px); }
+    .home-actions .btn { flex: 1 1 100%; justify-content: center; }
+    .home-feature__actions .btn { max-width: 100%; }
+}
