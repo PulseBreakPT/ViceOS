@@ -41,7 +41,7 @@ These are leads from the earlier 41-resource discovery, not a claim that every U
 | https://github.com/psviethoa/gta6-text-lang | Text rights review; no game text dump imported |
 | https://github.com/RAGEngineer/GTAVI-Native-Database | Technical lead; no bulk import |
 | https://gtasix.how/data/ | 94 current CC BY 4.0 facts imported after confirming the updated manifest; review only |
-| https://github.com/xpbeats00-sudo/gta6-hq | Pending provenance/rights review |
+| https://github.com/xpbeats00-sudo/gta6-hq | Reviewed at `e5a5b74b8bbc15e7b5412a3f18a7385231c4f7d8`: 82 character rows and 79 image paths reconciled; no licence file found, so 0 claims and 0 images imported |
 | https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase | Technical lead; no game text dump imported |
 | https://github.com/holdmysocks/SixNG | Tooling lead; not a licensed catalogue |
 | https://github.com/HolyRoses/gta6-explorer | Tooling lead; not a licensed catalogue |
