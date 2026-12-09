@@ -1,0 +1,585 @@
+{
+  "provider": "awesome-gta-6",
+  "revision": "91f0783525a86c87072ba48de131477ba3a198f5",
+  "licence": "CC0-1.0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://github.com/teekamsuthar/awesome-gta-6/tree/91f0783525a86c87072ba48de131477ba3a198f5/data",
+  "reviewed": "2026-12-09",
+  "rows": [
+    {
+      "category": "missions",
+      "name": "Prologue",
+      "slug": "prologue",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 1
+    },
+    {
+      "category": "missions",
+      "name": "Gone Fishing",
+      "slug": "gone-fishing",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 2
+    },
+    {
+      "category": "missions",
+      "name": "Gear Up",
+      "slug": "gear-up",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 3
+    },
+    {
+      "category": "missions",
+      "name": "Just A Scratch",
+      "slug": "just-a-scratch",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 4
+    },
+    {
+      "category": "missions",
+      "name": "Lab Fees",
+      "slug": "lab-fees",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 5
+    },
+    {
+      "category": "missions",
+      "name": "Unwanted Attention",
+      "slug": "unwanted-attention",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 6
+    },
+    {
+      "category": "missions",
+      "name": "Pipework",
+      "slug": "pipework",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 7
+    },
+    {
+      "category": "missions",
+      "name": "Hey Arnold!",
+      "slug": "hey-arnold",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 8
+    },
+    {
+      "category": "missions",
+      "name": "Island Dreams",
+      "slug": "island-dreams",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 9
+    },
+    {
+      "category": "missions",
+      "name": "Feng Shui",
+      "slug": "feng-shui",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 10
+    },
+    {
+      "category": "missions",
+      "name": "Coming Home",
+      "slug": "coming-home",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 11
+    },
+    {
+      "category": "missions",
+      "name": "Buck Me",
+      "slug": "buck-me",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 12
+    },
+    {
+      "category": "missions",
+      "name": "Clean Up After Donnie",
+      "slug": "clean-up-after-donnie",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 13
+    },
+    {
+      "category": "missions",
+      "name": "Down to Earth",
+      "slug": "down-to-earth",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 14
+    },
+    {
+      "category": "missions",
+      "name": "Clear Skies",
+      "slug": "clear-skies",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 15
+    },
+    {
+      "category": "missions",
+      "name": "Day Release",
+      "slug": "day-release",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 16
+    },
+    {
+      "category": "missions",
+      "name": "Swamped",
+      "slug": "swamped",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 17
+    },
+    {
+      "category": "missions",
+      "name": "Recalibration",
+      "slug": "recalibration",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 19
+    },
+    {
+      "category": "missions",
+      "name": "Tourist Trap",
+      "slug": "tourist-trap",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 20
+    },
+    {
+      "category": "missions",
+      "name": "Home Sweet Home",
+      "slug": "home-sweet-home",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 21
+    },
+    {
+      "category": "missions",
+      "name": "Discharge Time",
+      "slug": "discharge-time",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 22
+    },
+    {
+      "category": "missions",
+      "name": "What's in the Bag?",
+      "slug": "whats-in-the-bag",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 23
+    },
+    {
+      "category": "missions",
+      "name": "Ambulance Chaser",
+      "slug": "ambulance-chaser",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 24
+    },
+    {
+      "category": "missions",
+      "name": "Just Moved In",
+      "slug": "just-moved-in",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 25
+    },
+    {
+      "category": "missions",
+      "name": "Girls' Trip",
+      "slug": "girls-trip",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 26
+    },
+    {
+      "category": "missions",
+      "name": "Moses",
+      "slug": "moses",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 27
+    },
+    {
+      "category": "missions",
+      "name": "Daily Driver",
+      "slug": "daily-driver",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 28
+    },
+    {
+      "category": "missions",
+      "name": "Slam Dunk",
+      "slug": "slam-dunk",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 29
+    },
+    {
+      "category": "missions",
+      "name": "Breakfast Run",
+      "slug": "breakfast-run",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 30
+    },
+    {
+      "category": "missions",
+      "name": "Coffee Break",
+      "slug": "coffee-break",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 31
+    },
+    {
+      "category": "missions",
+      "name": "Afternoon Delight",
+      "slug": "afternoon-delight",
+      "source_file": "missions.json",
+      "source_urls": [
+        "https://www.redbull.com/us-en/gta-6-complete-mission-list",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.talkesport.com/gta-6/all-gta-6-chapters-missions-list/"
+      ],
+      "order": 32
+    },
+    {
+      "category": "cheats",
+      "name": "$250,000",
+      "slug": "money-250000",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+        "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Drunk",
+      "slug": "drunk",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+      ],
+      "status": "single-source"
+    },
+    {
+      "category": "cheats",
+      "name": "Raise Heat Level",
+      "slug": "raise-heat-level",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+        "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Unlimited Focus",
+      "slug": "unlimited-focus",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Body Armor",
+      "slug": "body-armor",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Max Ammo",
+      "slug": "max-ammo",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+        "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Infinite Ammo",
+      "slug": "infinite-ammo",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+        "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "No Reload",
+      "slug": "no-reload",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+        "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Attack Force",
+      "slug": "attack-force",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Exploding Balls",
+      "slug": "exploding-balls",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Vehicle Force",
+      "slug": "vehicle-force",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Maibatsu Boomazoom",
+      "slug": "spawn-maibatsu-boomazoom",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+        "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "MTL Pumper",
+      "slug": "spawn-mtl-pumper",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "HVY Bulldozer",
+      "slug": "spawn-hvy-bulldozer",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Cycle Weather",
+      "slug": "cycle-weather",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Cataclysm",
+      "slug": "filter-cataclysm",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Dollhouse",
+      "slug": "filter-dollhouse",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    },
+    {
+      "category": "cheats",
+      "name": "Faded Glory",
+      "slug": "filter-faded-glory",
+      "source_file": "cheats.json",
+      "source_urls": [
+        "https://gamertweak.com/cheat-codes-gta-6/",
+        "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+      ],
+      "status": "verified"
+    }
+  ]
+}
