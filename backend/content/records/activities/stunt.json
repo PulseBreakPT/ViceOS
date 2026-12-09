@@ -1,0 +1,60 @@
+{
+  "key": "activities",
+  "slug": "stunt",
+  "name": "Stunts and stunt jumps",
+  "kicker": "Exploration",
+  "summary": "The 100% checklist asks for any 300 of the 397 documented stunts, not 300 stunt jumps.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Stunts: requirements by stunt type",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "locus": "Stunts: requirements by stunt type",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Four stunt types share the total",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The guide counts 130 jumps, 202 bridge flights, 40 knife flights and 25 BASE jumps. Mix types rather than trying to reach the target with road jumps alone.",
+          "claim_source": {
+            "name": "PowerPyx: Stunts: requirements by stunt type",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Stunts: requirements by stunt type",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Look for completion, not discovery",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Stunt Spots filter shows places already found as well as completed entries. Use the completed status when deciding which stunt still needs a visit.",
+          "claim_source": {
+            "name": "PowerPyx: Stunt Spots on the in-game map",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Stunt Spots on the in-game map",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Stunts: requirements by stunt type",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "locus": "Stunts: requirements by stunt type",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

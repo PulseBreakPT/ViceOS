@@ -1,0 +1,57 @@
+{
+  "key": "challenges",
+  "slug": "underwater-discoveries",
+  "name": "Underwater Discoveries",
+  "kicker": "Exploration",
+  "summary": "This challenge stops at 25 discoveries. The separate 100% objective needs all 33.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Exploration challenges",
+    "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+    "locus": "Exploration #5: Underwater Discoveries",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Two counters, one set of sites",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Keep exploring after the challenge clears if you are aiming for full completion. The 25-visit challenge does not mean you have visited the entire set.",
+          "claim_source": {
+            "name": "PowerPyx: Exploration challenges",
+            "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+            "locus": "Exploration #5: Underwater Discoveries",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Underwater discoveries collection",
+              "ref": [
+                "collectibles",
+                "underwater"
+              ],
+              "text": "See the full target and how it differs from treasure collection."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Exploration challenges",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+      "locus": "Exploration #5: Underwater Discoveries",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}
