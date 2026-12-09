@@ -3,9 +3,9 @@
  "slug": "the-chamber",
  "name": "The Chamber 106.6",
  "kicker": null,
- "summary": "Metal, thrash · 22 songs · 106.6 FM DJ Kerry and DJ Tom, with Big Fan Brian",
+ "summary": "DJ Kerry and DJ Tom front The Chamber 106.6, Leonida’s metal station. Rockstar lists 22 songs in the station credits.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/more/radio/the-chamber-106-6",
@@ -55,8 +55,7 @@
       {
        "title": "Rotten to the Core Overkill"
       }
-     ],
-     "more": 10
+     ]
     },
     {
      "t": "facts",
@@ -80,7 +79,29 @@
      "text": "Thrash and classic metal from the 80s onward, hosted by two members of Slayer."
     }
    ]
+  },
+  {
+   "title": "Station credits and preview",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Kerry King and Tom Araya play the two DJs highlighted in the preview. The full credits also list Brian Posehn as Big Fan Brian among the hosts."
+    },
+    {
+     "t": "p",
+     "text": "This guide shows 12 selected track entries. Rockstar lists 22 songs for the station in the full credits. The audio on Rockstar’s music page is a station preview, not the complete playlist."
+    }
+   ]
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Rockstar Games — GTA VI station previews",
+   "url": "https://www.rockstargames.com/VI/music"
+  },
+  {
+   "name": "Rockstar Games — GTA VI music and cast credits",
+   "url": "https://www.rockstargames.com/VI/credits"
+  }
+ ]
 }

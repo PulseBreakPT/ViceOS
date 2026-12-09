@@ -3,9 +3,9 @@
  "slug": "circoloco-records",
  "name": "CircoLoco Records Radio",
  "kicker": null,
- "summary": "House, techno · 27 songs DJ Seth and DJ Antonio",
+ "summary": "DJ Seth and DJ Antonio host CircoLoco Records Radio, Leonida’s house and techno station. Rockstar lists 27 songs in the station credits.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/more/radio/circoloco-records-radio",
@@ -55,8 +55,7 @@
       {
        "title": "Coming Back To Life Aline Umber, Maxime dB ft. André Baum"
       }
-     ],
-     "more": 13
+     ]
     },
     {
      "t": "facts",
@@ -80,7 +79,29 @@
      "text": "Club music from CircoLoco Records, the label Rockstar co-runs. Mostly new 2025 and 2026 house."
     }
    ]
+  },
+  {
+   "title": "Station credits and preview",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Seth Troxler and Antonio Carbonaro play DJ Seth and DJ Antonio. The credits also list Chicca Carbonaro for imaging and separate the station’s short ident music from its songs."
+    },
+    {
+     "t": "p",
+     "text": "This guide shows 12 selected track entries. Rockstar lists 27 songs for the station in the full credits. The audio on Rockstar’s music page is a station preview, not the complete playlist."
+    }
+   ]
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Rockstar Games — GTA VI station previews",
+   "url": "https://www.rockstargames.com/VI/music"
+  },
+  {
+   "name": "Rockstar Games — GTA VI music and cast credits",
+   "url": "https://www.rockstargames.com/VI/credits"
+  }
+ ]
 }

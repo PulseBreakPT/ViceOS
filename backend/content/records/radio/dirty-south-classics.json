@@ -3,9 +3,9 @@
  "slug": "dirty-south-classics",
  "name": "Dirty South Classics",
  "kicker": null,
- "summary": "Southern rap · 39 songs Trick Daddy and Trina, with Gucci Mane on The Tap In",
+ "summary": "Trick Daddy and Trina host the Southern hip-hop station; Gucci Mane has a separate credit for The Tap In. Rockstar lists 39 songs in the station credits.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/more/radio/dirty-south-classics",
@@ -55,8 +55,7 @@
       {
        "title": "Step In The Arena Gang Starr"
       }
-     ],
-     "more": 26
+     ]
     },
     {
      "t": "facts",
@@ -80,7 +79,29 @@
      "text": "Southern rap from the 90s, 2000s and early 2010s, with Miami and Atlanta front and centre."
     }
    ]
+  },
+  {
+   "title": "Station credits and preview",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Tap In is listed on its own in the game credits, not as a third main-host credit. Big Mack and Eric Edwards are credited for station imaging."
+    },
+    {
+     "t": "p",
+     "text": "This guide shows 12 selected track entries. Rockstar lists 39 songs for the station in the full credits. The audio on Rockstar’s music page is a station preview, not the complete playlist."
+    }
+   ]
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Rockstar Games — GTA VI station previews",
+   "url": "https://www.rockstargames.com/VI/music"
+  },
+  {
+   "name": "Rockstar Games — GTA VI music and cast credits",
+   "url": "https://www.rockstargames.com/VI/credits"
+  }
+ ]
 }

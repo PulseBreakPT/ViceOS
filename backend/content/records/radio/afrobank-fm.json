@@ -3,9 +3,9 @@
  "slug": "afrobank-fm",
  "name": "AfroBank FM",
  "kicker": null,
- "summary": "Afrobeats, highlife · 31 songs Burna and Palmsy",
+ "summary": "Burna and Palmsy place African classics alongside newer styles such as amapiano and 3-step. Rockstar lists 31 songs in the station credits.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/more/radio/afrobank-fm",
@@ -55,8 +55,7 @@
       {
        "title": "Keep On Dancing Kiki Gyan"
       }
-     ],
-     "more": 16
+     ]
     },
     {
      "t": "facts",
@@ -80,7 +79,29 @@
      "text": "African music across the decades: 70s and 80s highlife and Afro-disco to Afrobeats and amapiano."
     }
    ]
+  },
+  {
+   "title": "Station credits and preview",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Burna Boy voices Burna and Jay Donaldson voices Palmsy. Rockstar separately credits Ronami Ogulu for station imaging, rather than as a host."
+    },
+    {
+     "t": "p",
+     "text": "This guide shows 12 selected track entries. Rockstar lists 31 songs for the station in the full credits. The audio on Rockstar’s music page is a station preview, not the complete playlist."
+    }
+   ]
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Rockstar Games — GTA VI station previews",
+   "url": "https://www.rockstargames.com/VI/music"
+  },
+  {
+   "name": "Rockstar Games — GTA VI music and cast credits",
+   "url": "https://www.rockstargames.com/VI/credits"
+  }
+ ]
 }
