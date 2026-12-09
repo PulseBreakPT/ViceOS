@@ -1,0 +1,68 @@
+{
+  "key": "locations",
+  "slug": "port-gellhorn",
+  "name": "Port Gellhorn",
+  "kicker": "Region",
+  "summary": "Port Gellhorn is a former holiday destination whose older roadside attractions have faded.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "locus": "Port Gellhorn",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "The coast after the tourists",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar’s portrait uses aging motels, empty shopping strips and truck-stop culture to distinguish it from the resort image of Vice City. The train station has a separate entry if your immediate aim is to board for Rail Tour.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/only-in-leonida",
+            "locus": "Port Gellhorn",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related in ViceOS",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Port Gellhorn Train Station",
+              "ref": [
+                "landmarks",
+                "port-gellhorn-train-station-l538"
+              ]
+            },
+            {
+              "title": "Rail Tour",
+              "ref": [
+                "challenges",
+                "rail-tour"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida",
+      "locus": "Port Gellhorn",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

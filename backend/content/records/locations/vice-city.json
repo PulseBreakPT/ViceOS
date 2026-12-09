@@ -1,0 +1,68 @@
+{
+  "key": "locations",
+  "slug": "vice-city",
+  "name": "Vice City",
+  "kicker": "Region",
+  "summary": "Beyond Ocean Beach, Vice City stretches from neighborhood bakeries to flea-market stalls and a cruise port.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "locus": "Vice City",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Four ways into the city",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar introduces Ocean Beach through its hotels and shoreline, Little Cuba through its bakeries, and Tisha-Wocka through its market. VC Port is a separate waterfront setting. Those areas give the city its contrast; the official overview is not a directory of every shop you can enter.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/only-in-leonida",
+            "locus": "Vice City",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related in ViceOS",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Stock 305",
+              "ref": [
+                "clothing",
+                "stock-305-clothing-001"
+              ]
+            },
+            {
+              "title": "Rideout Customs",
+              "ref": [
+                "shops",
+                "rideout-customs-vehicle-mod-shop-001"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida",
+      "locus": "Vice City",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

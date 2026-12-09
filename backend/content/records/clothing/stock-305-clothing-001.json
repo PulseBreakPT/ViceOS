@@ -1,0 +1,44 @@
+{
+  "key": "clothing",
+  "slug": "stock-305-clothing-001",
+  "name": "Stock 305",
+  "kicker": "Edition reference",
+  "summary": "Stock 305 is the Stockyard clothing shop listed among Ultimate Edition businesses.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+    "locus": "Stock 305",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "What the edition describes",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar highlights looks for both playable characters at this named retailer. The edition description establishes the store and broad offering, not the price of an individual garment or its chapter of availability.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+            "locus": "Stock 305",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+      "locus": "Stock 305",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

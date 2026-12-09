@@ -58,7 +58,7 @@ print(f"Character coverage: {len(character_records)} records; {len(used_portrait
 # These deterministic offline checks run in the existing CI validation step.
 engine_tests = unittest.TestSuite(
     unittest.defaultTestLoader.discover(start_dir=str(ROOT / "tests"), pattern=module)
-    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py", "test_source_reconciliation.py", "test_character_cast_evidence.py", "test_vehicle_batch_100.py", "test_hub_vehicle_editorial.py", "test_fish_editorial.py", "test_hub_editorial.py", "test_hub_dossier_refs.py", "test_universal_editorial.py", "test_wildlife_editorial.py", "test_open_dataset_editorial.py")
+    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py", "test_source_reconciliation.py", "test_character_cast_evidence.py", "test_vehicle_batch_100.py", "test_hub_vehicle_editorial.py", "test_fish_editorial.py", "test_hub_editorial.py", "test_hub_dossier_refs.py", "test_universal_editorial.py", "test_wildlife_editorial.py", "test_open_dataset_editorial.py", "test_listening_guide.py")
 )
 if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
     sys.exit(1)

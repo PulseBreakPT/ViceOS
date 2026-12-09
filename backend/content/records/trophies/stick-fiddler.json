@@ -1,0 +1,57 @@
+{
+  "key": "trophies",
+  "slug": "stick-fiddler",
+  "name": "Stick Fiddler",
+  "kicker": "Trophy & achievement",
+  "summary": "Finish one arcade game rather than just launching it.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "Stick Fiddler",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Play through one title",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The guide distinguishes home-console games from the arcade-machine title Bang For Your Buck. Pick one and reach its ending; you do not need to exhaust every optional challenge in that game.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "Stick Fiddler",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Video games, pool and mini golf",
+              "ref": [
+                "activities",
+                "arcade"
+              ],
+              "text": "Keep playing an arcade title separate from the other minigames."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "Stick Fiddler",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

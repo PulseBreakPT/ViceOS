@@ -1,0 +1,44 @@
+{
+  "key": "trophies",
+  "slug": "little-boxes",
+  "name": "Little Boxes",
+  "kicker": "Trophy & achievement",
+  "summary": "The trophy counts the eight purchasable garage properties, not all garages shown on the map.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "Little Boxes",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Purchases are a separate set",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The guide distinguishes garage purchases from story garages and a collectible reward. Check the real-estate app’s garage list when it becomes available; receiving a garage through another route does not fill a purchase slot.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "Little Boxes",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "Little Boxes",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

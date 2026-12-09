@@ -1,0 +1,44 @@
+{
+  "key": "trophies",
+  "slug": "one-last-thing",
+  "name": "One Last Thing",
+  "kicker": "Trophy & achievement",
+  "summary": "Complete any 50 challenges for the trophy. The 100% checklist asks for 70.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "One Last Thing",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Check completed challenges",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Challenges screen and check the completion indicator for each goal. You can choose from the 80 listed challenges rather than finishing a particular category first.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "One Last Thing",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "One Last Thing",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

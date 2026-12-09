@@ -1,0 +1,44 @@
+{
+  "key": "locations",
+  "slug": "mount-kalaga",
+  "name": "Mount Kalaga National Park",
+  "kicker": "Region",
+  "summary": "Mount Kalaga is a northern park associated with fishing, hunting and off-road trails.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "locus": "Mount Kalaga National Park",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "From the park to the backwoods",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar describes a landmark near Leonida’s northern edge and contrasts the park’s outdoor activities with the secluded surrounding settlements. A setting reference is not proof of an exact spawn or mission pickup.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/only-in-leonida",
+            "locus": "Mount Kalaga National Park",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida",
+      "locus": "Mount Kalaga National Park",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

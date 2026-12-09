@@ -1,0 +1,44 @@
+{
+  "key": "shops",
+  "slug": "sara-s-unisex-salon-haircut-001",
+  "name": "Sara's Unisex Salon",
+  "kicker": "Edition reference",
+  "summary": "Sara’s is an Ultimate Edition salon, with different options for Jason and Lucia.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+    "locus": "Sara's Unisex Salon",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Styling options by character",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The publisher highlights facial-hair choices for Jason and makeup and nails for Lucia. These are examples from the edition description, not a complete price list or proof that ordinary salons share the same selection.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+            "locus": "Sara's Unisex Salon",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+      "locus": "Sara's Unisex Salon",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

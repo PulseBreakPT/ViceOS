@@ -1,0 +1,44 @@
+{
+  "key": "locations",
+  "slug": "ambrosia",
+  "name": "Ambrosia",
+  "kicker": "Region",
+  "summary": "The sugar refinery is the anchor of Rockstar’s introduction to Ambrosia.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "locus": "Ambrosia",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "An industrial town with two centers of influence",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The publisher names Allied Crystal’s refinery as a major source of work and presents the local biker gang as another source of influence. That describes the town’s setup; it does not establish a job, shop service or story unlock.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/only-in-leonida",
+            "locus": "Ambrosia",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida",
+      "locus": "Ambrosia",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

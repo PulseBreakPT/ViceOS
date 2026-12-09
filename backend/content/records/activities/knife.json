@@ -1,0 +1,44 @@
+{
+  "key": "activities",
+  "slug": "knife",
+  "name": "Knife flights",
+  "kicker": "Exploration",
+  "summary": "The guide documents 40 knife flights, all in Vice City.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI stunt guide",
+    "url": "https://www.powerpyx.com/gta-6-all-knife-flight-locations/",
+    "locus": "Knife Flights: Vice City, the Stunt Spots filter and shared goals",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Track completed stunts",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use Knife Flights under Stunts to check the total. The map’s Stunt Spots filter exposes the knife-flight entries after a first discovery. These count toward the shared stunt objectives; completing all 40 is not a separate completion requirement.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI stunt guide",
+            "url": "https://www.powerpyx.com/gta-6-all-knife-flight-locations/",
+            "locus": "Knife Flights: Vice City, the Stunt Spots filter and shared goals",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI stunt guide",
+      "url": "https://www.powerpyx.com/gta-6-all-knife-flight-locations/",
+      "locus": "Knife Flights: Vice City, the Stunt Spots filter and shared goals",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

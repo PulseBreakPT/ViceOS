@@ -1,0 +1,57 @@
+{
+  "key": "trophies",
+  "slug": "earn-cash-not-kudos",
+  "name": "Earn Cash, Not Kudos",
+  "kicker": "Trophy & achievement",
+  "summary": "Win 20 distinct races. The objective counts different events, not the number of times you finish first.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "Earn Cash, Not Kudos",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Keep the next race distinct",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "After a win, choose a race not yet credited. The separate 100% objective uses a higher race-win target, so reaching 20 does not finish the racing checklist.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "Earn Cash, Not Kudos",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Races",
+              "ref": [
+                "activities",
+                "race"
+              ],
+              "text": "Follow the race catalogue rather than replaying a single course."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "Earn Cash, Not Kudos",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

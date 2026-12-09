@@ -1,0 +1,68 @@
+{
+  "key": "locations",
+  "slug": "grassrivers",
+  "name": "Grassrivers",
+  "kicker": "Region",
+  "summary": "The Grassrivers are Leonida’s mangrove wetlands, where wildlife and water shape exploration.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "locus": "Grassrivers",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "A wetland, not open ocean",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The publisher treats the mangroves as a place for wildlife and unexpected finds, with alligators only one part of that setting. For progress, distinguish a wildlife study from a fishing catch or a requested hunting target.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/only-in-leonida",
+            "locus": "Grassrivers",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related in ViceOS",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Hunting grounds",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Fishing spots",
+              "ref": [
+                "activities",
+                "fishing"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida",
+      "locus": "Grassrivers",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}
