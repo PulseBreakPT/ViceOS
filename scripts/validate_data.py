@@ -2,14 +2,18 @@
 import json
 import sys
 from pathlib import Path
+import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "backend"))
 import catalog
 import records
+import data_intelligence
 
 files = sorted((ROOT / "backend").rglob("*.json"))
 assert files, "No JSON data found"
+registry, _ = data_intelligence.read_document(ROOT / "backend/data/source_registry.json")
+data_intelligence.validate_registry(registry)
 for path in files:
     with path.open(encoding="utf-8") as handle:
         json.load(handle)
@@ -47,3 +51,11 @@ for slug, rec in character_records.items():
     for target in ent.get("extra", {}).get("relations", []):
         assert target["slug"] in character_records, f"Unknown character relation: {slug}"
 print(f"Character coverage: {len(character_records)} records; {len(used_portraits)} sourced portraits; {len(character_records)-len(used_portraits)} pending.")
+
+# These deterministic offline checks run in the existing CI validation step.
+engine_tests = unittest.TestSuite(
+    unittest.defaultTestLoader.discover(start_dir=str(ROOT / "tests"), pattern=module)
+    for module in ("test_data_intelligence.py", "test_release_scope.py")
+)
+if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
+    sys.exit(1)
