@@ -1,0 +1,51 @@
+{
+ "key": "vehicles",
+ "slug": "dinka-enduro-72",
+ "name": "'72 Dinka Enduro",
+ "kicker": null,
+ "summary": "Rockstar shows an olive-green Dinka Enduro as one of Jason’s safehouse rewards. The photograph identifies that bonus dirt bike, not the Flipside Enduro or every Enduro in Leonida.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/dinka-enduro-72",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02.0-2n5rm9n8.rq.jpg",
+   "alt": "'72 Dinka Enduro in Rockstar’s edition gallery — image 1"
+  }
+ ],
+ "sections": [
+  {
+   "title": "The Chapter 1 reward",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "GTABase places the bike at Jason’s safehouse in the Leonida Keys during Chapter 1. Check for the edition vehicle after the opening story stretch rather than assuming it will remain parked there in later chapters."
+    }
+   ]
+  },
+  {
+   "title": "The bike and the boat",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Crest Kayak is the other safehouse vehicle documented alongside the Enduro. The motorbike is the land vehicle; the kayak is a separate catalogue entry."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: edition gallery",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: in-game documentation",
+   "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+  }
+ ]
+}

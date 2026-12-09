@@ -1,0 +1,63 @@
+{
+ "key": "vehicles",
+ "slug": "vapid-dominator-buggy-67",
+ "name": "'67 Vapid Dominator Buggy",
+ "kicker": null,
+ "summary": "The ’67 Dominator Buggy takes the silhouette of a classic Vapid and raises it for unpaved routes. Rockstar pairs its featured Ultimate Edition configuration with Paradise Garage in Watson Bay.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/vapid-dominator-buggy-67",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_01.0jxfiql~371ik.jpg",
+   "alt": "'67 Vapid Dominator Buggy in Rockstar’s edition gallery — image 1"
+  },
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_02.0tf15jp~61bkj.jpg",
+   "alt": "'67 Vapid Dominator Buggy in Rockstar’s edition gallery — image 2"
+  },
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_03.0s2rbkg98-0ac.jpg",
+   "alt": "'67 Vapid Dominator Buggy in Rockstar’s edition gallery — image 3"
+  },
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_04.0_29d.bgfvon7.jpg",
+   "alt": "'67 Vapid Dominator Buggy in Rockstar’s edition gallery — image 4"
+  }
+ ],
+ "sections": [
+  {
+   "title": "How the bonus opens",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "GTABase describes an early Chapter 2 lead through Wyman and the Thrillbilly Mud Club. Check the Exploration section of the in-game map after the activity, rather than treating the garage shown in the promotional page as a guaranteed pickup pin."
+    }
+   ]
+  },
+  {
+   "title": "Two different entries",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Wyman’s named Dominator Buggy is a separate standout entry. Do not use the Ultimate Edition photos to identify Wyman’s livery or assume that a normal Dominator shares the buggy’s unlock."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: edition gallery",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: in-game documentation",
+   "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+  }
+ ]
+}

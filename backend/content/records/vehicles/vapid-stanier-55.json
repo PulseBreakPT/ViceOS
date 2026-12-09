@@ -1,0 +1,63 @@
+{
+ "key": "vehicles",
+ "slug": "vapid-stanier-55",
+ "name": "'55 Vapid Stanier",
+ "kicker": null,
+ "summary": "The ’55 Stanier illustrated here belongs to the Vintage Vice City Pack, alongside a personal garage near Ocean Beach. The classic sedan is distinct from later Stanier models and their custom liveries.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/vapid-stanier-55",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.004m_8d1~qngy.jpg",
+   "alt": "'55 Vapid Stanier in Rockstar’s edition gallery — image 1"
+  },
+  {
+   "src": "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_02.0s2wun4_vzld2.jpg",
+   "alt": "'55 Vapid Stanier in Rockstar’s edition gallery — image 2"
+  },
+  {
+   "src": "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.0dzlk-r0ehlu4.jpg",
+   "alt": "'55 Vapid Stanier in Rockstar’s edition gallery — image 3"
+  },
+  {
+   "src": "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_04.0n002i9p87b~q.jpg",
+   "alt": "'55 Vapid Stanier in Rockstar’s edition gallery — image 4"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Bonus and garage",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Rockstar pairs this configuration with Shore Court Garage. GTABase documents a yellow-and-white Stanier outside the Ocean View Hotel in Shore Drive. Treat that as a reported sighting, not a guarantee of the pack entitlement."
+    }
+   ]
+  },
+  {
+   "title": "Vintage is separate",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Vintage Vice City Pack and the Ultimate Edition Upgrade are separate products. Check your entitlements before assuming the Shore Court reward is included."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: edition gallery",
+   "url": "https://www.rockstargames.com/VI"
+  },
+  {
+   "name": "GTABase: in-game documentation",
+   "url": "https://www.gtabase.com/gta-6/vehicles/vapid-stanier-55"
+  }
+ ]
+}

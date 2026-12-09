@@ -1,0 +1,85 @@
+{
+ "key": "vehicles",
+ "slug": "revival-kit-car",
+ "name": "Revival Kit Car",
+ "kicker": null,
+ "summary": "The Revival Kit Car is Wyman’s rebuild of the Reynolds Kit Car. In Rockstar’s photograph it has a pale green nose, round lamps and wire wheels, a distinct finish that does not represent every Reynolds.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/revival-kit-car",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_05.0e5.kdb~mrdih.jpg",
+   "alt": "Revival Kit Car in Rockstar’s Classic Car Collection gallery"
+  }
+ ],
+ "sections": [
+  {
+   "title": "The longest set of scans",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Kit Car calls for five donor wrecks, spread farther apart than the earlier restorations. PowerPyx documents leads in several counties, including a Vice Beach driveway and a container at Wild Hog Point. The container requires an in-game tool obtained later than the collection’s opening, so not every marker can be completed immediately."
+    }
+   ]
+  },
+  {
+   "title": "Return for the Revival",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Finish the five scans and follow Wyman’s message and payment prompt to collect the restored car. The rusty donor and the standard Reynolds listing are not the finished Revival configuration."
+    }
+   ]
+  },
+  {
+   "title": "Related model and collection",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Reynolds Kit Car",
+       "text": "Base model entry",
+       "ref": [
+        "vehicles",
+        "reynolds-kit-car"
+       ]
+      },
+      {
+       "title": "’67 Vapid Dominator Buggy",
+       "text": "Earlier Ultimate Edition reward that opens Wyman’s collection",
+       "ref": [
+        "vehicles",
+        "vapid-dominator-buggy-67"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: Classic Car Collection artwork",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: Wyman’s Classic Car Collection",
+   "url": "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+  },
+  {
+   "name": "PowerPyx: Find Cars for Wyman walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations"
+  },
+  {
+   "name": "Leonida Motor Club: gameplay evidence and variant names",
+   "url": "https://leonidamotorclub.com/gta-6/cars/wymans-cars/"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "key": "vehicles",
+ "slug": "axanthic-transgressor",
+ "name": "Axanthic Transgressor",
+ "kicker": null,
+ "summary": "The Axanthic Transgressor is Wyman’s turquoise rebuild of the ’67 Sirius Transgressor. The dark shoulder stripe and raised rear wing identify the version in Rockstar’s Classic Car Collection gallery.",
+ "status": "community",
+ "checked": "2026-12-09",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/axanthic-transgressor",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "gallery": [
+  {
+   "src": "/VI/_next/static/media/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.0_biiqjqkpg2b.jpg",
+   "alt": "Axanthic Transgressor in Rockstar’s Classic Car Collection gallery"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Begin with the Transgressor",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "This is the opening restoration, not a random find on the road. After collecting the Ultimate Edition Dominator Buggy and receiving Wyman’s message, look for the three Transgressor wrecks around Port Gellhorn. The in-game WAiNK scan is what registers a wreck for the commission."
+    }
+   ]
+  },
+  {
+   "title": "Collect the finished car",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "After the final scan, wait for the in-game message and use its payment request before going to Wyman’s yard. The donor wrecks do not drive away as Axanthic Transgressors. The separate ’67 Sirius Transgressor listing describes the base model rather than Wyman’s reward."
+    }
+   ]
+  },
+  {
+   "title": "Related model and collection",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'67 Sirius Transgressor",
+       "text": "Base model entry",
+       "ref": [
+        "vehicles",
+        "sirius-transgressor-67"
+       ]
+      },
+      {
+       "title": "’67 Vapid Dominator Buggy",
+       "text": "Earlier Ultimate Edition reward that opens Wyman’s collection",
+       "ref": [
+        "vehicles",
+        "vapid-dominator-buggy-67"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games: Classic Car Collection artwork",
+   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+  },
+  {
+   "name": "GTABase: Wyman’s Classic Car Collection",
+   "url": "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+  },
+  {
+   "name": "PowerPyx: Find Cars for Wyman walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations"
+  },
+  {
+   "name": "Leonida Motor Club: gameplay evidence and variant names",
+   "url": "https://leonidamotorclub.com/gta-6/cars/wymans-cars/"
+  }
+ ]
+}

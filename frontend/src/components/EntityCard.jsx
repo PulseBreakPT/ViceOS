@@ -60,8 +60,16 @@ export const EntityCard = ({ e, layout }) => {
             </div>
             {fav}
           </div>
-          {L === "cheats" && <p className="sm soft m-0">{e.summary}</p>}
-          {e.masked ? <Masked /> : L === "cheats" ? <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} /> : <Bars stats={e.stats} defs={c.stats} />}
+          {!e.masked && (L === "cheats" || e.category === "vehicles") && (e.editorial_summary || e.summary) && <p className="sm soft line-clamp-3 m-0">{e.editorial_summary || e.summary}</p>}
+          {!e.masked && e.category === "vehicles" && e.image && (
+            <figure className="m-0">
+              <div className="card__media aspect-[16/9]">
+                <Img src={e.image} w={720} alt={e.name} className="absolute inset-0" />
+              </div>
+              {e.image_caption && <figcaption className="xs mute mt-2">{e.image_caption}</figcaption>}
+            </figure>
+          )}
+          {e.masked ? <Masked /> : L === "cheats" ? <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} /> : e.category !== "vehicles" && <Bars stats={e.stats} defs={c.stats} />}
           <div className="mt-auto pt-1 flex flex-wrap items-center justify-between gap-3">
             {L === "spec" && !e.masked ? <CompareButton entity={e} /> : <span />}
             <Credit source={e.source} />
