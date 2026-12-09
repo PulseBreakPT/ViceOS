@@ -50,6 +50,43 @@ export const EntityCard = ({ e, layout, compact = false }) => {
     );
   }
 
+  // Vehicles use a photo-first catalogue; detailed evidence lives on the record page.
+  if (e.category === "vehicles" && L === "spec") {
+    return (
+      <article className={`card card--hover vehicle-card`} data-testid={`card-${id}`}>
+        <figure className="card__media vehicle-card__media m-0">
+          {e.image && !e.masked ? (
+            <>
+              <Img key={e.image} src={e.image} w={720} alt={e.name} className="absolute inset-0" />
+              {e.image_caption && <figcaption className="vehicle-card__credit">{e.image_caption}</figcaption>}
+            </>
+          ) : (
+            <>
+              <Tile icon={c.icon} />
+              {!e.masked && <span className="vehicle-card__credit">Photo pending</span>}
+            </>
+          )}
+        </figure>
+        <div className="vehicle-card__body">
+          <h3 className="vehicle-card__title">{e.name}</h3>
+          {e.masked ? <Masked /> : (
+            <>
+              <p className="vehicle-card__class">{e.facets.class || e.facets.type}</p>
+              <p className="vehicle-card__brand">{e.subtitle}</p>
+            </>
+          )}
+          {link}
+          {!e.masked && (
+            <div className="vehicle-card__actions">
+              <CompareButton entity={e} />
+              <FavButton entity={e} className="relative z-[2]" />
+            </div>
+          )}
+        </div>
+      </article>
+    );
+  }
+
   if (L === "spec" || L === "cheats") {
     return (
       <article className={cardClass} data-testid={`card-${id}`}>
@@ -68,15 +105,6 @@ export const EntityCard = ({ e, layout, compact = false }) => {
               <div><dt className="d4 cheat-subtitle">How to unlock</dt><dd className="sm soft m-0 mt-1">{cheatUnlock(e.slug) || "Requirement not verified."}</dd></div>
               {cheatUnlock(e.slug) && <div><dt className="sr-only">Source</dt><dd className="m-0"><a className="credit relative z-[2]" href={CHEAT_UNLOCK_SOURCE} target="_blank" rel="noopener noreferrer">Unlock guide: PowerPyx</a></dd></div>}
             </dl>
-          )}
-          {!e.masked && e.category === "vehicles" && (e.editorial_summary || e.summary) && <p className="sm soft line-clamp-3 m-0">{e.editorial_summary || e.summary}</p>}
-          {!e.masked && e.category === "vehicles" && e.image && (
-            <figure className="m-0">
-              <div className="card__media aspect-[16/9]">
-                <Img src={e.image} w={720} alt={e.name} className="absolute inset-0" />
-              </div>
-              {e.image_caption && <figcaption className="xs mute mt-2">{e.image_caption}</figcaption>}
-            </figure>
           )}
           {e.masked ? <Masked /> : L === "cheats" ? <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} /> : e.category !== "vehicles" && <Bars stats={e.stats} defs={c.stats} compact={compact} />}
           <div className="mt-auto pt-1 flex flex-wrap items-center justify-between gap-3">
