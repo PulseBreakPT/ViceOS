@@ -1,51 +1,93 @@
 {
- "key": "vehicles",
- "slug": "vapid-ganado-70",
- "name": "'70 Vapid Ganado",
- "kicker": null,
- "summary": "Jason’s ’70 Ganado is the base pickup. The Ultimate Edition’s Retro Build is a customization for that truck, not a second base model or an independent parked variant.",
- "status": "community",
- "checked": "2026-12-09",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/vehicles/vapid-ganado-70",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "gallery": [
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.062dgvkwdynw5.jpg",
-   "alt": "'70 Vapid Ganado in Rockstar’s edition gallery — image 1"
-  }
- ],
- "sections": [
-  {
-   "title": "Apply it to Jason’s truck",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "GTABase documents the Chapter 1 build at Coastal Auto Care in Key Lento. Look for its full-kit option in Pro Builds when you have reached the part of the story that opens the shop. The photograph shows the kit, not the original factory look."
-    }
-   ]
+  "key": "vehicles",
+  "slug": "vapid-ganado-70",
+  "name": "'70 Vapid Ganado",
+  "kicker": null,
+  "summary": "Jason’s ’70 Ganado is the base pickup. The Ultimate Edition’s Retro Build is a customization for that truck, not a second base model or an independent parked variant.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/vehicles/vapid-ganado-70",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "Other Ganado liveries",
-   "blocks": [
+  "metrics": [],
+  "gallery": [
     {
-     "t": "p",
-     "text": "Citrus Ganado and Smush! Ganado are separate standalone entries in the catalogue. The Retro Build instructions apply to Jason’s vehicle."
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.062dgvkwdynw5.jpg",
+      "alt": "'70 Vapid Ganado in Rockstar’s edition gallery — image 1"
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Rockstar Games: edition gallery",
-   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
-  },
-  {
-   "name": "GTABase: in-game documentation",
-   "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
-  }
- ]
+  ],
+  "sections": [
+    {
+      "title": "Apply it to Jason’s truck",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase documents the Chapter 1 build at Coastal Auto Care in Key Lento. Look for its full-kit option in Pro Builds when you have reached the part of the story that opens the shop. The photograph shows the kit, not the original factory look."
+        }
+      ]
+    },
+    {
+      "title": "Other Ganado liveries",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Citrus Ganado and Smush! Ganado are separate standalone entries in the catalogue. The Retro Build instructions apply to Jason’s vehicle."
+        }
+      ]
+    },
+    {
+      "title": "Official entitlement check",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "To check the Ganado Retro Build reward, select Ultimate Edition in the pause menu's Store. The reward description identifies the steps required to obtain it in gameplay; ownership does not bypass story progression.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi",
+            "locus": "Claiming Ultimate Edition bonuses",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Upgrade eligibility",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Standard Edition players can obtain the upgrade through their console storefront after redeeming the base game. A separate purchase of the full edition is not required.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+            "locus": "What is the Ultimate Edition Upgrade?",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games: edition gallery",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+    },
+    {
+      "name": "GTABase: in-game documentation",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+    },
+    {
+      "name": "Rockstar Games Support",
+      "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "Rockstar Games Support",
+      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    }
+  ]
 }

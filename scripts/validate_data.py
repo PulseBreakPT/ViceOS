@@ -62,3 +62,21 @@ engine_tests = unittest.TestSuite(
 )
 if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
     sys.exit(1)
+
+# Verify the new publisher-backed editorial additions independently of legacy record sources.
+review_sources = {s["url"] for s in registry["sources"] if s["id"].startswith("rockstar-")}
+reviewed_blocks = 0
+for rel in ["backend/content/records/vehicles/vapid-stanier-55.json","backend/content/records/vehicles/vapid-ganado-70.json","backend/content/records/vehicles/grotti-cheetah-95.json","backend/content/records/vehicles/shitzu-squalo.json","backend/content/records/vehicles/vapid-dominator-buggy-67.json","backend/content/records/vehicles/venturas-blvd-elegy.json","backend/content/records/shops/electric-fang-tattoo-tattoo-001.json","backend/content/records/properties/paradise-garage-garage-001.json","backend/content/pages/editions.json"]:
+    doc = json.loads((ROOT / rel).read_text(encoding="utf-8"))
+    found = 0
+    for section in doc["sections"]:
+        for block in section["blocks"]:
+            evidence = block.get("claim_source")
+            if evidence and evidence.get("scope") == "Publisher-confirmed GTA VI facts; no media licence implied.":
+                assert evidence["url"] in review_sources and evidence["status"] == "official", rel
+                assert evidence["locus"] and evidence["checked"] and block["text"], rel
+                assert any(s["url"] == evidence["url"] for s in doc["sources"]), rel
+                found += 1
+    assert found > 0, f"Missing reviewed editorial evidence: {rel}"
+    reviewed_blocks += found
+print(f"Verified {reviewed_blocks} publisher-backed editorial blocks across 9 documents.")

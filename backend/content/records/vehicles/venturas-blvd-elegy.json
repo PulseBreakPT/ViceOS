@@ -96,6 +96,40 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Membership and unlock conditions",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "An active GTA+ subscription is required when claiming. Use the GTA+ entry in the pause menu's Store to check the reward instructions.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/xnog5TdRlbJNQosdltLFS/claiming-gta-benefits-in-grand-theft-auto-vi",
+            "locus": "Claiming GTA+ benefits",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Verified membership benefits",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The named widebody Elegy is paired with a Crosstown garage from Chapter 3. Rockstar also advertises a 10% uplift on owned-vehicle sales for members; this is a membership benefit, not a vehicle-specific resale statistic.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/gta-plus",
+            "locus": "GTA VI GTA+ benefits: Elegy and increased sell value",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -110,6 +144,10 @@
     {
       "name": "GTA Town: variant classification, visual inspiration and in-game ratings",
       "url": "https://gtatown.com/garage/vehicles/venturas-blvd-elegy"
+    },
+    {
+      "name": "Rockstar Games Support",
+      "url": "https://support.rockstargames.com/articles/xnog5TdRlbJNQosdltLFS/claiming-gta-benefits-in-grand-theft-auto-vi"
     }
   ],
   "verification_note": "Rockstar confirms the reward, claim chapter, district and pictured build. The garage label is documented in gameplay. Catalogue ratings are community-sourced."

@@ -1,170 +1,204 @@
 {
- "key": "properties",
- "slug": "paradise-garage-garage-001",
- "name": "Garages and safehouses",
- "kicker": null,
- "summary": null,
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/properties",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "8",
-   "for sale"
+  "key": "properties",
+  "slug": "paradise-garage-garage-001",
+  "name": "Garages and safehouses",
+  "kicker": null,
+  "summary": null,
+  "status": "community",
+  "checked": "2026-12-08",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/properties",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [
+    [
+      "8",
+      "for sale"
+    ],
+    [
+      "$200,000",
+      "all 8"
+    ],
+    [
+      "4",
+      "free story garages"
+    ],
+    [
+      "5",
+      "safehouses"
+    ]
   ],
-  [
-   "$200,000",
-   "all 8"
-  ],
-  [
-   "4",
-   "free story garages"
-  ],
-  [
-   "5",
-   "safehouses"
-  ]
- ],
- "sections": [
-  {
-   "title": "Garages for sale",
-   "blocks": [
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Mitchel Auto Center Route 628, east of Port Gellhorn",
-       "meta": "$5,000"
-      },
-      {
-       "title": "Persistence Road Garage West Belville",
-       "meta": "$9,500"
-      },
-      {
-       "title": "7th Avenue Garage Salton, east of Vice City International Airport",
-       "meta": "$15,000"
-      },
-      {
-       "title": "Store ’N’ Bolt North Ambrosia · Chapter 3",
-       "meta": "$21,000"
-      },
-      {
-       "title": "Wyatt Motors Allied Crystal, Ambrosia",
-       "meta": "$27,000"
-      },
-      {
-       "title": "Vela Rota Drive Garage Central Capri",
-       "meta": "$30,000"
-      },
-      {
-       "title": "Bonita Court Garage Washington Island, Vice Beach",
-       "meta": "$42,500"
-      },
-      {
-       "title": "Atlantic Court Garage Ocean Beach, south of the Y Hotel",
-       "meta": "$50,000"
-      },
-      {
-       "title": "All 8",
-       "meta": "$200,000"
-      }
-     ]
+      "title": "Garages for sale",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Mitchel Auto Center Route 628, east of Port Gellhorn",
+              "meta": "$5,000"
+            },
+            {
+              "title": "Persistence Road Garage West Belville",
+              "meta": "$9,500"
+            },
+            {
+              "title": "7th Avenue Garage Salton, east of Vice City International Airport",
+              "meta": "$15,000"
+            },
+            {
+              "title": "Store ’N’ Bolt North Ambrosia · Chapter 3",
+              "meta": "$21,000"
+            },
+            {
+              "title": "Wyatt Motors Allied Crystal, Ambrosia",
+              "meta": "$27,000"
+            },
+            {
+              "title": "Vela Rota Drive Garage Central Capri",
+              "meta": "$30,000"
+            },
+            {
+              "title": "Bonita Court Garage Washington Island, Vice Beach",
+              "meta": "$42,500"
+            },
+            {
+              "title": "Atlantic Court Garage Ocean Beach, south of the Y Hotel",
+              "meta": "$50,000"
+            },
+            {
+              "title": "All 8",
+              "meta": "$200,000"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "With BuckMe Gold every garage is 20% cheaper: $160,000 for all eight. Prices from Shop data and Game Rant, checked 4 December 2026."
+        }
+      ]
     },
     {
-     "t": "p",
-     "text": "With BuckMe Gold every garage is 20% cheaper: $160,000 for all eight. Prices from Shop data and Game Rant, checked 4 December 2026."
-    }
-   ]
-  },
-  {
-   "title": "Edition and GTA+ garages",
-   "blocks": [
+      "title": "Edition and GTA+ garages",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Shore Court Garage",
+              "text": "Shore Drive, Ocean Beach · 1 space Vintage Vice City Pack. Claim the ’55 Vapid Stanier in Chapter 3.",
+              "ref": [
+                "properties",
+                "shore-court-garage-garage-014"
+              ]
+            },
+            {
+              "title": "Paradise Garage",
+              "text": "Watson Bay · 1 space Ultimate Edition. Claim the ’67 Vapid Dominator Buggy in Chapter 2."
+            },
+            {
+              "title": "Crosstown Garage",
+              "text": "Crosstown, Vice City · 1 space Active GTA+ membership. Claim it with the Venturas BLVD Elegy from Chapter 3."
+            }
+          ]
+        }
+      ]
+    },
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Shore Court Garage",
-       "text": "Shore Drive, Ocean Beach · 1 space Vintage Vice City Pack. Claim the ’55 Vapid Stanier in Chapter 3.",
-       "ref": [
-        "properties",
-        "shore-court-garage-garage-014"
-       ]
-      },
-      {
-       "title": "Paradise Garage",
-       "text": "Watson Bay · 1 space Ultimate Edition. Claim the ’67 Vapid Dominator Buggy in Chapter 2."
-      },
-      {
-       "title": "Crosstown Garage",
-       "text": "Crosstown, Vice City · 1 space Active GTA+ membership. Claim it with the Venturas BLVD Elegy from Chapter 3."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Garage questions",
-   "blocks": [
+      "title": "Garage questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "How do you buy a garage in GTA 6?",
+              "a": "Open the Vice City Real Estate app on your phone from Chapter 2. Every garage you buy adds one vehicle space."
+            },
+            {
+              "q": "How much do all 8 garages cost in GTA 6?",
+              "a": "Buying all 8 listed garages costs $200,000 in total. With BuckMe Gold every garage is 20% cheaper: $160,000 for all eight. Reach BuckMe Gold by putting $100,000 into BuckMe Family Savings. Buying all 8 unlocks the Little Boxes trophy."
+            },
+            {
+              "q": "Can you buy houses or businesses in GTA 6 story mode?",
+              "a": "Garages are the only properties you can buy. Homes open through missions, and the businesses you visit for jobs and services cannot be bought. More: can you buy businesses and can you buy houses."
+            },
+            {
+              "q": "Do more expensive garages hold more vehicles?",
+              "a": "No. Every garage you buy holds one vehicle. Some free story garages hold two or three."
+            },
+            {
+              "q": "Does parking a stolen car in a garage make it yours?",
+              "a": "Only for a while. To keep a car, leave a space free and register it at Moses or a Pay ’n’ Spray that handles its tracker type."
+            }
+          ]
+        }
+      ]
+    },
     {
-     "t": "qa",
-     "items": [
-      {
-       "q": "How do you buy a garage in GTA 6?",
-       "a": "Open the Vice City Real Estate app on your phone from Chapter 2. Every garage you buy adds one vehicle space."
-      },
-      {
-       "q": "How much do all 8 garages cost in GTA 6?",
-       "a": "Buying all 8 listed garages costs $200,000 in total. With BuckMe Gold every garage is 20% cheaper: $160,000 for all eight. Reach BuckMe Gold by putting $100,000 into BuckMe Family Savings. Buying all 8 unlocks the Little Boxes trophy."
-      },
-      {
-       "q": "Can you buy houses or businesses in GTA 6 story mode?",
-       "a": "Garages are the only properties you can buy. Homes open through missions, and the businesses you visit for jobs and services cannot be bought. More: can you buy businesses and can you buy houses."
-      },
-      {
-       "q": "Do more expensive garages hold more vehicles?",
-       "a": "No. Every garage you buy holds one vehicle. Some free story garages hold two or three."
-      },
-      {
-       "q": "Does parking a stolen car in a garage make it yours?",
-       "a": "Only for a while. To keep a car, leave a space free and register it at Moses or a Pay ’n’ Spray that handles its tracker type."
-      }
-     ]
+      "title": "Verified bonus garage distinction",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Shore Court is part of the Vintage pack, with secure storage and a weapon locker. Do not treat it as one of the ordinary purchasable garages.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city",
+            "locus": "'55 Vapid Stanier and Personal Garage",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    },
+    {
+      "title": "GTA+ garage entitlement",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The publisher pairs the membership vehicle with a garage in Crosstown, available from Chapter 3. Claim eligibility requires active membership and internet access.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/gta-plus",
+            "locus": "Annis Venturas BLVD Elegy",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Power Up Gaming",
-   "url": "https://powerupgaming.co.uk/2026/11/21/gta-6-how-to-buy-garages-and-store-your-cars/"
-  },
-  {
-   "name": "GTA 6 Notebook",
-   "url": "https://gta6notebook.com/guides/all-gta-6-garage-locations-and-prices/"
-  },
-  {
-   "name": "The Droid Guy",
-   "url": "https://thedroidguy.com/gta-6-safehouses-list-unlock-1295219"
-  },
-  {
-   "name": "LeonidaInsights",
-   "url": "https://leonidainsights.com/en/missions/operation-savage-glory/"
-  },
-  {
-   "name": "Rockstar Games",
-   "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
-  },
-  {
-   "name": "Rockstar Games",
-   "url": "https://www.rockstargames.com/VI/gta-plus"
-  },
-  {
-   "name": "Game Rant",
-   "url": "https://gamerant.com/gta-6-store-cars-garage-little-boxes/"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "Power Up Gaming",
+      "url": "https://powerupgaming.co.uk/2026/11/21/gta-6-how-to-buy-garages-and-store-your-cars/"
+    },
+    {
+      "name": "GTA 6 Notebook",
+      "url": "https://gta6notebook.com/guides/all-gta-6-garage-locations-and-prices/"
+    },
+    {
+      "name": "The Droid Guy",
+      "url": "https://thedroidguy.com/gta-6-safehouses-list-unlock-1295219"
+    },
+    {
+      "name": "LeonidaInsights",
+      "url": "https://leonidainsights.com/en/missions/operation-savage-glory/"
+    },
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+    },
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/gta-plus"
+    },
+    {
+      "name": "Game Rant",
+      "url": "https://gamerant.com/gta-6-store-cars-garage-little-boxes/"
+    }
+  ]
 }

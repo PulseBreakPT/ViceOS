@@ -219,6 +219,69 @@
       "checked": "2026-12-09",
       "attribution": "Verify the specific source before use.",
       "limitation": "Research queue. Do not copy articles, photos or compiled tables; verify underlying evidence."
+    },
+    {
+      "id": "rockstar-edition-support",
+      "name": "Rockstar Games edition support",
+      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link to the exact publisher page and reviewed claim.",
+      "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
+    },
+    {
+      "id": "rockstar-ultimate-claim",
+      "name": "Rockstar Games Ultimate Edition claim support",
+      "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link to the exact publisher page and reviewed claim.",
+      "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
+    },
+    {
+      "id": "rockstar-vintage-claim",
+      "name": "Rockstar Games Vintage Pack claim support",
+      "url": "https://support.rockstargames.com/articles/6jNu7A4boeV6E2GHuEuNuv/claiming-vintage-vice-city-pack-pre-order-bonuses-in-grand-theft-auto-vi",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link to the exact publisher page and reviewed claim.",
+      "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
+    },
+    {
+      "id": "rockstar-gtaplus-claim",
+      "name": "Rockstar Games GTA+ claim support",
+      "url": "https://support.rockstargames.com/articles/xnog5TdRlbJNQosdltLFS/claiming-gta-benefits-in-grand-theft-auto-vi",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link to the exact publisher page and reviewed claim.",
+      "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
+    },
+    {
+      "id": "rockstar-vintage-pack",
+      "name": "Rockstar Games Vintage Vice City Pack",
+      "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link to the exact publisher page and reviewed claim.",
+      "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
+    },
+    {
+      "id": "rockstar-gtaplus",
+      "name": "Rockstar Games GTA+ benefits",
+      "url": "https://www.rockstargames.com/VI/gta-plus",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link to the exact publisher page and reviewed claim.",
+      "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
+    },
+    {
+      "id": "rockstar-ultimate-edition",
+      "name": "Rockstar Games Ultimate Edition",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link to the exact publisher page and reviewed claim.",
+      "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
     }
   ]
 }
