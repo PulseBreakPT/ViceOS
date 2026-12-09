@@ -24,6 +24,8 @@ VEHICLES = (
     ("vapid-dominator-buggy-67", "’67 Vapid Dominator Buggy", "ULTIMATE_EDITION_VAPID_BUGGY_01.0jxfiql~371ik.jpg", ULTIMATE, "Rockstar shows the buggy configuration, not the standard Dominator body."),
     ("grotti-cheetah-95", "’95 Grotti Cheetah", "ULTIMATE_EDITION_GROTTI_CHEETAH_01.0a.wy3s_ogjey.jpg", ULTIMATE, "This is the 1995 Cheetah from Rockstar’s Ultimate Edition gallery."),
     ("shitzu-squalo", "Shitzu Squalo", "ULTIMATE_EDITION_SQUALO_01.0cim7hj58ypb1.jpg", ULTIMATE, "The edition gallery identifies the Shitzu Squalo by name."),
+    ("dinka-enduro-72", "’72 Dinka Enduro", "ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02.0-2n5rm9n8.rq.jpg", MEDIA, "Rockstar’s Ultimate Edition screenshot titles this motorcycle Dinka Enduro."),
+    ("crest-kayak", "Crest Kayak", "ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_03.0c9.qtpdi.tf..jpg", MEDIA, "The Ultimate Edition screenshot gallery identifies this watercraft as the Crest Kayak."),
     ("venturas-blvd-elegy", "Venturas BLVD Elegy", "benefit-car.018spofrgq78n.jpg", PLUS, "Rockstar shows the widebody GTA+ configuration, not the base ’90 Elegy."),
 )
 CHARACTERS = (
