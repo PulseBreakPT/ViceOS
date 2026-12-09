@@ -1,0 +1,2537 @@
+{
+  "revision": "fa199cc412d1ef2db51bf594ffde01d658455d64",
+  "rows": [
+    {
+      "slug": "donatello-s-assistant",
+      "name": "Donatello's Assistant",
+      "summary": "Rockstar lists Donatello's Assistant in the game's full cast. Credited performance: Aaron Vargas.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Donatello's Assistant",
+        "performer": "Aaron Vargas"
+      },
+      "photos": []
+    },
+    {
+      "slug": "danny-the-night-manager",
+      "name": "Danny the Night Manager",
+      "summary": "Rockstar lists Danny the Night Manager in the game's full cast. Credited performance: Adrián Alvarado.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Danny the Night Manager",
+        "performer": "Adrián Alvarado"
+      },
+      "photos": []
+    },
+    {
+      "slug": "rocky-chavez",
+      "name": "Rocky Chavez",
+      "summary": "Rockstar lists Rocky Chavez in the game's full cast. Credited performance: Alain Uy.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Rocky Chavez",
+        "performer": "Alain Uy"
+      },
+      "photos": []
+    },
+    {
+      "slug": "donatello-lambrini",
+      "name": "Donatello Lambrini",
+      "summary": "Rockstar lists Donatello Lambrini in the game's full cast. Credited performance: Alex Boniello.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Donatello Lambrini",
+        "performer": "Alex Boniello"
+      },
+      "photos": []
+    },
+    {
+      "slug": "kent-andrews",
+      "name": "Kent Andrews",
+      "summary": "Rockstar lists Kent Andrews in the game's full cast. Credited performance: Alex Emanuel.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Kent Andrews",
+        "performer": "Alex Emanuel"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cassie-the-pillar",
+      "name": "Cassie the Pillar",
+      "summary": "Rockstar lists Cassie the Pillar in the game's full cast. Credited performance: Alexandra Templer.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Cassie the Pillar",
+        "performer": "Alexandra Templer"
+      },
+      "photos": []
+    },
+    {
+      "slug": "marissa-tercio",
+      "name": "Marissa Tercio",
+      "summary": "Rockstar lists Marissa Tercio in the game's full cast. Credited performance: Ali Hoffmann.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Marissa Tercio",
+        "performer": "Ali Hoffmann"
+      },
+      "photos": []
+    },
+    {
+      "slug": "annabelle",
+      "name": "Annabelle",
+      "summary": "Rockstar lists Annabelle in the game's full cast. Credited performance: Alix Elias.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Annabelle",
+        "performer": "Alix Elias"
+      },
+      "photos": []
+    },
+    {
+      "slug": "officer-jackson",
+      "name": "Officer Jackson",
+      "summary": "Rockstar lists Officer Jackson in the game's full cast. Credited performance: Almeria Campbell.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Officer Jackson",
+        "performer": "Almeria Campbell"
+      },
+      "photos": []
+    },
+    {
+      "slug": "peewees-squatter",
+      "name": "Peewees Squatter",
+      "summary": "Rockstar lists Peewees Squatter in the game's full cast. Credited performance: Amen Igbinosun.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Peewees Squatter",
+        "performer": "Amen Igbinosun"
+      },
+      "photos": []
+    },
+    {
+      "slug": "isabella-brady",
+      "name": "Isabella Brady",
+      "summary": "Rockstar lists Isabella Brady in the game's full cast. Credited performance: Anna Eilinsfeld.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Isabella Brady",
+        "performer": "Anna Eilinsfeld"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cameron",
+      "name": "Cameron",
+      "summary": "Rockstar lists Cameron in the game's full cast. Credited performance: Anthony Dasilva.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Cameron",
+        "performer": "Anthony Dasilva"
+      },
+      "photos": []
+    },
+    {
+      "slug": "percy",
+      "name": "Percy",
+      "summary": "Rockstar lists Percy in the game's full cast. Credited performance: Anthony Robert Grasso.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Percy",
+        "performer": "Anthony Robert Grasso"
+      },
+      "photos": []
+    },
+    {
+      "slug": "mitico-mario",
+      "name": "Mitico Mario",
+      "summary": "Rockstar lists Mitico Mario in the game's full cast. Credited performance: Bad Bunny.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Mitico Mario",
+        "performer": "Bad Bunny"
+      },
+      "photos": []
+    },
+    {
+      "slug": "tip-dollaz",
+      "name": "Tip Dollaz",
+      "summary": "Rockstar lists Tip Dollaz in the game's full cast. Credited performance: Barron B. Bass.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Tip Dollaz",
+        "performer": "Barron B. Bass"
+      },
+      "photos": []
+    },
+    {
+      "slug": "bianca-celestino",
+      "name": "Bianca Celestino",
+      "summary": "Rockstar lists Bianca Celestino in the game's full cast. Credited performance: Belén Cusi.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Bianca Celestino",
+        "performer": "Belén Cusi"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dodo-jeff",
+      "name": "Dodo Jeff",
+      "summary": "Rockstar lists Dodo Jeff in the game's full cast. Credited performance: Ben Fine.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Dodo Jeff",
+        "performer": "Ben Fine"
+      },
+      "photos": []
+    },
+    {
+      "slug": "sam",
+      "name": "Sam",
+      "summary": "Rockstar lists Sam in the game's full cast. Credited performance: Betsy Helmer.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Sam",
+        "performer": "Betsy Helmer"
+      },
+      "photos": []
+    },
+    {
+      "slug": "andre-ye",
+      "name": "Andre Ye",
+      "summary": "Rockstar lists Andre Ye in the game's full cast. Credited performance: Bobby Lee.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Andre Ye",
+        "performer": "Bobby Lee"
+      },
+      "photos": []
+    },
+    {
+      "slug": "bodega",
+      "name": "Bodega",
+      "summary": "Rockstar lists Bodega in the game's full cast. Credited performance: Bodega the DJ.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Bodega",
+        "performer": "Bodega the DJ"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cullen",
+      "name": "Cullen",
+      "summary": "Rockstar lists Cullen in the game's full cast. Credited performance: Brandon Zelman.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Cullen",
+        "performer": "Brandon Zelman"
+      },
+      "photos": []
+    },
+    {
+      "slug": "parole-officer-walsh",
+      "name": "Parole Officer Walsh",
+      "summary": "Rockstar lists Parole Officer Walsh in the game's full cast. Credited performance: Brian Dykstra.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Parole Officer Walsh",
+        "performer": "Brian Dykstra"
+      },
+      "photos": []
+    },
+    {
+      "slug": "judd-beaven",
+      "name": "Judd Beaven",
+      "summary": "Rockstar lists Judd Beaven in the game's full cast. Credited performance: Brian Hansbury.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Judd Beaven",
+        "performer": "Brian Hansbury"
+      },
+      "photos": []
+    },
+    {
+      "slug": "zaria-ri-ri-luckett",
+      "name": "Zaria \"Ri Ri\" Luckett",
+      "summary": "Rockstar lists Zaria \"Ri Ri\" Luckett in the game's full cast. Credited performance: Brigitte Madera.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Zaria \"Ri Ri\" Luckett",
+        "performer": "Brigitte Madera"
+      },
+      "photos": []
+    },
+    {
+      "slug": "wax",
+      "name": "Wax",
+      "summary": "Rockstar lists Wax in the game's full cast. Credited performance: Cardo Got Wings.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Wax",
+        "performer": "Cardo Got Wings"
+      },
+      "photos": []
+    },
+    {
+      "slug": "peggy",
+      "name": "Peggy",
+      "summary": "Rockstar lists Peggy in the game's full cast. Credited performance: Cheryl Stern.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Peggy",
+        "performer": "Cheryl Stern"
+      },
+      "photos": []
+    },
+    {
+      "slug": "ej",
+      "name": "EJ",
+      "summary": "Rockstar lists EJ in the game's full cast. Credited performance: Christian Clements.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "EJ",
+        "performer": "Christian Clements"
+      },
+      "photos": []
+    },
+    {
+      "slug": "nayib",
+      "name": "Nayib",
+      "summary": "Rockstar lists Nayib in the game's full cast. Credited performance: Christopher Tramantana.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Nayib",
+        "performer": "Christopher Tramantana"
+      },
+      "photos": []
+    },
+    {
+      "slug": "megan-the-pillar",
+      "name": "Megan the Pillar",
+      "summary": "Rockstar lists Megan the Pillar in the game's full cast. Credited performance: Cilda Shaur.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Megan the Pillar",
+        "performer": "Cilda Shaur"
+      },
+      "photos": []
+    },
+    {
+      "slug": "sergeant-pete-galeki",
+      "name": "Sergeant Pete Galeki",
+      "summary": "Rockstar lists Sergeant Pete Galeki in the game's full cast. Credited performance: Corey Sorenson.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Sergeant Pete Galeki",
+        "performer": "Corey Sorenson"
+      },
+      "photos": []
+    },
+    {
+      "slug": "sparky",
+      "name": "Sparky",
+      "summary": "Rockstar lists Sparky in the game's full cast. Credited performance: Daniel Walton.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Sparky",
+        "performer": "Daniel Walton"
+      },
+      "photos": []
+    },
+    {
+      "slug": "pineapples",
+      "name": "Pineapples",
+      "summary": "Rockstar lists Pineapples in the game's full cast. Credited performance: Danny Bolero.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Pineapples",
+        "performer": "Danny Bolero"
+      },
+      "photos": []
+    },
+    {
+      "slug": "bootybang-director",
+      "name": "BootyBang Director",
+      "summary": "Rockstar lists BootyBang Director in the game's full cast. Credited performance: David Ebert.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "BootyBang Director",
+        "performer": "David Ebert"
+      },
+      "photos": []
+    },
+    {
+      "slug": "zeek",
+      "name": "Zeek",
+      "summary": "Rockstar lists Zeek in the game's full cast. Credited performance: David J. Cork.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Zeek",
+        "performer": "David J. Cork"
+      },
+      "photos": []
+    },
+    {
+      "slug": "jacki",
+      "name": "Jacki",
+      "summary": "Rockstar lists Jacki in the game's full cast. Credited performance: Devin Kessler.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Jacki",
+        "performer": "Devin Kessler"
+      },
+      "photos": []
+    },
+    {
+      "slug": "vypertec-100",
+      "name": "Vypertec-100",
+      "summary": "Rockstar lists Vypertec-100 in the game's full cast. Credited performance: Donald Chang.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Vypertec-100",
+        "performer": "Donald Chang"
+      },
+      "photos": []
+    },
+    {
+      "slug": "marcel",
+      "name": "Marcel",
+      "summary": "Rockstar lists Marcel in the game's full cast. Credited performance: Donathan Walters.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Marcel",
+        "performer": "Donathan Walters"
+      },
+      "photos": []
+    },
+    {
+      "slug": "leif-aland",
+      "name": "Leif Åland",
+      "summary": "Rockstar lists Leif Åland in the game's full cast. Credited performance: Edward Akrout.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Leif Åland",
+        "performer": "Edward Akrout"
+      },
+      "photos": []
+    },
+    {
+      "slug": "jenna-the-whisper",
+      "name": "Jenna the Whisper",
+      "summary": "Rockstar lists Jenna the Whisper in the game's full cast. Credited performance: Emily Dayton Evans.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Jenna the Whisper",
+        "performer": "Emily Dayton Evans"
+      },
+      "photos": []
+    },
+    {
+      "slug": "alicia",
+      "name": "Alicia",
+      "summary": "Rockstar lists Alicia in the game's full cast. Credited performance: Emily McMurtry.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Alicia",
+        "performer": "Emily McMurtry"
+      },
+      "photos": []
+    },
+    {
+      "slug": "erjon",
+      "name": "Erjon",
+      "summary": "Rockstar lists Erjon in the game's full cast. Credited performance: Franco Maicas.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Erjon",
+        "performer": "Franco Maicas"
+      },
+      "photos": []
+    },
+    {
+      "slug": "officer-miguel-castro",
+      "name": "Officer Miguel Castro",
+      "summary": "Rockstar lists Officer Miguel Castro in the game's full cast. Credited performance: Gene Gabriel.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Officer Miguel Castro",
+        "performer": "Gene Gabriel"
+      },
+      "photos": []
+    },
+    {
+      "slug": "natalie-the-pillar",
+      "name": "Natalie the Pillar",
+      "summary": "Rockstar lists Natalie the Pillar in the game's full cast. Credited performance: Grasie Mercedes.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Natalie the Pillar",
+        "performer": "Grasie Mercedes"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dodo-steve",
+      "name": "Dodo Steve",
+      "summary": "Rockstar lists Dodo Steve in the game's full cast. Credited performance: Gunnar Manchester.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Dodo Steve",
+        "performer": "Gunnar Manchester"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dante-fresh",
+      "name": "Dante Fresh",
+      "summary": "Rockstar lists Dante Fresh in the game's full cast. Credited performance: Haas Manning.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Dante Fresh",
+        "performer": "Haas Manning"
+      },
+      "photos": []
+    },
+    {
+      "slug": "rhonda",
+      "name": "Rhonda",
+      "summary": "Rockstar lists Rhonda in the game's full cast. Credited performance: Holly Stevenson.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Rhonda",
+        "performer": "Holly Stevenson"
+      },
+      "photos": []
+    },
+    {
+      "slug": "bert",
+      "name": "Bert",
+      "summary": "Rockstar lists Bert in the game's full cast. Credited performance: Holter Graham.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Bert",
+        "performer": "Holter Graham"
+      },
+      "photos": []
+    },
+    {
+      "slug": "monali-a",
+      "name": "MonaLi$a",
+      "summary": "Rockstar lists MonaLi$a in the game's full cast. Credited performance: Ivana Barnes.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "MonaLi$a",
+        "performer": "Ivana Barnes"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dodo-jeremy",
+      "name": "Dodo Jeremy",
+      "summary": "Rockstar lists Dodo Jeremy in the game's full cast. Credited performance: Jacque Laon Horton II.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Dodo Jeremy",
+        "performer": "Jacque Laon Horton II"
+      },
+      "photos": []
+    },
+    {
+      "slug": "jasir",
+      "name": "Jasir",
+      "summary": "Rockstar lists Jasir in the game's full cast. Credited performance: Jay Vigliucci.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Jasir",
+        "performer": "Jay Vigliucci"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cecilia-richardson-real",
+      "name": "Cecilia Richardson (Real)",
+      "summary": "Rockstar lists Cecilia Richardson (Real) in the game's full cast. Credited performance: Jennifer Jiles.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Cecilia Richardson (Real)",
+        "performer": "Jennifer Jiles"
+      },
+      "photos": []
+    },
+    {
+      "slug": "joe-laurino",
+      "name": "Joe Laurino",
+      "summary": "Rockstar lists Joe Laurino in the game's full cast. Credited performance: Jimmy Palumbo.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Joe Laurino",
+        "performer": "Jimmy Palumbo"
+      },
+      "photos": []
+    },
+    {
+      "slug": "jalen-wang",
+      "name": "Jalen Wang",
+      "summary": "Rockstar lists Jalen Wang in the game's full cast. Credited performance: John-Henry Hirozawa.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Jalen Wang",
+        "performer": "John-Henry Hirozawa"
+      },
+      "photos": []
+    },
+    {
+      "slug": "rolo-cristobal",
+      "name": "Rolo Cristóbal",
+      "summary": "Rockstar lists Rolo Cristóbal in the game's full cast. Credited performance: Jose Febus.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Rolo Cristóbal",
+        "performer": "Jose Febus"
+      },
+      "photos": []
+    },
+    {
+      "slug": "manny-muscles",
+      "name": "Manny Muscles",
+      "summary": "Rockstar lists Manny Muscles in the game's full cast. Credited performance: Joshua Grosso.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Manny Muscles",
+        "performer": "Joshua Grosso"
+      },
+      "photos": []
+    },
+    {
+      "slug": "yolanda",
+      "name": "Yolanda",
+      "summary": "Rockstar lists Yolanda in the game's full cast. Credited performance: Kai Heath.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Yolanda",
+        "performer": "Kai Heath"
+      },
+      "photos": []
+    },
+    {
+      "slug": "lauren-the-whisper",
+      "name": "Lauren the Whisper",
+      "summary": "Rockstar lists Lauren the Whisper in the game's full cast. Credited performance: Kelsey Lea Jones.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Lauren the Whisper",
+        "performer": "Kelsey Lea Jones"
+      },
+      "photos": []
+    },
+    {
+      "slug": "danica-howard",
+      "name": "Danica Howard",
+      "summary": "Rockstar lists Danica Howard in the game's full cast. Credited performance: Lana Autumn Schupbach.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Danica Howard",
+        "performer": "Lana Autumn Schupbach"
+      },
+      "photos": []
+    },
+    {
+      "slug": "shanese",
+      "name": "Shanese",
+      "summary": "Rockstar lists Shanese in the game's full cast. Credited performance: Latonia Phipps.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Shanese",
+        "performer": "Latonia Phipps"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cecilia-richardson-fake",
+      "name": "Cecilia Richardson (Fake)",
+      "summary": "Rockstar lists Cecilia Richardson (Fake) in the game's full cast. Credited performance: Leah Loftin.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Cecilia Richardson (Fake)",
+        "performer": "Leah Loftin"
+      },
+      "photos": []
+    },
+    {
+      "slug": "chester",
+      "name": "Chester",
+      "summary": "Rockstar lists Chester in the game's full cast. Credited performance: Lucas Dixon.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Chester",
+        "performer": "Lucas Dixon"
+      },
+      "photos": []
+    },
+    {
+      "slug": "rodney",
+      "name": "Rodney",
+      "summary": "Rockstar lists Rodney in the game's full cast. Credited performance: Luigi Sottile.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Rodney",
+        "performer": "Luigi Sottile"
+      },
+      "photos": []
+    },
+    {
+      "slug": "officer-gutierrez",
+      "name": "Officer Gutierrez",
+      "summary": "Rockstar lists Officer Gutierrez in the game's full cast. Credited performance: Luis Vega.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Officer Gutierrez",
+        "performer": "Luis Vega"
+      },
+      "photos": []
+    },
+    {
+      "slug": "hank",
+      "name": "Hank",
+      "summary": "Rockstar lists Hank in the game's full cast. Credited performance: Matt Walton.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Hank",
+        "performer": "Matt Walton"
+      },
+      "photos": []
+    },
+    {
+      "slug": "hugo-el-capitan",
+      "name": "Hugo el Capitan",
+      "summary": "Rockstar lists Hugo el Capitan in the game's full cast. Credited performance: Matthew J. Harris.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Hugo el Capitan",
+        "performer": "Matthew J. Harris"
+      },
+      "photos": []
+    },
+    {
+      "slug": "kai",
+      "name": "Kai",
+      "summary": "Rockstar lists Kai in the game's full cast. Credited performance: Michael Giese.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Kai",
+        "performer": "Michael Giese"
+      },
+      "photos": []
+    },
+    {
+      "slug": "abel",
+      "name": "Abel",
+      "summary": "Rockstar lists Abel in the game's full cast. Credited performance: Michael Lynche.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Abel",
+        "performer": "Michael Lynche"
+      },
+      "photos": []
+    },
+    {
+      "slug": "paulo-jimenez",
+      "name": "Paulo Jimenez",
+      "summary": "Rockstar lists Paulo Jimenez in the game's full cast. Credited performance: Mike Smith Rivera.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Paulo Jimenez",
+        "performer": "Mike Smith Rivera"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cerise",
+      "name": "Cerise",
+      "summary": "Rockstar lists Cerise in the game's full cast. Credited performance: Nichole Galicia.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Cerise",
+        "performer": "Nichole Galicia"
+      },
+      "photos": []
+    },
+    {
+      "slug": "drunk-aussie",
+      "name": "Drunk Aussie",
+      "summary": "Rockstar lists Drunk Aussie in the game's full cast. Credited performance: Nick Atkinson.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Drunk Aussie",
+        "performer": "Nick Atkinson"
+      },
+      "photos": []
+    },
+    {
+      "slug": "priscilla-pace",
+      "name": "Priscilla Pace",
+      "summary": "Rockstar lists Priscilla Pace in the game's full cast. Credited performance: Oriana Lada.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Priscilla Pace",
+        "performer": "Oriana Lada"
+      },
+      "photos": []
+    },
+    {
+      "slug": "maryam-ansari",
+      "name": "Maryam Ansari",
+      "summary": "Rockstar lists Maryam Ansari in the game's full cast. Credited performance: Pooya Mohseni.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Maryam Ansari",
+        "performer": "Pooya Mohseni"
+      },
+      "photos": []
+    },
+    {
+      "slug": "monterossa",
+      "name": "Monterossa",
+      "summary": "Rockstar lists Monterossa in the game's full cast. Credited performance: Raymond Neil Hernandez.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Monterossa",
+        "performer": "Raymond Neil Hernandez"
+      },
+      "photos": []
+    },
+    {
+      "slug": "debora",
+      "name": "Debora",
+      "summary": "Rockstar lists Debora in the game's full cast. Credited performance: Riley Noland.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Debora",
+        "performer": "Riley Noland"
+      },
+      "photos": []
+    },
+    {
+      "slug": "jerry-turner",
+      "name": "Jerry Turner",
+      "summary": "Rockstar lists Jerry Turner in the game's full cast. Credited performance: RJ Brown.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Jerry Turner",
+        "performer": "RJ Brown"
+      },
+      "photos": []
+    },
+    {
+      "slug": "pablo",
+      "name": "Pablo",
+      "summary": "Rockstar lists Pablo in the game's full cast. Credited performance: Rob Raco.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Pablo",
+        "performer": "Rob Raco"
+      },
+      "photos": []
+    },
+    {
+      "slug": "marco",
+      "name": "Marco",
+      "summary": "Rockstar lists Marco in the game's full cast. Credited performance: Roy Jackson.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Marco",
+        "performer": "Roy Jackson"
+      },
+      "photos": []
+    },
+    {
+      "slug": "ali",
+      "name": "Ali",
+      "summary": "Rockstar lists Ali in the game's full cast. Credited performance: Sahra Mellesse.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Ali",
+        "performer": "Sahra Mellesse"
+      },
+      "photos": []
+    },
+    {
+      "slug": "little-sam",
+      "name": "Little Sam",
+      "summary": "Rockstar lists Little Sam in the game's full cast. Credited performance: Little Sam (self).",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Little Sam",
+        "performer": "Little Sam (self)"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dj-pretzel",
+      "name": "DJ Pretzel",
+      "summary": "Rockstar lists DJ Pretzel in the game's full cast. Credited performance: Sandro Isaack.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "DJ Pretzel",
+        "performer": "Sandro Isaack"
+      },
+      "photos": []
+    },
+    {
+      "slug": "the-pianist",
+      "name": "The Pianist",
+      "summary": "Rockstar lists The Pianist in the game's full cast. Credited performance: Scott Storch.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "The Pianist",
+        "performer": "Scott Storch"
+      },
+      "photos": []
+    },
+    {
+      "slug": "sasha",
+      "name": "Sasha",
+      "summary": "Rockstar lists Sasha in the game's full cast. Credited performance: Tianna Mendez.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Sasha",
+        "performer": "Tianna Mendez"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dorean",
+      "name": "Dorean",
+      "summary": "Rockstar lists Dorean in the game's full cast. Credited performance: Tina Johnson.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Dorean",
+        "performer": "Tina Johnson"
+      },
+      "photos": []
+    },
+    {
+      "slug": "doug",
+      "name": "Doug",
+      "summary": "Rockstar lists Doug in the game's full cast. Credited performance: Tommy Buck.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Doug",
+        "performer": "Tommy Buck"
+      },
+      "photos": []
+    },
+    {
+      "slug": "sam-the-bookie",
+      "name": "Sam the Bookie",
+      "summary": "Rockstar lists Sam the Bookie in the game's full cast. Credited performance: Troy Hall.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Sam the Bookie",
+        "performer": "Troy Hall"
+      },
+      "photos": []
+    },
+    {
+      "slug": "samantha",
+      "name": "Samantha",
+      "summary": "Rockstar lists Samantha in the game's full cast. Credited performance: Valerie Chandler.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Samantha",
+        "performer": "Valerie Chandler"
+      },
+      "photos": []
+    },
+    {
+      "slug": "lexy-campbell",
+      "name": "Lexy Campbell",
+      "summary": "Rockstar lists Lexy Campbell in the game's full cast. Credited performance: Viviana Cleveland.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Lexy Campbell",
+        "performer": "Viviana Cleveland"
+      },
+      "photos": []
+    },
+    {
+      "slug": "lavaughn",
+      "name": "Lavaughn",
+      "summary": "Rockstar lists Lavaughn in the game's full cast. Credited performance: Will Cobbs.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/full-cast-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Lavaughn",
+        "performer": "Will Cobbs"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cal-hampton",
+      "name": "Cal Hampton",
+      "summary": "Jason's friend; enjoys fishing and monitoring Coast Guard radio communications.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/cal-hampton",
+        "https://www.rockstargames.com/VI/only-in-leonida",
+        "https://www.gtabase.com/characters/gta-6/cal-hampton"
+      ],
+      "credit": {
+        "role": "Cal",
+        "performer": "Bobby Moynihan"
+      },
+      "photos": [
+        {
+          "url": "https://www.rockstargames.com/VI/_next/static/media/Cal_Hampton_landscape.17k7bnt3myg.2.jpg?akim=1&imdensity=1&imwidth=3840",
+          "source": "https://www.rockstargames.com/VI/media/artwork-wallpapers",
+          "credit": "Rockstar Games"
+        }
+      ]
+    },
+    {
+      "slug": "boobie-ike",
+      "name": "Boobie Ike",
+      "summary": "Vice City businessman involved in nightlife, music and property.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/boobie-ike",
+        "https://www.rockstargames.com/VI/only-in-leonida",
+        "https://www.gtabase.com/characters/gta-6/boobie-ike"
+      ],
+      "credit": {
+        "role": "Boobie Ike",
+        "performer": "Mike Forbs"
+      },
+      "photos": [
+        {
+          "url": "https://www.rockstargames.com/VI/_next/static/media/Boobie_Ike_landscape.0ldnbn87k-8mq.jpg?akim=1&imdensity=1&imwidth=3840",
+          "source": "https://www.rockstargames.com/VI/media/artwork-wallpapers",
+          "credit": "Rockstar Games"
+        }
+      ]
+    },
+    {
+      "slug": "dre-quan-priest",
+      "name": "Dre'Quan Priest",
+      "summary": "Runs a record label and manages Real Dimez; knew Jason at school.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/dre-quan-priest",
+        "https://www.rockstargames.com/VI/only-in-leonida",
+        "https://www.gtabase.com/characters/gta-6/dre-quan-priest"
+      ],
+      "credit": {
+        "role": "Dre’Quan",
+        "performer": "Naiqui Macabroad"
+      },
+      "photos": [
+        {
+          "url": "https://www.rockstargames.com/VI/_next/static/media/DreQuan_Priest_landscape.0_b7hszyze6cy.jpg?akim=1&imdensity=1&imwidth=3840",
+          "source": "https://www.rockstargames.com/VI/media/artwork-wallpapers",
+          "credit": "Rockstar Games"
+        }
+      ]
+    },
+    {
+      "slug": "raul-bautista",
+      "name": "Raul Bautista",
+      "summary": "Experienced bank robber who brings Jason and Lucia into a crew.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/raul-bautista",
+        "https://www.rockstargames.com/VI/only-in-leonida",
+        "https://www.gtabase.com/characters/gta-6/raul-bautista"
+      ],
+      "credit": {
+        "role": "Raul Bautista",
+        "performer": "Manny Perez"
+      },
+      "photos": [
+        {
+          "url": "https://www.rockstargames.com/VI/_next/static/media/Raul_Bautista_landscape.11_3hd0fr69~j.jpg?akim=1&imdensity=1&imwidth=3840",
+          "source": "https://www.rockstargames.com/VI/media/artwork-wallpapers",
+          "credit": "Rockstar Games"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/raul-bautista-3.jpg",
+          "source": "https://www.gtabase.com/characters/gta-6/raul-bautista",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "brian-heder",
+      "name": "Brian Heder",
+      "summary": "A veteran Keys smuggler who houses Jason in return for work.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/brian-heder",
+        "https://www.rockstargames.com/VI/only-in-leonida",
+        "https://www.gtabase.com/characters/gta-6/brian-heder"
+      ],
+      "credit": {
+        "role": "Brian Heder",
+        "performer": "Stephen Root"
+      },
+      "photos": [
+        {
+          "url": "https://www.rockstargames.com/VI/_next/static/media/Brian_Heder_landscape.0a-egj5b8yo1q.jpg?akim=1&imdensity=1&imwidth=3840",
+          "source": "https://www.rockstargames.com/VI/media/artwork-wallpapers",
+          "credit": "Rockstar Games"
+        }
+      ]
+    },
+    {
+      "slug": "abe-gonzalez",
+      "name": "Abe Gonzalez",
+      "summary": "Abe runs the Lucretia Law Group in Vice City. He is the lawyer Jason and Lucia are put in touch with when they need legal help.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/abe-gonzalez",
+        "https://www.gtabase.com/gta-6/characters/abe-gonzalez"
+      ],
+      "credit": {
+        "role": "Abraham Gonzalez",
+        "performer": "Nick Pupo"
+      },
+      "photos": []
+    },
+    {
+      "slug": "aldo-mendez",
+      "name": "Captain Aldo Méndez",
+      "summary": "Aldo Méndez is a police captain in Leonida. Jason and Lucia come to his attention over evidence held by the pair.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/aldo-mendez",
+        "https://www.gtabase.com/characters/gta-6/mendez"
+      ],
+      "credit": {
+        "role": "Captain Aldo Méndez",
+        "performer": "Chris McKinney"
+      },
+      "photos": [
+        {
+          "url": "https://gtarookie.com/_astro/mendez.BRSQ4Im4_Z2rC7bc.png",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        }
+      ]
+    },
+    {
+      "slug": "andres-de-leon",
+      "name": "Andrés de León",
+      "summary": "Andrés is a telenovela star and one of the public faces of the Spanish-language media company Megamundo.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/andres-de-leon",
+        "https://www.gtabase.com/characters/gta-6/andres-de-leon"
+      ],
+      "credit": {
+        "role": "Andrés de León",
+        "performer": "J. Eddie Martinez"
+      },
+      "photos": [
+        {
+          "url": "https://gtarookie.com/_astro/andres-de-leon.tjwiAaTA_2eFGjH.png",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/andres-de-leon-2.jpg",
+          "source": "https://www.gtabase.com/characters/gta-6/andres-de-leon",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "giorgio-gallo",
+      "name": "Giorgio Gallo",
+      "summary": "Giorgio Gallo appears in GTA VI as a main character. Credited performance: Sergio Castellitto. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/giorgio-gallo",
+        "https://www.gtabase.com/gta-6/characters/giorgio-gallo"
+      ],
+      "credit": {
+        "role": "Giorgio Gallo",
+        "performer": "Sergio Castellitto"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/giorgio-gallo-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/giorgio-gallo",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "kordell-grant",
+      "name": "Kordell Grant",
+      "summary": "Kordell Grant appears in GTA VI as a main character. Credited performance: Michael Jai White. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/kordell-grant",
+        "https://www.gtabase.com/gta-6/characters/kordell-grant"
+      ],
+      "credit": {
+        "role": "Kordell Grant",
+        "performer": "Michael Jai White"
+      },
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/etnVe4NEW6DNcGQS4EoHWT.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/kordell.png",
+          "source": "https://www.gtabase.com/gta-6/characters/kordell-grant",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "mattia-tauro",
+      "name": "Mattia Tauro",
+      "summary": "Mattia Tauro appears in GTA VI as a main character. Credited performance: Massi Pregoni.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/mattia-tauro",
+        "https://www.gtabase.com/gta-6/characters/mattia"
+      ],
+      "credit": {
+        "role": "Mattia Tauro",
+        "performer": "Massi Pregoni"
+      },
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/wbWmvtjCffWTrZUXdGUNz3.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/mattia-tauro-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/mattia",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "valentina",
+      "name": "Valentina",
+      "summary": "Valentina appears in GTA VI as a main character. Credited performance: Josephine Phoenix. Documented location: Vice City, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/valentina",
+        "https://www.gtabase.com/characters/gta-6/valentina"
+      ],
+      "credit": {
+        "role": "Valentina",
+        "performer": "Josephine Phoenix"
+      },
+      "photos": [
+        {
+          "url": "https://gtarookie.com/_astro/valentina.DD-SwFSe_Z2vyYVD.png",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        }
+      ]
+    },
+    {
+      "slug": "moses-mo-watkins",
+      "name": "Moses \"Mo\" Watkins",
+      "summary": "Rockstar lists Moses \"Mo\" Watkins in the game's main cast. Credited performance: Aaron Morton.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "Moses \"Mo\" Watkins",
+        "performer": "Aaron Morton"
+      },
+      "photos": []
+    },
+    {
+      "slug": "the-hitman",
+      "name": "The Hitman",
+      "summary": "Rockstar lists The Hitman in the game's main cast. Credited performance: Michael Hollick.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/main-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast"
+      ],
+      "credit": {
+        "role": "The Hitman",
+        "performer": "Michael Hollick"
+      },
+      "photos": []
+    },
+    {
+      "slug": "stefanie-gates",
+      "name": "Stefanie Gates",
+      "summary": "Prison counsellor involved in Lucia's early release.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/stefanie-gates",
+        "https://www.gtabase.com/characters/gta-6/stefanie"
+      ],
+      "credit": {
+        "role": "Counselor Stefanie Gates",
+        "performer": "Kimberly S. Fairbanks"
+      },
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/57TMERVoA8s776s42oBKgJ.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        }
+      ]
+    },
+    {
+      "slug": "mandy",
+      "name": "Mandy",
+      "summary": "One of Brian Heder's tenants in the Keys.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/mandy",
+        "https://www.gtabase.com/gta-6/characters/mandy"
+      ],
+      "credit": {
+        "role": "Mandy",
+        "performer": "Lexie Shoaibi"
+      },
+      "photos": [
+        {
+          "url": "https://gtatown.com/img/rs/mandy_face-480.avif",
+          "source": "https://gtatown.com/more/characters/mandy",
+          "credit": "Rockstar Games / GTA Town"
+        },
+        {
+          "url": "https://gtarookie.com/_astro/mandy.D1Yk-ppp_1Inqw3.jpg",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/mandy-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/mandy",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "arnold",
+      "name": "Arnold",
+      "summary": "Broker with a longstanding rivalry with Brian Heder.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/arnold",
+        "https://www.gtabase.com/gta-6/characters/arnold"
+      ],
+      "credit": {
+        "role": "Arnold",
+        "performer": "Caesar Samayoa"
+      },
+      "photos": [
+        {
+          "url": "https://gtatown.com/img/rs/arnold_face-480.avif",
+          "source": "https://gtatown.com/more/characters/arnold",
+          "credit": "Rockstar Games / GTA Town"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/arnold-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/arnold",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "jose-bermudez",
+      "name": "Jose Bermudez",
+      "summary": "Jose Bermudez appears in GTA VI as a minor character. Documented location: Little Cuba, Vice City.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/jose-bermudez",
+        "https://www.gtabase.com/gta-6/characters/jose-bermudez"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/jose-bermudez.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/jose-bermudez",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "camillo",
+      "name": "Camillo",
+      "summary": "Camillo appears in GTA VI as a minor character. Documented location: Vice City, Leonida.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/camillo",
+        "https://www.gtabase.com/characters/gta-6/camillo"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/camilo.jpg",
+          "source": "https://www.gtabase.com/characters/gta-6/camillo",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "shirley",
+      "name": "Shirley Baker",
+      "summary": "Shirley is Jason’s neighbour in Key Lento. She can give him two optional errands early in the story.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/shirley",
+        "https://www.gtabase.com/gta-6/characters/shirley"
+      ],
+      "credit": {
+        "role": "Shirley Baker",
+        "performer": "Carolee Carmello"
+      },
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6bHKsHWN5KcYeryiPfeCHC.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/shirley-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/shirley",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "kirk",
+      "name": "Kirk",
+      "summary": "Investigates reports of the Skunk Ape.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/kirk",
+        "https://www.gtabase.com/gta-6/characters/kirk"
+      ],
+      "credit": {
+        "role": "Kirk",
+        "performer": "Jim Burke"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/kirk.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/kirk",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "andrew",
+      "name": "Andrew",
+      "summary": "Andrew appears in GTA VI as a minor character. Credited performance: Ryan Lee Dunlap.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/andrew"
+      ],
+      "credit": {
+        "role": "Andrew from Chuck's",
+        "performer": "Ryan Lee Dunlap"
+      },
+      "photos": []
+    },
+    {
+      "slug": "big-mike",
+      "name": "Big Mike",
+      "summary": "Big Mike appears in GTA VI as a minor character. Credited performance: Big Mike (self).",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/big-mike"
+      ],
+      "credit": {
+        "role": "Big Mike",
+        "performer": "Big Mike (self)"
+      },
+      "photos": []
+    },
+    {
+      "slug": "joey",
+      "name": "Joey",
+      "summary": "Joey appears in GTA VI as a minor character. Credited performance: Michael S. King. Documented location: Key Lento.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/joey",
+        "https://www.gtabase.com/gta-6/characters/joey"
+      ],
+      "credit": {
+        "role": "Joey",
+        "performer": "Michael S. King"
+      },
+      "photos": [
+        {
+          "url": "https://gtatown.com/img/rs/joey_face-480.avif",
+          "source": "https://gtatown.com/more/characters/joey",
+          "credit": "Rockstar Games / GTA Town"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/joey.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/joey",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "sexyy-red",
+      "name": "Sexyy Red",
+      "summary": "Sexyy Red appears in GTA VI as a minor character. Credited performance: Sexyy Red (self). Documented location: Vice City.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/sexyy-red",
+        "https://www.gtabase.com/gta-6/characters/sexyy-red"
+      ],
+      "credit": {
+        "role": "Sexyy Red",
+        "performer": "Sexyy Red (self)"
+      },
+      "photos": [
+        {
+          "url": "https://gtatown.com/img/cast/sexyy-red-face.webp",
+          "source": "https://gtatown.com/more/characters/sexyy-red",
+          "credit": "Rockstar Games / GTA Town"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/sexyy-red.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/sexyy-red",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "vanessa",
+      "name": "Vanessa",
+      "summary": "Vanessa appears in GTA VI as a minor character.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/vanessa"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "stevie-j",
+      "name": "Stevie J",
+      "summary": "Stevie J appears in GTA VI as a minor character. Credited performance: DJ Stevie J.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/stevie-j"
+      ],
+      "credit": {
+        "role": "Stevie J",
+        "performer": "DJ Stevie J"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dumpster-lawyer",
+      "name": "Dumpster Lawyer",
+      "summary": "Dumpster Lawyer appears in GTA VI as a minor character. Documented location: Dumpsters around Vice City.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/dumpster-lawyer",
+        "https://www.gtabase.com/gta-6/characters/dumpster-lawyer"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/dumpster-lawyer.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/dumpster-lawyer",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "alexi",
+      "name": "Alexi",
+      "summary": "Alexi appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/alexi"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "arlo",
+      "name": "Arlo",
+      "summary": "Arlo appears in GTA VI as a minor character. Credited performance: Dada 5000. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/arlo",
+        "https://www.gtabase.com/gta-6/characters/arlo"
+      ],
+      "credit": {
+        "role": "Arlo",
+        "performer": "Dada 5000"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/arlo.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/arlo",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "bailey",
+      "name": "Bailey",
+      "summary": "Bailey appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/bailey"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "benedict-halifax",
+      "name": "Benedict Halifax",
+      "summary": "Benedict Halifax appears in GTA VI as a minor character. Credited performance: Ian Scott McGregor. Documented location: Capri.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/benedict-halifax",
+        "https://www.gtabase.com/gta-6/characters/benedict-halifax"
+      ],
+      "credit": {
+        "role": "Benedict Halifax",
+        "performer": "Ian Scott McGregor"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/halifax.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/benedict-halifax",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "bledar",
+      "name": "Bledar",
+      "summary": "Bledar appears in GTA VI as a minor character. Credited performance: Gabriel Furman.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/bledar"
+      ],
+      "credit": {
+        "role": "Bledar",
+        "performer": "Gabriel Furman"
+      },
+      "photos": []
+    },
+    {
+      "slug": "bones",
+      "name": "Bones",
+      "summary": "Bones appears in GTA VI as a minor character. Credited performance: Sebastián Arroyo.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/bones"
+      ],
+      "credit": {
+        "role": "Bones",
+        "performer": "Sebastián Arroyo"
+      },
+      "photos": []
+    },
+    {
+      "slug": "briana",
+      "name": "Briana",
+      "summary": "Briana appears in GTA VI as a minor character. Credited performance: Shannon Condon. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/briana",
+        "https://www.gtabase.com/gta-6/characters/briana"
+      ],
+      "credit": {
+        "role": "Briana",
+        "performer": "Shannon Condon"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/briana.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/briana",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "brittney",
+      "name": "Brittney",
+      "summary": "Brittney appears in GTA VI as a minor character. Credited performance: Clarissa Thibeaux.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/brittney"
+      ],
+      "credit": {
+        "role": "Brittney",
+        "performer": "Clarissa Thibeaux"
+      },
+      "photos": []
+    },
+    {
+      "slug": "burim",
+      "name": "Burim",
+      "summary": "Burim appears in GTA VI as a minor character. Credited performance: Nickola Shreli.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/burim",
+        "https://www.gtabase.com/gta-6/characters/burim"
+      ],
+      "credit": {
+        "role": "Burim",
+        "performer": "Nickola Shreli"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/burim.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/burim",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "bush",
+      "name": "Bush",
+      "summary": "Bush appears in GTA VI as a minor character. Credited performance: David the OH Oliver.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/bush"
+      ],
+      "credit": {
+        "role": "Bush",
+        "performer": "David the OH Oliver"
+      },
+      "photos": []
+    },
+    {
+      "slug": "camila-fuentes",
+      "name": "Camila Fuentes",
+      "summary": "Camila Fuentes appears in GTA VI as a minor character. Credited performance: Annie Henk.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/camila-fuentes"
+      ],
+      "credit": {
+        "role": "Senator Camila Fuentes",
+        "performer": "Annie Henk"
+      },
+      "photos": []
+    },
+    {
+      "slug": "cecilia",
+      "name": "Cecilia",
+      "summary": "Cecilia appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/cecilia"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "celine",
+      "name": "Celine",
+      "summary": "Celine appears in GTA VI as a minor character. Credited performance: Mia Matthews.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/celine"
+      ],
+      "credit": {
+        "role": "Celine",
+        "performer": "Mia Matthews"
+      },
+      "photos": []
+    },
+    {
+      "slug": "charles",
+      "name": "Charles",
+      "summary": "Charles appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/charles"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "dardan",
+      "name": "Dardan",
+      "summary": "Dardan appears in GTA VI as a minor character. Credited performance: Jake Ventimiglia. Documented location: Vice City, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/dardan",
+        "https://www.gtabase.com/gta-6/characters/dardan"
+      ],
+      "credit": {
+        "role": "Dardan",
+        "performer": "Jake Ventimiglia"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/dardan.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/dardan",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "dice",
+      "name": "Dice",
+      "summary": "Dice appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/dice"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "dj-tip-dollaz",
+      "name": "DJ Tip Dollaz",
+      "summary": "DJ Tip Dollaz appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/dj-tip-dollaz"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "donatello",
+      "name": "Donatello",
+      "summary": "Donatello appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/donatello"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "dr-bill",
+      "name": "Dr. Bill",
+      "summary": "Dr. Bill appears in GTA VI as a minor character. Credited performance: J. Anthony Crane.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/dr-bill"
+      ],
+      "credit": {
+        "role": "Dr. Bill",
+        "performer": "J. Anthony Crane"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dr-merle",
+      "name": "Dr. Merle",
+      "summary": "Dr. Merle appears in GTA VI as a minor character. Credited performance: Pat Dwyer. Documented location: Corsaire Key; Hank's Waffles.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/dr-merle",
+        "https://www.gtabase.com/gta-6/characters/dr-merle"
+      ],
+      "credit": {
+        "role": "Dr. Merle",
+        "performer": "Pat Dwyer"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/dr-merle.png",
+          "source": "https://www.gtabase.com/gta-6/characters/dr-merle",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "eddie-acosta",
+      "name": "Eddie Acosta",
+      "summary": "Eddie Acosta appears in GTA VI as a minor character. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/eddie-acosta",
+        "https://www.gtabase.com/gta-6/characters/eddie-acosta"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "elonzo",
+      "name": "Elonzo",
+      "summary": "Elonzo appears in GTA VI as a minor character. Credited performance: Rodrigo Lopresti.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/elonzo",
+        "https://www.gtabase.com/gta-6/characters/elonzo"
+      ],
+      "credit": {
+        "role": "Elonzo",
+        "performer": "Rodrigo Lopresti"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/elonzo.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/elonzo",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "emelda",
+      "name": "Emelda",
+      "summary": "Emelda appears in GTA VI as a minor character. Credited performance: Susanna Guzman.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/emelda"
+      ],
+      "credit": {
+        "role": "Emelda",
+        "performer": "Susanna Guzman"
+      },
+      "photos": []
+    },
+    {
+      "slug": "ernesto",
+      "name": "Ernesto",
+      "summary": "Ernesto appears in GTA VI as a minor character. Credited performance: Ed Trucco.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/ernesto"
+      ],
+      "credit": {
+        "role": "Ernesto",
+        "performer": "Ed Trucco"
+      },
+      "photos": []
+    },
+    {
+      "slug": "evelyn-andrews",
+      "name": "Evelyn Andrews",
+      "summary": "Evelyn Andrews appears in GTA VI as a minor character. Credited performance: Anne Carney. Documented location: Capri.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/evelyn-andrews",
+        "https://www.gtabase.com/gta-6/characters/evelyn-andrews"
+      ],
+      "credit": {
+        "role": "Evelyn Andrews",
+        "performer": "Anne Carney"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/evelyn.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/evelyn-andrews",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "felix",
+      "name": "Felix",
+      "summary": "Felix appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/felix"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "frankie-delight",
+      "name": "Frankie Delight",
+      "summary": "Frankie Delight appears in GTA VI as a minor character. Credited performance: Eric William Morris. Documented location: Port Gellhorn.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/frankie-delight",
+        "https://www.gtabase.com/gta-6/characters/frankie-delight"
+      ],
+      "credit": {
+        "role": "Frankie Delight",
+        "performer": "Eric William Morris"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/frankie-delight.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/frankie-delight",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "freddie",
+      "name": "Freddie",
+      "summary": "Freddie appears in GTA VI as a minor character. Credited performance: Freddie Gibbs.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/freddie",
+        "https://www.gtabase.com/gta-6/characters/freddie"
+      ],
+      "credit": {
+        "role": "Freddie",
+        "performer": "Freddie Gibbs"
+      },
+      "photos": [
+        {
+          "url": "https://gtatown.com/img/cast/freddie-gibbs-face.webp",
+          "source": "https://gtatown.com/more/characters/freddie",
+          "credit": "Rockstar Games / GTA Town"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/freddie.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/freddie",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "galecki",
+      "name": "Sgt. Galecki",
+      "summary": "Sgt. Galecki appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/galecki"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "gil-reynolds",
+      "name": "Gil Reynolds",
+      "summary": "Gil Reynolds appears in GTA VI as a minor character. Credited performance: Davram Stiefler.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/gil-reynolds"
+      ],
+      "credit": {
+        "role": "Gil Reynolds",
+        "performer": "Davram Stiefler"
+      },
+      "photos": []
+    },
+    {
+      "slug": "gustavo-herrera",
+      "name": "Gustavo Herrera",
+      "summary": "Gustavo Herrera appears in GTA VI as a minor character. Credited performance: Josue Gutierrez.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/gustavo-herrera",
+        "https://www.gtabase.com/gta-6/characters/gustavo-herrera"
+      ],
+      "credit": {
+        "role": "Gustavo Herrera",
+        "performer": "Josue Gutierrez"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/gustavo-herrera.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/gustavo-herrera",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "hector",
+      "name": "Hector",
+      "summary": "Hector appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/hector"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "ian",
+      "name": "Ian",
+      "summary": "Ian appears in GTA VI as a minor character. Credited performance: Will Meyers.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/ian"
+      ],
+      "credit": {
+        "role": "Ian",
+        "performer": "Will Meyers"
+      },
+      "photos": []
+    },
+    {
+      "slug": "j-wang",
+      "name": "J-Wang",
+      "summary": "J-Wang appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/j-wang"
+      ],
+      "credit": null,
+      "photos": []
+    }
+  ]
+}
