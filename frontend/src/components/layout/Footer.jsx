@@ -25,7 +25,6 @@ export const Footer = () => {
         </nav>
         <div className="mx-auto mt-5 grid gap-2 xs mute max-w-[85ch] text-center">
           <p className="m-0" data-testid="footer-disclaimer">
-            GTA VI Companion is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.
             Grand Theft Auto, Grand Theft Auto VI and all related names, logos and imagery are trademarks and copyrights of their respective owners.
             Official images and audio previews are loaded directly from rockstargames.com.
           </p>

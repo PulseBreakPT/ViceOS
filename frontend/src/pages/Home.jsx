@@ -27,7 +27,7 @@ const Hero = ({ off, meta }) => {
   const total = Object.values(meta.counts).reduce((a, b) => a + b, 0);
   const out = new Date(`${off.home.release}T00:00:00Z`) <= new Date();
   return (
-    <section className="home-hero wrap" data-testid="home-hero">
+    <section className="home-hero home-hero--cover wrap" data-testid="home-hero">
       <div className="home-hero__grid">
         <div className="home-hero__art" data-testid="home-hero-art">
           {shot ? (
@@ -43,10 +43,12 @@ const Hero = ({ off, meta }) => {
               </ReferenceLink>
             </>
           ) : <Img src={off.home.hero} w={1920} alt="Grand Theft Auto VI artwork" eager />}
+          <div className="home-hero__caption">
+            <h1 className="d1 home-hero__title">Welcome to <span>Vice City, Baby</span></h1>
+          </div>
         </div>
         <div className="home-hero__copy" data-testid="home-hero-copy">
           <p className="d4">Unofficial companion</p>
-          <h1 className="d1 home-hero__title">Grand Theft Auto VI <span className="grad-text">Guide</span></h1>
           <p className="home-hero__lead" data-testid="home-hero-lead">Find places on the map, compare vehicles and track collectibles.</p>
           <p className="home-hero__stats"><strong>{total.toLocaleString()}</strong> entries <span aria-hidden="true">·</span> <strong>{meta.pins.toLocaleString()}</strong> map pins</p>
           <div className="home-actions">
@@ -97,11 +99,10 @@ const Synopsis = ({ home }) => (
 
 const Sections = ({ m }) => (
   <section className="section wrap grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]" data-testid="home-sections">
-    <div className="lg:sticky lg:top-[calc(var(--header-h)+var(--u)*4)] self-start">
-      <p className="d4">The companion</p>
-      <h2 className="d2 mt-3">Every corner, mapped out</h2>
+    <div className="home-section-intro lg:sticky lg:top-[calc(var(--header-h)+var(--u)*4)] self-start">
+      <h2 className="d2 mt-3">Browse by category</h2>
       <p className="body soft mt-[calc(var(--u)*5)] max-w-[38ch]">
-        {m.routes.length} pages in {m.sections.length} sections. Pages with a dot are open sheets: their structure is ready and their facts are added only when a source exists.
+        {m.routes.length} pages in {m.sections.length} sections. A dot marks a page that still needs sources.
       </p>
       <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*6)]">
         <Link to="/sitemap" className="btn" data-testid="home-sitemap-link">See all pages</Link>

@@ -1,3 +1,4 @@
+import { CHEAT_UNLOCK_SOURCE, cheatUnlock } from "@/lib/cheatUnlocks";
 import { Link } from "react-router-dom";
 import { Lock, MapPin } from "lucide-react";
 import { cat, entityPath } from "@/lib/categories";
@@ -18,7 +19,7 @@ export const EntityCard = ({ e, layout, compact = false }) => {
   const [prefs] = usePrefs();
   const cardClass = `card card--hover${compact ? " catalogue-card--paired" : ""}`;
   const id = `${e.category}-${e.slug}`;
-  const link = <Link to={entityPath(e)} className="card__link" aria-label={e.masked ? `${e.name} — spoiler hidden` : e.name} data-testid={`card-link-${id}`} />;
+  const link = L === "cheats" ? null : <Link to={entityPath(e)} className="card__link" aria-label={e.masked ? `${e.name} — spoiler hidden` : e.name} data-testid={`card-link-${id}`} />;
   const fav = e.masked ? null : <span className="flex items-center gap-2 flex-none catalogue-card__actions">{e.record && <span className="chip chip--on" data-testid={`card-record-${id}`}>Full record</span>}<FavButton entity={e} className="relative z-[2]" /></span>;
 
   if (L === "media") {
@@ -61,7 +62,14 @@ export const EntityCard = ({ e, layout, compact = false }) => {
             </div>
             {fav}
           </div>
-          {!e.masked && (L === "cheats" || e.category === "vehicles") && (e.editorial_summary || e.summary) && <p className="sm soft line-clamp-3 m-0">{e.editorial_summary || e.summary}</p>}
+          {!e.masked && L === "cheats" && (
+            <dl className="grid gap-3 m-0" data-testid={`cheat-description-${e.slug}`}>
+              <div><dt className="d4">What it does</dt><dd className="sm soft m-0 mt-1">{e.summary || "Effect not documented."}</dd></div>
+              <div><dt className="d4">How to unlock</dt><dd className="sm soft m-0 mt-1">{cheatUnlock(e.slug) || "Requirement not verified."}</dd></div>
+              {cheatUnlock(e.slug) && <div><dt className="sr-only">Source</dt><dd className="m-0"><a className="credit relative z-[2]" href={CHEAT_UNLOCK_SOURCE} target="_blank" rel="noopener noreferrer">Unlock guide: PowerPyx</a></dd></div>}
+            </dl>
+          )}
+          {!e.masked && e.category === "vehicles" && (e.editorial_summary || e.summary) && <p className="sm soft line-clamp-3 m-0">{e.editorial_summary || e.summary}</p>}
           {!e.masked && e.category === "vehicles" && e.image && (
             <figure className="m-0">
               <div className="card__media aspect-[16/9]">
