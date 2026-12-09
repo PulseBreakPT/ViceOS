@@ -1,22 +1,39 @@
 {
   "path": "/story/endings",
   "title": "Endings",
-  "summary": "How the story can end. Spoilers stay hidden until you ask for them.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "A spoiler-free guide to saves and returning to the finale.",
+  "status": "community",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Keep a save before the finale",
+      "status": "community",
+      "body": [
+        "Make a separate manual save before the final stretch and keep earlier chapter saves if you want to revisit choices. The launch version does not have a general mission-select or chapter-replay menu."
+      ]
     },
     {
-      "heading": "Details",
-      "status": "unknown",
-      "body": []
+      "heading": "Why the finale can be approached again",
+      "status": "community",
+      "body": [
+        "PowerPyx reports that after finishing the story the game returns to the point before the last two missions. That specific checkpoint is different from being able to replay any story mission. This entry does not list the choices or outcomes."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "PowerPyx: mission replay",
+      "url": "https://www.powerpyx.com/gta-6-is-there-mission-replay/"
+    },
+    {
+      "name": "PowerPyx: ending walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-endings-guide/"
+    },
+    {
+      "name": "PowerPyx: saving",
+      "url": "https://www.powerpyx.com/gta-6-how-to-save"
+    }
+  ],
   "fields": [
     "Requirement",
     "Outcome"

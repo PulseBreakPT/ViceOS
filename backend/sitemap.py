@@ -280,12 +280,12 @@ def entity_path(e, routes):
     return f"{hit['path']}/{e['slug']}" if hit else None
 
 
-def build(ents, source_paths):
+def build(ents, source_paths, *, reviewed_records=None):
     now = datetime.now(timezone.utc).isoformat()
     paths = {rt["path"] for rt in ROUTES}
     labels = {s[0]: s for s in SECTIONS}
     counts = Counter(e["category"] for e in ents)
-    rkeys = Counter(k for k, _ in records.load())
+    rkeys = Counter(k for k, _ in (records.load() if reviewed_records is None else reviewed_records))
     routes = []
     for rt in ROUTES:
         p, sec, page = rt["path"], labels[rt["section"]], load_page(rt)
@@ -328,7 +328,7 @@ def build(ents, source_paths):
 
 
 def light(manifest):
-    return {"sections": manifest["sections"], "routes": [{k: rt[k] for k in LIGHT if rt.get(k) not in (None, [], False)} for rt in manifest["routes"]]}
+    return {"sections": manifest["sections"], "routes": [{k: rt[k] for k in LIGHT if rt.get(k) not in (None, [], False) or (k == "count" and rt.get(k) == 0)} for rt in manifest["routes"]]}
 
 
 def nav_tree(manifest):
@@ -427,7 +427,7 @@ def tiers(ents, category, by="overall", group=None, group_key="type"):
     return {"total": len(rows), "tiers": out}
 
 
-def answers(ents, pins, off, meta):
+def answers(ents, pins, off, meta, *, include_legacy=True):
     c, f = meta["counts"], meta["facets"]
     gt, rs, ogm = "GTA Town", "Rockstar Games", "Open GTA 6 Map"
 
@@ -435,18 +435,18 @@ def answers(ents, pins, off, meta):
         pool = [e for e in ents if e["category"] == cat and not e["spoiler"] and e["stats"].get(stat) is not None]
         return max(pool, key=lambda e: e["stats"][stat]) if pool else None
     cheats = [e for e in ents if e["category"] == "cheats"]
-    coded = sum(1 for e in cheats if e["extra"]["inputs"] or e["extra"]["phone"])
-    mt, tg = f["missions"]["type"], f["trophies"]["grade"]
+    coded = sum(1 for e in cheats if e.get("extra", {}).get("inputs") or e.get("extra", {}).get("phone"))
+    mt, tg = f.get("missions", {}).get("type", {}), f.get("trophies", {}).get("grade", {})
     fast, hard = top("vehicles", "speed"), top("weapons", "damage")
     qa = [("When did Grand Theft Auto VI come out?", f"Rockstar lists a release date of {off['home']['release']} for {' and '.join(off['home']['platforms'])}.", "/news", rs, "official"),
           ("Is Grand Theft Auto VI on PC?", "Rockstar lists PS5 and Xbox Series X|S. Remote Play or cloud streaming can use other screens but does not confirm a native PC release.", "/guides/pc-version", rs, "official"),
           ("Who are the protagonists?", "Jason Duval and Lucia Caminos.", "/more/characters", rs, "official"),
           ("What regions make up Leonida?", ", ".join(x["name"] for x in off["regions"]) + ".", "/locations/region", rs, "official"),
-          ("What does the Vehicles catalogue count include?", f"ViceOS lists {c['vehicles']} catalogue entries, including named builds, membership content, mission appearances and special items. That is not a count of base models eligible for in-game progress.", "/garage/vehicles", gt, "community"),
-          ("How many weapons are in the game?", f"The database lists {c['weapons']} weapons in {len(f['weapons']['class'])} classes.", "/garage/weapons", gt, "community"),
+          ("What does the Vehicles catalogue count include?", f"ViceOS lists {c.get('vehicles', 0)} catalogue entries, including named builds, membership content, mission appearances and special items. That is not a count of base models eligible for in-game progress.", "/garage/vehicles", gt, "community"),
+          ("How many weapons are in the game?", f"The database lists {c.get('weapons', 0)} weapons in {len(f.get('weapons', {}).get('class', {}))} classes.", "/garage/weapons", gt, "community"),
           ("How many missions are there?", f"{mt.get('Story mission', 0)} story missions, {mt.get('Story task', 0)} story tasks and {mt.get('Side mission', 0)} side missions are tracked.", "/track/missions", gt, "community"),
-          ("How many chapters does the story have?", f"{sum(1 for k in f['missions']['chapter'] if k.startswith('Chapter'))} chapters.", "/story/chapters", gt, "community"),
-          ("How many trophies are there?", f"{c['trophies']}: " + ", ".join(f"{v} {k}" for k, v in tg.items()) + ".", "/track/trophies", gt, "community"),
+          ("How many chapters does the story have?", f"{sum(1 for k in f.get('missions', {}).get('chapter', {}) if k.startswith('Chapter'))} chapters.", "/story/chapters", gt, "community"),
+          ("How many trophies are there?", f"{c.get('trophies', 0)}: " + ", ".join(f"{v} {k}" for k, v in tg.items()) + ".", "/track/trophies", gt, "community"),
           ("How many cheats have a published code?", f"{coded} of {len(cheats)}. The rest are listed as unknown until a code is published.", "/cheats", gt, "community"),
           ("Are cheat codes the same on PS5 and Xbox?", "The D-pad sequence is identical. Only the two shoulder buttons you hold have different names: L1 and R1 on PS5, LB and RB on Xbox.", "/cheats", gt, "community"),
           ("Do cheats disable trophies?", f"{sum(1 for e in cheats if ['Disables trophies', 'Yes'] in e['fields'])} of {len(cheats)} cheats disable trophies for the session.", "/guides/how-cheats-work", gt, "community"),
@@ -460,7 +460,7 @@ def answers(ents, pins, off, meta):
         qa.append(("Which vehicle has the highest speed stat?", f"{fast['name']}, with a speed bar of {fast['stats']['speed']} out of 10.", f"/garage/vehicles/{fast['slug']}", gt, "community"))
     if hard:
         qa.append(("Which weapon has the highest damage stat?", f"{hard['name']}, with a damage bar of {hard['stats']['damage']} out of 10.", f"/garage/weapons/{hard['slug']}", gt, "community"))
-    return [{"q": q, "a": a, "to": to, "source": s, "status": st} for q, a, to, s, st in qa]
+    return [{"q": q, "a": a, "to": to, "source": s, "status": st} for q, a, to, s, st in qa if include_legacy or s != gt]
 
 
 def write_reports(reports):

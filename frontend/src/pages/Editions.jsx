@@ -1,3 +1,4 @@
+import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -10,11 +11,12 @@ import { PageHead } from "@/components/Page";
 
 const Item = ({ item, id }) => {
   const [index, setIndex] = useState(null);
+  const imageFocus = useDialogReturnFocus();
   const images = (item.images || (item.image ? [item.image] : [])).map((src) => ({ src, alt: item.name }));
   return (
     <article className="card h-full" data-testid={`edition-item-${id}`}>
       {images[0] && (
-        <button type="button" className="card__media aspect-[16/10] block w-full p-0 border-0 cursor-zoom-in" onClick={() => setIndex(0)}
+        <button type="button" className="card__media aspect-[16/10] block w-full p-0 border-0 cursor-zoom-in" onClick={(event) => { imageFocus.remember(event.currentTarget); setIndex(0); }} aria-haspopup="dialog"
           aria-label={`View ${images.length} ${images.length === 1 ? "image" : "images"} of ${item.name}`} data-testid={`edition-item-open-${id}`}>
           <Img src={images[0].src} w={960} alt="" className="absolute inset-0" />
           {images.length > 1 && <span className="chip absolute bottom-3 right-3">{images.length} images</span>}
@@ -30,7 +32,7 @@ const Item = ({ item, id }) => {
           </div>
         )}
       </div>
-      <Lightbox images={images} index={index} onIndex={setIndex} />
+      <Lightbox images={images} index={index} onIndex={setIndex} onCloseAutoFocus={imageFocus.restore} />
     </article>
   );
 };

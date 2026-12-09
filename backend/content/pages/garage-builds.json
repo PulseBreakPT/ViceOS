@@ -1,27 +1,42 @@
 {
   "path": "/garage/builds",
   "title": "Vehicle Builds",
-  "summary": "Custom vehicle builds with parts and paint.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Two different garage specialties and the edition-specific Ganado restoration.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Ganado Retro Build",
+      "status": "official",
+      "body": [
+        "The Ultimate Edition lists this as a separate build for Jason’s Vapid Ganado. The official image shows a yellow body with a red stripe and a raised hood scoop. That is the previewed build, not a standard specification for every Ganado."
+      ]
     },
     {
-      "heading": "How to take part",
-      "status": "unknown",
-      "body": []
+      "heading": "Rideout Customs and One-Eyed Willie’s",
+      "status": "official",
+      "body": [
+        "Rideout Customs is the donk-oriented workshop showcased with a tall-riding car on oversized wheels. One-Eyed Willie’s showcase highlights an off-road build. Compare the shop’s specialty before looking for a part; the screenshots do not prove compatibility for every car."
+      ]
     },
     {
-      "heading": "Rules",
-      "status": "unknown",
-      "body": []
+      "heading": "Restoration and customization are separate",
+      "status": "official",
+      "body": [
+        "Classic Car Collection is a separate Ultimate Edition benefit connected to Wyman. It is not another name for the Ganado build or a requirement to use either mod shop."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Games: Ultimate Edition",
+      "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    },
+    {
+      "name": "Rockstar Games: the featured builds",
+      "url": "https://www.rockstargames.com/VI/media/screenshots"
+    }
+  ],
   "fields": [
     "Vehicle",
     "Builder",

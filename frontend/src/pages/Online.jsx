@@ -7,10 +7,10 @@ import { Img, Reveal, SectionHead, Status } from "@/components/kit";
 import { PageHead } from "@/components/Page";
 
 const OPEN = [
-  ["unknown", "An online mode for Grand Theft Auto VI", "The Rockstar pages this companion tracks do not describe an online mode for Grand Theft Auto VI. Nothing about it is listed here as confirmed."],
+  ["unknown", "An online mode for Grand Theft Auto VI", "The Rockstar sources cited here do not confirm a GTA VI online mode."],
   ["unknown", "Launch timing, platforms and pricing for online play", "No official information in the tracked sources."],
-  ["speculative", "A new shared world set in Leonida", "Widely expected by fans because earlier entries in the series shipped with online modes. It is not confirmed by any official source tracked here."],
-  ["speculative", "Carrying characters or progress over from the current GTA Online", "A common community question with no official answer in the tracked sources."],
+  ["speculative", "A new shared world set in Leonida", "Earlier GTA games had online modes. That does not confirm one set in Leonida."],
+  ["speculative", "Carrying characters or progress over from the current GTA Online", "No transfer has been confirmed in the Rockstar sources cited here."],
 ];
 
 export default function Online({ route }) {

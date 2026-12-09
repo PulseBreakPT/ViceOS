@@ -2,7 +2,7 @@ import { useState } from "react";
 import { ArrowRight, Check, RotateCcw, X } from "lucide-react";
 import { best, useScores } from "@/lib/store";
 import { usePage } from "@/lib/page";
-import { Empty, Img } from "@/components/kit";
+import { Credit, Empty, Img } from "@/components/kit";
 import { PageHead } from "@/components/Page";
 
 const verdict = (r) => (r === 1 ? "Leonida legend." : r >= 0.8 ? "You know your way around." : r >= 0.5 ? "A solid local." : "Fresh off the bus.");
@@ -103,6 +103,7 @@ export const Rounds = ({ route, id, intro, load, onDone, children, cta = "Start 
             <div className="card mt-[calc(var(--u)*6)]"><div className="card__media aspect-[16/9]"><Img key={q.image} src={q.image} w={1280} alt="Official Rockstar Games image for this question" className="absolute inset-0" eager /></div></div>
           )}
           <h2 className="lead mt-[calc(var(--u)*7)]" data-testid="rounds-prompt">{q.prompt}</h2>
+          {q.source && <Credit source={q.source} className="mt-2 inline-block" />}
           <div className={`grid gap-[calc(var(--u)*3)] mt-[calc(var(--u)*7)] ${q.options.length === 2 ? "sm:grid-cols-2" : ""}`} role="group" aria-label="Answers">
             {q.options.map((o, idx) => {
               const shown = picked != null;

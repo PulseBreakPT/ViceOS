@@ -1,10 +1,11 @@
+import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { rs } from "@/lib/api";
 import { Img } from "@/components/kit";
 
-export const Lightbox = ({ images, index, onIndex }) => {
+export const Lightbox = ({ images, index, onIndex, onCloseAutoFocus }) => {
   const open = index != null;
   const img = open ? images[index] : null;
   const move = (d) => onIndex((index + d + images.length) % images.length);
@@ -16,7 +17,7 @@ export const Lightbox = ({ images, index, onIndex }) => {
     <Dialog.Root open={open} onOpenChange={(o) => !o && onIndex(null)}>
       <Dialog.Portal>
         <Dialog.Overlay className="scrim" />
-        <Dialog.Content className="lightbox" onKeyDown={onKey} aria-describedby={undefined} data-testid="lightbox">
+        <Dialog.Content className="lightbox" onCloseAutoFocus={onCloseAutoFocus} onKeyDown={onKey} aria-describedby={undefined} data-testid="lightbox">
           <div className="flex items-center justify-between gap-4">
             <div className="min-w-0">
               <Dialog.Title className="sm soft truncate m-0">{img?.mediaTitle || img?.alt || "Image"}</Dialog.Title>
@@ -48,18 +49,19 @@ export const Lightbox = ({ images, index, onIndex }) => {
 
 export const Gallery = ({ images, id = "gallery", cols = "grid-cols-2 lg:grid-cols-3", feature = true }) => {
   const [index, setIndex] = useState(null);
+  const imageFocus = useDialogReturnFocus();
   const list = images.map((im) => (typeof im === "string" ? { src: im, alt: "" } : im));
   return (
     <>
       <div className={`grid gap-[calc(var(--u)*3)] ${cols}`} data-testid={id}>
         {list.map((im, i) => (
-          <button key={im.src} type="button" className={`shot ${feature && i % 5 === 0 ? "col-span-2" : ""}`} onClick={() => setIndex(i)}
+          <button key={im.src} type="button" className={`shot ${feature && i % 5 === 0 ? "col-span-2" : ""}`} onClick={(event) => { imageFocus.remember(event.currentTarget); setIndex(i); }} aria-haspopup="dialog"
             aria-label={`Open image ${i + 1}${im.mediaTitle || im.alt ? `: ${im.mediaTitle || im.alt}` : ""}`} data-testid={`${id}-item-${i}`}>
             <Img src={im.src} w={feature && i % 5 === 0 ? 1280 : 720} alt={im.caption || im.alt} className="w-full h-full object-cover" />
           </button>
         ))}
       </div>
-      <Lightbox images={list} index={index} onIndex={setIndex} />
+      <Lightbox images={list} index={index} onIndex={setIndex} onCloseAutoFocus={imageFocus.restore} />
     </>
   );
 };

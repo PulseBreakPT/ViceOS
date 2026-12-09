@@ -1,7 +1,7 @@
 {
   "path": "/track/missions",
   "title": "Main Missions",
-  "summary": "The full story in order, plus tasks and side missions. Spoiler-safe by default.",
+  "summary": "Story missions, tasks and side missions. Spoilers are hidden by default.",
   "status": "live",
   "updated": null,
   "sections": [],

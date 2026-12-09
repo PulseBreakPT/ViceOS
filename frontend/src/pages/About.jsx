@@ -6,10 +6,10 @@ import { SectionHead, Status } from "@/components/kit";
 import { PageHead } from "@/components/Page";
 
 const LEGEND = [
-  ["official", "Published by Rockstar Games on its public Grand Theft Auto VI pages. Shown in Rockstar's own words."],
-  ["community", "Documented by community databases from the released game. Useful and detailed, but it can be corrected over time."],
-  ["speculative", "Rumour or expectation with no official confirmation. Always labelled, never mixed into confirmed facts."],
-  ["unknown", "Not known yet. The companion says so instead of filling the gap."],
+  ["official", "Based on Rockstar Games documentation or media."],
+  ["community", "Reported by community guides or databases."],
+  ["speculative", "Not confirmed by Rockstar Games."],
+  ["unknown", "No reliable information available."],
 ];
 const SOURCES = [
   ["Rockstar Games", "https://www.rockstargames.com/VI", "Characters, regions, radio stations, music, editions, GTA+, news, videos, screenshots and artwork. Images, video and audio previews are loaded directly from Rockstar's servers and remain © Rockstar Games."],

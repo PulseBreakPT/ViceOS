@@ -295,8 +295,8 @@ def guide_entities(raw, counts):
             for i, (s, n, th, summ, secs, links) in enumerate(guides)]
 
 
-def base_entities():
-    raw = {n: load(f"gtatown_{n}.json")["entries"] for n in GT_FILES}
+def base_entities(*, include_legacy=True):
+    raw = {n: (load(f"gtatown_{n}.json")["entries"] if include_legacy else []) for n in GT_FILES}
     raw.update({n: load(f"ogm_{n}.json") for n in OGM_FILES})
     off = load("official.json")
     ents = gt_entities(raw) + official_entities(off)
@@ -311,14 +311,24 @@ def base_entities():
         if d["name"] not in official_names:
             ents.append(E("locations", slugify(d["name"]), d["name"], subtitle="District", summary=f"{area_counts.get(d['name'], 0)} mapped places in this district.",
                           order=50, facets={"type": "District"}, map={"x": d["x"], "y": d["y"]}, source=SRC_OGM))
-    ents += guide_entities(raw, {"pins": len(pins), "kinds": sum(1 for k in kinds if k["count"])})
+    guides = guide_entities(raw, {"pins": len(pins), "kinds": sum(1 for k in kinds if k["count"])})
+    if not include_legacy:
+        guides = [e for e in guides if e["slug"] not in {"how-cheats-work", "trophy-roadmap", "story-structure"}]
+        for guide in guides:
+            if guide["slug"] == "using-the-map":
+                guide["source"] = SRC_OGM
+    ents += guides
     return ents, pins, kinds, off
 
 
 def build():
     ents, pins, kinds, off = base_entities()
+    return assemble(ents, pins, kinds, off, records.load(ents))
+
+
+def assemble(ents, pins, kinds, off, reviewed_records):
     have = {(e["category"], e["slug"]): e for e in ents}
-    for (key, slug), rec in records.load(ents).items():
+    for (key, slug), rec in reviewed_records.items():
         if (key, slug) in have:
             have[(key, slug)]["record"] = True
             if key == "characters":

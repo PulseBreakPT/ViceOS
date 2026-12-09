@@ -53,7 +53,7 @@ export function Daily({ route }) {
 }
 
 export function TrueFalse({ route }) {
-  const load = () => http.get("/play/true-false?n=10").then((r) => r.data.statements.map((s) => ({ topic: s.topic, prompt: s.statement, options: ["True", "False"], answer: s.answer ? 0 : 1, explain: s.explain })));
+  const load = () => http.get("/play/true-false?n=10").then((r) => r.data.statements.map((s) => ({ topic: s.topic, prompt: s.statement, options: ["True", "False"], answer: s.answer ? 0 : 1, explain: s.explain, source: s.source })));
   return <Rounds route={route} id="true-false" intro={route.blurb} load={load} />;
 }
 
@@ -122,10 +122,11 @@ export function RankIt({ route }) {
                         <span className="min-w-0"><span className="block truncate">{e.name}</span><span className="xs block opacity-70 truncate">{e.subtitle} · {e.facets.class}</span></span>
                         <span className="count count--lg flex-none">{at >= 0 ? at + 1 : "–"}</span>
                       </button>
+                      {e.source && <div className="px-2"><Credit source={e.source} /></div>}
                       {checked && (
                         <p className="xs soft m-0 flex flex-wrap items-center gap-x-3 gap-y-1 px-2" data-testid={`rank-answer-${e.slug}`}>
                           <span>{data.label} {Number(e.value).toFixed(1)} · correct place {correct.indexOf(e.slug) + 1}</span>
-                          <Link to={entityPath(e)} className="credit">Open entry</Link><Credit source={e.source} />
+                          <Link to={entityPath(e)} className="credit">Open entry</Link>
                         </p>
                       )}
                     </div>
@@ -232,7 +233,7 @@ export function Leaderboards({ route }) {
   return (
     <div className="wrap page-head" data-testid="leaderboards-page">
       <PageHead route={route} />
-      <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]">There are no accounts, so there is no global leaderboard. This board ranks your own rounds, and it never leaves this device.</Notice>
+      <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]">Personal scores from this device only. No global leaderboard.</Notice>
       <div className="grid gap-[calc(var(--u)*3)] mt-[calc(var(--u)*8)] max-w-[72rem]" data-testid="leaderboards-list">
         {rows.map((r, i) => (
           <article key={r.id} className="card !flex-row flex-wrap items-center gap-[calc(var(--u)*5)] p-[calc(var(--u)*5)]" data-testid={`leaderboard-${r.id}`}>

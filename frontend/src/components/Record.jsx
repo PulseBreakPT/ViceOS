@@ -98,7 +98,7 @@ const Block = ({ b, id, tick }) => {
   if (b.t === "table") {
     return (
       <>
-        <div className="rec-table no-scrollbar">
+        <div className="rec-table" tabIndex={0} role="region" aria-label={`Table: ${b.head.join(", ")}`}>
           <table>
             <thead><tr>{b.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
             <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{TIER.test(c) ? <span className={`rec-tier rec-tier--${c}`}>{c}</span> : <Ref r={b.refs?.[c]}>{c}</Ref>}</td>)}</tr>)}</tbody>
