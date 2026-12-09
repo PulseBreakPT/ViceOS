@@ -1,7 +1,7 @@
 {
   "path": "/collectibles",
   "title": "Collectibles",
-  "summary": "Every collectible set, counted and pinned on the map.",
+  "summary": "Collectible sets with mapped locations.",
   "status": "live",
   "updated": null,
   "sections": [],

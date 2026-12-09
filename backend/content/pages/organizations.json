@@ -1,22 +1,35 @@
 {
   "path": "/organizations",
   "title": "Criminal Organizations",
-  "summary": "Cartels, syndicates and crews that work above street level.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "The operations Rockstar ties to named characters, without unconfirmed hierarchies.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Brian Heder’s operation in the Keys",
+      "status": "official",
+      "body": [
+        "Rockstar describes Brian as a long-time smuggler whose boatyard is still part of his operation. Lori works alongside him, while Jason does work for Brian in exchange for a place to live. Rockstar gives no formal name or hierarchy for his operation in the character profile."
+      ]
     },
     {
-      "heading": "Details",
-      "status": "unknown",
-      "body": []
+      "heading": "Businesses are not automatically crews",
+      "status": "official",
+      "body": [
+        "Boobie Ike owns the Jack of Hearts and works with Dre’Quan Priest on Only Raw Records. The venue and record label belong in their own right; the official character profiles do not classify either as a gang."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Games: Brian Heder",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+    },
+    {
+      "name": "Rockstar Games: Boobie Ike",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida/boobie"
+    }
+  ],
   "fields": [
     "Type",
     "Territory",

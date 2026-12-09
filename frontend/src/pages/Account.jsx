@@ -1,3 +1,4 @@
+import { ChoicePicker } from "@/components/ChoicePicker";
 import { useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Download, Plus, Trash2, Upload, X } from "lucide-react";
@@ -282,14 +283,11 @@ export function Saved({ route }) {
                     ))}
                   </div>
                 )}
-                <label>
-                  <span className="sr-only">Add a favorite to {c.name}</span>
-                  <select className="select max-w-full" value="" disabled={!free.length} data-testid={`collection-add-${c.id}`}
-                    onChange={(e) => { const f = favs[e.target.value]; if (f) addItem(c.id, { key: e.target.value, category: f.category, slug: f.slug, name: f.name }); }}>
-                    <option value="">{free.length ? "Add a favorite…" : all.length ? "Every favorite is in this list" : "No favorites saved yet"}</option>
-                    {free.map(([key, f]) => <option key={key} value={key}>{f.name} · {cat(f.category).one}</option>)}
-                  </select>
-                </label>
+                <ChoicePicker label={`Add a favorite to ${c.name}`} value="" disabled={!free.length}
+                  testId={`collection-add-${c.id}`}
+                  placeholder={free.length ? "Add a favorite…" : all.length ? "Every favorite is in this list" : "No favorites saved yet"}
+                  options={free.map(([key, f]) => [key, `${f.name} · ${cat(f.category).one}`])}
+                  onChange={(key) => { const f = favs[key]; if (f) addItem(c.id, { key, category: f.category, slug: f.slug, name: f.name }); }} />
               </section>
             );
           })}

@@ -1,3 +1,4 @@
+import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
@@ -23,6 +24,18 @@ const Fallback = () => (
 export const Layout = ({ children }) => {
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
+  const menuFocus = useDialogReturnFocus();
+  const searchFocus = useDialogReturnFocus();
+  const openMenu = (event) => { menuFocus.remember(event.currentTarget); setMenu(true); };
+  const openSearch = (event) => {
+    searchFocus.remember(event.currentTarget);
+    setSearch(true);
+  };
+  const searchFromMenu = () => {
+    searchFocus.remember(menuFocus.opener.current);
+    setMenu(false);
+    setSearch(true);
+  };
   const location = useLocation();
   const { pathname } = location;
   const [prefs] = usePrefs();
@@ -44,12 +57,16 @@ export const Layout = ({ children }) => {
       const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
       if ((e.key === "k" && (e.metaKey || e.ctrlKey)) || (e.key === "/" && !typing)) {
         e.preventDefault();
+        if (document.querySelector('[data-testid="search-overlay"][data-state="open"]')) return;
+        const opener = document.querySelector('[data-testid="site-menu"][data-state="open"]') ? menuFocus.opener.current : document.activeElement;
+        searchFocus.remember(opener === document.body ? document.querySelector('[data-testid="header-search-button"]') : opener);
+        setMenu(false);
         setSearch(true);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, [menuFocus.opener, searchFocus]);
 
   return (
     <MotionConfig reducedMotion={prefs.motion ? "user" : "always"}>
@@ -57,8 +74,8 @@ export const Layout = ({ children }) => {
         <div className="ambient" aria-hidden="true"><i /><i /><i /><b /><em /><em /></div>
         <div className="progress" aria-hidden="true"><i ref={bar} data-testid="scroll-progress" /></div>
         <a href="#main" className="btn btn--sm skip" data-testid="skip-to-content">Skip to content</a>
-        <Header onMenu={() => setMenu(true)} onSearch={() => setSearch(true)} pinned={bare} />
-        <main id="main" ref={main} className="relative z-[1]">
+        <Header onMenu={openMenu} onSearch={openSearch} pinned={bare} />
+        <main id="main" tabIndex={-1} ref={main} className="relative z-[1]">
           <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
             <motion.div key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1, transition: { duration: prefs.motion ? 0.5 : 0, ease: "easeOut" } }}
               exit={{ opacity: 0, transition: { duration: prefs.motion ? 0.16 : 0, ease: "easeIn" } }}>
@@ -72,8 +89,8 @@ export const Layout = ({ children }) => {
           <svg viewBox="0 0 44 44" className="to-top__ring" aria-hidden="true"><circle cx="22" cy="22" r="20.5" pathLength="1" /></svg><ArrowUp />
         </button>
         <Rail />
-        <Menu open={menu} onOpenChange={setMenu} onSearch={() => setSearch(true)} />
-        <SearchOverlay open={search} onOpenChange={setSearch} />
+        <Menu open={menu} onOpenChange={setMenu} onSearch={searchFromMenu} onCloseAutoFocus={menuFocus.restore} />
+        <SearchOverlay open={search} onOpenChange={setSearch} onCloseAutoFocus={searchFocus.restore} />
         <AudioBar />
         <Toaster position="bottom-center" theme="dark" toastOptions={{ className: "toast-pill", duration: 2600 }} />
       </div>

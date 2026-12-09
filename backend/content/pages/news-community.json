@@ -1,22 +1,35 @@
 {
   "path": "/news/community",
   "title": "Community",
-  "summary": "Stories from the community.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Dated community news, from the PlayStation poll to the Miami launch festival.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Latest",
-      "status": "unknown",
-      "body": []
+      "heading": "9 December 2026: Players’ Choice result",
+      "status": "official",
+      "body": [
+        "PlayStation Blog updated its poll article to name Grand Theft Auto VI November’s best new game as voted by readers. Voting opened on 1 December. This is the monthly community award, not the result of the separate annual Game of the Year vote."
+      ]
     },
     {
-      "heading": "Archive",
-      "status": "unknown",
-      "body": []
+      "heading": "21 November 2026: The launch festival",
+      "status": "official",
+      "body": [
+        "Rockstar announced a launch celebration at Mana Wynwood in Miami, with performers connected to the game and its soundtrack. The listing is for a real-world concert, not a timed event inside the game."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/"
+    },
+    {
+      "name": "Rockstar Newswire",
+      "url": "https://www.rockstargames.com/newswire/article/o39o87a435a25a/grand-theft-auto-vi-the-festival"
+    }
+  ],
   "fields": [
     "Date",
     "Summary",

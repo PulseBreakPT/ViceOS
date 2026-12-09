@@ -1,8 +1,10 @@
+import { createGtaTownClient } from "./gtatownLive.mjs";
+import { createDisplayProjection } from "./gtatownDisplay.mjs";
 // Read-only GitHub Pages transport. Uses the same source snapshots as FastAPI.
 export const STATIC_DATA_BASE = (process.env.PUBLIC_URL || "").replace(/\/+$/, "") + "/data";
 const cache = new Map();
 const fail = (status, message) => Object.assign(new Error(message), { response: { status, data: { detail: message } } });
-const json = (path) => {
+const staticFile = (path) => {
   if (!cache.has(path)) {
     const promise = fetch(STATIC_DATA_BASE + "/" + path + ".json").then(r => {
       if (!r.ok) throw fail(r.status, "Data unavailable: " + path);
@@ -11,6 +13,19 @@ const json = (path) => {
     cache.set(path, promise);
   }
   return cache.get(path);
+};
+// This is an experimental path only; the verified production configuration
+// continues to use the standing redistribution gate.
+const live = process.env.REACT_APP_GTA_TOWN_DISPLAY_ONLY === "true"
+  ? createDisplayProjection({local:staticFile,provider:createGtaTownClient()}) : null;
+const json = (path) => {
+  if (!live) return staticFile(path);
+  if (path === "meta") return live.meta();
+  if (path === "search-index") return live.index();
+  if (path === "routes") return live.routes();
+  if (path === "collections") return live.collections();
+  if (path.startsWith("catalog/")) return live.catalogue(decodeURIComponent(path.slice(8)));
+  return staticFile(path);
 };
 const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key) ? obj[key] : undefined;
 const slugify = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -37,14 +52,18 @@ const seeded = (seed) => {
   return () => { n=(Math.imul(n,1664525)+1013904223)|0; return (n>>>0)/4294967296; };
 };
 async function questions(params) {
-  const [off, vehicles, weapons] = await Promise.all([json("official"), json("catalog/vehicles"), json("catalog/weapons")]);
+  const optionalCatalogue = (key) => json("catalog/" + key).catch(error => {
+    if (!live) throw error;
+    return [];
+  });
+  const [off, vehicles, weapons] = await Promise.all([json("official"), optionalCatalogue("vehicles"), optionalCatalogue("weapons")]);
   const rng=seeded(params.get("seed")), qs=[];
-  const add=(topic,prompt,pool,correct,explain=null)=>{
+  const add=(topic,prompt,pool,correct,explain=null,source=null)=>{
     if(!correct) return;
     const others=shuffle([...new Set(pool.filter(x=>x&&x!==correct))],rng);
     if(others.length<3) return;
     const options=shuffle([...others.slice(0,3),correct],rng);
-    qs.push({topic,prompt,options,answer:options.indexOf(correct),explain});
+    qs.push({topic,prompt,options,answer:options.indexOf(correct),explain,source});
   };
   const chars=off.characters, regions=off.regions, radio=off.radio, tracks=off.album.tracks;
   for(const c of chars) {
@@ -62,7 +81,7 @@ async function questions(params) {
   for(const t of tracks) add("Music","Who performs “"+t.title+"”?",tracks.map(x=>x.artist),t.artist);
   for(const [topic,rows,key] of [["Vehicles",vehicles,"manufacturer"],["Weapons",weapons,"class"]]) {
     const known=rows.filter(e=>!e.spoiler&&e.facets?.[key]);
-    for(const e of known) add(topic,topic==="Vehicles"?"Which manufacturer makes the "+e.name+"?":"Which weapon class does the "+e.name+" belong to?",known.map(x=>x.facets[key]),e.facets[key]);
+    for(const e of known) add(topic,topic==="Vehicles"?"Which manufacturer makes the "+e.name+"?":"Which weapon class does the "+e.name+" belong to?",known.map(x=>x.facets[key]),e.facets[key],null,e.source);
   }
   const topics=["Characters","Locations","Radio","Music","Vehicles","Weapons"];
   let selected=shuffle(qs.filter(q=>!params.get("topic")||q.topic===params.get("topic")),rng);
@@ -82,7 +101,7 @@ async function request(path) {
       if(!entity)throw fail(404,"Not found");
       const key=["class","type","chapter","category","grade","region","genre","group","source"].find(k=>k in entity.facets);
       const related=key?rows.filter(e=>e.slug!==id&&e.facets[key]===entity.facets[key]).sort(rank).slice(0,8).map(e=>mask(e,spoilers,false)):[];
-      const shown=mask(entity,spoilers), records=shown.masked||!entity.record?{}:await json("records");
+      const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&cat==="vehicles"))?{}:await json("records");
       const links=[], areas=[];
       if(!shown.masked){
         const f=entity.facets, want=[];
@@ -116,9 +135,14 @@ async function request(path) {
   if(kind==="page"){const data=own(await json("pages"),p.get("path"));if(!data)throw fail(404,"Not found");return data;}
   if(kind==="records"){const data=own(await json("records"),cat+"/"+id);if(!data)throw fail(404,"Not found");return data;}
   if(kind==="map"&&cat==="pins"&&id){const data=own(await json("map/details"),id);if(!data)throw fail(404,"Not found");return data;}
+  if(kind==="tiers" && live) {
+    const result=await live.tiers(cat,p.get("by")||"overall",p.get("group"));
+    if(!result)throw fail(404,"Unknown stat");
+    return result;
+  }
   if(kind==="tiers"){const data=own(await json("tiers/"+cat),p.get("by")||"overall");if(!data)throw fail(404,"Unknown stat");return p.get("group")?own(data.groups,p.get("group"))||{total:0,tiers:[]} :data.all;}
   if(kind==="quiz")return questions(p);
-  if(kind==="play"&&cat==="true-false"){const data=await questions(p);return {statements:data.questions.map(q=>{const truth=Math.random()<.5;const i=truth?q.answer:(q.answer+1)%q.options.length;return {topic:q.topic,statement:q.prompt+" — "+q.options[i],answer:truth,explain:truth?null:q.options[q.answer]};})};}
+  if(kind==="play"&&cat==="true-false"){const data=await questions(p);return {statements:data.questions.map(q=>{const truth=Math.random()<.5;const i=truth?q.answer:(q.answer+1)%q.options.length;return {topic:q.topic,statement:q.prompt+" — "+q.options[i],answer:truth,explain:truth?null:q.options[q.answer],source:q.source};})};}
   if(kind==="play"&&cat==="rank"){const stats=[["speed","Speed"],["acceleration","Acceleration"],["handling","Handling"],["offroad","Off-road"],["strength","Strength"]];const [stat,label]=shuffle(stats)[0];const seen=new Set(),items=[];for(const e of shuffle(await json("catalog/vehicles"))){const value=e.stats[stat];if(!e.spoiler&&value!=null&&!seen.has(value)){seen.add(value);items.push({slug:e.slug,category:e.category,name:e.name,subtitle:e.subtitle,facets:e.facets,value,source:e.source});if(items.length===4)break;}}return {stat,label,items};}
   if(["meta","official","routes","coverage","heists","answers","collections"].includes(kind)&&!cat)return json(kind);
   if(kind==="map"&&["geometry","pins"].includes(cat))return json("map/"+cat);

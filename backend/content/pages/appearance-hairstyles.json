@@ -1,27 +1,35 @@
 {
   "path": "/appearance/hairstyles",
   "title": "Hairstyles",
-  "summary": "Haircuts and facial hair for Jason and Lucia.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "The edition styles Rockstar identifies and where salon content fits.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Salon and pack are separate extras",
+      "status": "official",
+      "body": [
+        "The Ultimate Edition lists Sara’s Unisex Salon. The Vintage Vice City Pack lists outfits and hairstyles. These are separate listings; one does not establish that the pack’s hairstyles are sold at Sara’s."
+      ]
     },
     {
-      "heading": "Categories",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "How to obtain",
-      "status": "unknown",
-      "body": []
+      "heading": "Before using an unlock guide",
+      "status": "official",
+      "body": [
+        "The edition descriptions establish the content categories, but are not an itemised salon price list. A specific haircut name, price or chapter requirement needs evidence for that particular style."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    },
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+    }
+  ],
   "fields": [
     "Type",
     "Price",

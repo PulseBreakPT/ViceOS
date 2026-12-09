@@ -1,3 +1,4 @@
+import { ChoicePicker } from "@/components/ChoicePicker";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { money, useApi } from "@/lib/api";
@@ -20,13 +21,8 @@ const useKind = (fallback = "vehicles") => {
   return [kind, params, set];
 };
 const GroupSelect = ({ kind, value, onChange, meta }) => (
-  <label>
-    <span className="sr-only">Filter by {GROUP[kind][0]}</span>
-    <select className="select" value={value} onChange={(e) => onChange(e.target.value)} data-testid="group-select">
-      <option value="">{GROUP[kind][1]}</option>
-      {Object.entries(meta?.facets?.[kind]?.[GROUP[kind][0]] || {}).map(([g, n]) => <option key={g} value={g}>{g} ({n})</option>)}
-    </select>
-  </label>
+  <ChoicePicker label={`Filter by ${GROUP[kind][0]}`} value={value} onChange={onChange} testId="group-select"
+    options={[["", GROUP[kind][1]], ...Object.entries(meta?.facets?.[kind]?.[GROUP[kind][0]] || {}).map(([g, n]) => [g, `${g} (${n})`])]} />
 );
 
 export function Tiers({ route }) {
@@ -44,13 +40,8 @@ export function Tiers({ route }) {
       <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]">
         <Seg id="tiers-kind" label="What to rank" value={kind} options={KINDS} onChange={(k) => { setOpen({}); set({ kind: k, group: "", by: "" }); }} />
         <GroupSelect kind={kind} value={group} meta={meta} onChange={(g) => set({ group: g })} />
-        <label>
-          <span className="sr-only">Rank by</span>
-          <select className="select" value={by} onChange={(e) => set({ by: e.target.value === "overall" ? "" : e.target.value })} data-testid="tiers-by-select">
-            <option value="overall">Overall (average of all bars)</option>
-            {c.stats.map(([k, label]) => <option key={k} value={k}>{label}</option>)}
-          </select>
-        </label>
+        <ChoicePicker label="Rank by" value={by} onChange={(v) => set({ by: v === "overall" ? "" : v })}
+          testId="tiers-by-select" options={[["overall", "Overall (average of all bars)"], ...c.stats]} />
       </div>
       <Notice status="community" className="mt-[calc(var(--u)*6)] max-w-[76rem]">
         These tiers are computed by the companion from the in-game stat bars: the top 10% score S, the next 20% A, then 30% B, 25% C and the rest D. They are a ranking of numbers, not an editorial verdict. Spoiler-flagged entries are left out.
@@ -149,11 +140,8 @@ export function Budget({ route }) {
         <label className="min-w-[11rem]"><span className="label">Budget in dollars</span>
           <input type="number" min="0" step="500" className="input" value={budget} onChange={(e) => set({ budget: e.target.value })} data-testid="budget-input" />
         </label>
-        <label><span className="label">Best for</span>
-          <select className="select" value={stat} onChange={(e) => set({ by: e.target.value })} data-testid="budget-stat-select">
-            {c.stats.map(([k, label]) => <option key={k} value={k}>{label}</option>)}
-          </select>
-        </label>
+        <ChoicePicker showLabel label="Best for" value={stat} onChange={(v) => set({ by: v })}
+          options={c.stats} testId="budget-stat-select" />
       </div>
       <div className="flex flex-wrap gap-2 mt-[calc(var(--u)*4)]" role="group" aria-label="Budget presets">
         {PRESETS.map((p) => <button key={p} type="button" className="chip" aria-pressed={budget === p} onClick={() => set({ budget: String(p) })} data-testid={`budget-preset-${p}`}>{money(p)}</button>)}

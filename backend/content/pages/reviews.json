@@ -1,22 +1,46 @@
 {
   "path": "/reviews",
   "title": "Reviews",
-  "summary": "Critic and user scores.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "A spoiler-free reading guide to three firsthand launch reviews.",
+  "status": "community",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Latest",
-      "status": "unknown",
-      "body": []
+      "heading": "The Guardian: the relationship at the centre",
+      "status": "community",
+      "body": [
+        "Keza MacDonald’s review focuses on Jason and Lucia, and on how their relationship works against the excesses of Leonida. Start here if you want to understand the narrative appeal rather than compare console modes."
+      ]
     },
     {
-      "heading": "Archive",
-      "status": "unknown",
-      "body": []
+      "heading": "GamesRadar+: exploration and performance",
+      "status": "community",
+      "body": [
+        "Josh West’s review is based on a PS5 Pro playthrough. It examines the sandbox and describes performance on that test system; those observations are not measurements of the Xbox or base PS5 versions."
+      ]
+    },
+    {
+      "heading": "TechRadar: a longer PS5 Pro playthrough",
+      "status": "community",
+      "body": [
+        "Rob Dwiar discusses story, world design and audio after nearly 100 hours on PS5 Pro, with additional time on PlayStation Portal. The streaming handheld is a way of playing the PS5 version, not a separate release."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "The Guardian: Keza MacDonald’s review",
+      "url": "https://www.theguardian.com/games/2026/nov/18/grand-theft-auto-vi-gta-6-review-playstation-rockstar"
+    },
+    {
+      "name": "GamesRadar+: Josh West’s review",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-review/"
+    },
+    {
+      "name": "TechRadar: Rob Dwiar’s review",
+      "url": "https://www.techradar.com/gaming/gta-6-review"
+    }
+  ],
   "fields": [
     "Date",
     "Summary",

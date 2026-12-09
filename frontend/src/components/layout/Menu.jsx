@@ -2,21 +2,26 @@ import { useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Link, useLocation } from "react-router-dom";
 import { ChevronRight, Eye, EyeOff, Search, Sparkles, X } from "lucide-react";
+import { useApi } from "@/lib/api";
+import { MENU_GROUPS, groupCount, menuCount, menuDescription, menuEntries, menuGroupFor } from "@/lib/menuGroups";
 import { usePrefs } from "@/lib/store";
 import { resolve, tid, useManifest } from "@/lib/routes";
 import { Mark } from "@/components/layout/Header";
 import { PlatformToggle } from "@/components/kit";
 
-const SubNav = ({ section, m, pathname, onPick, className = "", prefix }) => (
-  <ul className={`menu-list ${className}`} data-testid={`${prefix}-list-${section.id}`}>
-    {section.routes.map((p, i) => {
-      const r = m.byPath[p];
-      const child = r.parent !== section.hub && m.byPath[r.parent]?.section === r.section;
+const SubNav = ({ entries, meta, pathname, onPick, className = "", prefix, id }) => (
+  <ul id={id} className={`menu-list ${className}`} data-testid={`${prefix}-list`}>
+    {entries.map((r, i) => {
+      const count = menuCount(r, meta);
       return (
-        <li key={p} className={child ? "is-child" : ""} style={{ "--i": i }}>
-          <Link to={p} onClick={onPick} className={pathname === p ? "is-active" : ""} aria-current={pathname === p ? "page" : undefined} data-testid={`${prefix}-link-${tid(p)}`}>
-            {r.title}
-            {r.count != null && <span className="count">{r.count.toLocaleString()}</span>}
+        <li key={r.path} style={{ "--i": i }}>
+          <Link to={r.path} onClick={onPick} className={pathname === r.path ? "is-active" : ""}
+            aria-current={pathname === r.path ? "page" : undefined} data-testid={`${prefix}-link-${tid(r.path)}`}>
+            <span className="min-w-0">
+              {r.title}
+              {i < 5 && menuDescription(r) && <small className="menu-note">{menuDescription(r)}</small>}
+            </span>
+            {count && <span className="count menu-count" aria-label={`${count[0]} ${count[1]}`}>{count[0].toLocaleString("en-US")}</span>}
             {r.status === "sheet" && <i className="pip" title="Open sheet" aria-label="Open sheet" />}
           </Link>
         </li>
@@ -25,20 +30,26 @@ const SubNav = ({ section, m, pathname, onPick, className = "", prefix }) => (
   </ul>
 );
 
-export const Menu = ({ open, onOpenChange, onSearch }) => {
+export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus }) => {
   const m = useManifest();
+  const { data: meta } = useApi("/meta");
   const { pathname } = useLocation();
   const [prefs, setPrefs] = usePrefs();
   const [picked, setPicked] = useState(null);
-  const close = () => onOpenChange(false);
+  const close = () => { setPicked(null); onOpenChange(false); };
   if (!m) return null;
   const here = resolve(pathname);
-  const active = picked ?? (here.route || here.parent)?.section ?? "map";
-  const group = m.sectionById[active];
+  const preferred = menuGroupFor(here.route || here.parent) || "map";
+  const active = picked ?? (pathname === "/" ? "" : preferred);
+  const groups = MENU_GROUPS.map((group) => {
+    const entries = menuEntries(group, m);
+    return { ...group, entries, paths: [...entries.featured, ...entries.remaining.flatMap((s) => s.routes)] };
+  });
+  const group = groups.find((g) => g.id === active) || groups.find((g) => g.id === preferred);
   return (
     <Dialog.Root open={open} onOpenChange={(o) => { if (!o) setPicked(null); onOpenChange(o); }}>
       <Dialog.Portal>
-        <Dialog.Content className="menu" aria-describedby={undefined} data-testid="site-menu">
+        <Dialog.Content className="menu" onCloseAutoFocus={onCloseAutoFocus} aria-describedby={undefined} data-testid="site-menu">
           <Dialog.Title className="sr-only">Site menu</Dialog.Title>
           <div className="wrap">
             <div className="menu__bar">
@@ -52,22 +63,25 @@ export const Menu = ({ open, onOpenChange, onSearch }) => {
               <nav aria-label="Primary" className="menu-nav menu-nav--compact">
                 <ul className="list-none m-0 p-0">
                   <li className="rise"><Link to="/" onClick={close} className={pathname === "/" ? "is-active" : ""} data-testid="menu-link-home">Home</Link></li>
-                  {m.sections.map((s, i) => (
+                  {groups.map((s, i) => {
+                    const [count, unit] = groupCount(s, s.entries, meta);
+                    return (
                     <li key={s.id} className="rise" style={{ "--i": i + 1 }}>
-                      <button type="button" onClick={() => setPicked(active === s.id && picked ? "" : s.id)} onMouseEnter={() => window.innerWidth >= 1024 && setPicked(s.id)}
+                      <button type="button" onClick={() => setPicked(active === s.id && !window.matchMedia("(min-width: 1024px)").matches ? "" : s.id)} onPointerEnter={(event) => { if (event.pointerType === "mouse" && window.innerWidth >= 1024) setPicked(s.id); }}
                         aria-expanded={active === s.id} className={active === s.id ? "is-active" : ""} data-testid={`menu-group-${s.id}`}>
-                        <span>{s.label}</span><ChevronRight aria-hidden="true" style={{ transform: active === s.id ? "rotate(90deg)" : "none", transition: "transform .5s var(--ease)" }} className="lg:!rotate-0" />
+                        <span>{s.label}<small className="menu-note">{s.description}</small></span>
+                        <span className="menu-summary"><span className="menu-count">{count.toLocaleString("en-US")} <small>{unit}</small></span><ChevronRight aria-hidden="true" style={{ transform: active === s.id ? "rotate(90deg)" : "none", transition: "transform .5s var(--ease)" }} className="lg:!rotate-0" /></span>
                       </button>
-                      {active === s.id && <SubNav section={s} m={m} pathname={pathname} onPick={close} prefix="menu-m" className="lg:hidden pl-[calc(var(--u)*4)] pb-[calc(var(--u)*4)]" />}
+                      {active === s.id && <SubNav entries={s.paths} meta={meta} pathname={pathname} onPick={close} prefix="menu-m" id={`menu-links-${s.id}`} className="lg:hidden pl-[calc(var(--u)*4)] pb-[calc(var(--u)*4)]" />}
                     </li>
-                  ))}
+                  ); })}
                 </ul>
               </nav>
               <div className="hidden lg:block" aria-live="polite" data-testid="menu-panel">
                 {group && (
                   <>
                     <p className="d4 mb-[calc(var(--u)*5)]">{group.label}</p>
-                    <SubNav key={group.id} section={group} m={m} pathname={pathname} onPick={close} prefix="menu" className="columns-2 xl:columns-3 gap-x-[calc(var(--u)*10)]" />
+                    <SubNav key={group.id} entries={group.paths} meta={meta} pathname={pathname} onPick={close} prefix="menu" className="columns-2 xl:columns-3 gap-x-[calc(var(--u)*10)]" />
                   </>
                 )}
               </div>
@@ -84,7 +98,7 @@ export const Menu = ({ open, onOpenChange, onSearch }) => {
             </div>
             <p className="xs mute max-w-[70ch] pb-[calc(var(--u)*10)] m-0">
               Unofficial fan project. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Preferences, favorites and progress stay on this device.
-              Pages marked with a dot are open sheets: their structure is ready and their facts are still being sourced.
+              A dot marks a page still awaiting sources.
             </p>
           </div>
         </Dialog.Content>

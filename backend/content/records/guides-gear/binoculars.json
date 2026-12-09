@@ -1,59 +1,39 @@
 {
- "key": "guides-gear",
- "slug": "binoculars",
- "name": "Binoculars",
- "kicker": null,
- "summary": "In GTA 6, the Binoculars study animals for the wildlife compendium, scout robbery targets and spot secrets out at sea.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/guides/gear/binoculars",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "1 of 12",
-   "equipment"
-  ]
- ],
- "sections": [
-  {
-   "title": "What does the Binoculars do in GTA 6?",
-   "blocks": [
+  "key": "guides-gear",
+  "slug": "binoculars",
+  "name": "Binoculars",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: study and scan walkthrough",
+    "url": "https://www.powerpyx.com/gta-6-how-to-study-animals-scan-vehicles/"
+  },
+  "summary": "Observe wildlife and add a study to Progress without hunting.",
+  "metrics": [],
+  "sections": [
     {
-     "t": "p",
-     "text": "The game says: \"Used to scope out far-off targets, including enemies and robbery locations. Can also be used to study an animal from a distance.\""
+      "title": "Controls",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Equip the binoculars from the weapon wheel. Use D-pad Up to magnify the view, then hold R1 (PlayStation) or RB (Xbox) while looking at the animal to study it."
+        }
+      ]
     },
     {
-     "t": "p",
-     "text": "Study animals for the wildlife compendium, scout robbery targets and spot secrets out at sea."
+      "title": "Check your study",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This action records an observation. A hunting kill is not required for the animal-study checklist."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "How do you get the Binoculars?",
-   "blocks": [
+  ],
+  "sources": [
     {
-     "t": "p",
-     "text": "On the equipment slot of the weapon wheel from early Chapter 1."
+      "name": "PowerPyx: study and scan walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-how-to-study-animals-scan-vehicles/"
     }
-   ]
-  },
-  {
-   "title": "Questions people ask",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "Is the Binoculars in the GTA 6 Equipment list?",
-       "a": "Yes, number 1 of 12 in Progress > Equipment. See every tool."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": []
+  ]
 }

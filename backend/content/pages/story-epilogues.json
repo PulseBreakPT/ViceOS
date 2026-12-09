@@ -1,22 +1,43 @@
 {
   "path": "/story/epilogues",
   "title": "Epilogues",
-  "summary": "What opens up after the credits.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "What carries on after the credits, without story spoilers.",
+  "status": "community",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Free roam after the story",
+      "status": "community",
+      "body": [
+        "You can keep exploring Leonida after the credits. The game returns you to a point before the finale, so playing after the credits does not mean that every scene takes place chronologically after the ending."
+      ]
     },
     {
-      "heading": "Details",
-      "status": "unknown",
-      "body": []
+      "heading": "Clean up the 100% checklist",
+      "status": "community",
+      "body": [
+        "The full completion checklist becomes available after finishing the story. You can use free roam to finish remaining collectible and activity goals. Keep a separate save if you want to revisit earlier story progress."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "PowerPyx: mission replay",
+      "url": "https://www.powerpyx.com/gta-6-is-there-mission-replay/"
+    },
+    {
+      "name": "PowerPyx: ending walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-endings-guide/"
+    },
+    {
+      "name": "PowerPyx: completion guide",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+    },
+    {
+      "name": "PowerPyx: saving",
+      "url": "https://www.powerpyx.com/gta-6-how-to-save"
+    }
+  ],
   "fields": [
     "Unlocks",
     "Requirement"

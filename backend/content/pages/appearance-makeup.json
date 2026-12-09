@@ -1,27 +1,35 @@
 {
   "path": "/appearance/makeup",
   "title": "Makeup",
-  "summary": "Makeup looks and nail styles.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Makeup and nails for Lucia at Sara’s Unisex Salon.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Sara’s Unisex Salon",
+      "status": "official",
+      "body": [
+        "The Ultimate Edition includes Sara’s Unisex Salon. The salon reveal separates Jason’s facial hair from Lucia’s makeup and nail options, while hairstyles are offered for both characters."
+      ]
     },
     {
-      "heading": "Categories",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "How to obtain",
-      "status": "unknown",
-      "body": []
+      "heading": "Manicure preview",
+      "status": "official",
+      "body": [
+        "The third Sara’s Salon screenshot shows Lucia having her nails done. It illustrates the service, not a complete list of styles, prices or unlock conditions."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Games: Ultimate Edition",
+      "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    },
+    {
+      "name": "Rockstar Games: Sara’s Salon 03",
+      "url": "https://www.rockstargames.com/VI/media/screenshots"
+    }
+  ],
   "fields": [
     "Type",
     "Price",

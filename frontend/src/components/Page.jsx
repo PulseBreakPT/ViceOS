@@ -34,7 +34,7 @@ export const RouteCard = ({ route: r, small = false, feature = false }) => {
       <span className="flex items-start justify-between gap-3">
         <span className="route-card__icon"><Icon aria-hidden="true" /></span>
         {r.count != null ? <span className={feature ? "d2 grad-text tabular-nums" : "count count--lg"}>{r.count.toLocaleString()}</span>
-          : r.status === "sheet" ? <Status value="unknown" label="Open sheet" /> : <ArrowUpRight className="route-card__go" aria-hidden="true" />}
+          : r.status === "sheet" ? <Status value="unknown" label="Awaiting sources" /> : <ArrowUpRight className="route-card__go" aria-hidden="true" />}
       </span>
       <span>
         <span className={feature ? "d3 block" : "h3 !text-white block"}>{r.title}</span>
@@ -53,7 +53,7 @@ export const SectionStrip = ({ route }) => {
       <div className="flex flex-wrap gap-2">
         {siblings(route).map((r) => (
           <Link key={r.path} to={r.path} className={`chip ${r.path === route.path ? "chip--on" : ""}`} aria-current={r.path === route.path ? "page" : undefined} data-testid={`strip-${tid(r.path)}`}>
-            {r.status === "sheet" && <i className="pip" aria-label="Open sheet" />}{r.title}
+            {r.status === "sheet" && <i className="pip" aria-label="Awaiting sources" />}{r.title}
           </Link>
         ))}
       </div>

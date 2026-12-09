@@ -1,3 +1,4 @@
+import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -17,6 +18,7 @@ export default function Media({ route }) {
   usePage(route.title, route.theme);
   const { data: off } = useApi("/official");
   const [video, setVideo] = useState(null);
+  const videoFocus = useDialogReturnFocus();
   const [group, setGroup] = useState("All");
   const [shown, setShown] = useState(STEP);
   const [query, setQuery] = useState("");
@@ -53,7 +55,7 @@ export default function Media({ route }) {
                     <h3 className="h3 !text-white">{v.title}</h3>
                     <p className="xs mute m-0">{fmtDate(v.date)} · {v.duration}</p>
                   </div>
-                  <button type="button" className="card__link bg-transparent border-0 cursor-pointer" onClick={() => setVideo(v)} aria-label={`Play ${v.title}`} data-testid={`media-video-${v.slug}`} />
+                  <button type="button" className="card__link bg-transparent border-0 cursor-pointer" onClick={(event) => { videoFocus.remember(event.currentTarget); setVideo(v); }} aria-haspopup="dialog" aria-label={`Play ${v.title}`} data-testid={`media-video-${v.slug}`} />
                 </Reveal>
               ))}
             </div>
@@ -122,7 +124,7 @@ export default function Media({ route }) {
       <Dialog.Root open={Boolean(video)} onOpenChange={(o) => !o && setVideo(null)}>
         <Dialog.Portal>
           <Dialog.Overlay className="scrim" />
-          <Dialog.Content className="dialog" aria-describedby={undefined} data-testid="video-dialog">
+          <Dialog.Content className="dialog" onCloseAutoFocus={videoFocus.restore} aria-describedby={undefined} data-testid="video-dialog">
             {video && (
               <>
                 <div className="aspect-video bg-black">

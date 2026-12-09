@@ -1,3 +1,4 @@
+import { VehiclePhoto } from "@/components/VehiclePhoto";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { Eye, MapPin } from "lucide-react";
@@ -101,10 +102,10 @@ export default function Detail({ route, category, slug, dynamic }) {
           {e.status === "official" && e.subtitle && <p className="lead">{e.subtitle}</p>}
           <div className="flex flex-wrap gap-3"><FavButton entity={e} size="md" /><ShareButton /></div>
         </header>
-        {images.length > 0 ? <Gallery images={images.slice(0, 1)} id="character-editorial-cover" cols="grid-cols-1" feature={false} /> : <div className="card p-6 text-center" data-testid="character-portrait-missing"><p className="d4">Portrait not yet verified</p><p className="sm soft">No authentic in-game image has been matched to this character.</p></div>}
+        {images.length > 0 ? <Gallery images={images.slice(0, 1)} id="character-editorial-cover" cols="grid-cols-1" feature={false} /> : <div className="card p-6 text-center" data-testid="character-portrait-missing"><p className="d4">No verified portrait</p></div>}
         <div className="character-editorial__body">
           {sections.map(s => <section key={s.title}><h2 className="h2">{s.title}</h2>{s.blocks.map((b,i) => <div key={i}><p>{b.text}</p><ClaimSource value={b.claim_source} /></div>)}</section>)}
-          {!sections.length && <section><h2 className="h2">Biography</h2><p>{e.summary || "A full biography has not yet been verified. See the source for this character."}</p></section>}
+          {!sections.length && <section><h2 className="h2">Biography</h2><p>{e.summary || "No verified biography."}</p></section>}
           {relations.size > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{Array.from(relations.values(), r => <div key={r.slug}><Link to={`${catalogPath("characters")}/${r.slug}`} className="chip">{r.name}</Link>{r.source && <div><ClaimSource value={r.source} /></div>}</div>)}</div></section>}
           {e.extra?.quotes?.[0] && <blockquote className="quote grad-text">“{e.extra.quotes[0]}”</blockquote>}
           {images.length > 1 && <section><h2 className="h2">Gallery</h2><Gallery images={images.slice(1)} id="character-editorial-gallery" /></section>}
@@ -199,11 +200,21 @@ export default function Detail({ route, category, slug, dynamic }) {
           <p className="xs mute m-0">{gallery[0].credit || "Rockstar Games edition imagery. The gallery shows the pictured edition configuration."}</p>
         </section>
       )}
+      <VehiclePhoto key={e.slug} entity={e} record={rec} />
       <RecordSections rec={story} />
-      {!story && <p className="sm soft m-0">This vehicle has a catalogue entry. See its source for details; no separate editorial guide has been verified yet.</p>}
+      {!story && <p className="sm soft m-0">No verified vehicle guide.</p>}
       {vehicleReference}
     </div>
-  ) : (block || specs || rec) && <>{block || specs}<RecordSections rec={rec} /></>;
+  ) : (block || specs || rec) && <>
+    {!e.masked && rec?.gallery?.length > 0 && (
+      <section className="grid gap-3" aria-label="Dossier images" data-testid="detail-official-gallery">
+        <Gallery images={rec.gallery} id="detail-official-gallery" cols={rec.gallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
+        {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
+      </section>
+    )}
+    {block || specs}
+    <RecordSections rec={rec} />
+  </>;
 
   return (
     <article data-testid="detail-page">

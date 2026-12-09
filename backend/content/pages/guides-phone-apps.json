@@ -1,27 +1,46 @@
 {
   "path": "/guides/phone-apps",
   "title": "Phone Apps",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "What BuckMe, RydeMe and WAiNK do, and how to tell them apart.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "BuckMe: a deposit no longer fits",
+      "status": "official",
+      "body": [
+        "Grand Theft Auto VI raises the limits of BuckMe Checking and Family Savings as the main story advances. If a full Checking account is stopping a pending payment, Rockstar says the payment goes through after the account upgrade."
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "RydeMe: the rideshare app",
+      "status": "official",
+      "body": [
+        "Rockstar lists premium RydeMe membership as a GTA+ transit benefit. That is a membership perk, not evidence that the standard rideshare app requires GTA+."
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "WAiNK: register vehicles",
+      "status": "community",
+      "body": [
+        "PowerPyx demonstrates using WAiNK on the in-game phone to scan a vehicle. This registers the vehicle for progress; it is separate from buying one or saving it to a garage."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Support",
+      "url": "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/gta-plus"
+    },
+    {
+      "name": "PowerPyx: study and scan walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-how-to-study-animals-scan-vehicles/"
+    }
+  ],
   "fields": [
     "What it does",
     "Unlocked"

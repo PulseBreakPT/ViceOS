@@ -1,170 +1,35 @@
 {
- "key": "guides-nightclubs",
- "slug": "nightclubs-of-vice-city",
- "name": "Nightclubs of Vice City",
- "kicker": null,
- "summary": "Yes, GTA 6 has nightclubs, led by The Vault and NINE1NINE in Downtown Vice City.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/answers/are-there-nightclubs",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "4",
-   "clubs listed by guides"
+  "key": "guides-nightclubs",
+  "slug": "nightclubs-of-vice-city",
+  "name": "Nightclubs of Vice City",
+  "kicker": null,
+  "summary": "Why Boobie Ike’s Jack of Hearts matters to the Vice City music story.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida"
+  },
+  "sources": [],
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Jack of Hearts",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar introduces Boobie Ike as a Vice City businessman with a strip club and a recording studio. Dre’Quan books performers at the club, which ties the venue to the music business rather than leaving it as background scenery."
+        }
+      ]
+    },
+    {
+      "title": "From club bookings to a label",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Dre’Quan signs Real Dimez to Only Raw Records. The profiles explain why he’s looking beyond booking acts for Boobie and into the broader Vice City music scene."
+        }
+      ]
+    }
   ]
- ],
- "sections": [
-  {
-   "title": "The details",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "The Vault is the plain nightclub. NINE1NINE and Jack of Hearts mix a club with a strip club. Delights Cabaret is the only one outside Vice City, in Port Gellhorn."
-    },
-    {
-     "t": "p",
-     "text": "Guides disagree on how to label some venues, so the exact count depends on the source."
-    }
-   ]
-  },
-  {
-   "title": "Which nightclubs can you visit?",
-   "blocks": [
-    {
-     "t": "table",
-     "head": [
-      "Club",
-      "Where",
-      "Type"
-     ],
-     "rows": [
-      [
-       "The Vault",
-       "Downtown, Vice City",
-       "Nightclub"
-      ],
-      [
-       "NINE1NINE",
-       "Downtown, Vice City",
-       "Club and strip club"
-      ],
-      [
-       "Jack of Hearts",
-       "Crosstown, Vice City",
-       "Club and strip club"
-      ],
-      [
-       "Delights Cabaret",
-       "Port Gellhorn",
-       "Club and strip club"
-      ]
-     ],
-     "refs": {
-      "Port Gellhorn": [
-       "locations",
-       "port-gellhorn"
-      ]
-     }
-    },
-    {
-     "t": "p",
-     "text": "Find The Vault and NINE1NINE on our map. They sit a short walk apart."
-    }
-   ]
-  },
-  {
-   "title": "Are there other club spots?",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Effluvia in Vice Beach is tagged as a club on our map. Some guides call it a rooftop bar."
-      },
-      {
-       "title": "A story mission is set at VYB, a nightclub on Vice Beach, for a launch party."
-      },
-      {
-       "title": "The Vault also shows up in a story job where you do security work."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Are nightclubs the same as strip clubs?",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Not always. The Vault is a regular club."
-    },
-    {
-     "t": "p",
-     "text": "The other three mix dancing with strip club features."
-    },
-    {
-     "t": "p",
-     "text": "Read our strip club answer for the rules on tips, dances and what is off limits. Clubs also fit into hobbies."
-    }
-   ]
-  },
-  {
-   "title": "Key facts",
-   "blocks": [
-    {
-     "t": "facts",
-     "items": [
-      [
-       "Pure nightclub",
-       "The Vault"
-      ],
-      [
-       "Outside Vice City",
-       "Delights Cabaret, Port Gellhorn"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Questions people ask",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "Is the Malibu Club in GTA 6?",
-       "a": "Not confirmed. Guides only list it as a fan wish from older Vice City games."
-      },
-      {
-       "q": "Can you go inside nightclubs in GTA 6?",
-       "a": "Yes, guides list The Vault, NINE1NINE, Jack of Hearts and Delights Cabaret as venues you can visit."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Dexerto: GTA 6 strip clubs",
-   "url": "https://www.dexerto.com/wikis/gta-6/activities/strip-clubs/"
-  },
-  {
-   "name": "Beebom: All GTA 6 Nightclub Locations",
-   "url": "https://beebom.com/gta-6-nightclub-locations/"
-  },
-  {
-   "name": "games.gg: GTA 6 all strip club locations (search snippet only)",
-   "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-strip-club-locations/"
-  },
-  {
-   "name": "Beebom: I Visited All GTA 6 Strip Club Locations to Find the Best One",
-   "url": "https://beebom.com/gta-6-strip-club-locations/"
-  }
- ]
 }

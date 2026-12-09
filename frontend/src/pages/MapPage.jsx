@@ -13,6 +13,7 @@ const C = { water: "#0a0f2c", shallow: "#121b47", land: "#262850", sand: "#57506
 const GROUPS = ["Collectibles", "Activities", "Crime", "Places", "Secrets", "Other"];
 const CAM = { flat: { rot: 0, tilt: 1 }, tilted: { rot: -0.4, tilt: 0.5 } };
 const TAU = Math.PI * 2;
+const compactMap = () => window.matchMedia("(max-width: 767px), (max-height: 540px)").matches;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const radius = (k, fit) => (k < fit * 2.5 ? 2.1 : k < 9 ? 3.2 : k < 22 ? 4.6 : 6.5);
 const trace = (path, pts) => {
@@ -230,7 +231,7 @@ export default function MapPage({ route }) {
     setOn((o) => (o && !o[p[1]] ? o.map((v, i) => (i === p[1] ? true : v)) : o));
     setParams((prev) => { const n = new URLSearchParams(prev); n.set("pin", p[0]); n.delete("x"); n.delete("y"); return n; }, { replace: true });
     if (fly) flyTo(p[2], p[3], Math.max(view.current.k, 14));
-    if (window.innerWidth < 768) setPanel(false);
+    if (compactMap()) setPanel(false);
     http.get(`/map/pins/${encodeURIComponent(p[0])}`)
       .then((r) => setSel((s) => (s && s.id === p[0] ? { ...s, ...r.data, kind: p[1] } : s)))
       .catch(() => {});
@@ -467,7 +468,7 @@ export default function MapPage({ route }) {
   };
 
   return (
-    <div className="map" ref={wrap} data-testid="map-page" data-mode={is3d ? "3d" : "2d"}>
+    <div className="map" ref={wrap} data-testid="map-page" data-mode={is3d ? "3d" : "2d"} data-layers={panel && !results ? "open" : "closed"} data-search={results ? "open" : "closed"}>
       <h1 className="sr-only">{route.title} of Leonida</h1>
       <canvas ref={cv} className="map__canvas" tabIndex={0} role="application" data-testid="map-canvas"
         aria-label={`${route.title} of Leonida. Drag to pan, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom.${is3d ? " Hold Shift and drag, or press Q, E, R and F, to rotate and tilt." : ""} Use the search field to find a pin by name.`}
@@ -481,6 +482,7 @@ export default function MapPage({ route }) {
             <span className="sr-only">Search map pins</span>
             <Search className="absolute left-[1.1rem] top-[calc(var(--btn-h)/2)] -translate-y-1/2 w-4 h-4 text-[var(--t-300)] pointer-events-none" aria-hidden="true" />
             <input type="search" className="input glass !pl-11" value={query} onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => { if (e.key === "Escape" && query) { e.preventDefault(); setQuery(""); } }}
               placeholder={pins ? `Search ${pins.length.toLocaleString()} pins` : "Search pins"} data-testid="map-search-input" />
           </label>
           {results && (
@@ -497,7 +499,7 @@ export default function MapPage({ route }) {
             </ul>
           )}
         </div>
-        <button type="button" className="btn btn--ghost glass" onClick={() => setPanel((v) => !v)} aria-expanded={panel} data-testid="map-layers-button">
+        <button type="button" className="btn btn--ghost glass" onClick={() => { setQuery(""); setPanel((v) => results ? true : !v); }} aria-expanded={panel && !results} aria-controls="map-layers" data-testid="map-layers-button">
           <Layers aria-hidden="true" /> <span>Layers</span> <span className="count" data-testid="map-layers-count">{activeCount}</span>
         </button>
         <Link to={{ pathname: is3d ? "/map" : "/3d", search: params.toString() ? `?${params}` : "" }} className="btn btn--ghost glass" aria-label={is3d ? "Switch to the flat 2D map" : "Switch to the tilted 3D map"} data-testid="map-mode-link">{is3d ? "2D" : "3D"}</Link>
@@ -506,8 +508,8 @@ export default function MapPage({ route }) {
         </button>
       </div>
 
-      {panel && on && (
-        <section className="map__panel glass" aria-label="Map layers" data-testid="map-layers-panel">
+      {panel && on && !results && (
+        <section className="map__panel glass" id="map-layers" aria-label="Map layers" data-testid="map-layers-panel">
           <div className="flex items-center justify-between gap-2 mb-4">
             <h2 className="d3">Layers</h2>
             <div className="flex items-center gap-2">
