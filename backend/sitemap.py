@@ -108,7 +108,11 @@ for _slug, _title, _kw in [("beginners-guide", "Beginner's Guide", {}), ("gear",
                            ("focus", "Focus", {}), ("aircraft", "Aircraft", {"src": "/guides/flying", "related": ["/garage/vehicles"]}), ("pc-version", "PC Version", {}),
                            ("enterable-buildings", "Enterable Buildings", {"src": "/guides/which-buildings-can-you-enter", "related": ["/locations/landmarks"]}),
                            ("nightclubs", "Nightclubs", {"fields": ["Area", "Music", "Activities"], "related": ["/locations/businesses"]}), ("glitches", "Glitches", {})]:
-    sheet(f"/guides/{_slug}", _title, "guides", "guide", **_kw)
+    guide_leads = {
+        "best-settings": "Find settings for clearer subtitles, a more readable HUD, a steadier camera and more usable audio.",
+        "controls": "Find the built-in controller layouts, tune sticks and reduce long or repeated button inputs.",
+    }
+    sheet(f"/guides/{_slug}", _title, "guides", "guide", guide_leads.get(_slug, ""), **_kw)
 # ---- STORY
 r("/story", "Story", "story", "story", "Two protagonists, five chapters. A spoiler-safe overview.")
 r("/walkthrough", "Walkthrough", "story", "walkthrough", "The campaign in order, chapter by chapter, with a tick for every mission.")
