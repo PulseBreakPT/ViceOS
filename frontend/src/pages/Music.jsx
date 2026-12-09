@@ -111,6 +111,17 @@ export default function Music({ route }) {
           </section>
         )}
 
+        {page?.station_music?.sections?.length > 0 && (
+          <section className="section" aria-label="Tracks credited by station" data-testid="music-station-tracks">
+            <SectionHead title="Tracks credited by station" />
+            <p className="body soft max-w-[62ch]">Selected titles and performers from the game credits. These are not complete station playlists or a broadcast order.</p>
+            <details className="rec-fold">
+              <summary><span className="font-medium flex-1">Browse the seven stations</span><ChevronDown aria-hidden="true" /></summary>
+              <RecordSections rec={page.station_music} />
+            </details>
+          </section>
+        )}
+
         {page?.listening_guide?.sections?.length > 0 && (
           <section className="section" aria-label="Podcasts and spoken radio" data-testid="music-listening-guide">
             <SectionHead title="Podcasts and spoken radio" id="music-listening-guide" />
@@ -145,6 +156,12 @@ export default function Music({ route }) {
             </div>
           </div>
         </Record>
+        {page?.score_credits?.sections?.length > 0 && (
+          <section className="section" aria-label="Original score credits" data-testid="music-score-credits">
+            <SectionHead title="Original score credits" />
+            <RecordSections rec={page.score_credits} />
+          </section>
+        )}
         <ReferenceLink className="credit inline-block mt-[calc(var(--u)*10)]" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener noreferrer">Text, artwork and audio previews © Rockstar Games</ReferenceLink>
       </div>
     </div>
