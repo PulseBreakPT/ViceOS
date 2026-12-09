@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / "backend"))
 import catalog
 import records
 import data_intelligence
+import editorial_evidence
 
 files = sorted((ROOT / "backend").rglob("*.json"))
 assert files, "No JSON data found"
@@ -31,6 +32,8 @@ entities, pins, meta, official = catalog.build()
 assert entities and pins and meta and official, "Empty catalogue output"
 identities = [(entry["category"], entry["slug"]) for entry in entities]
 assert len(identities) == len(set(identities)), "Duplicate entity identities"
+reviewed, _, _ = editorial_evidence.generate(editorial_evidence.load_review())
+assert {("vehicles", slug) for slug in reviewed} <= set(identities), "An editorial preview target must already exist"
 pin_ids = [pin["id"] for pin in pins]
 assert len(pin_ids) == len(set(pin_ids)), "Duplicate map pin IDs"
 print(f"Validated {len(files)} JSON files, {len(seen)} records, {len(entities)} entities and {len(pins)} pins.")
@@ -55,7 +58,7 @@ print(f"Character coverage: {len(character_records)} records; {len(used_portrait
 # These deterministic offline checks run in the existing CI validation step.
 engine_tests = unittest.TestSuite(
     unittest.defaultTestLoader.discover(start_dir=str(ROOT / "tests"), pattern=module)
-    for module in ("test_data_intelligence.py", "test_release_scope.py")
+    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py")
 )
 if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
     sys.exit(1)
