@@ -23,6 +23,17 @@
               "checked": "2026-12-09",
               "status": "official"
             }
+          },
+          {
+            "t": "p",
+            "text": "The podcast credits name HoodBrat as Bae-Lux and Krissy as Roxxy. The spellings here follow the podcast credits.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: Drunk Kings",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
           }
         ]
       },
@@ -38,6 +49,17 @@
               "locus": "Podcasts: Final Act",
               "checked": "2026-12-09",
               "status": "official"
+            }
+          },
+          {
+            "t": "p",
+            "text": "Matthew Maher plays Wade Herbert, Julian Gamble plays Dave Norton, and Michael Quinlan plays Solomon Richards. Andrew Kierzenbaum is the credited composer.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: Final Act",
+              "status": "official",
+              "checked": "2026-12-09"
             }
           }
         ]
@@ -71,6 +93,17 @@
               "checked": "2026-12-09",
               "status": "official"
             }
+          },
+          {
+            "t": "p",
+            "text": "Shaundrea Tijera DeWitt plays Reena, and William Engram, also known as Poondaga, plays Donny DuLo.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: The Safe Trap",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
           }
         ]
       },
@@ -86,6 +119,17 @@
               "locus": "Podcasts: Vice City True Stories",
               "checked": "2026-12-09",
               "status": "official"
+            }
+          },
+          {
+            "t": "p",
+            "text": "Frank Caeti plays Robby Robinson IV, Jeremiah Watkins plays Sonny Sommers III, and Lucy Lopez plays Yoleysis Salvador.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: Vice City True Stories",
+              "status": "official",
+              "checked": "2026-12-09"
             }
           }
         ]
@@ -386,6 +430,158 @@
               "locus": "Radio: WORLDWIDE FM",
               "checked": "2026-12-09",
               "status": "official"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "station_music": {
+    "sections": [
+      {
+        "title": "Afrobank FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Burna Boy hosts as Burna alongside Jay Donaldson as Palmsy. Station credits list Alafia’s “Assanssan” and Burna Boy’s “Bigger”; the latter also appears under the same title and artist on The Album.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Radio / Afrobank FM",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Back Country Radio",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Morgan Wallen and Lana Del Rey host as MW and Delta Dawne. Jeremy Dufrene appears as Mud Dog Mike. The music credits include “Let Your Love Flow” by The Bellamy Brothers.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Radio / Back Country Radio",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "CircoLoco Records Radio",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Seth Troxler and Antonio Carbonaro host as DJ Seth and DJ Antonio. The credits list Jamback’s “Positive” and identify Chicca Carbonaro separately as the station’s imaging voice.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Radio / CircoLoco Records Radio",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Cocoteo FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Bad Bunny plays El Martillo and RaiNao plays La Gata. The music includes “Amanece” by Anuel AA and Haze, as well as Rauw Alejandro’s “Macacoa 2000”, a title also found on The Album.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Radio / Cocoteo FM",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Dirty South Classics",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Trina and Trick Daddy host as themselves. Gucci Mane’s credit is for The Tap In. The music credits include “No Lie” by 2 Chainz and Drake.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Radio / Dirty South Classics",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Flash FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Robyn and Alex Consani host as themselves. Matt Fogarty is credited for station imaging, and Addison Rae’s “Fame is a Gun” is listed among the music.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Radio / Flash FM",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Chamber 106.6",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Kerry King and Tom Araya host as DJ Kerry and DJ Tom. Brian Posehn is credited separately as Big Fan Brian. The music credits include “I Am the Law” by Anthrax.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Radio / The Chamber 106.6",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "score_credits": {
+    "sections": [
+      {
+        "title": "The score heard in the game",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Rockstar credits Justice with composing, producing and performing the main score, with Eric J Dubowsky on mixing. Overmono is listed separately for additional score. The main score credits name “The Night’s Coming” with DJO and “My Only Vice” with The Weeknd. These credits do not establish the running order of the standalone album.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "GTA Media / Main Score and Additional Score",
+              "status": "official",
+              "checked": "2026-12-09"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The standalone score release",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Rockstar lists 30 tracks on the standalone release and additional tracks for the digital edition. The publisher page presents five singles but does not publish the complete album sequence.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/music",
+              "locus": "The standalone score release",
+              "status": "official",
+              "checked": "2026-12-09"
             }
           }
         ]
