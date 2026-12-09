@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { Fragment } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Check, Lock } from "lucide-react";
@@ -70,7 +71,7 @@ export const LinkList = ({ links = [], id = "link" }) =>
         const apiPath = href.startsWith("api:") ? href.slice(4) : null;
         const suffix = STATIC_MODE && apiPath?.startsWith("/reports/") && !apiPath.endsWith(".json") ? ".json" : "";
         const url = apiPath ? `${API}${apiPath}${suffix}` : href;
-        return <a key={href} href={url} target="_blank" rel="noopener noreferrer" className="btn btn--ghost btn--sm" data-testid={testid}>{label} <ArrowUpRight aria-hidden="true" /></a>;
+        return <ReferenceLink key={href} href={url} sourceLabel={label} target="_blank" rel="noopener noreferrer" className="btn btn--ghost btn--sm" data-testid={testid}>{label} <ArrowUpRight aria-hidden="true" /></ReferenceLink>;
       })}
     </div>
   ) : null;

@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { useApi } from "@/lib/api";
 import { usePage } from "@/lib/page";
@@ -61,7 +62,7 @@ export default function About({ route }) {
             <div key={name} className="card p-[calc(var(--u)*6)] gap-3">
               <h3 className="d3">{name}</h3>
               <p className="sm soft m-0 max-w-[80ch]">{text}</p>
-              <a className="credit w-fit" href={url} target="_blank" rel="noopener noreferrer" data-testid={`about-source-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{url.replace("https://", "")}</a>
+              <ReferenceLink className="credit w-fit" href={url} target="_blank" rel="noopener noreferrer" data-testid={`about-source-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{url.replace("https://", "")}</ReferenceLink>
             </div>
           ))}
         </div>

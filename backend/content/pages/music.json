@@ -123,5 +123,273 @@
         ]
       }
     ]
+  },
+  "radio_credits": {
+    "key": "music",
+    "slug": "radio-credits",
+    "sections": [
+      {
+        "title": "Emotion 98.3",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Doug Stanhope plays Doug Van Dyke, with Lisa Canning credited for the station imaging. Ace appears in the music credits, giving listeners a reference point for the station’s soft-rock selection.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: EMOTION 98.3",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Gloriana Blues Radio",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Buddy Guy and Keith Richards host as DJ Buddy and DJ Keith. The station credits connect their presentation to blues playing across generations, from Albert Collins to Keith Richards’s own recording.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: GLORIANA BLUES RADIO",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Honey FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Chilli and T-Boz present the station as themselves. The credited music includes 112 and Anita Baker. Liquid City is a programme on Honey FM, not a second station on the dial.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: HONEY FM",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Kaleidoscope FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Jeremy Irons voices DJ Dicky. The station’s ident voices are a separate part of the production: Rockstar lists Emanuele Ancorini, Nneka Okafor, William Vosseler and Yi Liu.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: KALEIDOSCOPE FM",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Leonida Jazz Radio",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Randy Brecker and Stanley Clarke host as DJ Randy and DJ Stanley. Yussef Dayes is credited separately for The Nook, so the programme should not be mistaken for another station.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: LEONIDA JAZZ RADIO",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Radio La Ola",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Emilio and Gloria Estefan host the station, with Albita Rodríguez and Willy Chirino among the recording artists named in its credits. The imaging credits name Ana Julia Jatar-Hausmann and Emmanuel Chumaceiro.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: RADIO LA OLA",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Radio On-U",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Adrian Sherwood presents the station as himself. His own recordings appear alongside the other selections, and the credit for Dub Inspector explicitly references On-U Sound and Warp Records.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: RADIO ON-U",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Stockyard FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The Dare and PinkPantheress play Harrison and Victoria. Stockyard’s music credits include !!!, while Shanny Wise supplies the station imaging. These credits describe the broadcast rather than the separately released soundtrack album.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: STOCKYARD FM",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Symphony FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Yuja Wang presents the classical station. Its credits distinguish the original compositions, such as Handel’s Messiah, from the specific performers heard in the game.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: SYMPHONY FM",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Sniper of La Perle",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Rockstar credits Kodak Black as host and Michaël Brun as presenter. The programme features Haitian artists including Alan Cavé and Barikad Crew.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: THE SNIPER OF LA PERLE",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          },
+          {
+            "t": "p",
+            "text": "The gameplay guide documents four poster scans and places the reward in the On Demand menu, rather than among the normal radio stations.",
+            "claim_source": {
+              "name": "PowerPyx",
+              "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+              "locus": "The Sniper of La Perle",
+              "checked": "2026-12-09",
+              "status": "reported"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Vault Radio",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "DJ Pretzel hosts The Vault Radio, with DJ Koze among the credited recording artists. The programme has its own credits and is separate from CircoLoco Records Radio.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: THE VAULT RADIO",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          },
+          {
+            "t": "p",
+            "text": "The gameplay guide documents one poster scan inside The Vault nightclub. After the scan, it reports that The Vault appears under Radio.",
+            "claim_source": {
+              "name": "PowerPyx",
+              "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+              "locus": "The Vault Radio",
+              "checked": "2026-12-09",
+              "status": "reported"
+            }
+          }
+        ]
+      },
+      {
+        "title": "V-Rock",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Lindsey Buckingham and Michael McDonald lead the station as The Buck and Skipper McD. Its credited recordings include 38 Special; the hosts and artists are separate roles in the broadcast.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: V-ROCK",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Vice City Rap Radio",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "JT and DJ Stevie J host the station. The credits group Charlamagne tha God and Ivy Rivera under Early AF, identifying a separate programme within the broadcast.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: VICE CITY RAP RADIO",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Vice City FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "“Weird Al” Yankovic plays DJ Al and Brigitte Nielsen plays Madame Brigitte. That pairing identifies this station in the credits without confusing it with the separately titled Vice City Rap Radio.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: VICE CITY FM",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Worldwide FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Gilles Peterson hosts as himself, and 4hero is among the artists on the station’s credited playlist. The credited role establishes the presenter; there is no promise of a web audio preview.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Radio: WORLDWIDE FM",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, MapPin, Play } from "lucide-react";
 import { mapPath } from "@/lib/categories";
@@ -47,6 +48,11 @@ const Radio = ({ x }) => {
           </div>
         </div>
       </div>
+      <div className="flex flex-wrap gap-3" data-testid="station-sources">
+        <ReferenceLink className="credit" href={x.source} target="_blank" rel="noopener noreferrer">Station preview on Rockstar</ReferenceLink>
+        <ReferenceLink className="credit" href="https://www.rockstargames.com/VI/credits" target="_blank" rel="noopener noreferrer">Full game credits</ReferenceLink>
+        {x.announcement && <ReferenceLink className="credit" href={x.announcement} target="_blank" rel="noopener noreferrer">Vice City Dreamin’ announcement</ReferenceLink>}
+      </div>
       {x.tracks?.length > 0 && (
         <div>
           <h2 className="h2 mb-[calc(var(--u)*4)]">Heard in the preview</h2>
@@ -69,9 +75,10 @@ const Radio = ({ x }) => {
 
 const News = ({ e, x }) => (
   <div className="grid gap-[calc(var(--u)*6)]">
-    <div className="card"><div className="card__media aspect-[16/9]"><Img src={e.image} w={1280} alt="" className="absolute inset-0" /></div></div>
-    <p className="body soft max-w-[54ch] m-0">The companion links to official Rockstar Newswire posts instead of republishing them.</p>
-    <a className="btn w-fit" href={x.href} target="_blank" rel="noopener noreferrer" data-testid="news-external-link">Read on Rockstar Newswire <ArrowUpRight aria-hidden="true" /></a>
+    {e.image && <div className="card"><div className="card__media aspect-[16/9]"><Img src={e.image} w={1280} alt="" className="absolute inset-0" /></div></div>}
+    <p className="body soft max-w-[54ch] m-0">{x.summary || "The release is documented in Rockstar’s original announcement."}</p>
+    {x.related && <Link className="textlink self-start" to={x.related.path}>{x.related.label}</Link>}
+    <ReferenceLink className="btn w-fit" href={x.href} target="_blank" rel="noopener noreferrer" sourceLabel="Rockstar Newswire" data-testid="news-external-link">Read on Rockstar Newswire <ArrowUpRight aria-hidden="true" /></ReferenceLink>
   </div>
 );
 

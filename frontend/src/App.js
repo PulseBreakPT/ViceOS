@@ -1,3 +1,4 @@
+import { PublisherSources } from "@/components/PublisherSources";
 import { lazy } from "react";
 import "@/App.css";
 import { BrowserRouter, HashRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
@@ -104,10 +105,12 @@ export default function App() {
       <AudioProvider>
         <Layout>
           {(location) => (
-            <Routes location={location}>
-              <Route index element={<Home />} />
-              <Route path="*" element={<Resolver />} />
-            </Routes>
+            <PublisherSources key={location.pathname}>
+              <Routes location={location}>
+                <Route index element={<Home />} />
+                <Route path="*" element={<Resolver />} />
+              </Routes>
+            </PublisherSources>
           )}
         </Layout>
       </AudioProvider>

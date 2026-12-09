@@ -138,7 +138,7 @@ r("/music/artists", "Artists", "story", "songs", "The artists credited on the al
 # ---- NEWS
 r("/news", "Latest News", "news", "catalog", "Official Rockstar Newswire posts about Grand Theft Auto VI.", entity="news")
 r("/news/official", "Official News", "news", "catalog", "Posts published by Rockstar Games.", entity="news", preset=["source:Rockstar Newswire"])
-for _path, _title, _blurb in [("/updates", "Updates", "Title updates and what each one changed."), ("/patches", "Patch Notes", "Full notes for every patch."),
+for _path, _title, _blurb in [("/updates", "Updates", "Title updates and what each one changed."), ("/patches", "Patch Notes", "Where to find Rockstar’s full title update and launch notes."),
                               ("/bugs", "Bugs", "Known bugs and workarounds."), ("/fixes", "Fixes", "Bugs that have been fixed, and in which update."),
                               ("/news/rumours", "Rumours", "Leaks and rumours, always labelled as speculative."), ("/reviews", "Reviews", "Critic and user scores."),
                               ("/sales", "Sales", "Copies sold and revenue."), ("/records", "Records", "Launch and industry records."),
@@ -164,6 +164,7 @@ r("/play/leaderboards", "Leaderboards", "play", "leaderboards", "Your best round
 # ---- CREATORS
 r("/creators", "Creator Kit", "creators", "hub", "Sources, media and tools for videos, streams and posts.", related=["/music", "/map"])
 r("/media", "Screenshots & Videos", "creators", "media", "Official trailers, screenshots and artwork, loaded straight from Rockstar Games.")
+sheet("/media/in-game", "In-Game Media Credits", "creators", "guide", "Television and video games credited inside Grand Theft Auto VI.", related=["/media", "/music", "/creators/music"])
 r("/media/wallpapers", "Wallpapers", "creators", "media", "Official artwork with download links from Rockstar Games.", only="artwork")
 r("/creators/data", "Data Downloads", "creators", "article", "Where the companion's data comes from, and the reports it generates.", content=[
     S("Upstream datasets", "Use the original source for datasets and check its terms first. GTA Town’s website licence permits credited display but not distribution as a standalone file.", "Open GTA 6 Map publishes its own map data under CC BY 4.0. That licence does not cover Rockstar images.", links=[["GTA Town data files", "https://gtatown.com/creators/data"], ["Open GTA 6 Map on GitHub", "https://github.com/fbritoferreira/gta6"], ["Data licences", "/licence/data"]]),
@@ -176,7 +177,7 @@ r("/creators/guide", "Creator Guides", "creators", "article", "How to credit the
     S("Official media", "Screenshots, artwork, trailers and audio previews belong to Rockstar Games. Follow Rockstar's own policy for using its media in videos and streams.",
       links=[["Rockstar Games — Grand Theft Auto VI", "https://www.rockstargames.com/VI"]])])
 for _path, _title, _blurb in [("/creators/graphics", "Graphics", "Lower thirds, thumbnails and badges."), ("/creators/motion", "Motion Templates", "Animated templates for edits."),
-                              ("/creators/music", "Music", "Music cleared for videos and streams."), ("/creators/sfx", "Sound Effects", "Sound effects for edits."),
+                              ("/creators/music", "Music & Streaming", "Official audio settings and radio troubleshooting for GTA VI."), ("/creators/sfx", "Sound Effects", "Sound effects for edits."),
                               ("/creators/footage", "Footage Search", "Find clips by subject."), ("/creators/widgets", "Widgets", "Embeddable cards for sites and docs."),
                               ("/creators/overlays", "Stream Overlays", "Browser-source overlays for streams."), ("/creators/photo-studio", "Photo Studio", "Frame and caption screenshots.")]:
     sheet(_path, _title, "creators", "kit", _blurb)

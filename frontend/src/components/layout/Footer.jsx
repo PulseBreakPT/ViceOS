@@ -45,7 +45,6 @@ export const Footer = () => {
             Official images and audio previews are loaded directly from rockstargames.com.
           </p>
           <p className="m-0 flex flex-wrap gap-x-4 gap-y-1">
-            <a className="credit" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Official site: Rockstar Games</a>
             <a className="credit" href="https://gtatown.com/creators/data" target="_blank" rel="noopener noreferrer">Data: GTA Town</a>
             <a className="credit" href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Map data: Open GTA 6 Map · CC BY 4.0</a>
             <Link className="credit" to="/credits" data-testid="footer-credits-link">Credits</Link>

@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, ChevronDown, Search } from "lucide-react";
@@ -40,7 +41,7 @@ export function Story({ route }) {
             <Status value="official" />
             <h2 className="d2 mt-3">{off.home.synopsis_title}</h2>
             <p className="h3 !text-white mt-[calc(var(--u)*5)]">{off.home.synopsis}</p>
-            <a className="credit inline-block mt-[calc(var(--u)*5)]" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Official synopsis and artwork © Rockstar Games</a>
+            <ReferenceLink className="credit inline-block mt-[calc(var(--u)*5)]" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Official synopsis and artwork © Rockstar Games</ReferenceLink>
           </div>
         </Reveal>
       </div>
@@ -58,7 +59,7 @@ export function Story({ route }) {
             return <Row key={name} id={`story-chapter-${i + 1}`} name={title} sub={n} to={`/walkthrough?chapter=${i + 1}`} lead={<span className="count flex-none">{i + 1}</span>}><span className="chip flex-none">{meta.facets.missions.chapter[name]} entries</span></Row>;
           })}
         </div>
-        <a className="credit inline-block mt-[calc(var(--u)*4)]" href="https://gtatown.com/track/missions" target="_blank" rel="noopener noreferrer">Data: GTA Town</a>
+        <ReferenceLink className="credit inline-block mt-[calc(var(--u)*4)]" href="https://gtatown.com/track/missions" target="_blank" rel="noopener noreferrer">Data: GTA Town</ReferenceLink>
       </section>
       <section className="section wrap" data-testid="story-numbers">
         <SectionHead title="By the numbers" />
@@ -154,7 +155,7 @@ export function Chapters({ route }) {
           })}
         </div>
       )}
-      <a className="credit inline-block mt-[calc(var(--u)*8)]" href="https://gtatown.com/track/missions" target="_blank" rel="noopener noreferrer">Data: GTA Town</a>
+      <ReferenceLink className="credit inline-block mt-[calc(var(--u)*8)]" href="https://gtatown.com/track/missions" target="_blank" rel="noopener noreferrer">Data: GTA Town</ReferenceLink>
     </div>
   );
 }
@@ -164,11 +165,25 @@ export function Songs({ route }) {
   const { data: off } = useApi("/official");
   const [q, setQ] = useState("");
   const [shown, setShown] = useState(40);
-  const tracks = useMemo(() => (off ? [
-    ...off.album.tracks.map((t) => ({ title: t.title, artist: t.artist, where: off.album.title, href: t.href, tag: t.deluxe === true || t.deluxe === "True" ? "Bonus" : null })),
-    ...off.score.singles.map((s) => ({ title: s.title, artist: off.score.artist, where: off.score.title, href: s.href })),
-    ...off.radio.flatMap((st) => (st.tracks || []).map((t) => ({ title: t.title, artist: t.artist, where: st.name, to: `/more/radio/${st.slug}` }))),
-  ] : []), [off]);
+  const tracks = useMemo(() => {
+    if (!off) return [];
+    const albums = off.album.tracks.map(t => ({
+      title: t.title, artist: t.artist, where: off.album.title, href: t.href,
+      tag: t.deluxe === true || t.deluxe === "True" ? "Bonus" : null,
+    }));
+    const singles = new Map(off.score.singles.map(s => [s.title, s]));
+    for (const track of albums) {
+      // Merge identical releases by the full publisher title and artist, not smart-link URL.
+      if (!singles.has(track.title) || track.artist !== off.score.artist) continue;
+      track.where += " · " + off.score.title;
+      singles.delete(track.title);
+    }
+    return [
+      ...albums,
+      ...Array.from(singles.values(), s => ({ title: s.title, artist: off.score.artist, where: off.score.title, href: s.href })),
+      ...off.radio.flatMap(st => (st.tracks || []).map(t => ({ title: t.title, artist: t.artist, where: st.name, to: `/more/radio/${st.slug}` }))),
+    ];
+  }, [off]);
   if (!off) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
   const needle = q.trim().toLowerCase();
   const list = tracks.filter((t) => !needle || `${t.title} ${t.artist} ${t.where}`.toLowerCase().includes(needle));
@@ -213,13 +228,13 @@ export function Songs({ route }) {
             );
             const key = `${t.where}-${t.title}-${i}`;
             return t.href
-              ? <a key={key} className="check no-underline" href={t.href} target="_blank" rel="noopener noreferrer" data-testid={`song-${i}`}>{body}</a>
+              ? <ReferenceLink key={key} className="check no-underline" href={t.href} target="_blank" rel="noopener noreferrer" data-testid={`song-${i}`}>{body}</ReferenceLink>
               : <Link key={key} className="check no-underline" to={t.to} data-testid={`song-${i}`}>{body}</Link>;
           })}
         </div>
       )}
       {shown < total && <button type="button" className="btn btn--ghost mt-[calc(var(--u)*6)]" onClick={() => setShown((n) => n + 40)} data-testid="songs-show-more">Show more ({total - shown} left)</button>}
-      <a className="credit block w-fit mt-[calc(var(--u)*8)]" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener noreferrer">Track listings © Rockstar Games</a>
+      <ReferenceLink className="credit block w-fit mt-[calc(var(--u)*8)]" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener noreferrer">Track listings © Rockstar Games</ReferenceLink>
     </div>
   );
 }

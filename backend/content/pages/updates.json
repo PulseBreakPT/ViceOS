@@ -1,42 +1,83 @@
 {
   "path": "/updates",
   "title": "Updates",
-  "summary": "Title updates and what each one changed.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "A spoiler-light timeline of the latest official changes for PS5 and Xbox Series X|S.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Latest",
-      "status": "unknown",
-      "body": []
+      "heading": "8 December 2026",
+      "status": "official",
+      "body": [
+        "The newest dated notes cover three mission progression fixes, saving reliability, visual issues and controls. The notes do not identify a separate December build number."
+      ],
+      "links": [
+        [
+          "Read the latest notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "See the list of fixes",
+          "/fixes"
+        ]
+      ]
     },
     {
-      "heading": "Archive",
-      "status": "unknown",
-      "body": []
-    }
-  ],
-  "sources": [],
-  "fields": [
-    "Date",
-    "Summary",
-    "Source link"
-  ],
-  "groups": [],
-  "records": [],
-  "record_template": {
-    "name": "",
-    "summary": "",
-    "status": "community",
-    "image": null,
-    "fields": {
-      "Date": "",
-      "Summary": "",
-      "Source link": ""
+      "heading": "30 November 2026",
+      "status": "official",
+      "body": [
+        "Rockstar documented broader story and optional-mission progression fixes, as well as gameplay, stability, display and localisation changes."
+      ],
+      "links": [
+        [
+          "Read the November notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
     },
-    "source": {
-      "name": "",
-      "url": ""
+    {
+      "heading": "23 November 2026",
+      "status": "official",
+      "body": [
+        "The separate launch update addresses crashes, saving, weather and phone events. It also covers a gym interaction and the hand-off of goods for the in-game fencing system."
+      ],
+      "links": [
+        [
+          "Read the launch update notes",
+          "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
+      "heading": "Where to look next",
+      "status": "official",
+      "body": [
+        "A Newswire post can announce merchandise or music without changing the game. Use the patch archive to check a build or Rockstar Support to report a problem that still occurs."
+      ],
+      "links": [
+        [
+          "Patch notes archive",
+          "/patches"
+        ],
+        [
+          "Report a persistent issue",
+          "/bugs"
+        ],
+        [
+          "Official news",
+          "/news"
+        ]
+      ]
     }
-  }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Support: Title Update 930.087.001",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Rockstar Support: Launch Updates",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    }
+  ]
 }
