@@ -12,12 +12,16 @@ class UniversalEditorialTests(unittest.TestCase):
         counts = u.overlay(out, [])
         self.assertEqual(counts["completion_guides"], 35)
         self.assertEqual(counts["equipment_guides"], 12)
-        self.assertEqual(len(out), 47)
+        self.assertEqual(counts["card_set_guides"], 18)
+        self.assertEqual(counts["contextual_images_added"], 5)
+        self.assertEqual(len(out), 65)
         for rec in out.values():
             self.assertTrue(rec["sources"])
             self.assertTrue(rec["sections"])
             self.assertEqual(rec["status"], "community")
-            self.assertNotIn("image", rec["entity"])
+            if "image" in rec["entity"]:
+                self.assertTrue(rec["gallery"])
+                self.assertTrue(rec["entity"]["image"].startswith("/VI/_next/static/media/"))
         self.assertEqual(u.overlay(out, []), {})
 
     def test_preserve_existing_and_skip_spoilers(self):

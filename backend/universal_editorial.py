@@ -4,12 +4,17 @@ Totals are guide-reported launch catalogue counts, not ViceOS map pin counts.
 Existing records, identities and authentic artwork are preserved. No external
 image is copied or assigned to an unrelated entity.
 """
+import json
+from pathlib import Path
 from collections import Counter
 
 CHECKED = "2026-12-09"
 PROGRESS = "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
 EQUIPMENT = "https://www.powerpyx.com/gta-6-all-equipment/"
 WIKI = "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-wiki-strategy-guide/"
+DATA = Path(__file__).parent / "data"
+CARDS = "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+MEDIA = "https://www.rockstargames.com/VI/media"
 # Factual game counters, independently presented as targets and available totals.
 TARGETS = (
     ("story", "Story completion", "Complete the main campaign", None, "Story", "The credits mark completion of the main campaign; optional tasks have a separate counter."),
@@ -49,18 +54,18 @@ TARGETS = (
     ("animals", "Animals studied", 100, 255, "Discovery", "Studying wildlife is sufficient; hunting every species is not required."),
 )
 GEAR = (
-    ("Binoculars", "Chapter 1", "Observe and register wildlife."),
-    ("Flashlight", "Chapter 1", "Illuminate dark areas."),
-    ("Duffel Bag", "Chapter 1", "Story equipment associated with carrying collected items."),
+    ("Binoculars", "Chapter 1: Gone Fishing", "Observe and register wildlife."),
+    ("Flashlight", "Chapter 1: Gone Fishing", "Illuminate dark areas."),
+    ("Duffel Bag", "Chapter 1: Lab Fees", "Story equipment associated with carrying collected items."),
     ("Headphones", "Electronics stores", "Personal audio equipment."),
-    ("Pry Bar", "Chapter 3", "Story-unlocked interaction tool."),
+    ("Pry Bar", "Chapter 3: Meet the Heders", "Story-unlocked interaction tool."),
     ("Masks", "Story and shops", "Wearable equipment listed in the progress menu."),
-    ("Metal Detector", "Chapter 1", "Equipment associated with Kenton's treasure exploration."),
-    ("Slim Jim", "Chapter 2", "Vehicle-related story equipment."),
-    ("Snap Gun", "Chapter 3", "Story equipment listed in the items catalogue."),
-    ("Cut-Off Tool", "Chapter 3", "Story-unlocked interaction equipment."),
-    ("Key Cloner", "Chapter 3", "Vehicle-related story equipment."),
-    ("Dye Pack Jammer", "Chapter 3", "Equipment associated with marked-bill progress."),
+    ("Metal Detector", "Chapter 1: Island Dreams", "Equipment associated with Kenton's treasure exploration."),
+    ("Slim Jim", "Chapter 2: Moses", "Vehicle-related story equipment."),
+    ("Snap Gun", "Chapter 3: Yasmani’s Jewelry Jobs", "Story equipment listed in the items catalogue."),
+    ("Cut-Off Tool", "Chapter 3: Meet the Heders", "Story-unlocked interaction equipment."),
+    ("Key Cloner", "Chapter 3: Clonin’ Keys, Makin’ GS", "Vehicle-related story equipment."),
+    ("Dye Pack Jammer", "Chapter 3: Credit Check", "Equipment associated with marked-bill progress."),
 )
 
 def source(url, locus):
@@ -96,6 +101,8 @@ def overlay(out, base):
                      "Equipment", [["Availability", unlock], ["Game menu", "Progress > Equipment"]],
                      source(EQUIPMENT, name)):
             counts["equipment_guides"] += 1
+    counts["card_set_guides"] += card_set_guides(out, base_ids)
+    counts["contextual_images_added"] += contextual_images(out)
     # Fill missing sheets using already-attributed local catalogue facts only.
     # No generic text is represented as independently researched biography.
     allowed = {"vehicles", "weapons", "animals", "locations", "landmarks",
@@ -128,4 +135,55 @@ def overlay(out, base):
                     "source": src, "sources": [src], "metrics": [],
                     "sections": [{"title": "Catalogue reference", "blocks": blocks}]}
         counts["catalogue_reference_sheets"] += 1
-    return dict(counts)
+    return {k: v for k, v in counts.items() if v}
+
+def card_set_guides(out, base_ids):
+    rows = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((DATA / "card-set-review").glob("*.json"))]
+    if len(rows) != 18 or len({r["slug"] for r in rows}) != 18 or sum(r["count"] for r in rows) != 480:
+        raise ValueError("Invalid card collection review")
+    added = 0
+    for r in rows:
+        slug = "card-set-reference-" + r["slug"]
+        source = r["source"]
+        title = r["name"] + " Cards"
+        summary = f"The {r['name']} collection has {r['count']} distinct card slots in the GTA VI progress log."
+        if add_guide(out, base_ids, slug, title, summary, "Collectible card sets",
+                     [["Unique cards", str(r["count"])], ["Collection menu", "Progress > Collections > Collectible Cards"],
+                      ["Contribution", "One full set"], ["Individual locations", "See the linked set guide"]], source):
+            rec = out["guides", slug]
+            rec["sources"].append({"name": "PowerPyx · card collection overview", "url": CARDS})
+            rec["sections"].append({"title": "Completion planning", "blocks": [{"t": "p",
+                "text": "A complete collection advances the set counter by one. Colour variants count as separate slots, while duplicate copies do not. Selling a registered card does not erase its collection entry.",
+                "claim_source": {"name": "PowerPyx", "url": CARDS}}]})
+            added += 1
+    return added
+
+
+def contextual_images(out):
+    # The publisher captions explicitly describe these objects or activities.
+    # Images depict a gameplay context, not a separately verified catalogue product.
+    links = {
+        "equipment-reference-binoculars": ("Jason_Duval_03.", "binoculars"),
+        "equipment-reference-duffel-bag": ("Cal_Hampton_04.", "duffel bag"),
+        "equipment-reference-headphones": ("Real_Dimez_01.", "headphones"),
+        "completion-reference-mini-golf": ("Cal_Hampton_01.", "mini golf"),
+        "completion-reference-pool": ("Cal_Hampton_02.", "play pool"),
+    }
+    gallery = json.loads((DATA / "official.json").read_text(encoding="utf-8"))["gallery"]
+    added = 0
+    for slug, (prefix, token) in links.items():
+        rec = out.get(("guides", slug))
+        if not rec or rec.get("gallery") or rec.get("entity", {}).get("image"):
+            continue
+        candidates = [i for i in gallery if i.get("src", "").startswith("/VI/_next/static/media/" + prefix)
+                      and token in i.get("alt", "").lower()]
+        if len(candidates) != 1:
+            continue
+        shot = candidates[0]
+        rec["gallery"] = [{"src": shot["src"], "alt": shot["alt"], "credit": "Rockstar Games · official contextual screenshot"}]
+        rec["entity"]["image"] = shot["src"]
+        rec["entity"]["image_caption"] = "Official Rockstar screenshot — gameplay context"
+        if not any(s.get("url") == MEDIA for s in rec["sources"]):
+            rec["sources"].append({"name": "Rockstar Games · official media", "url": MEDIA})
+        added += 1
+    return added
