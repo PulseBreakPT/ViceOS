@@ -1,0 +1,2068 @@
+{
+  "date": "2026-12-09",
+  "status": "historical research snapshot; not independently reverified",
+  "groups": [
+    {
+      "id": "story-characters",
+      "title": "Story & characters",
+      "rows": [
+        {
+          "label": "Playable protagonists",
+          "value": "2",
+          "kind": "official"
+        },
+        {
+          "label": "Named characters catalogued",
+          "value": "289",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Human models including NPCs",
+          "value": "2051",
+          "kind": "technical"
+        },
+        {
+          "label": "Progress contacts",
+          "value": "10",
+          "kind": "progress"
+        },
+        {
+          "label": "Main missions",
+          "value": "93–110",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Missions and tasks",
+          "value": "218–227",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Organizations and factions",
+          "value": "84",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Progress gangs",
+          "value": "9",
+          "kind": "progress"
+        },
+        {
+          "label": "Gang operations",
+          "value": "39",
+          "kind": "progress"
+        },
+        {
+          "label": "Mapped random events",
+          "value": "449–844",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Challenges",
+          "value": "80",
+          "kind": "progress"
+        },
+        {
+          "label": "Cheats",
+          "value": "61–62",
+          "kind": "catalogue"
+        },
+        {
+          "label": "PlayStation trophies",
+          "value": "55",
+          "kind": "progress"
+        },
+        {
+          "label": "Story chapters",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Challenge categories",
+          "value": "8",
+          "kind": "progress"
+        },
+        {
+          "label": "100% completion requirements",
+          "value": "35",
+          "kind": "progress"
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "title": "Vehicles",
+      "rows": [
+        {
+          "label": "Progress vehicles and variants",
+          "value": "557",
+          "kind": "progress"
+        },
+        {
+          "label": "Base vehicle models",
+          "value": "277",
+          "kind": "progress"
+        },
+        {
+          "label": "Standout variants",
+          "value": "280–281",
+          "kind": "progress"
+        },
+        {
+          "label": "Cars",
+          "value": "157",
+          "kind": "progress"
+        },
+        {
+          "label": "Motorcycles and bicycles",
+          "value": "29",
+          "kind": "progress"
+        },
+        {
+          "label": "Watercraft",
+          "value": "28",
+          "kind": "progress"
+        },
+        {
+          "label": "Aircraft",
+          "value": "16",
+          "kind": "progress"
+        },
+        {
+          "label": "Service vehicles",
+          "value": "47",
+          "kind": "progress"
+        },
+        {
+          "label": "Coupés",
+          "value": "18",
+          "kind": "progress"
+        },
+        {
+          "label": "Muscle cars",
+          "value": "26",
+          "kind": "progress"
+        },
+        {
+          "label": "Off-road vehicles",
+          "value": "8",
+          "kind": "progress"
+        },
+        {
+          "label": "Pickups",
+          "value": "17",
+          "kind": "progress"
+        },
+        {
+          "label": "Sedans",
+          "value": "29",
+          "kind": "progress"
+        },
+        {
+          "label": "Sports cars",
+          "value": "13",
+          "kind": "progress"
+        },
+        {
+          "label": "Supercars",
+          "value": "9",
+          "kind": "progress"
+        },
+        {
+          "label": "SUVs",
+          "value": "23",
+          "kind": "progress"
+        },
+        {
+          "label": "Vans",
+          "value": "14",
+          "kind": "progress"
+        },
+        {
+          "label": "Trucks",
+          "value": "11",
+          "kind": "progress"
+        },
+        {
+          "label": "Utility vehicles",
+          "value": "9",
+          "kind": "progress"
+        },
+        {
+          "label": "Emergency vehicles",
+          "value": "7",
+          "kind": "progress"
+        },
+        {
+          "label": "Military vehicles",
+          "value": "8",
+          "kind": "progress"
+        },
+        {
+          "label": "Industrial vehicles",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Transport vehicles",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Vehicle manufacturers",
+          "value": "63",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Wheel models",
+          "value": "569",
+          "kind": "technical"
+        },
+        {
+          "label": "Vehicle definitions",
+          "value": "327",
+          "kind": "technical"
+        },
+        {
+          "label": "Standout collections",
+          "value": "25",
+          "kind": "progress"
+        }
+      ]
+    },
+    {
+      "id": "standout-vehicle-collections",
+      "title": "Standout vehicle collections",
+      "rows": [
+        {
+          "label": "Leonida Man",
+          "value": "30",
+          "kind": "progress"
+        },
+        {
+          "label": "Retro",
+          "value": "20",
+          "kind": "progress"
+        },
+        {
+          "label": "Ultra-Luxe",
+          "value": "19",
+          "kind": "progress"
+        },
+        {
+          "label": "All-Terrain",
+          "value": "17",
+          "kind": "progress"
+        },
+        {
+          "label": "Fine Art",
+          "value": "17",
+          "kind": "progress"
+        },
+        {
+          "label": "Street Racer",
+          "value": "16",
+          "kind": "progress"
+        },
+        {
+          "label": "Girlypop",
+          "value": "16",
+          "kind": "progress"
+        },
+        {
+          "label": "Blinged Up",
+          "value": "15",
+          "kind": "progress"
+        },
+        {
+          "label": "Ripped & Shredded",
+          "value": "13",
+          "kind": "progress"
+        },
+        {
+          "label": "Patriot",
+          "value": "12",
+          "kind": "progress"
+        },
+        {
+          "label": "Race Bikes",
+          "value": "11",
+          "kind": "progress"
+        },
+        {
+          "label": "Hot Rods",
+          "value": "10",
+          "kind": "progress"
+        },
+        {
+          "label": "Swamp Style",
+          "value": "10",
+          "kind": "progress"
+        },
+        {
+          "label": "Driveshaft Famous",
+          "value": "8",
+          "kind": "progress"
+        },
+        {
+          "label": "Clout Chaser",
+          "value": "8",
+          "kind": "progress"
+        },
+        {
+          "label": "Stock Car",
+          "value": "7",
+          "kind": "progress"
+        },
+        {
+          "label": "Chopper",
+          "value": "7",
+          "kind": "progress"
+        },
+        {
+          "label": "Demolition Derby",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Mudder",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Topper",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Pedal Power",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Donks",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Lowriders",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Law & Order",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Throwback",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Reported collection total",
+          "value": "280",
+          "kind": "progress"
+        }
+      ]
+    },
+    {
+      "id": "weapons-gear",
+      "title": "Weapons & gear",
+      "rows": [
+        {
+          "label": "Firearms",
+          "value": "53",
+          "kind": "progress"
+        },
+        {
+          "label": "Melee weapons",
+          "value": "9",
+          "kind": "progress"
+        },
+        {
+          "label": "Explosives",
+          "value": "4",
+          "kind": "progress"
+        },
+        {
+          "label": "Exclusive weapon variants",
+          "value": "130",
+          "kind": "progress"
+        },
+        {
+          "label": "Total progress weapon entries",
+          "value": "196",
+          "kind": "progress"
+        },
+        {
+          "label": "Weapon and component models",
+          "value": "1788",
+          "kind": "technical"
+        },
+        {
+          "label": "Weapon manufacturers",
+          "value": "19",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Progress gear",
+          "value": "12",
+          "kind": "progress"
+        },
+        {
+          "label": "Ammu-Nation stores",
+          "value": "24",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Mapped weapon pickups",
+          "value": "≤329",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Parachute pickup points",
+          "value": "33",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Technical weapon definitions",
+          "value": "112",
+          "kind": "technical"
+        },
+        {
+          "label": "Ammunition types",
+          "value": "79",
+          "kind": "technical"
+        },
+        {
+          "label": "Accuracy profiles",
+          "value": "100",
+          "kind": "technical"
+        },
+        {
+          "label": "Damage multiplier configurations",
+          "value": "116",
+          "kind": "technical"
+        },
+        {
+          "label": "Mapped armor pickups",
+          "value": "2",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wildlife",
+      "rows": [
+        {
+          "label": "Animal progress entries",
+          "value": "255",
+          "kind": "progress"
+        },
+        {
+          "label": "Game animals",
+          "value": "61",
+          "kind": "progress"
+        },
+        {
+          "label": "Birds",
+          "value": "60",
+          "kind": "progress"
+        },
+        {
+          "label": "Fish",
+          "value": "35",
+          "kind": "progress"
+        },
+        {
+          "label": "Cats and dogs",
+          "value": "34",
+          "kind": "progress"
+        },
+        {
+          "label": "Other animals",
+          "value": "23",
+          "kind": "progress"
+        },
+        {
+          "label": "Mammals",
+          "value": "18",
+          "kind": "progress"
+        },
+        {
+          "label": "Aquatic animals",
+          "value": "18",
+          "kind": "progress"
+        },
+        {
+          "label": "Reptiles and amphibians",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Legendary Snapmatic animals",
+          "value": "9",
+          "kind": "progress"
+        },
+        {
+          "label": "Fishing locations",
+          "value": "36–38",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Hunting locations",
+          "value": "≤57",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Animal models",
+          "value": "258",
+          "kind": "technical"
+        },
+        {
+          "label": "Animal behavior configurations",
+          "value": "211",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "id": "clothing-accessories",
+      "title": "Clothing & accessories",
+      "rows": [
+        {
+          "label": "Clothing items",
+          "value": "1796",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Clothing color variants",
+          "value": "6192",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Tops",
+          "value": "635",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Jackets",
+          "value": "74",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Bottoms",
+          "value": "125",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Shorts",
+          "value": "71",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Full-body pieces",
+          "value": "41",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Outfits",
+          "value": "92",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Swimwear",
+          "value": "36",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Footwear",
+          "value": "144",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Headwear",
+          "value": "326",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Glasses",
+          "value": "115",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Masks",
+          "value": "26",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Jewelry",
+          "value": "78",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Wearable watches",
+          "value": "22",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Other accessories",
+          "value": "9",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Jason-compatible items",
+          "value": "1163",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Lucia-compatible items",
+          "value": "1128",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Clothing models",
+          "value": "3290",
+          "kind": "technical"
+        },
+        {
+          "label": "Fashion labels",
+          "value": "51",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "appearance-grooming",
+      "title": "Appearance & grooming",
+      "rows": [
+        {
+          "label": "Hairstyles",
+          "value": "412",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Facial hair styles",
+          "value": "121",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Hair colors",
+          "value": "202",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Makeup options",
+          "value": "114",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Nail styles",
+          "value": "92",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Tattoos",
+          "value": "565–726",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Piercings",
+          "value": "33",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Grillz",
+          "value": "7",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Jason style magazines",
+          "value": "13",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Lucia style magazines",
+          "value": "15",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Tattoo magazines",
+          "value": "17",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Barbers and salons",
+          "value": "18–19",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Tattoo studios",
+          "value": "11",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "hair-fur-assets",
+      "title": "Hair & fur assets",
+      "rows": [
+        {
+          "label": "Short hair models",
+          "value": "2353",
+          "kind": "technical"
+        },
+        {
+          "label": "Long hair models",
+          "value": "605",
+          "kind": "technical"
+        },
+        {
+          "label": "Facial hair models",
+          "value": "263",
+          "kind": "technical"
+        },
+        {
+          "label": "Eyebrow models",
+          "value": "24",
+          "kind": "technical"
+        },
+        {
+          "label": "Eyelash models",
+          "value": "30",
+          "kind": "technical"
+        },
+        {
+          "label": "Body hair models",
+          "value": "62",
+          "kind": "technical"
+        },
+        {
+          "label": "Animal fur models",
+          "value": "1476",
+          "kind": "technical"
+        },
+        {
+          "label": "Other hair models",
+          "value": "81",
+          "kind": "technical"
+        },
+        {
+          "label": "Reported hair and fur models",
+          "value": "4894",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "id": "world-geography",
+      "title": "World & geography",
+      "rows": [
+        {
+          "label": "Main regions",
+          "value": "6",
+          "kind": "official"
+        },
+        {
+          "label": "Counties",
+          "value": "5",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Cities and localities",
+          "value": "15",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Interior definitions",
+          "value": "959",
+          "kind": "technical"
+        },
+        {
+          "label": "Official map assets catalogued",
+          "value": "5",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Mapped locations (November snapshot)",
+          "value": "5853",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Map markers (large catalogue)",
+          "value": "9632",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Real-world counterpart locations",
+          "value": "797",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Landmarks",
+          "value": "48–52",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Identified buildings",
+          "value": "5044",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Catalogued map locations (largest reported dataset)",
+          "value": "10000+",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Parks and recreation areas",
+          "value": "57",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Natural locations",
+          "value": "53",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Public buildings",
+          "value": "55",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Hidden discoveries",
+          "value": "657",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "atms-criminal-activities",
+      "title": "ATMs & criminal activities",
+      "rows": [
+        {
+          "label": "Standard ATMs",
+          "value": "192–227",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Towable ATMs",
+          "value": "99–127",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Progress bank robberies",
+          "value": "22",
+          "kind": "progress"
+        },
+        {
+          "label": "Small banks",
+          "value": "14",
+          "kind": "progress"
+        },
+        {
+          "label": "Large banks",
+          "value": "8",
+          "kind": "progress"
+        },
+        {
+          "label": "Loan stores",
+          "value": "7",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Robbable jewelry stores",
+          "value": "20",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Robbable pawn shops",
+          "value": "15",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Smash 'n' Grab targets",
+          "value": "35",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Fences",
+          "value": "14",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Mapped safes",
+          "value": "87–319",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Kitty Litter labs",
+          "value": "20",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Mapped criminal operations",
+          "value": "40–65",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Gang compounds",
+          "value": "2–3",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Robbery location identifiers",
+          "value": "175",
+          "kind": "technical"
+        },
+        {
+          "label": "Gang operation location identifiers",
+          "value": "44",
+          "kind": "technical"
+        },
+        {
+          "label": "Safe definitions",
+          "value": "342",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "id": "properties-transport",
+      "title": "Properties & transport",
+      "rows": [
+        {
+          "label": "Safehouses",
+          "value": "5",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Personal garages",
+          "value": "19–21",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Parking garages",
+          "value": "32",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Dealerships",
+          "value": "6",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Modification shops",
+          "value": "14–16",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Pay 'n' Spray",
+          "value": "19",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Fuel stations",
+          "value": "57–62",
+          "kind": "catalogue"
+        },
+        {
+          "label": "EV charging stations",
+          "value": "90–126",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Car washes",
+          "value": "6–7",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Bus stops",
+          "value": "276–287",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Train stations",
+          "value": "25",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Ferry terminals",
+          "value": "2",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Airports and airfields",
+          "value": "10",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Marinas",
+          "value": "15–19",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Helipads",
+          "value": "12–55",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Vehicle rental locations",
+          "value": "3–8",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Vehicle request locations",
+          "value": "17–22",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Vehicle spawn points",
+          "value": "374",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Standout spawn points",
+          "value": "317",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "businesses-services",
+      "title": "Businesses & services",
+      "rows": [
+        {
+          "label": "Progress clothing stores",
+          "value": "67",
+          "kind": "progress"
+        },
+        {
+          "label": "Mapped clothing stores",
+          "value": "119",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Shoe stores",
+          "value": "17",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Electronics stores",
+          "value": "15–20",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Convenience stores",
+          "value": "72–104",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Fast food outlets",
+          "value": "21",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Cafés and takeaways",
+          "value": "87–115",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Liquor stores",
+          "value": "14",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Bars",
+          "value": "122–143",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Street food vendors",
+          "value": "118–166",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Nightclubs",
+          "value": "5",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Cinemas",
+          "value": "1",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Hospitals",
+          "value": "6–9",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Police stations",
+          "value": "17–21",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Fire stations",
+          "value": "17–18",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Gyms",
+          "value": "9",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Gym memberships",
+          "value": "8",
+          "kind": "progress"
+        },
+        {
+          "label": "Shops and services catalogue",
+          "value": "1057",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Hotels",
+          "value": "52",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Restaurants",
+          "value": "38",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Kiosks",
+          "value": "118",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "collectibles-exploration",
+      "title": "Collectibles & exploration",
+      "rows": [
+        {
+          "label": "Collectible cards",
+          "value": "480",
+          "kind": "progress"
+        },
+        {
+          "label": "Card collections",
+          "value": "18",
+          "kind": "progress"
+        },
+        {
+          "label": "WAiNK entries",
+          "value": "108",
+          "kind": "progress"
+        },
+        {
+          "label": "WAiNK monuments",
+          "value": "31",
+          "kind": "progress"
+        },
+        {
+          "label": "WAiNK curiosities",
+          "value": "35",
+          "kind": "progress"
+        },
+        {
+          "label": "WAiNK sculptures",
+          "value": "23",
+          "kind": "progress"
+        },
+        {
+          "label": "Peewees billboards",
+          "value": "4",
+          "kind": "progress"
+        },
+        {
+          "label": "No Flusher tags",
+          "value": "15",
+          "kind": "progress"
+        },
+        {
+          "label": "Ahol street art",
+          "value": "112",
+          "kind": "progress"
+        },
+        {
+          "label": "1010 murals",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Underwater discoveries",
+          "value": "33",
+          "kind": "progress"
+        },
+        {
+          "label": "Magazines, books and comics",
+          "value": "27",
+          "kind": "progress"
+        },
+        {
+          "label": "Book swaps",
+          "value": "7",
+          "kind": "progress"
+        },
+        {
+          "label": "Meditation entries",
+          "value": "18",
+          "kind": "progress"
+        },
+        {
+          "label": "Cocaine flamingos",
+          "value": "125",
+          "kind": "progress"
+        },
+        {
+          "label": "Exclusive playlists",
+          "value": "2",
+          "kind": "progress"
+        },
+        {
+          "label": "Discoverable styles",
+          "value": "79",
+          "kind": "progress"
+        },
+        {
+          "label": "Collectible luxury watches",
+          "value": "34",
+          "kind": "progress"
+        },
+        {
+          "label": "Kenton collections",
+          "value": "7",
+          "kind": "progress"
+        },
+        {
+          "label": "Wyman exclusive cars",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Mapped meteorite fragments",
+          "value": "≤330",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Meteorite fragment definitions",
+          "value": "304",
+          "kind": "technical"
+        },
+        {
+          "label": "Mapped yellow loot boxes",
+          "value": "≤937",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Mapped SCOOP containers",
+          "value": "≤361",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Messages in bottles",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Magazine locations",
+          "value": "183",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Luxury watch locations",
+          "value": "43",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Vice City Portal puzzle points",
+          "value": "14",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Wyman classic vehicle locations",
+          "value": "15",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "activities-minigames",
+      "title": "Activities & minigames",
+      "rows": [
+        {
+          "label": "Stunt jumps",
+          "value": "130",
+          "kind": "progress"
+        },
+        {
+          "label": "Under-the-bridge flights",
+          "value": "202",
+          "kind": "progress"
+        },
+        {
+          "label": "Knife flights",
+          "value": "40",
+          "kind": "progress"
+        },
+        {
+          "label": "BASE jumps",
+          "value": "25",
+          "kind": "progress"
+        },
+        {
+          "label": "Total progress stunts",
+          "value": "397",
+          "kind": "progress"
+        },
+        {
+          "label": "Exclusive races",
+          "value": "40",
+          "kind": "progress"
+        },
+        {
+          "label": "Race groups",
+          "value": "6",
+          "kind": "progress"
+        },
+        {
+          "label": "Race challenges",
+          "value": "13",
+          "kind": "progress"
+        },
+        {
+          "label": "Drone races",
+          "value": "42",
+          "kind": "progress"
+        },
+        {
+          "label": "Drone racing locations",
+          "value": "14",
+          "kind": "progress"
+        },
+        {
+          "label": "Shooting challenges",
+          "value": "14",
+          "kind": "progress"
+        },
+        {
+          "label": "Shooting gold medals",
+          "value": "42",
+          "kind": "progress"
+        },
+        {
+          "label": "Basketball hoops",
+          "value": "100",
+          "kind": "progress"
+        },
+        {
+          "label": "Golf and miniature golf courses",
+          "value": "5",
+          "kind": "progress"
+        },
+        {
+          "label": "Pool opponents",
+          "value": "7",
+          "kind": "progress"
+        },
+        {
+          "label": "Arcade games",
+          "value": "4",
+          "kind": "progress"
+        },
+        {
+          "label": "Mapped arcade machines",
+          "value": "31",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Bret's Target Decks",
+          "value": "15",
+          "kind": "progress"
+        },
+        {
+          "label": "Mapped car meet locations",
+          "value": "6",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Pool tables and locations",
+          "value": "17",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Racing circuits",
+          "value": "3",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Race locations",
+          "value": "56",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "music-media-phone",
+      "title": "Music, media & phone",
+      "rows": [
+        {
+          "label": "Radio stations",
+          "value": "21–25",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Catalogued radio songs",
+          "value": "832",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Official album tracks (reported)",
+          "value": "34",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Phone applications",
+          "value": "13",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Video, television and advertising files",
+          "value": "797",
+          "kind": "technical"
+        },
+        {
+          "label": "Dialogue entries",
+          "value": "~138000",
+          "kind": "technical"
+        },
+        {
+          "label": "In-game news articles",
+          "value": "340",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Media organizations",
+          "value": "16",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Social and news identifiers",
+          "value": "2360",
+          "kind": "technical"
+        },
+        {
+          "label": "Packaging, magazines and printed materials",
+          "value": "2562",
+          "kind": "technical"
+        },
+        {
+          "label": "Interior posters, paintings and images",
+          "value": "2273",
+          "kind": "technical"
+        },
+        {
+          "label": "Dialogue catalogue languages",
+          "value": "13",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Radio audio recordings",
+          "value": "1585",
+          "kind": "technical"
+        },
+        {
+          "label": "Radio audio duration (hours)",
+          "value": "~75",
+          "kind": "technical"
+        },
+        {
+          "label": "Music files",
+          "value": "1088",
+          "kind": "technical"
+        },
+        {
+          "label": "Tracks grouped by station",
+          "value": "849",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Tracks identified by title and artist",
+          "value": "780",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Music stations",
+          "value": "21",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Talk stations",
+          "value": "2",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Secret stations",
+          "value": "2",
+          "kind": "catalogue"
+        },
+        {
+          "label": "On-demand podcasts",
+          "value": "5",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Main music credit entries",
+          "value": "742",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Music tracks and credit entries including additional blocks",
+          "value": "845",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Original score album tracks",
+          "value": "30",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "game-assets-engine",
+      "title": "Game assets & engine",
+      "rows": [
+        {
+          "label": "Progress database entries",
+          "value": "~3000",
+          "kind": "progress"
+        },
+        {
+          "label": "3D models",
+          "value": "38000+",
+          "kind": "technical"
+        },
+        {
+          "label": "World props and objects",
+          "value": "27693",
+          "kind": "technical"
+        },
+        {
+          "label": "Catalogued animations",
+          "value": "60778",
+          "kind": "technical"
+        },
+        {
+          "label": "Particle effects",
+          "value": "2821",
+          "kind": "technical"
+        },
+        {
+          "label": "Weather states",
+          "value": "165",
+          "kind": "technical"
+        },
+        {
+          "label": "Customization menu names",
+          "value": "5954",
+          "kind": "technical"
+        },
+        {
+          "label": "Item catalogue entries",
+          "value": "27364",
+          "kind": "technical"
+        },
+        {
+          "label": "Technical hashes",
+          "value": "1731544",
+          "kind": "technical"
+        },
+        {
+          "label": "File-extracted identifiers",
+          "value": "936064",
+          "kind": "technical"
+        },
+        {
+          "label": "Native script functions",
+          "value": "6831",
+          "kind": "technical"
+        },
+        {
+          "label": "Named native functions",
+          "value": "4722",
+          "kind": "technical"
+        },
+        {
+          "label": "Base statistic types",
+          "value": "386",
+          "kind": "technical"
+        },
+        {
+          "label": "Statistic qualifiers",
+          "value": "3763",
+          "kind": "technical"
+        },
+        {
+          "label": "Statistic-related identifiers",
+          "value": "239",
+          "kind": "technical"
+        },
+        {
+          "label": "Displayed statistic lines",
+          "value": "393",
+          "kind": "technical"
+        },
+        {
+          "label": "Inventory identifiers",
+          "value": "6063",
+          "kind": "technical"
+        },
+        {
+          "label": "Inventory slots",
+          "value": "586",
+          "kind": "technical"
+        },
+        {
+          "label": "Save sections",
+          "value": "82",
+          "kind": "technical"
+        },
+        {
+          "label": "Save JSON keys",
+          "value": "843",
+          "kind": "technical"
+        },
+        {
+          "label": "Text identifiers",
+          "value": "4041",
+          "kind": "technical"
+        },
+        {
+          "label": "Collectible identifiers",
+          "value": "1012",
+          "kind": "technical"
+        },
+        {
+          "label": "Mission and task identifiers",
+          "value": "137",
+          "kind": "technical"
+        },
+        {
+          "label": "Shop and customization labels",
+          "value": "3348",
+          "kind": "technical"
+        },
+        {
+          "label": "Ped definitions",
+          "value": "2714",
+          "kind": "technical"
+        },
+        {
+          "label": "Named peds",
+          "value": "331",
+          "kind": "technical"
+        },
+        {
+          "label": "Ped collision configurations",
+          "value": "108",
+          "kind": "technical"
+        },
+        {
+          "label": "Ped navigation profiles",
+          "value": "22",
+          "kind": "technical"
+        },
+        {
+          "label": "Pickup definitions",
+          "value": "768",
+          "kind": "technical"
+        },
+        {
+          "label": "Static drawables",
+          "value": "180121",
+          "kind": "technical"
+        },
+        {
+          "label": "Physical fragments",
+          "value": "30526",
+          "kind": "technical"
+        },
+        {
+          "label": "Viewer models",
+          "value": "139508",
+          "kind": "technical"
+        },
+        {
+          "label": "Animation dictionaries",
+          "value": "70119",
+          "kind": "technical"
+        },
+        {
+          "label": "Animation viewer clips",
+          "value": "38244",
+          "kind": "technical"
+        },
+        {
+          "label": "Script programs",
+          "value": "746",
+          "kind": "technical"
+        },
+        {
+          "label": "Door configurations",
+          "value": "21",
+          "kind": "technical"
+        },
+        {
+          "label": "Explosion types",
+          "value": "68",
+          "kind": "technical"
+        },
+        {
+          "label": "Constant and flag groups",
+          "value": "116",
+          "kind": "technical"
+        },
+        {
+          "label": "Constant and flag values",
+          "value": "3306",
+          "kind": "technical"
+        },
+        {
+          "label": "Exterior signs and advertising images",
+          "value": "4950",
+          "kind": "technical"
+        },
+        {
+          "label": "Commercial signage images",
+          "value": "685",
+          "kind": "technical"
+        },
+        {
+          "label": "Sign and poster models",
+          "value": "610",
+          "kind": "technical"
+        },
+        {
+          "label": "Neon and illuminated signs",
+          "value": "114",
+          "kind": "technical"
+        },
+        {
+          "label": "UI logos",
+          "value": "49",
+          "kind": "technical"
+        },
+        {
+          "label": "Internal map tiles",
+          "value": "3584",
+          "kind": "technical"
+        },
+        {
+          "label": "Internal map width (px)",
+          "value": "14336",
+          "kind": "technical"
+        },
+        {
+          "label": "Internal map height (px)",
+          "value": "16384",
+          "kind": "technical"
+        },
+        {
+          "label": "Database tables (reference catalogue)",
+          "value": "52",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "id": "vehicle-customization",
+      "title": "Vehicle customization",
+      "rows": [
+        {
+          "label": "Vehicle modification items",
+          "value": "14401",
+          "kind": "technical"
+        },
+        {
+          "label": "Modification parts with identified hashes",
+          "value": "5043",
+          "kind": "technical"
+        },
+        {
+          "label": "Vehicles with customization data",
+          "value": "309",
+          "kind": "technical"
+        },
+        {
+          "label": "Internal modification slot types",
+          "value": "727",
+          "kind": "technical"
+        },
+        {
+          "label": "Paint colors",
+          "value": "147–151",
+          "kind": "technical"
+        },
+        {
+          "label": "License plate types",
+          "value": "14",
+          "kind": "technical"
+        },
+        {
+          "label": "Wheel names",
+          "value": "294",
+          "kind": "technical"
+        },
+        {
+          "label": "Wheel sizes",
+          "value": "39",
+          "kind": "technical"
+        },
+        {
+          "label": "Wheel widths",
+          "value": "31",
+          "kind": "technical"
+        },
+        {
+          "label": "Offset options",
+          "value": "6",
+          "kind": "technical"
+        },
+        {
+          "label": "Tire types",
+          "value": "69",
+          "kind": "technical"
+        },
+        {
+          "label": "Tire wear states",
+          "value": "6",
+          "kind": "technical"
+        },
+        {
+          "label": "Wheel wear states",
+          "value": "6",
+          "kind": "technical"
+        },
+        {
+          "label": "Brake calipers",
+          "value": "11",
+          "kind": "technical"
+        },
+        {
+          "label": "Brake caliper colors",
+          "value": "32",
+          "kind": "technical"
+        },
+        {
+          "label": "Wheel carbon types",
+          "value": "6",
+          "kind": "technical"
+        },
+        {
+          "label": "Manufacturer color sets",
+          "value": "282",
+          "kind": "technical"
+        },
+        {
+          "label": "Wheel lighting options",
+          "value": "11",
+          "kind": "technical"
+        },
+        {
+          "label": "Wheel finish types",
+          "value": "4",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "id": "enterable-buildings",
+      "title": "Enterable buildings",
+      "rows": [
+        {
+          "label": "Reported enterable buildings",
+          "value": "385",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Stores and markets",
+          "value": "200",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Other spaces",
+          "value": "59",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Dining and leisure",
+          "value": "32",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Residences",
+          "value": "29",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Fuel stations",
+          "value": "16",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Transport buildings",
+          "value": "15",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Offices and public services",
+          "value": "13",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Workshops and garages",
+          "value": "9",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Hotels and motels",
+          "value": "8",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Enterable safehouses",
+          "value": "4",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Named accessible buildings",
+          "value": "167",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Unnamed accessible buildings",
+          "value": "218",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Buildings with real-world counterparts",
+          "value": "246",
+          "kind": "catalogue"
+        },
+        {
+          "label": "Accessible interiors in Vice City and Vice Beach",
+          "value": "266",
+          "kind": "catalogue"
+        }
+      ]
+    },
+    {
+      "id": "completion-weighting",
+      "title": "Completion weighting",
+      "rows": [
+        {
+          "label": "Story",
+          "value": "50%",
+          "kind": "progress"
+        },
+        {
+          "label": "Tasks",
+          "value": "27%",
+          "kind": "progress"
+        },
+        {
+          "label": "Exploration and activities",
+          "value": "20%",
+          "kind": "progress"
+        },
+        {
+          "label": "Discoveries",
+          "value": "3%",
+          "kind": "progress"
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "catalogues": [
+      [
+        "A",
+        560,
+        208,
+        198
+      ],
+      [
+        "B",
+        543,
+        192,
+        null
+      ],
+      [
+        "C",
+        582,
+        214,
+        227
+      ],
+      [
+        "D",
+        434,
+        279,
+        202
+      ],
+      [
+        "E",
+        270,
+        102,
+        90
+      ],
+      [
+        "F",
+        361,
+        49,
+        124
+      ],
+      [
+        "G",
+        327,
+        112,
+        null
+      ],
+      [
+        "H",
+        597,
+        null,
+        null
+      ]
+    ],
+    "maps": [
+      [
+        "A",
+        "10000+"
+      ],
+      [
+        "B",
+        "9632"
+      ],
+      [
+        "C",
+        "3624"
+      ],
+      [
+        "D",
+        "4085"
+      ],
+      [
+        "E",
+        "2808"
+      ],
+      [
+        "F",
+        "2563"
+      ]
+    ]
+  }
+}
