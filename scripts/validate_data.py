@@ -30,3 +30,20 @@ assert len(identities) == len(set(identities)), "Duplicate entity identities"
 pin_ids = [pin["id"] for pin in pins]
 assert len(pin_ids) == len(set(pin_ids)), "Duplicate map pin IDs"
 print(f"Validated {len(files)} JSON files, {len(seen)} records, {len(entities)} entities and {len(pins)} pins.")
+
+# Character editorial integrity. Missing authentic portraits remain explicitly visible.
+character_records = {s: r for (k, s), r in records.load().items() if k == "characters"}
+character_entities = {e["slug"]: e for e in entities if e["category"] == "characters"}
+assert set(character_records) <= set(character_entities)
+assert len(character_records) >= 150
+used_portraits = {}
+for slug, rec in character_records.items():
+    ent = character_entities[slug]
+    assert rec["sections"] and rec["sources"], f"Incomplete character article: {slug}"
+    image = ent.get("image")
+    if image:
+        assert image not in used_portraits, f"Shared portrait: {slug} / {used_portraits.get(image)}"
+        used_portraits[image] = slug
+    for target in ent.get("extra", {}).get("relations", []):
+        assert target["slug"] in character_records, f"Unknown character relation: {slug}"
+print(f"Character coverage: {len(character_records)} records; {len(used_portraits)} sourced portraits; {len(character_records)-len(used_portraits)} pending.")

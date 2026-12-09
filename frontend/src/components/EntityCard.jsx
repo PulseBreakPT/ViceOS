@@ -25,7 +25,8 @@ export const EntityCard = ({ e, layout }) => {
     return (
       <article className="card card--hover" data-testid={`card-${id}`}>
         <div className={`card__media ${ratio}`}>
-          {e.image && !e.masked ? <Img src={e.image} w={720} alt="" className="absolute inset-0" /> : <Tile icon={c.icon} />}
+          {e.image && !e.masked ? <Img src={e.image} w={720} alt={e.category === "characters" ? e.name : ""} className="absolute inset-0" /> : <Tile icon={c.icon} />}
+          {e.category === "characters" && !e.masked && !e.image && <span className="absolute bottom-2 left-2 chip">Portrait pending</span>}
           {over && <div className="absolute inset-0 media-veil" />}
           {over && (
             <div className="absolute inset-x-0 bottom-0 p-[calc(var(--u)*5)]">
