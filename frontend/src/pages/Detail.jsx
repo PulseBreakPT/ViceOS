@@ -205,7 +205,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         <div className="grid gap-2" data-testid="detail-links">
           {links.map((l) => (
             <Link key={`${l.category}-${l.slug}`} to={`${catalogPath(l.category)}/${l.slug}`} className="hit justify-between" data-testid={`detail-link-${l.category}-${l.slug}`}>
-              <span className="xs mute">{l.label}</span><span className="font-medium text-white truncate">{l.name}</span>
+              <span className="xs mute">{l.label}</span><span className="font-medium text-white truncate">{l.name}</span><TierBadge entity={l} />
             </Link>
           ))}
         </div>
