@@ -3,38 +3,47 @@
   "title": "Methodology",
   "summary": "How the database is built and kept current.",
   "status": "live",
-  "updated": null,
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Sources",
+      "heading": "Sources and evidence",
       "body": [
-        "Official text and media are read from Rockstar's public Grand Theft Auto VI pages.",
-        "Game data is read from GTA Town's public data files and from Open GTA 6 Map."
+        "Read the source on the record. Rockstar announcements and documentation are primary evidence; community catalogues and map records are attributed separately. A community marker is a reference point, not proof of an official objective."
       ],
-      "links": []
+      "links": [
+        [
+          "Data licence and credits",
+          "/licence/data"
+        ]
+      ]
     },
     {
-      "heading": "Sync",
+      "heading": "Freshness",
       "body": [
-        "Sources are re-checked weekly. Records that disappear from a source are retired, never silently rewritten."
+        "An editorial review and a source catalogue refresh are different events. A page’s checked date applies to that review; it does not mean every dataset was refreshed on that date. GTA Town sets its own resync rules on its licence page."
       ],
-      "links": []
+      "links": [
+        [
+          "GTA Town resync requirements",
+          "https://gtatown.com/licence/data"
+        ]
+      ]
     },
     {
       "heading": "Computed pages",
       "body": [
-        "Tier lists, best-for rankings, answers and games are computed from stat bars and counts in the database. Each one says so on the page."
+        "Tier lists and comparisons use recorded stats, not independently measured live gameplay. Some answers and quizzes are derived from the catalogue. When a source has no value, do not treat an omitted value as zero."
       ],
       "links": []
     },
     {
-      "heading": "One registry",
+      "heading": "Route registry",
       "body": [
-        "Every page comes from a single route registry that also produces the menus, breadcrumbs, the SEO sitemap and the coverage report."
+        "The route registry produces navigation, breadcrumbs and reports. The coverage report compares ViceOS routes with a reference sitemap; it is not a completeness score for GTA VI itself."
       ],
       "links": [
         [
-          "Sitemap & coverage",
+          "Sitemap and coverage",
           "/sitemap"
         ]
       ]

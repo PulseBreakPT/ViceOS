@@ -1,9 +1,9 @@
 import axios from "axios";
 import useSWR from "swr";
-import { staticHttp } from "./staticApi";
+import { STATIC_DATA_BASE, staticHttp } from "./staticApi";
 
 export const STATIC_MODE = process.env.REACT_APP_STATIC_MODE === "true";
-export const API = STATIC_MODE ? (process.env.PUBLIC_URL || "") + "/data" : `${process.env.REACT_APP_BACKEND_URL}/api`;
+export const API = STATIC_MODE ? STATIC_DATA_BASE : `${process.env.REACT_APP_BACKEND_URL}/api`;
 export const http = STATIC_MODE ? staticHttp : axios.create({ baseURL: API });
 export const fetcher = (url) => http.get(url).then((r) => r.data);
 

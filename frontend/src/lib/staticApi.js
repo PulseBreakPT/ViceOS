@@ -1,10 +1,10 @@
 // Read-only GitHub Pages transport. Uses the same source snapshots as FastAPI.
-const base = (process.env.PUBLIC_URL || "").replace(/\/$/, "") + "/data";
+export const STATIC_DATA_BASE = (process.env.PUBLIC_URL || "").replace(/\/+$/, "") + "/data";
 const cache = new Map();
 const fail = (status, message) => Object.assign(new Error(message), { response: { status, data: { detail: message } } });
 const json = (path) => {
   if (!cache.has(path)) {
-    const promise = fetch(base + "/" + path + ".json").then(r => {
+    const promise = fetch(STATIC_DATA_BASE + "/" + path + ".json").then(r => {
       if (!r.ok) throw fail(r.status, "Data unavailable: " + path);
       return r.json();
     }).catch(e => { cache.delete(path); throw e; });
