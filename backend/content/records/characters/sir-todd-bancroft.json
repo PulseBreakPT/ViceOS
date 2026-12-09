@@ -21,6 +21,15 @@
           "text": "Todd presents himself as a master explorer and has an ongoing rivalry with Kenton Rees."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Seán Mahon as Sir Todd Bancroft."
+        }
+      ]
     }
   ],
   "sources": [
@@ -31,6 +40,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

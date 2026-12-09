@@ -30,6 +30,15 @@
           "text": "His dealings with the protagonists place him on the other side of their conflict."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Chris McKinney as Captain Aldo Méndez."
+        }
+      ]
     }
   ],
   "sources": [
@@ -40,6 +49,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

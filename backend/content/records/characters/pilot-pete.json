@@ -21,6 +21,15 @@
           "text": "Pete is a pilot based in Colombia who transports illicit cargo into Leonida."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Carl Palmer as Pilot Pete."
+        }
+      ]
     }
   ],
   "sources": [
@@ -31,6 +40,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

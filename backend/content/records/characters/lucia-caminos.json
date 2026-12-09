@@ -30,6 +30,15 @@
           "text": "Her romantic and criminal partnership with Jason is at the centre of the story. Her determination to take control of her circumstances shapes their choices."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Manni L. Perez as Lucia Caminos."
+        }
+      ]
     }
   ],
   "sources": [
@@ -44,6 +53,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ]
 }

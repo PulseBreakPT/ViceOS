@@ -21,6 +21,15 @@
           "text": "Raymond is connected to the San4Sans gang and its activities in Rockridge."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Jaime Lincoln Smith as Raymond."
+        }
+      ]
     }
   ],
   "sources": [
@@ -31,6 +40,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

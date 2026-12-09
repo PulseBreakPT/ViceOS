@@ -12,11 +12,25 @@
     "licence": "Community reference"
   },
   "metrics": [],
-  "sections": [],
+  "sections": [
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Abraham Lim as Kevin Kueh. The credit identifies the character, but does not establish a biography."
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "name": "GTA Town",
       "url": "https://gtatown.com/more/characters/kevin-kueh"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

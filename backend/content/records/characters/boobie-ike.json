@@ -30,6 +30,15 @@
           "text": "His partnership with Dre’Quan Priest brings him into the local recording industry and the orbit of Real Dimez."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Mike Forbs as Boobie Ike."
+        }
+      ]
     }
   ],
   "sources": [
@@ -44,6 +53,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ]
 }

@@ -21,6 +21,15 @@
           "text": "Shirley lives near Jason in Key Lento and is part of the neighborhood around his home."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Carolee Carmello as Shirley Baker."
+        }
+      ]
     }
   ],
   "sources": [
@@ -31,6 +40,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

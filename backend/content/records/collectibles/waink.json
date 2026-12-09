@@ -1,345 +1,357 @@
 {
- "key": "collectibles",
- "slug": "waink",
- "name": "WAiNK Locations",
- "kicker": null,
- "summary": null,
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/collectibles/waink-locations",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "0/125",
-   "found"
-  ],
-  [
-   "125",
-   "mapped"
-  ],
-  [
-   "100",
-   "needed for 100%"
-  ]
- ],
- "sections": [
-  {
-   "title": "At a glance",
-   "blocks": [
-    {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Vice-Dale 0/54",
-       "count": 54,
-       "rows": [
-        [
-         "1 No Flusher Tag #1 (Mariposa Ave) Vice-Dale County",
-         "0:02"
-        ],
-        [
-         "2 No Flusher Tag #3 (Vice Beach waterfront) Vice-Dale County",
-         "0:51"
-        ],
-        [
-         "3 No Flusher Tag #4 (Vice Beach bayside) Vice-Dale County",
-         "1:20"
-        ],
-        [
-         "4 No Flusher Tag #5 (Portside Ln) Vice-Dale County",
-         "1:51"
-        ],
-        [
-         "5 WAiNK Sculpture: Colossus Vice-Dale County",
-         "1:24"
-        ],
-        [
-         "6 No Flusher Tag #6 (D St) Vice-Dale County",
-         "2:17"
-        ],
-        [
-         "7 WAiNK Sculpture: Pixel Fountain Vice-Dale County",
-         "1:39"
-        ],
-        [
-         "8 No Flusher Tag #7 (Huevo St) Vice-Dale County",
-         "2:38"
-        ],
-        [
-         "9 WAiNK Sculpture: Leonida Snow Vice-Dale County",
-         "1:56"
-        ],
-        [
-         "10 No Flusher Tag #8 (Koko Blvd) Vice-Dale County",
-         "3:08"
-        ]
-       ]
-      },
-      {
-       "name": "Kelly 0/19",
-       "count": 19,
-       "rows": [
-        [
-         "55 WAiNK Sculpture: Monument of Leonidan Supremacy Kelly County",
-         "5:35"
-        ],
-        [
-         "56 WAiNK Sculpture: Thrillbilly Mascot Kelly County",
-         "5:57"
-        ],
-        [
-         "57 WAiNK Sculpture: Monument of Leonida Kelly County",
-         "6:18"
-        ],
-        [
-         "58 WAiNK Sculpture: Buckskin Swamp Totem Kelly County",
-         "6:52"
-        ],
-        [
-         "59 WAiNK Curiosity: Anti Sugar Residence Kelly County",
-         "4:31"
-        ],
-        [
-         "60 WAiNK Curiosity: Camp Moonflower Kelly County",
-         "4:17"
-        ],
-        [
-         "61 WAiNK Curiosity: Deserted Home Kelly County",
-         "4:04"
-        ],
-        [
-         "62 WAiNK Curiosity: Dino Golf Kelly County",
-         "4:59"
-        ],
-        [
-         "63 WAiNK Curiosity: Selkie Hole Kelly County",
-         "3:49"
-        ],
-        [
-         "64 WAiNK Curiosity: Spaceship House Kelly County",
-         "4:44"
-        ]
-       ]
-      },
-      {
-       "name": "Mariana 0/30",
-       "count": 30,
-       "rows": [
-        [
-         "74 WAiNK Sculpture: Grassrivers Visitor Center Statue Mariana County",
-         "0:43"
-        ],
-        [
-         "75 WAiNK Sculpture: Triangler Sculpture Mariana County",
-         "1:05"
-        ],
-        [
-         "76 WAiNK Curiosity: Beach Party Site Mariana County",
-         "1:11"
-        ],
-        [
-         "77 WAiNK Curiosity: Fingerpost Mariana County",
-         "0:58"
-        ],
-        [
-         "78 WAiNK Curiosity: Halloween House Mariana County",
-         "2:59"
-        ],
-        [
-         "79 WAiNK Curiosity: Noflusher Homestead Mariana County",
-         "2:32"
-        ],
-        [
-         "80 WAiNK Curiosity: Wetman Bay Carcass Mariana County",
-         "2:20"
-        ],
-        [
-         "81 WAiNK Landmark: Bobcat Key Experimental Home Mariana County",
-         "1:01"
-        ],
-        [
-         "82 WAiNK Landmark: Pelican Valley Observation Tower Mariana County",
-         "0:47"
-        ],
-        [
-         "83 WAiNK Landmark: Riquezas Keys Radome Mariana County",
-         "0:33"
-        ]
-       ]
-      },
-      {
-       "name": "Leonard 0/4",
-       "count": 4,
-       "rows": [
-        [
-         "104 WAiNK Curiosity: Belville Topiary Leonard County",
-         "7:33"
-        ],
-        [
-         "105 WAiNK Landmark: St Lucia Lighthouse Leonard County",
-         "6:56"
-        ],
-        [
-         "106 WAiNK Landmark: Unidentified Building Leonard County",
-         "6:45"
-        ],
-        [
-         "107 Pee Wee's Billboard (Leonard County)",
-         "Mount Hailes Country Club"
-        ]
-       ]
-      },
-      {
-       "name": "Lummox 0/18",
-       "count": 18,
-       "rows": [
-        [
-         "108 WAiNK Sculpture: Chariot to Valhalla Lummox County",
-         "5:11"
-        ],
-        [
-         "109 WAiNK Curiosity: C0-B8 Debris Lummox County",
-         "6:10"
-        ],
-        [
-         "110 WAiNK Curiosity: C0-B8 Fairing Lummox County",
-         "6:23"
-        ],
-        [
-         "111 WAiNK Curiosity: Fairy Lane Lummox County",
-         "5:42"
-        ],
-        [
-         "112 WAiNK Curiosity: Intriguing Substance Lummox County",
-         "7:20"
-        ],
-        [
-         "113 WAiNK Curiosity: Pet Cemetery Lummox County",
-         "5:56"
-        ],
-        [
-         "114 WAiNK Curiosity: Wreck of the Meerwunder Lummox County",
-         "6:35"
-        ],
-        [
-         "115 WAiNK Landmark: Bonanza Giant Lummox County",
-         "5:50"
-        ],
-        [
-         "116 WAiNK Landmark: Grayson Cairns Lummox County",
-         "5:21"
-        ],
-        [
-         "117 WAiNK Landmark: Lawton Co. Paper Mill Lummox County",
-         "6:04"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
+  "key": "collectibles",
+  "slug": "waink",
+  "name": "WAiNK Locations",
+  "kicker": null,
+  "summary": "There are 108 eligible WAiNK scans in the game. Any 100 count toward both 100% completion and You WAiNKer!.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/collectibles/waink-locations",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "Where they are",
-   "blocks": [
+  "metrics": [
+    [
+      "108",
+      "eligible in game"
+    ],
+    [
+      "100",
+      "needed for 100%"
+    ]
+  ],
+  "sections": [
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "2. No Flusher Tag #3 (Vice Beach waterfront)",
-       "meta": "Gameplay via Game Guides Channel at 0:52"
-      },
-      {
-       "title": "3. No Flusher Tag #4 (Vice Beach bayside)",
-       "meta": "Gameplay via Game Guides Channel at 1:34"
-      },
-      {
-       "title": "4. No Flusher Tag #5 (Portside Ln)",
-       "meta": "Gameplay via Game Guides Channel at 2:10"
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "text": "125 WAiNK locations are on the map in GTA 6, spread over 5 counties, most in Vice-Dale County."
-    },
-    {
-     "t": "facts",
-     "items": [
-      [
-       "100% line",
-       "WAiNK Locations Scanned (worth 1% of 100%)"
-      ],
-      [
-       "Trophy",
-       "You WAiNKer!"
+      "title": "At a glance",
+      "blocks": [
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Vice-Dale",
+              "count": 54,
+              "rows": [
+                [
+                  "1 No Flusher Tag #1 (Mariposa Ave) Vice-Dale County",
+                  "0:02"
+                ],
+                [
+                  "2 No Flusher Tag #3 (Vice Beach waterfront) Vice-Dale County",
+                  "0:51"
+                ],
+                [
+                  "3 No Flusher Tag #4 (Vice Beach bayside) Vice-Dale County",
+                  "1:20"
+                ],
+                [
+                  "4 No Flusher Tag #5 (Portside Ln) Vice-Dale County",
+                  "1:51"
+                ],
+                [
+                  "5 WAiNK Sculpture: Colossus Vice-Dale County",
+                  "1:24"
+                ],
+                [
+                  "6 No Flusher Tag #6 (D St) Vice-Dale County",
+                  "2:17"
+                ],
+                [
+                  "7 WAiNK Sculpture: Pixel Fountain Vice-Dale County",
+                  "1:39"
+                ],
+                [
+                  "8 No Flusher Tag #7 (Huevo St) Vice-Dale County",
+                  "2:38"
+                ],
+                [
+                  "9 WAiNK Sculpture: Leonida Snow Vice-Dale County",
+                  "1:56"
+                ],
+                [
+                  "10 No Flusher Tag #8 (Koko Blvd) Vice-Dale County",
+                  "3:08"
+                ]
+              ]
+            },
+            {
+              "name": "Kelly",
+              "count": 19,
+              "rows": [
+                [
+                  "55 WAiNK Sculpture: Monument of Leonidan Supremacy Kelly County",
+                  "5:35"
+                ],
+                [
+                  "56 WAiNK Sculpture: Thrillbilly Mascot Kelly County",
+                  "5:57"
+                ],
+                [
+                  "57 WAiNK Sculpture: Monument of Leonida Kelly County",
+                  "6:18"
+                ],
+                [
+                  "58 WAiNK Sculpture: Buckskin Swamp Totem Kelly County",
+                  "6:52"
+                ],
+                [
+                  "59 WAiNK Curiosity: Anti Sugar Residence Kelly County",
+                  "4:31"
+                ],
+                [
+                  "60 WAiNK Curiosity: Camp Moonflower Kelly County",
+                  "4:17"
+                ],
+                [
+                  "61 WAiNK Curiosity: Deserted Home Kelly County",
+                  "4:04"
+                ],
+                [
+                  "62 WAiNK Curiosity: Dino Golf Kelly County",
+                  "4:59"
+                ],
+                [
+                  "63 WAiNK Curiosity: Selkie Hole Kelly County",
+                  "3:49"
+                ],
+                [
+                  "64 WAiNK Curiosity: Spaceship House Kelly County",
+                  "4:44"
+                ]
+              ]
+            },
+            {
+              "name": "Mariana",
+              "count": 30,
+              "rows": [
+                [
+                  "74 WAiNK Sculpture: Grassrivers Visitor Center Statue Mariana County",
+                  "0:43"
+                ],
+                [
+                  "75 WAiNK Sculpture: Triangler Sculpture Mariana County",
+                  "1:05"
+                ],
+                [
+                  "76 WAiNK Curiosity: Beach Party Site Mariana County",
+                  "1:11"
+                ],
+                [
+                  "77 WAiNK Curiosity: Fingerpost Mariana County",
+                  "0:58"
+                ],
+                [
+                  "78 WAiNK Curiosity: Halloween House Mariana County",
+                  "2:59"
+                ],
+                [
+                  "79 WAiNK Curiosity: Noflusher Homestead Mariana County",
+                  "2:32"
+                ],
+                [
+                  "80 WAiNK Curiosity: Wetman Bay Carcass Mariana County",
+                  "2:20"
+                ],
+                [
+                  "81 WAiNK Landmark: Bobcat Key Experimental Home Mariana County",
+                  "1:01"
+                ],
+                [
+                  "82 WAiNK Landmark: Pelican Valley Observation Tower Mariana County",
+                  "0:47"
+                ],
+                [
+                  "83 WAiNK Landmark: Riquezas Keys Radome Mariana County",
+                  "0:33"
+                ]
+              ]
+            },
+            {
+              "name": "Leonard",
+              "count": 4,
+              "rows": [
+                [
+                  "104 WAiNK Curiosity: Belville Topiary Leonard County",
+                  "7:33"
+                ],
+                [
+                  "105 WAiNK Landmark: St Lucia Lighthouse Leonard County",
+                  "6:56"
+                ],
+                [
+                  "106 WAiNK Landmark: Unidentified Building Leonard County",
+                  "6:45"
+                ],
+                [
+                  "107 Pee Wee's Billboard (Leonard County)",
+                  "Mount Hailes Country Club"
+                ]
+              ]
+            },
+            {
+              "name": "Lummox",
+              "count": 18,
+              "rows": [
+                [
+                  "108 WAiNK Sculpture: Chariot to Valhalla Lummox County",
+                  "5:11"
+                ],
+                [
+                  "109 WAiNK Curiosity: C0-B8 Debris Lummox County",
+                  "6:10"
+                ],
+                [
+                  "110 WAiNK Curiosity: C0-B8 Fairing Lummox County",
+                  "6:23"
+                ],
+                [
+                  "111 WAiNK Curiosity: Fairy Lane Lummox County",
+                  "5:42"
+                ],
+                [
+                  "112 WAiNK Curiosity: Intriguing Substance Lummox County",
+                  "7:20"
+                ],
+                [
+                  "113 WAiNK Curiosity: Pet Cemetery Lummox County",
+                  "5:56"
+                ],
+                [
+                  "114 WAiNK Curiosity: Wreck of the Meerwunder Lummox County",
+                  "6:35"
+                ],
+                [
+                  "115 WAiNK Landmark: Bonanza Giant Lummox County",
+                  "5:50"
+                ],
+                [
+                  "116 WAiNK Landmark: Grayson Cairns Lummox County",
+                  "5:21"
+                ],
+                [
+                  "117 WAiNK Landmark: Lawton Co. Paper Mill Lummox County",
+                  "6:04"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "There are 108 eligible WAiNK scans in the game. Any 100 count toward both 100% completion and You WAiNKer!."
+        },
+        {
+          "t": "p",
+          "text": "The five groups are 31 landmarks, 35 curiosities, 23 sculptures, four Peewees billboards and 15 No Flusher tags. Ahol street art and 1010 murals have their own collections even though they also use the phone."
+        },
+        {
+          "t": "p",
+          "text": "Use the game’s Progress → Collections → WAiNK Locations screen to verify which scans count. The location examples below are map references, not an exhaustive roster or your own save count."
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "WAiNK locations questions",
-   "blocks": [
+    },
     {
-     "t": "qa",
-     "items": [
-      {
-       "q": "How do WAiNK locations work in GTA 6?",
-       "a": "On foot, the controller buzzes near a spot. Hold [D-pad Up] for WAiNK, then hold [R1 bumper]; murals do not count."
-      },
-      {
-       "q": "What do you get for WAiNK locations?",
-       "a": "Scan any 100 for the WAiNK Locations line of 100% and the You WAiNKer! trophy."
-      },
-      {
-       "q": "What counts as a WAiNK location in GTA 6?",
-       "a": "Landmarks, curiosities, sculptures, the Peewees billboards and No Flusher utility tags. Ahol street art and the 1010 murals scan the same way but are separate collections and do not count toward the 100."
-      },
-      {
-       "q": "What do you get for the Peewees billboards?",
-       "a": "Scan all four, then talk to the manager inside Peewees in Belville for the Mr Enigma x Peewees cap and T-shirt, for both Jason and Lucia."
-      },
-      {
-       "q": "How many WAiNK scans do you need for the challenge?",
-       "a": "Any 4 for the WAiNK Locations challenge. The 100% line and the You WAiNKer! trophy need 100."
-      }
-     ]
+      "title": "Where they are",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "2. No Flusher Tag #3 (Vice Beach waterfront)",
+              "meta": "Gameplay via Game Guides Channel at 0:52"
+            },
+            {
+              "title": "3. No Flusher Tag #4 (Vice Beach bayside)",
+              "meta": "Gameplay via Game Guides Channel at 1:34"
+            },
+            {
+              "title": "4. No Flusher Tag #5 (Portside Ln)",
+              "meta": "Gameplay via Game Guides Channel at 2:10"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "125 WAiNK locations are on the map in GTA 6, spread over 5 counties, most in Vice-Dale County."
+        },
+        {
+          "t": "facts",
+          "items": [
+            [
+              "100% line",
+              "WAiNK Locations Scanned (worth 1% of 100%)"
+            ],
+            [
+              "Trophy",
+              "You WAiNKer!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WAiNK locations questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "How do WAiNK locations work in GTA 6?",
+              "a": "On foot, the controller buzzes near a spot. Hold [D-pad Up] for WAiNK, then hold [R1 bumper]; murals do not count."
+            },
+            {
+              "q": "What do you get for WAiNK locations?",
+              "a": "Scan any 100 for the WAiNK Locations line of 100% and the You WAiNKer! trophy."
+            },
+            {
+              "q": "What counts as a WAiNK location in GTA 6?",
+              "a": "Landmarks, curiosities, sculptures, the Peewees billboards and No Flusher utility tags. Ahol street art and the 1010 murals scan the same way but are separate collections and do not count toward the 100."
+            },
+            {
+              "q": "What do you get for the Peewees billboards?",
+              "a": "Scan all four, then talk to the manager inside Peewees in Belville for the Mr Enigma x Peewees cap and T-shirt, for both Jason and Lucia."
+            },
+            {
+              "q": "How many WAiNK scans do you need for the challenge?",
+              "a": "Any 4 for the WAiNK Locations challenge. The 100% line and the You WAiNKer! trophy need 100."
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Push Square: GTA 6: 100% Completion Checklist (WIP)",
-   "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
-  },
-  {
-   "name": "Destructoid: GTA 6: Everything you need to do for 100% completion",
-   "url": "https://www.destructoid.com/gta-6-everything-100-percent-completion/"
-  },
-  {
-   "name": "Insider Gaming: GTA 6 100% Completion Walkthrough, A Long Road Trophy & Achievement Guide",
-   "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/"
-  },
-  {
-   "name": "PowerPyx: GTA 6 100% Completion Checklist & Guide",
-   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
-  },
-  {
-   "name": "games.gg: GTA 6 100% Completion Checklist and Requirements",
-   "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-  },
-  {
-   "name": "PowerPyx: GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap",
-   "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
-  },
-  {
-   "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
-   "url": "https://github.com/fbritoferreira/gta6"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "Push Square: GTA 6: 100% Completion Checklist (WIP)",
+      "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+    },
+    {
+      "name": "Destructoid: GTA 6: Everything you need to do for 100% completion",
+      "url": "https://www.destructoid.com/gta-6-everything-100-percent-completion/"
+    },
+    {
+      "name": "Insider Gaming: GTA 6 100% Completion Walkthrough, A Long Road Trophy & Achievement Guide",
+      "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/"
+    },
+    {
+      "name": "PowerPyx: GTA 6 100% Completion Checklist & Guide",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+    },
+    {
+      "name": "games.gg: GTA 6 100% Completion Checklist and Requirements",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+    },
+    {
+      "name": "PowerPyx: GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    },
+    {
+      "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
+      "url": "https://github.com/fbritoferreira/gta6"
+    },
+    {
+      "name": "PowerPyx: eligible WAiNK scan sets",
+      "url": "https://www.powerpyx.com/gta-6-all-waink-scan-locations/"
+    }
+  ]
 }

@@ -1,203 +1,203 @@
 {
- "key": "trophies",
- "slug": "the-shootist",
- "name": "The Shootist",
- "kicker": null,
- "summary": "Earn a gold medal in all Shooting Range challenges.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/track/trophies/the-shootist",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "Silver",
-   "trophy"
-  ],
-  [
-   "40G",
-   "gamerscore"
-  ],
-  [
-   "0.5%",
-   "rarity"
-  ]
- ],
- "sections": [
-  {
-   "title": "At a glance",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "This is the same target as the 100% line, so it counts twice."
-      }
-     ]
-    }
-   ]
+  "key": "trophies",
+  "slug": "the-shootist",
+  "name": "The Shootist",
+  "kicker": null,
+  "summary": "Earn all 42 gold medals across the 12 challenges at Griffin and Rodgers Shooting Ranges.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/track/trophies/the-shootist",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "How to unlock The Shootist",
-   "blocks": [
+  "metrics": [
+    [
+      "Silver",
+      "trophy"
+    ],
+    [
+      "40G",
+      "gamerscore"
+    ],
+    [
+      "42",
+      "gold medals"
+    ],
+    [
+      "2",
+      "venues"
+    ]
+  ],
+  "sections": [
     {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Visit all 12 shooting ranges."
-      },
-      {
-       "title": "Earn a gold medal on every challenge at each range."
-      },
-      {
-       "title": "Repeat until all 42 challenges are gold."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Counts toward it",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Marksman",
-       "meta": "Challenge",
-       "ref": [
-        "challenges",
-        "marksman"
-       ]
-      },
-      {
-       "title": "Pro Marksman",
-       "meta": "Challenge",
-       "ref": [
-        "challenges",
-        "pro-marksman"
-       ]
-      },
-      {
-       "title": "Shooting Range Gold Medals",
-       "meta": "100% line"
-      }
-     ]
+      "title": "At a glance",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "The same set of gold medals satisfies The Shootist and the Shooting Range requirement for 100% completion."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The 12 challenges are six at each venue, not 12 different ranges. Griffin has 18 medals and Rodgers has 24."
+        }
+      ]
     },
     {
-     "t": "facts",
-     "items": [
-      [
-       "PSN rarity",
-       "0.5% Ultra rare"
-      ],
-      [
-       "Xbox unlock rate",
-       "<1%"
-      ],
-      [
-       "Opens in",
-       "Chapter 2"
-      ],
-      [
-       "Time",
-       "~8 h"
-      ],
-      [
-       "Missable",
-       "No"
-      ],
-      [
-       "Roadmap",
-       "Stage 3"
+      "title": "How to unlock The Shootist",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Visit both ranges: Griffin in northwestern Vice City and Rodgers northeast of Port Gellhorn."
+            },
+            {
+              "title": "Earn the gold medals across all six courses at each of the two shooting ranges."
+            },
+            {
+              "title": "Check that the 42 medals are all gold in the game’s Shooting Range progress."
+            }
+          ]
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Same roadmap stage",
-   "blocks": [
+    },
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "A Long Road",
-       "ref": [
-        "trophies",
-        "a-long-road"
-       ]
-      },
-      {
-       "title": "Cunning Stunts",
-       "ref": [
-        "trophies",
-        "cunning-stunts"
-       ]
-      },
-      {
-       "title": "Master of None",
-       "ref": [
-        "trophies",
-        "master-of-none"
-       ]
-      },
-      {
-       "title": "Top Fun",
-       "ref": [
-        "trophies",
-        "top-fun"
-       ]
-      },
-      {
-       "title": "Earn Cash, Not Kudos",
-       "ref": [
-        "trophies",
-        "earn-cash-not-kudos"
-       ]
-      },
-      {
-       "title": "Stick Fiddler",
-       "ref": [
-        "trophies",
-        "stick-fiddler"
-       ]
-      }
-     ]
+      "title": "Counts toward it",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Marksman",
+              "meta": "Challenge",
+              "ref": [
+                "challenges",
+                "marksman"
+              ]
+            },
+            {
+              "title": "Pro Marksman",
+              "meta": "Challenge",
+              "ref": [
+                "challenges",
+                "pro-marksman"
+              ]
+            },
+            {
+              "title": "Shooting Range Gold Medals",
+              "meta": "100% line"
+            }
+          ]
+        },
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Opens in",
+              "Chapter 2"
+            ],
+            [
+              "Missable",
+              "No"
+            ],
+            [
+              "Roadmap",
+              "Stage 3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Same roadmap stage",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "A Long Road",
+              "ref": [
+                "trophies",
+                "a-long-road"
+              ]
+            },
+            {
+              "title": "Cunning Stunts",
+              "ref": [
+                "trophies",
+                "cunning-stunts"
+              ]
+            },
+            {
+              "title": "Master of None",
+              "ref": [
+                "trophies",
+                "master-of-none"
+              ]
+            },
+            {
+              "title": "Top Fun",
+              "ref": [
+                "trophies",
+                "top-fun"
+              ]
+            },
+            {
+              "title": "Earn Cash, Not Kudos",
+              "ref": [
+                "trophies",
+                "earn-cash-not-kudos"
+              ]
+            },
+            {
+              "title": "Stick Fiddler",
+              "ref": [
+                "trophies",
+                "stick-fiddler"
+              ]
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
-  },
-  {
-   "name": "The Big Lead: GTA 6 trophy/achievement list",
-   "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
-  },
-  {
-   "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
-   "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
-  },
-  {
-   "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
-   "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
-  },
-  {
-   "name": "PSNProfiles: Grand Theft Auto VI Trophies",
-   "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
-  },
-  {
-   "name": "TrueAchievements: Grand Theft Auto VI Achievements",
-   "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
-  },
-  {
-   "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
-   "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
+    },
+    {
+      "name": "The Big Lead: GTA 6 trophy/achievement list",
+      "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
+    },
+    {
+      "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
+      "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
+    },
+    {
+      "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    },
+    {
+      "name": "PSNProfiles: Grand Theft Auto VI Trophies",
+      "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+    },
+    {
+      "name": "TrueAchievements: Grand Theft Auto VI Achievements",
+      "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
+    },
+    {
+      "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
+      "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
+    },
+    {
+      "name": "PowerPyx: shooting ranges and all 42 medals",
+      "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/"
+    }
+  ]
 }

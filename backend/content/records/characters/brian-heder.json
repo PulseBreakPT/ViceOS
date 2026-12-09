@@ -30,6 +30,15 @@
           "text": "Jason undertakes work for Brian in return for accommodation. Brian's operation connects several characters in the Leonida Keys."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Stephen Root as Brian Heder."
+        }
+      ]
     }
   ],
   "sources": [
@@ -44,6 +53,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ]
 }

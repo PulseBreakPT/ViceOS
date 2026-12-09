@@ -30,6 +30,15 @@
           "text": "The duo’s career links her to Dre’Quan and their earlier collaborator DWNPLY."
         }
       ]
+    },
+    {
+      "title": "Cast credit",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the official cast list, Rockstar credits Krissy Celess as Roxy Rashad."
+        }
+      ]
     }
   ],
   "sources": [
@@ -40,6 +49,10 @@
     {
       "name": "GTA Base",
       "url": "https://www.gtabase.com/gta-6/characters"
+    },
+    {
+      "name": "Rockstar Games: GTA VI credits",
+      "url": "https://www.rockstargames.com/VI/credits"
     }
   ],
   "entity": {

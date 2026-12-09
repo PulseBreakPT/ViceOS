@@ -1,463 +1,467 @@
 {
- "key": "weapons",
- "slug": "adb-m350",
- "name": "AdB M350",
- "kicker": null,
- "summary": "The AdB M350 is a 100-round machine gun that costs $10,000 at Expanded stock gun stores like Big Shots in Hamlet.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/weapons/adb-m350",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "How to get it",
-   "blocks": [
+  "key": "weapons",
+  "slug": "adb-m350",
+  "name": "AdB M350",
+  "kicker": null,
+  "summary": "In the cited GTA VI Story Mode shop check, this model was priced at $10,000. Stock and story availability can differ between saves.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/weapons/adb-m350",
+    "licence": "Data: GTA Town"
+  },
+  "metrics": [],
+  "sections": [
     {
-     "t": "p",
-     "text": "Buy at Ammu-Nation after the Chapter 1 mission Gear Up."
+      "title": "How to get it",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The published PS5 shop check lists $10,000 in expanded stock. Use this as a price reference, not a guarantee that every store stocks it at the same point in the story."
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Hamlet",
+              "meta": "Big Shots gun store (Expanded stock)",
+              "ref": [
+                "locations",
+                "hamlet"
+              ]
+            },
+            {
+              "title": "Capri",
+              "meta": "Woodhatch gun store (Expanded stock)",
+              "ref": [
+                "locations",
+                "capri"
+              ]
+            },
+            {
+              "title": "Southside, Vice City Phil's Ammu-Nation gun store (Expanded stock)",
+              "meta": "Map"
+            },
+            {
+              "title": "Balsero",
+              "meta": "Black Eagle gun store (Expanded stock)"
+            },
+            {
+              "title": "Stockyard, Vice City",
+              "meta": "Iron & Oak gun store (Expanded stock)"
+            },
+            {
+              "title": "Ocean Beach, Vice Beach",
+              "meta": "Prestige Firearms gun store (Expanded stock)"
+            }
+          ]
+        }
+      ]
     },
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Hamlet",
-       "meta": "Big Shots gun store (Expanded stock)",
-       "ref": [
-        "locations",
-        "hamlet"
-       ]
-      },
-      {
-       "title": "Capri",
-       "meta": "Woodhatch gun store (Expanded stock)",
-       "ref": [
-        "locations",
-        "capri"
-       ]
-      },
-      {
-       "title": "Southside, Vice City Phil's Ammu-Nation gun store (Expanded stock)",
-       "meta": "Map"
-      },
-      {
-       "title": "Balsero",
-       "meta": "Black Eagle gun store (Expanded stock)"
-      },
-      {
-       "title": "Stockyard, Vice City",
-       "meta": "Iron & Oak gun store (Expanded stock)"
-      },
-      {
-       "title": "Ocean Beach, Vice Beach",
-       "meta": "Prestige Firearms gun store (Expanded stock)"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Missions",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Gear Up",
-       "meta": "Chapter 1",
-       "ref": [
-        "missions",
-        "gear-up"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Attachments and prices",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "35 attachments, $160 to $2,100."
+      "title": "Missions",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Gear Up",
+              "meta": "Chapter 1",
+              "ref": [
+                "missions",
+                "gear-up"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
-     "t": "groups",
-     "items": [
-      {
-       "name": "Optics",
-       "count": 11,
-       "rows": [
-        [
-         "Stiff Tip Micro",
-         "$300"
-        ],
-        [
-         "Flexor Micro",
-         "$330"
-        ],
-        [
-         "Brighthour Micro",
-         "$360"
-        ],
-        [
-         "Convert Micro",
-         "$390"
-        ],
-        [
-         "Stiff Tip Red Dot",
-         "$520"
-        ],
-        [
-         "Flexor Red Dot",
-         "$550"
-        ],
-        [
-         "Convert Holo",
-         "$560"
-        ],
-        [
-         "Brighthour Holo",
-         "$610"
-        ],
-        [
-         "Stiff Tip Ranger",
-         "$640"
-        ],
-        [
-         "Flexor 2× Fixed Zoom",
-         "$1,150"
-        ]
-       ]
-      },
-      {
-       "name": "Iron Sights",
-       "count": 1,
-       "rows": [
-        [
-         "Standard",
-         "$160"
-        ]
-       ]
-      },
-      {
-       "name": "Magazines",
-       "count": 2,
-       "rows": [
-        [
-         "100-Round",
-         "$470"
-        ],
-        [
-         "200-Round",
-         "$520"
-        ]
-       ]
-      },
-      {
-       "name": "Muzzles & Suppressors",
-       "count": 7,
-       "rows": [
-        [
-         "AdB Flash Hider",
-         "$380"
-        ],
-        [
-         "Duke Flash Hider",
-         "$410"
-        ],
-        [
-         "Deever Tech Muzzle Brake",
-         "$460"
-        ],
-        [
-         "Aftermath Muzzle Brake",
-         "$480"
-        ],
-        [
-         "LAB Compensator",
-         "$550"
-        ],
-        [
-         "Aftermath Suppressor",
-         "$1,800"
-        ],
-        [
-         "Deever Tech Suppressor",
-         "$2,100"
-        ]
-       ]
-      },
-      {
-       "name": "Barrels",
-       "count": 2,
-       "rows": [
-        [
-         "18.5\" Standard",
-         "$700"
-        ],
-        [
-         "14.5\" Short",
-         "$750"
-        ]
-       ]
-      },
-      {
-       "name": "Stocks",
-       "count": 2,
-       "rows": [
-        [
-         "Standard",
-         "$350"
-        ],
-        [
-         "Light",
-         "$400"
-        ]
-       ]
-      },
-      {
-       "name": "Foregrips",
-       "count": 4,
-       "rows": [
-        [
-         "Treadbound Compact",
-         "$200"
-        ],
-        [
-         "Alpha Defense Compact",
-         "$250"
-        ],
-        [
-         "Treadbound Tactical",
-         "$300"
-        ],
-        [
-         "Aftermath Tactical",
-         "$350"
-        ]
-       ]
-      },
-      {
-       "name": "Lights",
-       "count": 2,
-       "rows": [
-        [
-         "Brighthour Tactical",
-         "$260"
-        ],
-        [
-         "Aftermath Tactical",
-         "$300"
-        ]
-       ]
-      },
-      {
-       "name": "Pistol Grips",
-       "count": 1,
-       "rows": [
-        [
-         "Standard",
-         "$160"
-        ]
-       ]
-      },
-      {
-       "name": "Frames",
-       "count": 1,
-       "rows": [
-        [
-         "Standard",
-         "$330"
-        ]
-       ]
-      },
-      {
-       "name": "Handguards",
-       "count": 1,
-       "rows": [
-        [
-         "Standard",
-         "$300"
-        ]
-       ]
-      },
-      {
-       "name": "Bolts",
-       "count": 1,
-       "rows": [
-        [
-         "Standard",
-         "$220"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Is the AdB M350 good in GTA 6?",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "It ranks 3 of 3 machine guns on the in-game bars, with a score of 5.2 out of 10. The best is the Mercenary LMG 6 at 5.6. See the full ranking: best machine gun in GTA 6."
-    }
-   ]
-  },
-  {
-   "title": "Where it ranks",
-   "blocks": [
-    {
-     "t": "table",
-     "head": [
-      "List",
-      "Tier",
-      "Place"
-     ],
-     "rows": [
-      [
-       "Highest damage machine guns",
-       "C",
-       "#3 of 3"
-      ],
-      [
-       "Most accurate machine guns",
-       "B",
-       "#2 of 3"
-      ],
-      [
-       "Longest range machine guns",
-       "C",
-       "#3 of 3"
-      ],
-      [
-       "Biggest magazine machine guns",
-       "S",
-       "#1 of 3"
-      ],
-      [
-       "Cheapest guns",
-       "D",
-       "#74 of 78"
-      ],
-      [
-       "Highest damage weapons",
-       "B",
-       "#51 of 155"
-      ],
-      [
-       "Most accurate weapons",
-       "D",
-       "#151 of 155"
-      ],
-      [
-       "Longest range weapons",
-       "A",
-       "#40 of 155"
-      ],
-      [
-       "Weapons with the biggest magazine",
-       "S",
-       "#1 of 146"
+      "title": "Attachments and prices",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "35 attachments, $160 to $2,100."
+        },
+        {
+          "t": "groups",
+          "items": [
+            {
+              "name": "Optics",
+              "count": 11,
+              "rows": [
+                [
+                  "Stiff Tip Micro",
+                  "$300"
+                ],
+                [
+                  "Flexor Micro",
+                  "$330"
+                ],
+                [
+                  "Brighthour Micro",
+                  "$360"
+                ],
+                [
+                  "Convert Micro",
+                  "$390"
+                ],
+                [
+                  "Stiff Tip Red Dot",
+                  "$520"
+                ],
+                [
+                  "Flexor Red Dot",
+                  "$550"
+                ],
+                [
+                  "Convert Holo",
+                  "$560"
+                ],
+                [
+                  "Brighthour Holo",
+                  "$610"
+                ],
+                [
+                  "Stiff Tip Ranger",
+                  "$640"
+                ],
+                [
+                  "Flexor 2× Fixed Zoom",
+                  "$1,150"
+                ]
+              ]
+            },
+            {
+              "name": "Iron Sights",
+              "count": 1,
+              "rows": [
+                [
+                  "Standard",
+                  "$160"
+                ]
+              ]
+            },
+            {
+              "name": "Magazines",
+              "count": 2,
+              "rows": [
+                [
+                  "100-Round",
+                  "$470"
+                ],
+                [
+                  "200-Round",
+                  "$520"
+                ]
+              ]
+            },
+            {
+              "name": "Muzzles & Suppressors",
+              "count": 7,
+              "rows": [
+                [
+                  "AdB Flash Hider",
+                  "$380"
+                ],
+                [
+                  "Duke Flash Hider",
+                  "$410"
+                ],
+                [
+                  "Deever Tech Muzzle Brake",
+                  "$460"
+                ],
+                [
+                  "Aftermath Muzzle Brake",
+                  "$480"
+                ],
+                [
+                  "LAB Compensator",
+                  "$550"
+                ],
+                [
+                  "Aftermath Suppressor",
+                  "$1,800"
+                ],
+                [
+                  "Deever Tech Suppressor",
+                  "$2,100"
+                ]
+              ]
+            },
+            {
+              "name": "Barrels",
+              "count": 2,
+              "rows": [
+                [
+                  "18.5\" Standard",
+                  "$700"
+                ],
+                [
+                  "14.5\" Short",
+                  "$750"
+                ]
+              ]
+            },
+            {
+              "name": "Stocks",
+              "count": 2,
+              "rows": [
+                [
+                  "Standard",
+                  "$350"
+                ],
+                [
+                  "Light",
+                  "$400"
+                ]
+              ]
+            },
+            {
+              "name": "Foregrips",
+              "count": 4,
+              "rows": [
+                [
+                  "Treadbound Compact",
+                  "$200"
+                ],
+                [
+                  "Alpha Defense Compact",
+                  "$250"
+                ],
+                [
+                  "Treadbound Tactical",
+                  "$300"
+                ],
+                [
+                  "Aftermath Tactical",
+                  "$350"
+                ]
+              ]
+            },
+            {
+              "name": "Lights",
+              "count": 2,
+              "rows": [
+                [
+                  "Brighthour Tactical",
+                  "$260"
+                ],
+                [
+                  "Aftermath Tactical",
+                  "$300"
+                ]
+              ]
+            },
+            {
+              "name": "Pistol Grips",
+              "count": 1,
+              "rows": [
+                [
+                  "Standard",
+                  "$160"
+                ]
+              ]
+            },
+            {
+              "name": "Frames",
+              "count": 1,
+              "rows": [
+                [
+                  "Standard",
+                  "$330"
+                ]
+              ]
+            },
+            {
+              "name": "Handguards",
+              "count": 1,
+              "rows": [
+                [
+                  "Standard",
+                  "$300"
+                ]
+              ]
+            },
+            {
+              "name": "Bolts",
+              "count": 1,
+              "rows": [
+                [
+                  "Standard",
+                  "$220"
+                ]
+              ]
+            }
+          ]
+        }
       ]
-     ],
-     "refs": {}
-    }
-   ]
-  },
-  {
-   "title": "Details",
-   "blocks": [
+    },
     {
-     "t": "facts",
-     "items": [
-      [
-       "Class",
-       "Machine Gun"
-      ],
-      [
-       "Maker",
-       "Armurerie De Belgique"
-      ],
-      [
-       "Fire mode",
-       "Full auto, longarm slot"
-      ],
-      [
-       "Price",
-       "$10,000"
-      ],
-      [
-       "Clip size",
-       "100"
-      ],
-      [
-       "Real life",
-       "FN Minimi / M249"
+      "title": "Is the AdB M350 good in GTA 6?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "It ranks 3 of 3 machine guns on the in-game bars, with a score of 5.2 out of 10. The best is the Mercenary LMG 6 at 5.6. See the full ranking: best machine gun in GTA 6."
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Head to head",
-   "blocks": [
+    },
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Goodwin LMG 6 vs AdB M350"
-      },
-      {
-       "title": "AdB M350 vs Mercenary LMG 6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "AdB M350 questions",
-   "blocks": [
+      "title": "Where it ranks",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "List",
+            "Tier",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Highest damage machine guns",
+              "C",
+              "#3 of 3"
+            ],
+            [
+              "Most accurate machine guns",
+              "B",
+              "#2 of 3"
+            ],
+            [
+              "Longest range machine guns",
+              "C",
+              "#3 of 3"
+            ],
+            [
+              "Biggest magazine machine guns",
+              "S",
+              "#1 of 3"
+            ],
+            [
+              "Cheapest guns",
+              "D",
+              "#74 of 78"
+            ],
+            [
+              "Highest damage weapons",
+              "B",
+              "#51 of 155"
+            ],
+            [
+              "Most accurate weapons",
+              "D",
+              "#151 of 155"
+            ],
+            [
+              "Longest range weapons",
+              "A",
+              "#40 of 155"
+            ],
+            [
+              "Weapons with the biggest magazine",
+              "S",
+              "#1 of 146"
+            ]
+          ],
+          "refs": {}
+        }
+      ]
+    },
     {
-     "t": "qa",
-     "items": [
-      {
-       "q": "How much does the AdB M350 cost?",
-       "a": "It costs $10,000, which is under the machine gun class average of $12,625."
-      },
-      {
-       "q": "Where can you get the AdB M350?",
-       "a": "Buy it at Expanded stock gun stores such as Big Shots in Hamlet or Woodhatch in Capri. It also drops from Booker's body after you kill him."
-      }
-     ]
+      "title": "Details",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Class",
+              "Machine Gun"
+            ],
+            [
+              "Maker",
+              "Armurerie De Belgique"
+            ],
+            [
+              "Fire mode",
+              "Full auto, longarm slot"
+            ],
+            [
+              "Price",
+              "$10,000"
+            ],
+            [
+              "Clip size",
+              "100"
+            ],
+            [
+              "Real life",
+              "FN Minimi / M249"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Head to head",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Goodwin LMG 6 vs AdB M350"
+            },
+            {
+              "title": "AdB M350 vs Mercenary LMG 6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AdB M350 questions",
+      "blocks": [
+        {
+          "t": "qa",
+          "items": [
+            {
+              "q": "How much does the AdB M350 cost?",
+              "a": "It costs $10,000, which is under the machine gun class average of $12,625."
+            },
+            {
+              "q": "Where can you get the AdB M350?",
+              "a": "Buy it at Expanded stock gun stores such as Big Shots in Hamlet or Woodhatch in Capri. It also drops from Booker's body after you kill him."
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Gun Digest: The Guns Of Grand Theft Auto VI",
-   "url": "https://gundigest.com/article/guns-of-gta-6"
-  },
-  {
-   "name": "IGN: Machine Guns - GTA 6 Guide",
-   "url": "https://www.ign.com/wikis/gta-6/Machine_Guns"
-  },
-  {
-   "name": "Dexerto: GTA 6 Weapons wiki (per-weapon pages)",
-   "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
-  },
-  {
-   "name": "GTABase: ADB M350 | GTA 6 Weapon Stats & How To Get",
-   "url": "https://www.gtabase.com/weapons/gta-6/combat-mg"
-  },
-  {
-   "name": "Nyopus: Every GTA 6 weapon: maker, real-life model, magazine and price",
-   "url": "https://nyopus.com/blog/gta-6-weapons"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "Gun Digest: The Guns Of Grand Theft Auto VI",
+      "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+      "name": "IGN: Machine Guns - GTA 6 Guide",
+      "url": "https://www.ign.com/wikis/gta-6/Machine_Guns"
+    },
+    {
+      "name": "Dexerto: GTA 6 Weapons wiki (per-weapon pages)",
+      "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+      "name": "GTABase: ADB M350 | GTA 6 Weapon Stats & How To Get",
+      "url": "https://www.gtabase.com/weapons/gta-6/combat-mg"
+    },
+    {
+      "name": "Nyopus: Every GTA 6 weapon: maker, real-life model, magazine and price",
+      "url": "https://nyopus.com/blog/gta-6-weapons"
+    },
+    {
+      "name": "GTA Playbook: recorded Story Mode shop prices",
+      "url": "https://gtaplaybook.com/gta6/guides/buying-weapons-and-ammo/"
+    }
+  ]
 }
