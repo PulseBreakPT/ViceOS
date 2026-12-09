@@ -235,7 +235,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   ) : null;
   const leadBlock = ["cheats", "radio", "news", "guides", "locations", "outfits"].includes(category);
   const cover = !e.masked && !block && !rec?.gallery?.length && e.image;
-  const hasSidebar = Boolean((block && specs) || facets.length || links.length || areas.length || e.masked);
+  const hasSidebar = Boolean(vehicle || (block && specs) || facets.length || links.length || areas.length || e.masked);
   const lane = vehicle ? (
     <div className="grid gap-[calc(var(--u)*5)]" data-testid="vehicle-editorial">
       {gallery.length > 0 ? (
