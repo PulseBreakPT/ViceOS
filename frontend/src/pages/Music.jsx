@@ -40,6 +40,29 @@ const Record = ({ rec, id, eyebrow, children }) => (
   </section>
 );
 
+const scoreListeningParty = {
+  startsAt: "2026-12-11T16:00:00Z",
+  event: "https://etjusticepourtous.bandcamp.com/merch/grand-theft-auto-vi-original-score-by-justice-listening-party",
+  album: "https://etjusticepourtous.bandcamp.com/album/grand-theft-auto-vi-original-score-by-justice",
+};
+
+function ScoreListeningParty() {
+  const started = Date.now() >= Date.parse(scoreListeningParty.startsAt);
+  return (
+    <aside className="card rec-sec mt-[calc(var(--u)*6)] max-w-[60rem]" aria-labelledby="score-listening-party" data-testid="music-score-listening-party">
+      <h3 id="score-listening-party" className="h3">Justice on Bandcamp</h3>
+      <p className="body soft m-0 max-w-[62ch]">
+        {started ? "The score’s release-day listening party was scheduled for " : "Justice’s original score has a free listening party on "}
+        <time dateTime={scoreListeningParty.startsAt}>11 December 2026 at 16:00 UTC</time>.
+        {" Pedro Winter was announced as the host of the live chat during playback."}
+      </p>
+      <ReferenceLink className="credit xs inline-block mt-2" href={started ? scoreListeningParty.album : scoreListeningParty.event} target="_blank" rel="noopener noreferrer">
+        {started ? "Original score on Bandcamp" : "Listening party on Bandcamp"}
+      </ReferenceLink>
+    </aside>
+  );
+}
+
 const Track = ({ n, title, sub, href, tag, id }) => {
   const body = (
     <>
@@ -149,6 +172,7 @@ export default function Music({ route }) {
         </Record>
 
         <Record rec={score} id="score" eyebrow={`${score.artist} · ${score.release}`}>
+          <ScoreListeningParty />
           <div className="mt-[calc(var(--u)*10)] max-w-[60rem]">
             <SectionHead title="Singles" count={score.singles.length} />
             <div className="grid gap-2">
