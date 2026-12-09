@@ -1,0 +1,53 @@
+{
+  "key": "gangs",
+  "slug": "san4san",
+  "name": "San4San",
+  "kicker": "Vice City organization",
+  "summary": "The gold S4S pendant is one way to spot San4San's initials in Vice City. Rockstar singled it out in the caption for its Vice City 19 screenshot.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games: Launch Gallery",
+    "url": "https://www.rockstargames.com/VI/launch-gallery"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "The S4S pendant",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the launch image, the pendant hangs against the man's dark jacket beside a dog in a matching gold collar. The caption identifies the lettering but not the man. The picture is a reference for the group's insignia, not a confirmed portrait of a named character.",
+          "claim_source": {
+            "name": "Rockstar Games: Launch Gallery",
+            "url": "https://www.rockstargames.com/VI/launch-gallery",
+            "status": "official",
+            "locus": "Vice City 19 screenshot caption"
+          }
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/VI/_next/static/media/Vice_City_19.01ow62.xq.64i.jpg",
+      "alt": "An unnamed man wearing a gold S4S pendant beside a dog in Rockstar's Vice City 19 screenshot.",
+      "credit": "Image © Rockstar Games"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games: Launch Gallery",
+      "url": "https://www.rockstargames.com/VI/launch-gallery"
+    },
+    {
+      "name": "GTAVI Fan Hub: San4San media cross-reference",
+      "url": "https://gtavi.si/graph/san4san/"
+    },
+    {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    }
+  ]
+}
