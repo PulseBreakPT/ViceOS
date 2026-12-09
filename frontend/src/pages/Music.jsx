@@ -23,9 +23,15 @@ const Record = ({ rec, id, eyebrow, children }) => (
             {rec.description.map((p) => <p key={p.slice(0, 32)} className="body m-0 max-w-[58ch]">{p}</p>)}
           </div>
           <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*6)]">
-            <a className="btn" href={rec.listen} target="_blank" rel="noopener noreferrer" data-testid={`music-${id}-listen`}>Listen <ArrowUpRight aria-hidden="true" /></a>
+            <a className="btn" href={rec.listen} target="_blank" rel="noopener noreferrer" data-testid={`music-${id}-listen`}>{rec.action || "Listen"} <ArrowUpRight aria-hidden="true" /></a>
             <a className="btn btn--ghost" href={rec.shop} target="_blank" rel="noopener noreferrer" data-testid={`music-${id}-shop`}>Shop <ArrowUpRight aria-hidden="true" /></a>
           </div>
+          {rec.formats?.length > 0 && (
+            <div className="flex flex-wrap gap-2 mt-4" aria-label="Official physical formats" data-testid={`music-${id}-formats`}>
+              {rec.formats.map(({ label, href }) => <a key={href} className="chip no-underline" href={href} target="_blank" rel="noopener noreferrer">{label} <ArrowUpRight className="w-3 h-3" aria-hidden="true" /></a>)}
+            </div>
+          )}
+          {rec.announcement && <a className="credit inline-block mt-4" href={rec.announcement} target="_blank" rel="noopener noreferrer">Rockstar’s release announcement</a>}
         </div>
       </div>
     </div>
@@ -52,9 +58,11 @@ export default function Music({ route }) {
   const { data: off } = useApi("/official");
   const { data: page } = useApi("/page?path=%2Fmusic");
   const [all, setAll] = useState(false);
+  const [edition, setEdition] = useState("all");
   if (!off) return <div className="wrap page-head pb-24" data-testid="music-loading"><div className="skeleton h-[60vh]" /></div>;
   const { album, score, radio } = off;
-  const tracks = all ? album.tracks : album.tracks.slice(0, 12);
+  const filtered = album.tracks.filter(t => edition === "all" || isDeluxe(t) === (edition === "bonus"));
+  const tracks = all ? filtered : filtered.slice(0, 12);
   return (
     <div data-testid="music-page">
       <header className="hero hero--short">
@@ -111,13 +119,18 @@ export default function Music({ route }) {
 
         <Record rec={album} id="album" eyebrow="Soundtrack">
           <div className="mt-[calc(var(--u)*10)] max-w-[60rem]">
-            <SectionHead title="Tracklist" count={album.tracks.length} />
+            <SectionHead title="Tracklist" count={filtered.length} />
+            <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="Album edition">
+              {[["all", "All tracks"], ["standard", "Standard"], ["bonus", "Deluxe bonus"]].map(([key, label]) => (
+                <button key={key} type="button" className={edition === key ? "chip chip--on" : "chip"} aria-pressed={edition === key} onClick={() => { setEdition(key); setAll(false); }}>{label}</button>
+              ))}
+            </div>
             <div className="grid gap-2" data-testid="music-tracklist">
               {tracks.map((t) => <Track key={`${t.n}-${t.title}`} n={t.n} title={t.title} sub={t.artist} href={t.href} tag={isDeluxe(t) ? "Bonus" : null} id={`music-track-${t.n}`} />)}
             </div>
-            {album.tracks.length > 12 && (
+            {filtered.length > 12 && (
               <button type="button" className="btn btn--ghost mt-[calc(var(--u)*5)]" onClick={() => setAll((v) => !v)} aria-expanded={all} data-testid="music-tracklist-toggle">
-                {all ? "Show fewer tracks" : `Show all ${album.tracks.length} tracks`}
+                {all ? "Show fewer tracks" : `Show all ${filtered.length} tracks`}
               </button>
             )}
           </div>
