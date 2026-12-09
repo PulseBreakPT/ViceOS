@@ -51,5 +51,5 @@ export const TEMPLATE_ICONS = {
   tracker: ListChecks, checklist: ListChecks, dashboard: LayoutDashboard, collections: FolderHeart, "progress-compare": Scale, answers: CircleHelp, editions: Package,
   online: Globe, story: Clapperboard, walkthrough: Footprints, chapters: BookMarked, songs: Disc3, music: Music, media: Image, quiz: Brain, trivia: Brain,
   daily: CalendarDays, truefalse: Dices, leaderboards: Trophy, favorites: Heart, history: History, settings: Settings, notifications: Bell, saved: Bookmark,
-  stats: BarChart3, profile: User, article: FileText, coverage: Network, about: Info,
+  stats: BarChart3, "game-statistics": BarChart3, profile: User, article: FileText, coverage: Network, about: Info,
 };

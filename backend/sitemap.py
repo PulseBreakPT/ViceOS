@@ -51,6 +51,7 @@ r("/secrets/easter-eggs", "Easter Eggs", "map", "catalog", "References and in-jo
 r("/activities", "Activities", "map", "catalog", "Races, stunts, hunting, fishing, drone trials and everything else to do.", entity="activities")
 # ---- PROGRESS
 r("/progress", "Progress Dashboard", "progress", "dashboard", "Your save at a glance. Everything here is stored on this device.")
+r("/gta6-statistics", "GTA6 statistics", "progress", "game-statistics", "Explore the numbers behind Leonida: characters, vehicles, collectibles, locations, customization and game assets.", related=["/garage/vehicles", "/garage/weapons", "/wildlife", "/collectibles"])
 r("/track", "100% Checklist", "progress", "tracker", "Tick off every mission, trophy, challenge and collectible pin in the database.")
 r("/collectibles", "Collectibles", "progress", "catalog", "Every collectible set, counted and pinned on the map.", entity="collectibles")
 r("/collectibles/collectible-cards", "Collectible Cards", "progress", "detail", "Every collectible card pin.", fixed=["collectibles", "card"])
