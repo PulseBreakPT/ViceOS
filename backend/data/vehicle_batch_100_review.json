@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "game": "gta-vi",
+  "source": "https://leonidabay.com/datos/vehiculos.json",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "revision": "2026-12-08",
+  "sha256": "9413b544f6b03388891eacf505a49327571ef7c5e69bc29edc82963cb2b8d92f",
+  "secondary_sha256": "3606c7bd714db1f0ec6b2b82c1923486c22ad4948826370ca6cb9dbda0b814d8",
+  "eligible": 145,
+  "skipped": {
+    "ambiguous_or_unmatched": 131,
+    "spoiler_variant_or_unverified": 278
+  },
+  "reviewed_at": "2026-12-09",
+  "stage_commit": "b51bc119cb58da654120212de4c096229aa9facb",
+  "stage_run": 48292986608,
+  "scope": "100 existing non-spoiler model identities, not new catalogue entities; adapted CC BY 4.0 reference data; no measured performance data, artwork, guaranteed coordinates or purchase/sale prices.",
+  "records": [
+    {
+      "slug": "albany-cavalcade-xl",
+      "source_url": "https://leonidabay.com/en/vehicles/cavalcade-xl",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/albany-cavalcade-xl/",
+      "registration_present": true
+    },
+    {
+      "slug": "albany-primo",
+      "source_url": "https://leonidabay.com/en/vehicles/primo",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/albany-primo/",
+      "registration_present": true
+    },
+    {
+      "slug": "albany-v-str",
+      "source_url": "https://leonidabay.com/en/vehicles/v-str",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/albany-v-str/",
+      "registration_present": true
+    },
+    {
+      "slug": "benefactor-dubsta",
+      "source_url": "https://leonidabay.com/en/vehicles/dubsta",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/benefactor-dubsta/",
+      "registration_present": true
+    },
+    {
+      "slug": "benefactor-schafter-s",
+      "source_url": "https://leonidabay.com/en/vehicles/schafter-s",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/benefactor-schafter-s/",
+      "registration_present": true
+    },
+    {
+      "slug": "benefactor-schafter-v12",
+      "source_url": "https://leonidabay.com/en/vehicles/schafter-v12",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/benefactor-schafter-v12/",
+      "registration_present": true
+    },
+    {
+      "slug": "benefactor-xls",
+      "source_url": "https://leonidabay.com/en/vehicles/xls",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/benefactor-xls/",
+      "registration_present": true
+    },
+    {
+      "slug": "bf-greta",
+      "source_url": "https://leonidabay.com/en/vehicles/greta",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/bf-greta/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-banshee",
+      "source_url": "https://leonidabay.com/en/vehicles/banshee",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/bravado-banshee/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-bison",
+      "source_url": "https://leonidabay.com/en/vehicles/bison",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/bravado-bison/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-bison-1800",
+      "source_url": "https://leonidabay.com/en/vehicles/bison-1800",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/bravado-bison-1800/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-bison-3800",
+      "source_url": "https://leonidabay.com/en/vehicles/bison-3800",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/bravado-bison-3800/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-bogan",
+      "source_url": "https://leonidabay.com/en/vehicles/bogan",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/bravado-bogan/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-dorado",
+      "source_url": "https://leonidabay.com/en/vehicles/dorado",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/bravado-dorado/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-gauntlet-hellfire",
+      "source_url": "https://leonidabay.com/en/vehicles/gauntlet-hellfire",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/bravado-gauntlet-hellfire/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-gresley-xt",
+      "source_url": "https://leonidabay.com/en/vehicles/gresley-xt",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/bravado-gresley-xt/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-sojourn",
+      "source_url": "https://leonidabay.com/en/vehicles/sojourn",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/bravado-sojourn/",
+      "registration_present": true
+    },
+    {
+      "slug": "bravado-swamp-blaster",
+      "source_url": "https://leonidabay.com/en/vehicles/swamp-blaster",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/bravado-swamp-blaster/",
+      "registration_present": true
+    },
+    {
+      "slug": "brute-boxville",
+      "source_url": "https://leonidabay.com/en/vehicles/boxville",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/brute-boxville/",
+      "registration_present": true
+    },
+    {
+      "slug": "canis-kamacho",
+      "source_url": "https://leonidabay.com/en/vehicles/kamacho",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/canis-kamacho/",
+      "registration_present": true
+    },
+    {
+      "slug": "canis-mesa",
+      "source_url": "https://leonidabay.com/en/vehicles/mesa",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/canis-mesa/",
+      "registration_present": true
+    },
+    {
+      "slug": "coil-raiden",
+      "source_url": "https://leonidabay.com/en/vehicles/raiden",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/coil-raiden/",
+      "registration_present": true
+    },
+    {
+      "slug": "declasse-akane",
+      "source_url": "https://leonidabay.com/en/vehicles/akane",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/declasse-akane/",
+      "registration_present": true
+    },
+    {
+      "slug": "declasse-vigero-zx-convertible",
+      "source_url": "https://leonidabay.com/en/vehicles/vigero-zx-convertible",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/declasse-vigero-zx-convertible/",
+      "registration_present": true
+    },
+    {
+      "slug": "declasse-yosemite-1500",
+      "source_url": "https://leonidabay.com/en/vehicles/yosemite-1500",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/declasse-yosemite-1500/",
+      "registration_present": true
+    },
+    {
+      "slug": "dinka-chavos-xs",
+      "source_url": "https://leonidabay.com/en/vehicles/chavos-xs",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/dinka-chavos-xs/",
+      "registration_present": true
+    },
+    {
+      "slug": "dinka-double-t",
+      "source_url": "https://leonidabay.com/en/vehicles/double-t",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/dinka-double-t/",
+      "registration_present": true
+    },
+    {
+      "slug": "dinka-sugoi",
+      "source_url": "https://leonidabay.com/en/vehicles/sugoi",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/dinka-sugoi/",
+      "registration_present": true
+    },
+    {
+      "slug": "dinka-verus",
+      "source_url": "https://leonidabay.com/en/vehicles/verus",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/dinka-verus/",
+      "registration_present": true
+    },
+    {
+      "slug": "dundreary-landstalker-xl",
+      "source_url": "https://leonidabay.com/en/vehicles/landstalker-xl",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/dundreary-landstalker-xl/",
+      "registration_present": true
+    },
+    {
+      "slug": "emperor-vectre",
+      "source_url": "https://leonidabay.com/en/vehicles/vectre",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/emperor-vectre/",
+      "registration_present": true
+    },
+    {
+      "slug": "fathom-fr36",
+      "source_url": "https://leonidabay.com/en/vehicles/fr36",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/fathom-fr36/",
+      "registration_present": true
+    },
+    {
+      "slug": "gallivanter-baller-st-d",
+      "source_url": "https://leonidabay.com/en/vehicles/baller-st-d",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/gallivanter-baller-st-d/",
+      "registration_present": true
+    },
+    {
+      "slug": "grotti-carbonizzare",
+      "source_url": "https://leonidabay.com/en/vehicles/carbonizzare",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/grotti-carbonizzare/",
+      "registration_present": true
+    },
+    {
+      "slug": "grotti-itali-rsx",
+      "source_url": "https://leonidabay.com/en/vehicles/itali-rsx",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/grotti-itali-rsx/",
+      "registration_present": true
+    },
+    {
+      "slug": "karin-allander",
+      "source_url": "https://leonidabay.com/en/vehicles/allander",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/karin-allander/",
+      "registration_present": true
+    },
+    {
+      "slug": "karin-asterope-gz",
+      "source_url": "https://leonidabay.com/en/vehicles/asterope-gz",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/karin-asterope-gz/",
+      "registration_present": true
+    },
+    {
+      "slug": "karin-intruder",
+      "source_url": "https://leonidabay.com/en/vehicles/intruder",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/karin-intruder/",
+      "registration_present": true
+    },
+    {
+      "slug": "karin-vivanite",
+      "source_url": "https://leonidabay.com/en/vehicles/vivanite",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/karin-vivanite/",
+      "registration_present": true
+    },
+    {
+      "slug": "maibatsu-boomazoom",
+      "source_url": "https://leonidabay.com/en/vehicles/boomazoom",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/maibatsu-boomazoom/",
+      "registration_present": true
+    },
+    {
+      "slug": "maibatsu-manchez",
+      "source_url": "https://leonidabay.com/en/vehicles/manchez",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/maibatsu-manchez/",
+      "registration_present": true
+    },
+    {
+      "slug": "maibatsu-penumbra",
+      "source_url": "https://leonidabay.com/en/vehicles/penumbra",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/maibatsu-penumbra/",
+      "registration_present": true
+    },
+    {
+      "slug": "maibatsu-sanchez",
+      "source_url": "https://leonidabay.com/en/vehicles/sanchez",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/maibatsu-sanchez/",
+      "registration_present": true
+    },
+    {
+      "slug": "mer-can-blast",
+      "source_url": "https://leonidabay.com/en/vehicles/blast",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/mer-can-blast/",
+      "registration_present": true
+    },
+    {
+      "slug": "nagasaki-carbon-rs",
+      "source_url": "https://leonidabay.com/en/vehicles/carbon-rs",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/nagasaki-carbon-rs/",
+      "registration_present": true
+    },
+    {
+      "slug": "nagasaki-nimbe",
+      "source_url": "https://leonidabay.com/en/vehicles/nimbe",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/nagasaki-nimbe/",
+      "registration_present": true
+    },
+    {
+      "slug": "nagasaki-street-blazer",
+      "source_url": "https://leonidabay.com/en/vehicles/blazer-2",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/nagasaki-street-blazer/",
+      "registration_present": true
+    },
+    {
+      "slug": "obey-8f-drafter",
+      "source_url": "https://leonidabay.com/en/vehicles/8f-drafter",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/obey-8f-drafter/",
+      "registration_present": true
+    },
+    {
+      "slug": "obey-animus",
+      "source_url": "https://leonidabay.com/en/vehicles/animus",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/obey-animus/",
+      "registration_present": true
+    },
+    {
+      "slug": "obey-tailgater-s",
+      "source_url": "https://leonidabay.com/en/vehicles/tailgater-s",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/obey-tailgater-s/",
+      "registration_present": true
+    },
+    {
+      "slug": "ocelot-jugular",
+      "source_url": "https://leonidabay.com/en/vehicles/jugular",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/ocelot-jugular/",
+      "registration_present": true
+    },
+    {
+      "slug": "pegassi-tempesta",
+      "source_url": "https://leonidabay.com/en/vehicles/tempesta",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/pegassi-tempesta/",
+      "registration_present": true
+    },
+    {
+      "slug": "pegassi-toros",
+      "source_url": "https://leonidabay.com/en/vehicles/toros",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/pegassi-toros/",
+      "registration_present": true
+    },
+    {
+      "slug": "pegassi-vitello",
+      "source_url": "https://leonidabay.com/en/vehicles/vitello",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/pegassi-vitello/",
+      "registration_present": true
+    },
+    {
+      "slug": "pfister-astron",
+      "source_url": "https://leonidabay.com/en/vehicles/astron",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/pfister-astron/",
+      "registration_present": true
+    },
+    {
+      "slug": "pfister-comet-s2",
+      "source_url": "https://leonidabay.com/en/vehicles/comet-s2",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/pfister-comet-s2/",
+      "registration_present": true
+    },
+    {
+      "slug": "pfister-growler",
+      "source_url": "https://leonidabay.com/en/vehicles/growler",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/pfister-growler/",
+      "registration_present": true
+    },
+    {
+      "slug": "pfister-neon",
+      "source_url": "https://leonidabay.com/en/vehicles/neon",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/pfister-neon/",
+      "registration_present": true
+    },
+    {
+      "slug": "principe-alvino-v1",
+      "source_url": "https://leonidabay.com/en/vehicles/alvino-v1",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/principe-alvino-v1/",
+      "registration_present": true
+    },
+    {
+      "slug": "progen-emerus",
+      "source_url": "https://leonidabay.com/en/vehicles/emerus",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/progen-emerus/",
+      "registration_present": true
+    },
+    {
+      "slug": "taci-ragno",
+      "source_url": "https://leonidabay.com/en/vehicles/ragno",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/taci-ragno/",
+      "registration_present": true
+    },
+    {
+      "slug": "ubermacht-apoc",
+      "source_url": "https://leonidabay.com/en/vehicles/apoc",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/ubermacht-apoc/",
+      "registration_present": true
+    },
+    {
+      "slug": "ubermacht-cypher",
+      "source_url": "https://leonidabay.com/en/vehicles/cypher",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/ubermacht-cypher/",
+      "registration_present": true
+    },
+    {
+      "slug": "ubermacht-rebla-gts",
+      "source_url": "https://leonidabay.com/en/vehicles/rebla-gts",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/ubermacht-rebla-gts/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-aleutian",
+      "source_url": "https://leonidabay.com/en/vehicles/aleutian",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/vapid-aleutian/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-caracara-4x4",
+      "source_url": "https://leonidabay.com/en/vehicles/caracara-4x4",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-caracara-4x4/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-dominator",
+      "source_url": "https://leonidabay.com/en/vehicles/dominator",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-dominator-asp",
+      "source_url": "https://leonidabay.com/en/vehicles/dominator-asp",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator-asp/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-dominator-gt",
+      "source_url": "https://leonidabay.com/en/vehicles/dominator-gt",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator-gt/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-lowline",
+      "source_url": "https://leonidabay.com/en/vehicles/lowline",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/vapid-lowline/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-montagne",
+      "source_url": "https://leonidabay.com/en/vehicles/montagne",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/vapid-montagne/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-montagne-pickup",
+      "source_url": "https://leonidabay.com/en/vehicles/montagne-pickup",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-montagne-pickup/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-montagne-xl",
+      "source_url": "https://leonidabay.com/en/vehicles/montagne-xl",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/vapid-montagne-xl/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-reclaimer",
+      "source_url": "https://leonidabay.com/en/vehicles/reclaimer",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-reclaimer/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-sandking-xl",
+      "source_url": "https://leonidabay.com/en/vehicles/sandking-xl",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-sandking-xl/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-sandking-xt",
+      "source_url": "https://leonidabay.com/en/vehicles/sandking-xt",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-sandking-xt/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-shifter",
+      "source_url": "https://leonidabay.com/en/vehicles/shifter",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/vapid-shifter/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-speedo",
+      "source_url": "https://leonidabay.com/en/vehicles/speedo",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/vapid-speedo/",
+      "registration_present": true
+    },
+    {
+      "slug": "vapid-stanier-g2",
+      "source_url": "https://leonidabay.com/en/vehicles/stanier-g2",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/vapid-stanier-g2/",
+      "registration_present": true
+    },
+    {
+      "slug": "western-zombie-bobber",
+      "source_url": "https://leonidabay.com/en/vehicles/zombie-chopper-2",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/western-zombie-bobber/",
+      "registration_present": true
+    },
+    {
+      "slug": "willard-transient",
+      "source_url": "https://leonidabay.com/en/vehicles/transient",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/willard-transient/",
+      "registration_present": true
+    },
+    {
+      "slug": "benefactor-spritz",
+      "source_url": "https://leonidabay.com/en/vehicles/spritz",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/benefactor-spritz/",
+      "registration_present": false
+    },
+    {
+      "slug": "bombora-s23-ccs",
+      "source_url": "https://leonidabay.com/en/vehicles/s23-ccs",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/bombora-s23-ccs/",
+      "registration_present": false
+    },
+    {
+      "slug": "brute-police-riot",
+      "source_url": "https://leonidabay.com/en/vehicles/police-riot",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/emergency-vehicles/brute-police-riot/",
+      "registration_present": false
+    },
+    {
+      "slug": "buckingham-valkyrie",
+      "source_url": "https://leonidabay.com/en/vehicles/valkyrie",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/military-vehicles/buckingham-valkyrie/",
+      "registration_present": false
+    },
+    {
+      "slug": "buckingham-volatus",
+      "source_url": "https://leonidabay.com/en/vehicles/volatus",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/buckingham-volatus/",
+      "registration_present": false
+    },
+    {
+      "slug": "calder-cb69",
+      "source_url": "https://leonidabay.com/en/vehicles/cb69",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/calder-cb69/",
+      "registration_present": false
+    },
+    {
+      "slug": "calder-dibnah",
+      "source_url": "https://leonidabay.com/en/vehicles/dibnah",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/calder-dibnah/",
+      "registration_present": false
+    },
+    {
+      "slug": "calder-shasa",
+      "source_url": "https://leonidabay.com/en/vehicles/shasa",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/calder-shasa/",
+      "registration_present": false
+    },
+    {
+      "slug": "calder-torlan",
+      "source_url": "https://leonidabay.com/en/vehicles/torlan",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/calder-torlan/",
+      "registration_present": false
+    },
+    {
+      "slug": "calder-yakuruna",
+      "source_url": "https://leonidabay.com/en/vehicles/yakuruna",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/calder-yakuruna/",
+      "registration_present": false
+    },
+    {
+      "slug": "declasse-d7700",
+      "source_url": "https://leonidabay.com/en/vehicles/d7700",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/declasse-d7700/",
+      "registration_present": false
+    },
+    {
+      "slug": "del-perro-erode",
+      "source_url": "https://leonidabay.com/en/vehicles/erode",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/del-perro-erode/",
+      "registration_present": false
+    },
+    {
+      "slug": "dingus-garda",
+      "source_url": "https://leonidabay.com/en/vehicles/garda",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/emergency-vehicles/dingus-garda/",
+      "registration_present": false
+    },
+    {
+      "slug": "dingus-nepa",
+      "source_url": "https://leonidabay.com/en/vehicles/nepa",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/dingus-nepa/",
+      "registration_present": false
+    },
+    {
+      "slug": "hauners-rhino-tank",
+      "source_url": "https://leonidabay.com/en/vehicles/rhino-tank",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/military-vehicles/hauners-rhino-tank/",
+      "registration_present": false
+    },
+    {
+      "slug": "hulls-flatdeck",
+      "source_url": "https://leonidabay.com/en/vehicles/flatdeck",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/hulls-flatdeck/",
+      "registration_present": false
+    },
+    {
+      "slug": "hulls-sea-enchantress",
+      "source_url": "https://leonidabay.com/en/vehicles/sea-enchantress",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/hulls-sea-enchantress/",
+      "registration_present": false
+    },
+    {
+      "slug": "hvy-airtug",
+      "source_url": "https://leonidabay.com/en/vehicles/airtug",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/utility-vehicles/hvy-airtug/",
+      "registration_present": false
+    },
+    {
+      "slug": "hvy-bulldozer",
+      "source_url": "https://leonidabay.com/en/vehicles/bulldozer",
+      "secondary_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/industrial-vehicles/hvy-bulldozer/",
+      "registration_present": false
+    }
+  ],
+  "counts": {
+    "records": 100,
+    "locations": 100,
+    "inspirations": 100,
+    "registration_fees": 81,
+    "secondary_identity_links": 100
+  }
+}

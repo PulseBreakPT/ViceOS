@@ -1,0 +1,191 @@
+{
+  "key": "vehicles",
+  "slug": "bombora-s23-ccs",
+  "name": "Bombora S23 CCS",
+  "status": "community",
+  "checked": "2026-12-09",
+  "summary": "Bombora S23 CCS is catalogued by Leonida Bay in its boats group. Its reported visual reference is Contender 25 Bay.",
+  "source": {
+    "name": "Leonida Bay (CC BY 4.0)",
+    "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+    "licence": "CC BY 4.0"
+  },
+  "verification_note": "Reference data adapted from Leonida Bay, snapshot 2026-12-08; identity also matched to the GTA6Gang index. Neither the location nor registration fee was independently observed by ViceOS. Existing performance stats are unchanged.",
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Overview",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bombora S23 CCS is catalogued by Leonida Bay in its boats group. Its reported visual reference is Contender 25 Bay.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+            "locus": "Vehicle name, manufacturer, editorial group and real-life inspiration",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Design inspiration",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The published comparison for Bombora S23 CCS is Contender 25 Bay. This is a community design attribution, not proof of the fictional vehicle's engine, dimensions or real-world performance.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+            "locus": "Real-life vehicle reference",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where to look",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reference table lists Washington Beach, Key Lento, Watson Bay as places to look for Bombora S23 CCS. These are reported areas; the listing does not establish a guaranteed spawn, exact coordinates, a specific chapter or a method of acquisition.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+            "locus": "Where it appears",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Specifications",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Manufacturer",
+              "Bombora"
+            ],
+            [
+              "Reference group",
+              "Boats"
+            ],
+            [
+              "Reported design reference",
+              "Contender 25 Bay"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The group above follows the source's editorial taxonomy and does not replace the in-game class. Existing game stat bars and measured speed fields remain separate; this source does not supply independent measurements for those fields.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+            "locus": "Manufacturer, grouping, design reference and registration fields",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Leonida Bay: individual vehicle record",
+      "url": "https://leonidabay.com/en/vehicles/s23-ccs"
+    },
+    {
+      "name": "Leonida Bay: licensed dataset",
+      "url": "https://leonidabay.com/datos/vehiculos.json"
+    },
+    {
+      "name": "GTA6Gang: vehicle identity index (CC BY 4.0)",
+      "url": "https://gta6gang.com/pages/gta6-open-data.html"
+    },
+    {
+      "name": "Upstream identity reference indexed by GTA6Gang: Dexerto GTA 6 wiki",
+      "url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/bombora-s23-ccs/"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Leonida Bay · adapted reference data",
+      "url": "https://leonidabay.com/en/open-data",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "GTA6Gang · index and source links",
+      "url": "https://gta6gang.com/pages/gta6-open-data.html",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "Creative Commons Attribution licence",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence": "CC BY 4.0"
+    }
+  ],
+  "field_provenance": {
+    "manufacturer": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+      "locus": "Manufacturer",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Bombora"
+    },
+    "reference grouping": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+      "locus": "Editorial class",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Boats"
+    },
+    "design inspiration (community)": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+      "locus": "Real-life vehicle reference",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Contender 25 Bay"
+    },
+    "reported locations": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/s23-ccs",
+      "locus": "Where it appears",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Washington Beach, Key Lento, Watson Bay"
+    }
+  }
+}

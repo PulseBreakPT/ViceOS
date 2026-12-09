@@ -1,0 +1,225 @@
+{
+  "key": "vehicles",
+  "slug": "vapid-stanier-g2",
+  "name": "Vapid Stanier G2",
+  "status": "community",
+  "checked": "2026-12-09",
+  "summary": "Vapid Stanier G2 is catalogued by Leonida Bay in its sedans & station wagons group. Its reported visual reference is Ford Crown Victoria.",
+  "source": {
+    "name": "Leonida Bay (CC BY 4.0)",
+    "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+    "licence": "CC BY 4.0"
+  },
+  "verification_note": "Reference data adapted from Leonida Bay, snapshot 2026-12-08; identity also matched to the GTA6Gang index. Neither the location nor registration fee was independently observed by ViceOS. Existing performance stats are unchanged.",
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Overview",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Vapid Stanier G2 is catalogued by Leonida Bay in its sedans & station wagons group. Its reported visual reference is Ford Crown Victoria.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+            "locus": "Vehicle name, manufacturer, editorial group and real-life inspiration",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Design inspiration",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The published comparison for Vapid Stanier G2 is Ford Crown Victoria. This is a community design attribution, not proof of the fictional vehicle's engine, dimensions or real-world performance.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+            "locus": "Real-life vehicle reference",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where to look",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reference table lists Hamlet, Balsero as places to look for Vapid Stanier G2. These are reported areas; the listing does not establish a guaranteed spawn, exact coordinates, a specific chapter or a method of acquisition.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+            "locus": "Where it appears",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Registration and ownership",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Leonida Bay reports a registration fee of $3,650 for Vapid Stanier G2. This is a reported in-game registration cost, not a purchase price, resale value or guarantee of availability. Confirm the charge in the game before paying.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+            "locus": "Registration price in game dollars",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Specifications",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Manufacturer",
+              "Vapid"
+            ],
+            [
+              "Reference group",
+              "Sedans & station wagons"
+            ],
+            [
+              "Reported design reference",
+              "Ford Crown Victoria"
+            ],
+            [
+              "Reported registration fee",
+              "$3,650"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The group above follows the source's editorial taxonomy and does not replace the in-game class. Existing game stat bars and measured speed fields remain separate; this source does not supply independent measurements for those fields.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+            "locus": "Manufacturer, grouping, design reference and registration fields",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Leonida Bay: individual vehicle record",
+      "url": "https://leonidabay.com/en/vehicles/stanier-g2"
+    },
+    {
+      "name": "Leonida Bay: licensed dataset",
+      "url": "https://leonidabay.com/datos/vehiculos.json"
+    },
+    {
+      "name": "GTA6Gang: vehicle identity index (CC BY 4.0)",
+      "url": "https://gta6gang.com/pages/gta6-open-data.html"
+    },
+    {
+      "name": "Upstream identity reference indexed by GTA6Gang: Dexerto GTA 6 wiki",
+      "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/vapid-stanier-g2/"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Leonida Bay · adapted reference data",
+      "url": "https://leonidabay.com/en/open-data",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "GTA6Gang · index and source links",
+      "url": "https://gta6gang.com/pages/gta6-open-data.html",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "Creative Commons Attribution licence",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence": "CC BY 4.0"
+    }
+  ],
+  "field_provenance": {
+    "manufacturer": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+      "locus": "Manufacturer",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Vapid"
+    },
+    "reference grouping": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+      "locus": "Editorial class",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Sedans & station wagons"
+    },
+    "design inspiration (community)": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+      "locus": "Real-life vehicle reference",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Ford Crown Victoria"
+    },
+    "reported locations": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+      "locus": "Where it appears",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Hamlet, Balsero"
+    },
+    "reported registration fee": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/stanier-g2",
+      "locus": "Registration price in game dollars",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "$3,650"
+    }
+  }
+}

@@ -282,6 +282,34 @@
       "checked": "2026-12-09",
       "attribution": "Link to the exact publisher page and reviewed claim.",
       "limitation": "Original factual editorial writing only; no bulk reuse or artwork permission."
+    },
+    {
+      "id": "leonida-bay-vehicles",
+      "name": "Leonida Bay vehicle reference table",
+      "url": "https://leonidabay.com/en/open-data",
+      "endpoint": "https://leonidabay.com/datos/vehiculos.json",
+      "policy": "reviewed_import",
+      "checked": "2026-12-09",
+      "revision": "2026-12-08",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "snapshot_sha256": "9413b544f6b03388891eacf505a49327571ef7c5e69bc29edc82963cb2b8d92f",
+      "attribution": "Leonida Bay; link dataset, individual row, and CC BY 4.0; disclose adaptation.",
+      "limitation": "Reported reference facts only. No official confirmation of performance, acquisition guarantees, or rights to artwork."
+    },
+    {
+      "id": "gta6gang-vehicles",
+      "name": "GTA6Gang vehicle identity index",
+      "url": "https://gta6gang.com/pages/gta6-open-data.html",
+      "endpoint": "https://gta6gang.com/data/vehicles.json",
+      "policy": "reviewed_import",
+      "checked": "2026-12-09",
+      "revision": "2026-11-28",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "snapshot_sha256": "3606c7bd714db1f0ec6b2b82c1923486c22ad4948826370ca6cb9dbda0b814d8",
+      "attribution": "GTA6Gang; preserve source links and credit CC BY 4.0.",
+      "limitation": "Only identity grouping, identifiers and source links. Stat numbers, prices, coordinates and artwork expressly excluded."
     }
   ]
 }

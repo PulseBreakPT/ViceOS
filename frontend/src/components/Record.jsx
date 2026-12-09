@@ -30,7 +30,8 @@ export const ClaimSource = ({ value }) => {
   const official = value.status === "official" && url.hostname === "www.rockstargames.com";
   const reported = value.status === "reported" && (
     (url.hostname === "www.powerpyx.com" && /^\/gta-6-[a-z0-9-]+\/$/.test(url.pathname)) ||
-    (url.hostname === "www.gtabase.com" && /^\/(?:gta-6\/vehicles|vehicles\/gta-6)\/[a-z0-9-]+\/?$/.test(url.pathname))
+    (url.hostname === "www.gtabase.com" && /^\/(?:gta-6\/vehicles|vehicles\/gta-6)\/[a-z0-9-]+\/?$/.test(url.pathname)) ||
+    (url.hostname === "leonidabay.com" && /^\/en\/vehicles\/[a-z0-9-]+$/.test(url.pathname))
   );
   if (!official && !reported) return null;
   return (

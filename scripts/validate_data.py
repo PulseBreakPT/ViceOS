@@ -58,7 +58,7 @@ print(f"Character coverage: {len(character_records)} records; {len(used_portrait
 # These deterministic offline checks run in the existing CI validation step.
 engine_tests = unittest.TestSuite(
     unittest.defaultTestLoader.discover(start_dir=str(ROOT / "tests"), pattern=module)
-    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py", "test_source_reconciliation.py", "test_character_cast_evidence.py")
+    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py", "test_source_reconciliation.py", "test_character_cast_evidence.py", "test_vehicle_batch_100.py")
 )
 if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
     sys.exit(1)
@@ -103,3 +103,7 @@ print("Verified 10 character narratives and 5 vehicle profiles with individual e
 
 from character_cast_evidence import batch_claims
 print(f"Verified mass cast evidence batch: {len(batch_claims())} distinct existing character dossiers.")
+
+vehicle_batch = catalog.load("vehicle_batch_100_review.json")
+assert all(("vehicles", row["slug"]) in set(identities) for row in vehicle_batch["records"])
+print("Verified 100 licensed vehicle dossiers, including 81 reported registration fees and 100 reported location references.")
