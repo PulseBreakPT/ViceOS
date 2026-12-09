@@ -60,3 +60,6 @@ Only exact, unambiguous entity matches receive source-labelled sections. Existin
 
 ## Second wave
 Five additional complete snapshots, 1,121 source rows, with original attribution and status preserved. Total: 4,929 rows across 22 datasets, plus the separate ledger and radio review snapshots. Exact identity matching and source-specific coordinates are enforced. No new map pins are created from unverified coordinates. GTA VI HOW facts are staged, not automatically presented as game facts. No new artwork is reused. CI reports linked rows and distinct enriched sheets, separately from raw import totals.
+
+## Consensus-created sheets
+Eight wildlife identities absent from the existing catalogue are now created as individual community sheets only because GTA6Gang and GTA Atlas use the same normalized name and the same stable slug. The engine blocks an addition when an existing name, slug or alias already covers it, or when providers disagree on the identity. The sheets retain both provider references and licences, carry no guessed image or coordinate, and do not present either catalogue as independent primary confirmation.

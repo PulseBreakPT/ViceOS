@@ -310,6 +310,150 @@
       "snapshot_sha256": "3606c7bd714db1f0ec6b2b82c1923486c22ad4948826370ca6cb9dbda0b814d8",
       "attribution": "GTA6Gang; preserve source links and credit CC BY 4.0.",
       "limitation": "Only identity grouping, identifiers and source links. Stat numbers, prices, coordinates and artwork expressly excluded."
+    },
+    {
+      "id": "onlymoisties-native-db",
+      "name": "OnlyMoisties GTA VI Native DB",
+      "url": "https://github.com/OnlyMoisties/gta6-native-db",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link the exact revision and identifier when used for technical research.",
+      "limitation": "Native names and hashes are technical leads, not proof that an entity is accessible or visible to players."
+    },
+    {
+      "id": "leonida-atlas-repo",
+      "name": "Leonida Atlas repository",
+      "url": "https://github.com/lmdatech/gta6-leonida-atlas",
+      "policy": "conditional",
+      "checked": "2026-12-09",
+      "attribution": "Verify the licence and original source for each selected data file.",
+      "limitation": "Repository availability does not establish reuse rights for bundled game data, prose or media. No automatic import enabled."
+    },
+    {
+      "id": "darpan-tracker",
+      "name": "GTA VI Tracker",
+      "url": "https://github.com/darpanarora82/gta6-tracker",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the exact file, revision and upstream evidence before reuse.",
+      "limitation": "Tracker structure is a research lead; claims and media require record-level provenance review."
+    },
+    {
+      "id": "gta6map-repo",
+      "name": "GTA6Map repository",
+      "url": "https://github.com/gta6map/gta6map.github.io",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Credit the exact original map source and licence after coordinate-system review.",
+      "limitation": "No map coordinates, tiles or markers are imported until provenance, licence and conversion rules are established."
+    },
+    {
+      "id": "gta6-text-lang",
+      "name": "GTA VI text and language repository",
+      "url": "https://github.com/psviethoa/gta6-text-lang",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link the exact technical reference when needed for interoperability research.",
+      "limitation": "Do not republish game dialogue, localisation tables or other copyrighted game text."
+    },
+    {
+      "id": "rag-native-db",
+      "name": "GTAVI Native Database",
+      "url": "https://github.com/RAGEngineer/GTAVI-Native-Database",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link the exact revision and native entry for technical research.",
+      "limitation": "Function names and signatures do not establish player-facing content or availability."
+    },
+    {
+      "id": "gta6-hq-repo",
+      "name": "GTA6 HQ repository",
+      "url": "https://github.com/xpbeats00-sudo/gta6-hq",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify each claim against its original source and link that source directly.",
+      "limitation": "Large community compilation; no bulk reuse of prose, images or data without file-specific provenance and permission."
+    },
+    {
+      "id": "openvi-strings",
+      "name": "OpenVI Strings Database",
+      "url": "https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link the exact revision for technical identifier research.",
+      "limitation": "File names and strings are technical evidence only and must not be promoted to confirmed playable entities or republished wholesale."
+    },
+    {
+      "id": "sixng",
+      "name": "SixNG extraction tool",
+      "url": "https://github.com/holdmysocks/SixNG",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Credit the software project when its tooling informs reproducible technical work.",
+      "limitation": "Software licence does not grant rights to extracted game assets, models, textures or metadata."
+    },
+    {
+      "id": "gta6-explorer",
+      "name": "GTA6 Explorer",
+      "url": "https://github.com/HolyRoses/gta6-explorer",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Credit the software project when used for reproducible technical research.",
+      "limitation": "Tool availability does not permit redistribution of extracted game media or establish gameplay claims."
+    },
+    {
+      "id": "radio-simulator",
+      "name": "GTA VI Radio Simulator",
+      "url": "https://github.com/CherryXIV/GTA-VI-RadioSimulator",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify station and track claims against official credits or an independently sourced catalogue.",
+      "limitation": "No audio, artwork or playlist is imported; music rights are separate from the software repository."
+    },
+    {
+      "id": "gta6-save-cli",
+      "name": "GTA6 Save CLI",
+      "url": "https://github.com/appdoze/gta6-save-cli",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Trace every catalogue field to its original upstream source.",
+      "limitation": "An aggregation API is not an independent source and does not transfer upstream data rights."
+    },
+    {
+      "id": "saverift",
+      "name": "SaveRift Ecosystem",
+      "url": "https://github.com/SaveRift/SaveRift-Ecosystem",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Verify the GTA VI subcatalogue, revision and every upstream source before use.",
+      "limitation": "No GTA VI entity import enabled until the relevant catalogue and redistribution terms are reviewed."
+    },
+    {
+      "id": "impact-monitor",
+      "name": "GTA6 Impact Monitor",
+      "url": "https://github.com/DavidAslanyan/gta6-impact-monitor",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Cite the original market or platform dataset behind each statistic.",
+      "limitation": "Launch-impact metrics are contextual research, not in-game entity evidence."
+    },
+    {
+      "id": "port-research",
+      "name": "GTA VI Port Research",
+      "url": "https://github.com/oguzhanozfe/gta-vi-port-research",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Link the exact revision and clearly label technical inference.",
+      "limitation": "Research notes and extracted identifiers cannot confirm player-facing interiors, missions or NPC availability."
+    },
+    {
+      "id": "awesome-reverse-engineering",
+      "name": "Awesome GTA6 Reverse Engineering",
+      "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "policy": "reference_only",
+      "checked": "2026-12-09",
+      "attribution": "Use the directory only to discover and then evaluate the original project.",
+      "limitation": "A curated link list is not a dataset, a licence grant or independent evidence for a game claim."
     }
   ]
 }
