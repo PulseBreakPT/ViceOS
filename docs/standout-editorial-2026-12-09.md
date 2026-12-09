@@ -1,0 +1,5 @@
+# Standout editorial expansion — 9 December 2026
+
+Runtime only: source-described named custom builds are matched to a unique exact normalized base model, with the original collection label verified against the feed. A reciprocal relationship links existing dossiers. The model comparison explains changed in-game bars in prose, not hashes or a spec dump. Unknowns, equal values, ambiguous base names, nonmatching source paths and hidden entries are excluded. Existing articles, galleries and IDs are preserved. No new identities, data exports or image files. Individual links carry visible GTA Town credit. No claimed spawn, price, parts or actual road performance beyond the data.
+
+Pre-commit projection on the existing dated repository snapshot, before authored overlays: {"standouts":278,"baseModels":142,"comparisons":173}. CI checks the real browser normalizer with existing authored JSON records and requires at least 101 variant-specific comparisons. This is not a claim of individually researched complete acquisition guides or a verified deployment. A licensed vehicle export key would allow richer acquisition fields; the public feed does not grant those extra fields.

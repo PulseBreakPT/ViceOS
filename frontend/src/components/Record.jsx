@@ -36,7 +36,7 @@ export const ClaimSource = ({ value }) => {
     (url.hostname === "leonidabay.com" && /^\/en\/vehicles\/[a-z0-9-]+$/.test(url.pathname))
   );
   const town = value.status === "reported" && value.name === "GTA Town" && url.origin === "https://gtatown.com" && !url.search && !url.hash &&
-    /^\/(?:track\/(?:missions|trophies)|challenges)\/[a-z0-9][a-z0-9-]{0,179}$/.test(url.pathname);
+    /^\/(?:track\/(?:missions|trophies)|challenges|garage\/vehicles)\/[a-z0-9][a-z0-9-]{0,179}$/.test(url.pathname);
   if (!official && !reported && !town) return null;
   return (
     <ReferenceLink className="credit xs inline-block mt-2" href={url.href} target="_blank" rel="noopener noreferrer"
