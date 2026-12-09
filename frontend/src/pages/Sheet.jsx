@@ -8,6 +8,7 @@ import { slugify } from "@/lib/categories";
 import { useManifest } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
+import { orderCategoryRecord } from "@/lib/categoryDetail.mjs";
 import { Credit, Empty, Img, Notice, SectionHead, ShareButton, Status } from "@/components/kit";
 import { LinkList, PageHead, RouteCard } from "@/components/Page";
 import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
@@ -127,8 +128,11 @@ export function SheetRecord({ route, slug }) {
   const { page, error } = usePageDoc(route);
   const rec = page?.records?.find((x) => (x.slug || slugify(x.name)) === slug);
   const { data: full } = useApi(rec?.record ? `/records/${route.rkey}/${slug}` : null);
-  const dossier = full?.slug === slug ? full : null;
-  const facts = Object.entries(rec?.fields || {}).filter(([k]) => !(page?.fields || []).includes(k));
+  const dossier = full?.slug === slug ? orderCategoryRecord(full, route.rkey || full.key) : null;
+  const known = (value) => value != null && value !== "" && !/^(unknown|not documented|n\/a|—)$/i.test(String(value).trim());
+  const facts = Object.entries(rec?.fields || {}).filter(([k, v]) => !(page?.fields || []).includes(k) && known(v));
+  const primaryFields = (page?.fields || []).filter(f => known(rec?.fields?.[f]));
+  const gallery = (dossier?.gallery || []).filter(im => (typeof im === "string" ? im : im.src) !== rec?.image);
   usePage(rec ? rec.name : null, route.theme);
   if (!page && !error) return <div className="wrap page-head pb-24"><Loading /></div>;
   if (!rec) {
@@ -151,23 +155,30 @@ export function SheetRecord({ route, slug }) {
         <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">
           {rec.image && <div className="card"><div className="card__media aspect-[16/10]"><Img src={rec.image} w={1280} alt={rec.name} className="absolute inset-0" /></div></div>}
           {rec.record && !dossier && <Loading />}
-          {dossier?.gallery?.length > 0 && (
+          {!rec.image && gallery.length > 0 && <section className="grid gap-3" aria-label="Record cover"><Gallery images={gallery.slice(0, 1)} id={gallery.length === 1 ? "sheet-record-gallery" : "sheet-record-cover"} cols="grid-cols-1" feature={false} /><p className="xs mute m-0">{gallery[0].credit || "Image © Rockstar Games"}</p></section>}
+          <RecordSections rec={dossier} />
+          {gallery.length > (rec.image ? 0 : 1) && (
             <section aria-label="Official record gallery" className="grid gap-3">
-              <Gallery images={dossier.gallery} id="sheet-record-gallery" cols={dossier.gallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
+              <h2 className="h3">Gallery</h2>
+              <Gallery images={rec.image ? gallery : gallery.slice(1)} id="sheet-record-gallery" cols={gallery.length - (rec.image ? 0 : 1) === 1 ? "grid-cols-1" : undefined} feature={false} />
               <p className="xs mute m-0">Image © Rockstar Games</p>
             </section>
           )}
-          <RecordSections rec={dossier} />
         </div>
         <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">
-          <dl className="grid gap-2 m-0" data-testid="record-fields">
-            {(page.fields || []).map((f) => <div key={f} className="field sm"><dt>{f}</dt><dd className={rec.fields?.[f] ? "" : "mute"}>{rec.fields?.[f] || "Unknown"}</dd></div>)}
+          {(primaryFields.length > 0 || facts.length > 0) && <dl className="grid gap-2 m-0" data-testid="record-fields">
+            {primaryFields.map((f) => <div key={f} className="field sm"><dt>{f}</dt><dd>{rec.fields[f]}</dd></div>)}
             {facts.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}
-          </dl>
-          <RecordSource rec={dossier} />
-          {!rec.record && rec.source?.url && <div className="card p-[calc(var(--u)*5)] gap-3"><p className="sm soft m-0">Source for this entry</p><Credit source={rec.source} /></div>}
+          </dl>}
         </aside>
       </div>
+      {(dossier || rec.source?.url) && <footer className="section" data-testid="sheet-record-sources">
+        <h2 className="h2 mb-4">Sources &amp; references</h2>
+        <div className="grid gap-[calc(var(--u)*3)] max-w-[64rem]">
+          <RecordSource rec={dossier} />
+          {!dossier && rec.source?.url && <div className="card p-[calc(var(--u)*5)] gap-3"><p className="sm soft m-0">Source for this entry</p><Credit source={rec.source} /></div>}
+        </div>
+      </footer>}
     </article>
   );
 }
