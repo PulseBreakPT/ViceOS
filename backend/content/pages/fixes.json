@@ -76,6 +76,14 @@
       ]
     },
     {
+      "heading": "23 November 2026 · Launch fixes",
+      "status": "official",
+      "body": [
+        "Rockstar’s launch note reports fixes for crashes, weather that stayed unchanged, and autosaves that did not work correctly. It also covers missing phone calls that could delay story progress or prevent mission content from unlocking.",
+        "Other fixes addressed wanted levels that would not clear, an unusable gym deadlift bar and partners failing to hand over bags for sale to fences. Rockstar did not list a separate build number for these launch fixes."
+      ]
+    },
+    {
       "heading": "About build numbers",
       "status": "official",
       "body": [
@@ -87,6 +95,10 @@
     {
       "name": "Rockstar Support: GTA VI title update notes",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Rockstar Support: GTA VI launch updates",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
     }
   ],
   "records": []
