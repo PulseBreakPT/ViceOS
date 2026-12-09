@@ -1,0 +1,116 @@
+{
+  "key": "challenges",
+  "slug": "rail-tour",
+  "name": "Rail Tour",
+  "kicker": "Exploration",
+  "summary": "Ride at least a mile in each of the five counties within one in-game day, without using skip travel.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Rail Tour walkthrough",
+    "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+    "locus": "Exploration #6: Rail Tour",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Choose a boarding point",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The walkthrough boarded the Amloco Railway at Port Gellhorn or Waning Sands. Both are starting options, not a required pair of stations.",
+          "claim_source": {
+            "name": "PowerPyx: Rail Tour walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+            "locus": "Exploration #6: Rail Tour",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Existing station references",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Port Gellhorn",
+              "ref": [
+                "landmarks",
+                "port-gellhorn-train-station-l538"
+              ],
+              "text": "Kelly County."
+            },
+            {
+              "title": "Waning Sands",
+              "ref": [
+                "landmarks",
+                "train-station-l1915"
+              ],
+              "text": "Leonard County."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stay on the train",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Allow enough in-game time to cross the county boundaries. Stay in your seat until the challenge registers; short rides on separate metro stops do not demonstrate the same continuous journey.",
+          "claim_source": {
+            "name": "PowerPyx: Rail Tour walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+            "locus": "Exploration #6: Rail Tour",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Train or ferry?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The train appears under Train Stations. The Waxman Island ferry instead appears under Transport and crosses to Dalton Island for a reported $50 in-game. It is not part of this rail objective.",
+          "claim_source": {
+            "name": "PowerPyx: ferry terminals",
+            "url": "https://www.powerpyx.com/gta-6-all-ferry-terminals-locations/",
+            "locus": "Waxman Island and Dalton Island terminals",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Rail Tour walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+      "locus": "Exploration #6: Rail Tour",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: train station locations",
+      "url": "https://www.powerpyx.com/gta-6-all-train-stations-locations/",
+      "locus": "Finding Train Stations and reading the in-game filter",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: ferry terminals",
+      "url": "https://www.powerpyx.com/gta-6-all-ferry-terminals-locations/",
+      "locus": "Waxman Island and Dalton Island terminals",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

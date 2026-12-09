@@ -1,0 +1,62 @@
+{
+  "key": "challenges",
+  "slug": "pro-marksman",
+  "name": "Pro Marksman",
+  "kicker": "Sports",
+  "summary": "The Master-tier streak is separate from the complete gold set.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: challenges",
+    "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+    "locus": "Pro Marksman",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Keep the streak intact",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use three different events with a Master tier. The challenge describes three consecutive golds without a failed or abandoned attempt; repeating a single event does not meet the distinct-events requirement.",
+          "claim_source": {
+            "name": "PowerPyx: challenges",
+            "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+            "locus": "Pro Marksman",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related activity",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Shooting ranges",
+              "ref": [
+                "activities",
+                "range"
+              ],
+              "text": "Compare the two venues and their medal totals."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: challenges",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+      "locus": "Pro Marksman",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

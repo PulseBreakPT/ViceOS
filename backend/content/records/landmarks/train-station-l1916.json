@@ -1,0 +1,44 @@
+{
+  "key": "landmarks",
+  "slug": "train-station-l1916",
+  "name": "Train Station",
+  "kicker": "Public transport",
+  "summary": "One of two named stations documented in Lummox County.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: train station locations",
+    "url": "https://www.powerpyx.com/gta-6-all-train-stations-locations/",
+    "locus": "Lummox County: Millport",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "At the station",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The other published Lummox station is Grayson. Millport comes last in the guide’s inventory, which does not establish where the service terminates.",
+          "claim_source": {
+            "name": "PowerPyx: train station locations",
+            "url": "https://www.powerpyx.com/gta-6-all-train-stations-locations/",
+            "locus": "Lummox County: Millport",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: train station locations",
+      "url": "https://www.powerpyx.com/gta-6-all-train-stations-locations/",
+      "locus": "Lummox County: Millport",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}
