@@ -138,7 +138,7 @@ r("/music/artists", "Artists", "story", "songs", "The artists credited on the al
 # ---- NEWS
 r("/news", "Latest News", "news", "catalog", "Official Rockstar Newswire posts about Grand Theft Auto VI.", entity="news")
 r("/news/official", "Official News", "news", "catalog", "Posts published by Rockstar Games.", entity="news", preset=["source:Rockstar Newswire"])
-for _path, _title, _blurb in [("/updates", "Updates", "Title updates and what each one changed."), ("/patches", "Patch Notes", "Full notes for every patch."),
+for _path, _title, _blurb in [("/updates", "Updates", "Title updates and what each one changed."), ("/patches", "Patch Notes", "Where to find Rockstar’s full title update and launch notes."),
                               ("/bugs", "Bugs", "Known bugs and workarounds."), ("/fixes", "Fixes", "Bugs that have been fixed, and in which update."),
                               ("/news/rumours", "Rumours", "Leaks and rumours, always labelled as speculative."), ("/reviews", "Reviews", "Critic and user scores."),
                               ("/sales", "Sales", "Copies sold and revenue."), ("/records", "Records", "Launch and industry records."),

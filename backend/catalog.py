@@ -137,7 +137,7 @@ def official_entities(off):
         out.append(E("radio", s["slug"], s["name"], subtitle=s["genre"], summary=s["description"], status="official", order=i, image=s["art"],
                      facets={"genre": s["genre"]}, fields=fields(("Hosts", s["hosts"]), ("Genre", s["genre"])), extra=s, source={**SRC_RS, "url": s["source"]}))
     for i, n in enumerate(off["news"]):
-        out.append(E("news", n["slug"], n["title"], subtitle=n["date"], status="official", order=i, image=n["image"], facets={"source": n["source"]}, extra=n,
+        out.append(E("news", n["slug"], n["title"], subtitle=n["date"], summary=n.get("summary"), status="official", order=i, image=n["image"], facets={"source": n["source"]}, extra=n,
                      source={"name": "Rockstar Newswire", "url": n["href"], "licence": "Official"}))
     for key in ("ultimate", "vintage"):
         ed = off["editions"][key]
