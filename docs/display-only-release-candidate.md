@@ -1,8 +1,10 @@
 # ViceOS display-only release candidate
 
 This candidate joins the staged native frontend, six display-only catalogues,
-editorial section and image work, and the public parity check. It does **not**
-change the Pages workflow or remove its legacy redistribution gate.
+editorial section and image work, and the public parity check. Pages uses the
+separate display-only profile for this release. The legacy profile still cannot
+export until its original redistribution gate passes. The API profile and Pages
+environment permissions are unchanged.
 
 ## What is in the candidate
 

@@ -23,6 +23,10 @@ jobs:
           python -m compileall -q backend tests
           python scripts/validate_data.py
           python scripts/export_static.py
+      - name: Validate the separate Pages data candidate
+        run: |
+          python scripts/export_display_candidate.py --out "$RUNNER_TEMP/viceos-display-data"
+          python scripts/check_display_candidate.py "$RUNNER_TEMP/viceos-display-data"
   frontend:
     runs-on: ubuntu-latest
     timeout-minutes: 25
@@ -49,7 +53,9 @@ jobs:
             yarn install --non-interactive
           fi
       - name: Run frontend tests
-        run: yarn test --watchAll=false --passWithNoTests
+        run: |
+          yarn test --watchAll=false --passWithNoTests
+          node --test test/*.test.mjs
       - name: Build production bundle
         run: yarn build
       - name: Check build output

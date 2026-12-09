@@ -18,6 +18,9 @@ jobs:
     env:
       REACT_APP_BACKEND_URL: ${{ vars.VICEOS_API_URL }}
       REACT_APP_STATIC_MODE: ${{ vars.VICEOS_API_URL == '' }}
+      # The explicit profile selects distinct artifacts, not weaker rules for the legacy export.
+      STATIC_RELEASE_PROFILE: display-only-v1
+      GENERATE_SOURCEMAP: 'false'
       REACT_APP_ROUTER_MODE: hash
       PUBLIC_URL: /ViceOS/
       CI: 'true'
@@ -44,12 +47,26 @@ jobs:
         if: vars.VICEOS_API_URL == ''
         with:
           python-version: '3.12'
-      - name: Enforce static data redistribution policy
+      - name: Prepare the selected static release profile
         if: vars.VICEOS_API_URL == ''
-        run: python scripts/data_intelligence.py --check-release audit
-      - name: Export public data for static Pages hosting
-        if: vars.VICEOS_API_URL == ''
-        run: python scripts/export_static.py
+        shell: bash
+        run: |
+          case "$STATIC_RELEASE_PROFILE" in
+            legacy)
+              python scripts/data_intelligence.py --check-release audit
+              python scripts/export_static.py
+              ;;
+            display-only-v1)
+              test ! -e frontend/public/data
+              python scripts/export_display_candidate.py --out "$RUNNER_TEMP/viceos-display-data"
+              cp -a "$RUNNER_TEMP/viceos-display-data" frontend/public/data
+              echo 'REACT_APP_GTA_TOWN_DISPLAY_ONLY=true' >> "$GITHUB_ENV"
+              ;;
+            *)
+              echo "::error::Unsupported static release profile"
+              exit 1
+              ;;
+          esac
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -69,6 +86,22 @@ jobs:
           yarn build
           test -s build/index.html
           touch build/.nojekyll
+      - name: Verify the final display-only Pages artifact
+        if: vars.VICEOS_API_URL == '' && env.STATIC_RELEASE_PROFILE == 'display-only-v1'
+        shell: bash
+        run: |
+          test -z "$(find frontend/build -type l -print -quit)"
+          test -z "$(find frontend/build -type f -name '*.map' -print -quit)"
+          test -z "$(find frontend/build -mindepth 1 -maxdepth 1 ! -name '.nojekyll' ! -name 'index.html' ! -name 'asset-manifest.json' ! -name 'data' ! -name 'static' -print -quit)"
+          grep -q '/ViceOS/static/js/' frontend/build/index.html
+          if grep -Eq 'posthog|emergent-main\.js' frontend/build/index.html; then
+            echo "::error::Preview dependencies found in the release document"
+            exit 1
+          fi
+          python scripts/check_display_candidate.py frontend/build/data
+          node scripts/project_display_release.mjs frontend/build/data "$RUNNER_TEMP/viceos-current-public" "$RUNNER_TEMP/viceos-projected-identities.json"
+          python scripts/release_preview_parity.py --public "$RUNNER_TEMP/viceos-current-public" \
+            --candidate frontend/build/data --candidate-index "$RUNNER_TEMP/viceos-projected-identities.json"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
