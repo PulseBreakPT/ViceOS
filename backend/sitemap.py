@@ -440,7 +440,7 @@ def answers(ents, pins, off, meta):
           ("Is Grand Theft Auto VI on PC?", "Rockstar lists PS5 and Xbox Series X|S. Remote Play or cloud streaming can use other screens but does not confirm a native PC release.", "/guides/pc-version", rs, "official"),
           ("Who are the protagonists?", "Jason Duval and Lucia Caminos.", "/more/characters", rs, "official"),
           ("What regions make up Leonida?", ", ".join(x["name"] for x in off["regions"]) + ".", "/locations/region", rs, "official"),
-          ("How many vehicles are in the game?", f"The database lists {c['vehicles']} vehicles across {len(f['vehicles']['type'])} types and {len(f['vehicles']['class'])} classes.", "/garage/vehicles", gt, "community"),
+          ("What does the Vehicles catalogue count include?", f"ViceOS lists {c['vehicles']} catalogue entries, including named builds, membership content, mission appearances and special items. That is not a count of base models eligible for in-game progress.", "/garage/vehicles", gt, "community"),
           ("How many weapons are in the game?", f"The database lists {c['weapons']} weapons in {len(f['weapons']['class'])} classes.", "/garage/weapons", gt, "community"),
           ("How many missions are there?", f"{mt.get('Story mission', 0)} story missions, {mt.get('Story task', 0)} story tasks and {mt.get('Side mission', 0)} side missions are tracked.", "/track/missions", gt, "community"),
           ("How many chapters does the story have?", f"{sum(1 for k in f['missions']['chapter'] if k.startswith('Chapter'))} chapters.", "/story/chapters", gt, "community"),

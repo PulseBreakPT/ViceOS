@@ -52,12 +52,21 @@ def E(category, slug, name, **kw):
     return e
 
 
+VEHICLE_KIND_OVERRIDES = {
+    # https://gtatown.com/garage/vehicles/inflatable-flamingo
+    "inflatable-flamingo": "Special item",
+    # https://www.powerpyx.com/gta-6-all-supercars/ lists the base Tempesta separately.
+    "pegassi-tempesti": "Mission appearance",
+}
+
+
 def gt_entities(raw):
     out = []
     for v in raw["vehicles"]:
         cls = v["class"] or "Other"
-        # The inflatable is a spawnable item, not a model in the in-game vehicle list.
-        kind = "Special item" if v["slug"] == "inflatable-flamingo" else (
+        # Catalogued extras absent from the launch Progress lists. Keep their game
+        # classes and original spoiler flags, but do not label them as base models.
+        kind = VEHICLE_KIND_OVERRIDES.get(v["slug"]) or (
             "Standout" if cls.startswith("Standout: ") else "Base model" if v["class"] else "Unclassified"
         )
         out.append(E("vehicles", v["slug"], v["name"], subtitle=v["manufacturer"], summary=v["summary"], spoiler=v["spoiler"],
