@@ -157,8 +157,8 @@ const Guide = ({ x }) => (
 const MapSet = ({ e, x }) => (
   <div className="card items-start p-[calc(var(--u)*7)] gap-[calc(var(--u)*4)]" data-testid="set-summary">
     <span className="d1" style={{ color: e.colour }}>{e.count}</span>
-    <p className="h2 !text-white m-0">mapped locations</p>
-    <p className="body soft max-w-[46ch] m-0">Every pin in this set is on the interactive map. Mark pins as found there and the tally appears in the 100% checklist.</p>
+    <p className="h2 !text-white m-0">map markers in this layer</p>
+    <p className="body soft max-w-[46ch] m-0">The map opens the full layer, which may include multiple sets or alternate locations. Markers are not a count of unique in-game objectives or a 100% requirement.</p>
     <div className="flex flex-wrap gap-3">
       <Link to={`/map?layers=${x.kind}`} className="btn" data-testid="set-map-link"><MapPin aria-hidden="true" /> View on the map</Link>
       <Link to="/track" className="btn btn--ghost" data-testid="set-tracker-link">Open the checklist</Link>
