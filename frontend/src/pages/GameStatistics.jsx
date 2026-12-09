@@ -88,10 +88,12 @@ export default function GameStatistics({ route }) {
     <div className="grid gap-4 md:grid-cols-2 items-start">
       {filtered.map(group => <section key={group.id} className="card min-w-0 overflow-hidden" aria-labelledby={`stat-${group.id}`}>
         <header className="p-4 sm:p-5"><h2 id={`stat-${group.id}`} className="h3 m-0">{group.title}</h2><p className="xs mute mt-2 mb-0">{group.rows.length} measures</p></header>
-        <dl className="m-0">
-          {group.rows.map(row => <div key={row.label} className="grid grid-cols-[minmax(0,1fr)_auto] gap-3 items-center border-t border-white/10 px-4 sm:px-5 py-3">
-            <dt className="min-w-0 text-sm break-words">{row.label}<span className="xs mute block mt-1">{KINDS[row.kind]}</span></dt>
-            <dd className="m-0 font-semibold tabular-nums text-right whitespace-nowrap">{format(row.value)}</dd>
+        <dl className="grid grid-cols-2 gap-x-3 px-3 sm:px-5 m-0" data-testid="statistics-category-grid">
+          {group.rows.map(row => <div key={row.label} className="flex min-w-0 flex-col items-start gap-1 border-t border-white/10 py-2.5">
+            <dt className="min-w-0 max-w-full text-sm break-words leading-tight">
+              {row.label}<span className="xs mute block mt-1 leading-tight">{KINDS[row.kind]}</span>
+            </dt>
+            <dd className="m-0 min-w-0 max-w-full break-words font-semibold tabular-nums text-base sm:text-lg leading-tight">{format(row.value)}</dd>
           </div>)}
         </dl>
       </section>)}
