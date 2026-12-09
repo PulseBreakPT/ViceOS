@@ -26,6 +26,8 @@ def load(base=None):
     overlay(out, base)
     from hub_dossier_refs import overlay as dossier_overlay
     dossier_overlay(out, base)
+    from open_dataset_editorial import overlay as open_overlay
+    open_overlay(out, base)
     return out
 
 
