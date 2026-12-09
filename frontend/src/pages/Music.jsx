@@ -1,7 +1,7 @@
 import { RecordSections } from "@/components/Record";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { useApi } from "@/lib/api";
 import { usePage } from "@/lib/page";
 import { StationButton } from "@/lib/audio";
@@ -98,6 +98,17 @@ export default function Music({ route }) {
             ))}
           </div>
         </section>
+
+        {page?.radio_credits?.sections?.length > 0 && (
+          <section className="section" aria-label="More radio from the game credits" data-testid="music-radio-credits">
+            <SectionHead title="More radio from the game credits" id="music-radio-credits" />
+            <p className="body soft max-w-[62ch]">The previews above cover selected stations. This guide covers {page.radio_credits.sections.length} more music programmes and stations listed in the game credits, including two poster unlocks. It does not host their recordings.</p>
+            <details className="rec-fold">
+              <summary><span className="font-medium flex-1">Explore credited radio</span><ChevronDown aria-hidden="true" /></summary>
+              <RecordSections rec={page.radio_credits} />
+            </details>
+          </section>
+        )}
 
         {page?.listening_guide?.sections?.length > 0 && (
           <section className="section" aria-label="Podcasts and spoken radio" data-testid="music-listening-guide">
