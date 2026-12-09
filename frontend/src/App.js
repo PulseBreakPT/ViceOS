@@ -31,6 +31,7 @@ const TEMPLATES = {
   article: pick(sheet, "Article"),
   about: lazy(() => import("@/pages/About")),
   coverage: lazy(() => import("@/pages/Coverage")),
+  "game-statistics": lazy(() => import("@/pages/GameStatistics")),
   dashboard: pick(progress, "Dashboard"),
   tracker: lazy(() => import("@/pages/Completion")),
   planner: pick(progress, "Planner"),
