@@ -69,6 +69,27 @@
           "/creators/music"
         ]
       ]
+    },
+    {
+      "heading": "Make inputs easier to repeat",
+      "status": "official",
+      "body": [
+        "The accessibility options let you shorten some button holds and replace some repeated taps with a hold. Simplified interactions can reduce simultaneous inputs during activities such as exercising. Rockstar also documents an alternative input for reeling while fishing."
+      ]
+    },
+    {
+      "heading": "Choose how much help you want while driving",
+      "status": "official",
+      "body": [
+        "Auto Drive can follow a destination when available in the cinematic camera. The less restrictive setting expands the situations where the game can use it; it does not make Auto Drive universally available. Reduced vehicle damage is a separate setting."
+      ]
+    },
+    {
+      "heading": "Set up a left-handed controller",
+      "status": "official",
+      "body": [
+        "Rockstar lists Default, Classic and Left-Handed layouts. Sensitivity and stick deadzones can be adjusted separately. On DualSense, trigger vibration and resistance have their own adjustments."
+      ]
     }
   ],
   "sources": [

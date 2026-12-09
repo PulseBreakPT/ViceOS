@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "game": "gta-vi",
+  "source": "https://www.rockstargames.com/VI/credits",
+  "claims": {
+    "royce-jones": {
+      "label": "Royce Jones",
+      "performer": "Charles S. Holt",
+      "section": "Full Cast"
+    },
+    "stefanie-gates": {
+      "label": "Counselor Stefanie Gates",
+      "performer": "Kimberly S. Fairbanks",
+      "section": "Full Cast"
+    },
+    "shirley": {
+      "label": "Shirley Baker",
+      "performer": "Carolee Carmello",
+      "section": "Full Cast"
+    },
+    "mandy": {
+      "label": "Mandy",
+      "performer": "Lexie Shoaibi",
+      "section": "Full Cast"
+    },
+    "arnold": {
+      "label": "Arnold",
+      "performer": "Caesar Samayoa",
+      "section": "Full Cast"
+    },
+    "kirk": {
+      "label": "Kirk",
+      "performer": "Jim Burke",
+      "section": "Full Cast"
+    },
+    "kyle-mckittrick": {
+      "label": "Kyle McKittrick",
+      "performer": "Jared Canfield",
+      "section": "Full Cast"
+    },
+    "sir-todd-bancroft": {
+      "label": "Sir Todd Bancroft",
+      "performer": "Seán Mahon",
+      "section": "Full Cast"
+    },
+    "frankie-delight": {
+      "label": "Frankie Delight",
+      "performer": "Eric William Morris",
+      "section": "Full Cast"
+    },
+    "evelyn-andrews": {
+      "label": "Evelyn Andrews",
+      "performer": "Anne Carney",
+      "section": "Full Cast"
+    },
+    "ernesto": {
+      "label": "Ernesto",
+      "performer": "Ed Trucco",
+      "section": "Full Cast"
+    },
+    "lorena-caminos": {
+      "label": "Lorena Caminos",
+      "performer": "Yadira Correa",
+      "section": "Full Cast"
+    },
+    "pete-galeki": {
+      "label": "Sergeant Pete Galeki",
+      "performer": "Corey Sorenson",
+      "section": "Full Cast"
+    },
+    "parole-officer-walsh": {
+      "label": "Parole Officer Walsh",
+      "performer": "Brian Dykstra",
+      "section": "Full Cast"
+    },
+    "danica-howard": {
+      "label": "Danica Howard",
+      "performer": "Lana Autumn Schupbach",
+      "section": "Full Cast"
+    },
+    "camila-fuentes": {
+      "label": "Senator Camila Fuentes",
+      "performer": "Annie Henk",
+      "section": "Full Cast"
+    },
+    "jimmy-de-santa": {
+      "label": "Jimmy De Santa",
+      "performer": "Danny Tamberelli",
+      "section": "Full Cast"
+    },
+    "doctor-bill": {
+      "label": "Dr. Bill",
+      "performer": "J. Anthony Crane",
+      "section": "Full Cast"
+    },
+    "burim": {
+      "label": "Burim",
+      "performer": "Nickola Shreli",
+      "section": "Full Cast"
+    },
+    "terro": {
+      "label": "Terro",
+      "performer": "G.K. Umeh",
+      "section": "Full Cast"
+    },
+    "viper": {
+      "label": "Viper",
+      "performer": "Maria Del Mar Gonzalez",
+      "section": "Full Cast"
+    },
+    "bones": {
+      "label": "Bones",
+      "performer": "Sebastián Arroyo",
+      "section": "Full Cast"
+    },
+    "monterossa": {
+      "label": "Monterossa",
+      "performer": "Raymond Neil Hernandez",
+      "section": "Full Cast"
+    },
+    "dook": {
+      "label": "Dook",
+      "performer": "Maleek Rae",
+      "section": "Full Cast"
+    },
+    "roscoe": {
+      "label": "Roscoe",
+      "performer": "Quaz Degraft",
+      "section": "Full Cast"
+    },
+    "bailey": {
+      "label": "Bailey the Pillar",
+      "performer": "Tess Marshall",
+      "section": "Full Cast"
+    },
+    "felix": {
+      "label": "Felix the Ten",
+      "performer": "Eli Kennedy",
+      "section": "Full Cast"
+    },
+    "jenna": {
+      "label": "Jenna the Whisper",
+      "performer": "Emily Dayton Evans",
+      "section": "Full Cast"
+    },
+    "lauren-the-whisper": {
+      "label": "Lauren the Whisper",
+      "performer": "Kelsey Lea Jones",
+      "section": "Full Cast"
+    },
+    "megan-the-pillar": {
+      "label": "Megan the Pillar",
+      "performer": "Cilda Shaur",
+      "section": "Full Cast"
+    },
+    "natalie-the-pillar": {
+      "label": "Natalie the Pillar",
+      "performer": "Grasie Mercedes",
+      "section": "Full Cast"
+    },
+    "alvan-west": {
+      "label": "Alvan West",
+      "performer": "David Beach",
+      "section": "Full Cast"
+    },
+    "andrew-chucks": {
+      "label": "Andrew from Chuck's",
+      "performer": "Ryan Lee Dunlap",
+      "section": "Full Cast"
+    },
+    "joey": {
+      "label": "Joey",
+      "performer": "Michael S. King",
+      "section": "Full Cast"
+    },
+    "freddie": {
+      "label": "Freddie",
+      "performer": "Freddie Gibbs",
+      "section": "Full Cast"
+    },
+    "dante-fresh": {
+      "label": "Dante Fresh",
+      "performer": "Haas Manning",
+      "section": "Full Cast"
+    },
+    "brittney": {
+      "label": "Brittney",
+      "performer": "Clarissa Thibeaux",
+      "section": "Full Cast"
+    },
+    "arlo": {
+      "label": "Arlo",
+      "performer": "Dada 5000",
+      "section": "Full Cast"
+    },
+    "bush": {
+      "label": "Bush",
+      "performer": "David the OH Oliver",
+      "section": "Full Cast"
+    },
+    "jacki": {
+      "label": "Jacki",
+      "performer": "Devin Kessler",
+      "section": "Full Cast"
+    },
+    "kamal": {
+      "label": "Kamal",
+      "performer": "Arron Lloyd",
+      "section": "Full Cast"
+    },
+    "tip-dollaz": {
+      "label": "Tip Dollaz",
+      "performer": "Barron B. Bass",
+      "section": "Full Cast"
+    },
+    "mitico-mario": {
+      "label": "Mitico Mario",
+      "performer": "Bad Bunny",
+      "section": "Full Cast"
+    },
+    "maleek-rivers": {
+      "label": "Maleek Rivers",
+      "performer": "Tyreek Hill",
+      "section": "Full Cast"
+    },
+    "bodega": {
+      "label": "Bodega",
+      "performer": "Bodega the DJ",
+      "section": "Full Cast"
+    },
+    "wax": {
+      "label": "Wax",
+      "performer": "Cardo Got Wings",
+      "section": "Full Cast"
+    },
+    "gil-reynolds": {
+      "label": "Gil Reynolds",
+      "performer": "Davram Stiefler",
+      "section": "Full Cast"
+    },
+    "bootybang-director": {
+      "label": "BootyBang Director",
+      "performer": "David Ebert",
+      "section": "Full Cast"
+    },
+    "andre-ye": {
+      "label": "Andre Ye",
+      "performer": "Bobby Lee",
+      "section": "Full Cast"
+    },
+    "bianca-celestino": {
+      "label": "Bianca Celestino",
+      "performer": "Belén Cusi",
+      "section": "Full Cast"
+    },
+    "cameron": {
+      "label": "Cameron",
+      "performer": "Anthony Dasilva",
+      "section": "Full Cast"
+    },
+    "cullen": {
+      "label": "Cullen",
+      "performer": "Brandon Zelman",
+      "section": "Full Cast"
+    },
+    "dodo-jeff": {
+      "label": "Dodo Jeff",
+      "performer": "Ben Fine",
+      "section": "Full Cast"
+    },
+    "ej": {
+      "label": "EJ",
+      "performer": "Christian Clements",
+      "section": "Full Cast"
+    },
+    "judd-beaven": {
+      "label": "Judd Beaven",
+      "performer": "Brian Hansbury",
+      "section": "Full Cast"
+    },
+    "nayib": {
+      "label": "Nayib",
+      "performer": "Christopher Tramantana",
+      "section": "Full Cast"
+    },
+    "peggy": {
+      "label": "Peggy",
+      "performer": "Cheryl Stern",
+      "section": "Full Cast"
+    },
+    "percy": {
+      "label": "Percy",
+      "performer": "Anthony Robert Grasso",
+      "section": "Full Cast"
+    },
+    "pineapples": {
+      "label": "Pineapples",
+      "performer": "Danny Bolero",
+      "section": "Full Cast"
+    },
+    "sam": {
+      "label": "Sam",
+      "performer": "Betsy Helmer",
+      "section": "Full Cast"
+    },
+    "sparky": {
+      "label": "Sparky",
+      "performer": "Daniel Walton",
+      "section": "Full Cast"
+    },
+    "zeek": {
+      "label": "Zeek",
+      "performer": "David J. Cork",
+      "section": "Full Cast"
+    },
+    "zaria-luckett": {
+      "label": "Zaria \"Ri Ri\" Luckett",
+      "performer": "Brigitte Madera",
+      "section": "Full Cast"
+    },
+    "lexy-campbell": {
+      "label": "Lexy Campbell",
+      "performer": "Viviana Cleveland",
+      "section": "Full Cast"
+    },
+    "priscilla-pace": {
+      "label": "Priscilla Pace",
+      "performer": "Oriana Lada",
+      "section": "Full Cast"
+    },
+    "monalisa": {
+      "label": "MonaLi$a",
+      "performer": "Ivana Barnes",
+      "section": "Full Cast"
+    },
+    "the-pianist": {
+      "label": "The Pianist",
+      "performer": "Scott Storch",
+      "section": "Full Cast"
+    },
+    "dj-pretzel": {
+      "label": "DJ Pretzel",
+      "performer": "Sandro Isaack",
+      "section": "Full Cast"
+    }
+  }
+}

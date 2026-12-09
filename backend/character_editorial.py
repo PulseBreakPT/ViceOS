@@ -59,6 +59,14 @@ def enrich(out):
             if evidence := reviewed_cast_source(slug, entry["actor"]):
                 credit["blocks"][0]["claim_source"] = evidence
             sections.append(credit)
+        if slug == "cecilia-richardson":
+            credit = paragraph("Cast credits", "Rockstar credits Jennifer Jiles for the real Cecilia Richardson and Leah Loftin for the fake portrayal. These are separate performance credits.", spoiler=True)
+            credit["blocks"][0]["claim_source"] = {
+                "name": "Rockstar Games credits", "url": CREDITS,
+                "locus": "Cast / Full Cast / Cecilia Richardson (Real and Fake)",
+                "checked": "2026-12-09", "status": "official",
+            }
+            sections.append(credit)
         prior_titles = {s["title"] for s in sections}
         sections.extend(s for s in rec.get("sections", []) if s["title"] not in prior_titles)
         rec["sections"] = sections
