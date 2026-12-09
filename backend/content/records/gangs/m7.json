@@ -1,0 +1,49 @@
+{
+  "key": "gangs",
+  "slug": "m7",
+  "name": "M7",
+  "kicker": "Criminal organization",
+  "summary": "Rockstar's launch gallery shows the M7 mark tattooed on two figures in Vice City. The official caption does not name either person or identify their role.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games: Launch Gallery",
+    "url": "https://www.rockstargames.com/VI/launch-gallery"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "The M7 mark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The launch screenshot frames a seated man with a woman resting her hands on his shoulders. Rockstar points out the M7 tattoos on both, which ties the insignia to the scene without establishing a leadership role, a named membership list or the location of their base.",
+          "claim_source": {
+            "name": "Rockstar Games: Launch Gallery",
+            "url": "https://www.rockstargames.com/VI/launch-gallery",
+            "status": "official",
+            "locus": "Vice City 21 screenshot caption"
+          }
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/VI/_next/static/media/Vice_City_21.0m5vh15h178-e.jpg",
+      "alt": "A group portrait from Vice City with M7 tattoos identified in Rockstar's caption.",
+      "credit": "Image © Rockstar Games"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games: Launch Gallery",
+      "url": "https://www.rockstargames.com/VI/launch-gallery"
+    },
+    {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    }
+  ]
+}
