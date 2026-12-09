@@ -40,6 +40,8 @@ def load(base=None):
     wave3_overlay(out, base)
     from open_github_review import overlay as github_overlay
     github_overlay(out, base)
+    from location_visit_editorial import overlay as location_visit_overlay
+    location_visit_overlay(out, base)
     return out
 
 
