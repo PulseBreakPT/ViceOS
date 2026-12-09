@@ -1,4 +1,7 @@
-import { ChevronDown } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Check, ChevronDown } from "lucide-react";
+import { entityPath } from "@/lib/routes";
+import { useStored } from "@/lib/store";
 import { slugify } from "@/lib/categories";
 import { scrollToY } from "@/lib/fx";
 import { Credit, Status } from "@/components/kit";
@@ -11,28 +14,58 @@ const jump = (id) => (ev) => {
   if (el) scrollToY(el.getBoundingClientRect().top + window.scrollY - 130);
 };
 
-const Rows = ({ items, ordered }) => (
-  <ol className={`rec-rows ${ordered ? "rec-rows--steps" : ""}`}>
-    {items.map((i, n) => (
-      <li key={`${i.title}-${n}`} className="rec-row">
-        {ordered && <span className="rec-row__n">{n + 1}</span>}
-        <span className="min-w-0 flex-1">
-          <span className="block font-medium text-white">{i.title}</span>
-          {i.text && <span className="sm soft block mt-1">{i.text}</span>}
-        </span>
-        {i.meta && <span className="rec-row__meta">{i.meta}</span>}
-      </li>
-    ))}
-  </ol>
-);
+const NONE = {};
+const TICK = ["collectibles", "activities", "guides", "robberies"];
+const useChecks = () => {
+  const [checks, set] = useStored("vi.checks", NONE);
+  const toggle = (id) => set((c) => { const n = { ...c }; if (n[id]) delete n[id]; else n[id] = true; return n; });
+  return { checks, toggle };
+};
+
+const Rows = ({ items, ordered, id }) => {
+  const { checks, toggle } = useChecks();
+  const done = id ? items.filter((_, n) => checks[`${id}:${n}`]).length : 0;
+  return (
+    <>
+      {id && (
+        <div className="rec-check" data-testid={`${slugify(id)}-progress`}>
+          <span className="rec-check__bar"><i style={{ transform: `scaleX(${done / items.length})` }} /></span>
+          <span className="xs font-semibold tabular-nums">{done}/{items.length} done</span>
+        </div>
+      )}
+      <ol className={`rec-rows ${ordered ? "rec-rows--steps" : ""}`}>
+        {items.map((i, n) => {
+          const on = Boolean(id && checks[`${id}:${n}`]);
+          const to = i.ref ? entityPath({ category: i.ref[0], slug: i.ref[1] }) : null;
+          return (
+            <li key={`${i.title}-${n}`} className="rec-row" data-done={on || undefined}>
+              {id ? (
+                <button type="button" role="checkbox" aria-checked={on} aria-label={`Mark done: ${i.title}`} className="rec-tick" onClick={() => toggle(`${id}:${n}`)} data-testid={`${slugify(id)}-tick-${n}`}>
+                  {on ? <Check aria-hidden="true" /> : ordered ? n + 1 : null}
+                </button>
+              ) : ordered && <span className="rec-row__n">{n + 1}</span>}
+              <span className="min-w-0 flex-1">
+                {to ? <Link to={to} className="rec-link block font-medium" data-testid={`record-link-${i.ref[0]}-${i.ref[1]}-${n}`}>{i.title}</Link> : <span className="block font-medium text-white">{i.title}</span>}
+                {i.text && <span className="sm soft block mt-1">{i.text}</span>}
+              </span>
+              {i.meta && <span className="rec-row__meta">{i.meta}</span>}
+            </li>
+          );
+        })}
+      </ol>
+    </>
+  );
+};
 
 const More = ({ n }) => (n ? <p className="xs mute m-0">+ {n} more at the source</p> : null);
 
-const Block = ({ b, id }) => {
+const tick_id = (tick, id, b) => `${b.key}`;
+
+const Block = ({ b, id, tick }) => {
   if (b.t === "p") return <p className="body soft max-w-[62ch] m-0">{b.text}</p>;
   if (b.t === "sub") return <h3 className="d4 mt-2">{b.text}</h3>;
   if (b.t === "facts") return <dl className="grid gap-2 m-0 sm:grid-cols-2">{b.items.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>;
-  if (b.t === "list" || b.t === "steps") return <><Rows items={b.items} ordered={b.t === "steps"} /><More n={b.more} /></>;
+  if (b.t === "list" || b.t === "steps") return <><Rows items={b.items} ordered={b.t === "steps"} id={tick && (b.t === "steps" || tick === "all") ? tick_id(tick, id, b) : null} /><More n={b.more} /></>;
   if (b.t === "table") {
     return (
       <>
@@ -93,7 +126,7 @@ export const RecordSections = ({ rec }) =>
       {rec.sections.map((s, n) => (
         <section key={s.title} id={sid(s)} className="card rec-sec" data-testid={`record-section-${slugify(s.title)}`}>
           <header className="flex items-baseline gap-3"><span className="rec-sec__n">{String(n + 1).padStart(2, "0")}</span><h2 className="h2">{s.title}</h2></header>
-          {s.blocks.map((b, i) => <Block key={i} b={b} id={sid(s)} />)}
+          {s.blocks.map((b, i) => <Block key={i} b={{ ...b, key: `${rec.key}/${rec.slug}/${slugify(s.title)}/${i}` }} id={sid(s)} tick={TICK.includes(rec.key) ? "all" : "steps"} />)}
         </section>
       ))}
     </div>

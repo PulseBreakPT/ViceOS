@@ -1,0 +1,150 @@
+{
+ "key": "cheats",
+ "slug": "attack-force",
+ "name": "Attack Force",
+ "kicker": null,
+ "summary": "Bullets and melee hits send targets flying.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/cheats/attack-force",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements are off while it is on."
+      },
+      {
+       "title": "Saving is off until you reload."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to enter it",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Unlock it: After finishing the story"
+      },
+      {
+       "title": "Press",
+       "text": "[D-pad Up]",
+       "meta": "for the phone"
+      },
+      {
+       "title": "Hold L1 + R1, then Down, Up, Left, Left, Right, Down, Down, Up, Down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "What it does",
+       "Bullets and melee hits send targets flying."
+      ],
+      [
+       "Group",
+       "Combat"
+      ],
+      [
+       "Unlock",
+       "After finishing the story"
+      ],
+      [
+       "Trophies",
+       "Turned off"
+      ],
+      [
+       "Saving",
+       "Turned off"
+      ],
+      [
+       "Code",
+       "Read off the game (Progress > Cheats)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "After you use it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements stay off for the rest of that session."
+      },
+      {
+       "title": "Saving stays off, autosave too, so nothing you do from here is kept."
+      },
+      {
+       "title": "To get them back, quit to the menu and load a save from before the cheat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Notes",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Alternate unlock: 100 melee kills or knockouts; shares most presses with Exploding Balls and Vehicle Force, so enter slowly."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: All GTA 6 cheats and how to unlock them for PS5 and Xbox",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+  },
+  {
+   "name": "PC Gamer: All GTA 6 cheats and how to unlock them",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+  },
+  {
+   "name": "Polygon: All cheat codes in GTA 6",
+   "url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/"
+  },
+  {
+   "name": "VICE: All GTA 6 Cheat Codes for PS5 and Xbox",
+   "url": "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+  },
+  {
+   "name": "Red Bull Gaming: GTA 6 cheats: All the codes and how to unlock them",
+   "url": "https://www.redbull.com/us-en/gta-6-cheat-codes"
+  },
+  {
+   "name": "Shacknews: All cheat codes in GTA 6",
+   "url": "https://www.shacknews.com/article/151457/all-cheat-codes-gta6"
+  },
+  {
+   "name": "PowerPyx: GTA 6 All Cheats",
+   "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+  },
+  {
+   "name": "KeenGamer: GTA 6: All Cheat Codes for PS5 and Xbox and How to Unlock Them",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+  }
+ ]
+}

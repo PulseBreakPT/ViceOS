@@ -37,19 +37,35 @@
      "items": [
       {
        "title": "Vapid Stanier G2 Taxi cheat",
-       "meta": "5 sports challenges"
+       "meta": "5 sports challenges",
+       "ref": [
+        "cheats",
+        "spawn-vapid-stanier-g2-taxi"
+       ]
       },
       {
        "title": "Brimstone Golfer cheat",
-       "meta": "All sports challenges"
+       "meta": "All sports challenges",
+       "ref": [
+        "cheats",
+        "spawn-brimstone-golfer"
+       ]
       },
       {
        "title": "One Last Thing trophy",
-       "meta": "50 challenges"
+       "meta": "50 challenges",
+       "ref": [
+        "trophies",
+        "one-last-thing"
+       ]
       },
       {
        "title": "Hauners P-996 Lazer cheat",
-       "meta": "All challenges"
+       "meta": "All challenges",
+       "ref": [
+        "cheats",
+        "spawn-hauners-p-996-lazer"
+       ]
       }
      ]
     }

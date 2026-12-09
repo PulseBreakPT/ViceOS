@@ -1,0 +1,162 @@
+{
+ "key": "weapons",
+ "slug": "backdoor-hobo",
+ "name": "Backdoor Hobo",
+ "kicker": null,
+ "summary": "The Backdoor Hobo is a two-shell unique shotgun sold for $2,502 in the display case at Zenon's Pawn Shop in La Perle.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/weapons/backdoor-hobo",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "How to get it",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Buy from the display case once Chapter 1 gun stores open; costs more than the base gun."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "La Perle, Vice City",
+       "text": "Zenon's Pawn Shop gun store, display case, $2,502."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is the Backdoor Hobo good in GTA 6?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "It ranks 23 of 30 shotguns on the in-game bars, with a score of 4.5 out of 10. The best is the Gutterball Moreland 850 at 5.4. See the full ranking: best shotgun in GTA 6."
+    }
+   ]
+  },
+  {
+   "title": "Where it ranks",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "List",
+      "Tier",
+      "Place"
+     ],
+     "rows": [
+      [
+       "Highest damage shotguns",
+       "S",
+       "#1 of 30"
+      ],
+      [
+       "Most accurate shotguns",
+       "C",
+       "#25 of 30"
+      ],
+      [
+       "Longest range shotguns",
+       "C",
+       "#21 of 30"
+      ],
+      [
+       "Biggest magazine shotguns",
+       "C",
+       "#21 of 30"
+      ],
+      [
+       "Cheapest guns",
+       "B",
+       "#47 of 78"
+      ],
+      [
+       "Highest damage weapons",
+       "S",
+       "#6 of 155"
+      ],
+      [
+       "Most accurate weapons",
+       "D",
+       "#134 of 155"
+      ],
+      [
+       "Longest range weapons",
+       "D",
+       "#146 of 155"
+      ],
+      [
+       "Weapons with the biggest magazine",
+       "D",
+       "#135 of 146"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Class",
+       "Shotgun"
+      ],
+      [
+       "Maker",
+       "Shrewsbury"
+      ],
+      [
+       "Price",
+       "$2,502"
+      ],
+      [
+       "Clip size",
+       "2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Backdoor Hobo questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Where do you buy the Backdoor Hobo?",
+       "a": "Zenon's Pawn Shop in La Perle sells it from the display case once gun stores open in Chapter 1."
+      },
+      {
+       "q": "How much is the Backdoor Hobo?",
+       "a": "It costs $2,502. The shotgun class average is $2,501."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "IGN: Unique Weapon Variants - GTA 6 Guide",
+   "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+  },
+  {
+   "name": "Dexerto: GTA 6 Weapons wiki (per-weapon pages)",
+   "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+  },
+  {
+   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: weapon kit and weapon spec names from story saves",
+   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/stat_qualifiers.tsv"
+  }
+ ]
+}

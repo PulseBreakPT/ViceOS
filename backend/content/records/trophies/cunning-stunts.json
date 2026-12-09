@@ -1,0 +1,212 @@
+{
+ "key": "trophies",
+ "slug": "cunning-stunts",
+ "name": "Cunning Stunts",
+ "kicker": null,
+ "summary": "Complete 250 Stunts.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/trophies/cunning-stunts",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "Silver",
+   "trophy"
+  ],
+  [
+   "40G",
+   "gamerscore"
+  ],
+  [
+   "<0.1%",
+   "rarity"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Under-the-bridge flights are the quickest type to knock out."
+      },
+      {
+       "title": "The 100% list asks for 300, so you will pass this on the way."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to unlock Cunning Stunts",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Open Progress, then Activities, then Stunts to track your count."
+      },
+      {
+       "title": "Do stunts of any type: jumps, under-the-bridge flights, knife flights or base jumps."
+      },
+      {
+       "title": "Keep going until you reach 250 completed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Collectibles for it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Stunt Jumps",
+       "meta": "0/130"
+      },
+      {
+       "title": "Under the Bridge Flights",
+       "meta": "0/202"
+      },
+      {
+       "title": "Knife Flights",
+       "meta": "0/40"
+      },
+      {
+       "title": "BASE Jumps",
+       "meta": "0/25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Counts toward it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Stunts Completed",
+       "meta": "100% line"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "PSN rarity",
+       "<0.1% Ultra rare"
+      ],
+      [
+       "Opens in",
+       "Chapter 1"
+      ],
+      [
+       "Time",
+       "~10 h"
+      ],
+      [
+       "Missable",
+       "No"
+      ],
+      [
+       "Roadmap",
+       "Stage 3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Same roadmap stage",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "A Long Road",
+       "ref": [
+        "trophies",
+        "a-long-road"
+       ]
+      },
+      {
+       "title": "Master of None",
+       "ref": [
+        "trophies",
+        "master-of-none"
+       ]
+      },
+      {
+       "title": "The Shootist",
+       "ref": [
+        "trophies",
+        "the-shootist"
+       ]
+      },
+      {
+       "title": "Top Fun",
+       "ref": [
+        "trophies",
+        "top-fun"
+       ]
+      },
+      {
+       "title": "Earn Cash, Not Kudos",
+       "ref": [
+        "trophies",
+        "earn-cash-not-kudos"
+       ]
+      },
+      {
+       "title": "Stick Fiddler",
+       "ref": [
+        "trophies",
+        "stick-fiddler"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "The Big Lead: GTA 6 trophy/achievement list",
+   "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
+   "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
+  },
+  {
+   "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
+   "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+  },
+  {
+   "name": "PSNProfiles: Grand Theft Auto VI Trophies",
+   "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+  },
+  {
+   "name": "TrueAchievements: Grand Theft Auto VI Achievements",
+   "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
+  },
+  {
+   "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
+   "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
+  }
+ ]
+}

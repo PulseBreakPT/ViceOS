@@ -1,0 +1,280 @@
+{
+ "key": "trophies",
+ "slug": "strangers-and-freaks",
+ "name": "Strangers & Freaks",
+ "kicker": null,
+ "summary": "Complete 8 mission strands for strangers across the state of Leonida.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/trophies/strangers-and-freaks",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "Silver",
+   "trophy"
+  ],
+  [
+   "30G",
+   "gamerscore"
+  ],
+  [
+   "<0.1%",
+   "rarity"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Take",
+       "meta": "the moment the hourglass shows up."
+      },
+      {
+       "title": "Pete's strand is Jason only, so close it out before the finale."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to unlock Strangers & Freaks",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Watch the counter, because only some strands count."
+      },
+      {
+       "title": "Finish the strands for Kirk, Kyle,,, and."
+      },
+      {
+       "title": "Skip Moses,,, Andy, Billy, and Cal. Their strands do not count."
+      },
+      {
+       "title": "Finish Pete's strand as Jason before the finale."
+      },
+      {
+       "title": "Start 's as soon as it appears in Chapter 3."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Counts toward it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Search for the Skunk Ape",
+       "meta": "Side mission",
+       "ref": [
+        "missions",
+        "search-for-the-skunk-ape"
+       ]
+      },
+      {
+       "title": "Search for Tree Effigies",
+       "meta": "Side mission",
+       "ref": [
+        "missions",
+        "search-for-tree-effigies"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "help-kirk-find-mr-mangrove"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "check-out-mckittrick-farm"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "collect-chemicals-for-kyle"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "buddy"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "join-a-street-race"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "bumper-to-bumper"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "race-against-yago"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "brother-to-brother"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "the-last-mile-passing-the-torch"
+       ]
+      },
+      {
+       "title": "",
+       "meta": "Show",
+       "ref": [
+        "missions",
+        "the-last-mile-backseat-pilot"
+       ]
+      }
+     ],
+     "more": 5
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "PSN rarity",
+       "<0.1% Ultra rare"
+      ],
+      [
+       "Xbox unlock rate",
+       "<1%"
+      ],
+      [
+       "Opens in",
+       "Chapter 1"
+      ],
+      [
+       "Time",
+       "~15 h"
+      ],
+      [
+       "Missable",
+       "No"
+      ],
+      [
+       "Roadmap",
+       "Stage 4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Same roadmap stage",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "The Goodtime State",
+       "ref": [
+        "trophies",
+        "the-goodtime-state"
+       ]
+      },
+      {
+       "title": "Treat Yo Self",
+       "ref": [
+        "trophies",
+        "treat-yo-self"
+       ]
+      },
+      {
+       "title": "Little Boxes",
+       "ref": [
+        "trophies",
+        "little-boxes"
+       ]
+      },
+      {
+       "title": "On the Spot",
+       "ref": [
+        "trophies",
+        "on-the-spot"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "The Big Lead: GTA 6 trophy/achievement list",
+   "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
+   "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
+  },
+  {
+   "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
+   "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+  },
+  {
+   "name": "PSNProfiles: Grand Theft Auto VI Trophies",
+   "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+  },
+  {
+   "name": "TrueAchievements: Grand Theft Auto VI Achievements",
+   "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
+  },
+  {
+   "name": "Game Checklists: All Achievements & Trophies Checklist - GTA 6",
+   "url": "https://game-checklists.com/gta6/achievements-checklist/"
+  },
+  {
+   "name": "GTA6Land: GTA 6 Missables: Missable Trophies, Missions and Items",
+   "url": "https://gta6land.com/en/guides/gta-6-missables-platinum"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "key": "cheats",
+ "slug": "body-armor",
+ "name": "Body Armor",
+ "kicker": null,
+ "summary": "Puts body armor in your loadout.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/cheats/body-armor",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements are off while it is on."
+      },
+      {
+       "title": "Saving is off until you reload."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to enter it",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Unlock it: Complete 100 workouts"
+      },
+      {
+       "title": "Press",
+       "text": "[D-pad Up]",
+       "meta": "for the phone"
+      },
+      {
+       "title": "Hold L1 + R1, then Down, Up, Left, Up, Up, Up, Up, Up, Down, Down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "What it does",
+       "Puts body armor in your loadout."
+      ],
+      [
+       "Group",
+       "Player"
+      ],
+      [
+       "Challenge",
+       "Complete 100 workouts"
+      ],
+      [
+       "Trophies",
+       "Turned off"
+      ],
+      [
+       "Saving",
+       "Turned off"
+      ],
+      [
+       "Code",
+       "From press lists; the game shows it once unlocked"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "After you use it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements stay off for the rest of that session."
+      },
+      {
+       "title": "Saving stays off, autosave too, so nothing you do from here is kept."
+      },
+      {
+       "title": "To get them back, quit to the menu and load a save from before the cheat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Notes",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "If it fails, try four Ups instead of five."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: All GTA 6 cheats and how to unlock them for PS5 and Xbox",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+  },
+  {
+   "name": "PC Gamer: All GTA 6 cheats and how to unlock them",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+  },
+  {
+   "name": "VICE: All GTA 6 Cheat Codes for PS5 and Xbox",
+   "url": "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+  },
+  {
+   "name": "Shacknews: All cheat codes in GTA 6",
+   "url": "https://www.shacknews.com/article/151457/all-cheat-codes-gta6"
+  },
+  {
+   "name": "Red Bull Gaming: GTA 6 cheats: All the codes and how to unlock them",
+   "url": "https://www.redbull.com/us-en/gta-6-cheat-codes"
+  },
+  {
+   "name": "GameSpot: All GTA 6 Cheats And How To Unlock Them",
+   "url": "https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"
+  },
+  {
+   "name": "Game Rant: All GTA 6 Cheats & How to Unlock Them",
+   "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/"
+  },
+  {
+   "name": "Insider Gaming: All GTA 6 Cheats",
+   "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "key": "missions",
+ "slug": "buy-flowers",
+ "name": "Buy Flowers",
+ "kicker": null,
+ "summary": "A quick shopping errand in southern Key Lento, played as Jason. It unlocks after and has you choose a bouquet at a flower stall.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/missions/buy-flowers",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Before you start",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Only before Lucia's release; no replay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What you do",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Go to the marked flower stall in southern Key Lento"
+      },
+      {
+       "title": "Talk to the vendor"
+      },
+      {
+       "title": "Choose a bouquet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rewards",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Counts toward pre-release errands"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tips",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Roses get the best reaction from Lucia"
+      },
+      {
+       "title": "Bring at least $25 if you want the roses, since the large bouquet is the $10 option."
+      },
+      {
+       "title": "Buy before Lucia's release in",
+       "meta": ", because the errand cannot be replayed."
+      },
+      {
+       "title": "Pick your bouquet before you walk up to the vendor, since the choice is made at the stall."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What happens",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Jason heads to a flower stall in southern Key Lento to get something nice for Lucia's homecoming. He talks to the vendor and picks either a large bouquet for $10 or roses for $25."
+    }
+   ]
+  },
+  {
+   "title": "Full walkthrough",
+   "blocks": [
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Show all 4 steps",
+       "count": 4,
+       "rows": [
+        [
+         "Go to the flower stand in south Key Lento",
+         ""
+        ],
+        [
+         "Talk to the vendor",
+         ""
+        ],
+        [
+         "Pick small bouquet ($5), large bouquet ($10) or roses ($25)",
+         ""
+        ],
+        [
+         "Leave; the flowers are delivered to the house",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where it starts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Pre-release errand, after Jason and Cal fix up the house."
+    }
+   ]
+  },
+  {
+   "title": "Choices and extras",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Choice of bouquet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Chapter",
+       "Chapter 1: Just Like Paradise (side mission)"
+      ],
+      [
+       "Play as",
+       "Jason"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Characters",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Jason Duval",
+       "meta": "Dylan Rourke",
+       "ref": [
+        "characters",
+        "jason-duval"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trophies and achievements",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "No trophy or achievement is tied to this mission. All 55 trophies show where each one unlocks."
+    },
+    {
+     "t": "p",
+     "text": "Chapter 1 walkthrough: every mission of the chapter on one page, in order."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PowerPyx: GTA 6 Full Walkthrough - All Missions",
+   "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+  },
+  {
+   "name": "TheClick: a story mission optional errands (search result)",
+   "url": "https://www.theclick.gg/?p=119069"
+  },
+  {
+   "name": "FinalBoss.io: GTA 6 Chapter 1 Walkthrough: Every Story Job and What to Do Next",
+   "url": "https://finalboss.io/gta-6-chapter-1-walkthrough"
+  },
+  {
+   "name": "Sixth Star: GTA 6 Chapter 1 Walkthrough: All 22 Missions in Just Like Paradise",
+   "url": "https://sixthstar.net/guides/gta-6-chapter-1-walkthrough/"
+  },
+  {
+   "name": "GTA Bites: GTA 6 Missions List: All 91 Story Missions and Side Missions",
+   "url": "https://www.gtabites.com/missions"
+  }
+ ]
+}

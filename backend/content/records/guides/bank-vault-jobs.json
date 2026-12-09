@@ -31,12 +31,20 @@
       {
        "title": "Get the Dye Pack Jammer first",
        "text": "Without it, dye packs ruin bank cash and fences refuse it.",
-       "meta": "Mission details Show spoiler"
+       "meta": "Mission details Show spoiler",
+       "ref": [
+        "missions",
+        "credit-check"
+       ]
       },
       {
        "title": "Wait for the Chapter 4 call",
        "text": "The Little Cuba fence offers your first vault job.",
-       "meta": "Mission details Show spoiler"
+       "meta": "Mission details Show spoiler",
+       "ref": [
+        "missions",
+        "thats-where-the-money-is"
+       ]
       },
       {
        "title": "Know small banks from vaults",
@@ -69,7 +77,11 @@
       {
        "title": "Case the doors first",
        "text": "One door often needs explosives, the other a Snap Gun.",
-       "meta": "Sticky Bomb"
+       "meta": "Sticky Bomb",
+       "ref": [
+        "weapons",
+        "sticky-bomb"
+       ]
       }
      ]
     }
@@ -101,7 +113,11 @@
       {
        "title": "Blow the back doorway",
        "text": "Explosives open the way to the vault room.",
-       "meta": "Sticky Bomb"
+       "meta": "Sticky Bomb",
+       "ref": [
+        "weapons",
+        "sticky-bomb"
+       ]
       },
       {
        "title": "Take out the vault guards",

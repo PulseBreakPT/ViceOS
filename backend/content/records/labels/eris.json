@@ -152,11 +152,19 @@
      "items": [
       {
        "title": "Eris Sportswear · 1 location",
-       "meta": "88 pieces"
+       "meta": "88 pieces",
+       "ref": [
+        "clothing",
+        "eris-clothing-024"
+       ]
       },
       {
        "title": "Aline's Thrift Store Thrift · 1 location",
-       "meta": "104 pieces"
+       "meta": "104 pieces",
+       "ref": [
+        "clothing",
+        "aline-s-thrift-store-clothing-068"
+       ]
       },
       {
        "title": "Endzone Sportswear · 4 locations",
@@ -164,11 +172,19 @@
       },
       {
        "title": "Stock 305 Casual and street · Ultimate Edition · 1 location",
-       "meta": "87 pieces"
+       "meta": "87 pieces",
+       "ref": [
+        "clothing",
+        "stock-305-clothing-001"
+       ]
       },
       {
        "title": "Dr Froogal Thrift · 1 location",
-       "meta": "94 pieces"
+       "meta": "94 pieces",
+       "ref": [
+        "clothing",
+        "dr-froogal-clothing-069"
+       ]
       },
       {
        "title": "Podium Sports Shoes · 6 locations",
@@ -180,19 +196,35 @@
       },
       {
        "title": "Bargain World Thrift · 1 location",
-       "meta": "106 pieces"
+       "meta": "106 pieces",
+       "ref": [
+        "clothing",
+        "bargain-world-clothing-070"
+       ]
       },
       {
        "title": "Hamlet Thrift Thrift · 1 location",
-       "meta": "52 pieces"
+       "meta": "52 pieces",
+       "ref": [
+        "clothing",
+        "hamlet-thrift-clothing-067"
+       ]
       },
       {
        "title": "Nifty Threads Island Wear Thrift · 1 location",
-       "meta": "110 pieces"
+       "meta": "110 pieces",
+       "ref": [
+        "clothing",
+        "nifty-threads-island-wear-clothing-066"
+       ]
       },
       {
        "title": "Suburban Casual and street · 1 location",
-       "meta": "61 pieces"
+       "meta": "61 pieces",
+       "ref": [
+        "clothing",
+        "suburban-clothing-010"
+       ]
       },
       {
        "title": "Flip Flop House Shoes · 1 location",

@@ -357,3 +357,14 @@ html[data-motion="off"] :is(.ambient b, .ambient em, .ticker__run, .hero .plx > 
 .rec-prices li { display: flex; justify-content: space-between; gap: 1rem; padding: calc(var(--u) * 2) 0; border-top: 1px solid var(--t-600); color: var(--t-250); }
 .rec-prices b { color: #fff; font-weight: 600; text-align: right; }
 @media (max-width: 767px) { .rec-sec { padding: calc(var(--u) * 5); } .rec-row { flex-wrap: wrap; } .rec-row__meta { max-width: 100%; text-align: left; flex-basis: 100%; } .rec-metric { flex: 1 1 40%; min-width: 0; } }
+
+.rec-link { color: var(--accent-1); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent-1) 35%, transparent); text-underline-offset: .22em; transition: text-decoration-color .25s ease-in-out; }
+.rec-link:hover { text-decoration-color: currentColor; }
+.rec-tick { flex: none; display: grid; place-items: center; width: 2.1em; height: 2.1em; border-radius: 34%; background: var(--t-550); color: var(--t-250); font-weight: 700; font-size: var(--fs-xs); cursor: pointer; transition: background-color .25s ease-in-out, transform .4s var(--ease); }
+.rec-tick:hover { transform: scale(1.08); }
+.rec-tick svg { width: 1.1em; height: 1.1em; }
+.rec-tick[aria-checked="true"] { background: linear-gradient(135deg, var(--accent-2), var(--accent-1)); color: var(--ink); }
+.rec-row[data-done] > span:not(.rec-row__meta) > :first-child { text-decoration: line-through; opacity: .55; }
+.rec-check { display: flex; align-items: center; gap: calc(var(--u) * 3); }
+.rec-check__bar { flex: 1; height: 6px; border-radius: 99px; background: var(--t-600); overflow: hidden; }
+.rec-check__bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent-2), var(--accent-1)); transform-origin: left; transition: transform .5s var(--ease); }

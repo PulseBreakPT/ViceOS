@@ -43,7 +43,11 @@
      "items": [
       {
        "title": "Gear Up",
-       "meta": "Chapter 1"
+       "meta": "Chapter 1",
+       "ref": [
+        "missions",
+        "gear-up"
+       ]
       }
      ]
     }

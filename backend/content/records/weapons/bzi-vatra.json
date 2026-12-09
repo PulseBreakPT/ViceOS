@@ -1,0 +1,402 @@
+{
+ "key": "weapons",
+ "slug": "bzi-vatra",
+ "name": "BZI Vatra",
+ "kicker": null,
+ "summary": "The BZI Vatra costs $1,200 at Ammu-Nation, and gun stores open for you after the Chapter 1 mission Gear Up.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/weapons/bzi-vatra",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "How to get it",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Buy at Ammu-Nation after the Chapter 1 mission Gear Up."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Leonida",
+       "meta": "Any gun store with Standard stock."
+      },
+      {
+       "title": "Hamlet",
+       "meta": "Big Shots gun store (Expanded stock)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Missions",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Gear Up",
+       "meta": "Chapter 1",
+       "ref": [
+        "missions",
+        "gear-up"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attachments and prices",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "31 attachments, $50 to $375."
+    },
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Optics",
+       "count": 8,
+       "rows": [
+        [
+         "Stiff Tip Micro",
+         "$150"
+        ],
+        [
+         "Flexor Micro",
+         "$165"
+        ],
+        [
+         "Brighthour Micro",
+         "$180"
+        ],
+        [
+         "Convert Micro",
+         "$195"
+        ],
+        [
+         "Stiff Tip Red Dot",
+         "$260"
+        ],
+        [
+         "Flexor Red Dot",
+         "$275"
+        ],
+        [
+         "Convert Holo",
+         "$280"
+        ],
+        [
+         "Brighthour Holo",
+         "$305"
+        ]
+       ]
+      },
+      {
+       "name": "Iron Sights",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$80"
+        ]
+       ]
+      },
+      {
+       "name": "Magazines",
+       "count": 3,
+       "rows": [
+        [
+         "20-Round",
+         "$110"
+        ],
+        [
+         "36-Round",
+         "$130"
+        ],
+        [
+         "50-Round",
+         "$155"
+        ]
+       ]
+      },
+      {
+       "name": "Barrels",
+       "count": 2,
+       "rows": [
+        [
+         "10\" Standard",
+         "$350"
+        ],
+        [
+         "8.5\" Short",
+         "$375"
+        ]
+       ]
+      },
+      {
+       "name": "Stocks",
+       "count": 4,
+       "rows": [
+        [
+         "Removed",
+         "$50"
+        ],
+        [
+         "Standard",
+         "$175"
+        ],
+        [
+         "Heavy",
+         "$200"
+        ],
+        [
+         "Light",
+         "$215"
+        ]
+       ]
+      },
+      {
+       "name": "Foregrips",
+       "count": 3,
+       "rows": [
+        [
+         "Treadbound Compact",
+         "$100"
+        ],
+        [
+         "Alpha Defense Compact",
+         "$125"
+        ],
+        [
+         "Aftermath Tactical",
+         "$175"
+        ]
+       ]
+      },
+      {
+       "name": "Lights",
+       "count": 4,
+       "rows": [
+        [
+         "Brighthour Compact",
+         "$130"
+        ],
+        [
+         "Convert Compact",
+         "$150"
+        ],
+        [
+         "Brighthour Tactical",
+         "$170"
+        ],
+        [
+         "Aftermath Tactical",
+         "$190"
+        ]
+       ]
+      },
+      {
+       "name": "Pistol Grips",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$80"
+        ]
+       ]
+      },
+      {
+       "name": "Frames",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$165"
+        ]
+       ]
+      },
+      {
+       "name": "Handguards",
+       "count": 2,
+       "rows": [
+        [
+         "Standard",
+         "$150"
+        ],
+        [
+         "Tactical",
+         "$165"
+        ]
+       ]
+      },
+      {
+       "name": "Triggers",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$150"
+        ]
+       ]
+      },
+      {
+       "name": "Bolts",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$110"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is the BZI Vatra good in GTA 6?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "It ranks 19 of 26 SMGs on the in-game bars, with a score of 4.0 out of 10. The best is the Guardia Brothers VF5 at 5.0. See the full ranking: best SMG in GTA 6."
+    }
+   ]
+  },
+  {
+   "title": "Where it ranks",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "List",
+      "Tier",
+      "Place"
+     ],
+     "rows": [
+      [
+       "Highest damage SMGs",
+       "S",
+       "#1 of 26"
+      ],
+      [
+       "Most accurate SMGs",
+       "C",
+       "#18 of 26"
+      ],
+      [
+       "Longest range SMGs",
+       "A",
+       "#7 of 26"
+      ],
+      [
+       "Biggest magazine SMGs",
+       "C",
+       "#20 of 26"
+      ],
+      [
+       "Cheapest guns",
+       "A",
+       "#16 of 78"
+      ],
+      [
+       "Highest damage weapons",
+       "C",
+       "#96 of 155"
+      ],
+      [
+       "Most accurate weapons",
+       "C",
+       "#126 of 155"
+      ],
+      [
+       "Longest range weapons",
+       "C",
+       "#95 of 155"
+      ],
+      [
+       "Weapons with the biggest magazine",
+       "B",
+       "#45 of 146"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Class",
+       "SMG"
+      ],
+      [
+       "Maker",
+       "Bohemia Zbran Industries"
+      ],
+      [
+       "Fire mode",
+       "Full auto, longarm slot"
+      ],
+      [
+       "Price",
+       "$1,200"
+      ],
+      [
+       "Clip size",
+       "20"
+      ],
+      [
+       "Real life",
+       "IMI Uzi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "BZI Vatra questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How much does the BZI Vatra cost?",
+       "a": "It costs $1,200."
+      },
+      {
+       "q": "Where can I buy the BZI Vatra?",
+       "a": "Any Ammu-Nation with Standard stock sells it, as does the Big Shots gun store in Hamlet. Gun stores open after the Chapter 1 mission Gear Up."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "IGN: Submachine Guns - GTA 6 Guide",
+   "url": "https://www.ign.com/wikis/gta-6/Submachine_Guns"
+  },
+  {
+   "name": "Dexerto: GTA 6 Weapons wiki (per-weapon pages)",
+   "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+  },
+  {
+   "name": "Nyopus: Every GTA 6 weapon: maker, real-life model, magazine and price",
+   "url": "https://nyopus.com/blog/gta-6-weapons"
+  }
+ ]
+}

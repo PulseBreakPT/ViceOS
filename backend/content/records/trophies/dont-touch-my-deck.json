@@ -1,0 +1,228 @@
+{
+ "key": "trophies",
+ "slug": "dont-touch-my-deck",
+ "name": "Don't Touch My Deck",
+ "kicker": null,
+ "summary": "Complete 3 Collectible Card sets.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/trophies/dont-touch-my-deck",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "Silver",
+   "trophy"
+  ],
+  [
+   "30G",
+   "gamerscore"
+  ],
+  [
+   "<0.1%",
+   "rarity"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Backyard Wrestling (12) and Delights Dancers (18) are the smallest sets."
+      },
+      {
+       "title": "You need 15 sets for 100%, so the 3 here are a start."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to unlock Don't Touch My Deck",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Collect cards from the 18 card sets around the map."
+      },
+      {
+       "title": "Finish any 3 sets."
+      },
+      {
+       "title": "Start with the smallest sets, Backyard Wrestling (12) and Delights Dancers (18)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Collectibles for it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Collectible Cards",
+       "meta": "0/430"
+      },
+      {
+       "title": "Backyard Wrestling Cards",
+       "meta": "0/12"
+      },
+      {
+       "title": "Delights Dancers Cards",
+       "meta": "0/18"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Counts toward it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Collectible Cards",
+       "meta": "Challenge",
+       "ref": [
+        "challenges",
+        "collectible-cards"
+       ]
+      },
+      {
+       "title": "Collectible Card Sets Found",
+       "meta": "100% line"
+      },
+      {
+       "title": "Backyard Wrestling Cards",
+       "meta": "100% line"
+      },
+      {
+       "title": "Delights Dancers Cards",
+       "meta": "100% line"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "PSN rarity",
+       "<0.1% Ultra rare"
+      ],
+      [
+       "Xbox unlock rate",
+       "<1%"
+      ],
+      [
+       "Opens in",
+       "Chapter 1"
+      ],
+      [
+       "Time",
+       "~5 h"
+      ],
+      [
+       "Missable",
+       "No"
+      ],
+      [
+       "Roadmap",
+       "Stage 3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Same roadmap stage",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "A Long Road",
+       "ref": [
+        "trophies",
+        "a-long-road"
+       ]
+      },
+      {
+       "title": "Cunning Stunts",
+       "ref": [
+        "trophies",
+        "cunning-stunts"
+       ]
+      },
+      {
+       "title": "Master of None",
+       "ref": [
+        "trophies",
+        "master-of-none"
+       ]
+      },
+      {
+       "title": "The Shootist",
+       "ref": [
+        "trophies",
+        "the-shootist"
+       ]
+      },
+      {
+       "title": "Top Fun",
+       "ref": [
+        "trophies",
+        "top-fun"
+       ]
+      },
+      {
+       "title": "Earn Cash, Not Kudos",
+       "ref": [
+        "trophies",
+        "earn-cash-not-kudos"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "The Big Lead: GTA 6 trophy/achievement list",
+   "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
+   "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
+  },
+  {
+   "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
+   "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+  },
+  {
+   "name": "PSNProfiles: Grand Theft Auto VI Trophies",
+   "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+  },
+  {
+   "name": "TrueAchievements: Grand Theft Auto VI Achievements",
+   "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
+  },
+  {
+   "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
+   "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
+  }
+ ]
+}

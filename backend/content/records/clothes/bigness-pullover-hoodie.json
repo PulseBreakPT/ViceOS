@@ -74,7 +74,11 @@
      "items": [
       {
        "title": "Suburban Casual and street · 1 location",
-       "meta": "61 pieces"
+       "meta": "61 pieces",
+       "ref": [
+        "clothing",
+        "suburban-clothing-010"
+       ]
       }
      ]
     }
@@ -167,12 +171,20 @@
      "items": [
       {
        "title": "Suburban",
-       "text": ", a clothing store with one location in Vice City, stocks two other hoodies next to this one, out of 61 pieces. Its biggest line: pieces of eyewear (8)."
+       "text": ", a clothing store with one location in Vice City, stocks two other hoodies next to this one, out of 61 pieces. Its biggest line: pieces of eyewear (8).",
+       "ref": [
+        "clothing",
+        "suburban-clothing-010"
+       ]
       },
       {
        "title": "Other clothes shops in Vice City:",
        "text": "Urban Legendz , Vice Style and Washed Ashore",
-       "meta": ", among 28."
+       "meta": ", among 28.",
+       "ref": [
+        "clothing",
+        "urban-legendz-clothing-011"
+       ]
       },
       {
        "title": "Bigness",

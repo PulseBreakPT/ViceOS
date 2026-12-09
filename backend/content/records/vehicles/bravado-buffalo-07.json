@@ -518,7 +518,11 @@
       {
        "title": "'19 Bravado Buffalo · Sedans",
        "text": "Steal",
-       "meta": "Capri, Mariana County: Car park."
+       "meta": "Capri, Mariana County: Car park.",
+       "ref": [
+        "vehicles",
+        "bravado-buffalo-19"
+       ]
       }
      ]
     }

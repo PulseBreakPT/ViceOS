@@ -1,0 +1,136 @@
+{
+ "key": "challenges",
+ "slug": "basketball-rookie",
+ "name": "Basketball Rookie",
+ "kicker": null,
+ "summary": "To complete Basketball Rookie in GTA 6, score at 3 different hoops in one in-game day.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/challenges/basketball-rookie",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "How to complete Basketball Rookie",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Find three nearby public hoops and sink one shot at each."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rewards this counts toward",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Vapid Stanier G2 Taxi cheat",
+       "meta": "5 sports challenges",
+       "ref": [
+        "cheats",
+        "spawn-vapid-stanier-g2-taxi"
+       ]
+      },
+      {
+       "title": "Brimstone Golfer cheat",
+       "meta": "All sports challenges",
+       "ref": [
+        "cheats",
+        "spawn-brimstone-golfer"
+       ]
+      },
+      {
+       "title": "One Last Thing trophy",
+       "meta": "50 challenges",
+       "ref": [
+        "trophies",
+        "one-last-thing"
+       ]
+      },
+      {
+       "title": "Hauners P-996 Lazer cheat",
+       "meta": "All challenges",
+       "ref": [
+        "cheats",
+        "spawn-hauners-p-996-lazer"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Challenge details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Group",
+       "Sports"
+      ],
+      [
+       "Target",
+       "3"
+      ],
+      [
+       "Counts toward 100%",
+       "Yes, 70 of 80 needed"
+      ],
+      [
+       "Quick win",
+       "Yes"
+      ],
+      [
+       "Missable",
+       "No"
+      ],
+      [
+       "Best place",
+       "Vice Beach, Vice-Dale County"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Insider Gaming: All GTA 6 Challenges & How To Do Them",
+   "url": "https://insider-gaming.com/gta-6-challenges/"
+  },
+  {
+   "name": "Dexerto: GTA 6 challenges",
+   "url": "https://www.dexerto.com/wikis/gta-6/challenges/"
+  },
+  {
+   "name": "Power Up Gaming: GTA 6 all challenges",
+   "url": "https://powerupgaming.co.uk/?p=109739"
+  },
+  {
+   "name": "IGN: All GTA 6 Challenges",
+   "url": "https://www.ign.com/wikis/gta-6/Challenges"
+  },
+  {
+   "name": "PowerPyx: GTA 6 All Challenges Guide",
+   "url": "https://www.powerpyx.com/?p=373327"
+  },
+  {
+   "name": "GameOverdrive: GTA 6: lista com os 80 desafios",
+   "url": "https://gameoverdrive.com.br/gta-6-lista-80-desafios/"
+  },
+  {
+   "name": "Bloxodes: GTA 6 challenges",
+   "url": "https://bloxodes.com/wiki/gta-6/challenges"
+  }
+ ]
+}

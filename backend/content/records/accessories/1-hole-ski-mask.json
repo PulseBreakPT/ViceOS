@@ -94,15 +94,27 @@
      "items": [
       {
        "title": "Aline's Thrift Store Thrift · 1 location",
-       "meta": "104 pieces"
+       "meta": "104 pieces",
+       "ref": [
+        "clothing",
+        "aline-s-thrift-store-clothing-068"
+       ]
       },
       {
        "title": "Stock 305 Casual and street · Ultimate Edition · 1 location",
-       "meta": "87 pieces"
+       "meta": "87 pieces",
+       "ref": [
+        "clothing",
+        "stock-305-clothing-001"
+       ]
       },
       {
        "title": "Suburban Casual and street · 1 location",
-       "meta": "61 pieces"
+       "meta": "61 pieces",
+       "ref": [
+        "clothing",
+        "suburban-clothing-010"
+       ]
       }
      ]
     },
@@ -201,12 +213,20 @@
      "items": [
       {
        "title": "It is the only mask among the 104 pieces at",
-       "text": "Aline's Thrift Store , a thrift store with one location in Vice City. Its biggest line: retro sweatpants (9)."
+       "text": "Aline's Thrift Store , a thrift store with one location in Vice City. Its biggest line: retro sweatpants (9).",
+       "ref": [
+        "clothing",
+        "aline-s-thrift-store-clothing-068"
+       ]
       },
       {
        "title": "Two more stores sell it:",
        "text": "Stock 305 (clothing store) and Suburban",
-       "meta": "(clothing store)."
+       "meta": "(clothing store).",
+       "ref": [
+        "clothing",
+        "stock-305-clothing-001"
+       ]
       },
       {
        "title": "Nine colourways: Black Rib Knit, Blood Red Skull Stack, Dollar Bills Print and six more; Gray Heather Melange is cheapest at $110, Paisley Pattern dearest at $205."

@@ -1,0 +1,182 @@
+{
+ "key": "weapons",
+ "slug": "assassin-nipper-38",
+ "name": "Assassin Nipper.38",
+ "kicker": null,
+ "summary": "The Assassin Nipper.38 is a one-off pistol hidden under a floor hatch in a wrecked boat at the south-east tip of the Permit Keys.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/weapons/assassin-nipper-38",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "How to get it",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Lift the floor hatch on a shipwrecked boat; part of the spy boat puzzle. Comes suppressed."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Permit Keys",
+       "text": "Permit Keys' SE tip, east of Mile Zero Air Station."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is the Assassin Nipper.38 good in GTA 6?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "It ranks 30 of 33 pistols on the in-game bars, with a score of 3.0 out of 10. The best is the Black Eagle Import Kalinga.50 at 5.4. See the full ranking: best pistol in GTA 6."
+    }
+   ]
+  },
+  {
+   "title": "Where it ranks",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "List",
+      "Tier",
+      "Place"
+     ],
+     "rows": [
+      [
+       "Highest damage pistols",
+       "C",
+       "#29 of 33"
+      ],
+      [
+       "Most accurate pistols",
+       "C",
+       "#27 of 33"
+      ],
+      [
+       "Longest range pistols",
+       "D",
+       "#33 of 33"
+      ],
+      [
+       "Biggest magazine pistols",
+       "B",
+       "#13 of 26"
+      ],
+      [
+       "Highest damage weapons",
+       "D",
+       "#141 of 155"
+      ],
+      [
+       "Most accurate weapons",
+       "D",
+       "#141 of 155"
+      ],
+      [
+       "Longest range weapons",
+       "C",
+       "#127 of 155"
+      ],
+      [
+       "Weapons with the biggest magazine",
+       "B",
+       "#76 of 146"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "About Assassin Nipper.38",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Reach the wreck by boat or jet ski, east of Mile Zero Air Station, and lift the hatch to find it already fitted with a suppressor. It is a fixed-look version of the Scorpio Nipper.38 and cannot be modified. Jason and Lucia can both use it once found. The magazine holds 8 rounds and handling is 8.7 out of 10."
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Class",
+       "Pistol"
+      ],
+      [
+       "Maker",
+       "Scorpio"
+      ],
+      [
+       "Clip size",
+       "8"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Assassin Nipper.38 questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Where do you find the Assassin Nipper.38?",
+       "a": "It is under the floor hatch of the shipwrecked boat at the south-east tip of the Permit Keys, east of Mile Zero Air Station. You need a boat to get there."
+      },
+      {
+       "q": "Does the Assassin Nipper.38 come with a suppressor?",
+       "a": "Yes. It comes with a suppressor, but you cannot modify it."
+      },
+      {
+       "q": "Where is Assassin Nipper.38 in GTA 6?",
+       "a": "The Assassin Nipper.38 is a silenced pistol in the deck hatch of a wrecked spy vessel at the southern tip of the southeast island in the Permit Keys. (Source: u/no-nonsense_gaming)"
+      },
+      {
+       "q": "How do you unlock Assassin Nipper.38 in GTA 6?",
+       "a": "You scan the boat with the WAiNK app first, then open the slat on the deck to find the pistol. (Source: Postmode)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "IGN: Unique Weapon Variants - GTA 6 Guide",
+   "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+  },
+  {
+   "name": "Dexerto: GTA 6 Weapons wiki (per-weapon pages)",
+   "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+  },
+  {
+   "name": "TheGamer: How To Unlock The Legendary Assassin's Pistol In GTA 6",
+   "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+  },
+  {
+   "name": "Game Rant: How to Get the Silenced Pistol Early in GTA 6",
+   "url": "https://gamerant.com/gta-6-how-get-silenced-pistol-assassin-nipper-38-unique-legendary-weapon/"
+  },
+  {
+   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: weapon kit and weapon spec names from story saves",
+   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/stat_qualifiers.tsv"
+  },
+  {
+   "name": "Postmode: Assassin Nipper.38 location report",
+   "url": "https://www.youtube.com/watch?v=nx6Ux-PcHQA&t=0s"
+  }
+ ]
+}

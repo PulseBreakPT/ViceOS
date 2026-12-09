@@ -1,0 +1,111 @@
+{
+ "key": "vehicles",
+ "slug": "vapid-golfer-32",
+ "name": "'32 Vapid Golfer",
+ "kicker": null,
+ "summary": "The '32 Vapid Golfer is a 2010s utility vehicle that you take from traffic or from where it is parked.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/vapid-golfer-32",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "Utility Vehicles",
+   "class"
+  ],
+  [
+   "Vapid",
+   "maker"
+  ],
+  [
+   "$3,150",
+   "registration"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Specifications",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Other"
+      ],
+      [
+       "Class",
+       "Utility Vehicles"
+      ],
+      [
+       "Manufacturer",
+       "Vapid"
+      ],
+      [
+       "Registration",
+       "$3,150"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to get it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Steal",
+       "text": "Steal from traffic or parking, then register it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Every Golfer in GTA 6 and where to find them",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'32 Vapid Golfer · Utility Vehicles",
+       "meta": "Steal"
+      },
+      {
+       "title": "Brimstone Golfer · Standout: Hot Rods Free spawn, Cheat Vice City: Leaf Links garage",
+       "meta": "Map",
+       "ref": [
+        "vehicles",
+        "brimstone-golfer"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "About the '32 Vapid Golfer",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Vapid builds it, and it sits in the Utility Vehicles class. The '32 Vapid Hustler and the '55 Vapid Stanier come from the same maker."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+  }
+ ]
+}

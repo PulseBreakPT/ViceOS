@@ -1,0 +1,396 @@
+{
+ "key": "weapons",
+ "slug": "adb-pd-90",
+ "name": "AdB PD-90",
+ "kicker": null,
+ "summary": "The AdB PD-90 is a 30-round full-auto assault SMG that costs $3,350 at Expanded stock gun stores like Big Shots in Hamlet.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/weapons/adb-pd-90",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "How to get it",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Buy at Ammu-Nation after the Chapter 1 mission Gear Up."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Hamlet",
+       "meta": "Big Shots gun store (Expanded stock)"
+      },
+      {
+       "title": "Capri",
+       "meta": "Woodhatch gun store (Expanded stock)"
+      },
+      {
+       "title": "Southside, Vice City Phil's Ammu-Nation gun store (Expanded stock)",
+       "meta": "Map"
+      },
+      {
+       "title": "Balsero",
+       "meta": "Black Eagle gun store (Expanded stock)"
+      },
+      {
+       "title": "Stockyard, Vice City",
+       "meta": "Iron & Oak gun store (Expanded stock)"
+      },
+      {
+       "title": "Ocean Beach, Vice Beach",
+       "meta": "Prestige Firearms gun store (Expanded stock)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Missions",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Gear Up",
+       "meta": "Chapter 1",
+       "ref": [
+        "missions",
+        "gear-up"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attachments and prices",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "28 attachments, $50 to $1,575."
+    },
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Optics",
+       "count": 8,
+       "rows": [
+        [
+         "Stiff Tip Micro",
+         "$225"
+        ],
+        [
+         "Flexor Micro",
+         "$250"
+        ],
+        [
+         "Brighthour Micro",
+         "$270"
+        ],
+        [
+         "Convert Micro",
+         "$295"
+        ],
+        [
+         "Stiff Tip Red Dot",
+         "$390"
+        ],
+        [
+         "Flexor Red Dot",
+         "$415"
+        ],
+        [
+         "Convert Holo",
+         "$420"
+        ],
+        [
+         "Brighthour Holo",
+         "$460"
+        ]
+       ]
+      },
+      {
+       "name": "Iron Sights",
+       "count": 2,
+       "rows": [
+        [
+         "Standard",
+         "$120"
+        ],
+        [
+         "Aftermarket",
+         "$145"
+        ]
+       ]
+      },
+      {
+       "name": "Magazines",
+       "count": 2,
+       "rows": [
+        [
+         "30-Round",
+         "$165"
+        ],
+        [
+         "40-Round",
+         "$195"
+        ]
+       ]
+      },
+      {
+       "name": "Muzzles & Suppressors",
+       "count": 4,
+       "rows": [
+        [
+         "Flash Hider",
+         "$285"
+        ],
+        [
+         "Muzzle Brake",
+         "$310"
+        ],
+        [
+         "Deever Tech Suppressor",
+         "$1,350"
+        ],
+        [
+         "Aftermath Suppressor",
+         "$1,575"
+        ]
+       ]
+      },
+      {
+       "name": "Barrels",
+       "count": 2,
+       "rows": [
+        [
+         "10.5\" Standard",
+         "$525"
+        ],
+        [
+         "16\" Long",
+         "$975"
+        ]
+       ]
+      },
+      {
+       "name": "Stocks",
+       "count": 1,
+       "rows": [
+        [
+         "Cheek Riser",
+         "$50"
+        ]
+       ]
+      },
+      {
+       "name": "Foregrips",
+       "count": 3,
+       "rows": [
+        [
+         "Standard",
+         "$150"
+        ],
+        [
+         "Alpha Defense Compact",
+         "$190"
+        ],
+        [
+         "Aftermath Tactical",
+         "$265"
+        ]
+       ]
+      },
+      {
+       "name": "Lights",
+       "count": 2,
+       "rows": [
+        [
+         "Brighthour Tactical",
+         "$195"
+        ],
+        [
+         "Aftermath Tactical",
+         "$225"
+        ]
+       ]
+      },
+      {
+       "name": "Frames",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$250"
+        ]
+       ]
+      },
+      {
+       "name": "Triggers",
+       "count": 2,
+       "rows": [
+        [
+         "Standard",
+         "$225"
+        ],
+        [
+         "Competition",
+         "$265"
+        ]
+       ]
+      },
+      {
+       "name": "Bolts",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$165"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is the AdB PD-90 good in GTA 6?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "It ranks 6 of 26 SMGs on the in-game bars, with a score of 4.4 out of 10. The best is the Guardia Brothers VF5 at 5.0. See the full ranking: best SMG in GTA 6."
+    }
+   ]
+  },
+  {
+   "title": "Where it ranks",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "List",
+      "Tier",
+      "Place"
+     ],
+     "rows": [
+      [
+       "Highest damage SMGs",
+       "S",
+       "#1 of 26"
+      ],
+      [
+       "Most accurate SMGs",
+       "A",
+       "#8 of 26"
+      ],
+      [
+       "Longest range SMGs",
+       "A",
+       "#4 of 26"
+      ],
+      [
+       "Biggest magazine SMGs",
+       "B",
+       "#11 of 26"
+      ],
+      [
+       "Cheapest guns",
+       "C",
+       "#61 of 78"
+      ],
+      [
+       "Highest damage weapons",
+       "C",
+       "#96 of 155"
+      ],
+      [
+       "Most accurate weapons",
+       "B",
+       "#70 of 155"
+      ],
+      [
+       "Longest range weapons",
+       "B",
+       "#82 of 155"
+      ],
+      [
+       "Weapons with the biggest magazine",
+       "A",
+       "#18 of 146"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Class",
+       "SMG"
+      ],
+      [
+       "Maker",
+       "Armurerie De Belgique"
+      ],
+      [
+       "Fire mode",
+       "Full auto, longarm slot"
+      ],
+      [
+       "Price",
+       "$3,350"
+      ],
+      [
+       "Clip size",
+       "30"
+      ],
+      [
+       "Real life",
+       "FN P90"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AdB PD-90 questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How much does the AdB PD-90 cost?",
+       "a": "It costs $3,350, above the SMG class average of $2,047."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "IGN: Submachine Guns - GTA 6 Guide",
+   "url": "https://www.ign.com/wikis/gta-6/Submachine_Guns"
+  },
+  {
+   "name": "Dexerto: GTA 6 Weapons wiki (per-weapon pages)",
+   "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+  },
+  {
+   "name": "Nyopus: Every GTA 6 weapon: maker, real-life model, magazine and price",
+   "url": "https://nyopus.com/blog/gta-6-weapons"
+  }
+ ]
+}

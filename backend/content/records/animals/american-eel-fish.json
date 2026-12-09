@@ -43,23 +43,43 @@
      "items": [
       {
        "title": "Pro Angler",
-       "meta": ": catch every fish species (35)"
+       "meta": ": catch every fish species (35)",
+       "ref": [
+        "challenges",
+        "pro-angler"
+       ]
       },
       {
        "title": "Angler",
-       "text": ": catch 4 different fish species within 6 minutes"
+       "text": ": catch 4 different fish species within 6 minutes",
+       "ref": [
+        "challenges",
+        "angler"
+       ]
       },
       {
        "title": "Big Fish",
-       "meta": ": catch a fish of 20 lb or heavier"
+       "meta": ": catch a fish of 20 lb or heavier",
+       "ref": [
+        "challenges",
+        "big-fish"
+       ]
       },
       {
        "title": "Zoologist",
-       "meta": ": study 20 different animal species"
+       "meta": ": study 20 different animal species",
+       "ref": [
+        "challenges",
+        "zoologist"
+       ]
       },
       {
        "title": "Encyclopedia",
-       "text": ": discover 100 animals, vehicles and weapons (combined)"
+       "text": ": discover 100 animals, vehicles and weapons (combined)",
+       "ref": [
+        "challenges",
+        "encyclopedia"
+       ]
       }
      ]
     }

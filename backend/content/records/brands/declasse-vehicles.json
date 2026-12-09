@@ -26,35 +26,67 @@
      "items": [
       {
        "title": "'20 Declasse Impaler",
-       "meta": "Sedans"
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "declasse-impaler-20"
+       ]
       },
       {
        "title": "'55 Declasse Bobcat 500",
-       "meta": "Muscle Cars"
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "declasse-bobcat-500-55"
+       ]
       },
       {
        "title": "'64 Declasse Mamba GT",
-       "meta": "Sports Cars"
+       "meta": "Sports Cars",
+       "ref": [
+        "vehicles",
+        "declasse-mamba-gt-64"
+       ]
       },
       {
        "title": "'72 Declasse Picador",
-       "meta": "Muscle Cars"
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "declasse-picador-72"
+       ]
       },
       {
        "title": "'72 Declasse Tulip",
-       "meta": "Muscle Cars"
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "declasse-tulip-72"
+       ]
       },
       {
        "title": "'74 Declasse Vamos",
-       "meta": "Muscle Cars"
+       "meta": "Muscle Cars",
+       "ref": [
+        "vehicles",
+        "declasse-vamos-74"
+       ]
       },
       {
        "title": "'80 Declasse Impaler",
-       "meta": "Sedans"
+       "meta": "Sedans",
+       "ref": [
+        "vehicles",
+        "declasse-impaler-80"
+       ]
       },
       {
        "title": "'81 Declasse Walton",
-       "meta": "Pickups"
+       "meta": "Pickups",
+       "ref": [
+        "vehicles",
+        "declasse-walton-81"
+       ]
       }
      ]
     }

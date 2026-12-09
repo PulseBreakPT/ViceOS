@@ -20,6 +20,10 @@ certainty labels (official / community / speculative / unknown), device-local fa
 - 2026-12: site structure, 156 routes, design system, effects, responsive pass.
 - 2026-12-09: 54 sample record sheets from GTA Town, one or more per category (24 entity categories + 27 sheet pages), each with "Data: GTA Town" link to its source page; map-derived ones also credit gtadb.org CC BY 4.0. Smoke-tested by API + screenshots (desktop and mobile); no testing-agent run.
 
+- 2026-12-09 (2): 35 more records (5 each for vehicles, weapons, missions, characters, trophies, cheats, challenges; 89 total, list in `/root/tools/gt/more.json`).
+  List items carry `ref: [category, slug]` and render as links to the local record (193 links). Steps in every record, plus lists in collectibles/activities/guides/robberies,
+  are tickable with a progress bar; state in localStorage `vi.checks` (included in export/import). Smoke-tested by screenshot script only.
+
 ## Backlog
 - P1: `/progress/collections/aircraft` and `/progress/collections/all-terrain` render Not Found.
 - P1: map search result tap times out in automation.

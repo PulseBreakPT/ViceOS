@@ -139,7 +139,11 @@
       {
        "title": "Count only qualifying strands",
        "text": "The trophy needs 8 specific strands, not any 8.",
-       "meta": "Strangers trophy"
+       "meta": "Strangers trophy",
+       "ref": [
+        "trophies",
+        "strangers-and-freaks"
+       ]
       },
       {
        "title": "Watch for late follow-up texts",
@@ -148,7 +152,11 @@
       {
        "title": "Reach 100% for A Long Road",
        "text": "Clearing the full checklist pops this trophy.",
-       "meta": "A Long Road"
+       "meta": "A Long Road",
+       "ref": [
+        "trophies",
+        "a-long-road"
+       ]
       },
       {
        "title": "Plan past 100% for platinum",

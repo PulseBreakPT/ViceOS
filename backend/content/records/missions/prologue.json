@@ -180,7 +180,11 @@
      "items": [
       {
        "title": "Lucia Caminos",
-       "meta": "Manni L. Perez"
+       "meta": "Manni L. Perez",
+       "ref": [
+        "characters",
+        "lucia-caminos"
+       ]
       },
       {
        "title": "Stefanie Gates",

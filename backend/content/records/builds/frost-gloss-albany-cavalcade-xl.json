@@ -43,7 +43,11 @@
      "items": [
       {
        "title": "Get the Albany Cavalcade XL",
-       "text": "Steal from traffic or parking, then register it."
+       "text": "Steal from traffic or parking, then register it.",
+       "ref": [
+        "vehicles",
+        "albany-cavalcade-xl"
+       ]
       },
       {
        "title": "Take it to Euroform Automotive Vice City · Luxury",

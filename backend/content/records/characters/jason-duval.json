@@ -85,28 +85,60 @@
      "t": "list",
      "items": [
       {
-       "title": "Gone Fishing"
+       "title": "Gone Fishing",
+       "ref": [
+        "missions",
+        "gone-fishing"
+       ]
       },
       {
-       "title": "Gear Up"
+       "title": "Gear Up",
+       "ref": [
+        "missions",
+        "gear-up"
+       ]
       },
       {
-       "title": "Get Shirley's Rum"
+       "title": "Get Shirley's Rum",
+       "ref": [
+        "missions",
+        "get-shirleys-rum"
+       ]
       },
       {
-       "title": "Steal the Scooter"
+       "title": "Steal the Scooter",
+       "ref": [
+        "missions",
+        "steal-the-scooter"
+       ]
       },
       {
-       "title": "Pick Up Groceries"
+       "title": "Pick Up Groceries",
+       "ref": [
+        "missions",
+        "pick-up-groceries"
+       ]
       },
       {
-       "title": "Buy Flowers"
+       "title": "Buy Flowers",
+       "ref": [
+        "missions",
+        "buy-flowers"
+       ]
       },
       {
-       "title": "Buy Lucia a Necklace"
+       "title": "Buy Lucia a Necklace",
+       "ref": [
+        "missions",
+        "buy-lucia-a-necklace"
+       ]
       },
       {
-       "title": "Get The Chop"
+       "title": "Get The Chop",
+       "ref": [
+        "missions",
+        "get-the-chop"
+       ]
       }
      ]
     },
@@ -151,19 +183,35 @@
      "items": [
       {
        "title": "Lucia Caminos",
-       "meta": "Other playable lead, shares most missions"
+       "meta": "Other playable lead, shares most missions",
+       "ref": [
+        "characters",
+        "lucia-caminos"
+       ]
       },
       {
        "title": "Brian Heder",
-       "meta": "Landlord who trades rent for muscle work"
+       "meta": "Landlord who trades rent for muscle work",
+       "ref": [
+        "characters",
+        "brian-heder"
+       ]
       },
       {
        "title": "Cal Hampton",
-       "meta": "Best friend, fishing buddy"
+       "meta": "Best friend, fishing buddy",
+       "ref": [
+        "characters",
+        "cal-hampton"
+       ]
       },
       {
        "title": "Raul Bautista",
-       "meta": "Crew builder who recruits him"
+       "meta": "Crew builder who recruits him",
+       "ref": [
+        "characters",
+        "raul-bautista"
+       ]
       },
       {
        "title": "Dre'Quan Priest",

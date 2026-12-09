@@ -1,0 +1,235 @@
+{
+ "key": "missions",
+ "slug": "buy-lucia-a-necklace",
+ "name": "Buy Lucia a Necklace",
+ "kicker": null,
+ "summary": "A shopping errand in Key Lento, played as Jason. After, you go to a marked jewellery shop and buy a gift.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/missions/buy-lucia-a-necklace",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Before you start",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Only before Lucia's release; no replay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What you do",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Go to the marked jewellery shop"
+      },
+      {
+       "title": "Buy the necklace"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rewards",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Necklace for Lucia"
+      },
+      {
+       "title": "Later usable as motel collateral in Chapter 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tips",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Missable: it can only be bought in Chapter 1"
+      },
+      {
+       "title": "In Chapter 2 Lucia can leave it with Linda as motel collateral"
+      },
+      {
+       "title": "Have $425 to $450 ready before you walk in."
+      },
+      {
+       "title": "Buy it before Lucia's release in",
+       "meta": ", because the errand has no replay."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What happens",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Jason goes to a jewellery shop in Key Lento and buys Lucia a necklace to welcome her home. The necklace comes back later in Chapter 2, where it plays into."
+    }
+   ]
+  },
+  {
+   "title": "Full walkthrough",
+   "blocks": [
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Show all 5 steps",
+       "count": 5,
+       "rows": [
+        [
+         "After, pick Buy Lucia a Necklace from the map",
+         ""
+        ],
+        [
+         "Go to The Siren's Chest in south Key Lento, next to the salon",
+         ""
+        ],
+        [
+         "Talk to the clerk and choose Necklace",
+         ""
+        ],
+        [
+         "Order the engraved gold chain for $475",
+         ""
+        ],
+        [
+         "Leave; it is delivered to the house in a couple of days",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where it starts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Pre-release errand, after Jason and Cal fix up the house."
+    }
+   ]
+  },
+  {
+   "title": "What it opens",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "A Chapter 2 motel-debt story task"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Chapter",
+       "Chapter 1: Just Like Paradise (side mission)"
+      ],
+      [
+       "Play as",
+       "Jason"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Characters",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Jason Duval",
+       "meta": "Dylan Rourke",
+       "ref": [
+        "characters",
+        "jason-duval"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trophies and achievements",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "No trophy or achievement is tied to this mission. All 55 trophies show where each one unlocks."
+    },
+    {
+     "t": "p",
+     "text": "Chapter 1 walkthrough: every mission of the chapter on one page, in order."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PowerPyx: GTA 6 Full Walkthrough - All Missions",
+   "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+  },
+  {
+   "name": "TheClick: a story mission optional errands (search result)",
+   "url": "https://www.theclick.gg/?p=119069"
+  },
+  {
+   "name": "How To Video Game: GTA 6: How to Buy Lucia a Necklace",
+   "url": "https://howtovideogame.com/gta-6-buy-lucia-necklace/"
+  },
+  {
+   "name": "GTA6Walk: GTA 6 Buy Lucia a Necklace: Shop Location and Price",
+   "url": "https://gta6walk.com/walkthrough/buy-lucia-a-necklace/"
+  },
+  {
+   "name": "Sixth Star: GTA 6 Chapter 1 Walkthrough: All 22 Missions in Just Like Paradise",
+   "url": "https://sixthstar.net/guides/gta-6-chapter-1-walkthrough/"
+  },
+  {
+   "name": "GTA Bites: GTA 6 Missions List: All 91 Story Missions and Side Missions",
+   "url": "https://www.gtabites.com/missions"
+  },
+  {
+   "name": "u/Born-Amoeba-9868: Forbidden from doing Yasami's Gold Blammer missions",
+   "url": "https://www.reddit.com/r/GTA6/comments/1y5db36/forbidden_from_doing_yasamis_gold_blammer_missions/"
+  },
+  {
+   "name": "u/LSpaceHobo: Potential spoilers: My god I love this game",
+   "url": "https://www.reddit.com/r/GTAVI/comments/1y5dle5/potential_spoilers_my_god_i_love_this_game/"
+  }
+ ]
+}

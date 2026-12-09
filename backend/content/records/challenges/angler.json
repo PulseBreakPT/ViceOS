@@ -1,0 +1,135 @@
+{
+ "key": "challenges",
+ "slug": "angler",
+ "name": "Angler",
+ "kicker": null,
+ "summary": "To complete Angler in GTA 6, catch 4 different fish species within 6 minutes.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/challenges/angler",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "How to complete Angler",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Fish a mixed-species spot like a coastal pier or reef."
+      },
+      {
+       "title": "Use Focus to spot different fish; land four species fast."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rewards this counts toward",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Airboat 09 cheat",
+       "meta": "5 survival challenges",
+       "ref": [
+        "cheats",
+        "spawn-airboat-09"
+       ]
+      },
+      {
+       "title": "Hauners Rhino Tank cheat",
+       "meta": "All survival challenges",
+       "ref": [
+        "cheats",
+        "spawn-hauners-rhino-tank"
+       ]
+      },
+      {
+       "title": "One Last Thing trophy",
+       "meta": "50 challenges",
+       "ref": [
+        "trophies",
+        "one-last-thing"
+       ]
+      },
+      {
+       "title": "Hauners P-996 Lazer cheat",
+       "meta": "All challenges",
+       "ref": [
+        "cheats",
+        "spawn-hauners-p-996-lazer"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Challenge details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Group",
+       "Survival"
+      ],
+      [
+       "Target",
+       "4"
+      ],
+      [
+       "Counts toward 100%",
+       "Yes, 70 of 80 needed"
+      ],
+      [
+       "Quick win",
+       "Yes"
+      ],
+      [
+       "Missable",
+       "No"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Insider Gaming: All GTA 6 Challenges & How To Do Them",
+   "url": "https://insider-gaming.com/gta-6-challenges/"
+  },
+  {
+   "name": "Dexerto: GTA 6 challenges",
+   "url": "https://www.dexerto.com/wikis/gta-6/challenges/"
+  },
+  {
+   "name": "Power Up Gaming: GTA 6 all challenges",
+   "url": "https://powerupgaming.co.uk/?p=109739"
+  },
+  {
+   "name": "IGN: All GTA 6 Challenges",
+   "url": "https://www.ign.com/wikis/gta-6/Challenges"
+  },
+  {
+   "name": "PowerPyx: GTA 6 All Challenges Guide",
+   "url": "https://www.powerpyx.com/?p=373327"
+  },
+  {
+   "name": "GameOverdrive: GTA 6: lista com os 80 desafios",
+   "url": "https://gameoverdrive.com.br/gta-6-lista-80-desafios/"
+  },
+  {
+   "name": "Bloxodes: GTA 6 challenges",
+   "url": "https://bloxodes.com/wiki/gta-6/challenges"
+  }
+ ]
+}

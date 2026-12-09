@@ -21,19 +21,35 @@
      "items": [
       {
        "title": "Lucia Caminos",
-       "meta": "Other playable lead, shares most missions"
+       "meta": "Other playable lead, shares most missions",
+       "ref": [
+        "characters",
+        "lucia-caminos"
+       ]
       },
       {
        "title": "Brian Heder",
-       "meta": "Landlord who trades rent for muscle work"
+       "meta": "Landlord who trades rent for muscle work",
+       "ref": [
+        "characters",
+        "brian-heder"
+       ]
       },
       {
        "title": "Cal Hampton",
-       "meta": "Best friend, fishing buddy"
+       "meta": "Best friend, fishing buddy",
+       "ref": [
+        "characters",
+        "cal-hampton"
+       ]
       },
       {
        "title": "Raul Bautista",
-       "meta": "Crew builder who recruits him"
+       "meta": "Crew builder who recruits him",
+       "ref": [
+        "characters",
+        "raul-bautista"
+       ]
       },
       {
        "title": "Dre'Quan Priest",

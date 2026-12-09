@@ -1,0 +1,279 @@
+{
+ "key": "missions",
+ "slug": "gone-fishing",
+ "name": "Gone Fishing",
+ "kicker": null,
+ "summary": "A drug-run job for Brian that starts on a boat in Gambit Bay. Jason and Cal wait for a plane drop, then things move to a camp and a marina.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/missions/gone-fishing",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Before you start",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trailer cash in Gone Fishing",
+       "text": "Before you board the seaplane in Gone Fishing. Search the red-and-white trailer."
+      },
+      {
+       "title": "The cash in the camp trailer is optional, and it is gone for good once you fly out with Donnie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What you do",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Follow the plane and hook the dropped packages"
+      },
+      {
+       "title": "Watch the deal at Sunrise RV Park through binoculars"
+      },
+      {
+       "title": "Sneak into the camp and find the shack near the turbine"
+      },
+      {
+       "title": "Take down the guard and free your friend"
+      },
+      {
+       "title": "Get back to the plane and fly out"
+      },
+      {
+       "title": "Land on the water and dock at Brian's marina"
+      },
+      {
+       "title": "Take Cal home, then drive back to Jason's house"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rewards",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "$100 to $220 by performance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tips",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Ease off the throttle near each package or Cal misses the hook and you have to circle back."
+      },
+      {
+       "title": "Loot the first guard you knock out for a W-14 rifle and pistol ammo."
+      },
+      {
+       "title": "Grab the trailer cash (green money icon, to the right of the door) but expect a guard inside."
+      },
+      {
+       "title": "Listen for Donnie to point out the trailer at the camp and grab the cash stash while you are there."
+      },
+      {
+       "title": "Completing it also unlocks Gear Up,",
+       "text": ", ,",
+       "meta": "and the safehouse tutorial."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What happens",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Jason follows Donnie's seaplane and hooks the three packages it drops. He spies on a deal at Sunrise RV Park, then learns the Kingfishers are holding Donnie in their camp. Jason sneaks in, beats the guard and unties him. They escape by plane, land on the water and dock at Brian's marina. Jason then drops Cal off and drives home."
+    }
+   ]
+  },
+  {
+   "title": "Where it starts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Follows the Prologue: Jason and Cal wait on a boat in Gambit Bay for Donnie's drop."
+    }
+   ]
+  },
+  {
+   "title": "Choices and extras",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Grab the cash stash Donnie points out in a camp trailer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What it opens",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Gear Up"
+      },
+      {
+       "title": "Three Chapter 1 jobs: car repair, Brian's rent, a trip with Cal"
+      },
+      {
+       "title": "Safehouse tutorial"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Chapter",
+       "Chapter 1: Just Like Paradise"
+      ],
+      [
+       "Story order",
+       "#2"
+      ],
+      [
+       "Play as",
+       "Jason"
+      ],
+      [
+       "Given by",
+       "Brian Heder"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Characters",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Jason Duval",
+       "meta": "Dylan Rourke",
+       "ref": [
+        "characters",
+        "jason-duval"
+       ]
+      },
+      {
+       "title": "Donnie Carter",
+       "meta": "Brad Carter"
+      },
+      {
+       "title": "Cal Hampton",
+       "meta": "Bobby Moynihan",
+       "ref": [
+        "characters",
+        "cal-hampton"
+       ]
+      },
+      {
+       "title": "Brian Heder",
+       "meta": "Stephen Root",
+       "ref": [
+        "characters",
+        "brian-heder"
+       ]
+      },
+      {
+       "title": "Lucia Caminos",
+       "meta": "Manni L. Perez",
+       "ref": [
+        "characters",
+        "lucia-caminos"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Counts toward",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Animals Studied",
+       "meta": "worth 1% of 100%"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Chapter 1 walkthrough: every mission of the chapter on one page, in order."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PC Gamer: GTA 6 mission list: All chapters and missions",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+  },
+  {
+   "name": "PowerPyx: GTA 6 Full Walkthrough - All Missions",
+   "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+  },
+  {
+   "name": "KeenGamer: GTA 6 Walkthrough: All Chapters and Story Missions in Order",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+  },
+  {
+   "name": "IGN: Gone Fishing Walkthrough",
+   "url": "https://www.ign.com/wikis/gta-6/Gone_Fishing_Walkthrough"
+  },
+  {
+   "name": "gta.guide: Gone Fishing in GTA 6: walkthrough",
+   "url": "https://gta.guide/gta-6/missions/gone-fishing"
+  },
+  {
+   "name": "GamesRadar+: 2. Gone Fishing - GTA 6 Chapter 1 walkthrough",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/3/"
+  },
+  {
+   "name": "GTA Vice Guides: GTA 6 Gone Fishing Walkthrough: Rescue Donnie",
+   "url": "https://gtaviceguides.com/missions/gone-fishing/"
+  },
+  {
+   "name": "Rare Thief: GTA VI: Gone Fishing Walkthrough",
+   "url": "https://rarethief.com/gta-vi-gone-fishing-walkthrough/"
+  }
+ ]
+}

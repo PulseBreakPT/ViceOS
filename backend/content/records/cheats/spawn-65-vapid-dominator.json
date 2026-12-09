@@ -1,0 +1,263 @@
+{
+ "key": "cheats",
+ "slug": "spawn-65-vapid-dominator",
+ "name": "'65 Vapid Dominator",
+ "kicker": null,
+ "summary": "Spawns the '65 Vapid Dominator near you.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/cheats/spawn-65-vapid-dominator",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements are off while it is on."
+      },
+      {
+       "title": "Saving is off until you reload."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to enter it",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Unlock it: Complete all fitness challenges"
+      },
+      {
+       "title": "Press",
+       "text": "[D-pad Up]",
+       "meta": "for the phone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "What it does",
+       "Spawns the '65 Vapid Dominator near you."
+      ],
+      [
+       "Group",
+       "Spawn vehicle"
+      ],
+      [
+       "Challenge",
+       "Complete all fitness challenges"
+      ],
+      [
+       "Trophies",
+       "Turned off"
+      ],
+      [
+       "Saving",
+       "Turned off"
+      ],
+      [
+       "Code",
+       "Not published yet"
+      ],
+      [
+       "Spawns",
+       "'65 Vapid Dominator"
+      ],
+      [
+       "Class",
+       "Muscle Cars"
+      ],
+      [
+       "What it is",
+       "1960s Vapid muscle convertible, modded at Capri Classic."
+      ],
+      [
+       "Seats",
+       "2"
+      ],
+      [
+       "Drivetrain",
+       "RWD"
+      ],
+      [
+       "Speed",
+       "5.1 / 10"
+      ],
+      [
+       "Acceleration",
+       "5.6 / 10"
+      ],
+      [
+       "Handling",
+       "3.7 / 10"
+      ],
+      [
+       "Off-road",
+       "4.5 / 10"
+      ],
+      [
+       "Strength",
+       "3 / 10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "After you use it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements stay off for the rest of that session."
+      },
+      {
+       "title": "Saving stays off, autosave too, so nothing you do from here is kept."
+      },
+      {
+       "title": "The '65 Vapid Dominator it spawns is gone once you reload."
+      },
+      {
+       "title": "To get them back, quit to the menu and load a save from before the cheat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Which fitness challenges count",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "All 10 of them. Quick ones first."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Gym Member",
+       "meta": "Become a member at any gym.",
+       "ref": [
+        "challenges",
+        "gym-member"
+       ]
+      },
+      {
+       "title": "Balanced Workout",
+       "text": "Do a workout on every type of gym equipment in one in-game day.",
+       "ref": [
+        "challenges",
+        "balanced-workout"
+       ]
+      },
+      {
+       "title": "Foot Travel",
+       "meta": "Travel 5 miles on foot in one in-game day.",
+       "ref": [
+        "challenges",
+        "foot-travel"
+       ]
+      },
+      {
+       "title": "Pro Cyclist",
+       "meta": "Cycle 15 miles in one in-game day.",
+       "ref": [
+        "challenges",
+        "pro-cyclist"
+       ]
+      },
+      {
+       "title": "Pro Swimmer",
+       "meta": "Swim 3 miles in one in-game day.",
+       "ref": [
+        "challenges",
+        "pro-swimmer"
+       ]
+      },
+      {
+       "title": "Strength Regime",
+       "text": "Keep Strength at level 4 for both Jason and Lucia at the same time for 5 days in a row.",
+       "ref": [
+        "challenges",
+        "strength-regime"
+       ]
+      },
+      {
+       "title": "Cardio Regime",
+       "text": "Keep Cardio at level 4 for both Jason and Lucia at the same time for 5 days in a row.",
+       "ref": [
+        "challenges",
+        "cardio-regime"
+       ]
+      },
+      {
+       "title": "Waning Sands Run",
+       "text": "Go on foot from The Tip pier gate to Waning Sands within 13 minutes without taking damage.",
+       "ref": [
+        "challenges",
+        "waning-sands-run"
+       ]
+      },
+      {
+       "title": "Tequesta Swim",
+       "text": "Swim from Tequesta Retreat to Starfish Island within 15 minutes.",
+       "ref": [
+        "challenges",
+        "tequesta-swim"
+       ]
+      },
+      {
+       "title": "Southwind Cycle",
+       "text": "Bike from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind within 22 minutes without falling off.",
+       "ref": [
+        "challenges",
+        "southwind-cycle"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: All GTA 6 cheats and how to unlock them for PS5 and Xbox",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+  },
+  {
+   "name": "PC Gamer: All GTA 6 cheats and how to unlock them",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+  },
+  {
+   "name": "Polygon: All cheat codes in GTA 6",
+   "url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/"
+  },
+  {
+   "name": "GameSpot: All GTA 6 Cheats And How To Unlock Them",
+   "url": "https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"
+  },
+  {
+   "name": "PowerPyx: GTA 6 All Cheats",
+   "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+  }
+ ]
+}
