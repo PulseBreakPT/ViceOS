@@ -1,0 +1,2309 @@
+{
+  "revision": "fa199cc412d1ef2db51bf594ffde01d658455d64",
+  "rows": [
+    {
+      "slug": "1010-cheetah",
+      "name": "1010 Cheetah",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/1010-cheetah",
+      "crosscheck": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
+      "photo_reference": null
+    },
+    {
+      "slug": "1776-phantom",
+      "name": "1776 Phantom",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/1776-phantom",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "acid-youga",
+      "name": "Acid Youga",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/acid-youga",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "ahol-blista",
+      "name": "Ahol Blista",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/ahol-blista",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "airgator-airboat-09",
+      "name": "Airgator Airboat 09",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/airgator-airboat-09",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/airgator-airboat-09-588.webp"
+    },
+    {
+      "slug": "albany-buccaneer-65",
+      "name": "'65 Albany Buccaneer",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-buccaneer-65",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/albany-buccaneer-65-588.webp"
+    },
+    {
+      "slug": "albany-cavalcade-xl",
+      "name": "Albany Cavalcade XL",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-cavalcade-xl",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/albany-cavalcade-xl-588.webp"
+    },
+    {
+      "slug": "albany-devanity-59",
+      "name": "'59 Albany Devanity",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-devanity-59",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/albany-devanity-59-588.webp"
+    },
+    {
+      "slug": "albany-emperor-85",
+      "name": "'85 Albany Emperor",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-emperor-85",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/albany-emperor-85-588.webp"
+    },
+    {
+      "slug": "albany-hermes-50",
+      "name": "'50 Albany Hermes",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-hermes-50",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "albany-manana-77",
+      "name": "'77 Albany Manana",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-manana-77",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/albany-manana-77-588.webp"
+    },
+    {
+      "slug": "albany-primo",
+      "name": "Albany Primo",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-primo",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/albany-primo-588.webp"
+    },
+    {
+      "slug": "albany-v-str",
+      "name": "Albany V-STR",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/albany-v-str",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/albany-v-str-588.webp"
+    },
+    {
+      "slug": "allegiance-dorado",
+      "name": "Allegiance Dorado",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/allegiance-dorado",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "alpha-bison",
+      "name": "Alpha Bison",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/alpha-bison",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "ambergris-torlan",
+      "name": "Ambergris Torlan",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/ambergris-torlan",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/ambergris-torlan-588.webp"
+    },
+    {
+      "slug": "anarchist-dominator",
+      "name": "Anarchist Dominator",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/anarchist-dominator",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/anarchist-dominator-588.webp"
+    },
+    {
+      "slug": "andrew-nodes-thrax",
+      "name": "Andrew Node's Thrax",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/andrew-nodes-thrax",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/andrew-nodes-thrax-640.webp"
+    },
+    {
+      "slug": "annis-elegy-90",
+      "name": "'90 Annis Elegy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/annis-elegy-90",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/annis-elegy-90-588.webp"
+    },
+    {
+      "slug": "annis-hellion-95",
+      "name": "'95 Annis Hellion",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/annis-hellion-95",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/annis-hellion-95-588.webp"
+    },
+    {
+      "slug": "apocalypse-stallion",
+      "name": "Apocalypse Stallion",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/apocalypse-stallion",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "applesauce-bobcat",
+      "name": "Applesauce Bobcat",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/applesauce-bobcat",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/applesauce-bobcat-640.webp"
+    },
+    {
+      "slug": "ascot-paragon",
+      "name": "Ascot Paragon",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/ascot-paragon",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/ascot-paragon-588.webp"
+    },
+    {
+      "slug": "atlantic-volatus",
+      "name": "Atlantic Volatus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/atlantic-volatus",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/atlantic-volatus-588.webp"
+    },
+    {
+      "slug": "audacity-sanchez",
+      "name": "AudaCity Sanchez",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/audacity-sanchez",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "audacity-sandking",
+      "name": "AudaCity Sandking",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/audacity-sandking",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/audacity-sandking-640.webp"
+    },
+    {
+      "slug": "avalanche-supervolito",
+      "name": "Avalanche Supervolito",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/avalanche-supervolito",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "axanthic-transgressor",
+      "name": "Axanthic Transgressor",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/axanthic-transgressor",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "azalea-street-blazer",
+      "name": "Azalea Street Blazer",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/azalea-street-blazer",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/azalea-street-blazer-588.webp"
+    },
+    {
+      "slug": "b3000-excavator",
+      "name": "B3000 Excavator",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/b3000-excavator",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/b3000-excavator-588.webp"
+    },
+    {
+      "slug": "bareback-cypher",
+      "name": "Bareback Cypher",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/bareback-cypher",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "battler-picador",
+      "name": "Battler Picador",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-01.json",
+      "reference": "https://gtatown.com/garage/vehicles/battler-picador",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "beach-candy-bobcat",
+      "name": "Beach Candy Bobcat",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/beach-candy-bobcat",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/beach-candy-bobcat-588.webp"
+    },
+    {
+      "slug": "beast-chino",
+      "name": "Beast Chino",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/beast-chino",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "beer-buggy-bandito",
+      "name": "Beer Buggy Bandito",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/beer-buggy-bandito",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/beer-buggy-bandito-588.webp"
+    },
+    {
+      "slug": "beer-monster-marshall",
+      "name": "Beer Monster Marshall",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/beer-monster-marshall",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "beer-nuts-yosemite",
+      "name": "Beer Nuts Yosemite",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/beer-nuts-yosemite",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "benefactor-dubsta",
+      "name": "Benefactor Dubsta",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/benefactor-dubsta",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/benefactor-dubsta-588.webp"
+    },
+    {
+      "slug": "benefactor-schafter-s",
+      "name": "Benefactor Schafter S",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/benefactor-schafter-s",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/benefactor-schafter-s-588.webp"
+    },
+    {
+      "slug": "benefactor-schafter-v12",
+      "name": "Benefactor Schafter V12",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/benefactor-schafter-v12",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/benefactor-schafter-v12-588.webp"
+    },
+    {
+      "slug": "benefactor-schutzen",
+      "name": "Benefactor Schutzen",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/benefactor-schutzen",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/benefactor-schutzen-588.webp"
+    },
+    {
+      "slug": "benefactor-spritz",
+      "name": "Benefactor Spritz",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/benefactor-spritz",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "benefactor-xls",
+      "name": "Benefactor XLS",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/benefactor-xls",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/benefactor-xls-588.webp"
+    },
+    {
+      "slug": "berserker-sanchez",
+      "name": "Berserker Sanchez",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/berserker-sanchez",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "bf-bandito-77",
+      "name": "'77 BF Bandito",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/bf-bandito-77",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "bf-greta",
+      "name": "BF Greta",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/bf-greta",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bf-greta-588.webp"
+    },
+    {
+      "slug": "bf-injection-73",
+      "name": "'73 BF Injection",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/bf-injection-73",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "big-cat-furia",
+      "name": "Big Cat Furia",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/big-cat-furia",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/big-cat-furia-588.webp"
+    },
+    {
+      "slug": "big-game-airboat",
+      "name": "Big Game Airboat",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/big-game-airboat",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "big-shot-baller-std",
+      "name": "Big Shot Baller-STD",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/big-shot-baller-std",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "black-dragon-mallard",
+      "name": "Black Dragon Mallard",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/black-dragon-mallard",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "black-dragon-maverick",
+      "name": "Black Dragon Maverick",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/black-dragon-maverick",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "black-widow-emerus",
+      "name": "Black Widow Emerus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/black-widow-emerus",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "blade-500",
+      "name": "Blade 500",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/blade-500",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/blade-500-588.webp"
+    },
+    {
+      "slug": "blazin-phoenix",
+      "name": "Blazin' Phoenix",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/blazin-phoenix",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "blazing-mallard",
+      "name": "Blazing Mallard",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/blazing-mallard",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/blazing-mallard-588.webp"
+    },
+    {
+      "slug": "blood-fever-sovereign",
+      "name": "Blood Fever Sovereign",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/blood-fever-sovereign",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/blood-fever-sovereign-588.webp"
+    },
+    {
+      "slug": "blood-moon-bandito",
+      "name": "Blood Moon Bandito",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/blood-moon-bandito",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "bloodbath-phoenix",
+      "name": "Bloodbath Phoenix",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/bloodbath-phoenix",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/bloodbath-phoenix-640.webp"
+    },
+    {
+      "slug": "bloodless-jugular",
+      "name": "Bloodless Jugular",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/bloodless-jugular",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bloodless-jugular-588.webp"
+    },
+    {
+      "slug": "blue-drake-penumbra",
+      "name": "Blue Drake Penumbra",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/blue-drake-penumbra",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/blue-drake-penumbra-588.webp"
+    },
+    {
+      "slug": "blue-silk-walton",
+      "name": "Blue Silk Walton",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/blue-silk-walton",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/blue-silk-walton-588.webp"
+    },
+    {
+      "slug": "bogskimmer-sea-sparrow",
+      "name": "Bogskimmer Sea Sparrow",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/bogskimmer-sea-sparrow",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "bombora-s23-ccs",
+      "name": "Bombora S23 CCS",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-02.json",
+      "reference": "https://gtatown.com/garage/vehicles/bombora-s23-ccs",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bombora-s23-ccs-588.webp"
+    },
+    {
+      "slug": "booty-bang-cavalcade",
+      "name": "Booty Bang Cavalcade",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/booty-bang-cavalcade",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/booty-bang-cavalcade-588.webp"
+    },
+    {
+      "slug": "booty-bang-nimbus",
+      "name": "Booty Bang Nimbus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/booty-bang-nimbus",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "booty-fcr-1000",
+      "name": "Booty FCR 1000",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/booty-fcr-1000",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "born-free-deviant",
+      "name": "Born Free Deviant",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/born-free-deviant",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/born-free-deviant-588.webp"
+    },
+    {
+      "slug": "bottcher-015a",
+      "name": "Bottcher 015A",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bottcher-015a",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bottcher-015a-588.webp"
+    },
+    {
+      "slug": "bottcher-020",
+      "name": "Bottcher 020",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bottcher-020",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/bottcher-020-640.webp"
+    },
+    {
+      "slug": "bottcher-buzzard",
+      "name": "Bottcher Buzzard",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bottcher-buzzard",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bottcher-buzzard-588.webp"
+    },
+    {
+      "slug": "bottcher-duster",
+      "name": "Bottcher Duster",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bottcher-duster",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bottcher-duster-588.webp"
+    },
+    {
+      "slug": "bourbon-windsor",
+      "name": "Bourbon Windsor",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bourbon-windsor",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bourbon-windsor-588.webp"
+    },
+    {
+      "slug": "bravado-aphid",
+      "name": "Bravado Aphid",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-aphid",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "bravado-banshee",
+      "name": "Bravado Banshee",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-banshee",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-banshee-588.webp"
+    },
+    {
+      "slug": "bravado-bison-1800",
+      "name": "Bravado Bison 1800",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-bison-1800",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-bison-1800-588.webp"
+    },
+    {
+      "slug": "bravado-bison-3800",
+      "name": "Bravado Bison 3800",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-bison-3800",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-bison-3800-588.webp"
+    },
+    {
+      "slug": "bravado-bison-900-95",
+      "name": "'95 Bravado Bison 900",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-bison-900-95",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-bison-900-95-588.webp"
+    },
+    {
+      "slug": "bravado-bison",
+      "name": "Bravado Bison",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-bison",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-bison-588.webp"
+    },
+    {
+      "slug": "bravado-bogan",
+      "name": "Bravado Bogan",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-bogan",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "bravado-buffalo-07",
+      "name": "'07 Bravado Buffalo",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-buffalo-07",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-buffalo-07-588.webp"
+    },
+    {
+      "slug": "bravado-buffalo-19",
+      "name": "'19 Bravado Buffalo",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-buffalo-19",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-buffalo-19-588.webp"
+    },
+    {
+      "slug": "bravado-dorado",
+      "name": "Bravado Dorado",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-dorado",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-dorado-588.webp"
+    },
+    {
+      "slug": "bravado-gauntlet-custom-69",
+      "name": "'69 Bravado Gauntlet Custom",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-gauntlet-custom-69",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/bravado-gauntlet-custom-69-640.webp"
+    },
+    {
+      "slug": "bravado-gauntlet-hellfire",
+      "name": "Bravado Gauntlet Hellfire",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-gauntlet-hellfire",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-gauntlet-hellfire-588.webp"
+    },
+    {
+      "slug": "bravado-gresley-xt",
+      "name": "Bravado Gresley XT",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-gresley-xt",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-gresley-xt-588.webp"
+    },
+    {
+      "slug": "bravado-sojourn",
+      "name": "Bravado Sojourn",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-sojourn",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-sojourn-588.webp"
+    },
+    {
+      "slug": "bravado-swamp-blaster",
+      "name": "Bravado Swamp Blaster",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-swamp-blaster",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-swamp-blaster-588.webp"
+    },
+    {
+      "slug": "bravado-youga-74",
+      "name": "'74 Bravado Youga",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-youga-74",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "bravado-youga-xl-79",
+      "name": "'79 Bravado Youga XL",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/bravado-youga-xl-79",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bravado-youga-xl-79-588.webp"
+    },
+    {
+      "slug": "brets-rebel",
+      "name": "Bret's Rebel",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/brets-rebel",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "brimstone-golfer",
+      "name": "Brimstone Golfer",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/brimstone-golfer",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/brimstone-golfer-588.webp"
+    },
+    {
+      "slug": "broken-oak-bobcat",
+      "name": "Broken Oak Bobcat",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/broken-oak-bobcat",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/broken-oak-bobcat-588.webp"
+    },
+    {
+      "slug": "brute-boxville",
+      "name": "Brute Boxville",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/brute-boxville",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/brute-boxville-588.webp"
+    },
+    {
+      "slug": "brute-police-riot",
+      "name": "Brute Police Riot",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/brute-police-riot",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/brute-police-riot-588.webp"
+    },
+    {
+      "slug": "brute-rental-bus",
+      "name": "Brute Rental Bus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-03.json",
+      "reference": "https://gtatown.com/garage/vehicles/brute-rental-bus",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "brute-ripley",
+      "name": "Brute Ripley",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/brute-ripley",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/brute-ripley-588.webp"
+    },
+    {
+      "slug": "brute-taco-van",
+      "name": "Brute Taco Van",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/brute-taco-van",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/brute-taco-van-588.webp"
+    },
+    {
+      "slug": "bubblegum-growler",
+      "name": "Bubblegum Growler",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/bubblegum-growler",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bubblegum-growler-588.webp"
+    },
+    {
+      "slug": "buckingham-jubilee",
+      "name": "Buckingham Jubilee",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-jubilee",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/buckingham-jubilee-588.webp"
+    },
+    {
+      "slug": "buckingham-maverick",
+      "name": "Buckingham Maverick",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-maverick",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/buckingham-maverick-588.webp"
+    },
+    {
+      "slug": "buckingham-shamal",
+      "name": "Buckingham Shamal",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-shamal",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/buckingham-shamal-588.webp"
+    },
+    {
+      "slug": "buckingham-supervolito",
+      "name": "Buckingham SuperVolito",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-supervolito",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/buckingham-supervolito-588.webp"
+    },
+    {
+      "slug": "buckingham-swift",
+      "name": "Buckingham Swift",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-swift",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "buckingham-valkyrie",
+      "name": "Buckingham Valkyrie",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-valkyrie",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/buckingham-valkyrie-588.webp"
+    },
+    {
+      "slug": "buckingham-volatus",
+      "name": "Buckingham Volatus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-volatus",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/buckingham-volatus-640.webp"
+    },
+    {
+      "slug": "buckingham-windsor-drop",
+      "name": "Buckingham Windsor Drop",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buckingham-windsor-drop",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/buckingham-windsor-drop-588.webp"
+    },
+    {
+      "slug": "bugstars-burrito",
+      "name": "Bugstars Burrito",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/bugstars-burrito",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/bugstars-burrito-588.webp"
+    },
+    {
+      "slug": "bullion-gauntlet",
+      "name": "Bullion Gauntlet",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/bullion-gauntlet",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "burning-cypher",
+      "name": "Burning Cypher",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/burning-cypher",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "burnished-alvino",
+      "name": "Burnished Alvino",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/burnished-alvino",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/burnished-alvino-640.webp"
+    },
+    {
+      "slug": "busted-cheater-rebel",
+      "name": "Busted Cheater Rebel",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/busted-cheater-rebel",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "buttermilk-comet-retro",
+      "name": "Buttermilk Comet Retro",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/buttermilk-comet-retro",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "calder-cb69",
+      "name": "Calder CB69",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/calder-cb69",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/calder-cb69-588.webp"
+    },
+    {
+      "slug": "calder-dibnah",
+      "name": "Calder Dibnah",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/calder-dibnah",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "calder-marquis",
+      "name": "Calder Marquis",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/calder-marquis",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/calder-marquis-640.webp"
+    },
+    {
+      "slug": "calder-shasa",
+      "name": "Calder Shasa",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/calder-shasa",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "calder-torlan",
+      "name": "Calder Torlan",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/calder-torlan",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/calder-torlan-588.webp"
+    },
+    {
+      "slug": "calder-yakuruna",
+      "name": "Calder Yakuruna",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/calder-yakuruna",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/calder-yakuruna-588.webp"
+    },
+    {
+      "slug": "caliente-picador",
+      "name": "Caliente Picador",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/caliente-picador",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/caliente-picador-588.webp"
+    },
+    {
+      "slug": "camo-caddy",
+      "name": "Camo Caddy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/camo-caddy",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "candyman-scorcher",
+      "name": "Candyman Scorcher",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/candyman-scorcher",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "canis-crawler-82",
+      "name": "'82 Canis Crawler",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/canis-crawler-82",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/canis-crawler-82-588.webp"
+    },
+    {
+      "slug": "canis-kamacho",
+      "name": "Canis Kamacho",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/canis-kamacho",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/canis-kamacho-588.webp"
+    },
+    {
+      "slug": "canis-mesa",
+      "name": "Canis Mesa",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/canis-mesa",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/canis-mesa-588.webp"
+    },
+    {
+      "slug": "cartright-biff",
+      "name": "Cartright Biff",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/cartright-biff",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "cartright-hauler",
+      "name": "Cartright Hauler",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/cartright-hauler",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "celebration-caddy",
+      "name": "Celebration Caddy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-04.json",
+      "reference": "https://gtatown.com/garage/vehicles/celebration-caddy",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "cellerica-caddy",
+      "name": "Cellerica Caddy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cellerica-caddy",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cellerica-caddy-588.webp"
+    },
+    {
+      "slug": "cellerica-shamal",
+      "name": "Cellerica Shamal",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cellerica-shamal",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "cereza-manana",
+      "name": "Cereza Manana",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cereza-manana",
+      "crosscheck": "https://www.gtabase.com/gta-6/vehicles/cereza-manana",
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cereza-manana-588.webp"
+    },
+    {
+      "slug": "chameleon-elegy",
+      "name": "Chameleon Elegy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/chameleon-elegy",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "charred-toros",
+      "name": "Charred Toros",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/charred-toros",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/charred-toros-640.webp"
+    },
+    {
+      "slug": "cherry-bomb-chino",
+      "name": "Cherry Bomb Chino",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cherry-bomb-chino",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cherry-bomb-chino-588.webp"
+    },
+    {
+      "slug": "cherry-popper-boxville",
+      "name": "Cherry Popper Boxville",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cherry-popper-boxville",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cherry-popper-boxville-588.webp"
+    },
+    {
+      "slug": "cheshire-rebel",
+      "name": "Cheshire Rebel",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cheshire-rebel",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "chrome-street-blazer",
+      "name": "Chrome Street Blazer",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/chrome-street-blazer",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "circles-of-hell-youga",
+      "name": "Circles of Hell Youga",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/circles-of-hell-youga",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/circles-of-hell-youga-588.webp"
+    },
+    {
+      "slug": "citrus-ganado",
+      "name": "Citrus Ganado",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/citrus-ganado",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "clarion",
+      "name": "Clarion",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/clarion",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/clarion-588.webp"
+    },
+    {
+      "slug": "class-act-comet",
+      "name": "Class Act Comet",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/class-act-comet",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/class-act-comet-588.webp"
+    },
+    {
+      "slug": "classique-stallion-68",
+      "name": "'68 Classique Stallion",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/classique-stallion-68",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/classique-stallion-68-588.webp"
+    },
+    {
+      "slug": "coil-raiden",
+      "name": "Coil Raiden",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/coil-raiden",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/coil-raiden-588.webp"
+    },
+    {
+      "slug": "cold-case-l35p",
+      "name": "Cold Case L35P",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cold-case-l35p",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cold-case-l35p-588.webp"
+    },
+    {
+      "slug": "copperheads-gauntlet",
+      "name": "Copperheads Gauntlet",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/copperheads-gauntlet",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/copperheads-gauntlet-588.webp"
+    },
+    {
+      "slug": "cotton-candy-devanity",
+      "name": "Cotton Candy Devanity",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cotton-candy-devanity",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cotton-candy-devanity-588.webp"
+    },
+    {
+      "slug": "cousin-carlos-akane",
+      "name": "Cousin Carlo's Akane",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cousin-carlos-akane",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/cousin-carlos-akane-640.webp"
+    },
+    {
+      "slug": "crest-kayak",
+      "name": "Crest Kayak",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/crest-kayak",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "crushed-velvet-double-t",
+      "name": "Crushed Velvet Double-T",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/crushed-velvet-double-t",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "cuban-hermes",
+      "name": "Cuban Hermes",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cuban-hermes",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cuban-hermes-588.webp"
+    },
+    {
+      "slug": "cultist-nightblade",
+      "name": "Cultist Nightblade",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cultist-nightblade",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/cultist-nightblade-588.webp"
+    },
+    {
+      "slug": "cultivator-sandking",
+      "name": "Cultivator Sandking",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/cultivator-sandking",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "dantes-vitello",
+      "name": "Dante's Vitello",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/dantes-vitello",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "darkling-dominator",
+      "name": "Darkling Dominator",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/darkling-dominator",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "decker-crake",
+      "name": "Decker Crake",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/decker-crake",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/decker-crake-588.webp"
+    },
+    {
+      "slug": "declasse-akane",
+      "name": "Declasse Akane",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-akane",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-akane-588.webp"
+    },
+    {
+      "slug": "declasse-ambulance",
+      "name": "Declasse Ambulance",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-ambulance",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-ambulance-588.webp"
+    },
+    {
+      "slug": "declasse-bobcat-500-55",
+      "name": "'55 Declasse Bobcat 500",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-bobcat-500-55",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "declasse-bobcat-xl-84",
+      "name": "'84 Declasse Bobcat XL",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-bobcat-xl-84",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-bobcat-xl-84-588.webp"
+    },
+    {
+      "slug": "declasse-burrito-98",
+      "name": "'98 Declasse Burrito",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-05.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-burrito-98",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-burrito-98-588.webp"
+    },
+    {
+      "slug": "declasse-d7700",
+      "name": "Declasse D7700",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-d7700",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "declasse-granger-3600lx",
+      "name": "Declasse Granger 3600LX",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-granger-3600lx",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-granger-3600lx-588.webp"
+    },
+    {
+      "slug": "declasse-granger",
+      "name": "Declasse Granger",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-granger",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-granger-588.webp"
+    },
+    {
+      "slug": "declasse-impaler-20",
+      "name": "'20 Declasse Impaler",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-impaler-20",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-impaler-20-588.webp"
+    },
+    {
+      "slug": "declasse-impaler-80",
+      "name": "'80 Declasse Impaler",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-impaler-80",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-impaler-80-588.webp"
+    },
+    {
+      "slug": "declasse-impaler-sz-95",
+      "name": "'95 Declasse Impaler SZ",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-impaler-sz-95",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-impaler-sz-95-588.webp"
+    },
+    {
+      "slug": "declasse-mamba-gt-64",
+      "name": "'64 Declasse Mamba GT",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-mamba-gt-64",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-mamba-gt-64-588.webp"
+    },
+    {
+      "slug": "declasse-parkland-71",
+      "name": "'71 Declasse Parkland",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-parkland-71",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/declasse-parkland-71-640.webp"
+    },
+    {
+      "slug": "declasse-picador-72",
+      "name": "'72 Declasse Picador",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-picador-72",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-picador-72-588.webp"
+    },
+    {
+      "slug": "declasse-rancher-86",
+      "name": "'86 Declasse Rancher",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-rancher-86",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-rancher-86-588.webp"
+    },
+    {
+      "slug": "declasse-tulip-72",
+      "name": "'72 Declasse Tulip",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-tulip-72",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-tulip-72-588.webp"
+    },
+    {
+      "slug": "declasse-tulip-m-100-78",
+      "name": "'78 Declasse Tulip M-100",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-tulip-m-100-78",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "declasse-vamos-74",
+      "name": "'74 Declasse Vamos",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-vamos-74",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-vamos-74-588.webp"
+    },
+    {
+      "slug": "declasse-vigero-zx-convertible",
+      "name": "Declasse Vigero ZX Convertible",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-vigero-zx-convertible",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-vigero-zx-convertible-588.webp"
+    },
+    {
+      "slug": "declasse-walton-81",
+      "name": "'81 Declasse Walton",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-walton-81",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-walton-81-588.webp"
+    },
+    {
+      "slug": "declasse-yosemite-1500",
+      "name": "Declasse Yosemite 1500",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-yosemite-1500",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/declasse-yosemite-1500-588.webp"
+    },
+    {
+      "slug": "declasse-yosemite-67",
+      "name": "'67 Declasse Yosemite",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/declasse-yosemite-67",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/declasse-yosemite-67-640.webp"
+    },
+    {
+      "slug": "del-perro-erode",
+      "name": "Del Perro Erode",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/del-perro-erode",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/del-perro-erode-588.webp"
+    },
+    {
+      "slug": "del-perro-scorcher",
+      "name": "Del Perro Scorcher",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/del-perro-scorcher",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/del-perro-scorcher-588.webp"
+    },
+    {
+      "slug": "devils-rope-gauntlet",
+      "name": "Devil's Rope Gauntlet",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/devils-rope-gauntlet",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/devils-rope-gauntlet-640.webp"
+    },
+    {
+      "slug": "diamond-jubilee",
+      "name": "Diamond Jubilee",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/diamond-jubilee",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "dingus-como",
+      "name": "Dingus Como",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dingus-como",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dingus-como-588.webp"
+    },
+    {
+      "slug": "dingus-garda",
+      "name": "Dingus Garda",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dingus-garda",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "dingus-nepa",
+      "name": "Dingus Nepa",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dingus-nepa",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dingus-nepa-588.webp"
+    },
+    {
+      "slug": "dinka-blista-85",
+      "name": "'85 Dinka Blista",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dinka-blista-85",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dinka-blista-85-588.webp"
+    },
+    {
+      "slug": "dinka-chavos-xs",
+      "name": "Dinka Chavos XS",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dinka-chavos-xs",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dinka-chavos-xs-588.webp"
+    },
+    {
+      "slug": "dinka-double-t",
+      "name": "Dinka Double-T",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dinka-double-t",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dinka-double-t-588.webp"
+    },
+    {
+      "slug": "dinka-enduro-72",
+      "name": "'72 Dinka Enduro",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dinka-enduro-72",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dinka-enduro-72-588.webp"
+    },
+    {
+      "slug": "dinka-sugoi",
+      "name": "Dinka Sugoi",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dinka-sugoi",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dinka-sugoi-588.webp"
+    },
+    {
+      "slug": "dinka-verus",
+      "name": "Dinka Verus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dinka-verus",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/dinka-verus-640.webp"
+    },
+    {
+      "slug": "dirt-rocket-zombie-bobber",
+      "name": "Dirt Rocket Zombie Bobber",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/dirt-rocket-zombie-bobber",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "diy-chavos",
+      "name": "DIY Chavos",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-06.json",
+      "reference": "https://gtatown.com/garage/vehicles/diy-chavos",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "dogfight-fcr",
+      "name": "Dogfight FCR",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dogfight-fcr",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "dolce-vita-rsx",
+      "name": "Dolce Vita RSX",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dolce-vita-rsx",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "donk-boomazoom",
+      "name": "Donk Boomazoom",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/donk-boomazoom",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "donk-caddy",
+      "name": "Donk Caddy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/donk-caddy",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "donk-verus",
+      "name": "Donk Verus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/donk-verus",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "dot-matrix-dibnah",
+      "name": "Dot Matrix Dibnah",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dot-matrix-dibnah",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "dr-sheehans-airboat",
+      "name": "Dr Sheehan's Airboat",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dr-sheehans-airboat",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/dr-sheehans-airboat-640.webp"
+    },
+    {
+      "slug": "dragon-gate-furia",
+      "name": "Dragon Gate Furia",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dragon-gate-furia",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dragon-gate-furia-588.webp"
+    },
+    {
+      "slug": "dragonfly-volatus",
+      "name": "Dragonfly Volatus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dragonfly-volatus",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dragonfly-volatus-588.webp"
+    },
+    {
+      "slug": "drifter-elegy",
+      "name": "Drifter Elegy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/drifter-elegy",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/drifter-elegy-588.webp"
+    },
+    {
+      "slug": "driveshaft-banshee",
+      "name": "DriveShaft Banshee",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-banshee",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "driveshaft-devanity",
+      "name": "DriveShaft Devanity",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-devanity",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "driveshaft-gauntlet",
+      "name": "DriveShaft Gauntlet",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-gauntlet",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/driveshaft-gauntlet-588.webp"
+    },
+    {
+      "slug": "driveshaft-hustler",
+      "name": "DriveShaft Hustler",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-hustler",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/driveshaft-hustler-588.webp"
+    },
+    {
+      "slug": "driveshaft-journey",
+      "name": "DriveShaft Journey",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-journey",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/driveshaft-journey-588.webp"
+    },
+    {
+      "slug": "driveshaft-marshall",
+      "name": "DriveShaft Marshall",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-marshall",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/driveshaft-marshall-588.webp"
+    },
+    {
+      "slug": "driveshaft-sovereign",
+      "name": "DriveShaft Sovereign",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-sovereign",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "driveshaft-youga",
+      "name": "DriveShaft Youga",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/driveshaft-youga",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/driveshaft-youga-588.webp"
+    },
+    {
+      "slug": "dump",
+      "name": "Dump",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dump",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dump-588.webp"
+    },
+    {
+      "slug": "dundreary-arcturus-93",
+      "name": "'93 Dundreary Arcturus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dundreary-arcturus-93",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dundreary-arcturus-93-588.webp"
+    },
+    {
+      "slug": "dundreary-chino-65",
+      "name": "'65 Dundreary Chino",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dundreary-chino-65",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/dundreary-chino-65-588.webp"
+    },
+    {
+      "slug": "dundreary-landstalker-xl",
+      "name": "Dundreary Landstalker XL",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dundreary-landstalker-xl",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/dundreary-landstalker-xl-640.webp"
+    },
+    {
+      "slug": "dwnplys-schutzen",
+      "name": "DWNPLY's Schutzen",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/dwnplys-schutzen",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "elven-queen-youga",
+      "name": "Elven Queen Youga",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/elven-queen-youga",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "emancipator-stallion",
+      "name": "Emancipator Stallion",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/emancipator-stallion",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/emancipator-stallion-588.webp"
+    },
+    {
+      "slug": "emerald-zombie-bobber",
+      "name": "Emerald Zombie Bobber",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/emerald-zombie-bobber",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "emilios-lectro",
+      "name": "Emilio's Lectro",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/emilios-lectro",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/emilios-lectro-588.webp"
+    },
+    {
+      "slug": "emperor-sultan",
+      "name": "Emperor Sultan",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/emperor-sultan",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/emperor-sultan-588.webp"
+    },
+    {
+      "slug": "emperor-vectre",
+      "name": "Emperor Vectre",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/emperor-vectre",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/emperor-vectre-588.webp"
+    },
+    {
+      "slug": "endurance-mamba-gt",
+      "name": "Endurance Mamba GT",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/endurance-mamba-gt",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/endurance-mamba-gt-588.webp"
+    },
+    {
+      "slug": "enforcer-coquette",
+      "name": "Enforcer Coquette",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/enforcer-coquette",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/enforcer-coquette-588.webp"
+    },
+    {
+      "slug": "erotic-journey",
+      "name": "Erotic Journey",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-07.json",
+      "reference": "https://gtatown.com/garage/vehicles/erotic-journey",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "fathom-fr36",
+      "name": "Fathom FR36",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/fathom-fr36",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/fathom-fr36-588.webp"
+    },
+    {
+      "slug": "fatstaks-dubsta",
+      "name": "Fatstaks Dubsta",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/fatstaks-dubsta",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "final-chapter-avarus",
+      "name": "Final Chapter Avarus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/final-chapter-avarus",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "finns-reclaimer",
+      "name": "Finns Reclaimer",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/finns-reclaimer",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/finns-reclaimer-640.webp"
+    },
+    {
+      "slug": "firebug-dominator",
+      "name": "Firebug Dominator",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/firebug-dominator",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/firebug-dominator-640.webp"
+    },
+    {
+      "slug": "flamingo-bobcat",
+      "name": "Flamingo Bobcat",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/flamingo-bobcat",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "flipside-enduro",
+      "name": "Flipside Enduro",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/flipside-enduro",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "flower-child-woodland",
+      "name": "Flower Child Woodland",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/flower-child-woodland",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/flower-child-woodland-588.webp"
+    },
+    {
+      "slug": "flower-powered-rancher",
+      "name": "Flower Powered Rancher",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/flower-powered-rancher",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/flower-powered-rancher-588.webp"
+    },
+    {
+      "slug": "freddies-dubsta",
+      "name": "Dubsta (custom)",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/freddies-dubsta",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/freddies-dubsta-588.webp"
+    },
+    {
+      "slug": "fruit-outlet-walton",
+      "name": "Fruit Outlet Walton",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/fruit-outlet-walton",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "gallivanter-baller-st-d",
+      "name": "Gallivanter Baller ST-D",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gallivanter-baller-st-d",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/gallivanter-baller-st-d-588.webp"
+    },
+    {
+      "slug": "gallivanter-baller",
+      "name": "Gallivanter Baller",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gallivanter-baller",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/gallivanter-baller-588.webp"
+    },
+    {
+      "slug": "gator-shack-bison",
+      "name": "Gator Shack Bison",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gator-shack-bison",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/gator-shack-bison-588.webp"
+    },
+    {
+      "slug": "gentrifier-comet",
+      "name": "Gentrifier Comet",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gentrifier-comet",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "getaway-grouse",
+      "name": "Getaway Grouse",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/getaway-grouse",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "ghost-cruiser",
+      "name": "Ghost Cruiser",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/ghost-cruiser",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/ghost-cruiser-588.webp"
+    },
+    {
+      "slug": "ghosts-exposed-parkland",
+      "name": "Ghosts Exposed Parkland",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/ghosts-exposed-parkland",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/ghosts-exposed-parkland-640.webp"
+    },
+    {
+      "slug": "gilded-dubsta",
+      "name": "Gilded Dubsta",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gilded-dubsta",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "gilf-windsor",
+      "name": "GILF Windsor",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gilf-windsor",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "glacier-erode",
+      "name": "Glacier Erode",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/glacier-erode",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "glamor-caddy",
+      "name": "Glamor Caddy",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/glamor-caddy",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/glamor-caddy-588.webp"
+    },
+    {
+      "slug": "glitterbomb-apoc",
+      "name": "Glitterbomb APOC",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/glitterbomb-apoc",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "gold-rope-infernus",
+      "name": "Gold Rope Infernus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gold-rope-infernus",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/gold-rope-infernus-588.webp"
+    },
+    {
+      "slug": "gold-rush-tempesta",
+      "name": "Gold Rush Tempesta",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gold-rush-tempesta",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/gold-rush-tempesta-588.webp"
+    },
+    {
+      "slug": "gold-scarab-windsor",
+      "name": "Gold Scarab Windsor",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gold-scarab-windsor",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/gold-scarab-windsor-588.webp"
+    },
+    {
+      "slug": "gradys-slamvan",
+      "name": "Grady's Slamvan",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gradys-slamvan",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/gradys-slamvan-588.webp"
+    },
+    {
+      "slug": "granforma-zorrusso",
+      "name": "Granforma Zorrusso",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/granforma-zorrusso",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/granforma-zorrusso-588.webp"
+    },
+    {
+      "slug": "gravekeeper-walton",
+      "name": "Gravekeeper Walton",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/gravekeeper-walton",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "grotti-carbonizzare",
+      "name": "Grotti Carbonizzare",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/grotti-carbonizzare",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/grotti-carbonizzare-588.webp"
+    },
+    {
+      "slug": "grotti-cheetah-95",
+      "name": "'95 Grotti Cheetah",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/grotti-cheetah-95",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/grotti-cheetah-95-588.webp"
+    },
+    {
+      "slug": "grotti-itali-rsx",
+      "name": "Grotti Itali RSX",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-08.json",
+      "reference": "https://gtatown.com/garage/vehicles/grotti-itali-rsx",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/grotti-itali-rsx-588.webp"
+    },
+    {
+      "slug": "gunrunner-kamacho",
+      "name": "Gunrunner Kamacho",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/gunrunner-kamacho",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "hauners-apc",
+      "name": "Hauners APC",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hauners-apc",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/hauners-apc-640.webp"
+    },
+    {
+      "slug": "hauners-brigade",
+      "name": "Hauners Brigade",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hauners-brigade",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hauners-brigade-588.webp"
+    },
+    {
+      "slug": "hauners-cargobob",
+      "name": "Hauners Cargobob",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hauners-cargobob",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hauners-cargobob-588.webp"
+    },
+    {
+      "slug": "hauners-p-996-lazer",
+      "name": "Hauners P-996 LAZER",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hauners-p-996-lazer",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hauners-p-996-lazer-588.webp"
+    },
+    {
+      "slug": "hauners-rhino-tank",
+      "name": "Hauners Rhino Tank",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hauners-rhino-tank",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hauners-rhino-tank-588.webp"
+    },
+    {
+      "slug": "hauners-ridgway",
+      "name": "Hauners Ridgway",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hauners-ridgway",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/hauners-ridgway-640.webp"
+    },
+    {
+      "slug": "hellraiser-avarus",
+      "name": "Hellraiser Avarus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hellraiser-avarus",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "henshaw-rhode",
+      "name": "Henshaw Rhode",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/henshaw-rhode",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "highwayman-sanchez",
+      "name": "Highwayman Sanchez",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/highwayman-sanchez",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/highwayman-sanchez-588.webp"
+    },
+    {
+      "slug": "holdout-sungrazer",
+      "name": "Holdout Sungrazer",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/holdout-sungrazer",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/holdout-sungrazer-588.webp"
+    },
+    {
+      "slug": "honeycomb-emerus",
+      "name": "Honeycomb Emerus",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/honeycomb-emerus",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/honeycomb-emerus-588.webp"
+    },
+    {
+      "slug": "hornet-growler",
+      "name": "Hornet Growler",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hornet-growler",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "hulls-flatdeck",
+      "name": "Hulls Flatdeck",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hulls-flatdeck",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "hulls-pontoon",
+      "name": "Hulls Pontoon",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hulls-pontoon",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/hulls-pontoon-640.webp"
+    },
+    {
+      "slug": "hulls-sea-enchantress",
+      "name": "Hulls Sea Enchantress",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hulls-sea-enchantress",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hulls-sea-enchantress-588.webp"
+    },
+    {
+      "slug": "hulls-seacab",
+      "name": "Hulls Seacab",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hulls-seacab",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/hulls-seacab-640.webp"
+    },
+    {
+      "slug": "hung-carbon-rs",
+      "name": "Hung Carbon RS",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hung-carbon-rs",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hung-carbon-rs-588.webp"
+    },
+    {
+      "slug": "hvy-airtug",
+      "name": "HVY Airtug",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hvy-airtug",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hvy-airtug-588.webp"
+    },
+    {
+      "slug": "hvy-bulldozer",
+      "name": "HVY Bulldozer",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hvy-bulldozer",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/hvy-bulldozer-588.webp"
+    },
+    {
+      "slug": "hvy-wastelander",
+      "name": "HVY Wastelander",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/hvy-wastelander",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/hvy-wastelander-640.webp"
+    },
+    {
+      "slug": "immortal-bmx",
+      "name": "Immortal BMX",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/immortal-bmx",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "imponte-phoenix-77",
+      "name": "'77 Imponte Phoenix",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/imponte-phoenix-77",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/imponte-phoenix-77-588.webp"
+    },
+    {
+      "slug": "imponte-ruiner-82",
+      "name": "'82 Imponte Ruiner",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/imponte-ruiner-82",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/imponte-ruiner-82-588.webp"
+    },
+    {
+      "slug": "independence-boomazoom",
+      "name": "Independence Boomazoom",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/independence-boomazoom",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "inflatable-flamingo",
+      "name": "Inflatable Flamingo",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/inflatable-flamingo",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "interdimensional-youga",
+      "name": "Interdimensional Youga",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/interdimensional-youga",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/frames/vehicles/interdimensional-youga-640.webp"
+    },
+    {
+      "slug": "interstate-ambulance",
+      "name": "Interstate Ambulance",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/interstate-ambulance",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "interstate-benson-97",
+      "name": "'97 Interstate Benson",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/interstate-benson-97",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/interstate-benson-97-588.webp"
+    },
+    {
+      "slug": "interstate-stockade-99",
+      "name": "'99 Interstate Stockade",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/interstate-stockade-99",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "interstate-yankee-80",
+      "name": "'80 Interstate Yankee",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/interstate-yankee-80",
+      "crosscheck": null,
+      "photo_reference": null
+    },
+    {
+      "slug": "invetero-coquette-64",
+      "name": "'64 Invetero Coquette",
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/vehicle_review/part-09.json",
+      "reference": "https://gtatown.com/garage/vehicles/invetero-coquette-64",
+      "crosscheck": null,
+      "photo_reference": "https://gtatown.com/img/pc/vehicles/invetero-coquette-64-588.webp"
+    }
+  ]
+}
