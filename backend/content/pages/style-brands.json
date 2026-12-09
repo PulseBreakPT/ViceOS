@@ -1,27 +1,24 @@
 {
   "path": "/style/brands",
   "title": "Clothing Brands",
-  "summary": "The fashion labels of Leonida.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "How to read Rockstar’s clothing labels and outlet names.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "Categories",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "How to obtain",
-      "status": "unknown",
-      "body": []
+      "heading": "Store, outfit and brand",
+      "status": "official",
+      "body": [
+        "Stock 305 is identified as a store in Rockstar’s Ultimate Edition listing. Vice City Style is a separate benefit on that page. Neither listing identifies the label on a specific garment; keep manufacturer, retailer and outfit set distinct when looking up a piece."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    }
+  ],
   "fields": [
     "Style",
     "Stores",

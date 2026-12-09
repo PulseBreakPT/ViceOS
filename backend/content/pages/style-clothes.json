@@ -1,27 +1,35 @@
 {
   "path": "/style/clothes",
   "title": "Clothing",
-  "summary": "Every piece of clothing, by category.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Edition outfits, Stock 305 and the difference between a set and an individual garment.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Where to browse",
+      "status": "official",
+      "body": [
+        "Rockstar lists Stock 305 as an Ultimate Edition clothing store. The listing confirms the shop, not its complete inventory or any piece’s price."
+      ]
     },
     {
-      "heading": "Categories",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "How to obtain",
-      "status": "unknown",
-      "body": []
+      "heading": "Outfits included with editions",
+      "status": "official",
+      "body": [
+        "Vice City Style is listed as an Ultimate Edition benefit. The Vintage Vice City Pack includes outfits and hairstyles as a separate benefit. A named edition set is not evidence that the same pieces can be bought individually in the standard game."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    },
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+    }
+  ],
   "fields": [
     "Category",
     "Brand",

@@ -1,27 +1,31 @@
 {
   "path": "/appearance/tattoos",
   "title": "Tattoos",
-  "summary": "Tattoo designs and the parlours that ink them.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Electric Fang and the scope of the confirmed tattoo content.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Electric Fang Tattoo",
+      "status": "official",
+      "body": [
+        "Rockstar lists Electric Fang Tattoo Parlor as an Ultimate Edition business. That confirms the shop as an edition extra, not that every tattoo in Leonida is exclusive to that edition."
+      ]
     },
     {
-      "heading": "Categories",
-      "status": "unknown",
-      "body": []
-    },
-    {
-      "heading": "How to obtain",
-      "status": "unknown",
-      "body": []
+      "heading": "Designs and prices",
+      "status": "official",
+      "body": [
+        "The edition listing is not a catalogue of designs. It does not establish the price, placement or availability of any individual tattoo."
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    }
+  ],
   "fields": [
     "Placement",
     "Price",
