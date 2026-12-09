@@ -1,4 +1,5 @@
 import { useApi } from "@/lib/api";
+import { withStatisticsRoute } from "./statisticsRoute.mjs";
 
 const KEY = "vi.manifest";
 const cached = () => {
@@ -14,16 +15,17 @@ let INDEX = null;
 
 const index = (m) => {
   if (m === last) return INDEX;
+  const manifest = withStatisticsRoute(m);
   const byPath = {};
   const parents = {};
   const sectionById = {};
-  m.routes.forEach((r) => {
+  manifest.routes.forEach((r) => {
     byPath[r.path] = r;
     if (r.detail) (parents[r.entity] = parents[r.entity] || []).push(r);
   });
-  m.sections.forEach((s) => { sectionById[s.id] = s; });
+  manifest.sections.forEach((s) => { sectionById[s.id] = s; });
   last = m;
-  INDEX = { routes: m.routes, sections: m.sections, byPath, parents, sectionById };
+  INDEX = { routes: manifest.routes, sections: manifest.sections, byPath, parents, sectionById };
   return INDEX;
 };
 

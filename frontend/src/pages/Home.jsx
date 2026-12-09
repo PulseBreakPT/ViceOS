@@ -1,6 +1,6 @@
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
-import { ArrowRight, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
+import { ArrowRight, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
 import { fmtDate, rs, useApi } from "@/lib/api";
 import { CATS, SECTION_ICONS } from "@/lib/categories";
 import { catalogPath, tid, useManifest } from "@/lib/routes";
@@ -14,6 +14,7 @@ const HERO_SIZES = "(min-width: 1440px) 750px, (min-width: 1024px) 52vw, 94vw";
 
 const GROUPS = ["Database", "World", "Story", "Guides", "Media"];
 const TOOLS = [
+  ["/gta6-statistics", BarChart3, "GTA6 statistics", "Explore game-wide counts, catalogue estimates and technical assets."],
   ["/garage/compare", Scale, "Compare", "Put two or three vehicles or weapons side by side, stat by stat."],
   ["/play", Dices, "Daily Games", "Eight quick games drawn from the database. Scores stay on this device."],
   ["/track", ListChecks, "100% Checklist", "Tick off missions, trophies, challenges and collectible pins."],
@@ -54,6 +55,7 @@ const Hero = ({ off, meta }) => {
           <div className="home-actions">
             <Link to="/map" className="btn" data-testid="hero-map-cta">Open the map <ArrowRight className="nudge" aria-hidden="true" /></Link>
             <Link to="/garage/vehicles" className="btn btn--ghost" data-testid="hero-database-cta">Browse the database</Link>
+            <Link to="/gta6-statistics" className="btn btn--ghost" data-testid="hero-statistics-cta">GTA6 statistics</Link>
           </div>
           <div className="home-release" data-testid="home-release-info">
             <span className="chip chip--on">{out ? "Released" : "Coming"} {fmtDate(off.home.release)}</span>
