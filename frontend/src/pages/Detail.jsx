@@ -28,15 +28,36 @@ const eyebrowFor = (e, c) => {
 const VEHICLE_REFERENCE = /^(specifications?|stats|where it ranks|parts and prices|head to head)$/i;
 
 // Keep catalogue facts available without leading a vehicle profile with a spec sheet.
-const splitVehicleRecord = (record) => {
+const VEHICLE_ORDER = [
+  /^(overview|introduction|description|vehicle profile|about|progress entry)\b/i,
+  /\b(performance|speed|acceleration|braking|handling|in-game stats)\b/i,
+  /\b(obtain|acquisition|unlock|purchase|registration|ownership|how to get|how to find)\b/i,
+  /\b(location|locations|spawn|where to look|where to find|start the search|appearance area)\b/i,
+  /\b(design|inspiration|real.life|real.world)\b/i,
+  /\b(customization|customisation|modifications|parts and prices|upgrades|tuning)\b/i,
+  /\b(features|functionalities|capabilities|special|mechanics)\b/i,
+  /\b(variant|variants|standout|editions)\b/i,
+  /\b(comparison|head to head|where it ranks|ranking)\b/i,
+  /\b(history|appearances|background)\b/i,
+  /\b(trivia|curiosities|interesting facts)\b/i,
+];
+const vehicleRank = (title) => {
+  const index = VEHICLE_ORDER.findIndex((pattern) => pattern.test(title));
+  return index < 0 ? VEHICLE_ORDER.length : index;
+};
+const QUICK_FIELD = /^(?:price|purchase price|registration fee|reported registration fee|registration price|seats|seating|capacity|passenger capacity|drivetrain|drive type|drive|availability)$/i;
+
+const splitVehicleRecord = (record, vehicle = false) => {
   if (!record) return [null, null];
   const editorial = [], technical = [];
   for (const section of record.sections || []) {
-    const target = VEHICLE_REFERENCE.test(section.title) ? technical : editorial;
+    const isTechnical = vehicle ? /^(specifications?|technical (reference|specifications|data)|hashes|internal identifiers|stats)$/i.test(section.title) : VEHICLE_REFERENCE.test(section.title);
+    const target = isTechnical ? technical : editorial;
     const previous = target.find((s) => s.title === section.title);
     if (previous) previous.blocks.push(...section.blocks);
     else target.push({ ...section, blocks: [...section.blocks] });
   }
+  if (vehicle) editorial.sort((a, b) => vehicleRank(a.title) - vehicleRank(b.title));
   return [
     editorial.length ? { ...record, sections: editorial } : null,
     technical.length ? { ...record, sections: technical } : null,
@@ -120,9 +141,16 @@ export default function Detail({ route, category, slug, dynamic }) {
   const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
   const vehicle = e.category === "vehicles" && !e.masked;
   const editorialEquipment = vehicle || (e.category === "weapons" && rec?.liveEditorial);
-  const [story, reference] = editorialEquipment ? splitVehicleRecord(rec) : [rec, null];
-  const technicalFields = (e.fields || []).filter(([label]) => !(rec?.liveEditorialFields || []).includes(label));
+  const [story, reference] = editorialEquipment ? splitVehicleRecord(rec, vehicle) : [rec, null];
+  const fields = (e.fields || []).filter(([label]) => !(rec?.liveEditorialFields || []).includes(label));
+  const quickFields = vehicle ? fields.filter(([label, value]) => QUICK_FIELD.test(label) && value != null && value !== "") : [];
+  const technicalFields = vehicle ? fields.filter((field) => !quickFields.includes(field)) : fields;
   const gallery = vehicle ? rec?.gallery || [] : [];
+  const overviewSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) === 0) : [];
+  const mainSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) > 0 && vehicleRank(s.title) < 9) : [];
+  const finalSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) >= 9) : [];
+  const storyPart = (sections) => sections.length ? { ...story, sections } : null;
+  const showVehicleLead = lead && !overviewSections.some(s => s.blocks.some(b => b.t === "p" && b.text?.trim() === lead.trim()));
   const block = blockFor(e);
   const hasStats = c.stats && Object.keys(e.stats || {}).length > 0;
   const facets = Object.entries(e.facets || {}).filter(([k, v]) => v && c.facets.some(([key]) => key === k));
@@ -130,9 +158,9 @@ export default function Detail({ route, category, slug, dynamic }) {
   const links = data.links || [];
   const areas = data.areas || [];
 
-  const specs = (hasStats || technicalFields.length > 0) && (
+  const specs = ((!vehicle && hasStats) || technicalFields.length > 0) && (
     <>
-      {hasStats && (
+      {!vehicle && hasStats && (
         <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
           <h2 className="h3 mb-4">In-game stats</h2>
           <Bars stats={e.stats} defs={c.stats} />
@@ -146,6 +174,18 @@ export default function Detail({ route, category, slug, dynamic }) {
       )}
     </>
   );
+  const sourceCards = (
+    <>
+      <RecordSource rec={rec} />
+      <div className="card p-[calc(var(--u)*5)] gap-3" data-testid="detail-source">
+        <Status value={e.status} testid="detail-status" />
+        <p className="sm soft m-0">{e.verification_note || SOURCE_TEXT[e.status] || SOURCE_TEXT.community}</p>
+        <Credit source={e.source} />
+        {e.image && e.status !== "official" && <span className="xs mute">Images © Rockstar Games</span>}
+      </div>
+    </>
+  );
+
   const meta = (
     <>
       {facets.length > 0 && (
@@ -174,13 +214,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           </div>
         </div>
       )}
-      <RecordSource rec={rec} />
-      <div className="card p-[calc(var(--u)*5)] gap-3" data-testid="detail-source">
-        <Status value={e.status} testid="detail-status" />
-        <p className="sm soft m-0">{e.verification_note || SOURCE_TEXT[e.status] || SOURCE_TEXT.community}</p>
-        <Credit source={e.source} />
-        {e.image && e.status !== "official" && <span className="xs mute">Images © Rockstar Games</span>}
-      </div>
+      {!vehicle && sourceCards}
     </>
   );
 
@@ -196,13 +230,38 @@ export default function Detail({ route, category, slug, dynamic }) {
   ) : null;
   const lane = vehicle ? (
     <div className="grid gap-[calc(var(--u)*5)]" data-testid="vehicle-editorial">
-      {gallery.length > 0 && (
+      {gallery.length > 0 ? (
+        <section className="grid gap-3" aria-label="Vehicle cover">
+          <Gallery images={gallery.slice(0, 1)} id={gallery.length === 1 ? "vehicle-gallery" : "vehicle-cover"} cols="grid-cols-1" feature={false} />
+          <p className="xs mute m-0">{gallery[0].credit || "Rockstar Games edition imagery. The gallery shows the pictured edition configuration."}</p>
+        </section>
+      ) : <VehiclePhoto key={e.slug} entity={e} record={rec} />}
+      {quickFields.length > 0 && (
+        <section className="grid gap-3" aria-label="Quick information" data-testid="vehicle-quick-info">
+          <h2 className="h3">Quick information</h2>
+          <dl className="grid gap-2 m-0 sm:grid-cols-2">
+            {quickFields.map(([label, value]) => <div key={label} className="field sm"><dt>{label}</dt><dd>{value}</dd></div>)}
+          </dl>
+        </section>
+      )}
+      {showVehicleLead && <section className="grid gap-3"><h2 className="h2">Overview</h2><p className="body soft max-w-[62ch] m-0" data-testid="detail-lead">{lead}</p></section>}
+      <RecordSections rec={storyPart(overviewSections)} />
+      {hasStats && (
+        <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
+          <h2 className="h3 mb-4">Performance</h2>
+          <Bars stats={e.stats} defs={c.stats} />
+          <p className="xs mute mt-4 mb-0">Stat bars use the game's 0 to 10 scale.</p>
+        </div>
+      )}
+      <RecordSections rec={storyPart(mainSections)} startIndex={overviewSections.length} />
+      {gallery.length > 1 && (
         <section className="grid gap-3" aria-label="Vehicle gallery">
-          <Gallery images={gallery} id="vehicle-gallery" cols={gallery.length === 1 ? "grid-cols-1" : undefined} feature={gallery.length > 1} />
+          <h2 className="h3">Gallery</h2>
+          <Gallery images={gallery.slice(1)} id="vehicle-gallery" cols={gallery.length === 2 ? "grid-cols-1" : undefined} feature={gallery.length > 2} />
           <p className="xs mute m-0">{gallery[0].credit || "Rockstar Games edition imagery. The gallery shows the pictured edition configuration."}</p>
         </section>
       )}
-      <VehiclePhoto key={e.slug} entity={e} record={rec} />
+      {gallery.length > 0 && <VehiclePhoto key={e.slug} entity={e} record={rec} />}
       {rec?.configuration_gallery?.length > 0 && (
         <section className="grid gap-3" aria-label="Pictured configuration">
           <h2 className="h3">Pictured configuration</h2>
@@ -210,8 +269,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           <p className="xs mute m-0">{rec.configuration_gallery[0].caption} · Image © Rockstar Games</p>
         </section>
       )}
-      <RecordSections rec={story} />
-      {!story && <p className="sm soft m-0">No verified vehicle guide.</p>}
+      <RecordSections rec={storyPart(finalSections)} startIndex={overviewSections.length + mainSections.length} />
       {vehicleReference}
     </div>
   ) : (block || specs || rec) && <>
@@ -230,7 +288,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
         <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
         <h1 className={`${size} mt-[calc(var(--u)*3)] max-w-[18ch]`} data-testid="detail-title">{e.name}</h1>
-        {lead && <p className="lead mt-[calc(var(--u)*6)] max-w-[30ch]" data-testid="detail-lead">{lead}</p>}
+        {!vehicle && lead && <p className="lead mt-[calc(var(--u)*6)] max-w-[30ch]" data-testid="detail-lead">{lead}</p>}
         <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
           {!e.masked && <FavButton entity={e} size="md" />}
           <ShareButton />
@@ -258,10 +316,16 @@ export default function Detail({ route, category, slug, dynamic }) {
 
       {related.length > 0 && (
         <section className="section">
-          <Rail title={`More ${c.label.toLowerCase()}`} to={catalogPath(category)} id="detail-related" style={c.layout === "media" ? undefined : { "--col-lg": "31.6%" }}>
+          <Rail title={vehicle ? "Related vehicles" : `More ${c.label.toLowerCase()}`} to={catalogPath(category)} id="detail-related" style={c.layout === "media" ? undefined : { "--col-lg": "31.6%" }}>
             {related.map((r) => <EntityCard key={r.slug} e={r} />)}
           </Rail>
         </section>
+      )}
+      {vehicle && (
+        <footer className="wrap section" data-testid="vehicle-sources">
+          <h2 className="h2 mb-4">Sources &amp; references</h2>
+          <div className="grid gap-[calc(var(--u)*3)] sm:grid-cols-2">{sourceCards}</div>
+        </footer>
       )}
     </article>
   );
