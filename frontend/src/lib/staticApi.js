@@ -1,8 +1,10 @@
+import { createGtaTownClient } from "./gtatownLive.mjs";
+import { createDisplayProjection } from "./gtatownDisplay.mjs";
 // Read-only GitHub Pages transport. Uses the same source snapshots as FastAPI.
 export const STATIC_DATA_BASE = (process.env.PUBLIC_URL || "").replace(/\/+$/, "") + "/data";
 const cache = new Map();
 const fail = (status, message) => Object.assign(new Error(message), { response: { status, data: { detail: message } } });
-const json = (path) => {
+const staticFile = (path) => {
   if (!cache.has(path)) {
     const promise = fetch(STATIC_DATA_BASE + "/" + path + ".json").then(r => {
       if (!r.ok) throw fail(r.status, "Data unavailable: " + path);
@@ -11,6 +13,19 @@ const json = (path) => {
     cache.set(path, promise);
   }
   return cache.get(path);
+};
+// This is an experimental path only; the verified production configuration
+// continues to use the standing redistribution gate.
+const live = process.env.REACT_APP_GTA_TOWN_DISPLAY_ONLY === "true"
+  ? createDisplayProjection({local:staticFile,provider:createGtaTownClient()}) : null;
+const json = (path) => {
+  if (!live) return staticFile(path);
+  if (path === "meta") return live.meta();
+  if (path === "search-index") return live.index();
+  if (path === "routes") return live.routes();
+  if (path === "collections") return live.collections();
+  if (path.startsWith("catalog/")) return live.catalogue(decodeURIComponent(path.slice(8)));
+  return staticFile(path);
 };
 const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key) ? obj[key] : undefined;
 const slugify = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -116,6 +131,11 @@ async function request(path) {
   if(kind==="page"){const data=own(await json("pages"),p.get("path"));if(!data)throw fail(404,"Not found");return data;}
   if(kind==="records"){const data=own(await json("records"),cat+"/"+id);if(!data)throw fail(404,"Not found");return data;}
   if(kind==="map"&&cat==="pins"&&id){const data=own(await json("map/details"),id);if(!data)throw fail(404,"Not found");return data;}
+  if(kind==="tiers" && live) {
+    const result=await live.tiers(cat,p.get("by")||"overall",p.get("group"));
+    if(!result)throw fail(404,"Unknown stat");
+    return result;
+  }
   if(kind==="tiers"){const data=own(await json("tiers/"+cat),p.get("by")||"overall");if(!data)throw fail(404,"Unknown stat");return p.get("group")?own(data.groups,p.get("group"))||{total:0,tiers:[]} :data.all;}
   if(kind==="quiz")return questions(p);
   if(kind==="play"&&cat==="true-false"){const data=await questions(p);return {statements:data.questions.map(q=>{const truth=Math.random()<.5;const i=truth?q.answer:(q.answer+1)%q.options.length;return {topic:q.topic,statement:q.prompt+" — "+q.options[i],answer:truth,explain:truth?null:q.options[q.answer]};})};}
