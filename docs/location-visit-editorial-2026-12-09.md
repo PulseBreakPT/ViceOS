@@ -1,0 +1,7 @@
+# Location visit editorial — 9 December 2026
+
+GTA Town's data licence expressly excludes its compiled locations and collectible datasets (https://gtatown.com/licence/data). This batch uses the already reviewed original-source Atlas locations snapshot (CC BY-SA 4.0, with GTADB CC BY 4.0 attribution), not GTA Town's export. Cross-referenced GTA Town Ocean View Hotel separately for source discovery; no GTA Town location rows or prose imported.
+
+The preliminary comparison of the 1,005 Atlas rows against the 1,021 Open GTA 6 Map place rows found 960 exact original identifier and normalized-name matches. Of those, 183 had a candidate additional access, service or inspiration observation before filtering against existing editorial text; 162 had a boolean access field and 50 a candidate service observation (overlap). The overlay only adds reported access or distinct service classifications; unknowns, mismatched names, duplicate source identifiers, already known values, guessed prices and media are excluded. The same entity and map pin identities remain stable. Attribution and ShareAlike notices remain attached to each adapted section. No new page is needed for an existing landmark. No CSS changes.
+
+CI reports actual distinct augmented dossiers against the full records loader and requires 101 or more. Candidate counts are not a claim of completed individually written articles or live deployment.
