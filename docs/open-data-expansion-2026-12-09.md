@@ -20,14 +20,14 @@ These are leads from the earlier 41-resource discovery, not a claim that every U
 | https://github.com/outlawdb/datasets/ | Existing registry; file-specific rights review |
 | https://github.com/fbritoferreira/gta6 | Existing map source |
 | https://www.gta6brands.com/data/ | Pending verification |
-| https://mapheist.com/en/data/ | Pending verification and coordinate mapping |
+| https://mapheist.com/en/data/ | 141 CC BY 4.0 points imported; exact named entities receive references, coordinates remain staged |
 | https://sixbureau.com/pt/data | Pending verification |
 | https://leonidabay.com/en/open-data | Existing reviewed source; no new import |
 | https://gta6.guide/data/ | Pending verification |
 | https://gta6help.com/map/data/ | Index verified; bulk places JSON inaccessible through retrieval; upstream terms and coordinate system need review |
-| https://gta6safecodes.com/data | Pending verification |
+| https://gta6safecodes.com/data | 48 game codes and 40 robbery rows imported under CC BY 4.0; exact mission/robbery links only |
 | https://fullsweepmap.com/developers/ | Pending API and licence review |
-| https://gta6maps.io/gta-6/map-data | Pending coordinate/rights review |
+| https://gta6maps.io/gta-6/map-data | 798 CC BY 4.0 sourced markers imported; no coordinate conversion; exact identities only |
 | https://github.com/LeonidaLab/ | Existing registry leads |
 | https://jeanropke.github.io/GTAVIMap/ | Pending verification |
 | https://github.com/NotHGM/gta6-hash-database | Existing reference-only policy |
@@ -40,7 +40,7 @@ These are leads from the earlier 41-resource discovery, not a claim that every U
 | https://github.com/gta6map/gta6map.github.io | Pending verification |
 | https://github.com/psviethoa/gta6-text-lang | Text rights review; no game text dump imported |
 | https://github.com/RAGEngineer/GTAVI-Native-Database | Technical lead; no bulk import |
-| https://gtasix.how/data/ | Index verified; returned JSON schema/count did not meet expected manifest; rejected |
+| https://gtasix.how/data/ | 94 current CC BY 4.0 facts imported after confirming the updated manifest; review only |
 | https://github.com/xpbeats00-sudo/gta6-hq | Pending provenance/rights review |
 | https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase | Technical lead; no game text dump imported |
 | https://github.com/holdmysocks/SixNG | Tooling lead; not a licensed catalogue |
@@ -57,3 +57,6 @@ These are leads from the earlier 41-resource discovery, not a claim that every U
 ## Reconciliation
 
 Only exact, unambiguous entity matches receive source-labelled sections. Existing fields, images, entity IDs and official status stay unchanged. Store branches require corroborating district; map positions are not converted. Unmatched rows are retained for manual review; no automatic creation of new game entities. Song credits are deduplicated within each matched station. New tests are included in normal CI. No claim is made of independent confirmation of every source assertion, or completion of all 41 resources.
+
+## Second wave
+Five additional complete snapshots, 1,121 source rows, with original attribution and status preserved. Total: 4,929 rows across 22 datasets, plus the separate ledger and radio review snapshots. Exact identity matching and source-specific coordinates are enforced. No new map pins are created from unverified coordinates. GTA VI HOW facts are staged, not automatically presented as game facts. No new artwork is reused. CI reports linked rows and distinct enriched sheets, separately from raw import totals.
