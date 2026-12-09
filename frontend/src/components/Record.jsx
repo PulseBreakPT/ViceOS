@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink, publisherSource } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { Check, ChevronDown } from "lucide-react";
@@ -74,7 +75,7 @@ const Rows = ({ items, ordered, id }) => {
                 {i.text && <span className="sm soft block mt-1">{i.text}</span>}
                 <ClaimSource value={i.claim_source} />
               </span>
-              {i.meta && <span className="rec-row__meta">{i.meta}</span>}
+              {i.meta && <span className="rec-row__meta">{i.meta}</span>}{i.ref && <TierBadge entity={{category:i.ref[0],slug:i.ref[1]}} />}
             </li>
           );
         })}
@@ -84,7 +85,7 @@ const Rows = ({ items, ordered, id }) => {
 };
 
 const Ref = ({ r, children }) =>
-  r ? <Link to={entityPath({ category: r[0], slug: r[1] })} className="rec-link" data-testid={`record-link-${r[0]}-${r[1]}`}>{children}</Link> : children;
+  r ? <Link to={entityPath({ category: r[0], slug: r[1] })} className="rec-link" data-testid={`record-link-${r[0]}-${r[1]}`}>{children} <TierBadge entity={{category:r[0],slug:r[1]}} /></Link> : children;
 
 const More = ({ n }) => (n ? <p className="xs mute m-0">+ {n} more at the source</p> : null);
 
