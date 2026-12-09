@@ -36,6 +36,8 @@ def load(base=None):
     wave2_overlay(out, base)
     from open_dataset_consensus import overlay as consensus_overlay
     consensus_overlay(out, base)
+    from open_dataset_wave3 import overlay as wave3_overlay
+    wave3_overlay(out, base)
     return out
 
 
