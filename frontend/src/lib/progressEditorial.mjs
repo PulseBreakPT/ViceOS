@@ -9,8 +9,7 @@ export function progressEditorial(entry, all, cross, original=null, spoilers=fal
   const norm=s=>String(s??"").normalize("NFKD").toLowerCase().replace(/[\p{M}]/gu,"").replace(/[^\p{L}\p{N}]+/gu," ").trim();
   const id=e=>`${e.category}/${e.slug}`;
   const sections=[...(original?.sections||[])];
-  const knownRefs=new Set(sections.flatMap(s=>(s.blocks||[]).flatMap(b=>(b.items||[]).filter(i=>Array.isArray(i.ref)).map(i=>i.ref.join("/")))));
-  const existingText=norm([original?.summary,JSON.stringify(sections)].join(" "));
+  const knownRefs=new Set(sections.flatMap(s=>(s.blocks||[]).flatMap(b=>(Array.isArray(b.items)?b.items:[]).filter(i=>Array.isArray(i?.ref)).map(i=>i.ref.join("/")))));
   const seen=new Set([id(entry),...knownRefs]);
   const allPeers=[...new Map((all||[]).filter(readable).filter(e=>e.category===entry.category&&e.slug!==entry.slug).map(e=>[id(e),e])).values()];
   const crossPeers=[...new Map((cross||[]).filter(readable).filter(e=>e.category!==entry.category).map(e=>[id(e),e])).values()];
