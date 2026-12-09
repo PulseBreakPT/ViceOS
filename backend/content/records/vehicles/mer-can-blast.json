@@ -1,0 +1,225 @@
+{
+  "key": "vehicles",
+  "slug": "mer-can-blast",
+  "name": "Mer-Can Blast",
+  "status": "community",
+  "checked": "2026-12-09",
+  "summary": "Mer-Can Blast is catalogued by Leonida Bay in its pickup trucks & off-road group. Its reported visual reference is Polaris Ranger.",
+  "source": {
+    "name": "Leonida Bay (CC BY 4.0)",
+    "url": "https://leonidabay.com/en/vehicles/blast",
+    "licence": "CC BY 4.0"
+  },
+  "verification_note": "Reference data adapted from Leonida Bay, snapshot 2026-12-08; identity also matched to the GTA6Gang index. Neither the location nor registration fee was independently observed by ViceOS. Existing performance stats are unchanged.",
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Overview",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Mer-Can Blast is catalogued by Leonida Bay in its pickup trucks & off-road group. Its reported visual reference is Polaris Ranger.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/blast",
+            "locus": "Vehicle name, manufacturer, editorial group and real-life inspiration",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Design inspiration",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The published comparison for Mer-Can Blast is Polaris Ranger. This is a community design attribution, not proof of the fictional vehicle's engine, dimensions or real-world performance.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/blast",
+            "locus": "Real-life vehicle reference",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where to look",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reference table lists Ambrosia, Kelly County, Port Gellhorn as places to look for Mer-Can Blast. These are reported areas; the listing does not establish a guaranteed spawn, exact coordinates, a specific chapter or a method of acquisition.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/blast",
+            "locus": "Where it appears",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Registration and ownership",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Leonida Bay reports a registration fee of $4,650 for Mer-Can Blast. This is a reported in-game registration cost, not a purchase price, resale value or guarantee of availability. Confirm the charge in the game before paying.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/blast",
+            "locus": "Registration price in game dollars",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Specifications",
+      "blocks": [
+        {
+          "t": "facts",
+          "items": [
+            [
+              "Manufacturer",
+              "Mer-Can"
+            ],
+            [
+              "Reference group",
+              "Pickup trucks & off-road"
+            ],
+            [
+              "Reported design reference",
+              "Polaris Ranger"
+            ],
+            [
+              "Reported registration fee",
+              "$4,650"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The group above follows the source's editorial taxonomy and does not replace the in-game class. Existing game stat bars and measured speed fields remain separate; this source does not supply independent measurements for those fields.",
+          "claim_source": {
+            "name": "Leonida Bay (CC BY 4.0)",
+            "url": "https://leonidabay.com/en/vehicles/blast",
+            "locus": "Manufacturer, grouping, design reference and registration fields",
+            "checked": "2026-12-08",
+            "status": "reported",
+            "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+            "dataset": "https://leonidabay.com/datos/vehiculos.json",
+            "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Leonida Bay: individual vehicle record",
+      "url": "https://leonidabay.com/en/vehicles/blast"
+    },
+    {
+      "name": "Leonida Bay: licensed dataset",
+      "url": "https://leonidabay.com/datos/vehiculos.json"
+    },
+    {
+      "name": "GTA6Gang: vehicle identity index (CC BY 4.0)",
+      "url": "https://gta6gang.com/pages/gta6-open-data.html"
+    },
+    {
+      "name": "Upstream identity reference indexed by GTA6Gang: Dexerto GTA 6 wiki",
+      "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/mer-can-blast/"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Leonida Bay · adapted reference data",
+      "url": "https://leonidabay.com/en/open-data",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "GTA6Gang · index and source links",
+      "url": "https://gta6gang.com/pages/gta6-open-data.html",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "Creative Commons Attribution licence",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence": "CC BY 4.0"
+    }
+  ],
+  "field_provenance": {
+    "manufacturer": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/blast",
+      "locus": "Manufacturer",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Mer-Can"
+    },
+    "reference grouping": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/blast",
+      "locus": "Editorial class",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Pickup trucks & off-road"
+    },
+    "design inspiration (community)": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/blast",
+      "locus": "Real-life vehicle reference",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Polaris Ranger"
+    },
+    "reported locations": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/blast",
+      "locus": "Where it appears",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "Ambrosia, Kelly County, Port Gellhorn"
+    },
+    "reported registration fee": {
+      "name": "Leonida Bay (CC BY 4.0)",
+      "url": "https://leonidabay.com/en/vehicles/blast",
+      "locus": "Registration price in game dollars",
+      "checked": "2026-12-08",
+      "status": "reported",
+      "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
+      "dataset": "https://leonidabay.com/datos/vehiculos.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "value": "$4,650"
+    }
+  }
+}

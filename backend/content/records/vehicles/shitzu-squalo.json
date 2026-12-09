@@ -1,63 +1,84 @@
 {
- "key": "vehicles",
- "slug": "shitzu-squalo",
- "name": "Shitzu Squalo",
- "kicker": null,
- "summary": "The Shitzu Squalo is a powerboat. The pink-and-blue example shown by Rockstar is the Ultimate Edition reward, not the appearance or spawn location of every Squalo.",
- "status": "community",
- "checked": "2026-12-09",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/vehicles/shitzu-squalo",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "gallery": [
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_01.0cim7hj58ypb1.jpg",
-   "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 1"
+  "key": "vehicles",
+  "slug": "shitzu-squalo",
+  "name": "Shitzu Squalo",
+  "kicker": null,
+  "summary": "The Shitzu Squalo is a powerboat. The pink-and-blue example shown by Rockstar is the Ultimate Edition reward, not the appearance or spawn location of every Squalo.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/vehicles/shitzu-squalo",
+    "licence": "Data: GTA Town"
   },
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_02.09qplkj.rjnk7.jpg",
-   "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 2"
-  },
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_03.0quncwrsw97j1.jpg",
-   "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 3"
-  },
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_04.00vlesedwtiuy.jpg",
-   "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 4"
-  }
- ],
- "sections": [
-  {
-   "title": "Where to look for the reward",
-   "blocks": [
+  "metrics": [],
+  "gallery": [
     {
-     "t": "p",
-     "text": "GTABase places the edition boat on Washington Beach Canal in Chapter 4. In that guide, the entry appears under Personal in the map index once available. The publisher separately describes it as a Washington Beach boat."
-    }
-   ]
-  },
-  {
-   "title": "Read the name on the map",
-   "blocks": [
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_01.0cim7hj58ypb1.jpg",
+      "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 1"
+    },
     {
-     "t": "p",
-     "text": "Shining Sea, Street Art and Typhoon are named Squalo variants with their own catalogue entries. Match the label before using a location from one as a lead for another."
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_02.09qplkj.rjnk7.jpg",
+      "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 2"
+    },
+    {
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_03.0quncwrsw97j1.jpg",
+      "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 3"
+    },
+    {
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_04.00vlesedwtiuy.jpg",
+      "alt": "Shitzu Squalo in Rockstar’s edition gallery — image 4"
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Rockstar Games: edition gallery",
-   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
-  },
-  {
-   "name": "GTABase: in-game documentation",
-   "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
-  }
- ]
+  ],
+  "sections": [
+    {
+      "title": "Where to look for the reward",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase places the edition boat on Washington Beach Canal in Chapter 4. In that guide, the entry appears under Personal in the map index once available. The publisher separately describes it as a Washington Beach boat."
+        }
+      ]
+    },
+    {
+      "title": "Read the name on the map",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Shining Sea, Street Art and Typhoon are named Squalo variants with their own catalogue entries. Match the label before using a location from one as a lead for another."
+        }
+      ]
+    },
+    {
+      "title": "Official entitlement check",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "To check the Squalo reward, select Ultimate Edition in the pause menu's Store. The reward description identifies the steps required to obtain it in gameplay; ownership does not bypass story progression.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi",
+            "locus": "Claiming Ultimate Edition bonuses",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games: edition gallery",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+    },
+    {
+      "name": "GTABase: in-game documentation",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+    },
+    {
+      "name": "Rockstar Games Support",
+      "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
+    }
+  ]
 }

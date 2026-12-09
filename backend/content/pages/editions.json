@@ -3,7 +3,64 @@
   "title": "Game Editions",
   "summary": "Compare Standard and Ultimate, check the boxed release, and see what the separate Vintage Vice City Pack adds.",
   "status": "live",
-  "updated": null,
-  "sections": [],
-  "sources": []
+  "updated": "2026-12-09",
+  "sections": [
+    {
+      "title": "Standard to Ultimate",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Standard owners can upgrade digitally through their console store. The upgrade grants Ultimate content, which unlocks as the story progresses.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+            "locus": "Ultimate Edition Upgrade",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Boxed Standard Edition",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The boxed version contains a download voucher rather than a disc. Rockstar does not offer a boxed Ultimate Edition.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+            "locus": "Physical version",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bonus eligibility",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The digital launch offer covered qualifying purchases before November 20, 2026; it is not an entitlement automatically granted to later purchases.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+            "locus": "Digital versions and physical pre-orders",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games Support",
+      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    }
+  ]
 }

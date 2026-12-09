@@ -1,0 +1,89 @@
+{
+  "key": "vehicles",
+  "slug": "declasse-impaler-sz-95",
+  "name": "'95 Declasse Impaler SZ",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/impaler-sz",
+    "licence": "Reference"
+  },
+  "summary": "GTABase associates the design with the 1994–1996 Chevrolet Impala SS and describes a muscle-style sedan customised at Capri Classic. It reports a $5,400 registration charge and a standard tracker; the registration fee is not a retail purchase price.",
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Model and ownership profile",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase associates the design with the 1994–1996 Chevrolet Impala SS and describes a muscle-style sedan customised at Capri Classic. It reports a $5,400 registration charge and a standard tracker; the registration fee is not a retail purchase price.",
+          "claim_source": {
+            "name": "GTABase",
+            "url": "https://www.gtabase.com/vehicles/gta-6/impaler-sz",
+            "locus": "Model and ownership profile",
+            "checked": "2026-12-09",
+            "status": "reported",
+            "scope": "Individual vehicle research; not official publisher data."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related model references",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'20 Declasse Impaler",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-20"
+              ],
+              "text": "Related model, not an interchangeable variant.",
+              "claim_source": {
+                "name": "GTABase",
+                "url": "https://www.gtabase.com/vehicles/gta-6/chevrolet-impala-10th-gen",
+                "locus": "Model and ownership profile",
+                "checked": "2026-12-09",
+                "status": "reported",
+                "scope": "Individual vehicle research; not official publisher data."
+              }
+            },
+            {
+              "title": "'80 Declasse Impaler",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-80"
+              ],
+              "text": "Related model, not an interchangeable variant.",
+              "claim_source": {
+                "name": "GTABase",
+                "url": "https://www.gtabase.com/vehicles/gta-6/impaler-lx",
+                "locus": "Model and ownership profile",
+                "checked": "2026-12-09",
+                "status": "reported",
+                "scope": "Individual vehicle research; not official publisher data."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/impaler-sz"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/chevrolet-impala-10th-gen"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/impaler-lx"
+    }
+  ]
+}

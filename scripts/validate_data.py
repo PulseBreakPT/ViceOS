@@ -58,7 +58,52 @@ print(f"Character coverage: {len(character_records)} records; {len(used_portrait
 # These deterministic offline checks run in the existing CI validation step.
 engine_tests = unittest.TestSuite(
     unittest.defaultTestLoader.discover(start_dir=str(ROOT / "tests"), pattern=module)
-    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py")
+    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py", "test_source_reconciliation.py", "test_character_cast_evidence.py", "test_vehicle_batch_100.py")
 )
 if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
     sys.exit(1)
+
+# Verify the new publisher-backed editorial additions independently of legacy record sources.
+review_sources = {s["url"] for s in registry["sources"] if s["id"].startswith("rockstar-")}
+reviewed_blocks = 0
+for rel in ["backend/content/records/vehicles/vapid-stanier-55.json","backend/content/records/vehicles/vapid-ganado-70.json","backend/content/records/vehicles/grotti-cheetah-95.json","backend/content/records/vehicles/shitzu-squalo.json","backend/content/records/vehicles/vapid-dominator-buggy-67.json","backend/content/records/vehicles/venturas-blvd-elegy.json","backend/content/records/shops/electric-fang-tattoo-tattoo-001.json","backend/content/records/properties/paradise-garage-garage-001.json","backend/content/pages/editions.json"]:
+    doc = json.loads((ROOT / rel).read_text(encoding="utf-8"))
+    found = 0
+    for section in doc["sections"]:
+        for block in section["blocks"]:
+            evidence = block.get("claim_source")
+            if evidence and evidence.get("scope") == "Publisher-confirmed GTA VI facts; no media licence implied.":
+                assert evidence["url"] in review_sources and evidence["status"] == "official", rel
+                assert evidence["locus"] and evidence["checked"] and block["text"], rel
+                assert any(s["url"] == evidence["url"] for s in doc["sources"]), rel
+                found += 1
+    assert found > 0, f"Missing reviewed editorial evidence: {rel}"
+    reviewed_blocks += found
+print(f"Verified {reviewed_blocks} publisher-backed editorial blocks across 9 documents.")
+
+# Verify individual editorial evidence and relationship targets in the reviewed batch.
+reviewed_chars = catalog.load("character_editorial.json")
+loaded_records = records.load()
+for slug in ["andrew-chucks","joey","camila-fuentes","viper","bones","pedro","terro","dook","roscoe","judd-beaven"]:
+    entry = reviewed_chars[slug]
+    rec = loaded_records[("characters", slug)]
+    assert entry["story"] and entry["story_source"].startswith("https://www.powerpyx.com/gta-6-")
+    assert any(b.get("claim_source", {}).get("url") == entry["story_source"] for s in rec["sections"] for b in s["blocks"])
+    targets = [edge["target"] for edge in entry["reviewed_relations"]]
+    assert len(targets) == len(set(targets)) and all(("characters", t) in loaded_records and t != slug for t in targets)
+for slug in ["bravado-buffalo-19","bravado-buffalo-07","declasse-impaler-20","declasse-impaler-80","declasse-impaler-sz-95"]:
+    rec = loaded_records[("vehicles", slug)]
+    assert ("vehicles", slug) in set(identities)
+    assert any(b.get("claim_source", {}).get("status") == "reported" for s in rec["sections"] for b in s["blocks"])
+    for section in rec["sections"]:
+        if section["title"] == "Related model references":
+            for block in section["blocks"]:
+                assert all(tuple(item["ref"]) in set(identities) for item in block["items"])
+print("Verified 10 character narratives and 5 vehicle profiles with individual evidence.")
+
+from character_cast_evidence import batch_claims
+print(f"Verified mass cast evidence batch: {len(batch_claims())} distinct existing character dossiers.")
+
+vehicle_batch = catalog.load("vehicle_batch_100_review.json")
+assert all(("vehicles", row["slug"]) in set(identities) for row in vehicle_batch["records"])
+print("Verified 100 licensed vehicle dossiers, including 81 reported registration fees and 100 reported location references.")

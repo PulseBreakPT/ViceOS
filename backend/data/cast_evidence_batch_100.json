@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "game": "gta-vi",
+  "source": "https://www.rockstargames.com/VI/credits",
+  "checked": "2026-12-09",
+  "claims": {
+    "stevie-j": {
+      "label": "Stevie J",
+      "performer": "DJ Stevie J",
+      "section": "Full Cast"
+    },
+    "vypertec-100": {
+      "label": "Vypertec-100",
+      "performer": "Donald Chang",
+      "section": "Full Cast"
+    },
+    "marcel": {
+      "label": "Marcel",
+      "performer": "Donathan Walters",
+      "section": "Full Cast"
+    },
+    "leif-aland": {
+      "label": "Leif Åland",
+      "performer": "Edward Akrout",
+      "section": "Full Cast"
+    },
+    "alicia": {
+      "label": "Alicia",
+      "performer": "Emily McMurtry",
+      "section": "Full Cast"
+    },
+    "erjon": {
+      "label": "Erjon",
+      "performer": "Franco Maicas",
+      "section": "Full Cast"
+    },
+    "bledar": {
+      "label": "Bledar",
+      "performer": "Gabriel Furman",
+      "section": "Full Cast"
+    },
+    "janice": {
+      "label": "Janice",
+      "performer": "Gemma Dawson",
+      "section": "Full Cast"
+    },
+    "jaylah": {
+      "label": "Jaylah",
+      "performer": "Heather Alicia Simms",
+      "section": "Full Cast"
+    },
+    "bert": {
+      "label": "Bert",
+      "performer": "Holter Graham",
+      "section": "Full Cast"
+    },
+    "dodo-jeremy": {
+      "label": "Dodo Jeremy",
+      "performer": "Jacque Laon Horton II",
+      "section": "Full Cast"
+    },
+    "lucky": {
+      "label": "Lucky",
+      "performer": "Jake Ryan Lozano",
+      "section": "Full Cast"
+    },
+    "jasir": {
+      "label": "Jasir",
+      "performer": "Jay Vigliucci",
+      "section": "Full Cast"
+    },
+    "joe-laurino": {
+      "label": "Joe Laurino",
+      "performer": "Jimmy Palumbo",
+      "section": "Full Cast"
+    },
+    "jalen-wang": {
+      "label": "Jalen Wang",
+      "performer": "John-Henry Hirozawa",
+      "section": "Full Cast"
+    },
+    "rolo-cristobal": {
+      "label": "Rolo Cristóbal",
+      "performer": "Jose Febus",
+      "section": "Full Cast"
+    },
+    "manny-muscles": {
+      "label": "Manny Muscles",
+      "performer": "Joshua Grosso",
+      "section": "Full Cast"
+    },
+    "shanese": {
+      "label": "Shanese",
+      "performer": "Latonia Phipps",
+      "section": "Full Cast"
+    },
+    "chester": {
+      "label": "Chester",
+      "performer": "Lucas Dixon",
+      "section": "Full Cast"
+    },
+    "rodney": {
+      "label": "Rodney",
+      "performer": "Luigi Sottile",
+      "section": "Full Cast"
+    },
+    "marv": {
+      "label": "Marv",
+      "performer": "Mandal Man",
+      "section": "Full Cast"
+    },
+    "levi": {
+      "label": "Levi",
+      "performer": "Matt Van Orden",
+      "section": "Full Cast"
+    },
+    "hank": {
+      "label": "Hank",
+      "performer": "Matt Walton",
+      "section": "Full Cast"
+    },
+    "hugo-el-capitan": {
+      "label": "Hugo el Capitan",
+      "performer": "Matthew J. Harris",
+      "section": "Full Cast"
+    },
+    "celine": {
+      "label": "Celine",
+      "performer": "Mia Matthews",
+      "section": "Full Cast"
+    },
+    "kai": {
+      "label": "Kai",
+      "performer": "Michael Giese",
+      "section": "Full Cast"
+    },
+    "abel": {
+      "label": "Abel",
+      "performer": "Michael Lynche",
+      "section": "Full Cast"
+    },
+    "paulo-jimenez": {
+      "label": "Paulo Jimenez",
+      "performer": "Mike Smith Rivera",
+      "section": "Full Cast"
+    },
+    "cerise": {
+      "label": "Cerise",
+      "performer": "Nichole Galicia",
+      "section": "Full Cast"
+    },
+    "drunk-aussie": {
+      "label": "Drunk Aussie",
+      "performer": "Nick Atkinson",
+      "section": "Full Cast"
+    },
+    "maryam-ansari": {
+      "label": "Maryam Ansari",
+      "performer": "Pooya Mohseni",
+      "section": "Full Cast"
+    },
+    "pooch": {
+      "label": "Pooch",
+      "performer": "Ralph Adriel Johnson",
+      "section": "Full Cast"
+    },
+    "debora": {
+      "label": "Debora",
+      "performer": "Riley Noland",
+      "section": "Full Cast"
+    },
+    "jerry-turner": {
+      "label": "Jerry Turner",
+      "performer": "RJ Brown",
+      "section": "Full Cast"
+    },
+    "elonzo": {
+      "label": "Elonzo",
+      "performer": "Rodrigo Lopresti",
+      "section": "Full Cast"
+    },
+    "marco": {
+      "label": "Marco",
+      "performer": "Roy Jackson",
+      "section": "Full Cast"
+    },
+    "ali": {
+      "label": "Ali",
+      "performer": "Sahra Mellesse",
+      "section": "Full Cast"
+    },
+    "little-sam": {
+      "label": "Little Sam",
+      "performer": "Himself",
+      "section": "Full Cast"
+    },
+    "briana": {
+      "label": "Briana",
+      "performer": "Shannon Condon",
+      "section": "Full Cast"
+    },
+    "emelda": {
+      "label": "Emelda",
+      "performer": "Susanna Guzman",
+      "section": "Full Cast"
+    },
+    "sasha": {
+      "label": "Sasha",
+      "performer": "Tianna Mendez",
+      "section": "Full Cast"
+    },
+    "dorean": {
+      "label": "Dorean",
+      "performer": "Tina Johnson",
+      "section": "Full Cast"
+    },
+    "doug": {
+      "label": "Doug",
+      "performer": "Tommy Buck",
+      "section": "Full Cast"
+    },
+    "sam-the-bookie": {
+      "label": "Sam the Bookie",
+      "performer": "Troy Hall",
+      "section": "Full Cast"
+    },
+    "samantha": {
+      "label": "Samantha",
+      "performer": "Valerie Chandler",
+      "section": "Full Cast"
+    },
+    "lavaughn": {
+      "label": "Lavaughn",
+      "performer": "Will Cobbs",
+      "section": "Full Cast"
+    },
+    "ian": {
+      "label": "Ian",
+      "performer": "Will Meyers",
+      "section": "Full Cast"
+    },
+    "donnie-carter": {
+      "label": "Donnie",
+      "performer": "Brad Carter",
+      "section": "Main Cast"
+    },
+    "pilot-pete": {
+      "label": "Pilot Pete",
+      "performer": "Carl Palmer",
+      "section": "Main Cast"
+    },
+    "mattia-tauro": {
+      "label": "Mattia Tauro",
+      "performer": "Massi Pregoni",
+      "section": "Main Cast"
+    },
+    "linda": {
+      "label": "Linda",
+      "performer": "Lisa Emery",
+      "section": "Main Cast"
+    },
+    "vicki": {
+      "label": "Vicki",
+      "performer": "Taryn Manning",
+      "section": "Main Cast"
+    },
+    "dunk-porter": {
+      "label": "Dunk",
+      "performer": "Brad Fleischer",
+      "section": "Main Cast"
+    },
+    "moses-watkins": {
+      "label": "Moses \"Mo\" Watkins",
+      "performer": "Aaron Morton",
+      "section": "Main Cast"
+    },
+    "wyman": {
+      "label": "Wyman",
+      "performer": "David Stishan",
+      "section": "Main Cast"
+    },
+    "billy": {
+      "label": "Billy",
+      "performer": "Spenser Granese",
+      "section": "Main Cast"
+    },
+    "bret-vogel": {
+      "label": "Bret Vogel",
+      "performer": "Jariko Denman",
+      "section": "Main Cast"
+    },
+    "tyrone-russo": {
+      "label": "Tyrone Russo",
+      "performer": "Taylor Novak",
+      "section": "Main Cast"
+    },
+    "papa-audacity": {
+      "label": "Papa Audacity",
+      "performer": "Brian Furey",
+      "section": "Main Cast"
+    },
+    "yago-jimenez": {
+      "label": "Yago Jiménez",
+      "performer": "Victor Almanzar",
+      "section": "Main Cast"
+    },
+    "yasmani-cabrera": {
+      "label": "Yasmani Cabrera",
+      "performer": "Hiram Delgado",
+      "section": "Main Cast"
+    },
+    "randy-kozlov": {
+      "label": "Randy Kozlov",
+      "performer": "Serge Didenko",
+      "section": "Main Cast"
+    },
+    "benedict-halifax": {
+      "label": "Benedict Halifax",
+      "performer": "Ian Scott McGregor",
+      "section": "Main Cast"
+    },
+    "karim": {
+      "label": "Karim",
+      "performer": "Rafi Silver",
+      "section": "Main Cast"
+    },
+    "andrea": {
+      "label": "Andrea",
+      "performer": "Christine Spang",
+      "section": "Main Cast"
+    },
+    "raymond": {
+      "label": "Raymond",
+      "performer": "Jaime Lincoln Smith",
+      "section": "Main Cast"
+    },
+    "felipe": {
+      "label": "Felipe",
+      "performer": "Alfredo Diaz",
+      "section": "Main Cast"
+    },
+    "valentina": {
+      "label": "Valentina",
+      "performer": "Josephine Phoenix",
+      "section": "Main Cast"
+    },
+    "nicole-park": {
+      "label": "Nicole Park",
+      "performer": "Sierra Katow",
+      "section": "Main Cast"
+    },
+    "abe-gonzalez": {
+      "label": "Abraham Gonzalez",
+      "performer": "Nick Pupo",
+      "section": "Main Cast"
+    },
+    "francisco-delgado": {
+      "label": "Francisco \"Cisco\" Delgado",
+      "performer": "Mario D'Leon",
+      "section": "Main Cast"
+    },
+    "nate-bozer": {
+      "label": "Nathan \"Nate\" Bozer",
+      "performer": "Brendan Sagalow",
+      "section": "Main Cast"
+    },
+    "raina-koleva": {
+      "label": "Raina Koleva",
+      "performer": "Oksana Grishina",
+      "section": "Main Cast"
+    },
+    "kordell-grant": {
+      "label": "Kordell Grant",
+      "performer": "Michael Jai White",
+      "section": "Main Cast"
+    },
+    "andres-de-leon": {
+      "label": "Andrés de León",
+      "performer": "J. Eddie Martinez",
+      "section": "Main Cast"
+    },
+    "petra-navarro": {
+      "label": "Petra Navarro",
+      "performer": "Elaine Del Valle",
+      "section": "Main Cast"
+    },
+    "cesar-navarro": {
+      "label": "César Navarro",
+      "performer": "Anthony Ruiz",
+      "section": "Main Cast"
+    },
+    "gustavo-herrera": {
+      "label": "Gustavo Herrera",
+      "performer": "Josue Gutierrez",
+      "section": "Main Cast"
+    },
+    "kd": {
+      "label": "KD",
+      "performer": "Jordan J. Adams",
+      "section": "Main Cast"
+    },
+    "rafa-de-leon-navarro": {
+      "label": "Rafa de León Navarro",
+      "performer": "Sebastian Montañez",
+      "section": "Main Cast"
+    },
+    "omar-dawoud": {
+      "label": "Omar Dawoud",
+      "performer": "Barzin Akhavan",
+      "section": "Main Cast"
+    },
+    "dardan": {
+      "label": "Dardan",
+      "performer": "Jake Ventimiglia",
+      "section": "Main Cast"
+    },
+    "giorgio-gallo": {
+      "label": "Giorgio Gallo",
+      "performer": "Sergio Castellitto",
+      "section": "Main Cast"
+    },
+    "vinny-capsik": {
+      "label": "Vinny Capsik",
+      "performer": "Roger Wayne",
+      "section": "Main Cast"
+    },
+    "liz-jackson": {
+      "label": "Liz Jackson",
+      "performer": "Tifané Williams",
+      "section": "Main Cast"
+    },
+    "kevin-kueh": {
+      "label": "Kevin Kueh",
+      "performer": "Abraham Lim",
+      "section": "Main Cast"
+    },
+    "sarah-fitzroy": {
+      "label": "Deputy Sarah Fitzroy",
+      "performer": "Kelly Grago",
+      "section": "Main Cast"
+    },
+    "andy": {
+      "label": "Andy",
+      "performer": "Mallory Wu",
+      "section": "Main Cast"
+    },
+    "donatellos-assistant": {
+      "label": "Donatello's Assistant",
+      "performer": "Aaron Vargas",
+      "section": "Full Cast"
+    },
+    "danny-night-manager": {
+      "label": "Danny the Night Manager",
+      "performer": "Adrián Alvarado",
+      "section": "Full Cast"
+    },
+    "rocky-chavez": {
+      "label": "Rocky Chavez",
+      "performer": "Alain Uy",
+      "section": "Full Cast"
+    },
+    "donatello-lambrini": {
+      "label": "Donatello Lambrini",
+      "performer": "Alex Boniello",
+      "section": "Full Cast"
+    },
+    "kent-andrews": {
+      "label": "Kent Andrews",
+      "performer": "Alex Emanuel",
+      "section": "Full Cast"
+    },
+    "cassie-the-pillar": {
+      "label": "Cassie the Pillar",
+      "performer": "Alexandra Templer",
+      "section": "Full Cast"
+    },
+    "rosebud": {
+      "label": "Dodo Rosebud",
+      "performer": "Alexandra Zellerbach",
+      "section": "Full Cast"
+    },
+    "marissa-tercio": {
+      "label": "Marissa Tercio",
+      "performer": "Ali Hoffmann",
+      "section": "Full Cast"
+    },
+    "annabelle": {
+      "label": "Annabelle",
+      "performer": "Alix Elias",
+      "section": "Full Cast"
+    },
+    "officer-jackson": {
+      "label": "Officer Jackson",
+      "performer": "Almeria Campbell",
+      "section": "Full Cast"
+    },
+    "peewees-squatter": {
+      "label": "Peewees Squatter",
+      "performer": "Amen Igbinosun",
+      "section": "Full Cast"
+    },
+    "isabella-brady": {
+      "label": "Isabella Brady",
+      "performer": "Anna Eilinsfeld",
+      "section": "Full Cast"
+    }
+  }
+}

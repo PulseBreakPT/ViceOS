@@ -7,7 +7,7 @@ import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { blockFor } from "@/components/DetailBlocks";
 import { Gallery } from "@/components/Lightbox";
-import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
+import { ClaimSource, RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { EntityCard } from "@/components/EntityCard";
 import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Notice, Rail, ShareButton, Status } from "@/components/kit";
 
@@ -74,7 +74,22 @@ export default function Detail({ route, category, slug, dynamic }) {
     const record = data.record;
     const images = e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [];
     const sections = (record?.sections || []).filter(s => prefs.spoilers || !s.spoiler).map(s => ({ ...s, blocks: s.blocks.filter(b => b.t === "p") })).filter(s => s.blocks.length);
-    const relations = prefs.spoilers ? (e.extra?.relations || []) : [];
+    const relations = new Map();
+    if (prefs.spoilers) {
+      for (const relation of e.extra?.relations || []) relations.set(relation.slug, relation);
+      for (const section of record?.sections || []) {
+        if (section.title !== "Documented character connections") continue;
+        for (const block of section.blocks) {
+          if (block.t !== "list") continue;
+          for (const item of block.items || []) {
+            const [kind, targetSlug] = item.ref || [];
+            if (kind === "characters" && targetSlug && targetSlug !== e.slug) {
+              relations.set(targetSlug, { slug: targetSlug, name: item.title, source: item.claim_source });
+            }
+          }
+        }
+      }
+    }
     const portrait = e.extra?.portrait_source;
     return (
       <article className="character-editorial wrap page-head" data-testid="detail-page">
@@ -87,9 +102,9 @@ export default function Detail({ route, category, slug, dynamic }) {
         </header>
         {images.length > 0 ? <Gallery images={images.slice(0, 1)} id="character-editorial-cover" cols="grid-cols-1" feature={false} /> : <div className="card p-6 text-center" data-testid="character-portrait-missing"><p className="d4">Portrait not yet verified</p><p className="sm soft">No authentic in-game image has been matched to this character.</p></div>}
         <div className="character-editorial__body">
-          {sections.map(s => <section key={s.title}><h2 className="h2">{s.title}</h2>{s.blocks.map((b,i) => <p key={i}>{b.text}</p>)}</section>)}
+          {sections.map(s => <section key={s.title}><h2 className="h2">{s.title}</h2>{s.blocks.map((b,i) => <div key={i}><p>{b.text}</p><ClaimSource value={b.claim_source} /></div>)}</section>)}
           {!sections.length && <section><h2 className="h2">Biography</h2><p>{e.summary || "A full biography has not yet been verified. See the source for this character."}</p></section>}
-          {relations.length > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{relations.map(r => <Link key={r.slug} to={`${catalogPath("characters")}/${r.slug}`} className="chip">{r.name}</Link>)}</div></section>}
+          {relations.size > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{Array.from(relations.values(), r => <div key={r.slug}><Link to={`${catalogPath("characters")}/${r.slug}`} className="chip">{r.name}</Link>{r.source && <div><ClaimSource value={r.source} /></div>}</div>)}</div></section>}
           {e.extra?.quotes?.[0] && <blockquote className="quote grad-text">“{e.extra.quotes[0]}”</blockquote>}
           {images.length > 1 && <section><h2 className="h2">Gallery</h2><Gallery images={images.slice(1)} id="character-editorial-gallery" /></section>}
           <footer className="character-editorial__sources"><p className="xs mute">Sources</p>{(record?.sources || [e.source]).filter(Boolean).map(s => <a key={s.url} className="credit" href={s.url} target="_blank" rel="noreferrer">{s.name}</a>)}{images.length > 0 && <p className="xs mute">Artwork © Rockstar Games{portrait && <> · <a className="credit" href={portrait.url} target="_blank" rel="noreferrer">{portrait.name}</a></>}</p>}</footer>

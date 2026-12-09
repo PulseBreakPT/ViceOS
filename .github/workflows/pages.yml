@@ -44,6 +44,9 @@ jobs:
         if: vars.VICEOS_API_URL == ''
         with:
           python-version: '3.12'
+      - name: Enforce static data redistribution policy
+        if: vars.VICEOS_API_URL == ''
+        run: python scripts/data_intelligence.py --check-release audit
       - name: Export public data for static Pages hosting
         if: vars.VICEOS_API_URL == ''
         run: python scripts/export_static.py

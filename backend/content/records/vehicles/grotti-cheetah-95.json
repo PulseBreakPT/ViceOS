@@ -1,63 +1,84 @@
 {
- "key": "vehicles",
- "slug": "grotti-cheetah-95",
- "name": "'95 Grotti Cheetah",
- "kicker": null,
- "summary": "The ’95 Cheetah is a low, wedge-shaped Grotti supercar. Rockstar’s Ultimate Edition gallery shows the white car with a red retro stripe, a particular configuration rather than a description of every Cheetah.",
- "status": "community",
- "checked": "2026-12-09",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/garage/vehicles/grotti-cheetah-95",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "gallery": [
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_01.0a.wy3s_ogjey.jpg",
-   "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 1"
+  "key": "vehicles",
+  "slug": "grotti-cheetah-95",
+  "name": "'95 Grotti Cheetah",
+  "kicker": null,
+  "summary": "The ’95 Cheetah is a low, wedge-shaped Grotti supercar. Rockstar’s Ultimate Edition gallery shows the white car with a red retro stripe, a particular configuration rather than a description of every Cheetah.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/garage/vehicles/grotti-cheetah-95",
+    "licence": "Data: GTA Town"
   },
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_02.0rkrlsu_dg~ww.jpg",
-   "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 2"
-  },
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_03.0v3_dryhtjarc.jpg",
-   "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 3"
-  },
-  {
-   "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_04.0caq_y0_f1rvt.jpg",
-   "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 4"
-  }
- ],
- "sections": [
-  {
-   "title": "Finding the edition car",
-   "blocks": [
+  "metrics": [],
+  "gallery": [
     {
-     "t": "p",
-     "text": "GTABase documents the reward in the underground garage at Pegassi Residences during Chapter 5. Look under Exploration in the in-game map index after the reward becomes available. Rockstar confirms it is a later-story bonus, but does not publish an exact unlock mission on the edition page."
-    }
-   ]
-  },
-  {
-   "title": "Distinguish the variants",
-   "blocks": [
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_01.0a.wy3s_ogjey.jpg",
+      "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 1"
+    },
     {
-     "t": "p",
-     "text": "The Preziosa and 1010 Cheetahs have separate catalogue entries. A photo or location for one of those liveries is not evidence that the Ultimate Edition Cheetah can be found there."
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_02.0rkrlsu_dg~ww.jpg",
+      "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 2"
+    },
+    {
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_03.0v3_dryhtjarc.jpg",
+      "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 3"
+    },
+    {
+      "src": "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_04.0caq_y0_f1rvt.jpg",
+      "alt": "'95 Grotti Cheetah in Rockstar’s edition gallery — image 4"
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Rockstar Games: edition gallery",
-   "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
-  },
-  {
-   "name": "GTABase: in-game documentation",
-   "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
-  }
- ]
+  ],
+  "sections": [
+    {
+      "title": "Finding the edition car",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase documents the reward in the underground garage at Pegassi Residences during Chapter 5. Look under Exploration in the in-game map index after the reward becomes available. Rockstar confirms it is a later-story bonus, but does not publish an exact unlock mission on the edition page."
+        }
+      ]
+    },
+    {
+      "title": "Distinguish the variants",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Preziosa and 1010 Cheetahs have separate catalogue entries. A photo or location for one of those liveries is not evidence that the Ultimate Edition Cheetah can be found there."
+        }
+      ]
+    },
+    {
+      "title": "Official entitlement check",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "To check the Cheetah reward, select Ultimate Edition in the pause menu's Store. The reward description identifies the steps required to obtain it in gameplay; ownership does not bypass story progression.",
+          "claim_source": {
+            "name": "Rockstar Games Support",
+            "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi",
+            "locus": "Claiming Ultimate Edition bonuses",
+            "checked": "2026-12-09",
+            "status": "official",
+            "scope": "Publisher-confirmed GTA VI facts; no media licence implied."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games: edition gallery",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+    },
+    {
+      "name": "GTABase: in-game documentation",
+      "url": "https://www.gtabase.com/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+    },
+    {
+      "name": "Rockstar Games Support",
+      "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
+    }
+  ]
 }

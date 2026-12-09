@@ -1299,67 +1299,160 @@
     "role": "Supporting cast",
     "actor": "Annie Henk",
     "biography": "Camila Fuentes is a credited senator connected to sensitive information in the later story.",
-    "story": null,
+    "story": "In Chapter 4, Close Surveillance brings Fuentes into the protagonists' investigation. Subsequent negotiations over a pardon connect her to Raul, the protagonists and their lawyer. The guide calls her governor; the existing cast label says senator, so her precise office needs further confirmation.",
     "analysis": null,
-    "relations": [],
+    "relations": [
+      "raul-bautista",
+      "jason-duval",
+      "lucia-caminos",
+      "abe-gonzalez",
+      "giorgio-gallo"
+    ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/",
+    "reviewed_relations": [
+      {
+        "target": "raul-bautista",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "jason-duval",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "abe-gonzalez",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "giorgio-gallo",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      }
+    ]
   },
   "terro": {
     "name": "Terro",
     "role": "Supporting cast",
     "actor": "G.K. Umeh",
     "biography": "Terro leads M7 and becomes involved in the property conflict surrounding Mia Caminos.",
-    "story": null,
+    "story": "During South Leonida Real Estate, Terro becomes a prospective buyer for Mia. His interest in a property with an outdoor oven leads to a sale, but the visit is disrupted by a conflict within M7.",
     "analysis": null,
     "relations": [
       "mia-caminos",
       "viper",
-      "bones"
+      "bones",
+      "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-terro-character/",
+    "reviewed_relations": [
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      },
+      {
+        "target": "viper",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      },
+      {
+        "target": "bones",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      }
+    ]
   },
   "viper": {
     "name": "Viper",
     "role": "Supporting cast",
     "actor": "Maria Del Mar Gonzalez",
     "biography": "Viper is associated with M7 and the dispute concerning Mia's property business.",
-    "story": null,
+    "story": "Mami Knows Best introduces Viper in the Hamlet property dispute. Her opposition to Mia's sale develops into a confrontation involving Terro during South Leonida Real Estate.",
     "analysis": null,
     "relations": [
       "terro",
-      "mia-caminos"
+      "mia-caminos",
+      "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-viper-character/",
+    "reviewed_relations": [
+      {
+        "target": "terro",
+        "source": "https://www.powerpyx.com/gta-6-viper-character/"
+      },
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-viper-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-viper-character/"
+      }
+    ]
   },
   "bones": {
     "name": "Bones",
     "role": "Supporting cast",
     "actor": "Sebastián Arroyo",
     "biography": "Bones is associated with Terro's protective circle.",
-    "story": null,
+    "story": "South Leonida Real Estate introduces Bones as Terro's bodyguard. He accompanies the group while Mia shows properties, illustrating his protective role rather than establishing a separate questline.",
     "analysis": null,
     "relations": [
-      "terro"
+      "terro",
+      "mia-caminos",
+      "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-bones-character/",
+    "reviewed_relations": [
+      {
+        "target": "terro",
+        "source": "https://www.powerpyx.com/gta-6-bones-character/"
+      },
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-bones-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-bones-character/"
+      }
+    ]
   },
   "pedro": {
     "name": "Pedro",
     "role": "Supporting cast",
     "actor": null,
     "biography": "Pedro is a café employee encountered through Mia's storyline.",
-    "story": null,
+    "story": "During Mami Knows Best, Lucia meets Pedro at a café while visiting Mia. Mia mentions his veterinary studies and attempts to introduce him as a potential partner; this is not evidence that he and Lucia become a couple.",
     "analysis": null,
     "relations": [
       "mia-caminos",
       "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-pedro-character/",
+    "reviewed_relations": [
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-pedro-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-pedro-character/"
+      }
+    ]
   },
   "monterossa": {
     "name": "Monterossa “Monty”",
@@ -1379,27 +1472,50 @@
     "role": "Supporting cast",
     "actor": "Maleek Rae",
     "biography": "Dook belongs to Tyrone Russo's circle and is acquainted with Dre'Quan.",
-    "story": null,
+    "story": "Dealer's Choice introduces Dook during Dre'Quan's visit to Tyrone. He provides security for Tyrone and is already familiar with Dre'Quan.",
     "analysis": null,
     "relations": [
       "tyrone-russo",
       "drequan-priest"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-dook-character/",
+    "reviewed_relations": [
+      {
+        "target": "tyrone-russo",
+        "source": "https://www.powerpyx.com/gta-6-dook-character/"
+      },
+      {
+        "target": "drequan-priest",
+        "source": "https://www.powerpyx.com/gta-6-dook-character/"
+      }
+    ]
   },
   "roscoe": {
     "name": "Roscoe",
     "role": "Supporting cast",
     "actor": "Quaz Degraft",
     "biography": "Roscoe is an associate within Tyrone Russo's criminal network.",
-    "story": null,
+    "story": "Roscoe appears during Dealer's Choice in Chapter 3, at the location Dre'Quan visits to meet Tyrone. His role is within Tyrone's organisation.",
     "analysis": null,
     "relations": [
-      "tyrone-russo"
+      "tyrone-russo",
+      "drequan-priest"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-roscoe-character/",
+    "reviewed_relations": [
+      {
+        "target": "tyrone-russo",
+        "source": "https://www.powerpyx.com/gta-6-roscoe-character/"
+      },
+      {
+        "target": "drequan-priest",
+        "source": "https://www.powerpyx.com/gta-6-roscoe-character/"
+      }
+    ]
   },
   "cecilia-richardson": {
     "name": "Cecilia Richardson",
@@ -1524,24 +1640,40 @@
     "role": "Supporting cast",
     "actor": "Ryan Lee Dunlap",
     "biography": "Andrew works in the commercial environment of Chuck's Gun Shop.",
-    "story": null,
+    "story": "During Chapter 1, Andrew contacts Jason following Gone Fishing. Gear Up introduces his shop as a destination for equipment, and his number remains available through the phone.",
     "analysis": null,
-    "relations": [],
+    "relations": [
+      "jason-duval"
+    ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-andrew-chucks-gun-shop-character/",
+    "reviewed_relations": [
+      {
+        "target": "jason-duval",
+        "source": "https://www.powerpyx.com/gta-6-andrew-chucks-gun-shop-character/"
+      }
+    ]
   },
   "joey": {
     "name": "Joey",
     "role": "Supporting cast",
     "actor": "Michael S. King",
     "biography": "Joey works at Coastal Auto Care and is encountered when Jason brings in his Ganado.",
-    "story": null,
+    "story": "Just a Scratch introduces Joey through Jason's visit to a garage in Key Lento. The visit establishes him as a mechanic and adds him to Jason's phone contacts.",
     "analysis": null,
     "relations": [
       "jason-duval"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-joey-character/",
+    "reviewed_relations": [
+      {
+        "target": "jason-duval",
+        "source": "https://www.powerpyx.com/gta-6-joey-character/"
+      }
+    ]
   },
   "kodak-black": {
     "name": "Kodak Black",
@@ -1608,7 +1740,7 @@
   "ian": {
     "name": "Ian",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Will Meyers",
     "biography": "Ian is associated with the Thrillbillies' criminal activities.",
     "story": null,
     "analysis": null,
@@ -1656,7 +1788,7 @@
   "jalen-wang": {
     "name": "Jalen Wang",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "John-Henry Hirozawa",
     "biography": "Jalen is associated with Ajax Gym.",
     "story": null,
     "analysis": null,
@@ -1669,7 +1801,7 @@
   "janice": {
     "name": "Janice",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Gemma Dawson",
     "biography": "Janice appears in the later story involving a shipment.",
     "story": null,
     "analysis": null,
@@ -1680,7 +1812,7 @@
   "bledar": {
     "name": "Bledar",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Gabriel Furman",
     "biography": "Bledar is an associate encountered in Giorgio's environment.",
     "story": null,
     "analysis": null,
@@ -1693,7 +1825,7 @@
   "elonzo": {
     "name": "Elonzo",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Rodrigo Lopresti",
     "biography": "Elonzo is associated with the conflict involving Andrés de León.",
     "story": null,
     "analysis": null,
@@ -1706,7 +1838,7 @@
   "emelda": {
     "name": "Emelda",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Susanna Guzman",
     "biography": "Emelda is associated with Andrés's household.",
     "story": null,
     "analysis": null,
@@ -1719,7 +1851,7 @@
   "paulo-jimenez": {
     "name": "Paulo Jimenez",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Mike Smith Rivera",
     "biography": "Paulo is connected with the private-security environment.",
     "story": null,
     "analysis": null,
@@ -1815,7 +1947,7 @@
   "jaylah": {
     "name": "Jaylah",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Heather Alicia Simms",
     "biography": "Jaylah is a resident encountered at Bayside Apartments.",
     "story": null,
     "analysis": null,
@@ -1826,7 +1958,7 @@
   "marv": {
     "name": "Marv",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Mandal Man",
     "biography": "Marv is a resident encountered at Bayside Apartments.",
     "story": null,
     "analysis": null,
@@ -1874,7 +2006,7 @@
   "celine": {
     "name": "Celine",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Mia Matthews",
     "biography": "Celine is encountered during the hotel storyline.",
     "story": null,
     "analysis": null,
@@ -1931,7 +2063,7 @@
   "lavaughn": {
     "name": "LeVaughn",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Will Cobbs",
     "biography": "LeVaughn appears in DWNPLY's social circle.",
     "story": null,
     "analysis": null,
@@ -1944,7 +2076,7 @@
   "briana": {
     "name": "Briana",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Shannon Condon",
     "biography": "Briana is associated with Royce Jones's business.",
     "story": null,
     "analysis": null,
@@ -1983,7 +2115,7 @@
   "levi": {
     "name": "Levi",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Matt Van Orden",
     "biography": "Levi appears within the music storyline's backstage environment.",
     "story": null,
     "analysis": null,
@@ -1994,7 +2126,7 @@
   "pooch": {
     "name": "Pooch",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "Ralph Adriel Johnson",
     "biography": "Pooch appears during Real Dimez's entertainment storyline.",
     "story": null,
     "analysis": null,
@@ -2007,7 +2139,7 @@
   "stevie-j": {
     "name": "Stevie J",
     "role": "Supporting cast",
-    "actor": null,
+    "actor": "DJ Stevie J",
     "biography": "Stevie J is associated with the music and nightlife storyline.",
     "story": null,
     "analysis": null,
@@ -2132,7 +2264,7 @@
   "abel": {
     "name": "Abel",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Michael Lynche",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2143,7 +2275,7 @@
   "ali": {
     "name": "Ali",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Sahra Mellesse",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2154,7 +2286,7 @@
   "alicia": {
     "name": "Alicia",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Emily McMurtry",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2187,7 +2319,7 @@
   "bert": {
     "name": "Bert",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Holter Graham",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2220,7 +2352,7 @@
   "cerise": {
     "name": "Cerise",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Nichole Galicia",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2231,7 +2363,7 @@
   "chester": {
     "name": "Chester",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Lucas Dixon",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2264,7 +2396,7 @@
   "debora": {
     "name": "Debora",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Riley Noland",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2286,7 +2418,7 @@
   "dodo-jeremy": {
     "name": "Dodo Jeremy",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Jacque Laon Horton II",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2297,7 +2429,7 @@
   "dorean": {
     "name": "Dorean",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Tina Johnson",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2308,7 +2440,7 @@
   "doug": {
     "name": "Doug",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Tommy Buck",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2319,7 +2451,7 @@
   "drunk-aussie": {
     "name": "Drunk Aussie",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Nick Atkinson",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2341,7 +2473,7 @@
   "erjon": {
     "name": "Erjon",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Franco Maicas",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2352,7 +2484,7 @@
   "hank": {
     "name": "Hank",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Matt Walton",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2363,7 +2495,7 @@
   "hugo-el-capitan": {
     "name": "Hugo el Capitan",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Matthew J. Harris",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2385,7 +2517,7 @@
   "jasir": {
     "name": "Jasir",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Jay Vigliucci",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2396,7 +2528,7 @@
   "jerry-turner": {
     "name": "Jerry Turner",
     "role": "Credited role",
-    "actor": null,
+    "actor": "RJ Brown",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2407,7 +2539,7 @@
   "joe-laurino": {
     "name": "Joe Laurino",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Jimmy Palumbo",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2419,17 +2551,32 @@
     "name": "Judd Beaven",
     "role": "Credited role",
     "actor": "Brian Hansbury",
-    "biography": null,
-    "story": null,
+    "biography": "Judd is a recruitment contact encountered by Lucia during Chapter 4. His purported acting opportunity forms part of the Amateur Hour storyline.",
+    "story": "Amateur Hour introduces Judd through a call to Lucia after her search for acting work. He arranges a supposed film opportunity at Washington Beach, where Lucia travels with Francisco. The encounter exposes the deceptive nature of the offer.",
     "analysis": null,
-    "relations": [],
+    "relations": [
+      "lucia-caminos",
+      "francisco-delgado"
+    ],
     "source": "https://www.rockstargames.com/VI/credits",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-judd-beavan-character/",
+    "reviewed_relations": [
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-judd-beavan-character/"
+      },
+      {
+        "target": "francisco-delgado",
+        "source": "https://www.powerpyx.com/gta-6-judd-beavan-character/"
+      }
+    ],
+    "biography_source": "https://www.powerpyx.com/gta-6-judd-beavan-character/"
   },
   "kai": {
     "name": "Kai",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Michael Giese",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2451,7 +2598,7 @@
   "leif-aland": {
     "name": "Leif Åland",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Edward Akrout",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2462,7 +2609,7 @@
   "little-sam": {
     "name": "Little Sam",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Himself",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2473,7 +2620,7 @@
   "lucky": {
     "name": "Lucky",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Jake Ryan Lozano",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2484,7 +2631,7 @@
   "manny-muscles": {
     "name": "Manny Muscles",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Joshua Grosso",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2495,7 +2642,7 @@
   "marcel": {
     "name": "Marcel",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Donathan Walters",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2506,7 +2653,7 @@
   "marco": {
     "name": "Marco",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Roy Jackson",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2517,7 +2664,7 @@
   "maryam-ansari": {
     "name": "Maryam Ansari",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Pooya Mohseni",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2594,7 +2741,7 @@
   "rodney": {
     "name": "Rodney",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Luigi Sottile",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2605,7 +2752,7 @@
   "rolo-cristobal": {
     "name": "Rolo Cristóbal",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Jose Febus",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2627,7 +2774,7 @@
   "sam-the-bookie": {
     "name": "Sam the Bookie",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Troy Hall",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2638,7 +2785,7 @@
   "samantha": {
     "name": "Samantha",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Valerie Chandler",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2649,7 +2796,7 @@
   "sasha": {
     "name": "Sasha",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Tianna Mendez",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2660,7 +2807,7 @@
   "shanese": {
     "name": "Shanese",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Latonia Phipps",
     "biography": null,
     "story": null,
     "analysis": null,
@@ -2682,7 +2829,7 @@
   "vypertec-100": {
     "name": "Vypertec-100",
     "role": "Credited role",
-    "actor": null,
+    "actor": "Donald Chang",
     "biography": null,
     "story": null,
     "analysis": null,
