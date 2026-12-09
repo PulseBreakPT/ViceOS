@@ -1,0 +1,5 @@
+# Named weapon editions — 9 December 2026
+
+This change builds source-linked editorial sections for fictional in-game weapons from the current licensed display feed. Exact names and classes resolve standard/variant relationships, with ambiguous matches rejected across the full dataset, including hidden rows. Existing independent articles are preserved. Every listed variant has a source link. Spoiler-marked entries are excluded by default. In-game rating, capacity and price differences appear only when both values are present and differ. The game data is not presented as real-world weapon advice. No mirrored upstream data, media files, new entity identities or routes are created. No change to release checks or styling.
+
+Projection against the dated existing snapshot before authored overlays: {"variant":124,"standard":49,"comparisons":101,"visibleWithoutSpoilers":156}. The real-normalizer test reads existing authored records and requires at least 101 distinct additional contexts. This does not claim that every unlock, location, or complete article has been separately researched. Public data rights: https://gtatown.com/licence/data.

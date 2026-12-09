@@ -2,6 +2,7 @@ import { createGtaTownClient } from "./gtatownLive.mjs";
 import { createDisplayProjection } from "./gtatownDisplay.mjs";
 import { makeLiveEditorial } from "./liveEditorial.mjs";
 import { standoutEditorial } from "./standoutEditorial.mjs";
+import { weaponVariantEditorial } from "./weaponVariantEditorial.mjs";
 import { progressEditorial } from "./progressEditorial.mjs";
 // Read-only GitHub Pages transport. Uses the same source snapshots as FastAPI.
 export const STATIC_DATA_BASE = (process.env.PUBLIC_URL || "").replace(/\/+$/, "") + "/data";
@@ -124,6 +125,7 @@ async function request(path) {
         record=progressEditorial(entity,rows,cross,record,spoilers);
       }
       if(live&&!shown.masked&&cat==="vehicles")record=standoutEditorial(entity,rows,record,spoilers);
+      if(live&&!shown.masked&&cat==="weapons")record=weaponVariantEditorial(entity,rows,record,spoilers);
       return {entity:shown,record,related,links,areas};
     }
     const filters=new Map();
