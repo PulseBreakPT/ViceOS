@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { RecordSections } from "@/components/Record";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -23,15 +24,15 @@ const Record = ({ rec, id, eyebrow, children }) => (
             {rec.description.map((p) => <p key={p.slice(0, 32)} className="body m-0 max-w-[58ch]">{p}</p>)}
           </div>
           <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*6)]">
-            <a className="btn" href={rec.listen} target="_blank" rel="noopener noreferrer" data-testid={`music-${id}-listen`}>{rec.action || "Listen"} <ArrowUpRight aria-hidden="true" /></a>
-            <a className="btn btn--ghost" href={rec.shop} target="_blank" rel="noopener noreferrer" data-testid={`music-${id}-shop`}>Shop <ArrowUpRight aria-hidden="true" /></a>
+            <ReferenceLink className="btn" href={rec.listen} target="_blank" rel="noopener noreferrer" data-testid={`music-${id}-listen`}>{rec.action || "Listen"} <ArrowUpRight aria-hidden="true" /></ReferenceLink>
+            <ReferenceLink className="btn btn--ghost" href={rec.shop} target="_blank" rel="noopener noreferrer" data-testid={`music-${id}-shop`}>Shop <ArrowUpRight aria-hidden="true" /></ReferenceLink>
           </div>
           {rec.formats?.length > 0 && (
             <div className="flex flex-wrap gap-2 mt-4" aria-label="Official physical formats" data-testid={`music-${id}-formats`}>
-              {rec.formats.map(({ label, href }) => <a key={href} className="chip no-underline" href={href} target="_blank" rel="noopener noreferrer">{label} <ArrowUpRight className="w-3 h-3" aria-hidden="true" /></a>)}
+              {rec.formats.map(({ label, href }) => <ReferenceLink key={href} className="chip no-underline" href={href} target="_blank" rel="noopener noreferrer">{label} <ArrowUpRight className="w-3 h-3" aria-hidden="true" /></ReferenceLink>)}
             </div>
           )}
-          {rec.announcement && <a className="credit inline-block mt-4" href={rec.announcement} target="_blank" rel="noopener noreferrer">Rockstar’s release announcement</a>}
+          {rec.announcement && <ReferenceLink className="credit inline-block mt-4" href={rec.announcement} target="_blank" rel="noopener noreferrer">Rockstar’s release announcement</ReferenceLink>}
         </div>
       </div>
     </div>
@@ -49,7 +50,7 @@ const Track = ({ n, title, sub, href, tag, id }) => {
     </>
   );
   return href
-    ? <a className="check no-underline" href={href} target="_blank" rel="noopener noreferrer" data-testid={id}>{body}</a>
+    ? <ReferenceLink className="check no-underline" href={href} target="_blank" rel="noopener noreferrer" data-testid={id}>{body}</ReferenceLink>
     : <div className="check !cursor-default" data-testid={id}>{body}</div>;
 };
 
@@ -144,7 +145,7 @@ export default function Music({ route }) {
             </div>
           </div>
         </Record>
-        <a className="credit inline-block mt-[calc(var(--u)*10)]" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener noreferrer">Text, artwork and audio previews © Rockstar Games</a>
+        <ReferenceLink className="credit inline-block mt-[calc(var(--u)*10)]" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener noreferrer">Text, artwork and audio previews © Rockstar Games</ReferenceLink>
       </div>
     </div>
   );

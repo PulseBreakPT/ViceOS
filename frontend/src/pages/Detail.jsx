@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { Eye, MapPin } from "lucide-react";
 import { fmtDate, useApi } from "@/lib/api";
@@ -107,7 +108,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           {relations.size > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{Array.from(relations.values(), r => <div key={r.slug}><Link to={`${catalogPath("characters")}/${r.slug}`} className="chip">{r.name}</Link>{r.source && <div><ClaimSource value={r.source} /></div>}</div>)}</div></section>}
           {e.extra?.quotes?.[0] && <blockquote className="quote grad-text">“{e.extra.quotes[0]}”</blockquote>}
           {images.length > 1 && <section><h2 className="h2">Gallery</h2><Gallery images={images.slice(1)} id="character-editorial-gallery" /></section>}
-          <footer className="character-editorial__sources"><p className="xs mute">Sources</p>{(record?.sources || [e.source]).filter(Boolean).map(s => <a key={s.url} className="credit" href={s.url} target="_blank" rel="noreferrer">{s.name}</a>)}{images.length > 0 && <p className="xs mute">Artwork © Rockstar Games{portrait && <> · <a className="credit" href={portrait.url} target="_blank" rel="noreferrer">{portrait.name}</a></>}</p>}</footer>
+          <footer className="character-editorial__sources"><p className="xs mute">Sources</p>{(record?.sources || [e.source]).filter(Boolean).map(s => <ReferenceLink key={s.url} className="credit" href={s.url} target="_blank" rel="noreferrer">{s.name}</ReferenceLink>)}{images.length > 0 && <p className="xs mute">Artwork © Rockstar Games{portrait && <> · <ReferenceLink className="credit" href={portrait.url} target="_blank" rel="noreferrer">{portrait.name}</ReferenceLink></>}</p>}</footer>
         </div>
       </article>
     );

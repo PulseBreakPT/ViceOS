@@ -1,0 +1,57 @@
+{
+  "path": "/guides/console-setup",
+  "title": "Console Setup",
+  "summary": "Installation space, platform compatibility and ways to play remotely.",
+  "status": "official",
+  "updated": "2026-12-09",
+  "sections": [
+    {
+      "heading": "Before installing",
+      "status": "official",
+      "body": [
+        "Rockstar lists up to 212 GB of free storage, depending on the console. That is a space-to-install figure, not a claim that every final installation is 212 GB. The console’s own install screen can give you a more specific figure."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Console, cloud and Remote Play",
+      "status": "official",
+      "body": [
+        "The native console releases are for PS5 and Xbox Series X|S. Rockstar separately describes Xbox Cloud Gaming access on Xbox Series X|S and Xbox One using Series S graphics settings. Cloud access is not a native Xbox One release.",
+        "Rockstar confirms Remote Play for PlayStation and Xbox and notes that network conditions can affect the experience. Check the relevant platform for current service availability."
+      ],
+      "links": []
+    },
+    {
+      "heading": "If the download or installation fails",
+      "status": "official",
+      "body": [
+        "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide."
+      ],
+      "links": [
+        [
+          "Game editions and vouchers",
+          "/editions"
+        ],
+        [
+          "Check title update notes",
+          "/patches"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Installation space",
+      "url": "https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements"
+    },
+    {
+      "name": "Installation troubleshooting",
+      "url": "https://support.rockstargames.com/articles/3t8W3cKfObijZuwZuqT2eM/issues-installing-grand-theft-auto-vi"
+    },
+    {
+      "name": "Platforms and Remote Play",
+      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useApi } from "@/lib/api";
@@ -49,7 +50,7 @@ const Pack = ({ ed, id, eyebrow }) => (
       </Reveal>
       <div className="mt-[calc(var(--u)*10)]">
         <SectionHead title="What's included" count={ed.items.length} />
-        {ed.source && <a className="credit inline-block mb-4" href={ed.source} target="_blank" rel="noopener noreferrer">Check the add-on on Rockstar</a>}
+        {ed.source && <ReferenceLink className="credit inline-block mb-4" href={ed.source} sourceLabel={`Rockstar Games — ${ed.name}`} target="_blank" rel="noopener noreferrer">Check the add-on on Rockstar</ReferenceLink>}
         <div className="grid-auto" style={{ "--min": "20rem" }}>
           {ed.items.map((it, i) => <Reveal key={it.name} delay={(i % 3) * 0.05}><Item item={it} id={`${id}-${i}`} /></Reveal>)}
         </div>
@@ -70,9 +71,9 @@ const BuyerGuide = ({ guide }) => guide?.items?.length ? (
       ))}
     </div>
     {guide.links?.length > 0 && <div className="flex flex-wrap gap-2 mt-4" aria-label="Official edition references">
-      {guide.links.map(link => <a key={link.url} className="chip no-underline" href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
+      {guide.links.map(link => <ReferenceLink key={link.url} className="chip no-underline" href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</ReferenceLink>)}
     </div>}
-    <a className="credit inline-block mt-[calc(var(--u)*5)]" href={guide.source} target="_blank" rel="noopener noreferrer">Edition and redemption details: Rockstar Support</a>
+    <ReferenceLink className="credit inline-block mt-[calc(var(--u)*5)]" href={guide.source} target="_blank" rel="noopener noreferrer">Edition and redemption details: Rockstar Support</ReferenceLink>
   </section>
 ) : null;
 
@@ -87,7 +88,7 @@ export default function Editions({ route }) {
         <PageHead route={route}>
           <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*6)]">
             <Status value="official" testid="editions-status" />
-            <a className="credit" href={editions.source} target="_blank" rel="noopener noreferrer">Edition details and imagery: Rockstar Games</a>
+            <ReferenceLink className="credit" href={editions.source} target="_blank" rel="noopener noreferrer">Edition details and imagery: Rockstar Games</ReferenceLink>
           </div>
         </PageHead>
       </div>
@@ -100,8 +101,8 @@ export default function Editions({ route }) {
         <div className="grid-auto" style={{ "--min": "17rem" }}>
           {gtaplus.benefits.map((b, i) => <Reveal key={b.name} delay={i * 0.05}><Item item={b} id={`gtaplus-${i}`} /></Reveal>)}
         </div>
-        {gtaplus.conditions && <p className="sm soft mt-4" data-testid="edition-gtaplus-conditions">{gtaplus.conditions}{" "}<a className="credit" href={gtaplus.terms} target="_blank" rel="noopener noreferrer">Read the terms</a></p>}
-        <a className="credit inline-block mt-[calc(var(--u)*5)]" href={gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</a>
+        {gtaplus.conditions && <p className="sm soft mt-4" data-testid="edition-gtaplus-conditions">{gtaplus.conditions}{" "}<ReferenceLink className="credit" href={gtaplus.terms} target="_blank" rel="noopener noreferrer">GTA+ terms</ReferenceLink></p>}
+        <ReferenceLink className="credit inline-block mt-[calc(var(--u)*5)]" href={gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</ReferenceLink>
       </section>
     </div>
   );

@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, Check, Copy, Eye, EyeOff, MapPin } from "lucide-react";
@@ -267,7 +268,7 @@ export function Collections({ route, slug }) {
           <Meter key={g.slug} id={`collection-${g.slug}`} label={g.name} n={count(g)} total={g.slugs.length} to={`${route.path}/${g.slug}`} />
         ))}
       </div>
-      <a className="credit inline-block mt-[calc(var(--u)*8)]" href="https://gtatown.com/garage/vehicles" target="_blank" rel="noopener noreferrer">Data: GTA Town</a>
+      <ReferenceLink className="credit inline-block mt-[calc(var(--u)*8)]" href="https://gtatown.com/garage/vehicles" target="_blank" rel="noopener noreferrer">Data: GTA Town</ReferenceLink>
     </div>
   );
 }
@@ -327,7 +328,7 @@ export function Tour({ route }) {
       <div className="grid gap-[calc(var(--u)*8)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] mt-[calc(var(--u)*8)] items-start">
         <div className="lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)]">
           <MiniMap points={points} line={line} label={`Route through ${order.length} ${set.name}`} />
-          <p className="xs mute mt-3 mb-0">The route always goes to the nearest pin you have not found. It is a straight-line estimate, not a road route. <a className="credit" href={geo.credit_url} target="_blank" rel="noopener noreferrer">Open GTA 6 Map · CC BY 4.0</a></p>
+          <p className="xs mute mt-3 mb-0">The route always goes to the nearest pin you have not found. It is a straight-line estimate, not a road route. <ReferenceLink className="credit" href={geo.credit_url} target="_blank" rel="noopener noreferrer">Open GTA 6 Map · CC BY 4.0</ReferenceLink></p>
         </div>
         <div data-testid="tour-stops">
           <Meter id="tour-progress" label={`${set.name} found`} n={set.count - order.length} total={set.count} colour={set.colour} />

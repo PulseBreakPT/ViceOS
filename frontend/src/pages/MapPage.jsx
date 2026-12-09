@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Check, ChevronDown, ChevronUp, Download, Layers, Link2, Maximize2, Minus, Plus, RotateCcw, RotateCw, Search, X } from "lucide-react";
@@ -558,7 +559,7 @@ export default function MapPage({ route }) {
             {sel.source && <Credit source={sel.source} />}
             {sel.reference_source && <Credit source={sel.reference_source} />}
             {(sel.reference_source || sel.source)?.licence_url && (
-              <a className="credit" href={(sel.reference_source || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</a>
+              <ReferenceLink className="credit" href={(sel.reference_source || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</ReferenceLink>
             )}
           </div>
           {(sel.reference_source || sel.source)?.adaptation && (
@@ -581,7 +582,7 @@ export default function MapPage({ route }) {
         )}
       </div>
       <div className="map__credit flex flex-wrap items-center gap-x-4 gap-y-1">
-        {geo && <a className="credit w-fit" href={geo.credit_url} target="_blank" rel="noopener noreferrer" data-testid="map-credit">{geo.credit}</a>}
+        {geo && <ReferenceLink className="credit w-fit" href={geo.credit_url} target="_blank" rel="noopener noreferrer" data-testid="map-credit">{geo.credit}</ReferenceLink>}
         {is3d && <span className="xs mute hidden md:inline" data-testid="map-3d-hint">Shift + drag to rotate and tilt</span>}
       </div>
     </div>

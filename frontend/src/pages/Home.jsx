@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
 import { fmtDate, useApi } from "@/lib/api";
@@ -71,7 +72,7 @@ const Synopsis = ({ home }) => (
         <p className="home-feature__description" data-testid="home-synopsis-copy">{home.synopsis}</p>
         <div className="home-feature__actions">
           <Link to="/story" className="btn btn--alt" data-testid="home-story-link">Open the story hub <ArrowRight className="nudge" aria-hidden="true" /></Link>
-          <a className="credit" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Official synopsis and artwork © Rockstar Games</a>
+          <ReferenceLink className="credit" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Official synopsis and artwork © Rockstar Games</ReferenceLink>
         </div>
       </div>
     </Reveal>

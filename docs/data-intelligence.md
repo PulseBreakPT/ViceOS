@@ -75,3 +75,7 @@ listed reward without overwriting existing prose, edition filters or technical
 figures. The reward label refers to the publisher's configuration, not every
 instance of the base model. The isolated preview alone demonstrates the new
 bidirectional edition links.
+
+## GTA Town source directory
+
+The [GTA Town research directory](gtatown-research-directory.md) lists the supplied references by category and distinguishes source links from permission to redistribute an export.

@@ -1,7 +1,8 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import * as Dialog from "@radix-ui/react-dialog";
-import { ArrowUpRight, Download, Play, X } from "lucide-react";
+import { Download, Play, X } from "lucide-react";
 import { fmtDate, rs, useApi } from "@/lib/api";
 import { slugify } from "@/lib/categories";
 import { usePage } from "@/lib/page";
@@ -75,7 +76,9 @@ export default function Media({ route }) {
               <span className="sm soft" aria-live="polite">{shots.length} {shots.length === 1 ? "match" : "matches"}</span>
             </div>
             {index && <p className="sm soft mb-5" data-testid="media-screenshot-scope">
-              ViceOS indexes {off.gallery.length} screenshots. Rockstar lists {index.publisherTotal} in its <a className="credit" href={index.source} target="_blank" rel="noopener noreferrer">full screenshot gallery</a>. <a className="credit" href={index.launchSource} target="_blank" rel="noopener noreferrer">Launch Gallery</a>
+              ViceOS indexes {off.gallery.length} screenshots; the complete Rockstar collection lists {index.publisherTotal}.
+              <ReferenceLink href={index.source} target="_blank" rel="noopener noreferrer">Rockstar Games — screenshot gallery</ReferenceLink>
+              <ReferenceLink href={index.launchSource} target="_blank" rel="noopener noreferrer">Rockstar Games — Launch Gallery</ReferenceLink>
             </p>}
             {shots.length > 0
               ? <Gallery key={`${group}:${query}`} images={shots.slice(0, shown)} id="media-gallery" cols="grid-cols-2 md:grid-cols-3 xl:grid-cols-4" feature={false} />
@@ -97,7 +100,7 @@ export default function Media({ route }) {
                   <div className="card__media aspect-[4/5]"><Img src={a.src} w={720} alt={a.title} className="absolute inset-0" /></div>
                   <div className="card__body">
                     <h3 className="h3 !text-white">{a.title}</h3>
-                    {a.download && <a className="btn btn--ghost btn--sm w-fit mt-2" href={a.download} target="_blank" rel="noopener noreferrer" data-testid={`media-artwork-${slugify(a.title)}`}><Download aria-hidden="true" /> Download from Rockstar</a>}
+                    {a.download && <ReferenceLink className="btn btn--ghost btn--sm w-fit mt-2" href={a.download} target="_blank" rel="noopener noreferrer" data-testid={`media-artwork-${slugify(a.title)}`}><Download aria-hidden="true" /> Download from Rockstar</ReferenceLink>}
                   </div>
                 </Reveal>
               ))}
@@ -106,7 +109,7 @@ export default function Media({ route }) {
         )}
         <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*10)]">
           {route.only && <Link to="/media" className="btn btn--ghost btn--sm" data-testid="media-all-link">All screenshots and videos</Link>}
-          <a className="credit" href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">All media © Rockstar Games</a>
+          <ReferenceLink className="credit" href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">All media © Rockstar Games</ReferenceLink>
         </div>
       </div>
 
@@ -128,7 +131,7 @@ export default function Media({ route }) {
                   ) : video.mp4 ? (
                     <video src={video.mp4} poster={rs(video.thumb, 1280)} controls autoPlay playsInline className="w-full h-full" data-testid="video-player" />
                   ) : (
-                    <div className="w-full h-full grid place-items-center"><a className="btn" href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Watch on rockstargames.com <ArrowUpRight aria-hidden="true" /></a></div>
+                    <div className="w-full h-full grid place-items-center"><p className="sm soft">This preview is not available here. The original source is listed below the gallery.</p><ReferenceLink href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Rockstar Games — media</ReferenceLink></div>
                   )}
                 </div>
                 <div className="flex items-start justify-between gap-4 p-[calc(var(--u)*6)]">

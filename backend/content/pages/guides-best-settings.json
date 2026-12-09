@@ -48,6 +48,27 @@
           "/guides/controls"
         ]
       ]
+    },
+    {
+      "heading": "Reduce bright effects and ringing",
+      "status": "official",
+      "body": [
+        "The Display settings let you use a dark effect in place of the usual bright flashbang effect. Audio offers a separate setting that reduces the ringing from flashbangs. Choose the options independently depending on what is uncomfortable."
+      ],
+      "links": []
+    },
+    {
+      "heading": "Change one setting at a time",
+      "status": "official",
+      "body": [
+        "The Settings menu includes Restore All and Restore Default controls. Note the changes you want to keep before resetting. If you are making gameplay footage, the Creator Kit explains the separate licensed-music toggle."
+      ],
+      "links": [
+        [
+          "Music and streaming",
+          "/creators/music"
+        ]
+      ]
     }
   ],
   "sources": [

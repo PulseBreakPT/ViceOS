@@ -98,6 +98,7 @@ r("/brands", "Manufacturers", "garage", "catalog", "The manufacturers behind Leo
 r("/guides", "Guides", "guides", "catalog", "Short, sourced explainers built from the database.", entity="guides")
 r("/cheats", "Cheats", "guides", "catalog", "Button codes for PS5 and Xbox. Codes not yet published are marked unknown.", entity="cheats")
 r("/money", "Money Making", "guides", "money", "Known takes for every mapped robbery target, and a calculator for your cash goal.")
+sheet("/guides/console-setup", "Console Setup", "guides", "guide", "Installation space, platform compatibility and ways to play remotely.", related=["/editions", "/guides/best-settings", "/patches"])
 r("/answers", "Questions & Answers", "guides", "answers", "Quick answers computed from the database, each one linked to its source.")
 r("/editions", "Game Editions", "guides", "editions", "Compare Standard and Ultimate, check the boxed release, and see what the separate Vintage Vice City Pack adds.")
 r("/online", "GTA Online", "guides", "online", "What is confirmed for the online side of Grand Theft Auto VI, and what is not.")

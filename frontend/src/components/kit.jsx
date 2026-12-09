@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { toast } from "sonner";
@@ -26,7 +27,7 @@ export const Status = ({ value = "community", label, testid }) => (
 
 export const creditLabel = (s) => (s.name === "GTA Town" ? "Data: GTA Town" : s.name === "Open GTA 6 Map" ? "Open GTA 6 Map · CC BY 4.0" : s.name);
 export const Credit = ({ source, className = "" }) =>
-  source ? <a className={`credit ${className}`} href={source.url} target="_blank" rel="noopener noreferrer">{creditLabel(source)}</a> : null;
+  source ? <ReferenceLink className={`credit ${className}`} href={source.url} target="_blank" rel="noopener noreferrer">{creditLabel(source)}</ReferenceLink> : null;
 
 export const Notice = ({ status = "unknown", children, action, className = "" }) => (
   <div className={`notice ${className}`} role="note" data-testid={`notice-${status}`}>

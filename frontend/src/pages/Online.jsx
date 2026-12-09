@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { useApi } from "@/lib/api";
@@ -27,7 +28,7 @@ export default function Online({ route }) {
               <Status value="official" testid="online-status-official" />
               <h3 className="d3">GTA+ member benefits in GTA VI</h3>
               <p className="body soft m-0 max-w-[60ch]">{off.gtaplus.intro}</p>
-              <a className="credit w-fit" href={off.gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</a>
+              <ReferenceLink className="credit w-fit" href={off.gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</ReferenceLink>
             </div>
             <div className="grid-auto mt-[calc(var(--u)*4)]" style={{ "--min": "17rem" }}>
               {off.gtaplus.benefits.map((b, i) => (

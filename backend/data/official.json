@@ -2664,7 +2664,8 @@
       "date": "2026-12-03",
       "image": "/VI/_next/static/media/759127o57o8148.10o2xx0.4~r9c.jpg",
       "href": "https://www.rockstargames.com/newswire/article/759127o57o8148",
-      "source": "Rockstar Newswire"
+      "source": "Rockstar Newswire",
+      "summary": "Rockstar announced new GTA VI merchandise on December 3, including a Winmau dartboard set with a cabinet, scoreboard and two sets of darts. The post covers store products rather than a game update."
     },
     {
       "slug": "the-album-deluxe-edition",
@@ -2672,7 +2673,12 @@
       "date": "2026-11-23",
       "image": "/VI/_next/static/media/178ok8411a55o5.0bzs42.6~szfb.jpg",
       "href": "https://www.rockstargames.com/newswire/article/178ok8411a55o5",
-      "source": "Rockstar Newswire"
+      "source": "Rockstar Newswire",
+      "summary": "Rockstar announced the expanded soundtrack on November 23. The announcement listed 23 bonus tracks at the time, while Rockstar’s current Music catalogue lists 27 Deluxe tracks. ViceOS uses the current catalogue for its tracklist.",
+      "related": {
+        "path": "/music",
+        "label": "See the soundtrack and score"
+      }
     },
     {
       "slug": "gta-vi-now-available",
@@ -2680,7 +2686,12 @@
       "date": "2026-11-19",
       "image": "/VI/_next/static/media/39akk424a9oo53.0sses._-mhxod.jpg",
       "href": "https://www.rockstargames.com/newswire/article/39akk424a9oo53",
-      "source": "Rockstar Newswire"
+      "source": "Rockstar Newswire",
+      "summary": "GTA VI launched on November 19, 2026 for PlayStation 5 and Xbox Series X|S. Rockstar’s launch announcement also pointed players to downloads of the official cover poster and the map of Leonida.",
+      "related": {
+        "path": "/editions",
+        "label": "Compare editions"
+      }
     }
   ],
   "timeline": [

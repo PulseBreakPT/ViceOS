@@ -1,3 +1,4 @@
+import { ReferenceLink, publisherSource } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { Check, ChevronDown } from "lucide-react";
 import { entityPath } from "@/lib/routes";
@@ -27,7 +28,7 @@ export const ClaimSource = ({ value }) => {
   let url;
   try { url = new URL(value.url); } catch { return null; }
   if (url.protocol !== "https:" || url.port || url.username || url.password) return null;
-  const official = value.status === "official" && (url.hostname === "www.rockstargames.com" ||
+  const official = value.status === "official" && (publisherSource(url.href) ||
     (url.hostname === "store.playstation.com" && url.pathname === "/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001/"));
   const reported = value.status === "reported" && (
     (url.hostname === "www.powerpyx.com" && /^\/gta-6-[a-z0-9-]+\/$/.test(url.pathname)) ||
@@ -36,10 +37,10 @@ export const ClaimSource = ({ value }) => {
   );
   if (!official && !reported) return null;
   return (
-    <a className="credit xs inline-block mt-2" href={url.href} target="_blank" rel="noopener noreferrer"
-      title={value.locus} data-testid="claim-source">
+    <ReferenceLink className="credit xs inline-block mt-2" href={url.href} target="_blank" rel="noopener noreferrer"
+      sourceLabel={value.name} title={value.locus} data-testid="claim-source">
       {value.name}{reported && " · Community source"}<span className="sr-only">: {value.locus}</span>
-    </a>
+    </ReferenceLink>
   );
 };
 
@@ -176,12 +177,12 @@ export const RecordSource = ({ rec }) =>
           </ul>
         </details>
       )}
-      {(rec.credits || []).map((c) => <a key={c.url} className="credit" href={c.url} target="_blank" rel="noopener noreferrer">{c.name} · {c.licence}</a>)}
+      {(rec.credits || []).map((c) => <ReferenceLink key={c.url} className="credit" href={c.url} target="_blank" rel="noopener noreferrer">{c.name} · {c.licence}</ReferenceLink>)}
       {rec.checked && <span className="xs mute">Checked {rec.checked}</span>}
       {rec.sources?.length > 0 && (
         <details className="rec-fold rec-fold--flat">
           <summary data-testid="record-sources-toggle"><span className="xs font-semibold flex-1">Cited by the source ({rec.sources.length})</span><ChevronDown aria-hidden="true" /></summary>
-          <ul className="grid gap-2 list-none m-0 p-0 pt-2">{rec.sources.map((s) => <li key={s.url}><a className="credit" href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a></li>)}</ul>
+          <ul className="grid gap-2 list-none m-0 p-0 pt-2">{rec.sources.map((s) => <li key={s.url}><ReferenceLink className="credit" href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</ReferenceLink></li>)}</ul>
         </details>
       )}
     </div>

@@ -1,3 +1,4 @@
+import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Eye, Send } from "lucide-react";
@@ -182,7 +183,7 @@ const MessageForm = ({ kind }) => {
       setState("error");
     }
   };
-  if (process.env.REACT_APP_STATIC_MODE === "true") return <div className="card p-[calc(var(--u)*6)]"><p>Direct messages require the live API. Report non-private corrections or issues on GitHub.</p><a className="btn btn--ghost" href="https://github.com/PulseBreakPT/ViceOS/issues" target="_blank" rel="noreferrer">Open GitHub issues</a></div>;
+  if (process.env.REACT_APP_STATIC_MODE === "true") return <div className="card p-[calc(var(--u)*6)]"><p>Direct messages require the live API. Report non-private corrections or issues on GitHub.</p><ReferenceLink className="btn btn--ghost" href="https://github.com/PulseBreakPT/ViceOS/issues" target="_blank" rel="noreferrer">Open GitHub issues</ReferenceLink></div>;
   if (state === "sent") {
     return (
       <div className="card p-[calc(var(--u)*6)] gap-3" role="status" data-testid="message-sent">
