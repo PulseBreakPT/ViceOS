@@ -1,0 +1,62 @@
+{
+  "key": "challenges",
+  "slug": "marksman",
+  "name": "Marksman",
+  "kicker": "Sports",
+  "summary": "Earn a medal at both venues in the same in-game day.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: challenges",
+    "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+    "locus": "Marksman",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Plan two stops",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start early enough to visit the second venue before the in-game day changes. The challenge requires a medal at each place, not gold on all 42 tiers.",
+          "claim_source": {
+            "name": "PowerPyx: challenges",
+            "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+            "locus": "Marksman",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related activity",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Shooting ranges",
+              "ref": [
+                "activities",
+                "range"
+              ],
+              "text": "Compare the two venues and their medal totals."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: challenges",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+      "locus": "Marksman",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "range",
+  "name": "Shooting ranges",
+  "kicker": "Sports",
+  "summary": "Two venues award 42 gold medals across 12 courses. Map markers are not a count of the scored courses.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: range medal guide",
+    "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/",
+    "locus": "Griffin and Rodgers Ranch gold totals",
+    "checked": "2026-12-09",
+    "status": "reported"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Griffin: 18 gold medals",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Griffin has six named courses, each with three scoring tiers. A gold medal on one tier does not fill the other two slots.",
+          "claim_source": {
+            "name": "PowerPyx: range medal guide",
+            "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/",
+            "locus": "Griffin and Rodgers Ranch gold totals",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rodgers Ranch: 24 gold medals",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rodgers Ranch also has six courses, but each has four tiers. Complete both venue totals for the full-set objective; 42 is the gold count, not the combined count of all medal colours.",
+          "claim_source": {
+            "name": "PowerPyx: range medal guide",
+            "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/",
+            "locus": "Griffin and Rodgers Ranch gold totals",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Access and rental",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Visit the clerk at each venue to buy its in-game waiver for $5. If you do not have the equipment for the selected event, the guide documents a $10 in-game rental.",
+          "claim_source": {
+            "name": "PowerPyx: range medal guide",
+            "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/",
+            "locus": "Waiver Pass at each firing range and rental option",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Which goal are you tracking?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Shootist and the completion checklist use the full gold set. The Marksman and Pro Marksman challenges track different conditions; see their individual entries.",
+          "claim_source": {
+            "name": "PowerPyx: trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "The Shootist and range gold medals",
+            "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: range medal guide",
+      "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/",
+      "locus": "Griffin and Rodgers Ranch gold totals",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "The Shootist",
+      "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: challenges",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+      "locus": "Marksman and Pro Marksman",
+      "checked": "2026-12-09",
+      "status": "reported"
+    }
+  ]
+}
