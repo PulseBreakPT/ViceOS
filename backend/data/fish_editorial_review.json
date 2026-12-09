@@ -1,0 +1,287 @@
+{
+  "game": "gta-vi",
+  "checked": "2026-12-09",
+  "hub_commit": "fa199cc412d1ef2db51bf594ffde01d658455d64",
+  "records": [
+    {
+      "slug": "tiger-grouper-fish",
+      "name": "Tiger Grouper",
+      "log_name": "Tiger Grouper",
+      "pin": "fishing-001",
+      "notes_source": "p",
+      "lure": "Medium Saltwater Lure",
+      "area": "Draper Bay",
+      "notes": "A documented catch used medium tackle; western Draper Bay is a separate search lead. Look for Tiger Grouper on the catch screen rather than counting a Black Grouper toward the same slot."
+    },
+    {
+      "slug": "black-grouper-fish",
+      "name": "Black Grouper",
+      "log_name": "Black Grouper",
+      "pin": "fishing-002",
+      "notes_source": "p",
+      "lure": "Medium Saltwater Lure",
+      "area": "Leonida Bay",
+      "notes": "The recorded catch supports medium tackle. If you are fishing north of Mile Zero, check the landed species before moving on: the Tiger Grouper is a separate entry."
+    },
+    {
+      "slug": "hogfish-fish",
+      "name": "Hogfish",
+      "log_name": "Hogfish",
+      "pin": "fishing-003",
+      "notes_source": "o",
+      "lure": "Medium Saltwater Lure",
+      "area": "Leonida Straits",
+      "notes": "For a Key Lento trip, take the medium sea lure along. The straits are a broad search area, not evidence that the first fish shown by Focus is a Hogfish."
+    },
+    {
+      "slug": "largemouth-bass-fish",
+      "name": "Largemouth Bass",
+      "log_name": "Largemouth Bass",
+      "pin": "fishing-004",
+      "notes_source": "o",
+      "lure": "Small Freshwater Lure",
+      "area": "Gullet Marsh",
+      "notes": "Leave the coastal setup behind for this inland search. Gullet Marsh is a guide lead separate from the existing community pin, so the two should not be read as the same spot."
+    },
+    {
+      "slug": "stoplight-parrotfish-fish",
+      "name": "Stoplight Parrotfish",
+      "log_name": "Stoplight Parrotfish",
+      "pin": "fishing-005",
+      "notes_source": "c",
+      "lure": "Small Saltwater Lure",
+      "area": "Gambit Bay",
+      "notes": "Cal’s fishing dare takes Jason to a marked spot in Gambit Bay. The walkthrough completed the objective with a catch over 2 lb and the starting saltwater lure; photograph the qualifying catch for Cal rather than just adding it to the species log."
+    },
+    {
+      "slug": "sea-rock-bass-fish",
+      "name": "Sea Rock Bass",
+      "log_name": "Rock Sea Bass",
+      "pin": "fishing-007",
+      "notes_source": "o",
+      "lure": "Small Saltwater Lure",
+      "area": "Watson Bay",
+      "notes": "Look for Rock Sea Bass in the Fishing log. The older map label is kept in this URL. Unlike the Largemouth Bass search, this one starts on the coast with saltwater tackle."
+    },
+    {
+      "slug": "yellowfin-tuna-fish",
+      "name": "Yellowfin Tuna",
+      "log_name": "Yellowfin Tuna",
+      "pin": "fishing-009",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Gulf of Leonida",
+      "notes": "This is an offshore lead rather than a dock stop. The fishing guide also identifies Yellowfin Tuna as one of the fish whose hotspots can be revealed by the in-game Off the Hook magazine."
+    },
+    {
+      "slug": "redfin-pickerel-fish",
+      "name": "Redfin Pickerel",
+      "log_name": "Redfin Pickerel",
+      "pin": "fishing-011",
+      "notes_source": "o",
+      "lure": "Small Freshwater Lure",
+      "area": "Buckskin Swamp",
+      "notes": "If you are already searching Buckskin for Channel Catfish, switch to the smaller freshwater lure for Redfin Pickerel. The swamp is a shared search area, not a single waypoint for both."
+    },
+    {
+      "slug": "cobia-fish",
+      "name": "Cobia",
+      "log_name": "Cobia",
+      "pin": "fishing-012",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Atlantic off Vice Beach",
+      "notes": "The coastal guide points offshore. Keep that search separate from the existing community marker and let the in-game fishing prompt settle which species is nearby."
+    },
+    {
+      "slug": "mahi-mahi-fish",
+      "name": "Mahi-Mahi",
+      "log_name": "Mahi-Mahi",
+      "pin": "fishing-013",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Riquezas Keys",
+      "notes": "Take the larger sea lure to the waters around the Keys. If you have read Off the Hook, check its revealed hotspots before searching the wider area."
+    },
+    {
+      "slug": "common-snook-fish",
+      "name": "Common Snook",
+      "log_name": "Common Snook",
+      "pin": "fishing-014",
+      "notes_source": "p",
+      "lure": "Medium Saltwater Lure",
+      "area": "Vice Beach area",
+      "notes": "A launch-week player landed a Snook on medium tackle. The fishing guide points to the east-coast waters around Vice Beach; the catch report does not establish a guaranteed point there."
+    },
+    {
+      "slug": "salt-fish-fish",
+      "name": "Salt Fish",
+      "log_name": "Salt Fish",
+      "pin": "fishing-016",
+      "notes_source": "o",
+      "lure": "Medium Freshwater Lure",
+      "area": "Lake Leonida",
+      "notes": "The name is misleading as a tackle clue. The documented search is on Lake Leonida with freshwater gear; the Candy Fish in the same lake calls for a different lure."
+    },
+    {
+      "slug": "yellowtail-snapper-fish",
+      "name": "Yellowtail Snapper",
+      "log_name": "Yellowtail Snapper",
+      "pin": "fishing-018",
+      "notes_source": "p",
+      "lure": "Small Saltwater Lure",
+      "area": "Leonida Straits",
+      "notes": "A launch-week Yellowtail was landed on the small sea lure. Confirm the full species name on the result screen; Northern Red Snapper is listed separately and has a different documented setup."
+    },
+    {
+      "slug": "green-moray-eel-fish",
+      "name": "Green Moray Eel",
+      "log_name": "Green Moray Eel",
+      "pin": "fishing-020",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Millport Basin",
+      "notes": "Start with the large sea lure in the northern basin. Check for Green in the catch name: the documented Spotted Moray pairing uses medium tackle."
+    },
+    {
+      "slug": "red-lionfish-fish",
+      "name": "Red Lionfish",
+      "log_name": "Red Lionfish",
+      "pin": "fishing-021",
+      "notes_source": "p",
+      "lure": "Medium Saltwater Lure",
+      "area": "Gulf of Leonida",
+      "notes": "The reported catch supports medium tackle. If your goal is a catch-based challenge, land the fish rather than stopping at an underwater study."
+    },
+    {
+      "slug": "great-barracuda-fish",
+      "name": "Great Barracuda",
+      "log_name": "Great Barracuda",
+      "pin": "fishing-022",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Leonida Straits",
+      "notes": "The straits are a place to try with large saltwater tackle. The in-game Off the Hook magazine is another documented way to uncover a Barracuda hotspot."
+    },
+    {
+      "slug": "spanish-mackerel-fish",
+      "name": "Spanish Mackerel",
+      "log_name": "Atlantic Spanish Mackerel",
+      "pin": "fishing-023",
+      "notes_source": "p",
+      "lure": "Small Saltwater Lure",
+      "area": "Jason’s dock in Key Lento",
+      "notes": "A launch-week player caught Atlantic Spanish Mackerel from Jason’s dock. Try the small lure from shore before planning a boat trip; the published catch is not a guaranteed bite."
+    },
+    {
+      "slug": "littlehead-porgy-fish",
+      "name": "Littlehead Porgy",
+      "log_name": "Littlehead Porgy",
+      "pin": "fishing-024",
+      "notes_source": "p",
+      "lure": "Small Saltwater Lure",
+      "area": "Key Lento and neighboring waters",
+      "notes": "A recorded catch used the starting-size saltwater lure. Treat the wider island area as an alternative search lead, not a coordinate tied to that catch."
+    },
+    {
+      "slug": "redbreast-sunfish-fish",
+      "name": "Redbreast Sunfish",
+      "log_name": "Redbreast Sunfish",
+      "pin": "fishing-025",
+      "notes_source": "o",
+      "lure": "Small Freshwater Lure",
+      "area": "Emerald River",
+      "notes": "The recommended search runs along the river rather than the Keys. This is a separate inland stop from Bluegill on the Nehrling River, even though the same small lure is suggested."
+    },
+    {
+      "slug": "blue-striped-grunt-fish",
+      "name": "Blue Striped Grunt",
+      "log_name": "Bluestriped Grunt",
+      "pin": "fishing-026",
+      "notes_source": "p",
+      "lure": "Small Saltwater Lure",
+      "area": "Abismo Key",
+      "notes": "Bluestriped Grunt is the name to look for in the Fishing log. A documented catch supports the small saltwater setup; the guide gives the waters around Abismo Key as a place to try."
+    },
+    {
+      "slug": "atlantic-herring-fish",
+      "name": "Atlantic Herring",
+      "log_name": "Atlantic Thread Herring",
+      "pin": "fishing-027",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Atlantic off Vice Beach",
+      "notes": "The Fishing log uses Atlantic Thread Herring. This older URL keeps the shorter map name. The offshore guide pairs the fish with the large saltwater lure, not the small setup used for several other coastal species."
+    },
+    {
+      "slug": "lake-chubsucker-fish",
+      "name": "Lake Chubsucker",
+      "log_name": "Lake Chubsucker",
+      "pin": "fishing-028",
+      "notes_source": "o",
+      "lure": "Small Freshwater Lure",
+      "area": "Lake Tallaloko",
+      "notes": "Pack the small freshwater lure for the northern lake. A guide’s lake recommendation and a separate community marker are two leads; neither provides a guaranteed bite."
+    },
+    {
+      "slug": "striped-bass-fish",
+      "name": "Striped Bass",
+      "log_name": "Striped Bass",
+      "pin": "fishing-029",
+      "notes_source": "o",
+      "lure": "Medium Saltwater Lure",
+      "area": "Partridge Bay",
+      "notes": "Treat this as a north-coast search, not an inland bass trip. Use the medium sea lure instead of reusing the small freshwater setup associated with Largemouth Bass."
+    },
+    {
+      "slug": "greater-amberjack-fish",
+      "name": "Greater Amberjack",
+      "log_name": "Greater Amberjack",
+      "pin": "fishing-030",
+      "notes_source": "o",
+      "lure": "Small Saltwater Lure",
+      "area": "Waters off Dalton Island",
+      "notes": "Start with small saltwater tackle despite the name. The guide points offshore, so use the named waters as a search area and watch for the game’s species prompt."
+    },
+    {
+      "slug": "spotted-moray-eel-fish",
+      "name": "Spotted Moray Eel",
+      "log_name": "Spotted Moray Eel",
+      "pin": "fishing-031",
+      "notes_source": "p",
+      "lure": "Medium Saltwater Lure",
+      "area": "",
+      "notes": "A documented catch used medium saltwater tackle. The source does not establish a location for that catch. Keep it separate from Green Moray Eel, for which a guide recommends larger tackle."
+    },
+    {
+      "slug": "permit-fish",
+      "name": "Permit",
+      "log_name": "Permit",
+      "pin": "fishing-032",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Leonida Straits",
+      "notes": "Permit is one of the offshore searches to make with large saltwater tackle. Use the named species on the results screen before marking it off; the straits are also reported for several other fish."
+    },
+    {
+      "slug": "atlantic-tarpon-fish",
+      "name": "Atlantic Tarpon",
+      "log_name": "Atlantic Tarpon",
+      "pin": "fishing-035",
+      "notes_source": "o",
+      "lure": "Large Saltwater Lure",
+      "area": "Draper Island bridge",
+      "notes": "The guide identifies the bridge as a place to look for Tarpon and describes an in-game magazine that reveals a hotspot. This report does not verify the older community pin."
+    },
+    {
+      "slug": "northern-red-snapper-fish",
+      "name": "Northern Red Snapper",
+      "log_name": "Northern Red Snapper",
+      "pin": "fishing-038",
+      "notes_source": "p",
+      "lure": "Medium Saltwater Lure",
+      "area": "Leonida Bay",
+      "notes": "The cited catch used medium saltwater tackle. The log calls it Northern Red Snapper; a second map point with those words rearranged remains unresolved and is not used as evidence for this catch."
+    }
+  ]
+}

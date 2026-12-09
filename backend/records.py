@@ -14,9 +14,11 @@ def load():
     from character_editorial import enrich
     from editorial_evidence import overlay_existing
     from hub_vehicle_editorial import overlay
+    from fish_editorial import overlay as fish_overlay
     overlay(out)
     enrich(out)
     overlay_existing(out)
+    fish_overlay(out)
     return out
 
 
