@@ -10,6 +10,9 @@ def load():
     for f in sorted(DIR.glob("*/*.json")):
         rec = json.loads(f.read_text())
         out[(rec["key"], rec["slug"])] = rec
+    # Curated editorial overlay, shared by live API and offline export.
+    from character_editorial import enrich
+    enrich(out)
     return out
 
 
