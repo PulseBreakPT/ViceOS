@@ -1,190 +1,207 @@
 {
- "key": "trophies",
- "slug": "a-long-road",
- "name": "A Long Road",
- "kicker": null,
- "summary": "Attain 100% Completion.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/track/trophies/a-long-road",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "Gold",
-   "trophy"
-  ],
-  [
-   "100G",
-   "gamerscore"
-  ],
-  [
-   "<0.1%",
-   "rarity"
-  ]
- ],
- "sections": [
-  {
-   "title": "At a glance",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "The list only shows after the credits, but progress you made earlier still counts."
-      }
-     ]
-    }
-   ]
+  "key": "trophies",
+  "slug": "a-long-road",
+  "name": "A Long Road",
+  "kicker": null,
+  "summary": "Complete the game’s 100% checklist. It unlocks for viewing after the story, and earlier progress still counts.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/track/trophies/a-long-road",
+    "licence": "Data: GTA Town"
   },
-  {
-   "title": "How to unlock A Long Road",
-   "blocks": [
+  "metrics": [
+    [
+      "Gold",
+      "trophy"
+    ],
+    [
+      "100G",
+      "gamerscore"
+    ],
+    [
+      "<0.1%",
+      "rarity"
+    ]
+  ],
+  "sections": [
     {
-     "t": "steps",
-     "items": [
-      {
-       "title": "Finish the story and watch the credits."
-      },
-      {
-       "title": "Open Progress, then Stats, to see the 100% list."
-      },
-      {
-       "title": "Work through all 35 lines on the list."
-      },
-      {
-       "title": "Pick up overlapping trophies as you go."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Counts toward it",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Story Completion",
-       "meta": "100% line"
-      }
-     ]
+      "title": "At a glance",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "The list only shows after the credits, but progress you made earlier still counts."
+            }
+          ]
+        }
+      ]
     },
     {
-     "t": "facts",
-     "items": [
-      [
-       "PSN rarity",
-       "<0.1% Ultra rare"
-      ],
-      [
-       "Opens in",
-       "After the story"
-      ],
-      [
-       "Time",
-       "~100 h"
-      ],
-      [
-       "Missable",
-       "No"
-      ],
-      [
-       "Roadmap",
-       "Stage 3"
+      "title": "How to unlock A Long Road",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Finish the story and watch the credits."
+            },
+            {
+              "title": "After the story, open Progress › Stats › 100% Completion."
+            },
+            {
+              "title": "Work through Story & Tasks, Exploration & Activities, and Discovery using the game’s required totals."
+            },
+            {
+              "title": "Check overlapping trophies separately. Cunning Stunts unlocks at 250; this checklist requires 300."
+            }
+          ]
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Same roadmap stage",
-   "blocks": [
+    },
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Cunning Stunts",
-       "ref": [
-        "trophies",
-        "cunning-stunts"
-       ]
-      },
-      {
-       "title": "Master of None",
-       "ref": [
-        "trophies",
-        "master-of-none"
-       ]
-      },
-      {
-       "title": "The Shootist",
-       "ref": [
-        "trophies",
-        "the-shootist"
-       ]
-      },
-      {
-       "title": "Top Fun",
-       "ref": [
-        "trophies",
-        "top-fun"
-       ]
-      },
-      {
-       "title": "Earn Cash, Not Kudos",
-       "ref": [
-        "trophies",
-        "earn-cash-not-kudos"
-       ]
-      },
-      {
-       "title": "Stick Fiddler",
-       "ref": [
-        "trophies",
-        "stick-fiddler"
-       ]
-      }
-     ]
+      "title": "Counts toward it",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Story Completion",
+              "meta": "100% line"
+            }
+          ]
+        },
+        {
+          "t": "facts",
+          "items": [
+            [
+              "PSN rarity",
+              "<0.1% Ultra rare"
+            ],
+            [
+              "Opens in",
+              "After the story"
+            ],
+            [
+              "Time",
+              "~100 h"
+            ],
+            [
+              "Missable",
+              "No"
+            ],
+            [
+              "Roadmap",
+              "Stage 3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Same roadmap stage",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Cunning Stunts",
+              "ref": [
+                "trophies",
+                "cunning-stunts"
+              ]
+            },
+            {
+              "title": "Master of None",
+              "ref": [
+                "trophies",
+                "master-of-none"
+              ]
+            },
+            {
+              "title": "The Shootist",
+              "ref": [
+                "trophies",
+                "the-shootist"
+              ]
+            },
+            {
+              "title": "Top Fun",
+              "ref": [
+                "trophies",
+                "top-fun"
+              ]
+            },
+            {
+              "title": "Earn Cash, Not Kudos",
+              "ref": [
+                "trophies",
+                "earn-cash-not-kudos"
+              ]
+            },
+            {
+              "title": "Stick Fiddler",
+              "ref": [
+                "trophies",
+                "stick-fiddler"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What counts toward 100%",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The in-game checklist is narrower than completing every collectible category. For example, it asks for 15 completed card sets and 30 distinct publications, while the separate card-set trophy asks for only three sets."
+        },
+        {
+          "t": "p",
+          "text": "The WAiNK landmark scan target is separate from the requirement to scan 200 eligible base-model vehicles. Check the line you are completing before planning a route."
+        }
+      ]
     }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
-  },
-  {
-   "name": "The Big Lead: GTA 6 trophy/achievement list",
-   "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
-  },
-  {
-   "name": "KeenGamer: GTA 6 Trophy Guide & Platinum Roadmap",
-   "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
-  },
-  {
-   "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
-   "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
-  },
-  {
-   "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
-   "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
-  },
-  {
-   "name": "PSNProfiles: Grand Theft Auto VI Trophies",
-   "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
-  },
-  {
-   "name": "TrueAchievements: Grand Theft Auto VI Achievements",
-   "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
-  },
-  {
-   "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
-   "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
+    },
+    {
+      "name": "The Big Lead: GTA 6 trophy/achievement list",
+      "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
+    },
+    {
+      "name": "KeenGamer: GTA 6 Trophy Guide & Platinum Roadmap",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+    },
+    {
+      "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
+      "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
+    },
+    {
+      "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    },
+    {
+      "name": "PSNProfiles: Grand Theft Auto VI Trophies",
+      "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+    },
+    {
+      "name": "TrueAchievements: Grand Theft Auto VI Achievements",
+      "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
+    },
+    {
+      "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
+      "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
+    },
+    {
+      "name": "PowerPyx: full in-game targets and progress menu",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+    }
+  ]
 }
