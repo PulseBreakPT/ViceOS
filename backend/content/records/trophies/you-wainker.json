@@ -1,0 +1,57 @@
+{
+  "key": "trophies",
+  "slug": "you-wainker",
+  "name": "You WAiNKer!",
+  "kicker": "Trophy & achievement",
+  "summary": "Scan 100 distinct environmental locations using WAiNK.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "You WAiNKer!",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Do not count traffic scans",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Landmarks, curiosities and sculptures are examples of environmental scan entries. The objective is location discovery, not adding 100 vehicles to the Vehicles log.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "You WAiNKer!",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "WAiNK scans",
+              "ref": [
+                "collectibles",
+                "waink"
+              ],
+              "text": "Review the environmental scan categories."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "You WAiNKer!",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

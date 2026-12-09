@@ -1,0 +1,44 @@
+{
+  "key": "outfits",
+  "slug": "vice-city-style",
+  "name": "Vice City Style",
+  "kicker": "Edition reference",
+  "summary": "An Ultimate Edition styling bundle for both protagonists.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+    "locus": "Vice City Style",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Clothing and tattoos",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This is a set of appearance options, not a mechanic or a single outfit slot. Rockstar lists it separately from Stock 305, the edition’s named clothing retailer.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+            "locus": "Vice City Style",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+      "locus": "Vice City Style",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

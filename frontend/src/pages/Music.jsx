@@ -1,3 +1,4 @@
+import { RecordSections } from "@/components/Record";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
@@ -49,6 +50,7 @@ const Track = ({ n, title, sub, href, tag, id }) => {
 export default function Music({ route }) {
   usePage(route.title, route.theme);
   const { data: off } = useApi("/official");
+  const { data: page } = useApi("/page?path=%2Fmusic");
   const [all, setAll] = useState(false);
   if (!off) return <div className="wrap page-head pb-24" data-testid="music-loading"><div className="skeleton h-[60vh]" /></div>;
   const { album, score, radio } = off;
@@ -88,6 +90,13 @@ export default function Music({ route }) {
             ))}
           </div>
         </section>
+
+        {page?.listening_guide?.sections?.length > 0 && (
+          <section className="section" aria-label="Podcasts and spoken radio" data-testid="music-listening-guide">
+            <SectionHead title="Podcasts and spoken radio" id="music-listening-guide" />
+            <RecordSections rec={page.listening_guide} />
+          </section>
+        )}
 
         <Record rec={album} id="album" eyebrow="Soundtrack">
           <div className="mt-[calc(var(--u)*10)] max-w-[60rem]">

@@ -1,0 +1,44 @@
+{
+  "key": "shops",
+  "slug": "one-eyed-willie-s-auto-shop-vehicle-mod-shop-015",
+  "name": "One-Eyed Willie’s Auto Shop",
+  "kicker": "Edition reference",
+  "summary": "Rockstar places this Ultimate Edition customization shop at Lake Leonida.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+    "locus": "One-Eyed Willie’s Auto Shop",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Off-road customization",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "One-Eyed Willie’s showcase concentrates on off-road vehicles and paint treatments. Keep this location distinct from Rideout Customs; neither the official showcase nor the map marker establishes the price of a particular upgrade.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+            "locus": "One-Eyed Willie’s Auto Shop",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+      "locus": "One-Eyed Willie’s Auto Shop",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

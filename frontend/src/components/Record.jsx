@@ -27,7 +27,8 @@ export const ClaimSource = ({ value }) => {
   let url;
   try { url = new URL(value.url); } catch { return null; }
   if (url.protocol !== "https:" || url.port || url.username || url.password) return null;
-  const official = value.status === "official" && url.hostname === "www.rockstargames.com";
+  const official = value.status === "official" && (url.hostname === "www.rockstargames.com" ||
+    (url.hostname === "store.playstation.com" && url.pathname === "/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001/"));
   const reported = value.status === "reported" && (
     (url.hostname === "www.powerpyx.com" && /^\/gta-6-[a-z0-9-]+\/$/.test(url.pathname)) ||
     (url.hostname === "www.gtabase.com" && /^\/(?:gta-6\/vehicles|vehicles\/gta-6)\/[a-z0-9-]+\/?$/.test(url.pathname)) ||

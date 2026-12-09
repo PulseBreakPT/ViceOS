@@ -1,0 +1,44 @@
+{
+  "key": "shops",
+  "slug": "rideout-customs-vehicle-mod-shop-001",
+  "name": "Rideout Customs",
+  "kicker": "Edition reference",
+  "summary": "Rideout Customs is one of the vehicle customization shops named for the Ultimate Edition.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+    "locus": "Rideout Customs",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "A different focus from Willie’s",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Its showcase highlights wheel styles, interiors and donk customization. That identifies the shop’s focus, not a claim that every supported car accepts every part. One-Eyed Willie’s is the edition shop described with an off-road emphasis.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+            "locus": "Rideout Customs",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+      "locus": "Rideout Customs",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

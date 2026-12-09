@@ -1,0 +1,57 @@
+{
+  "key": "trophies",
+  "slug": "top-fun",
+  "name": "Top Fun",
+  "kicker": "Trophy & achievement",
+  "summary": "The trophy is tied to Top Fun Drone victories across the locations, not just discovering their start points.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "Top Fun",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Wins and completion",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The gameplay guide groups 42 trials across 14 locations. Do not assume that one win per map location clears all of its trials: the completion checklist separately asks for all 42.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "Top Fun",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Drone time trials",
+              "ref": [
+                "activities",
+                "drone"
+              ],
+              "text": "See the completion entry for the full-set objective."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "Top Fun",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

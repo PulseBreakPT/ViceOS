@@ -1,0 +1,44 @@
+{
+  "key": "outfits",
+  "slug": "dress-for-excess",
+  "name": "Dress for Excess",
+  "kicker": "Edition reference",
+  "summary": "The Vintage Vice City Pack includes a distinct outfit and hairstyle for each protagonist.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PlayStation Store",
+    "url": "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001/",
+    "locus": "Dress for Excess",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Two period looks",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PlayStation’s product listing pairs Jason’s pastel linen tailoring with a period haircut and Lucia’s red sequined dress with curls. They are cosmetic options; the sedan and the garage are separately listed pack benefits.",
+          "claim_source": {
+            "name": "PlayStation Store",
+            "url": "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001/",
+            "locus": "Dress for Excess",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PlayStation Store",
+      "url": "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001/",
+      "locus": "Dress for Excess",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

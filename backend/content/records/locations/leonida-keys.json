@@ -1,0 +1,61 @@
+{
+  "key": "locations",
+  "slug": "leonida-keys",
+  "name": "Leonida Keys",
+  "kicker": "Region",
+  "summary": "The Keys are an island chain, not a single beach district.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "locus": "Leonida Keys",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "A coast built around the water",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The publisher introduces the archipelago through a relaxed shore culture and more hazardous waters offshore. Jason’s and Brian’s profiles connect it with the local boatyard economy. This is setting context, not a list of guaranteed fishing or vehicle spawns.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/only-in-leonida",
+            "locus": "Leonida Keys",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related in ViceOS",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Fishing spots",
+              "ref": [
+                "activities",
+                "fishing"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida",
+      "locus": "Leonida Keys",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}

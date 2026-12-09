@@ -1,0 +1,57 @@
+{
+  "key": "trophies",
+  "slug": "positive-mental-attitude",
+  "name": "Positive Mental Attitude",
+  "kicker": "Trophy & achievement",
+  "summary": "The meditation trophy is separate from the 15-session target in the completion checklist.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "Positive Mental Attitude",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "If the early prompt was missed",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The walkthrough reports that missing the early home session does not block the trophy. Use the activity guide to track completed sessions; a location marker can represent more than one session.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "Positive Mental Attitude",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Meditation spots",
+              "ref": [
+                "activities",
+                "meditation"
+              ],
+              "text": "Check the locations and their session counts."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "Positive Mental Attitude",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

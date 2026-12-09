@@ -1,0 +1,44 @@
+{
+  "key": "trophies",
+  "slug": "whip-it-good",
+  "name": "Whip It Good",
+  "kicker": "Trophy & achievement",
+  "summary": "Register 100 different vehicle discoveries. Driving every model is not required.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: GTA VI trophy roadmap",
+    "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "locus": "Whip It Good",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Scan before counting",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "WAiNK scans are enough to fill the separate Vehicles log. When also working toward 100%, keep track of the 200 base-model goal separately rather than counting every discovery toward it.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI trophy roadmap",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+            "locus": "Whip It Good",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: GTA VI trophy roadmap",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "locus": "Whip It Good",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

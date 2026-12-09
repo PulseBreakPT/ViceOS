@@ -5,5 +5,123 @@
   "status": "live",
   "updated": null,
   "sections": [],
-  "sources": []
+  "sources": [],
+  "listening_guide": {
+    "key": "music",
+    "slug": "spoken-programmes",
+    "sections": [
+      {
+        "title": "Drunk Kings",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Rockstar credits DJ EFN, DJ Stevie J, Wax and N.O.R.E. as themselves. The same show also credits Denzel Curry as DWNPLY, which is an acting credit here and not evidence that a specific song plays in the programme.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: Drunk Kings",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Final Act",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Renée Felice Smith voices Reagan Carter and Barron B. Bass voices J.B. Bradshaw. The credits group these performances under the podcast, which does not make the people listed here encounters or playable characters.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: Final Act",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Fuck Marry Murder",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Chloe Fineman plays Amber and Sarah Sherman plays Sienna. The credits also list Allegra Henderson as Brenda Strokes. This is a cast reference, not an episode synopsis.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: Fuck Marry Murder",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Safe Trap",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Freddie Gibbs is credited as Freddie, with The Alchemist credited under his performing name. Rockstar also identifies Reena and Donny DuLo as voiced roles rather than listing the show as a station playlist.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: The Safe Trap",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Vice City True Stories",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Billy Corben is the narrator. Bradley Walker is credited as interviewer, a different role in the programme. These credits establish the two performances but do not explain in-game unlocks or listening order.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Podcasts: Vice City True Stories",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Liquid City on Honey FM",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Rockstar places Liquid City under Honey FM, separate from the podcast section. Craig Robinson voices Liquid Wilson; the credits distinguish the programme’s original songs from station ident music.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/credits",
+              "locus": "Honey FM - Liquid City",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Soundtrack, score and station previews",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The standard album has 34 tracks; the deluxe listing adds 27. The score and station samples are separate listening sections, and a station sample is not a full rotation or episode archive.",
+            "claim_source": {
+              "name": "Rockstar Games",
+              "url": "https://www.rockstargames.com/VI/music",
+              "locus": "Album editions, original score and in-game radio",
+              "checked": "2026-12-09",
+              "status": "official"
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

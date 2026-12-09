@@ -1,0 +1,44 @@
+{
+  "key": "outfits",
+  "slug": "goodtime-gear",
+  "name": "Goodtime Gear",
+  "kicker": "Edition reference",
+  "summary": "In-game clothing and accessories themed around Macca the Gator.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+    "locus": "Goodtime Gear",
+    "checked": "2026-12-09",
+    "status": "official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Merchandise inside Leonida",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar classifies Goodtime Gear as apparel in the Ultimate Edition. It is not the physical Vice City Collection and the publisher doesn’t describe it as a new ability or gameplay bonus.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+            "locus": "Goodtime Gear",
+            "checked": "2026-12-09",
+            "status": "official"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+      "locus": "Goodtime Gear",
+      "checked": "2026-12-09",
+      "status": "official"
+    }
+  ]
+}
