@@ -12,18 +12,19 @@ const NOUN = { brands: "models", gangs: "operations" };
 
 const Masked = () => <span className="chip w-fit"><Lock aria-hidden="true" /> Spoiler hidden</span>;
 
-export const EntityCard = ({ e, layout }) => {
+export const EntityCard = ({ e, layout, compact = false }) => {
   const c = cat(e.category);
   const L = layout || c.layout;
   const [prefs] = usePrefs();
+  const cardClass = `card card--hover${compact ? " catalogue-card--paired" : ""}`;
   const id = `${e.category}-${e.slug}`;
   const link = <Link to={entityPath(e)} className="card__link" aria-label={e.masked ? `${e.name} — spoiler hidden` : e.name} data-testid={`card-link-${id}`} />;
-  const fav = e.masked ? null : <span className="flex items-center gap-2 flex-none">{e.record && <span className="chip chip--on" data-testid={`card-record-${id}`}>Full record</span>}<FavButton entity={e} className="relative z-[2]" /></span>;
+  const fav = e.masked ? null : <span className="flex items-center gap-2 flex-none catalogue-card__actions">{e.record && <span className="chip chip--on" data-testid={`card-record-${id}`}>Full record</span>}<FavButton entity={e} className="relative z-[2]" /></span>;
 
   if (L === "media") {
     const [ratio, over] = MEDIA[e.category] || ["aspect-[4/5]", true];
     return (
-      <article className="card card--hover" data-testid={`card-${id}`}>
+      <article className={cardClass} data-testid={`card-${id}`}>
         <div className={`card__media ${ratio}`}>
           {e.image && !e.masked ? <Img src={e.image} w={720} alt={e.category === "characters" ? e.name : ""} className="absolute inset-0" /> : <Tile icon={c.icon} />}
           {e.category === "characters" && !e.masked && !e.image && <span className="absolute bottom-2 left-2 chip">Portrait pending</span>}
@@ -50,9 +51,9 @@ export const EntityCard = ({ e, layout }) => {
 
   if (L === "spec" || L === "cheats") {
     return (
-      <article className="card card--hover" data-testid={`card-${id}`}>
+      <article className={cardClass} data-testid={`card-${id}`}>
         <div className="card__body flex-1 !gap-4">
-          <div className="flex items-start justify-between gap-3">
+          <div className="flex items-start justify-between gap-3 catalogue-card__spec-head">
             <div className="min-w-0">
               <p className="d4">{L === "cheats" ? e.subtitle : e.facets.class || e.facets.type}</p>
               <h3 className="d3 mt-2 break-words">{e.name}</h3>
@@ -69,7 +70,7 @@ export const EntityCard = ({ e, layout }) => {
               {e.image_caption && <figcaption className="xs mute mt-2">{e.image_caption}</figcaption>}
             </figure>
           )}
-          {e.masked ? <Masked /> : L === "cheats" ? <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} /> : e.category !== "vehicles" && <Bars stats={e.stats} defs={c.stats} />}
+          {e.masked ? <Masked /> : L === "cheats" ? <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} /> : e.category !== "vehicles" && <Bars stats={e.stats} defs={c.stats} compact={compact} />}
           <div className="mt-auto pt-1 flex flex-wrap items-center justify-between gap-3">
             {L === "spec" && !e.masked ? <CompareButton entity={e} /> : <span />}
             <Credit source={e.source} />
@@ -82,7 +83,7 @@ export const EntityCard = ({ e, layout }) => {
 
   if (L === "sets") {
     return (
-      <article className="card card--hover" data-testid={`card-${id}`}>
+      <article className={cardClass} data-testid={`card-${id}`}>
         <div className="card__body flex-1">
           <div className="flex items-start justify-between gap-3">
             <span className="d2" style={{ color: e.colour }}>{e.count}</span>
@@ -99,7 +100,7 @@ export const EntityCard = ({ e, layout }) => {
 
   const eyebrow = e.category === "missions" ? [e.facets.type, e.subtitle].filter(Boolean).join(" · ") : e.subtitle;
   return (
-    <article className="card card--hover" data-testid={`card-${id}`}>
+    <article className={cardClass} data-testid={`card-${id}`}>
       <div className="card__body flex-1">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
