@@ -1,0 +1,58 @@
+{
+  "key": "characters",
+  "slug": "abe-gonzalez",
+  "name": "Abe Gonzalez",
+  "kicker": "Main cast",
+  "summary": "Abraham Gonzalez operates the Lucretia Law Group in Vice City and prides himself on making deals.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/abe-gonzalez",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Abraham Gonzalez operates the Lucretia Law Group in Vice City and prides himself on making deals."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Valentina introduces Jason and Lucia to the lawyer when they need legal assistance."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/abe-gonzalez"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Main cast",
+    "facets": {
+      "role": "Main cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 18,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

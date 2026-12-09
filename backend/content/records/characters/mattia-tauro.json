@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "mattia-tauro",
+  "name": "Mattia Tauro",
+  "kicker": "Supporting cast",
+  "summary": "Mattia is a wealthy Italian associate of Kat Rosselli, who previously knew Lucia in prison.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/mattia-tauro",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Mattia is a wealthy Italian associate of Kat Rosselli, who previously knew Lucia in prison."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/mattia-tauro"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 34,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

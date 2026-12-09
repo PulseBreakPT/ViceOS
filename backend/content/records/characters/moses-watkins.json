@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "moses-watkins",
+  "name": "Moses Watkins",
+  "kicker": "Supporting cast",
+  "summary": "Moses runs an automotive business in Port Gellhorn and deals with stolen vehicles.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/moses-watkins",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Moses runs an automotive business in Port Gellhorn and deals with stolen vehicles."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/moses-watkins"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Port Gellhorn"
+    },
+    "spoiler": true,
+    "order": 35,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

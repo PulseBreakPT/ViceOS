@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "sir-todd-bancroft",
+  "name": "Sir Todd Bancroft",
+  "kicker": "Side character",
+  "summary": "Todd presents himself as a master explorer and has an ongoing rivalry with Kenton Rees.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Todd presents himself as a master explorer and has an ongoing rivalry with Kenton Rees."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 54,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

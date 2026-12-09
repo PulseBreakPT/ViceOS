@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "tyrone-russo",
+  "name": "Tyrone Russo",
+  "kicker": "Supporting cast",
+  "summary": "Tyrone deals drugs and stolen goods in La Perle.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/tyrone-russo",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Tyrone deals drugs and stolen goods in La Perle."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/tyrone-russo"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 41,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

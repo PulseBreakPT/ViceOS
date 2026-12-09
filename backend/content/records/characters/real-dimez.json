@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "real-dimez",
+  "name": "Real Dimez",
+  "kicker": "Main cast",
+  "summary": "Real Dimez is a rap duo made up of Bae-Luxe and Roxy. The pair have known each other since school and built a following through music and social media.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "licence": "Official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Real Dimez is a rap duo made up of Bae-Luxe and Roxy. The pair have known each other since school and built a following through music and social media."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "An earlier collaboration with DWNPLY helped establish the duo. Their partnership with Only Raw Records represents another chance to succeed."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida"
+    },
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ]
+}

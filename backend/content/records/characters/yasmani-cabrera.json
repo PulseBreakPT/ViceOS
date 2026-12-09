@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "yasmani-cabrera",
+  "name": "Yasmani Cabrera",
+  "kicker": "Side character",
+  "summary": "Yasmani runs a smoke shop and offers robbery-related work in Vice City.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/yasmani-cabrera",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Yasmani runs a smoke shop and offers robbery-related work in Vice City."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/yasmani-cabrera"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 52,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

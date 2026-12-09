@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "viper",
+  "name": "Viper",
+  "kicker": "Minor character",
+  "summary": "Viper is a lieutenant within the M7 gang in Hamlet.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Viper is a lieutenant within the M7 gang in Hamlet."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character"
+    },
+    "spoiler": true,
+    "order": 65,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

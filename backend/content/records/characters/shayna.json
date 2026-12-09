@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "shayna",
+  "name": "Shayna",
+  "kicker": "Minor character",
+  "summary": "Shayna is a friend Lucia met while serving time in prison.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Shayna is a friend Lucia met while serving time in prison."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character"
+    },
+    "spoiler": true,
+    "order": 58,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

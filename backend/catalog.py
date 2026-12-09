@@ -272,6 +272,8 @@ def build():
     for (key, slug), rec in records.load().items():
         if (key, slug) in have:
             have[(key, slug)]["record"] = True
+            if key == "characters" and rec.get("kicker"):
+                have[(key, slug)]["facets"]["role"] = rec["kicker"]
         elif rec.get("entity"):
             ents.append(E(key, slug, rec["name"], summary=rec.get("summary"), status=rec.get("status", "community"), source=rec["source"], record=True, **rec["entity"]))
     for e in ents:

@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "nicole-park",
+  "name": "Nicole Park",
+  "kicker": "Supporting cast",
+  "summary": "Nicole specialises in security and worked on the vault systems at Sinfrontera National Bank.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/nicole-park",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Nicole specialises in security and worked on the vault systems at Sinfrontera National Bank."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/nicole-park"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 37,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

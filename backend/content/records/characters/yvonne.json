@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "yvonne",
+  "name": "Yvonne",
+  "kicker": "Side character",
+  "summary": "Yvonne leads Dodos Rising, an animal-rights organization that organizes protests.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Yvonne leads Dodos Rising, an animal-rights organization that organizes protests."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 51,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

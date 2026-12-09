@@ -1,0 +1,33 @@
+{
+  "key": "characters",
+  "slug": "mia-caminos",
+  "name": "Mia Caminos",
+  "kicker": "Supporting cast",
+  "summary": null,
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/mia-caminos",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/mia-caminos"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 67,
+    "extra": {
+      "images": []
+    }
+  }
+}

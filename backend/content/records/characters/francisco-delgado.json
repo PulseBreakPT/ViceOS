@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "francisco-delgado",
+  "name": "Francisco “Cisco” Delgado",
+  "kicker": "Supporting cast",
+  "summary": "Cisco trains at Ajax Gym and belongs to Kordell Grant’s circle.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/francisco-delgado",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Cisco trains at Ajax Gym and belongs to Kordell Grant’s circle."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/francisco-delgado"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 27,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

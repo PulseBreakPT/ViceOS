@@ -230,7 +230,7 @@ export default function Home() {
   const m = useManifest();
   const { data: off } = useApi("/official");
   const { data: meta } = useApi("/meta");
-  const { data: chars } = useApi("/catalog/characters?limit=12");
+  const { data: chars } = useApi("/catalog/characters?limit=8");
   const { data: regions } = useApi("/catalog/locations?f=type:Region&limit=6");
   if (!off || !meta || !m) return <div className="wrap page-head pb-24" data-testid="home-loading"><div className="skeleton h-[70vh]" /></div>;
   return (

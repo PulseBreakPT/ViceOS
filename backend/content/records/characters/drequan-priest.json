@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "drequan-priest",
+  "name": "Dre'Quan Priest",
+  "kicker": "Main cast",
+  "summary": "Dre’Quan has long wanted to succeed in the music industry. He pursues that ambition through Only Raw Records and his partnership with Boobie Ike.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "licence": "Official"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Dre’Quan has long wanted to succeed in the music industry. He pursues that ambition through Only Raw Records and his partnership with Boobie Ike."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "His work with Real Dimez brings him into contact with the wider Vice City music scene."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida"
+    },
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/dre-quan-priest"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ]
+}

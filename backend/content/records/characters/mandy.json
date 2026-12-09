@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "mandy",
+  "name": "Mandy",
+  "kicker": "Minor character",
+  "summary": "Mandy rents a property from Brian Heder in the Keys and takes an interest in Jason.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/mandy",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Mandy rents a property from Brian Heder in the Keys and takes an interest in Jason."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/mandy"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character",
+      "region": "Leonida Keys"
+    },
+    "spoiler": false,
+    "order": 14,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

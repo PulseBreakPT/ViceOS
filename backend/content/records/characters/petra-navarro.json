@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "petra-navarro",
+  "name": "Petra Navarro",
+  "kicker": "Supporting cast",
+  "summary": "Petra is an executive at Megamundo, involved in the network’s Vice City operations.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/petra-navarro",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Petra is an executive at Megamundo, involved in the network’s Vice City operations."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/petra-navarro"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 38,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

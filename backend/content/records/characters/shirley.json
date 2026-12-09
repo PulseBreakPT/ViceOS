@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "shirley",
+  "name": "Shirley Baker",
+  "kicker": "Minor character",
+  "summary": "Shirley lives near Jason in Key Lento and is part of the neighborhood around his home.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/shirley",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Shirley lives near Jason in Key Lento and is part of the neighborhood around his home."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/shirley"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character",
+      "region": "Leonida Keys"
+    },
+    "spoiler": false,
+    "order": 16,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

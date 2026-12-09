@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "raina-koleva",
+  "name": "Raina Koleva",
+  "kicker": "Supporting cast",
+  "summary": "Raina is a bodybuilder associated with Kordell Grant and Ajax Gym.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Raina is a bodybuilder associated with Kordell Grant and Ajax Gym."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 39,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

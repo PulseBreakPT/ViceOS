@@ -10,7 +10,7 @@ const WEAPON_STATS = [["damage", "Damage"], ["fire_rate", "Fire rate"], ["accura
 const statSorts = (stats) => stats.map(([k, l]) => [`-stats.${k}`, `Best ${l.toLowerCase()}`]);
 
 export const CATS = {
-  characters: { label: "Characters", one: "Character", group: "Database", theme: "indigo", icon: Users, layout: "media", blurb: "The people of Leonida, exactly as Rockstar Games introduces them.", facets: [["region", "Region"]] },
+  characters: { label: "Characters", one: "Character", group: "Database", theme: "indigo", icon: Users, layout: "media", blurb: "Meet the people of Leonida through editorial biographies and sourced artwork.", facets: [["role", "Role"], ["region", "Region"]], spoilers: true },
   vehicles: { label: "Vehicles", one: "Vehicle", group: "Database", theme: "teal", icon: Car, layout: "spec", dock: "type", stats: VEHICLE_STATS, blurb: "Every car, bike, boat and aircraft with in-game stat bars and real-life counterparts.", facets: [["type", "Type"], ["class", "Class"], ["kind", "Kind"], ["manufacturer", "Brand"], ["drivetrain", "Drivetrain"], ["edition", "Edition"]], sorts: statSorts(VEHICLE_STATS) },
   weapons: { label: "Weapons", one: "Weapon", group: "Database", theme: "wine", icon: Crosshair, layout: "spec", dock: "class", stats: WEAPON_STATS, blurb: "Pistols to launchers: damage, range, attachments and how to unlock each one.", facets: [["class", "Class"], ["manufacturer", "Brand"], ["edition", "Edition"]], sorts: statSorts(WEAPON_STATS) },
   brands: { label: "Brands", one: "Brand", group: "Database", theme: "blue", icon: BadgeCheck, layout: "rows", dock: "type", blurb: "The manufacturers behind Leonida's vehicles and weapons.", facets: [["type", "Makes"]], sorts: [["-count", "Largest line-up"]] },

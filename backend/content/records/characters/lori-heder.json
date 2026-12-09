@@ -1,0 +1,64 @@
+{
+  "key": "characters",
+  "slug": "lori-heder",
+  "name": "Lori Heder",
+  "kicker": "Supporting cast",
+  "summary": "Lori shares Brian Heder’s life and boatyard enterprise in the Keys. She is familiar with his criminal business.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/lori-heder",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Lori shares Brian Heder’s life and boatyard enterprise in the Keys. She is familiar with his criminal business."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Her relationship with Brian places her in the same circle as Jason, Cal and Lucia."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/lori-heder"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Leonida Keys"
+    },
+    "spoiler": false,
+    "order": 8,
+    "image": "/VI/_next/static/media/Brian_Heder_04.0z3o0t88jw54l.jpg",
+    "extra": {
+      "images": [
+        {
+          "src": "/VI/_next/static/media/Brian_Heder_04.0z3o0t88jw54l.jpg",
+          "alt": "A woman, Brian, and Jason stand outside talking in front of a pickup truck. The woman stands behind Brian as he gives a handgun to Jason.",
+          "credit": "Rockstar Games"
+        }
+      ]
+    }
+  }
+}

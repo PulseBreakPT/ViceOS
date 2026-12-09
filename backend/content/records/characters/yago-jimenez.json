@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "yago-jimenez",
+  "name": "Yago Jimenez",
+  "kicker": "Supporting cast",
+  "summary": "Yago is connected to the Hit ’n’ Run VC street-racing group.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/yago-jimenez",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Yago is connected to the Hit ’n’ Run VC street-racing group."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/yago-jimenez"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 45,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

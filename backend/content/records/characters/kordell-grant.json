@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "kordell-grant",
+  "name": "Kordell Grant",
+  "kicker": "Supporting cast",
+  "summary": "Kordell leads a group centred on Vice City’s Ajax Gym, where bodybuilding is part of their shared life.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/kordell-grant",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kordell leads a group centred on Vice City’s Ajax Gym, where bodybuilding is part of their shared life."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/kordell-grant"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 32,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

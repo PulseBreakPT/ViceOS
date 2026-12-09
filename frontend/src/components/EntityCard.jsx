@@ -6,7 +6,7 @@ import { usePrefs } from "@/lib/store";
 import { Bars, CompareButton, Credit, FavButton, Img, Tile } from "@/components/kit";
 import { CheatCode } from "@/components/CheatCode";
 
-const MEDIA = { characters: ["aspect-[3/4]", true], locations: ["aspect-[4/5]", true], outfits: ["aspect-[4/5]", true], radio: ["aspect-square", false], news: ["aspect-[16/9]", false] };
+const MEDIA = { characters: ["aspect-[4/3]", false], locations: ["aspect-[4/5]", true], outfits: ["aspect-[4/5]", true], radio: ["aspect-square", false], news: ["aspect-[16/9]", false] };
 const GRADE = { Platinum: "#dfe7f5", Gold: "#f6c453", Silver: "#c3cbd6", Bronze: "#cf8f63" };
 const NOUN = { brands: "models", gangs: "operations" };
 
@@ -25,7 +25,7 @@ export const EntityCard = ({ e, layout }) => {
     return (
       <article className="card card--hover" data-testid={`card-${id}`}>
         <div className={`card__media ${ratio}`}>
-          {e.image ? <Img src={e.image} w={720} alt="" className="absolute inset-0" /> : <Tile icon={c.icon} />}
+          {e.image && !e.masked ? <Img src={e.image} w={720} alt="" className="absolute inset-0" /> : <Tile icon={c.icon} />}
           {over && <div className="absolute inset-0 media-veil" />}
           {over && (
             <div className="absolute inset-x-0 bottom-0 p-[calc(var(--u)*5)]">
@@ -36,9 +36,9 @@ export const EntityCard = ({ e, layout }) => {
         </div>
         {!over && (
           <div className="card__body flex-1">
-            <p className="xs mute m-0">{e.category === "news" ? fmtDate(e.subtitle) : e.subtitle}</p>
+            <p className="xs mute m-0">{e.category === "news" ? fmtDate(e.subtitle) : e.category === "characters" ? (e.masked ? "Spoiler hidden" : [e.facets.role, e.facets.region].filter(Boolean).join(" · ")) : e.subtitle}</p>
             <h3 className="h3 !text-white">{e.name}</h3>
-            {e.summary && <p className="sm soft line-clamp-2 m-0">{e.summary}</p>}
+            {e.masked ? <Masked /> : e.summary && <p className="sm soft line-clamp-2 m-0">{e.summary}</p>}
           </div>
         )}
         {link}

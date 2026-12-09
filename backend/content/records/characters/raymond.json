@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "raymond",
+  "name": "Raymond",
+  "kicker": "Minor character",
+  "summary": "Raymond is connected to the San4Sans gang and its activities in Rockridge.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Raymond is connected to the San4Sans gang and its activities in Rockridge."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 55,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

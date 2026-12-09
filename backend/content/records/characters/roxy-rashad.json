@@ -1,0 +1,64 @@
+{
+  "key": "characters",
+  "slug": "roxy-rashad",
+  "name": "Roxy Rashad",
+  "kicker": "Supporting cast",
+  "summary": "Roxy forms the other half of Real Dimez, alongside her longtime friend Bae-Luxe.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/roxy-rashad",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Roxy forms the other half of Real Dimez, alongside her longtime friend Bae-Luxe."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The duo’s career links her to Dre’Quan and their earlier collaborator DWNPLY."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/roxy-rashad"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": false,
+    "order": 11,
+    "image": "/VI/_next/static/media/Real_Dimez_03.02o2si7.op.ye.jpg",
+    "extra": {
+      "images": [
+        {
+          "src": "/VI/_next/static/media/Real_Dimez_03.02o2si7.op.ye.jpg",
+          "alt": "Roxy of the Real Dimez sitting behind the wheel of the car looking out the window. Dre'Quan sits next to her in the passenger seat looking out the driver's side window.",
+          "credit": "Rockstar Games"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "kyle-mckittrick",
+  "name": "Kyle McKittrick",
+  "kicker": "Side character",
+  "summary": "Kyle is an agricultural pilot who operates McKittrick Farm near the Starlet Motel.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kyle is an agricultural pilot who operates McKittrick Farm near the Starlet Motel."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 60,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "benedict-halifax",
+  "name": "Benedict Halifax",
+  "kicker": "Supporting cast",
+  "summary": "Benedict works in the antiques trade with Evelyn Andrews in Capri.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Benedict works in the antiques trade with Evelyn Andrews in Capri."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 20,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "tyler",
+  "name": "Tyler",
+  "kicker": "Side character",
+  "summary": "Tyler is a member of Dodos Rising who campaigns against fracking.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Tyler is a member of Dodos Rising who campaigns against fracking."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 50,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

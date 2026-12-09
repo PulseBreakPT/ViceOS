@@ -1,0 +1,33 @@
+{
+  "key": "characters",
+  "slug": "kevin-kueh",
+  "name": "Kevin Kueh",
+  "kicker": "Supporting cast",
+  "summary": null,
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/kevin-kueh",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/kevin-kueh"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 67,
+    "extra": {
+      "images": []
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "rosebud",
+  "name": "Rosebud",
+  "kicker": "Side character",
+  "summary": "Rosebud is an animal-rights activist involved with Dodos Rising.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rosebud is an animal-rights activist involved with Dodos Rising."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 49,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

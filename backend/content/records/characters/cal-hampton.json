@@ -1,209 +1,49 @@
 {
- "key": "characters",
- "slug": "cal-hampton",
- "name": "Cal Hampton",
- "kicker": null,
- "summary": "Cal is Jason's best friend. He stays home, listens in on Coast Guard radio and loves fishing. You meet him in the Chapter 1 mission Gone Fishing.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/more/characters/cal-hampton",
-  "licence": "Data: GTA Town"
- },
- "metrics": [],
- "sections": [
-  {
-   "title": "Details",
-   "blocks": [
+  "key": "characters",
+  "slug": "cal-hampton",
+  "name": "Cal Hampton",
+  "kicker": "Main cast",
+  "summary": "Cal is a friend of Jason who spends much of his time following Coast Guard communications and indulging his fascination with conspiracies.",
+  "status": "official",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "Rockstar Games",
+    "url": "https://www.rockstargames.com/VI/only-in-leonida",
+    "licence": "Official"
+  },
+  "metrics": [],
+  "sections": [
     {
-     "t": "facts",
-     "items": [
-      [
-       "Voice actor",
-       "Bobby Moynihan"
-      ],
-      [
-       "Role",
-       "Main character"
-      ],
-      [
-       "Works with",
-       "Jason's circle (Leonida Keys)"
-      ],
-      [
-       "First seen",
-       "Trailer 2"
-      ],
-      [
-       "First mission",
-       "Gone Fishing"
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Cal is a friend of Jason who spends much of his time following Coast Guard communications and indulging his fascination with conspiracies."
+        }
       ]
-     ]
     },
     {
-     "t": "p",
-     "text": "Bobby Moynihan is known from Saturday Night Live, and he also appears in Monsters University and DuckTales, with motion capture for this role."
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "He belongs to Brian Heder’s circle in the Keys. His friendship with Jason ties his quieter life to the events of the story."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Where to find Cal Hampton",
-   "blocks": [
+  ],
+  "sources": [
     {
-     "t": "p",
-     "text": "GTA Wiki lists Cal's home as Key Lento, and he works around Brian's Boat Works & Marina with Jason and Brian."
+      "name": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/only-in-leonida"
     },
     {
-     "t": "list",
-     "items": [
-      {
-       "title": "Gambit Bay",
-       "meta": "Mariana County"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Their story",
-   "blocks": [
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/cal-hampton"
+    },
     {
-     "t": "p",
-     "text": "Cal hands Jason the missions and, plus the side job Catch a Bigger Fish. He keeps turning up through Chapter 1 in, and. He comes back later in and."
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
     }
-   ]
-  },
-  {
-   "title": "Missions they give",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Catch a Bigger Fish",
-       "ref": [
-        "missions",
-        "catch-a-bigger-fish"
-       ]
-      },
-      {
-       "title": "Ring the Bell!",
-       "ref": [
-        "missions",
-        "ring-the-bell"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Appears in",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Gone Fishing",
-       "ref": [
-        "missions",
-        "gone-fishing"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Who they deal with",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Jason Duval",
-       "meta": "Best friend, hands him jobs",
-       "ref": [
-        "characters",
-        "jason-duval"
-       ]
-      },
-      {
-       "title": "Brian Heder",
-       "meta": "Shares Keys missions with him",
-       "ref": [
-        "characters",
-        "brian-heder"
-       ]
-      },
-      {
-       "title": "Lucia Caminos",
-       "meta": "Works alongside her in Chapter 1",
-       "ref": [
-        "characters",
-        "lucia-caminos"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Cal Hampton questions",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "Who voices Cal Hampton in GTA 6?",
-       "a": "Cal Hampton is voiced by Bobby Moynihan, who also did the performance capture. Bobby Moynihan is known for the TV series Saturday Night Live (2008) and the film Monsters University (2013)."
-      },
-      {
-       "q": "Where do you meet Cal in GTA 6?",
-       "a": "GTA Wiki lists Cal's home as Key Lento, and he works around Brian's Boat Works & Marina with Jason and Brian."
-      },
-      {
-       "q": "How many missions is Cal in?",
-       "a": "Cal gives 4 missions and appears in 12 more. The list above marks story spoilers."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Rockstar Games: Grand Theft Auto VI Credits",
-   "url": "https://www.rockstargames.com/VI/credits"
-  },
-  {
-   "name": "Screen Rant: GTA 6: Full Cast & Voice List Officially Unveiled",
-   "url": "https://screenrant.com/gta-6-cast-voice-actors/"
-  },
-  {
-   "name": "GamesRadar+: GTA 6 characters and cast confirmed",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-characters-cast/"
-  },
-  {
-   "name": "PC Gamer: GTA 6 characters: Everyone we know about so far",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/"
-  },
-  {
-   "name": "GTA Wiki (Fandom): Cal Hampton (GTA Wiki, CC BY-SA)",
-   "url": "https://gta.fandom.com/wiki/Cal_Hampton"
-  },
-  {
-   "name": "The Click GG: GTA 6 Voice Actors: Jason, Lucia and 57 Main Cast Roles",
-   "url": "https://www.theclick.gg/gta-6-voice-actors/"
-  },
-  {
-   "name": "Method.gg: All Voice Actors in GTA 6 & Complete Main Cast List",
-   "url": "https://www.method.gg/gta-6/all-voice-actors-in-gta-6-complete-main-cast-list"
-  },
-  {
-   "name": "PowerPyx: GTA 6 Cal (Character)",
-   "url": "https://www.powerpyx.com/gta-6-cal-character/"
-  }
- ]
+  ]
 }

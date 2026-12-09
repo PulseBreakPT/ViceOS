@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "katerina-rosselli",
+  "name": "Katerina “Kat” Rosselli",
+  "kicker": "Supporting cast",
+  "summary": "Kat knew Lucia in prison and is involved with Mattia Tauro.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kat knew Lucia in prison and is involved with Mattia Tauro."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 31,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "wyman",
+  "name": "Wyman",
+  "kicker": "Minor character",
+  "summary": "Wyman operates an auto salvage business in Port Gellhorn.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/wyman",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Wyman operates an auto salvage business in Port Gellhorn."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/wyman"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character",
+      "region": "Port Gellhorn"
+    },
+    "spoiler": true,
+    "order": 53,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

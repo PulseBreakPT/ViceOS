@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "cesar-navarro",
+  "name": "César Navarro",
+  "kicker": "Supporting cast",
+  "summary": "César chairs Megamundo, a Spanish-language television network.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "César chairs Megamundo, a Spanish-language television network."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 22,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

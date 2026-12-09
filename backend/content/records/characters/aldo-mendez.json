@@ -1,0 +1,58 @@
+{
+  "key": "characters",
+  "slug": "aldo-mendez",
+  "name": "Aldo Méndez",
+  "kicker": "Main cast",
+  "summary": "Méndez is a police captain in Vice City with corrupt connections.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/aldo-mendez",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Méndez is a police captain in Vice City with corrupt connections."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "His dealings with the protagonists place him on the other side of their conflict."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/aldo-mendez"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Main cast",
+    "facets": {
+      "role": "Main cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 19,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

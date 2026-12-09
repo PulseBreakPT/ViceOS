@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "vicki",
+  "name": "Vicki",
+  "kicker": "Supporting cast",
+  "summary": "Vicki stays at the Starlet Motel and works at the Delights nightclub in Port Gellhorn.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/vicki",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Vicki stays at the Starlet Motel and works at the Delights nightclub in Port Gellhorn."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/vicki"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Port Gellhorn"
+    },
+    "spoiler": true,
+    "order": 43,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

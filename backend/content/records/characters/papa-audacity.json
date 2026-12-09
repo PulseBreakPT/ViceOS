@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "papa-audacity",
+  "name": "Papa Audacity",
+  "kicker": "Side character",
+  "summary": "Papa Audacity is a stunt performer who promotes his own AudaCity brand.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/papa-audacity",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Papa Audacity is a stunt performer who promotes his own AudaCity brand."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/papa-audacity"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 47,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

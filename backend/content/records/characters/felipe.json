@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "felipe",
+  "name": "Felipe",
+  "kicker": "Supporting cast",
+  "summary": "Felipe is part of Raul Bautista’s crew.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Felipe is part of Raul Bautista’s crew."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 26,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

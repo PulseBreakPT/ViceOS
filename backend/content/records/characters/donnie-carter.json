@@ -1,0 +1,58 @@
+{
+  "key": "characters",
+  "slug": "donnie-carter",
+  "name": "Donnie Carter",
+  "kicker": "Supporting cast",
+  "summary": "Donnie flies aircraft for Brian Heder’s smuggling business. The two have known each other for years.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/donnie-carter",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Donnie flies aircraft for Brian Heder’s smuggling business. The two have known each other for years."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "His work is part of the network based in the Keys."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/donnie-carter"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Leonida Keys"
+    },
+    "spoiler": true,
+    "order": 24,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

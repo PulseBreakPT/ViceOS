@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "royce-jones",
+  "name": "Royce Jones",
+  "kicker": "Minor character",
+  "summary": "Royce operates the VYB nightclub in Vice City. Dre’Quan hopes to secure a headline performance there for Real Dimez.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Royce operates the VYB nightclub in Vice City. Dre’Quan hopes to secure a headline performance there for Real Dimez."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 56,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

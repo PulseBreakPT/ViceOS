@@ -6,6 +6,7 @@ import { catalogPath, crumbsFor } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { blockFor } from "@/components/DetailBlocks";
+import { Gallery } from "@/components/Lightbox";
 import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { EntityCard } from "@/components/EntityCard";
 import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Notice, Rail, ShareButton, Status } from "@/components/kit";
@@ -45,6 +46,31 @@ export default function Detail({ route, category, slug, dynamic }) {
         <div className="skeleton h-[calc(var(--u)*30)] max-w-[70%]" />
         <div className="skeleton h-[44vh] mt-8" />
       </div>
+    );
+  }
+
+  if (category === "characters" && !e.masked) {
+    const record = data.record;
+    const images = e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [];
+    const sections = (record?.sections || []).map(s => ({ ...s, blocks: s.blocks.filter(b => b.t === "p") })).filter(s => s.blocks.length);
+    return (
+      <article className="character-editorial wrap page-head" data-testid="detail-page">
+        <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
+        <header className="character-editorial__header">
+          <p className="d4">{e.facets.role || "Character"}{e.facets.region ? " · " + e.facets.region : ""}</p>
+          <h1 className="d1" data-testid="detail-title">{e.name}</h1>
+          {e.status === "official" && e.subtitle && <p className="lead">{e.subtitle}</p>}
+          <div className="flex flex-wrap gap-3"><FavButton entity={e} size="md" /><ShareButton /></div>
+        </header>
+        {images.length > 0 && <Gallery images={images.slice(0, 1)} id="character-editorial-cover" cols="grid-cols-1" feature={false} />}
+        <div className="character-editorial__body">
+          {sections.map(s => <section key={s.title}><h2 className="h2">{s.title}</h2>{s.blocks.map((b,i) => <p key={i}>{b.text}</p>)}</section>)}
+          {!sections.length && <section><h2 className="h2">Biography</h2><p>{e.summary || "A full biography has not yet been verified. See the source for this character."}</p></section>}
+          {e.extra?.quotes?.[0] && <blockquote className="quote grad-text">“{e.extra.quotes[0]}”</blockquote>}
+          {images.length > 1 && <section><h2 className="h2">Gallery</h2><Gallery images={images.slice(1)} id="character-editorial-gallery" /></section>}
+          <footer className="character-editorial__sources"><p className="xs mute">Sources</p>{(record?.sources || [e.source]).filter(Boolean).map(s => <a key={s.url} className="credit" href={s.url} target="_blank" rel="noreferrer">{s.name}</a>)}{images.length > 0 && <p className="xs mute">Artwork © Rockstar Games</p>}</footer>
+        </div>
+      </article>
     );
   }
 

@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "jose-bermudez",
+  "name": "José Bermudez",
+  "kicker": "Minor character",
+  "summary": "José spends time near the Amigos da Liberdade memorial.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/jose-bermudez",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "José spends time near the Amigos da Liberdade memorial."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/jose-bermudez"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character"
+    },
+    "spoiler": false,
+    "order": 46,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

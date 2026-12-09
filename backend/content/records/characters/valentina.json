@@ -1,0 +1,57 @@
+{
+  "key": "characters",
+  "slug": "valentina",
+  "name": "Valentina",
+  "kicker": "Supporting cast",
+  "summary": "Valentina handles money for Raul Bautista’s crew.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/valentina",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Valentina handles money for Raul Bautista’s crew."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Her contacts include the lawyer Abe Gonzalez."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/valentina"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": true,
+    "order": 42,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

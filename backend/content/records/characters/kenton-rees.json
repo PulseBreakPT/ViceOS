@@ -1,0 +1,57 @@
+{
+  "key": "characters",
+  "slug": "kenton-rees",
+  "name": "Kenton Rees",
+  "kicker": "Supporting cast",
+  "summary": "Kenton is an old associate of Brian Heder who has left his earlier criminal life behind.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/kenton-rees",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kenton is an old associate of Brian Heder who has left his earlier criminal life behind."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "His links to Brian bring him into the protagonists’ circle."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/kenton-rees"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": false,
+    "order": 9,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "key": "characters",
+  "slug": "dwnply",
+  "name": "DWNPLY",
+  "kicker": "Supporting cast",
+  "summary": "DWNPLY is a rapper associated with the Vice City music scene.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/dwnply",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "DWNPLY is a rapper associated with the Vice City music scene."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "His previous collaboration with Real Dimez is part of their musical history."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/dwnply"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast"
+    },
+    "spoiler": false,
+    "order": 12,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

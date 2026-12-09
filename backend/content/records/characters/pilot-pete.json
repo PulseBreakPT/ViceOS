@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "pilot-pete",
+  "name": "Pilot Pete",
+  "kicker": "Side character",
+  "summary": "Pete is a pilot based in Colombia who transports illicit cargo into Leonida.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/pilot-pete",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Pete is a pilot based in Colombia who transports illicit cargo into Leonida."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/pilot-pete"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 48,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

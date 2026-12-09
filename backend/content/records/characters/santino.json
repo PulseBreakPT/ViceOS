@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "santino",
+  "name": "Santino",
+  "kicker": "Minor character",
+  "summary": "Santino works as a concierge at the Y Hotel in Ocean Beach.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Santino works as a concierge at the Y Hotel in Ocean Beach."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 57,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

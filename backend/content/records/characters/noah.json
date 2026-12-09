@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "noah",
+  "name": "Noah",
+  "kicker": "Side character",
+  "summary": "Noah belongs to the Dodos Rising animal-rights movement.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Base",
+    "url": "https://www.gtabase.com/gta-6/characters",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Noah belongs to the Dodos Rising animal-rights movement."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Side character",
+    "facets": {
+      "role": "Side character"
+    },
+    "spoiler": true,
+    "order": 59,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

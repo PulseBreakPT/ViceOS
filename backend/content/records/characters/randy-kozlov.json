@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "randy-kozlov",
+  "name": "Randy Kozlov",
+  "kicker": "Supporting cast",
+  "summary": "Randy is a Vice City contact who handles valuable stolen cars.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/randy-kozlov",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Randy is a Vice City contact who handles valuable stolen cars."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/randy-kozlov"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 40,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

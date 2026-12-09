@@ -1,0 +1,33 @@
+{
+  "key": "characters",
+  "slug": "rafa-de-leon-navarro",
+  "name": "Rafa de León Navarro",
+  "kicker": "Minor character",
+  "summary": null,
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/rafa-de-leon-navarro",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/rafa-de-leon-navarro"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character"
+    },
+    "spoiler": true,
+    "order": 67,
+    "extra": {
+      "images": []
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "key": "characters",
+  "slug": "kirk",
+  "name": "Kirk",
+  "kicker": "Minor character",
+  "summary": "Kirk is a hunter fascinated by the legendary Skunk Ape, which he calls Mister Mangrove.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/kirk",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kirk is a hunter fascinated by the legendary Skunk Ape, which he calls Mister Mangrove."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "His obsession takes him into Leonida’s swamplands."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/kirk"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character"
+    },
+    "spoiler": false,
+    "order": 17,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

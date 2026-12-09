@@ -1,0 +1,64 @@
+{
+  "key": "characters",
+  "slug": "bae-luxe",
+  "name": "Bae-Luxe",
+  "kicker": "Supporting cast",
+  "summary": "Bae-Luxe is a rapper and one of the two performers behind Real Dimez.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/bae-luxe",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bae-Luxe is a rapper and one of the two performers behind Real Dimez."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Together with Roxy she works with Dre’Quan Priest at Only Raw Records."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/bae-luxe"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": false,
+    "order": 10,
+    "image": "/VI/_next/static/media/Real_Dimez_01.0djwwboo8-glx.jpg",
+    "extra": {
+      "images": [
+        {
+          "src": "/VI/_next/static/media/Real_Dimez_01.0djwwboo8-glx.jpg",
+          "alt": "Bae-Luxe of the Real Dimez sitting in a recording studio holding headphones.",
+          "credit": "Rockstar Games"
+        }
+      ]
+    }
+  }
+}

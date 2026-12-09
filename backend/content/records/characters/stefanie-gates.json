@@ -1,0 +1,57 @@
+{
+  "key": "characters",
+  "slug": "stefanie-gates",
+  "name": "Stefanie Gates",
+  "kicker": "Minor character",
+  "summary": "Stefanie is a social worker in Leonida’s correctional system and serves as Lucia’s counselor.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/stefanie-gates",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Stefanie is a social worker in Leonida’s correctional system and serves as Lucia’s counselor."
+        }
+      ]
+    },
+    {
+      "title": "Role in the story",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Her role connects Lucia’s time in prison with her return to life outside."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/stefanie-gates"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character"
+    },
+    "spoiler": false,
+    "order": 13,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

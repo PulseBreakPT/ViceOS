@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "dunk-porter",
+  "name": "Dunk Porter",
+  "kicker": "Supporting cast",
+  "summary": "Dunk lives in Port Gellhorn, where he deals drugs and keeps a dog named Peaches.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/dunk-porter",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Dunk lives in Port Gellhorn, where he deals drugs and keeps a dog named Peaches."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/dunk-porter"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Port Gellhorn"
+    },
+    "spoiler": true,
+    "order": 25,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

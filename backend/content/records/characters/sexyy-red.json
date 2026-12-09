@@ -1,0 +1,48 @@
+{
+  "key": "characters",
+  "slug": "sexyy-red",
+  "name": "Sexyy Red",
+  "kicker": "Minor character",
+  "summary": "The rapper Sexyy Red makes an appearance as herself in Grand Theft Auto VI.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/sexyy-red",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The rapper Sexyy Red makes an appearance as herself in Grand Theft Auto VI."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/sexyy-red"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Minor character",
+    "facets": {
+      "role": "Minor character"
+    },
+    "spoiler": false,
+    "order": 66,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

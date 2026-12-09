@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "giorgio-gallo",
+  "name": "Giorgio Gallo",
+  "kicker": "Main cast",
+  "summary": "Giorgio is a wealthy Vice City businessman linked to Bilgeco and the shipping industry.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/giorgio-gallo",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Giorgio is a wealthy Vice City businessman linked to Bilgeco and the shipping industry."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/giorgio-gallo"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Main cast",
+    "facets": {
+      "role": "Main cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 28,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}

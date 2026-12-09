@@ -1,0 +1,49 @@
+{
+  "key": "characters",
+  "slug": "nate-bozer",
+  "name": "Nate Bozer",
+  "kicker": "Supporting cast",
+  "summary": "Nate trains at Ajax Gym and works with Kordell Grant.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTA Town",
+    "url": "https://gtatown.com/more/characters/nate-bozer",
+    "licence": "Community reference"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Biography",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Nate trains at Ajax Gym and works with Kordell Grant."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA Town",
+      "url": "https://gtatown.com/more/characters/nate-bozer"
+    },
+    {
+      "name": "GTA Base",
+      "url": "https://www.gtabase.com/gta-6/characters"
+    }
+  ],
+  "entity": {
+    "subtitle": "Supporting cast",
+    "facets": {
+      "role": "Supporting cast",
+      "region": "Vice City"
+    },
+    "spoiler": true,
+    "order": 36,
+    "image": null,
+    "extra": {
+      "images": []
+    }
+  }
+}
