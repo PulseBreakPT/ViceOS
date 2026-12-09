@@ -1,0 +1,36 @@
+{
+ "key": "organizations",
+ "slug": "la-polilla-negra",
+ "name": "La Polilla Negra",
+ "kicker": "Cartel",
+ "summary": "Watson Bay and the north-west Grassrivers. Drug trafficking. A Colombian cartel of former paramilitaries that uses Leonida as a way into the US.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/gangs",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Territory and operations",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Palmer Fishing Warehouse",
+       "meta": "Watson Bay"
+      },
+      {
+       "title": "Watson Bay Safehouse",
+       "meta": "Watson Bay"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

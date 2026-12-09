@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:13:40.561820+00:00",
+ "generated_at": "2026-12-09T01:41:12.153924+00:00",
  "tree": [
   {
    "section": "Map",
@@ -48,7 +48,7 @@
         {
          "path": "/locations/counties",
          "title": "Cities & Counties",
-         "status": "sheet",
+         "status": "live",
          "children": []
         }
        ]
@@ -67,9 +67,16 @@
       },
       {
        "path": "/secrets",
-       "title": "Secrets & Easter Eggs",
+       "title": "Secrets",
        "status": "live",
-       "children": []
+       "children": [
+        {
+         "path": "/secrets/easter-eggs",
+         "title": "Easter Eggs",
+         "status": "live",
+         "children": []
+        }
+       ]
       },
       {
        "path": "/activities",
@@ -97,7 +104,13 @@
        "children": [
         {
          "path": "/track/trophies",
-         "title": "Trophies & Achievements",
+         "title": "Trophies",
+         "status": "live",
+         "children": []
+        },
+        {
+         "path": "/track/achievements",
+         "title": "Achievements",
          "status": "live",
          "children": []
         },
@@ -186,31 +199,31 @@
       {
        "path": "/style/clothes",
        "title": "Clothing",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/style/accessories",
        "title": "Accessories",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/appearance/hairstyles",
        "title": "Hairstyles",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/appearance/tattoos",
        "title": "Tattoos",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/appearance/makeup",
        "title": "Makeup",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -222,7 +235,7 @@
       {
        "path": "/style/brands",
        "title": "Clothing Brands",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -240,7 +253,7 @@
       {
        "path": "/style/creators",
        "title": "Creators",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -277,7 +290,7 @@
       {
        "path": "/garage/builds",
        "title": "Vehicle Builds",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -375,13 +388,13 @@
       {
        "path": "/guides/gear",
        "title": "Equipment",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/guides/controls",
        "title": "Controls",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -399,7 +412,7 @@
       {
        "path": "/guides/phone-apps",
        "title": "Phone Apps",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -477,7 +490,7 @@
       {
        "path": "/guides/nightclubs",
        "title": "Nightclubs",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -526,14 +539,20 @@
       },
       {
        "path": "/gangs",
-       "title": "Gangs & Criminal Organizations",
+       "title": "Gangs",
+       "status": "live",
+       "children": []
+      },
+      {
+       "path": "/organizations",
+       "title": "Criminal Organizations",
        "status": "live",
        "children": []
       },
       {
        "path": "/factions",
        "title": "Factions",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -545,19 +564,19 @@
       {
        "path": "/story/relationships",
        "title": "Character Relationships",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/story/endings",
        "title": "Endings",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/story/epilogues",
        "title": "Epilogues",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -625,55 +644,55 @@
       {
        "path": "/updates",
        "title": "Updates",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/patches",
        "title": "Patch Notes",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/bugs",
        "title": "Bugs",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/fixes",
        "title": "Fixes",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/news/rumours",
        "title": "Rumours",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/reviews",
        "title": "Reviews",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/sales",
        "title": "Sales",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/records",
        "title": "Records",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
        "path": "/news/community",
        "title": "Community",
-       "status": "sheet",
+       "status": "live",
        "children": []
       },
       {
@@ -693,6 +712,12 @@
     {
      "path": "/tools",
      "title": "Tools",
+     "status": "live",
+     "children": []
+    },
+    {
+     "path": "/money/calculator",
+     "title": "Money Calculator",
      "status": "live",
      "children": []
     },

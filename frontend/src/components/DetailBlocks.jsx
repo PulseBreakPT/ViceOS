@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, MapPin, Play } from "lucide-react";
 import { mapPath } from "@/lib/categories";
+import { catalogPath } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
 import { StationButton, useAudio } from "@/lib/audio";
 import { Img, PlatformToggle } from "@/components/kit";
@@ -108,10 +109,10 @@ const Brand = ({ e, x }) => {
       <h2 className="h2 flex items-center gap-3 mb-[calc(var(--u)*4)]">Line-up <span className="count">{e.count}</span></h2>
       <div className="grid-auto" style={{ "--min": "14rem" }}>
         {x.models.map((m) => (
-          <Link key={m.slug} to={`/db/${m.category}/${m.slug}`} className="hit" data-testid={`brand-model-${m.slug}`}><span className="truncate">{m.name}</span></Link>
+          <Link key={m.slug} to={`${catalogPath(m.category)}/${m.slug}`} className="hit" data-testid={`brand-model-${m.slug}`}><span className="truncate">{m.name}</span></Link>
         ))}
       </div>
-      <Link to={`/db/${kind}?f=${encodeURIComponent(`manufacturer:${e.name}`)}`} className="btn btn--ghost w-fit mt-[calc(var(--u)*6)]" data-testid="brand-catalog-link">
+      <Link to={`${catalogPath(kind)}?f=${encodeURIComponent(`manufacturer:${e.name}`)}`} className="btn btn--ghost w-fit mt-[calc(var(--u)*6)]" data-testid="brand-catalog-link">
         Browse with stats <ArrowRight className="nudge" aria-hidden="true" />
       </Link>
     </div>
@@ -157,10 +158,10 @@ const MapSet = ({ e, x }) => (
   <div className="card items-start p-[calc(var(--u)*7)] gap-[calc(var(--u)*4)]" data-testid="set-summary">
     <span className="d1" style={{ color: e.colour }}>{e.count}</span>
     <p className="h2 !text-white m-0">mapped locations</p>
-    <p className="body soft max-w-[46ch] m-0">Every pin in this set is on the interactive map. Mark pins as found there and the tally appears in the 100% tracker.</p>
+    <p className="body soft max-w-[46ch] m-0">Every pin in this set is on the interactive map. Mark pins as found there and the tally appears in the 100% checklist.</p>
     <div className="flex flex-wrap gap-3">
       <Link to={`/map?layers=${x.kind}`} className="btn" data-testid="set-map-link"><MapPin aria-hidden="true" /> View on the map</Link>
-      <Link to="/completion" className="btn btn--ghost" data-testid="set-tracker-link">Open the tracker</Link>
+      <Link to="/track" className="btn btn--ghost" data-testid="set-tracker-link">Open the checklist</Link>
     </div>
   </div>
 );

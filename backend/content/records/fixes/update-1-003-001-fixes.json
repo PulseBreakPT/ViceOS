@@ -1,0 +1,159 @@
+{
+ "key": "fixes",
+ "slug": "update-1-003-001-fixes",
+ "name": "Update 1.003.001 fixes",
+ "kicker": null,
+ "summary": "GTA 6 update 1.003.001 (8 December 2026) fixed 0 launch bugs, from crashes and broken autosave to story calls that never came. Install it first. For anything still wrong, the problem list below says what to do.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/fixes",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "0",
+   "fixed in 1.003.001"
+  ],
+  [
+   "6",
+   "workarounds"
+  ],
+  [
+   "01.003.001",
+   "latest version"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Bugs fixed in update 1.003.001",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The full notes, sizes and rollout: update 1.003.001. Every update so far: GTA 6 updates."
+    }
+   ]
+  },
+  {
+   "title": "Problems and what to do",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Problem",
+      "What to do",
+      "Guide"
+     ],
+     "rows": [
+      [
+       "Progress lost after a crash or power cut",
+       "Save by hand every half hour: 15 manual slots plus one autosave. Autosaves sit in the load menu, not the save menu.",
+       "How to save"
+      ],
+      [
+       "Next story mission or call never comes",
+       "Update first, then check the map Index Story tab, reply to texts, let time pass or sleep, and call the contact yourself.",
+       "Next mission fix"
+      ],
+      [
+       "Wanted level you cannot lose",
+       "Fixed in the patch. Still stuck: break line of sight, leave the search circle, then clear the leads (outfit, car, gun, CCTV).",
+       "Lose the cops"
+      ],
+      [
+       "Code or edition upgrade will not redeem",
+       "A launch-day PSN and Xbox problem: retry later. Players who kept trying got through.",
+       "Editions and bonuses"
+      ],
+      [
+       "Game will not start or sign in",
+       "Check the servers before reinstalling: PSN, Xbox and Rockstar outages look the same in game.",
+       "Is GTA 6 down"
+      ],
+      [
+       "Car gone or wrecked",
+       "Call Joey or use the Scooter Bros app, or collect it from the impound lot.",
+       "Impound and lost cars"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mission bugs and stuck objectives",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Missions where an objective can stall, and how to get it moving again."
+    }
+   ]
+  },
+  {
+   "title": "Before you try anything else",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Update the game: the latest is 01.003.001 on PS5 (1.0.3.1 on Xbox)."
+      },
+      {
+       "title": "Make a manual save in a fresh slot, so a bad fix never costs you a chapter."
+      },
+      {
+       "title": "Restart the mission or reload the last save: most stuck objectives clear on a retry."
+      },
+      {
+       "title": "Quit the game fully and start it again before you try a reinstall."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bug and fix questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Did Rockstar fix the GTA 6 autosave bug?",
+       "a": "Yes, update 1.003.001 lists a fix for autosave not saving properly. Keep a manual save anyway: there are 15 slots, and a crash during a save can still cost you progress."
+      },
+      {
+       "q": "Why is my next GTA 6 mission not showing?",
+       "a": "Some story calls never arrived before update 1.003.001, which fixes them. On the patch, check the map Index Story tab, answer texts and let in-game time pass."
+      },
+      {
+       "q": "Does the GTA 6 money glitch still work?",
+       "a": "Not after update 1.003.001, as far as reports go."
+      },
+      {
+       "q": "How do I check my GTA 6 version?",
+       "a": "On PS5, highlight the game, press Options and pick Information. On Xbox, open Manage game and add-ons. The latest is 01.003.001."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "@RockstarIntel: GTA 6 update 1.0.3.1 fixes three stuck missions and autosaves",
+   "url": "https://x.com/RockstarINTEL/status/2130249956527079842"
+  },
+  {
+   "name": "Push Square: GTA 6 PS5 Patch Fixes Major Mission Progression Blocks",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here"
+  },
+  {
+   "name": "playstationlifestyle.net: GTA 6 PS5 Update 1.003.001 Patch Notes Released",
+   "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+  },
+  {
+   "name": "@_Tom_Henderson_: GTA 6 December 8 Patch Adds Mission Fixes and New Download Size",
+   "url": "https://x.com/_Tom_Henderson_/status/2130261089741165022"
+  }
+ ]
+}

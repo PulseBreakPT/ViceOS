@@ -1,0 +1,277 @@
+{
+ "key": "patches",
+ "slug": "update-1-003-001",
+ "name": "Update 1.003.001",
+ "kicker": null,
+ "summary": "The latest GTA 6 update is 1.003.001, out 8 Dec 2026: size not reported on PS5, size not reported on Xbox.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/patches",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "5",
+   "updates"
+  ],
+  [
+   "3",
+   "glitches tracked"
+  ],
+  [
+   "2",
+   "being re-tested"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Update 1.003.001 8 Dec 2026 · Xbox 1.0.3.1 Latest Mandatory No official notes",
+       "meta": "PS5 Not reported Xbox Not reported"
+      },
+      {
+       "title": "Update 1.003.000 30 Nov 2026 · Xbox 1.0.3.0 Mandatory Rockstar notes",
+       "text": "PS5 1.178 GB Xbox 2.34 GB Still works The notes do not mention any money glitch. Insider Gaming tested stash bag duplication right after the update and it still worked. PS5 and Xbox · Insider Gaming, Rockstar Games Fixes Fixes many bugs in every chapter that stopped the story moving on, plus story missions that never showed up. PS5 and Xbox · Rockstar Fixes Fixes optional missions getting stuck or blocked. PS5 and Xbox · Rockstar Fixes Catering Truck could show up twice and could not be finished. Restart the game after updating and it sorts itself out. PS5 and Xbox · Rockstar Fixes Fixes being unable to switch characters after finishing Missing Tourists (Rockstar lists it under Chapter 3). PS5 and Xbox · Rockstar Fixes Fixes the map blip for disappearing. PS5 and Xbox · Rockstar Fixes Fixes Jason sometimes losing the bag with Lucia's clothes. PS5 and Xbox · Rockstar Fixes Fixes weather getting stuck on one type, or switching far too fast. PS5 and Xbox · Rockstar Fixes Fixes the clock not moving in Chapter 2. PS5 and Xbox · Rockstar Fixes Fixes missing audio and sound out of sync. PS5 and Xbox · Rockstar Fixes Fixes the \"unable to autosave\" warning showing when it should not. PS5 and Xbox · Rockstar Fixes Fixes the camera staying stuck in first person after using the phone. PS5 and Xbox · Rockstar Fixes Fixes GPS voice calling turns too early, wrong destinations and the route line missing on the minimap. PS5 and Xbox · Rockstar Fixes Fixes some Ultimate Edition items missing from stores and businesses, and broken tiles in the Store menu. PS5 and Xbox · Rockstar Fixes Fixes BuckMe balances not earning interest. PS5 and Xbox · Rockstar Fixes Fixes cars taking unrealistic damage with the Reduced Vehicle Damage setting on. PS5 and Xbox · Rockstar Fixes Fixes being unable to pick up stash bags after holding a bag whose dye pack went off. PS5 and Xbox · Rockstar Fixes Fixes custom weapons not coming with you into missions, and some weapons you could not equip or buy. PS5 and Xbox · Rockstar Fixes Fixes stunt jumps not counting, which blocked the reward for doing them all. PS5 and Xbox · Rockstar Fixes Fixes Progress menu entries that were wrong or did not update. PS5 and Xbox · Rockstar Fixes Fixes blocked or forced character swaps, dying on a swap, and the partner teleporting after one. PS5 and Xbox · Rockstar Fixes Fixes Wanted Levels going up or down wrongly, or with no witnesses around. PS5 and Xbox · Rockstar Fixes Fixes missing store clerks, robbed stores closing for too long (or never), unavailable Pay 'n' Sprays, wrong prices and owned clothes vanishing from the wardrobe. PS5 and Xbox · Rockstar Fixes Fixes shooting range targets coming back, aiming in pool and mini golf, falling off the boat while fishing, JoySystem games and scuba gear running out of air. PS5 and Xbox · Rockstar Fixes Fixes the phone showing every app as unavailable, the photo gallery reading as full, all mission blips vanishing from the map and the hot tub sit prompt. PS5 and Xbox · Rockstar Fixes Many smaller fixes to player, partner, NPC, animal and police behaviour: warping, getting stuck in stores or elevators, invisible weapons, long-range shots doing no damage, NPCs not reacting to robberies. PS5 and Xbox · Rockstar Fixes Graphics fixes: blurry road textures, flickering shadows, ghosting around characters, late pop-in of lighting, grass, water and cars. PS5 and Xbox · Rockstar Fixes Vehicle fixes: cars appearing out of nowhere or falling through the ground, loose bumpers, wrong traffic speeds and odd plane crashes. PS5 and Xbox · Rockstar Stability Fixes several ways to get stuck on a black screen. PS5 and Xbox · Rockstar Stability Fixes a large number of crashes. PS5 and Xbox · Rockstar Performance Fixes the wrong frame rate after resuming the game on Xbox Series X|S (Quick Resume). Xbox · Rockstar Rollout PS5 rollout staged in three waves (10:00, 13:00 and 16:00 GMT). Xbox: everyone at once. PS5 and Xbox · Rockstar Intel"
+      },
+      {
+       "title": "Update 1.002.002 23 Nov 2026 · Xbox 1.0.2.2 Mandatory Rockstar notes",
+       "text": "PS5 603.8 MB Xbox 1.6 GB Still works The Apollo Aggregates warehouse money glitch still works after this update: the loot respawns after a save and reload. PS5 and Xbox · Stealthy Gaming, ComicBook Still works The first-person camera glitch still works after this update. PS5 and Xbox · GamePro Fixes Fixes weather staying the same for long stretches. PS5 and Xbox · Rockstar Fixes Fixes autosave not saving properly. PS5 and Xbox · Rockstar Fixes Fixes phone calls that never came, including calls that move the story on or open new missions. PS5 and Xbox · Rockstar Fixes Fixes a Wanted Level you could not lose. PS5 and Xbox · Rockstar Fixes Fixes the deadlift bar at the gym not working. PS5 and Xbox · Rockstar Fixes Fixes partners not handing over bags, so you could not sell them to fences. PS5 and Xbox · Rockstar Stability Fixes several bugs that made the game crash. PS5 and Xbox · Rockstar Other File comparisons show game code, mission script and shader changes only. No new map, audio or story content. PS5 and Xbox · Beebom Rollout PS5 rollout staged: a third of players first, two thirds three hours later, everyone after about six hours. Xbox: everyone now. PS5 and Xbox · Rockstar Intel, Push Square"
+      },
+      {
+       "title": "Update 1.002.001 16 Nov 2026 · Xbox 1.0.2.1 Mandatory Before launch No official notes",
+       "text": "PS5 602.5 MB Xbox 1.59 GB Fixes Unspecified last-minute fixes before launch. No list published, nothing specific confirmed. PS5 and Xbox · IGN, Rockstar Intel Rollout Mandatory before launch. Xbox got it right away; PS5 in three waves, done the morning of November 17 (UTC). PS5 and Xbox · Rockstar Intel"
+      },
+      {
+       "title": "Update 1.002.000 13 Nov 2026 · Xbox 1.0.2.0 Mandatory Before launch No official notes",
+       "text": "PS5 about 1 GB Xbox 2.18 GB Other No Rockstar patch notes. Dataminers saw story content and map level files touched; no specific change confirmed. PS5 and Xbox · Rockstar Intel Rollout Mandatory for pre-loaded copies; without it the game would not start on November 19. PS5 and Xbox · Pure Xbox, Rockstar Intel Rollout PS5 rollout came in two waves about half a day apart. PS5 · Rockstar Intel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next update",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Not announced"
+    },
+    {
+     "t": "p",
+     "text": "Unconfirmed Our estimate: 11 Dec to 16 Dec"
+    },
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "1.002.000",
+       "meta": "13 Nov"
+      },
+      {
+       "title": "1.002.001",
+       "meta": "16 Nov · +3 days"
+      },
+      {
+       "title": "1.002.002",
+       "meta": "23 Nov · +7 days"
+      },
+      {
+       "title": "1.003.000",
+       "meta": "30 Nov · +7 days"
+      },
+      {
+       "title": "1.003.001",
+       "meta": "8 Dec · +8 days"
+      },
+      {
+       "title": "Next",
+       "meta": "11 Dec to 16 Dec"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Game will not start? Check if GTA 6 is down. A bug in your game? Known bugs and fixes."
+    }
+   ]
+  },
+  {
+   "title": "Live events calendar",
+   "blocks": [
+    {
+     "t": "sub",
+     "text": "Active now 7"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Out 8 Dec 2026",
+       "text": "Title update 1.003.001 Title update · GTA 6 · 1.003.001 GTA 6 update 1.0.3.1 fixes three stuck missions, autosaves and heat haze. Patch sizes are 612MB on PS5 and 1.77GB on Xbox, with the full list."
+      },
+      {
+       "title": "Since 4 Dec 2026",
+       "text": "GTA Online Holiday Calendar Offers Free Items Instead of a Major Update Event · GTA Online (GTA V) @RockstarIntel"
+      },
+      {
+       "title": "3 Dec to 9 Dec 2026",
+       "text": "New GTA Online Event Week Celebrates GTA 6’s Launch Event · GTA Online (GTA V) Rockstar Intel (Bluesky)"
+      },
+      {
+       "title": "Since 3 Dec 2026",
+       "text": "Rockstar Announces GTA Online Holiday Calendar With Free Bonuses Bonus · GTA Online (GTA V) Rockstar Intel"
+      },
+      {
+       "title": "3 Dec to 9 Dec 2026",
+       "text": "GTA Online Event Week Adds GTA 6-Themed Bonuses Bonus · GTA Online (GTA V) @RockstarIntel"
+      },
+      {
+       "title": "3 Dec to 9 Dec 2026",
+       "text": "GTA Online Event Week Runs Through December 9 Event · GTA Online (GTA V) @RockstarIntel"
+      },
+      {
+       "title": "Since 19 Nov 2026",
+       "text": "GTA+ perks in GTA 6: a car, a garage and 10% discounts GTA+ · GTA 6 Included with a GTA+ membership. GameSpot"
+      }
+     ]
+    },
+    {
+     "t": "sub",
+     "text": "Coming up 1"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "17 Dec to 6 Jan 2027",
+       "text": "GTA Online Will Give Away the Maibatsu MonstroCiti This Christmas Event · GTA Online (GTA V) mastodon.social"
+      }
+     ]
+    },
+    {
+     "t": "sub",
+     "text": "Ended in the last 14 days 3"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Out 30 Nov 2026",
+       "text": "Title update 1.003.000 Title update · GTA 6 · 1.003.000 Biggest patch so far, 30 November 2026, PS5 and Xbox Series X|S. Rockstar lists 117 fixes: story blockers in every chapter, stuck weather, crashes, black screens, audio, GPS and the Xbox frame rate after resuming."
+      },
+      {
+       "title": "Out 23 Nov 2026",
+       "text": "Title update 1.002.002 Title update · GTA 6 · 1.002.002 First patch since launch, 23 November 2026, PS5 and Xbox Series X|S. Mandatory. Rockstar lists 7 fixes: crashes, stuck weather, autosave, story phone calls, Wanted Level, gym deadlift and fence bags."
+      },
+      {
+       "title": "19 Nov to 25 Nov 2026",
+       "text": "GTA Online GTA 6 launch week event Event · GTA Online (GTA V) Bonuses in GTA Online on GTA V to mark the GTA 6 release. Rockstar Intel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Which GTA 6 glitches still work?",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Glitch or trick",
+      "Status",
+      "Update",
+      "Platform"
+     ],
+     "rows": [
+      [
+       "The notes do not mention any money glitch. Insider Gaming tested stash bag duplication right after the update and it still worked.",
+       "Still works",
+       "1.003.000",
+       "PS5 and Xbox"
+      ],
+      [
+       "The first-person camera glitch still works after this update.",
+       "Still works",
+       "1.002.002",
+       "PS5 and Xbox"
+      ],
+      [
+       "The Apollo Aggregates warehouse money glitch still works after this update: the loot respawns after a save and reload.",
+       "Still works",
+       "1.002.002",
+       "PS5 and Xbox"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Not yet confirmed after 1.003.001: Re-checking money tricks, prices and spawns against 1.003.001."
+      },
+      {
+       "title": "Not yet confirmed after 1.003.000: Money glitches, mission walkthroughs and weather tips are not yet confirmed after 1.003.000."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to check your GTA 6 version",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "PS5: highlight GTA VI on the home screen, press Options and pick Information. The version reads like 01.003.001."
+      },
+      {
+       "title": "Xbox Series X|S: highlight GTA VI, press the Menu button and open Manage game and add-ons. Xbox writes the same update as 1.0.3.1."
+      },
+      {
+       "title": "To force a download, pick Check for Update on PS5 (Options menu) or Updates under Manage game and add-ons on Xbox."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Stuck after an update? The live GTA 6 server status shows whether PSN, Xbox or Rockstar are the problem, and the GTA 6 Online tracker covers the multiplayer launch."
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "What is the latest GTA 6 update?",
+       "a": "Title update 1.003.001 (Xbox shows 1.0.3.1), released 8 Dec 2026. It is mandatory: the game will not start until it is installed."
+      },
+      {
+       "q": "When is the next GTA 6 update?",
+       "a": "Rockstar has not announced it. Updates so far came 3 to 8 days apart, so the next one would land between 11 Dec and 16 Dec if that pattern holds. That is our estimate, not a Rockstar date."
+      },
+      {
+       "q": "Does Rockstar publish GTA 6 patch notes?",
+       "a": "For some updates. Where Rockstar published notes we link them; every other change names the outlet that reported it."
+      },
+      {
+       "q": "Why is the GTA 6 update bigger on Xbox?",
+       "a": "Xbox packages updates differently from PS5, so the same patch downloads bigger: 1.003.001 is not reported on Xbox against not reported on PS5."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

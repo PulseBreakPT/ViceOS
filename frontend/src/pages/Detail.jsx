@@ -6,6 +6,7 @@ import { catalogPath, crumbsFor } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { blockFor } from "@/components/DetailBlocks";
+import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { EntityCard } from "@/components/EntityCard";
 import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Notice, Rail, ShareButton, Status } from "@/components/kit";
 
@@ -50,13 +51,14 @@ export default function Detail({ route, category, slug, dynamic }) {
   const size = e.name.length <= 14 ? "d1" : e.name.length <= 30 ? "d2" : "d3";
   const lead = e.category === "characters" ? e.subtitle : e.category === "news" ? null : e.summary;
   const block = blockFor(e);
+  const rec = data.record;
   const hasStats = c.stats && Object.keys(e.stats || {}).length > 0;
   const facets = Object.entries(e.facets || {}).filter(([k, v]) => v && c.facets.some(([key]) => key === k));
   const related = (data.related || []).filter((r) => !r.masked).slice(0, 8);
   const links = data.links || [];
   const areas = data.areas || [];
 
-  const aside = (
+  const specs = (hasStats || e.fields?.length > 0) && (
     <>
       {hasStats && (
         <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
@@ -66,10 +68,14 @@ export default function Detail({ route, category, slug, dynamic }) {
         </div>
       )}
       {e.fields?.length > 0 && (
-        <dl className="grid gap-2 m-0" data-testid="detail-fields">
+        <dl className={`grid gap-2 m-0 ${block ? "" : "sm:grid-cols-2"}`} data-testid="detail-fields">
           {e.fields.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}
         </dl>
       )}
+    </>
+  );
+  const meta = (
+    <>
       {facets.length > 0 && (
         <div className="flex flex-wrap gap-2" data-testid="detail-facets">
           {facets.map(([k, v]) => (
@@ -96,6 +102,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           </div>
         </div>
       )}
+      <RecordSource rec={rec} />
       <div className="card p-[calc(var(--u)*5)] gap-3" data-testid="detail-source">
         <Status value={e.status} testid="detail-status" />
         <p className="sm soft m-0">{SOURCE_TEXT[e.status] || SOURCE_TEXT.community}</p>
@@ -105,19 +112,23 @@ export default function Detail({ route, category, slug, dynamic }) {
     </>
   );
 
+  const lane = (block || specs || rec) && <>{block || specs}<RecordSections rec={rec} /></>;
+
   return (
     <article data-testid="detail-page">
-      <header className="wrap page-head">
+      <header className="wrap page-head head">
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
         <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
         <h1 className={`${size} mt-[calc(var(--u)*3)] max-w-[18ch]`} data-testid="detail-title">{e.name}</h1>
-        {lead && <p className="lead mt-[calc(var(--u)*6)] max-w-[26ch]" data-testid="detail-lead">{lead}</p>}
+        {lead && <p className="lead mt-[calc(var(--u)*6)] max-w-[30ch]" data-testid="detail-lead">{lead}</p>}
         <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
           {!e.masked && <FavButton entity={e} size="md" />}
           <ShareButton />
           {hasStats && <CompareButton entity={e} full />}
           {e.map && <Link to={mapPath(e.map)} className="btn btn--ghost btn--sm" data-testid="detail-map-link"><MapPin aria-hidden="true" /> Show on map</Link>}
         </div>
+        <RecordMetrics rec={rec} />
+        <RecordNav rec={rec} />
         {e.masked && (
           <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[60rem]"
             action={<button type="button" className="btn btn--sm" onClick={() => setPrefs({ spoilers: true })} data-testid="detail-reveal-spoilers"><Eye aria-hidden="true" /> Reveal spoilers</button>}>
@@ -126,13 +137,13 @@ export default function Detail({ route, category, slug, dynamic }) {
         )}
       </header>
 
-      {block ? (
-        <div className="wrap grid gap-[calc(var(--u)*12)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] mt-[calc(var(--u)*16)]">
-          <div className="min-w-0">{block}</div>
-          <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">{aside}</aside>
+      {lane ? (
+        <div className="wrap grid gap-[var(--space-block)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] mt-[var(--space-block)]">
+          <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">{lane}</div>
+          <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">{block && specs}{meta}</aside>
         </div>
       ) : (
-        <div className="wrap grid gap-[calc(var(--u)*3)] content-start max-w-[64rem] mt-[calc(var(--u)*14)]" style={{ marginLeft: 0 }}>{aside}</div>
+        <div className="wrap mt-[var(--space-block)]"><div className="grid gap-[calc(var(--u)*3)] content-start max-w-[64rem]">{meta}</div></div>
       )}
 
       {related.length > 0 && (

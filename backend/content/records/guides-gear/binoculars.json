@@ -1,0 +1,59 @@
+{
+ "key": "guides-gear",
+ "slug": "binoculars",
+ "name": "Binoculars",
+ "kicker": null,
+ "summary": "In GTA 6, the Binoculars study animals for the wildlife compendium, scout robbery targets and spot secrets out at sea.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/guides/gear/binoculars",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "1 of 12",
+   "equipment"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "What does the Binoculars do in GTA 6?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The game says: \"Used to scope out far-off targets, including enemies and robbery locations. Can also be used to study an animal from a distance.\""
+    },
+    {
+     "t": "p",
+     "text": "Study animals for the wildlife compendium, scout robbery targets and spot secrets out at sea."
+    }
+   ]
+  },
+  {
+   "title": "How do you get the Binoculars?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "On the equipment slot of the weapon wheel from early Chapter 1."
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is the Binoculars in the GTA 6 Equipment list?",
+       "a": "Yes, number 1 of 12 in Progress > Equipment. See every tool."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

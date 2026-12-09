@@ -101,12 +101,14 @@ export default function App() {
   return (
     <BrowserRouter>
       <AudioProvider>
-        <Routes>
-          <Route element={<Layout />}>
-            <Route index element={<Home />} />
-            <Route path="*" element={<Resolver />} />
-          </Route>
-        </Routes>
+        <Layout>
+          {(location) => (
+            <Routes location={location}>
+              <Route index element={<Home />} />
+              <Route path="*" element={<Resolver />} />
+            </Routes>
+          )}
+        </Layout>
       </AudioProvider>
     </BrowserRouter>
   );

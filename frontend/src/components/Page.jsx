@@ -1,7 +1,8 @@
+import { Fragment } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Check, Lock } from "lucide-react";
 import { API } from "@/lib/api";
-import { CATS, SECTION_ICONS, slugify } from "@/lib/categories";
+import { CATS, SECTION_ICONS, TEMPLATE_ICONS, slugify } from "@/lib/categories";
 import { crumbsFor, sectionOf, siblings, tid } from "@/lib/routes";
 import { useProgress } from "@/lib/store";
 import { Credit, Crumbs, Status } from "@/components/kit";
@@ -14,28 +15,29 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
   const size = text.length <= 14 ? "d1" : text.length <= 30 ? "d2" : "d3";
   const blurb = lead === false ? null : lead || route.blurb;
   return (
-    <header data-testid="page-head">
+    <header className="head" data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
       <Crumbs items={[...crumbsFor(route, Boolean(tail)), ...(tail ? [[tail]] : [])]} />
-      <h1 className={`${size} mt-[calc(var(--u)*5)] max-w-[18ch]`} data-testid="page-title">
-        {text}{count != null && <span className="count count--lg align-top ml-3" data-testid="page-count">{count.toLocaleString()}</span>}
+      <h1 className={`${size} head__title split`} data-testid="page-title">
+        {text.split(/\s+/).filter(Boolean).map((word, i) => <Fragment key={i}><span className="w"><span style={{ "--w": i }}>{word}</span></span>{" "}</Fragment>)}{count != null && <span className="count count--lg align-top ml-3" data-testid="page-count">{count.toLocaleString()}</span>}
       </h1>
-      {blurb && <p className="lead mt-[calc(var(--u)*5)] max-w-[32ch]" data-testid="page-lead">{blurb}</p>}
+      {blurb && <p className="lead head__lead" data-testid="page-lead">{blurb}</p>}
       {children}
     </header>
   );
 };
 
-export const RouteCard = ({ route: r, small = false }) => {
-  const Icon = CATS[r.entity]?.icon || SECTION_ICONS[r.section];
+export const RouteCard = ({ route: r, small = false, feature = false }) => {
+  const Icon = CATS[r.entity]?.icon || TEMPLATE_ICONS[r.template] || SECTION_ICONS[r.section];
   return (
-    <Link to={r.path} className={`card card--hover h-full no-underline p-[calc(var(--u)*5)] ${small ? "gap-3" : "gap-[calc(var(--u)*7)]"}`} data-testid={`route-card-${tid(r.path)}`}>
-      <span className="flex items-center justify-between gap-3">
-        <Icon className="w-6 h-6 text-[var(--accent-2)]" aria-hidden="true" />
-        {r.count != null ? <span className="count count--lg">{r.count.toLocaleString()}</span> : r.status === "sheet" ? <Status value="unknown" label="Open sheet" /> : null}
+    <Link to={r.path} className={`card card--hover route-card ${feature ? "route-card--feature" : small ? "route-card--small" : ""}`} data-testid={`route-card-${tid(r.path)}`}>
+      <span className="flex items-start justify-between gap-3">
+        <span className="route-card__icon"><Icon aria-hidden="true" /></span>
+        {r.count != null ? <span className={feature ? "d2 grad-text tabular-nums" : "count count--lg"}>{r.count.toLocaleString()}</span>
+          : r.status === "sheet" ? <Status value="unknown" label="Open sheet" /> : <ArrowUpRight className="route-card__go" aria-hidden="true" />}
       </span>
       <span>
-        <span className="h3 !text-white block">{r.title}</span>
-        {r.blurb && <span className="xs mute block mt-1 line-clamp-2">{r.blurb}</span>}
+        <span className={feature ? "d3 block" : "h3 !text-white block"}>{r.title}</span>
+        {r.blurb && <span className={`${feature ? "sm soft mt-2" : "xs mute mt-1"} block line-clamp-2`}>{r.blurb}</span>}
       </span>
     </Link>
   );

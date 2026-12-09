@@ -1,0 +1,203 @@
+{
+ "key": "news-rumours",
+ "slug": "cyberleek-claims-a-near-complete-gta-6-xbox-build-is-online",
+ "name": "CyberLeek claims a near-complete GTA 6 Xbox build is online",
+ "kicker": null,
+ "summary": "CyberLeek, the persona behind earlier GTA 6 leaks, says it put a 209GB Xbox build of the game online by torrent on launch day, 19 November, minus the main executable, which it promises by 23 November. Outlets report the claim, but none has verified the files.",
+ "status": "speculative",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/news/cyberleek-claims-to-have-uploaded-a-near-complete-gta-6-xbox",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "CyberLeek says it released a November 2026 Xbox build",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Eurogamer quotes a CyberLeek statement declaring that the group has the complete November 2026 version of GTA 6 and is sending it out by torrent, with one exception: the main executable. VGC reports the site lists the download as \"XBOX BUILD 1.0.2.1 (NOV 2026)\" and that screenshots circulating on social media seem to show files from an Xbox development build."
+    },
+    {
+     "t": "p",
+     "text": "Eurogamer confirmed the site advertises a 209GB download but could not check that any real files exist. PC Gamer, citing comments on a Reddit post that has since been removed, puts the size at around 200GB. Without the executable, nobody can run the build."
+    },
+    {
+     "t": "p",
+     "text": "CyberLeek says the executable is on a countdown and will arrive on 23 November whatever happens. It adds that it will hand over the file sooner should its crypto token hit a $15 million market cap. PC Gamer lists the token at $1.83 million and IGN at $1.9 million, and IGN considers the target unlikely to be reached."
+    }
+   ]
+  },
+  {
+   "title": "What it means for players",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Nothing changes for the copy you already own. GTA 6 has launched on consoles, and on the PC question, Rockstar has not officially announced a PC port. GamesRadar notes the company has not even confirmed that one will happen. IGN says the console version aims for 30fps on every platform, yet base PS5 and Xbox Series X and S sometimes fall short of that target."
+    },
+    {
+     "t": "p",
+     "text": "CyberLeek claims the community will have the build running on PC within a week at far above 30fps. GamesRadar says the word emulated is probably wrong, because no solid Xbox Series X|S emulator exists, and that a recompiled PC version is the likelier route. It adds that a huge open world combined with ray traced lighting could make that harder than earlier examples."
+    },
+    {
+     "t": "p",
+     "text": "PC Gamer cautions that pirating software is against the law and that files from unfamiliar sources may hide malware. It also points out that the deleted Reddit comments put the leaked files near 200GB, which lines up roughly with the space the game takes up on console."
+    }
+   ]
+  },
+  {
+   "title": "Who has confirmed what",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "This is a reported claim, not a verified leak. Eurogamer, PC Gamer, IGN, VGC and GamesRadar all carry it, and PC Gamer says it has not yet seen anything confirming the build is real. GamesRadar says that early impressions from people in the hacking scene point towards the release being legitimate, while still urging scepticism."
+    },
+    {
+     "t": "p",
+     "text": "Rockstar and Take-Two have not commented on this release in the coverage. IGN notes that a recent full build would cut against the belief that CyberLeek only ever had an early development build."
+    }
+   ]
+  },
+  {
+   "title": "A leak tied to a crypto token",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "CyberLeek has been publishing GTA 6 material for months, and Take-Two has sent subpoenas to Discord in a hunt for those responsible. Rockstar called the August leaks heartbreaking for its team. In October, IGN says, CyberLeek threatened a build release at a $30 million market cap, then the memecoin crashed and the leaks seemed to stop."
+    },
+    {
+     "t": "p",
+     "text": "IGN and GamesRadar both describe the new effort as a crypto scheme. Figures on past profit differ: IGN cites about $270,000 cashed out in August, GamesRadar refers to a $250,000 grift, and Eurogamer says at least 200,000 pounds. IGN reports that fans are telling others to keep their money away from the token."
+    },
+    {
+     "t": "p",
+     "text": "The latest guilty plea over the 2022 Rockstar breach is a separate case and has no stated link to CyberLeek."
+    }
+   ]
+  },
+  {
+   "title": "What to watch after 23 November",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The next dated step is the executable, which CyberLeek says will be released on 23 November. If it appears and a PC version follows, Rockstar may feel pressure over its unannounced PC plans. GamesRadar cites rumours of an official port early in 2027 and notes that former Rockstar technical director Obbe Vermeij thinks an early release would suit the company."
+    },
+    {
+     "t": "p",
+     "text": "CyberLeek also says it will try for a PS5 build if the Xbox one cannot be made to work, though it calls that a fallback it expects not to need."
+    }
+   ]
+  },
+  {
+   "title": "Timeline",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "1 Aug 2026",
+       "text": "High-profile GTA 6 leaks begin; Take-Two later issues subpoenas"
+      },
+      {
+       "title": "1 Oct 2026",
+       "text": "CyberLeek threatens a build release tied to a $30 million market cap"
+      },
+      {
+       "title": "19 Nov 2026",
+       "text": "CyberLeek claims it uploaded the Xbox build without the executable"
+      },
+      {
+       "title": "23 Nov 2026",
+       "text": "Date CyberLeek set for releasing the executable"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What we don't know yet",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "No outlet has verified that the files are a genuine GTA 6 build."
+      },
+      {
+       "title": "The coverage predates 23 November, so it does not say whether the executable was released."
+      },
+      {
+       "title": "Nobody has shown the build can run on PC."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "209 GB Claimed Xbox build size"
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Claimed size",
+       "About 209GB (Eurogamer)"
+      ],
+      [
+       "Platform",
+       "Xbox build, November 2026"
+      ],
+      [
+       "Missing file",
+       "Main executable"
+      ],
+      [
+       "Promised date",
+       "23 November 2026"
+      ],
+      [
+       "Early trigger",
+       "$15 million token market cap"
+      ],
+      [
+       "Token value",
+       "$1.83M to $1.9M"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "@_Tom_Henderson_ on X",
+   "url": "https://x.com/_Tom_Henderson_/status/2123763087736230008"
+  },
+  {
+   "name": "Eurogamer",
+   "url": "https://www.eurogamer.net/cyberleek-gta-6-dev-build"
+  },
+  {
+   "name": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/"
+  },
+  {
+   "name": "IGN",
+   "url": "https://www.ign.com/articles/cyberleek-returns-for-gta-6-launch-to-reportedly-release-a-near-complete-xbox-build-threatens-to-release-the-games-executable-in-days"
+  },
+  {
+   "name": "VGC",
+   "url": "https://www.videogameschronicle.com/news/cyberleek-claims-to-release-development-build-of-gta-6/"
+  },
+  {
+   "name": "GamesRadar",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-could-come-from-hackers-before-rockstar-if-cyberleek-makes-good-on-its-latest-threat-this-community-will-have-it-emulated-inside-a-week/"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+import { ChevronDown } from "lucide-react";
+import { slugify } from "@/lib/categories";
+import { scrollToY } from "@/lib/fx";
+import { Credit, Status } from "@/components/kit";
+
+const TIER = /^[SABCD]$/;
+const sid = (s) => `rec-${slugify(s.title)}`;
+const jump = (id) => (ev) => {
+  ev.preventDefault();
+  const el = document.getElementById(id);
+  if (el) scrollToY(el.getBoundingClientRect().top + window.scrollY - 130);
+};
+
+const Rows = ({ items, ordered }) => (
+  <ol className={`rec-rows ${ordered ? "rec-rows--steps" : ""}`}>
+    {items.map((i, n) => (
+      <li key={`${i.title}-${n}`} className="rec-row">
+        {ordered && <span className="rec-row__n">{n + 1}</span>}
+        <span className="min-w-0 flex-1">
+          <span className="block font-medium text-white">{i.title}</span>
+          {i.text && <span className="sm soft block mt-1">{i.text}</span>}
+        </span>
+        {i.meta && <span className="rec-row__meta">{i.meta}</span>}
+      </li>
+    ))}
+  </ol>
+);
+
+const More = ({ n }) => (n ? <p className="xs mute m-0">+ {n} more at the source</p> : null);
+
+const Block = ({ b, id }) => {
+  if (b.t === "p") return <p className="body soft max-w-[62ch] m-0">{b.text}</p>;
+  if (b.t === "sub") return <h3 className="d4 mt-2">{b.text}</h3>;
+  if (b.t === "facts") return <dl className="grid gap-2 m-0 sm:grid-cols-2">{b.items.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>;
+  if (b.t === "list" || b.t === "steps") return <><Rows items={b.items} ordered={b.t === "steps"} /><More n={b.more} /></>;
+  if (b.t === "table") {
+    return (
+      <>
+        <div className="rec-table no-scrollbar">
+          <table>
+            <thead><tr>{b.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
+            <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{TIER.test(c) ? <span className={`rec-tier rec-tier--${c}`}>{c}</span> : c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <More n={b.more} />
+      </>
+    );
+  }
+  if (b.t === "groups") {
+    return (
+      <div className="grid gap-2">
+        {b.items.map((g, i) => (
+          <details key={g.name} className="rec-fold" open={i === 0}>
+            <summary data-testid={`${id}-group-${slugify(g.name)}`}><span className="font-medium">{g.name}</span><span className="count">{g.count}</span><ChevronDown aria-hidden="true" /></summary>
+            <ul className="rec-prices">{g.rows.map(([k, v]) => <li key={k}><span>{k}</span><b>{v}</b></li>)}</ul>
+          </details>
+        ))}
+      </div>
+    );
+  }
+  if (b.t === "qa") {
+    return (
+      <div className="grid gap-2">
+        {b.items.map((q, i) => (
+          <details key={q.q} className="rec-fold">
+            <summary data-testid={`${id}-question-${i}`}><span className="font-medium flex-1">{q.q}</span><ChevronDown aria-hidden="true" /></summary>
+            <p className="sm soft m-0 px-[calc(var(--u)*5)] pb-[calc(var(--u)*5)] max-w-[70ch]">{q.a}</p>
+          </details>
+        ))}
+      </div>
+    );
+  }
+  return null;
+};
+
+export const RecordMetrics = ({ rec }) =>
+  rec?.metrics?.length ? (
+    <div className="rec-metrics" data-testid="record-metrics">
+      {rec.metrics.map(([v, l]) => <div key={l} className="rec-metric"><span className="d3 grad-text">{v}</span><span className="xs mute uppercase tracking-[.08em] font-semibold">{l}</span></div>)}
+    </div>
+  ) : null;
+
+export const RecordNav = ({ rec }) =>
+  rec?.sections?.length > 1 ? (
+    <nav className="rec-nav no-scrollbar" aria-label="Sections of this record" data-testid="record-nav">
+      {rec.sections.map((s) => <a key={s.title} href={`#${sid(s)}`} onClick={jump(sid(s))} className="chip" data-testid={`record-nav-${slugify(s.title)}`}>{s.title}</a>)}
+    </nav>
+  ) : null;
+
+export const RecordSections = ({ rec }) =>
+  rec ? (
+    <div className="grid gap-[calc(var(--u)*3)]" data-testid="record-sections">
+      {rec.sections.map((s, n) => (
+        <section key={s.title} id={sid(s)} className="card rec-sec" data-testid={`record-section-${slugify(s.title)}`}>
+          <header className="flex items-baseline gap-3"><span className="rec-sec__n">{String(n + 1).padStart(2, "0")}</span><h2 className="h2">{s.title}</h2></header>
+          {s.blocks.map((b, i) => <Block key={i} b={b} id={sid(s)} />)}
+        </section>
+      ))}
+    </div>
+  ) : null;
+
+export const RecordSource = ({ rec }) =>
+  rec ? (
+    <div className="card p-[calc(var(--u)*5)] gap-3" data-testid="record-source">
+      <Status value={rec.status} testid="record-source-status" />
+      <p className="sm soft m-0">{rec.status === "speculative" ? "Reported, not confirmed. Treat everything on this record as a claim." : "Community-sourced record. It can be corrected over time."}</p>
+      <Credit source={rec.source} />
+      {(rec.credits || []).map((c) => <a key={c.url} className="credit" href={c.url} target="_blank" rel="noopener noreferrer">{c.name} · {c.licence}</a>)}
+      {rec.checked && <span className="xs mute">Checked {rec.checked}</span>}
+      {rec.sources?.length > 0 && (
+        <details className="rec-fold rec-fold--flat">
+          <summary data-testid="record-sources-toggle"><span className="xs font-semibold flex-1">Cited by the source ({rec.sources.length})</span><ChevronDown aria-hidden="true" /></summary>
+          <ul className="grid gap-2 list-none m-0 p-0 pt-2">{rec.sources.map((s) => <li key={s.url}><a className="credit" href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a></li>)}</ul>
+        </details>
+      )}
+    </div>
+  ) : null;

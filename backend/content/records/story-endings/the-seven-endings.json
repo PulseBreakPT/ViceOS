@@ -1,0 +1,161 @@
+{
+ "key": "story-endings",
+ "slug": "the-seven-endings",
+ "name": "The seven endings",
+ "kicker": null,
+ "summary": "GTA 6 has 7 endings. The best needs $2,000,000 in Family Savings, a maxed relationship, clean profiles and the right finale calls.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/endings",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "7",
+   "endings"
+  ],
+  [
+   "5",
+   "finale choices"
+  ],
+  [
+   "55",
+   "story choices"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Ready for the best ending?",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Family Savings in BuckMe $ Goal $2,000,000"
+      },
+      {
+       "title": "Relationship level Running on Empty Not So Hot Crazy in Love Hot Together"
+      },
+      {
+       "title": "Worse of the two criminal profiles Professional Hardened Violent Psycho Irredeemable"
+      },
+      {
+       "title": "Manual save before the last mission There is no saving during the finale."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Choices before the finale",
+   "blocks": [
+    {
+     "t": "sub",
+     "text": ""
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": ")"
+      }
+     ]
+    },
+    {
+     "t": "sub",
+     "text": ""
+    },
+    {
+     "t": "sub",
+     "text": ""
+    },
+    {
+     "t": "sub",
+     "text": ""
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "."
+      }
+     ]
+    },
+    {
+     "t": "sub",
+     "text": ""
+    },
+    {
+     "t": "p",
+     "text": "Fill in your save"
+    }
+   ]
+  },
+  {
+   "title": "Ending questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How many endings does GTA 6 have?",
+       "a": "7 ending scenes are documented. Rockstar has not given a number, and outlets count 4 to 7 depending on how they split the epilogues."
+      },
+      {
+       "q": "How do you get the best ending in GTA 6?",
+       "a": "Before the last mission: put $2,000,000 in BuckMe Family Savings, raise Jason and Lucia's relationship to Hot Together, and keep both criminal profiles at Professional or Hardened. Then pick the right finale route (reveal it above)."
+      },
+      {
+       "q": "Can you get every ending in GTA 6?",
+       "a": "Yes. After any ending the game sends you back to the final prompt, so you can replay the finale for the others. Make a manual save before the last mission anyway."
+      },
+      {
+       "q": "Does the criminal profile change the GTA 6 ending?",
+       "a": "Reportedly yes. A Psycho or Irredeemable profile is linked to a bad ending on one route, and the best ending is reported with clean profiles. Outlets disagree on the exact trigger."
+      },
+      {
+       "q": "What happens after the GTA 6 ending?",
+       "a": "You keep playing in free roam as both Jason and Lucia. The 100% checklist appears and challenges start unlocking cheats."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "VICE: Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+   "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+  },
+  {
+   "name": "Kotaku: Yes, you can keep playing GTA 6 after the credits roll",
+   "url": "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"
+  },
+  {
+   "name": "PC Gamer: GTA 6: Should you swim for it, or choose no surrender?",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings-end-of-the-road-swim-for-it-no-surrender/"
+  },
+  {
+   "name": "GTABase:: GTA 6 Final Mission Guide",
+   "url": "https://www.gtabase.com/gta-6/missions/the-end-of-the-road"
+  },
+  {
+   "name": "GTABase: mission guide",
+   "url": "https://www.gtabase.com/gta-6/missions/protective-custody"
+  },
+  {
+   "name": "GameSpot: Does GTA 6 Have Multiple Endings?",
+   "url": "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/"
+  },
+  {
+   "name": "The Big Lead: GTA 6 endings explained",
+   "url": "https://www.thebiglead.com/gta-6-endings-explained/"
+  },
+  {
+   "name": "ComicBook.com: Every Known Ending of GTA 6 Explained",
+   "url": "https://comicbook.com/gaming/list/every-known-ending-of-gta-6-explained-how-to-unlock-each-of-them/"
+  }
+ ]
+}

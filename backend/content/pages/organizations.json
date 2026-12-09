@@ -1,0 +1,48 @@
+{
+  "path": "/organizations",
+  "title": "Criminal Organizations",
+  "summary": "Cartels, syndicates and crews that work above street level.",
+  "status": "unknown",
+  "updated": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "status": "unknown",
+      "body": []
+    },
+    {
+      "heading": "Details",
+      "status": "unknown",
+      "body": []
+    }
+  ],
+  "sources": [],
+  "fields": [
+    "Type",
+    "Territory",
+    "Leader",
+    "Business",
+    "Allies",
+    "Rivals"
+  ],
+  "groups": [],
+  "records": [],
+  "record_template": {
+    "name": "",
+    "summary": "",
+    "status": "community",
+    "image": null,
+    "fields": {
+      "Type": "",
+      "Territory": "",
+      "Leader": "",
+      "Business": "",
+      "Allies": "",
+      "Rivals": ""
+    },
+    "source": {
+      "name": "",
+      "url": ""
+    }
+  }
+}

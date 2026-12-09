@@ -1,0 +1,290 @@
+{
+ "key": "reviews",
+ "slug": "launch-review-scores",
+ "name": "Launch review scores",
+ "kicker": null,
+ "summary": "GTA 6 scores 99 on Metacritic and 99 on OpenCritic, with 118 perfect scores at launch. The Metacritic user score is much lower, 5.7 out of 10, after a review-bomb.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/reviews",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "99",
+   "metacritic"
+  ],
+  [
+   "99",
+   "opencritic"
+  ],
+  [
+   "5.7",
+   "user score"
+  ],
+  [
+   "118",
+   "perfect scores"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "GTA 6 Metacritic and OpenCritic scores",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Score",
+      "Value",
+      "Checked",
+      "Source"
+     ],
+     "rows": [
+      [
+       "OpenCritic Top Critic Average 102 reviews, Mighty tier, 100% of critics recommend",
+       "99",
+       "26 Nov 2026",
+       "OpenCritic"
+      ],
+      [
+       "Metacritic Metascore (PS5) 152 critic reviews, all positive",
+       "99",
+       "26 Nov 2026",
+       "Metacritic"
+      ],
+      [
+       "Metacritic Metascore (Xbox Series X) 14 critic reviews",
+       "99",
+       "26 Nov 2026",
+       "Metacritic"
+      ],
+      [
+       "Metacritic user score (PS5) 122,199 ratings: 61,343 positive, 8,699 mixed, 52,157 negative",
+       "5.7",
+       "26 Nov 2026",
+       "Metacritic"
+      ],
+      [
+       "Perfect scores at launch Counted on launch day",
+       "118",
+       "18 Nov 2026",
+       "TechPowerUp"
+      ],
+      [
+       "OpenCritic at launch Bloomberg called it the best-reviewed video game ever",
+       "98",
+       "18 Nov 2026",
+       "Bloomberg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 review scores by outlet",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "13 of these 18 outlets gave a perfect score. All reviews went up on 18 Nov 2026."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Outlet",
+      "Score",
+      "Checked on"
+     ],
+     "rows": [
+      [
+       "GameSpot Tamoor Hussain",
+       "10/10",
+       "OpenCritic listing"
+      ],
+      [
+       "Game Informer Matt Miller",
+       "10/10",
+       "Review"
+      ],
+      [
+       "Push Square Sammy Barker",
+       "10/10",
+       "OpenCritic listing"
+      ],
+      [
+       "Destructoid Scott Duwe",
+       "10/10",
+       "Review"
+      ],
+      [
+       "Shacknews Bill Lavoy",
+       "10/10",
+       "OpenCritic listing"
+      ],
+      [
+       "Easy Allies Michael Huber",
+       "10/10",
+       "OpenCritic listing"
+      ],
+      [
+       "Eurogamer Chris Tapsell",
+       "5/5",
+       "OpenCritic listing"
+      ],
+      [
+       "GamesRadar+ Josh West",
+       "5/5",
+       "Review"
+      ],
+      [
+       "VGC Jordan Middler",
+       "5/5",
+       "Review"
+      ],
+      [
+       "The Guardian Keza MacDonald",
+       "5/5",
+       "Review"
+      ],
+      [
+       "TheGamer George Foster",
+       "5/5",
+       "Review"
+      ],
+      [
+       "Hardcore Gamer Adam Beck",
+       "5/5",
+       "OpenCritic listing"
+      ]
+     ],
+     "more": 6
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 user score and review-bomb timeline",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Before launch: Metacritic removes fake user reviews and holds new ones until at least 36 hours after release.",
+       "meta": "VGC"
+      },
+      {
+       "title": "18 Nov 2026: Critic reviews go live. Metacritic 99 and OpenCritic 98 on day one.",
+       "meta": "Bloomberg"
+      },
+      {
+       "title": "20 Nov 2026: User reviews open. The PS5 user score debuts at about 4.9.",
+       "meta": "Tech4Gamers"
+      },
+      {
+       "title": "23 Nov 2026: The user score climbs to 5.6 on 10,000+ ratings. Some fans hit back by review-bombing the Ocarina of Time remake.",
+       "meta": "VGC"
+      },
+      {
+       "title": "26 Nov 2026: 5.7 on 122,199 ratings, close to half of them negative.",
+       "meta": "Metacritic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 at The Game Awards",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "30 Nov 2026: GTA 6 is one of 30 games in round 1 of Players' Voice, the Game Awards prize decided only by fan votes.",
+       "meta": "Insider Gaming"
+      },
+      {
+       "title": "3 Dec 2026: GTA 6 reaches round 2 of Players' Voice, with ten games left.",
+       "meta": "My Nintendo News"
+      },
+      {
+       "title": "4 Dec 2026: The Game Awards adds a live set of GTA 6 music, billed as The Music of Grand Theft Auto VI, to the December 10 show (7:30 PM ET). The performers are not officially named yet.",
+       "meta": "Instant Gaming News"
+      },
+      {
+       "title": "7 Dec 2026: GTA 6 is in the final five of Players' Voice, with Pragmata, Resident Evil Requiem, Zelda: Ocarina of Time and Wuthering Waves. Each fan gets one vote in this last round. Voting closes December 9 and the winner is named at the show on December 10.",
+       "meta": "KeenGamer"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The winner is announced on 10 Dec 2026. See the eight other GTA 6 nominations."
+    }
+   ]
+  },
+  {
+   "title": "Review questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "What is the GTA 6 Metacritic score?",
+       "a": "99 on PS5 from 152 critic reviews and 99 on Xbox Series X, checked 26 Nov 2026."
+      },
+      {
+       "q": "What is the GTA 6 OpenCritic score?",
+       "a": "99, Top Critic Average, 102 reviews, Mighty tier, 100% of critics recommend. It opened at 98 on launch day."
+      },
+      {
+       "q": "Why is the GTA 6 user score so low?",
+       "a": "Players review-bombed it when user reviews opened on 20 November. It debuted near 4.9 and sat at 5.7 on 26 Nov 2026, with close to half of the ratings negative."
+      },
+      {
+       "q": "Is GTA 6 the best-reviewed game ever?",
+       "a": "Bloomberg called it the best-reviewed video game ever on launch day. Thurrott notes its Metascore of 99 ties The Legend of Zelda: Ocarina of Time."
+      },
+      {
+       "q": "When did GTA 6 reviews come out?",
+       "a": "18 Nov 2026, the day before the 19 November launch."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "OpenCritic",
+   "url": "https://opencritic.com/game/15398/grand-theft-auto-vi"
+  },
+  {
+   "name": "Metacritic",
+   "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+  },
+  {
+   "name": "TechPowerUp",
+   "url": "https://www.techpowerup.com/354998/gta-6-review-roundup-99-on-metacritic-and-118-perfect-scores"
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-18/-grand-theft-auto-vi-becomes-the-best-reviewed-video-game-ever"
+  },
+  {
+   "name": "VGC",
+   "url": "https://www.videogameschronicle.com/news/metacritic-has-already-had-to-remove-fake-gta-6-user-reviews/"
+  },
+  {
+   "name": "Tech4Gamers",
+   "url": "https://tech4gamers.com/gta-6-ocarina-of-time-review-bombing/"
+  },
+  {
+   "name": "VGC",
+   "url": "https://www.videogameschronicle.com/news/as-gta-6-gets-review-bombed-on-metacritic-gta-fans-have-started-review-bombing-ocarina-of-time-in-response/"
+  },
+  {
+   "name": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-game-awards-players-voice/"
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+  "project_title": "Grand Theft Auto VI Companion (Fan-Made / Unofficial) \u2014 SSS-Tier AAA Design System",
+  "design_philosophy": "Cinematic Hyper-Immersion meets High-Density Precision. Drawing inspiration directly from Rockstar's official Grand Theft Auto VI aesthetic: neon-drenched Vice City atmospheric dusk gradients, heavyweight condensed display typography (Big Shoulders Display 900), deep obsidian tactile glassmorphism, borderless soft-elevated geometry, and buttery 60 FPS compositor-only motion.",
+  "theme": "Dark Theme Only with 6 dynamic route-driven tonal themes (indigo, plum, blue, wine, teal, green) mapped to html[data-theme]",
+  "typography": {
+    "display_font": "Big Shoulders Display, Arial Narrow, sans-serif",
+    "text_font": "Lexend, Helvetica Neue, Arial, sans-serif",
+    "hierarchy": {
+      "d1": {
+        "tag": "h1 / hero titles",
+        "desktop": "calc(var(--u) * 28)",
+        "mobile": "calc(var(--u) * 16)",
+        "weight": "900",
+        "casing": "uppercase",
+        "line_height": "0.9",
+        "letter_spacing": "0.005em",
+        "color": "var(--cream)",
+        "usage": "Main hero banner, cinematic section anchors (never exceed text-6xl ceiling)"
+      },
+      "d2": {
+        "tag": "h2 / major chapter heads",
+        "desktop": "calc(var(--u) * 17)",
+        "mobile": "calc(var(--u) * 11)",
+        "weight": "900",
+        "casing": "uppercase",
+        "line_height": "0.95",
+        "color": "var(--cream)",
+        "usage": "Major section heads, big synopsis headers, figure totals"
+      },
+      "d3": {
+        "tag": "h3 / feature card titles",
+        "desktop": "calc(var(--u) * 9.5)",
+        "mobile": "calc(var(--u) * 7.5)",
+        "weight": "900",
+        "casing": "uppercase",
+        "line_height": "0.95",
+        "color": "var(--cream)",
+        "usage": "Card titles, drawer titles, modal heads"
+      },
+      "d4": {
+        "tag": "eyebrow / section kicker",
+        "desktop": "calc(var(--u) * 4.8)",
+        "mobile": "calc(var(--u) * 4.2)",
+        "weight": "800",
+        "casing": "uppercase",
+        "letter_spacing": "0.14em",
+        "line_height": "1",
+        "color": "var(--accent-2)",
+        "usage": "Section kickers, category chips, overlines"
+      },
+      "lead": {
+        "tag": "lead subtitle paragraph",
+        "desktop": "calc(var(--u) * 7.5)",
+        "mobile": "calc(var(--u) * 6.5)",
+        "weight": "500",
+        "line_height": "1.25",
+        "color": "var(--accent-1)",
+        "usage": "Hero and major section descriptive narrative"
+      },
+      "h2": {
+        "tag": "section title standard",
+        "desktop": "calc(var(--u) * 7.5)",
+        "mobile": "calc(var(--u) * 6)",
+        "weight": "600",
+        "line_height": "1.15",
+        "color": "var(--t-200)",
+        "usage": "Section heads with count chips"
+      },
+      "h3": {
+        "tag": "card title standard",
+        "desktop": "calc(var(--u) * 5.2)",
+        "mobile": "calc(var(--u) * 4.8)",
+        "weight": "600",
+        "line_height": "1.25",
+        "color": "var(--t-200)",
+        "usage": "Catalog entity titles, list titles"
+      },
+      "body": {
+        "desktop": "calc(var(--u) * 4.2)",
+        "mobile": "calc(var(--u) * 4)",
+        "weight": "400",
+        "line_height": "1.45",
+        "color": "#ffffff",
+        "usage": "Paragraphs, guide steps, encyclopedia entries"
+      },
+      "sm": {
+        "desktop": "calc(var(--u) * 3.6)",
+        "mobile": "calc(var(--u) * 3.4)",
+        "color": "var(--t-250)",
+        "usage": "Card summaries, metadata, secondary stats"
+      },
+      "xs": {
+        "desktop": "calc(var(--u) * 3.0)",
+        "mobile": "calc(var(--u) * 2.8)",
+        "color": "var(--t-300)",
+        "usage": "Badges, timestamps, source credits"
+      }
+    }
+  },
+  "colors": {
+    "core_palette": {
+      "ink": "#0c0d1b",
+      "cream": "#fff9cb",
+      "cream_2": "#ebe5b7",
+      "pure_white": "#ffffff"
+    },
+    "route_themes": {
+      "indigo": {
+        "surface_base": "linear-gradient(189deg, #1f1f38 .55%, #18182d 30.38%, #111222 65.19%, #0c0d1b 100%)",
+        "accent_primary": "#ffb2c6",
+        "accent_primary_hover": "#fc97b1",
+        "accent_secondary": "#adb5ff",
+        "accent_secondary_hover": "#929cfc",
+        "gradient_trio": "radial-gradient(62.79% 100% at 50% 0%, #ffdf80 0%, #f4717c 50%, #e963c7 100%)",
+        "card_bg": "#1f1f38",
+        "card_hover_bg": "#252644"
+      },
+      "plum": {
+        "surface_base": "linear-gradient(189deg, #2d1f36 .55%, #1e1728 30.38%, #16111f 65.19%, #0f0c1a 100%)",
+        "accent_primary": "#ffd4a8",
+        "accent_primary_hover": "#ffc080",
+        "accent_secondary": "#ffc2d0",
+        "accent_secondary_hover": "#ef8fb6",
+        "gradient_trio": "radial-gradient(62.79% 100% at 50% 0%, #ffff99 0%, #f5899b 50%, #e963bc 100%)"
+      },
+      "blue": {
+        "surface_base": "linear-gradient(189deg, #16203f .55%, #151732 30.38%, #111127 65.19%, #0d0c1a 100%)",
+        "accent_primary": "#ffc5b8",
+        "accent_primary_hover": "#fcae9c",
+        "accent_secondary": "#b8e8ff",
+        "accent_secondary_hover": "#9cddfc",
+        "gradient_trio": "radial-gradient(62.79% 100% at 50% 0%, #99ccff 0%, #9b89f5 50%, #d263e9 100%)"
+      },
+      "wine": {
+        "surface_base": "linear-gradient(189deg, #321532 .55%, #251229 30.38%, #1b0e1e 65.19%, #110b18 100%)",
+        "accent_primary": "#e9c2ff",
+        "accent_primary_hover": "#dda6fc",
+        "accent_secondary": "#fddda1",
+        "accent_secondary_hover": "#f9d186",
+        "gradient_trio": "radial-gradient(62.79% 100% at 50% 0%, #ffcc99 0%, #f59289 50%, #e9639b 100%)"
+      },
+      "teal": {
+        "surface_base": "linear-gradient(189deg, #142242 .55%, #161733 30.38%, #111126 65.19%, #0d0c1a 100%)",
+        "accent_primary": "#e6ffa3",
+        "accent_primary_hover": "#d6f485",
+        "accent_secondary": "#cebff8",
+        "accent_secondary_hover": "#baa6f2",
+        "gradient_trio": "radial-gradient(62.79% 100% at 50% 0%, #99ffaa 0%, #89f5e3 50%, #799fec 100%)"
+      },
+      "green": {
+        "surface_base": "linear-gradient(189deg, #142e25 .55%, #0f1e1d 30.38%, #0d1516 65.19%, #071012 100%)",
+        "accent_primary": "#ffdf9e",
+        "accent_primary_hover": "#fbd383",
+        "accent_secondary": "#f0ff9e",
+        "accent_secondary_hover": "#e9fb83",
+        "gradient_trio": "radial-gradient(62.79% 100% at 50% 0%, #eeff99 0%, #f5c089 50%, #f47187 100%)"
+      }
+    },
+    "status_certainty": {
+      "official": {
+        "text": "#e6ffa3",
+        "bg": "rgba(230, 255, 163, 0.14)",
+        "dot": "#e6ffa3",
+        "glow": "0 0 10px #e6ffa3"
+      },
+      "community": {
+        "text": "#adb5ff",
+        "bg": "rgba(173, 181, 255, 0.14)",
+        "dot": "#adb5ff",
+        "glow": "0 0 10px #adb5ff"
+      },
+      "speculative": {
+        "text": "#ffd4a8",
+        "bg": "rgba(255, 212, 168, 0.14)",
+        "dot": "#ffd4a8",
+        "glow": "0 0 10px #ffd4a8"
+      },
+      "unknown": {
+        "text": "#b1a1e8",
+        "bg": "rgba(177, 161, 232, 0.14)",
+        "dot": "#b1a1e8",
+        "glow": "0 0 10px #b1a1e8"
+      }
+    }
+  },
+  "surface_and_depth": {
+    "philosophy": "Borderless, rounded, soft-elevated geometry. Strict anti-pattern: No harsh 1px solid borders on cards or primary surfaces. Depth is established exclusively via subtle tonal contrast, layered ambient occlusion shadows, inner top specular highlights, and optical blur.",
+    "card_hierarchy": {
+      "hero_card": {
+        "radius": "var(--radius-lg)",
+        "elevation": "0 30px 90px rgba(0,0,0,0.65), 0 8px 24px rgba(0,0,0,0.45)",
+        "surface": "var(--t-800)",
+        "hover": "translateY(-6px) scale(1.008)",
+        "specular_inner": "inset 0 1px 1px 0 rgba(255, 255, 255, 0.08)"
+      },
+      "feature_card": {
+        "radius": "var(--radius)",
+        "elevation": "0 18px 48px rgba(0,0,0,0.5), 0 4px 12px rgba(0,0,0,0.3)",
+        "surface": "var(--t-750)",
+        "hover": "translateY(-4px)",
+        "specular_inner": "inset 0 1px 0 0 rgba(255, 255, 255, 0.05)"
+      },
+      "standard_card": {
+        "radius": "var(--radius)",
+        "elevation": "0 12px 36px rgba(0,0,0,0.42)",
+        "surface": "var(--t-750)",
+        "hover": "translateY(-3px)",
+        "specular_inner": "none"
+      },
+      "compact_card": {
+        "radius": "var(--radius)",
+        "elevation": "0 6px 18px rgba(0,0,0,0.3)",
+        "surface": "var(--t-750)",
+        "hover": "translateY(-2px)"
+      },
+      "row_card": {
+        "radius": "calc(var(--radius) * 0.8)",
+        "elevation": "0 4px 14px rgba(0,0,0,0.25)",
+        "surface": "var(--t-750)",
+        "hover": "translateX(4px)"
+      }
+    },
+    "glass_rules": {
+      "scrim": "background: color-mix(in srgb, var(--t-950) 82%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);",
+      "dock_and_audio": "background: color-mix(in srgb, var(--t-750) 84%, transparent); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); box-shadow: 0 16px 50px rgba(0,0,0,0.6);",
+      "rail_nav": "background: color-mix(in srgb, var(--t-800) 80%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 8px 32px rgba(0,0,0,0.45);",
+      "prohibition": "DO NOT use transparent backgrounds for dropdowns, tooltips, or popovers. Headers must never be raw transparent; use layered veil gradient."
+    },
+    "glow_rules": {
+      "button_hover": "0 0 24px color-mix(in srgb, var(--accent-1) 32%, transparent), 0 0 60px color-mix(in srgb, var(--accent-1) 22%, transparent)",
+      "badge_glow": "0 0 12px var(--accent-1)",
+      "active_pill": "0 0 18px color-mix(in srgb, var(--accent-2) 30%, transparent)"
+    }
+  },
+  "breakpoints_and_responsive_system": {
+    "scale": {
+      "mobile_sm_360": {
+        "unit": "3.6px",
+        "gutter": "calc(var(--u) * 6)",
+        "header_h": "calc(var(--u) * 20)",
+        "max_w": "100%",
+        "cols": "1 col standard, 2 col dense for figures / compact chips"
+      },
+      "tablet_768": {
+        "unit": "4.2px",
+        "gutter": "calc(var(--u) * 12)",
+        "header_h": "calc(var(--u) * 24)",
+        "max_w": "720px",
+        "cols": "2 col grids, 3 col mini-cards"
+      },
+      "laptop_1024": {
+        "unit": "4.6px",
+        "gutter": "calc(var(--u) * 18)",
+        "header_h": "calc(var(--u) * 26)",
+        "max_w": "1280px",
+        "cols": "3-4 col grids, sticky sidebars enabled"
+      },
+      "desktop_1440": {
+        "unit": "clamp(3.5px, 0.278vw, 6.4px)",
+        "gutter": "calc(var(--u) * 22)",
+        "header_h": "calc(var(--u) * 26)",
+        "max_w": "1480px",
+        "cols": "4 col catalogs, 12 col asymmetric layouts"
+      },
+      "ultrawide_1920": {
+        "unit": "5.4px",
+        "gutter": "calc(var(--u) * 28)",
+        "header_h": "calc(var(--u) * 28)",
+        "max_w": "1680px",
+        "cols": "Content centered with generous margin and immersive atmospheric wings"
+      }
+    },
+    "touch_targets": {
+      "minimum_target_size": "44px by 44px (calc(var(--u) * 11) ensures >=44px across all screens)",
+      "spacing_between_taps": "minimum 8px gap",
+      "mobile_nav": "Fixed top header with quick action search + burger opening SSS-tier full screen drawer + sticky bottom audio bar"
+    }
+  },
+  "motion_and_60fps_performance": {
+    "golden_rule": "60 FPS GUARANTEED: Only animate 'transform' and 'opacity'. NEVER animate width, height, top, left, margin, or layout-triggering properties.",
+    "easing": {
+      "cinematic_ease": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "snappy_ease": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "spring_subtle": {
+        "type": "spring",
+        "stiffness": 380,
+        "damping": 30
+      }
+    },
+    "compositor_rules": {
+      "blur_budget": "Only 3 blur layers on screen simultaneously: Header veil, Scrim overlay (when open), and Floating dock/audio-bar. Cards must use solid color-mix instead of backdrop-filter to prevent GPU stalls.",
+      "will_change": "Use sparingly on active dragging map canvas or open modals, never on repeating list cards.",
+      "hardware_acceleration": "translate3d(0,0,0) or isolate isolation for layered composite trees."
+    },
+    "interaction_specs": {
+      "card_hover": {
+        "css": "transform: translateY(-4px); transition: transform 0.4s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.4s ease-out, background-color 0.3s ease;",
+        "media_zoom": "transform: scale(1.05); transition: transform 0.8s cubic-bezier(0.32, 0.72, 0, 1);"
+      },
+      "button_press": {
+        "active_transform": "transform: scale(0.96); transition: transform 0.15s ease-out;"
+      },
+      "page_entrance": {
+        "stagger_interval": "0.04s per item (max 10 items staggered = 0.4s total)",
+        "reveal_animation": "initial: { opacity: 0, y: 20 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, ease: [0.32, 0.72, 0, 1] }"
+      },
+      "number_gauges": {
+        "gauge_animation": "stroke-dashoffset transition: 1.2s cubic-bezier(0.32, 0.72, 0, 1)",
+        "meter_bar": "transform-origin: left; transition: transform 0.8s cubic-bezier(0.32, 0.72, 0, 1)"
+      },
+      "smooth_scroll": {
+        "lenis_params": "{ duration: 1.1, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), orientation: 'vertical', smoothWheel: true }"
+      },
+      "reduced_motion": {
+        "behavior": "When html[data-motion='off'] or prefers-reduced-motion: reduce is true, animation duration = 0.001s, transforms = none, instant view state."
+      }
+    }
+  },
+  "structure_and_hierarchy_spec": {
+    "page_head_anatomy": {
+      "elements_order": [
+        "1. Breadcrumbs (Crumbs) with slash dividers & data-testid='breadcrumbs'",
+        "2. Main Heading (PageTitle) in Big Shoulders Display 900 uppercase with optional Count Badge (.count--lg)",
+        "3. Lead blurb (.lead) in accent-1 with balanced text wrapping (max 32ch)",
+        "4. Action Row / Filter Segments / Platform toggles (inline-flex pill controls)"
+      ],
+      "spacing": "padding-top: calc(var(--header-h) + var(--u) * 10); margin-bottom: calc(var(--u) * 10);"
+    },
+    "section_head_anatomy": {
+      "elements_order": [
+        "1. Eyebrow kicker (.d4)",
+        "2. Section title (.h2 or .d2) with integrated counter chip",
+        "3. Nav link with .icon-btn (ArrowRight / Chevrons)"
+      ],
+      "spacing": "margin-bottom: calc(var(--u) * 6);"
+    },
+    "max_content_widths": {
+      "narrative_reading": "64ch",
+      "encyclopedia_detail": "920px",
+      "full_catalog_grid": "1540px",
+      "interactive_map": "100vw (fullscreen edge-to-edge)"
+    }
+  },
+  "image_urls": {
+    "policy": "Official Rockstar Games images only, loaded from rockstargames.com through the app's rs() helper and the /api/official payload. No stock or third-party imagery anywhere in the product."
+  },
+  "instructions_to_main_agent": [
+    "1. Preserve ALL existing route structures, data-testids, CSS variable names (--u, --gutter, --radius, --fs-*, --t-*, --accent-*, --g*), and core utilities.",
+    "2. Maintain strict dark-theme immersion: Never introduce flat stark white page backgrounds. Text contrast must adhere to WCAG AA / APCA guidelines using var(--cream), #ffffff, and tinted soft tones.",
+    "3. Apply card elevation using borderless techniques: do not add 1px harsh borders around cards. Use subtle surface shading (var(--t-750) to var(--t-700) on hover) and layered ambient box-shadows.",
+    "4. Ensure header and overlays have non-transparent tinted backgrounds. Scrim and overlays must use high blur (16px) with deep alpha (80%+ ink color) so under-content is illegible and focus is locked.",
+    "5. When updating or refining layout components, keep all data-testid attributes intact so automated verifiers and testing suites pass without regression.",
+    "6. Check mobile responsiveness: on viewports <= 640px, ensure touch targets are >= 44px, grids drop smoothly to single/two-column flows, and horizontal rail scrollers maintain smooth snap physics.",
+    "7. For animations, rely on Framer Motion's whileInView and MotionConfig with reducedMotion='user'. Only modify opacity and translate transforms to preserve 60 fps."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do NOT use default 'Inter' or generic system fonts for display headers. Use Big Shoulders Display 900 for punchy cinematic impact and Lexend for body readability.",
+    "Never create completely transparent floating menus, headers, or modal layers. They must have backdrops and tinted fills.",
+    "Ensure all buttons have dedicated hover, active, and keyboard focus-visible states with noticeable glow or lift.",
+    "All interactive and key informational elements MUST include kebab-case data-testid attributes.",
+    "Avoid AI slop: no flat gradients over whole screens, no uniform boxes, no artificial emojis used as UI icons (use Lucide React icons exclusively)."
+  ]
+}

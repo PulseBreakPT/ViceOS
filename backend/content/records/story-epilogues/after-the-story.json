@@ -1,0 +1,259 @@
+{
+ "key": "story-epilogues",
+ "slug": "after-the-story",
+ "name": "After the story",
+ "kicker": null,
+ "summary": "After the credits, GTA 6 drops you back into free roam before the finale, with cheats and the 100% checklist unlocked.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/guides/after-the-story",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "35",
+   "lines on the 100% list"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Back in free roam",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Save before the finale",
+       "text": "A spare file lets you change your mind later.",
+       "meta": "How to save"
+      },
+      {
+       "title": "Expect a rewind, not an epilogue",
+       "text": "You return to the moment before the last mission."
+      },
+      {
+       "title": "Keep everything you earned",
+       "text": "Your progress carries over into free roam after the credits."
+      },
+      {
+       "title": "Replay the finale for other endings",
+       "text": "The finale marker stays on the map.",
+       "meta": "Multiple endings Show spoiler"
+      },
+      {
+       "title": "Stop worrying about the relationship meter",
+       "text": "It locks after the story, so crime cannot change your ending."
+      },
+      {
+       "title": "Don't wait for New Game Plus",
+       "meta": "There is none. A new game starts from zero."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unlock cheats",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Open Progress, then Cheats",
+       "text": "The tab shows up at the far right after the story."
+      },
+      {
+       "title": "Hover a locked cheat",
+       "text": "Each cheat tells you which challenge unlocks it.",
+       "meta": "All cheats"
+      },
+      {
+       "title": "Enter codes on the phone",
+       "text": "Then press the D-pad code. A pop-up confirms it.",
+       "meta": "Press D-pad Up then Hold L1 + R1"
+      },
+      {
+       "title": "Try the free story cheats first",
+       "text": "$250,000, Unlimited Focus and Cycle Weather only need the ending.",
+       "meta": "Cheat list"
+      },
+      {
+       "title": "Keep a clean save for trophies",
+       "text": "Any cheat turns off saving and trophies for that session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chase 100%",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Open Progress, Stats, 100% Completion",
+       "text": "The checklist only appears after the credits.",
+       "meta": "100% tracker"
+      },
+      {
+       "title": "Trust your earlier progress",
+       "text": "Everything you did before the finale already counts."
+      },
+      {
+       "title": "Work through all 35 lines",
+       "text": "Three groups: story and tasks, activities, discovery.",
+       "meta": "100% tracker"
+      },
+      {
+       "title": "Finish 70 challenges",
+       "text": "They count for 100% and unlock cheats too.",
+       "meta": "Challenges"
+      },
+      {
+       "title": "Scan cars, animals and weapons",
+       "text": "Discovery needs 200 vehicles, 100 animals and 50 weapons."
+      },
+      {
+       "title": "Clear gang ops and fence loot",
+       "text": "Story and Tasks also counts robberies and fenced goods.",
+       "meta": "Robberies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trophies and Strangers left",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Finish your Strangers and Freaks",
+       "text": "Strands that aren't missable stay open after the story.",
+       "meta": "Side missions"
+      },
+      {
+       "title": "Count only qualifying strands",
+       "text": "The trophy needs 8 specific strands, not any 8.",
+       "meta": "Strangers trophy"
+      },
+      {
+       "title": "Watch for late follow-up texts",
+       "text": "Some quest givers call back weeks later in game time."
+      },
+      {
+       "title": "Reach 100% for A Long Road",
+       "text": "Clearing the full checklist pops this trophy.",
+       "meta": "A Long Road"
+      },
+      {
+       "title": "Plan past 100% for platinum",
+       "text": "Strangers, story and stunt trophies sit outside the list.",
+       "meta": "All trophies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What stays lost",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Finished story missions cannot be replayed",
+       "text": "There's no replay menu. Only the finale comes back.",
+       "meta": "Mission replay"
+      },
+      {
+       "title": "Expired hourglass jobs stay gone",
+       "text": "They close for good but block no trophy or 100%."
+      },
+      {
+       "title": "Earlier chapter missables stay missed",
+       "text": "The rewind only goes back to just before the finale.",
+       "meta": "Chapter planner"
+      },
+      {
+       "title": "Nothing on the 100% list is missable",
+       "text": "Every checklist line can be finished in free roam."
+      },
+      {
+       "title": "No new story arcs after the credits",
+       "text": "The world stays frozen at the point before the finale."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Can you play as both Jason and Lucia after the story?",
+       "a": "Yes. Both go back out into Vice City together, the same as before the finale."
+      },
+      {
+       "q": "Should you clear the map before the final mission?",
+       "a": "No need. Side content, collectibles and the 100% list stay open after the credits. Only timed jobs and earlier chapter missables close before then, see the chapter planner."
+      },
+      {
+       "q": "Do cheats carry over to a new save?",
+       "a": "No. Starting a new game locks cheats again, and unlock progress does not move between save files. See all cheats."
+      },
+      {
+       "q": "Does 100% completion include every Strangers and Freaks mission?",
+       "a": "No. Most side questlines are not on the in-game list, which PowerPyx puts at about 60% of everything in the game. Track the rest under side missions."
+      },
+      {
+       "q": "Is GTA 6 Online out yet?",
+       "a": "No. GTA 6 launched as a single-player game and Rockstar has not announced an online mode or a date. Updates go on our GTA 6 Online tracker."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ayther: GTA 6: Peut on continuer de jouer après la fin? New game Plus?",
+   "url": "https://ayther.fr/gta-6-peut-on-continuer-a-jouer-apres-la-fin/"
+  },
+  {
+   "name": "GGRecon: GTA 6 is single-player only at launch, with no online yet",
+   "url": "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/"
+  },
+  {
+   "name": "Kotaku: Yes, you can keep playing GTA 6 after the credits roll",
+   "url": "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"
+  },
+  {
+   "name": "PC Gamer: GTA 6 a story mission: Should you swim for it, or choose no surrender?",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings-end-of-the-road-swim-for-it-no-surrender/"
+  },
+  {
+   "name": "TweakTown: GTA 6 has 61 cheats, but you'll have to beat the story before using any of them",
+   "url": "https://www.tweaktown.com/news/114769/gta-6-has-61-cheats-but-youll-have-to-beat-the-story-before-using-any-of-them/index.html"
+  },
+  {
+   "name": "Vice: Can you replay missions in GTA 6?",
+   "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+  },
+  {
+   "name": "Insider Gaming: GTA 6 doesn't allow you to replay story missions",
+   "url": "https://insider-gaming.com/gta-6-doesnt-allow-you-to-replay-story-missions/"
+  },
+  {
+   "name": "Dexerto: GTA 6 cheat codes",
+   "url": "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  }
+ ]
+}

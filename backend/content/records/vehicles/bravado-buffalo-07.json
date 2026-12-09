@@ -1,0 +1,564 @@
+{
+ "key": "vehicles",
+ "slug": "bravado-buffalo-07",
+ "name": "'07 Bravado Buffalo",
+ "kicker": null,
+ "summary": "The '07 Bravado Buffalo is a sedan that shows up in the mission, and you can grab one at 5 fixed parking spots.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/vehicles/bravado-buffalo-07",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "Sedans",
+   "class"
+  ],
+  [
+   "Bravado",
+   "maker"
+  ],
+  [
+   "5.4/10",
+   "acceleration"
+  ],
+  [
+   "$8,000",
+   "registration"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Specifications",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Car"
+      ],
+      [
+       "Class",
+       "Sedans"
+      ],
+      [
+       "Manufacturer",
+       "Bravado"
+      ],
+      [
+       "Seats",
+       "4"
+      ],
+      [
+       "Drive",
+       "RWD"
+      ],
+      [
+       "Registration",
+       "$8,000"
+      ],
+      [
+       "Real life",
+       "Dodge Charger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stats",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Ranks 6 of 29 base-model sedans, overall score 5.0/10. Best: Ocelot Jugular at 6.5. Full ranking"
+    }
+   ]
+  },
+  {
+   "title": "Where it ranks",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "List",
+      "Tier",
+      "Place"
+     ],
+     "rows": [
+      [
+       "Fastest cars",
+       "B",
+       "#49 of 128"
+      ],
+      [
+       "Fastest accelerating cars",
+       "B",
+       "#66 of 128"
+      ],
+      [
+       "Best handling cars",
+       "B",
+       "#48 of 128"
+      ],
+      [
+       "Best off-road cars",
+       "A",
+       "#28 of 128"
+      ],
+      [
+       "Strongest cars",
+       "S",
+       "#8 of 128"
+      ],
+      [
+       "Cheapest cars to register",
+       "B",
+       "#46 of 125"
+      ],
+      [
+       "Fastest vehicles",
+       "B",
+       "#162 of 440"
+      ],
+      [
+       "Fastest accelerating vehicles",
+       "B",
+       "#230 of 440"
+      ],
+      [
+       "Best handling vehicles",
+       "B",
+       "#160 of 440"
+      ],
+      [
+       "Best off-road vehicles",
+       "A",
+       "#118 of 440"
+      ],
+      [
+       "Strongest vehicles",
+       "A",
+       "#122 of 440"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to get it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Steal",
+       "text": "Steal from traffic or parking, then register it. 5 fixed parking spots.",
+       "meta": "Vice City, Vice-Dale County: At the roadside."
+      },
+      {
+       "title": "Other",
+       "meta": "Appears in the mission."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where it can be parked",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The '07 Bravado Buffalo can be parked at these spots, but it is not always there."
+    },
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Ambrosia, by Big Joe's Auto Glow"
+      },
+      {
+       "title": "Casinoland, by Billie Bob's"
+      },
+      {
+       "title": "Decor District, by Vice Noveltease"
+      },
+      {
+       "title": "Gellhorn, by Gellhorn International Raceway"
+      },
+      {
+       "title": "Southside, by Ubermacht Dealership"
+      },
+      {
+       "title": "Tisha-Wocka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where to mod it",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "'07 Bravado Buffalo: a Tuner car. Its specialist shop unlocks its exclusive parts."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Vice Auto Customs Vice City",
+       "meta": "On the map"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parts and prices",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "56 parts, $115 to $2,625."
+    },
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Front bumpers",
+       "count": 5,
+       "rows": [
+        [
+         "High Angled Canards",
+         "$215"
+        ],
+        [
+         "Winged Double Canards",
+         "$320"
+        ],
+        [
+         "Single Bash Bar",
+         "$370"
+        ],
+        [
+         "Street Canards",
+         "$395"
+        ],
+        [
+         "Double Bash Bar",
+         "$425"
+        ]
+       ]
+      },
+      {
+       "name": "Rear bumpers",
+       "count": 2,
+       "rows": [
+        [
+         "Single Rear Bash Bar",
+         "$370"
+        ],
+        [
+         "Double Rear Bash Bars",
+         "$425"
+        ]
+       ]
+      },
+      {
+       "name": "Spoilers",
+       "count": 6,
+       "rows": [
+        [
+         "Small Ducktail",
+         "$230"
+        ],
+        [
+         "Large Ducktail",
+         "$245"
+        ],
+        [
+         "Custom Spoiler",
+         "$305"
+        ],
+        [
+         "Angled Wing",
+         "$410"
+        ],
+        [
+         "Lipped Wing",
+         "$530"
+        ],
+        [
+         "Race Wing",
+         "$665"
+        ]
+       ]
+      },
+      {
+       "name": "Splitters",
+       "count": 4,
+       "rows": [
+        [
+         "Custom Splitter",
+         "$315"
+        ],
+        [
+         "Standard Splitter",
+         "$345"
+        ],
+        [
+         "Curved Winged Splitter",
+         "$450"
+        ],
+        [
+         "Splitter w/ Bolted Winglets",
+         "$510"
+        ]
+       ]
+      },
+      {
+       "name": "Diffusers",
+       "count": 2,
+       "rows": [
+        [
+         "Street Diffuser",
+         "$375"
+        ],
+        [
+         "Curved Bolt-on Diffuser",
+         "$540"
+        ]
+       ]
+      },
+      {
+       "name": "Side skirts",
+       "count": 6,
+       "rows": [
+        [
+         "Standard Skirts",
+         "$210"
+        ],
+        [
+         "Custom Skirts",
+         "$230"
+        ],
+        [
+         "Curved Skirt",
+         "$265"
+        ],
+        [
+         "Winged Skirts",
+         "$290"
+        ],
+        [
+         "Square Winged Skirts",
+         "$310"
+        ],
+        [
+         "Skirts w/ Bolted Splitter Element",
+         "$380"
+        ]
+       ]
+      },
+      {
+       "name": "Hoods",
+       "count": 2,
+       "rows": [
+        [
+         "Performance Hood",
+         "$500"
+        ],
+        [
+         "Hood Scoop",
+         "$650"
+        ]
+       ]
+      },
+      {
+       "name": "Roof",
+       "count": 10,
+       "rows": [
+        [
+         "Roof Rails",
+         "$115"
+        ],
+        [
+         "Rail Mounted Roof Bars",
+         "$120"
+        ],
+        [
+         "Modern Roof Bars",
+         "$165"
+        ],
+        [
+         "Retro Roof Bars w/ Planks",
+         "$190"
+        ],
+        [
+         "Bolted Retro Roof Bars w/ Planks",
+         "$195"
+        ],
+        [
+         "Piped Roof Rack",
+         "$200"
+        ],
+        [
+         "Low Profile Roof Scoop",
+         "$210"
+        ],
+        [
+         "Square Roof Scoop",
+         "$240"
+        ],
+        [
+         "Roof Box",
+         "$300"
+        ],
+        [
+         "Curved Roof Scoop",
+         "$315"
+        ]
+       ]
+      },
+      {
+       "name": "Exhausts",
+       "count": 3,
+       "rows": [
+        [
+         "Small Bore Exhaust",
+         "$300"
+        ],
+        [
+         "Street Exhaust",
+         "$540"
+        ],
+        [
+         "Tuner Exhaust",
+         "$570"
+        ]
+       ]
+      },
+      {
+       "name": "Towing",
+       "count": 2,
+       "rows": [
+        [
+         "Bolted Tow Hook",
+         "$225"
+        ],
+        [
+         "Tow Hitch",
+         "$475"
+        ]
+       ]
+      },
+      {
+       "name": "Liveries",
+       "count": 14,
+       "rows": [
+        [
+         "Twin Stripe",
+         "$150"
+        ],
+        [
+         "Twin Stripe Shaded",
+         "$170"
+        ],
+        [
+         "Twin Stripe Outlined",
+         "$190"
+        ],
+        [
+         "Wide Stripe",
+         "$205"
+        ],
+        [
+         "Side Stripe",
+         "$225"
+        ],
+        [
+         "80'S Stripe",
+         "$250"
+        ],
+        [
+         "Race Track Stripe",
+         "$275"
+        ],
+        [
+         "Buffalo Stripes",
+         "$340"
+        ],
+        [
+         "Bravado Stripes",
+         "$365"
+        ],
+        [
+         "Einstück 19 1",
+         "$865"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Every Buffalo in GTA 6 and where to find them",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'07 Bravado Buffalo · Sedans",
+       "text": "Steal, Other",
+       "meta": "Vice City, Vice-Dale County: At the roadside."
+      },
+      {
+       "title": "'19 Bravado Buffalo · Sedans",
+       "text": "Steal",
+       "meta": "Capri, Mariana County: Car park."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "'07 Bravado Buffalo questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Where can I find the '07 Bravado Buffalo?",
+       "a": "It has 5 fixed parking spots, and one sits at the roadside in Vice City, Vice-Dale County. It also appears in the mission."
+      },
+      {
+       "q": "Which real car is the '07 Bravado Buffalo based on?",
+       "a": "It is based on the Dodge Charger."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+   "url": "https://game8.jp/gta6/843851"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "GTABase: Bravado Buffalo '07 | GTA 6 Sedan Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/buffalo"
+  },
+  {
+   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+  }
+ ]
+}

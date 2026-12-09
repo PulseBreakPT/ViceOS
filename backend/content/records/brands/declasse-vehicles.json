@@ -1,0 +1,237 @@
+{
+ "key": "brands",
+ "slug": "declasse-vehicles",
+ "name": "Declasse",
+ "kicker": null,
+ "summary": "Declasse is a vehicle maker in GTA 6, based on Chevrolet, with 48 vehicles.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/brands/declasse",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "48",
+   "vehicles"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "'20 Declasse Impaler",
+       "meta": "Sedans"
+      },
+      {
+       "title": "'55 Declasse Bobcat 500",
+       "meta": "Muscle Cars"
+      },
+      {
+       "title": "'64 Declasse Mamba GT",
+       "meta": "Sports Cars"
+      },
+      {
+       "title": "'72 Declasse Picador",
+       "meta": "Muscle Cars"
+      },
+      {
+       "title": "'72 Declasse Tulip",
+       "meta": "Muscle Cars"
+      },
+      {
+       "title": "'74 Declasse Vamos",
+       "meta": "Muscle Cars"
+      },
+      {
+       "title": "'80 Declasse Impaler",
+       "meta": "Sedans"
+      },
+      {
+       "title": "'81 Declasse Walton",
+       "meta": "Pickups"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What kind of vehicles does Declasse make?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Declasse has 48 vehicles in GTA 6, 7 in Muscle Cars, 4 in Sedans, 4 in Pickups, 4 in Leonida Man and 21 other classes. Ways to get them: steal, reward, free spawn and edition bonus."
+    }
+   ]
+  },
+  {
+   "title": "Every Declasse vehicle in GTA",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Vehicle",
+      "Class",
+      "How to get it",
+      "Real-life model"
+     ],
+     "rows": [
+      [
+       "'20 Declasse Impaler",
+       "Sedans",
+       "Steal",
+       "Chevrolet Impala (tenth generation), Chevrolet Malibu (ninth generation)"
+      ],
+      [
+       "'55 Declasse Bobcat 500",
+       "Muscle Cars",
+       "Steal",
+       "Chevrolet Task Force 3100 (1955-1956)"
+      ],
+      [
+       "'64 Declasse Mamba GT",
+       "Sports Cars",
+       "Steal, Reward, Other",
+       "Shelby Cobra Daytona Coupe"
+      ],
+      [
+       "'67 Declasse Yosemite",
+       "Muscle Cars",
+       "Steal",
+       "Chevrolet C-Series Fleetside (second generation)"
+      ],
+      [
+       "'71 Declasse Parkland",
+       "Sedans",
+       "Steal",
+       "Buick Estate Wagon (1971-1976), Chevrolet Kingswood Estate (second generation)"
+      ],
+      [
+       "'72 Declasse Picador",
+       "Muscle Cars",
+       "Steal",
+       "-"
+      ],
+      [
+       "'72 Declasse Tulip",
+       "Muscle Cars",
+       "Steal, Reward",
+       "Chevrolet Chevelle Malibu, Oldsmobile Cutlass"
+      ],
+      [
+       "'74 Declasse Vamos",
+       "Muscle Cars",
+       "Steal, Other",
+       "Chevrolet Nova"
+      ],
+      [
+       "'78 Declasse Tulip M-100",
+       "Muscle Cars",
+       "Steal, Other",
+       "Chevrolet Malibu"
+      ],
+      [
+       "'80 Declasse Impaler",
+       "Sedans",
+       "Steal, Other",
+       "Chevrolet Impala"
+      ],
+      [
+       "'81 Declasse Walton",
+       "Pickups",
+       "Steal",
+       "-"
+      ],
+      [
+       "'84 Declasse Bobcat XL",
+       "Pickups",
+       "Steal, Other",
+       "Chevrolet C/K (third generation)"
+      ]
+     ],
+     "more": 36
+    }
+   ]
+  },
+  {
+   "title": "What real brand is Declasse based on?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Chevrolet. 34 of the 37 Declasse models with a known real-life match copy a Chevrolet, the same way Rockstar has parodied real brands since GTA 3."
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Vehicle maker"
+      ],
+      [
+       "Based on",
+       "Chevrolet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is Declasse a real brand?",
+       "a": "No. It is Rockstar's made-up brand, styled on Chevrolet."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Push Square: GTA 6: a story character's Wish List Vehicle Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
+  },
+  {
+   "name": "Dexerto: GTA 6 Fastest Vehicles: Tier List & Top Speed Ranking",
+   "url": "https://www.dexerto.com/wikis/gta-6/fastest-vehicles/"
+  },
+  {
+   "name": "Game8 (JP): GTA6 vehicle list and locations (Japanese)",
+   "url": "https://game8.jp/gta6/843851"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Vehicles List: Every Car, Bike, Boat and Plane",
+   "url": "https://gameta.gg/gta6/vehicles/"
+  },
+  {
+   "name": "NotHGM GTA 6 hash database: GTA 6 hash database: vehicle compendium from story saves",
+   "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv"
+  },
+  {
+   "name": "gameta.gg: GTA 6 Standout Vehicles List",
+   "url": "https://gameta.gg/gta6/vehicles/standout/"
+  },
+  {
+   "name": "GTABase: Declasse Applesauce Bobcat | GTA 6 Muscle Car Stats, Price, How To Get",
+   "url": "https://www.gtabase.com/gta-6/vehicles/applesauce-bobcat"
+  },
+  {
+   "name": "vicecitydb.org: GTA 6 Standout Vehicles Locations",
+   "url": "https://vicecitydb.org/collectibles/standout-vehicles"
+  }
+ ]
+}

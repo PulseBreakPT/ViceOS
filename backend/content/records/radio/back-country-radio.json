@@ -1,0 +1,86 @@
+{
+ "key": "radio",
+ "slug": "back-country-radio",
+ "name": "Back Country Radio",
+ "kicker": null,
+ "summary": "Outlaw country · 24 songs MW, Delta Dawne and Mud Dog Mike",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/radio/back-country-radio",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Tracklist",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Let Your Love Flow The Bellamy Brothers"
+      },
+      {
+       "title": "Need a Little Time Off for Bad Behavior David Allan Coe"
+      },
+      {
+       "title": "You Can Have Her George Jones, Johnny Paycheck"
+      },
+      {
+       "title": "The Fireman George Strait"
+      },
+      {
+       "title": "Rhinestone Cowboy Glen Campbell"
+      },
+      {
+       "title": "I've Been Down Hank Williams, Jr."
+      },
+      {
+       "title": "A Country Boy Can Survive Hank Williams, Jr."
+      },
+      {
+       "title": "The Conversation Hank Williams, Jr., Waylon Jennings"
+      },
+      {
+       "title": "When You're Hot, You're Hot Jerry Reed"
+      },
+      {
+       "title": "Is There Any Way (You'd Stay Forever) Jessi Colter"
+      },
+      {
+       "title": "Pickup Man Joe Diffie"
+      },
+      {
+       "title": "Someone to Give My Love To Johnny Paycheck"
+      }
+     ],
+     "more": 12
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Host",
+       "MW, Delta Dawne and Mud Dog Mike"
+      ],
+      [
+       "Voiced by",
+       "Morgan Wallen (MW); Lana Del Rey (Delta Dawne); Jeremy Dufrene (Mud Dog Mike)"
+      ],
+      [
+       "Genre",
+       "Country (outlaw and classic country)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Old-school and outlaw country for rural Leonida, with a roving airboat reporter."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

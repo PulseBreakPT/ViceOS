@@ -1,0 +1,306 @@
+{
+ "key": "collectibles",
+ "slug": "card",
+ "name": "America's Next Top Hooker Cards",
+ "kicker": null,
+ "summary": null,
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/collectibles/collectible-cards/americas-next-top-hooker",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "0/24",
+   "found"
+  ],
+  [
+   "24",
+   "in the game"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Vice-Dale",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "1 Diego (Standard)",
+       "meta": "Tequesta"
+      },
+      {
+       "title": "2 Skyla",
+       "meta": "Tequesta"
+      },
+      {
+       "title": "3 Beverly (Silver)",
+       "meta": "Bluegrass"
+      },
+      {
+       "title": "4 Chastity",
+       "meta": "Decor District"
+      },
+      {
+       "title": "5 Boris (Bronze)",
+       "meta": "Haulover"
+      },
+      {
+       "title": "6 Bambi",
+       "meta": "Ocean Beach"
+      },
+      {
+       "title": "7 Kalvyn (Standard)",
+       "meta": "Vice Beach"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelly",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "8 Sapphire",
+       "meta": "Ambrosia"
+      },
+      {
+       "title": "9 Drake (Bronze)",
+       "meta": "Mount Waffles"
+      },
+      {
+       "title": "10 Crystal",
+       "meta": "North Kelly County"
+      },
+      {
+       "title": "11 Crystal (Standard)",
+       "meta": "Port Gellhorn"
+      },
+      {
+       "title": "12 Angel",
+       "meta": "Sandbars & Crude Islands"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mariana",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "13 Angel (Silver)",
+       "meta": "Big Pine"
+      },
+      {
+       "title": "14 America's Next Top Hooker card",
+       "meta": "East Capri"
+      },
+      {
+       "title": "15 Drake",
+       "meta": "Key Lento"
+      },
+      {
+       "title": "16 Beverly",
+       "meta": "Leonida Bay"
+      },
+      {
+       "title": "17 Sapphire (Gold)",
+       "meta": "Northern Grassrivers"
+      },
+      {
+       "title": "18 Boris (Gold)",
+       "meta": "West Bluegrass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Leonard",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "19 Beverly",
+       "meta": "East Ambrosia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lummox",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "20 Drake (Gold)",
+       "meta": "Moreau"
+      },
+      {
+       "title": "21 Sapphire",
+       "meta": "Moreau"
+      },
+      {
+       "title": "22 Kalisha (Silver)",
+       "meta": "Bonanza"
+      },
+      {
+       "title": "23 Boris (Silver)",
+       "meta": "Millport"
+      },
+      {
+       "title": "24 Kalisha (Bronze)",
+       "meta": "Tallaloko"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "GTA 6 has 24 America's Next Top Hooker cards, spread over 5 counties, most in Vice-Dale County."
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "100% line",
+       "America's Next Top Hooker Cards"
+      ],
+      [
+       "Trophy",
+       "Don't Touch My Deck"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Every card in the set",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Card",
+      "Versions"
+     ],
+     "rows": [
+      [
+       "Angel",
+       "Bronze, Silver, Gold"
+      ],
+      [
+       "Bambi",
+       "Standard"
+      ],
+      [
+       "Beverly",
+       "Bronze, Silver, Gold"
+      ],
+      [
+       "Boris",
+       "Bronze, Silver, Gold"
+      ],
+      [
+       "Chastity",
+       "Standard"
+      ],
+      [
+       "Crystal",
+       "Standard"
+      ],
+      [
+       "Diego",
+       "Standard"
+      ],
+      [
+       "Drake",
+       "Bronze, Silver, Gold"
+      ],
+      [
+       "Kalisha",
+       "Bronze, Silver, Gold"
+      ],
+      [
+       "Kalvyn",
+       "Standard"
+      ],
+      [
+       "Sapphire",
+       "Bronze, Silver, Gold"
+      ],
+      [
+       "Skyla",
+       "Standard"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "America's Next Top Hooker cards questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How many America's Next Top Hooker cards are in GTA 6?",
+       "a": "There are 24 America's Next Top Hooker cards in GTA 6."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Push Square: GTA 6: 100% Completion Checklist (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+  },
+  {
+   "name": "Destructoid: GTA 6: Everything you need to do for 100% completion",
+   "url": "https://www.destructoid.com/gta-6-everything-100-percent-completion/"
+  },
+  {
+   "name": "Insider Gaming: GTA 6 100% Completion Walkthrough, A Long Road Trophy & Achievement Guide",
+   "url": "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/"
+  },
+  {
+   "name": "Push Square: GTA 6: Collectible Card Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-collectible-card-locations"
+  },
+  {
+   "name": "PowerPyx: GTA 6 100% Completion Checklist & Guide",
+   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  },
+  {
+   "name": "games.gg: GTA 6 100% Completion Checklist and Requirements",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+  },
+  {
+   "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
+   "url": "https://github.com/fbritoferreira/gta6"
+  },
+  {
+   "name": "GameMapa: GTA 6 Collectible Cards: All 18 Sets",
+   "url": "https://gamemapa.com/en/gta-6/guides/gta-6-collectible-cards-all-sets/"
+  }
+ ],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

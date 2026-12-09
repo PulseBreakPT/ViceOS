@@ -497,7 +497,7 @@ export default function MapPage({ route }) {
           )}
         </div>
         <button type="button" className="btn btn--ghost glass" onClick={() => setPanel((v) => !v)} aria-expanded={panel} data-testid="map-layers-button">
-          <Layers aria-hidden="true" /> <span className="hidden sm:inline">Layers</span> <span className="count" data-testid="map-layers-count">{activeCount}</span>
+          <Layers aria-hidden="true" /> <span>Layers</span> <span className="count" data-testid="map-layers-count">{activeCount}</span>
         </button>
         <Link to={{ pathname: is3d ? "/map" : "/3d", search: params.toString() ? `?${params}` : "" }} className="btn btn--ghost glass" aria-label={is3d ? "Switch to the flat 2D map" : "Switch to the tilted 3D map"} data-testid="map-mode-link">{is3d ? "2D" : "3D"}</Link>
         <button type="button" className="btn btn--ghost glass" disabled={!geo} onClick={exportImage} aria-label="Export this view as an image" data-testid="map-export-button">

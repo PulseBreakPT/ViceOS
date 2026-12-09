@@ -1,0 +1,220 @@
+{
+ "key": "sales",
+ "slug": "launch-sales",
+ "name": "Launch sales",
+ "kicker": null,
+ "summary": "GTA 6 sold 32.5M copies before launch and made $3.79B in day-one retail sales, Take-Two says. An analyst estimate (Alinea Analytics, 23 Nov 2026) puts it near 44.9M copies; Take-Two has not confirmed a newer total.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/sales",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "32.5M",
+   "copies sold before launch"
+  ],
+  [
+   "$3.79B",
+   "day-one retail sales"
+  ],
+  [
+   "~44.9M",
+   "analyst estimate"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "GTA 6 copies sold and revenue, by date",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Official comes from Take-Two, Sony or a chart. Estimate is an analyst number. Reported is press, not confirmed."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Figure",
+      "Status",
+      "Date"
+     ],
+     "rows": [
+      [
+       "$3.79B day-one retail sales worldwide (consumer spend through 19 Nov, not Take-Two revenue) Take-Two",
+       "Official",
+       "20 Nov 2026"
+      ],
+      [
+       "32.5M copies sold before release Take-Two",
+       "Official",
+       "20 Nov 2026"
+      ],
+      [
+       "39M+ unique PS5 players and 683M hours played, 19 to 22 Nov PlayStation Blog",
+       "Official",
+       "23 Nov 2026"
+      ],
+      [
+       "61% of active US PS5 players and 56% of active Xbox players played on launch day PSU (Circana data)",
+       "Official",
+       "23 Nov 2026"
+      ],
+      [
+       "UK physical chart, week to 22 Nov: number one, new entry VGChartz (GfK chart)",
+       "Official",
+       "22 Nov 2026"
+      ],
+      [
+       "44.9M copies and $4.0B+ gross by the end of 22 Nov (33.7M PS5, 11.2M Xbox) Alinea Analytics",
+       "Estimate",
+       "23 Nov 2026"
+      ],
+      [
+       "About 45.5M copies, about 34.1M on PS5 Investing.com (Citi)",
+       "Estimate",
+       "25 Nov 2026"
+      ],
+      [
+       "About 53M copies and $4.7B gross in week one (about 40.1M PS5, 12.9M Xbox) Alinea Analytics (via TweakTown)",
+       "Estimate",
+       "27 Nov 2026"
+      ],
+      [
+       "About 43.8M PS5 players in the week to 29 Nov, top of the PS5 chart and more than twice Fortnite (19.4M); fan tracker of Sony's PS5 activity data, not an official Sony count Rockstar Intel (andshrew PS5 tracker)",
+       "Reported",
+       "29 Nov 2026"
+      ],
+      [
+       "France: 1,046,000 physical copies in week one, 93% on PS5 VGChartz",
+       "Reported",
+       "24 Nov 2026"
+      ],
+      [
+       "Sells 1.13 million copies in Spain in launch week Eurogamer ES",
+       "Reported",
+       "28 Nov 2026"
+      ],
+      [
+       "Japan: 200,759 boxed copies in launch week, number one on the Famitsu chart Manual dos Games (Famitsu)",
+       "Reported",
+       "26 Nov 2026"
+      ]
+     ],
+     "more": 4
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 sales records",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Biggest entertainment launch in any medium, on day-one retail sales",
+       "meta": "Take-Two"
+      },
+      {
+       "title": "Most copies sold before release, across all platforms",
+       "meta": "Take-Two"
+      },
+      {
+       "title": "Biggest game launch in PlayStation history",
+       "meta": "PlayStation Blog"
+      },
+      {
+       "title": "Most-played PS5 game in the week to 29 Nov, with more than twice the players of Fortnite (fan tracker, unofficial)",
+       "meta": "Power Up Gaming"
+      },
+      {
+       "title": "Second-biggest retail launch in France, after GTA V",
+       "meta": "VGChartz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What is not known yet",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Take-Two has not given a total since 20 Nov."
+      },
+      {
+       "title": "No Germany or Europe-wide unit figure is out yet, and Japan has a boxed-copy count only (no digital)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sales questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How many copies has GTA 6 sold?",
+       "a": "Take-Two's last official figure is 32.5M copies sold before release (20 Nov 2026). Alinea Analytics estimates 44.9M copies and $4.0B+ gross by the end of 22 Nov (33.7M PS5, 11.2M Xbox)."
+      },
+      {
+       "q": "How much money has GTA 6 made?",
+       "a": "$3.79B in day-one retail sales worldwide, Take-Two says. That is what players spent, not Take-Two's own revenue."
+      },
+      {
+       "q": "Is GTA 6 the biggest launch ever?",
+       "a": "Take-Two calls it the biggest entertainment launch in any medium, and Sony calls it the biggest game launch in PlayStation history."
+      },
+      {
+       "q": "How many people play GTA 6?",
+       "a": "Sony counted 39M+ unique PS5 players in the first four days. That counts players, not copies sold."
+      },
+      {
+       "q": "Are the 44.9M and 45.5M figures official?",
+       "a": "No. They are analyst estimates from Alinea Analytics and Citi. Take-Two has not shared a total since 20 November."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Take-Two",
+   "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+  },
+  {
+   "name": "PlayStation Blog",
+   "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/"
+  },
+  {
+   "name": "PSU (Circana data)",
+   "url": "https://www.psu.com/news/grand-theft-auto-vi-launch-day-saw-over-half-of-all-active-console-users-playing-the-game-says-circana/"
+  },
+  {
+   "name": "VGChartz (GfK chart)",
+   "url": "https://www.vgchartz.com/article/469727/uk-weekly-week-47-2026/"
+  },
+  {
+   "name": "Alinea Analytics",
+   "url": "https://alineaanalytics.substack.com/p/gta-6-sells-449m-copies-makes-40b"
+  },
+  {
+   "name": "Investing.com (Citi)",
+   "url": "https://www.investing.com/news/company-news/gta-vi-hits-455m-units-sold-in-first-3-days-93CH-5050276"
+  },
+  {
+   "name": "Alinea Analytics (via TweakTown)",
+   "url": "https://www.tweaktown.com/news/114972/gta-6-has-surpassed-53-million-units-sold-in-one-week-already-close-to-becoming-an-all-time-top-10-best-selling-game/index.html"
+  },
+  {
+   "name": "Rockstar Intel (andshrew PS5 tracker)",
+   "url": "https://rockstarintel.com/playstation-leaks-massive-gta-vi-player-count-gta-online-players-surge/"
+  }
+ ]
+}

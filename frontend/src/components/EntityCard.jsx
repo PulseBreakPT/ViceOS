@@ -18,7 +18,7 @@ export const EntityCard = ({ e, layout }) => {
   const [prefs] = usePrefs();
   const id = `${e.category}-${e.slug}`;
   const link = <Link to={entityPath(e)} className="card__link" aria-label={e.masked ? `${e.name} — spoiler hidden` : e.name} data-testid={`card-link-${id}`} />;
-  const fav = e.masked ? null : <FavButton entity={e} className="relative z-[2]" />;
+  const fav = e.masked ? null : <span className="flex items-center gap-2 flex-none">{e.record && <span className="chip chip--on" data-testid={`card-record-${id}`}>Full record</span>}<FavButton entity={e} className="relative z-[2]" /></span>;
 
   if (L === "media") {
     const [ratio, over] = MEDIA[e.category] || ["aspect-[4/5]", true];
@@ -60,7 +60,7 @@ export const EntityCard = ({ e, layout }) => {
             {fav}
           </div>
           {L === "cheats" && <p className="sm soft m-0">{e.summary}</p>}
-          {e.masked ? <Masked /> : L === "cheats" ? <CheatCode extra={e.extra} platform={prefs.platform} /> : <Bars stats={e.stats} defs={c.stats} />}
+          {e.masked ? <Masked /> : L === "cheats" ? <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} /> : <Bars stats={e.stats} defs={c.stats} />}
           <div className="mt-auto pt-1 flex flex-wrap items-center justify-between gap-3">
             {L === "spec" && !e.masked ? <CompareButton entity={e} /> : <span />}
             <Credit source={e.source} />

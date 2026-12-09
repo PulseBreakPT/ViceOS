@@ -52,7 +52,7 @@ export function Targets({ route }) {
       <PageHead route={route} count={data.items.length} />
       <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
         <Link to="/robberies/planner" className="btn" data-testid="targets-planner-link">Plan a run</Link>
-        <Link to="/money" className="btn btn--ghost" data-testid="targets-money-link">Money calculator</Link>
+        <Link to="/money/calculator" className="btn btn--ghost" data-testid="targets-money-link">Money calculator</Link>
       </div>
       <div className="mt-[calc(var(--u)*8)]"><KindFilter items={data.items} value={kind} onChange={(k) => { setKind(k); setShown(18); }} /></div>
       <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" data-testid="targets-count">{list.length} targets, highest take first.</p>
@@ -104,8 +104,12 @@ export function Money({ route }) {
       </section>
 
       <section className="section" data-testid="money-kinds">
-        <SectionHead title="By target type" count={Object.keys(byKind).length} to="/robberies" id="money-kinds" />
-        <dl className="grid gap-2 m-0 max-w-[64rem]">
+        <SectionHead title={calc ? "More on money" : "By target type"} count={calc ? undefined : Object.keys(byKind).length} to="/robberies" id="money-kinds" />
+        <div className="flex flex-wrap gap-3 mb-[calc(var(--u)*5)]">
+          <Link to={calc ? "/money" : "/money/calculator"} className="btn btn--ghost btn--sm" data-testid="money-switch-link">{calc ? "Money Making guide" : "Open the full calculator"}</Link>
+          <Link to="/robberies/planner" className="btn btn--ghost btn--sm" data-testid="money-planner-link">Plan a heist run</Link>
+        </div>
+        <dl className={`grid gap-2 m-0 max-w-[64rem] ${calc ? "hidden" : ""}`}>
           {Object.entries(byKind).sort((a, b) => b[1].max - a[1].max).map(([k, v]) => <div key={k} className="field sm"><dt>{k} · {v.n}</dt><dd className="tabular-nums">{money(v.min)} – {money(v.max)}</dd></div>)}
         </dl>
         <Credit source={data.source} className="inline-block mt-[calc(var(--u)*5)]" />

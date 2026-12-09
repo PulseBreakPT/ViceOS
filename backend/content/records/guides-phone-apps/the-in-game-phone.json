@@ -1,0 +1,208 @@
+{
+ "key": "guides-phone-apps",
+ "slug": "the-in-game-phone",
+ "name": "The in-game phone",
+ "kicker": null,
+ "summary": "Press [D-pad Up] for the GTA 6 phone: 15 apps and 2 plugins. WAiNK, BuckMe, RydeMe and Scooter Bros matter most.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/guides/phone-apps",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "15",
+   "apps"
+  ],
+  [
+   "2",
+   "plugins"
+  ],
+  [
+   "4",
+   "unlocked by missions"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Use the phone",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Pull out the phone",
+       "text": "Same button on PS5 and Xbox.",
+       "meta": "Press D-pad Up"
+      },
+      {
+       "title": "Open an app",
+       "text": "Move with the D-pad or stick. Prompts sit bottom right.",
+       "meta": "Press Cross"
+      },
+      {
+       "title": "Hold [D-pad Up] for WAiNK",
+       "text": "Jumps straight into the scanner.",
+       "meta": "Hold D-pad Up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The four that matter",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "WAiNK: scan before you steal",
+       "text": "Locks, alarm, tracker. Landmarks count for 100%.",
+       "meta": "WAiNK WAiNK guide"
+      },
+      {
+       "title": "BuckMe: your bank",
+       "text": "Banked money survives death and arrest. Pocket cash doesn't.",
+       "meta": "BuckMe Show spoiler"
+      },
+      {
+       "title": "RydeMe: fast travel",
+       "text": "Ride to a waypoint, or pay $100 more to skip it.",
+       "meta": "RydeMe Fast travel"
+      },
+      {
+       "title": "Scooter Bros: car delivery",
+       "text": "Any registered car, about $100 a call. Three free a day.",
+       "meta": "Scooter Bros Keep a car Show spoiler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The other eleven",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Contacts",
+       "meta": "Call or text anyone you have met."
+      },
+      {
+       "title": "WhatUp",
+       "meta": "Messaging, the WhatsApp parody."
+      },
+      {
+       "title": "Camera",
+       "text": "Front and rear camera; posed selfies.",
+       "meta": "Photo mode"
+      },
+      {
+       "title": "Gallery",
+       "meta": "Your photos plus story images."
+      },
+      {
+       "title": "Snapmatic",
+       "text": "The only social feed. Like, comment, pin posts to your map."
+      },
+      {
+       "title": "Vice City Real Estate",
+       "text": "Buy garages for more car slots, not homes. Unlocks in Chapter 2.",
+       "meta": "Chapter 2 guide"
+      },
+      {
+       "title": "Fitness",
+       "text": "Strength, cardio, weight, food, sleep and the workout window."
+      },
+      {
+       "title": "News",
+       "meta": "Leonida stories, some about what you did."
+      },
+      {
+       "title": "Weather",
+       "meta": "Today's conditions and tomorrow's forecast."
+      },
+      {
+       "title": "Settings",
+       "text": "Wallpaper, ringtone and plugins characters installed."
+      },
+      {
+       "title": "Reminders",
+       "text": "Missed messages, calls, breaking news and posts in one list."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The two plugins",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Cop scanner",
+       "text": "Police radio on your phone: hear where dispatch sends units."
+      },
+      {
+       "title": "Key cloner",
+       "text": "Copies keys of keyless high-end cars.",
+       "meta": "Car wish list"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is there a music app or a browser on the GTA 6 phone?",
+       "a": "Not that anyone has found. Post-launch app lists show no music player, browser, email or map app; the map lives in the pause menu. A media app called On Demand only appeared in pre-release rumours."
+      },
+      {
+       "q": "Is there a dating app in GTA 6?",
+       "a": "Not one you can use. A swipe dating app shows up on another character's phone during the story, but neither Jason nor Lucia has one."
+      },
+      {
+       "q": "Can you change your phone case in GTA 6?",
+       "a": "Yes, at electronics shops. Plain cases cost $30, camo $45, patterned $60, branded $75 to $120."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Beebom: All Apps on GTA 6 Phone and Their Uses",
+   "url": "https://beebom.com/all-gta-6-phone-apps/"
+  },
+  {
+   "name": "games.gg: How to use the phone in GTA 6",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-use-the-phone-gta-6/"
+  },
+  {
+   "name": "KeenGamer: GTA VI: How to Fast Travel and Unlock RydeMe",
+   "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/"
+  },
+  {
+   "name": "GamesFuze: GTA 6 how to avoid losing money when you die",
+   "url": "https://gamesfuze.com/guides/gta-6-how-to-avoid-losing-money-when-you-die/"
+  },
+  {
+   "name": "Polygon: Polygon: GTA 6 phone apps list and how to use them",
+   "url": "https://www.polygon.com/gta-6-phone-apps-list-how-to-use/"
+  },
+  {
+   "name": "GameSpot: GameSpot: All GTA 6 smartphone apps and what they do",
+   "url": "https://www.gamespot.com/articles/all-gta-6-smartphone-apps-and-what-they-do/"
+  }
+ ]
+}

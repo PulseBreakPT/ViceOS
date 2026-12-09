@@ -1,0 +1,169 @@
+{
+ "key": "news-community",
+ "slug": "xbox-glitch-lifts-gta-6-past-60-fps-but-speeds-up-the-game",
+ "name": "Xbox glitch lifts GTA 6 past 60 FPS but speeds up the game",
+ "kicker": null,
+ "summary": "Players have found a glitch that pushes GTA 6 above 60 FPS on Xbox Series X, according to Critical Hits, RockstarINTEL and TechPowerUp. Critical Hits says the game also runs faster, so the result is not a true 60 FPS mode.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/news/gta-6-reportedly-reaches-above-60-fps-on-xbox-series-x",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "What the glitch does",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "TechPowerUp reports that GTA 6 reaches frame rates above 60 on Xbox Series X when the glitch is used. Critical Hits, a Portuguese-language outlet, confirms the higher frame rate but adds that the game speeds up while it is active. That means the extra frames come with faster movement and pacing, unlike a normal performance setting."
+    },
+    {
+     "t": "p",
+     "text": "RockstarINTEL has published instructions for reproducing it, and GameSpot describes a separate route to 60 FPS as absurdly complicated. Flow Games points to a method that involves a PC. The sources do not say whether these are the same trick, and the steps are not reproduced here."
+    }
+   ]
+  },
+  {
+   "title": "What it means for players",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Treat this as an unofficial exploit, not a setting. The game still ships with a 30 fps cap on every console, as the 60fps answer page explains, and nothing in the reports suggests Rockstar has changed that. IGN Pakistan frames the discovery the same way, saying it only reaffirms the cap."
+    },
+    {
+     "t": "p",
+     "text": "If you want the best-looking and most consistent result on a stock console, the best settings guide covers what to adjust. Because the glitch alters game speed, timing-based moments such as driving and shooting may not behave as designed while it is active."
+    }
+   ]
+  },
+  {
+   "title": "How it fits the 30 fps picture",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Rockstar said before launch that GTA 6 would get no 40 or 60 fps mode on current consoles, as covered in our earlier report. Digital Foundry later found the game steadier on PS5 Pro, though still at 30 fps, as noted in this story."
+    },
+    {
+     "t": "p",
+     "text": "RockstarINTEL also posted on X that Xbox has a performance advantage over PS5, saying a feature built into Microsoft's console makes the game feel smoother despite the cap. The post does not name the feature. This is the second launch-week glitch players have found, after the first-person view trick. Anyone wondering about unlocked frame rates elsewhere can see where things stand on the PC question."
+    }
+   ]
+  },
+  {
+   "title": "Timeline",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "18 Nov 2026",
+       "text": "Rockstar says no 60fps mode is planned for current consoles"
+      },
+      {
+       "title": "19 Nov 2026",
+       "text": "TechPowerUp and GameSpot report frame-rate workarounds"
+      },
+      {
+       "title": "21 Nov 2026",
+       "text": "Critical Hits says the glitch also speeds up the game"
+      },
+      {
+       "title": "22 Nov 2026",
+       "text": "RockstarINTEL publishes instructions for the glitch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What we don't know yet",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Rockstar has not commented on the glitch in the sources."
+      },
+      {
+       "title": "It is unclear whether the GameSpot and Flow Games methods are the same as the Xbox glitch."
+      },
+      {
+       "title": "No source says whether a future patch will remove it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "60+ FPS Reported on Xbox Series X"
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Platform",
+       "Xbox Series X"
+      ],
+      [
+       "Official frame rate",
+       "30 fps on all consoles"
+      ],
+      [
+       "Reported result",
+       "Above 60 FPS"
+      ],
+      [
+       "Side effect",
+       "Game runs faster"
+      ],
+      [
+       "First reports",
+       "19 Nov 2026"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GameSpot",
+   "url": "https://www.gamespot.com/articles/you-can-play-grand-theft-auto-6-at-60fps-using-this-absurdly-complicated-method/"
+  },
+  {
+   "name": "Critical Hits",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0NHX1E0Sm93YTJxa0doS3pqOGUyci1tYnJzMy1mU2sxQy1Jc2dCb0p5NUZkRkFyaGFpVWxjTGdjVkJrNVNaOFItN3lsZzRnS3BBTGxXNG52QkNYbERjSTFuRVUza1BFdVBWNEFESmxhNTNTaW12X0JrVFp6Z2E1d2tMMk1WR1h5bjczV3N6MDRyMlE2UmdCMXF6YzExUE1yZWZR?oc=5"
+  },
+  {
+   "name": "RockstarINTEL",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkFHMkpDLUhFcFpxOUpBR3dkNm0yTHdTVVN4d1dteEpUU1BIQ1lmcjZRaTJ5cDlyQ3hCa1lhR3NsU2FVSC1xUTdWc1dYYUtvcUQyLVdTVHpPWlA3MGFSVlM4ZEVSRUhUVWVFQ0xzYV8yT3g5MzgwSG96YkdMbmJKZzU1V29vdUU?oc=5"
+  },
+  {
+   "name": "TechPowerUp",
+   "url": "https://www.techpowerup.com/355125/another-gta-vi-glitch-unlocks-frame-rates-on-xbox"
+  },
+  {
+   "name": "@RockstarINTEL on X",
+   "url": "https://x.com/RockstarINTEL/status/2123492001018462684"
+  },
+  {
+   "name": "Mastodon #GTA6",
+   "url": "https://mastodon.online/@kr1s000/117644725457756653"
+  },
+  {
+   "name": "Eurogamer",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-60-fps-glitch-xbox"
+  },
+  {
+   "name": "Eurogamer.net",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWHZWNzRYd1NxTGkzUzhYa095Y2xxQTF3d0xVZnJfWnk4Q2o2bmM4N1JMZm9vQTNiekl1d3phMWNYX0dlejBSS3lQbmpoaXlnNDRoMW52TTJtbC1Kc1JPM3dwQUZ6ZWJxMG5sdWgzOGU?oc=5"
+  }
+ ]
+}

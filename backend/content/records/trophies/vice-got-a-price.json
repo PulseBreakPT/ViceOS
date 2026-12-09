@@ -1,0 +1,97 @@
+{
+ "key": "trophies",
+ "slug": "vice-got-a-price",
+ "name": "Vice Got a Price!",
+ "kicker": null,
+ "summary": "Congratulations! You're a Leonida Legend.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/track/trophies/vice-got-a-price",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "Platinum",
+   "trophy"
+  ],
+  [
+   "<0.1%",
+   "rarity"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "How to unlock Vice Got a Price!",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Earn the other 54 trophies."
+      },
+      {
+       "title": "Play on a save that has never used a cheat."
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "PSN rarity",
+       "<0.1% Ultra rare"
+      ],
+      [
+       "Opens in",
+       "After the story"
+      ],
+      [
+       "Time",
+       "~200 h"
+      ],
+      [
+       "Missable",
+       "No"
+      ],
+      [
+       "Roadmap",
+       "Stage 5"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: Complete GTA 6 Trophy and Achievement list",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "The Big Lead: GTA 6 trophy/achievement list",
+   "url": "https://www.thebiglead.com/gta-6-trophy-achievement-list/"
+  },
+  {
+   "name": "GTA Wiki (Fandom): Achievements and Trophies in GTA VI (local pull data-raw/wiki-fandom)",
+   "url": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI"
+  },
+  {
+   "name": "PowerPyx: GTA 6 Trophy Guide & Roadmap",
+   "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+  },
+  {
+   "name": "PSNProfiles: Grand Theft Auto VI Trophies",
+   "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+  },
+  {
+   "name": "TrueAchievements: Grand Theft Auto VI Achievements",
+   "url": "https://www.trueachievements.com/game/Grand-Theft-Auto-VI/achievements"
+  },
+  {
+   "name": "Leonida Trophy Tracker: Leonida Trophy Tracker data (MIT licence, starting point, rechecked)",
+   "url": "https://github.com/0xRzbal/gta6-trophy-guide-01"
+  }
+ ]
+}

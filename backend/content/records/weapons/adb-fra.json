@@ -1,0 +1,448 @@
+{
+ "key": "weapons",
+ "slug": "adb-fra",
+ "name": "AdB FRA",
+ "kicker": null,
+ "summary": "The AdB FRA is a full-auto 7.62×51mm battle rifle that costs $2,900 at Ammu-Nation once the mission Gear Up is done.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/weapons/adb-fra",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "How to get it",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Buy at Ammu-Nation after the Chapter 1 mission Gear Up. Unlocks after you buy other guns."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Leonida",
+       "meta": "Any gun store with Standard stock."
+      },
+      {
+       "title": "Hamlet",
+       "meta": "Big Shots gun store (Expanded stock)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Missions",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Gear Up",
+       "meta": "Chapter 1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attachments and prices",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "44 attachments, $120 to $1,575."
+    },
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Optics",
+       "count": 12,
+       "rows": [
+        [
+         "Folding",
+         "$165"
+        ],
+        [
+         "Stiff Tip Micro",
+         "$225"
+        ],
+        [
+         "Flexor Micro",
+         "$250"
+        ],
+        [
+         "Brighthour Micro",
+         "$270"
+        ],
+        [
+         "Convert Micro",
+         "$295"
+        ],
+        [
+         "Stiff Tip Red Dot",
+         "$390"
+        ],
+        [
+         "Flexor Red Dot",
+         "$415"
+        ],
+        [
+         "Convert Holo",
+         "$420"
+        ],
+        [
+         "Brighthour Holo",
+         "$460"
+        ],
+        [
+         "Stiff Tip Ranger",
+         "$480"
+        ]
+       ]
+      },
+      {
+       "name": "Iron Sights",
+       "count": 2,
+       "rows": [
+        [
+         "Standard",
+         "$120"
+        ],
+        [
+         "Aftermarket",
+         "$145"
+        ]
+       ]
+      },
+      {
+       "name": "Magazines",
+       "count": 3,
+       "rows": [
+        [
+         "10-Round",
+         "$165"
+        ],
+        [
+         "20-Round",
+         "$195"
+        ],
+        [
+         "30-Round",
+         "$260"
+        ]
+       ]
+      },
+      {
+       "name": "Muzzles & Suppressors",
+       "count": 6,
+       "rows": [
+        [
+         "Flash Hider",
+         "$285"
+        ],
+        [
+         "Deever Tech Muzzle Brake",
+         "$310"
+        ],
+        [
+         "Aftermath Muzzle Brake",
+         "$345"
+        ],
+        [
+         "LAB Compensator",
+         "$360"
+        ],
+        [
+         "Aftermath Suppressor",
+         "$1,350"
+        ],
+        [
+         "Deever Tech Suppressor",
+         "$1,575"
+        ]
+       ]
+      },
+      {
+       "name": "Barrels",
+       "count": 3,
+       "rows": [
+        [
+         "16.5\" Standard",
+         "$525"
+        ],
+        [
+         "10.5\" Short",
+         "$565"
+        ],
+        [
+         "14.5\" Carbine",
+         "$675"
+        ]
+       ]
+      },
+      {
+       "name": "Stocks",
+       "count": 4,
+       "rows": [
+        [
+         "Standard Polymer",
+         "$265"
+        ],
+        [
+         "Standard Wood",
+         "$300"
+        ],
+        [
+         "Light",
+         "$325"
+        ],
+        [
+         "Heavy",
+         "$345"
+        ]
+       ]
+      },
+      {
+       "name": "Foregrips",
+       "count": 4,
+       "rows": [
+        [
+         "Treadbound Compact",
+         "$150"
+        ],
+        [
+         "Alpha Defense Compact",
+         "$190"
+        ],
+        [
+         "Treadbound Tactical",
+         "$225"
+        ],
+        [
+         "Aftermath Tactical",
+         "$265"
+        ]
+       ]
+      },
+      {
+       "name": "Lights",
+       "count": 2,
+       "rows": [
+        [
+         "Brighthour Tactical",
+         "$195"
+        ],
+        [
+         "Aftermath Tactical",
+         "$225"
+        ]
+       ]
+      },
+      {
+       "name": "Pistol Grips",
+       "count": 2,
+       "rows": [
+        [
+         "Polymer",
+         "$120"
+        ],
+        [
+         "Wood",
+         "$150"
+        ]
+       ]
+      },
+      {
+       "name": "Frames",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$250"
+        ]
+       ]
+      },
+      {
+       "name": "Handguards",
+       "count": 3,
+       "rows": [
+        [
+         "Standard Polymer",
+         "$225"
+        ],
+        [
+         "Standard Wood",
+         "$250"
+        ],
+        [
+         "Tactical",
+         "$270"
+        ]
+       ]
+      },
+      {
+       "name": "Triggers",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$225"
+        ]
+       ]
+      },
+      {
+       "name": "Bolts",
+       "count": 1,
+       "rows": [
+        [
+         "Standard",
+         "$165"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is the AdB FRA good in GTA 6?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "It ranks 7 of 22 assault rifles on the in-game bars, with a score of 5.9 out of 10. The best is the Cold War 556 at 6.6. See the full ranking: best assault rifle in GTA 6."
+    }
+   ]
+  },
+  {
+   "title": "Where it ranks",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "List",
+      "Tier",
+      "Place"
+     ],
+     "rows": [
+      [
+       "Highest damage assault rifles",
+       "S",
+       "#1 of 22"
+      ],
+      [
+       "Most accurate assault rifles",
+       "C",
+       "#17 of 22"
+      ],
+      [
+       "Longest range assault rifles",
+       "S",
+       "#2 of 22"
+      ],
+      [
+       "Biggest magazine assault rifles",
+       "D",
+       "#19 of 21"
+      ],
+      [
+       "Cheapest guns",
+       "C",
+       "#54 of 78"
+      ],
+      [
+       "Highest damage weapons",
+       "B",
+       "#60 of 155"
+      ],
+      [
+       "Most accurate weapons",
+       "B",
+       "#58 of 155"
+      ],
+      [
+       "Longest range weapons",
+       "A",
+       "#25 of 155"
+      ],
+      [
+       "Weapons with the biggest magazine",
+       "B",
+       "#45 of 146"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Class",
+       "Assault Rifle"
+      ],
+      [
+       "Maker",
+       "Armurerie De Belgique"
+      ],
+      [
+       "Fire mode",
+       "Full auto, longarm slot"
+      ],
+      [
+       "Price",
+       "$2,900"
+      ],
+      [
+       "Clip size",
+       "20"
+      ],
+      [
+       "Real life",
+       "FN FAL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AdB FRA questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How much does the AdB FRA cost?",
+       "a": "It costs $2,900, a bit more than the class average of $2,785."
+      },
+      {
+       "q": "Where can you buy the AdB FRA?",
+       "a": "Any Ammu-Nation with Standard stock sells it once gun stores open after the Chapter 1 mission Gear Up. The Big Shots gun store in Hamlet has it too."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "IGN: Assault Rifles - GTA 6 Guide",
+   "url": "https://www.ign.com/wikis/gta-6/Assault_Rifles"
+  },
+  {
+   "name": "Dexerto: GTA 6 Weapons wiki (per-weapon pages)",
+   "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+  },
+  {
+   "name": "Nyopus: Every GTA 6 weapon: maker, real-life model, magazine and price",
+   "url": "https://nyopus.com/blog/gta-6-weapons"
+  }
+ ]
+}

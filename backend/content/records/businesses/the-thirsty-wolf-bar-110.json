@@ -1,0 +1,150 @@
+{
+ "key": "businesses",
+ "slug": "the-thirsty-wolf-bar-110",
+ "name": "The Thirsty Wolf",
+ "kicker": null,
+ "summary": "Building Ambrosia, Leonard County",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/the-thirsty-wolf",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Right next to it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Safe - Biker Hideout / Thirsty Wolf Clubhouse (code 1982) Safe",
+       "meta": "10 m"
+      },
+      {
+       "title": "LCC Monarch Avarus Standout vehicle",
+       "meta": "30 m"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Building"
+      ],
+      [
+       "District",
+       "East Ambrosia"
+      ],
+      [
+       "County",
+       "Leonard"
+      ],
+      [
+       "Coordinates",
+       "-2025, 3904"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Getting there",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Ambrosia Station",
+       "meta": "290 m SW"
+      },
+      {
+       "title": "Bus stop",
+       "meta": "800 m W"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Around it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Ride Free H&L.38 Unique weapon",
+       "meta": "50 m"
+      },
+      {
+       "title": "Vice City Manatees card: Delord Nathan Alford Collectible card",
+       "meta": "110 m"
+      },
+      {
+       "title": "Safe - Wash House Safe",
+       "meta": "120 m"
+      },
+      {
+       "title": "Stunt jump 87/130: Lake Leonida Lock South #87 Stunt jump",
+       "meta": "140 m"
+      },
+      {
+       "title": "Under the Bridge: Belville Canal North Under the bridge",
+       "meta": "160 m"
+      },
+      {
+       "title": "Stunt jump 86/130: Lake Leonida Lock Southwest #86 Stunt jump",
+       "meta": "400 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next door",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Ambrosia Fire District Mason Porter Station Metro station",
+       "meta": "250 m"
+      },
+      {
+       "title": "Ambrosia Station Metro station",
+       "meta": "290 m"
+      },
+      {
+       "title": "Sugar Fields Industrial site",
+       "meta": "470 m"
+      },
+      {
+       "title": "Eden Hospice Building",
+       "meta": "650 m"
+      },
+      {
+       "title": "Edge Canal Building",
+       "meta": "720 m"
+      },
+      {
+       "title": "Big Joe's Auto Glow Building",
+       "meta": "740 m"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

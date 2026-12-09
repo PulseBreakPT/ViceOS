@@ -1,0 +1,152 @@
+{
+ "key": "robberies",
+ "slug": "safe",
+ "name": "Avery Pawn safe code",
+ "kicker": null,
+ "summary": "The Avery Pawn safe code in GTA 6 is random: it changes from save to save, so no number works for everyone.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/robberies/safe-codes/avery-pawn",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "7 guides agree",
+   "confirmed"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "How do you get the Avery Pawn safe code?",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Go to Port Gellhorn (",
+       "text": "open the spot on the map",
+       "meta": ")."
+      },
+      {
+       "title": "Go in through the back door. A Snap Gun opens it without tripping the alarm."
+      },
+      {
+       "title": "Find the safe in the back office first: the clerk only gives the code once you have seen it."
+      },
+      {
+       "title": "Aim your gun at the clerk and keep threatening until the prompt changes to Safe Code?."
+      },
+      {
+       "title": "The clerk gives up the code. It is saved in your phone Notes."
+      },
+      {
+       "title": "Enter it on the keypad. A sticky bomb also opens the safe, but it is loud and burns some of the cash."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fixed safe codes near Port Gellhorn",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Safe",
+      "Area",
+      "Code"
+     ],
+     "rows": [
+      [
+       "Kingpin Bowling office",
+       "Port Gellhorn",
+       "0300"
+      ],
+      [
+       "Brooks Boatworks main warehouse",
+       "Port Gellhorn",
+       "6823"
+      ],
+      [
+       "La Cascara Motel lieutenant room",
+       "Port Gellhorn",
+       "6969"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Code",
+       "Random per save"
+      ],
+      [
+       "Where",
+       "Port Gellhorn, Kelly County"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is the Avery Pawn safe code random?",
+       "a": "Yes. Each save rolls its own code, so a number from a guide or a video will usually fail in your game."
+      },
+      {
+       "q": "Is the Avery Pawn safe code 5683?",
+       "a": "Only in one player's save. 5683, 4248, 6499 are codes players got in their own games. Threaten the clerk to get yours."
+      },
+      {
+       "q": "Can you open the Avery Pawn safe without the code?",
+       "a": "Yes, with an explosive such as a sticky bomb. It is loud and destroys part of the cash, so the code is the better way."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sportskeeda: How to find Avery Pawn safe code in GTA 6",
+   "url": "https://www.sportskeeda.com/gta/gta-6-how-get-avery-pawn-safe-code"
+  },
+  {
+   "name": "PC Gamer: How to find the Avery Pawn Shop safe code in GTA 6",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code/"
+  },
+  {
+   "name": "GTA6Activities: GTA 6 Safe Code List: Every Safe, Keypad and Where It Is",
+   "url": "https://www.gta6activities.com/safe-codes"
+  },
+  {
+   "name": "Sweat School: GTA 6 Safe Codes and Door Codes: Every Known Combination",
+   "url": "https://sweatschool.app/gta-6/gameplay/all-safe-and-door-codes/"
+  },
+  {
+   "name": "Leonida Streets: GTA 6 Safe Codes: All Known Combinations",
+   "url": "https://leonidastreets.com/gta-6-safe-codes/"
+  },
+  {
+   "name": "GTA6Bugs: GTA 6 Codes: All 47 Safe Codes, Door Codes & Passwords",
+   "url": "https://gta6bugs.com/codes"
+  },
+  {
+   "name": "GamesRadar+: GTA 6 safe codes and how to get them",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/"
+  }
+ ]
+}

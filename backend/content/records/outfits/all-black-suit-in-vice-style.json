@@ -1,0 +1,161 @@
+{
+ "key": "outfits",
+ "slug": "all-black-suit-in-vice-style",
+ "name": "All black suit in Vice style",
+ "kicker": null,
+ "summary": "Jason's look: 4 identified pieces from Ferruccio Tucci and Callus, $1,044 for the priced pieces.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/style/outfits/all-black-suit-in-vice-style-011e3",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "4",
+   "pieces named"
+  ],
+  [
+   "$1,044",
+   "to buy"
+  ],
+  [
+   "5",
+   "stores"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Shop the look",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Fitted Suit Jacket Black · Not sold in stores · Matched by look",
+       "meta": "$25"
+      },
+      {
+       "title": "Crew Neck T-Shirt Black · Alpha Sports, Ferruccio Tucci +2 · Matched by look",
+       "meta": "$70"
+      },
+      {
+       "title": "Relaxed Pressed Crease Pants Black · Ferruccio Tucci, Nola · Matched by look",
+       "meta": "$619"
+      },
+      {
+       "title": "Leather Work Boots Black · Callus · Matched by look",
+       "meta": "$330"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Matched by look",
+       "the closest catalog garment and colour, read off the photo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hair, makeup and tattoos",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Long Slick Back Dark Brown · Every salon · Matched by look",
+       "meta": "$63"
+      },
+      {
+       "title": "Chevron Beardstache Facial hair style · 4 salons · Matched by look",
+       "meta": "$34"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Matched by look",
+       "the closest catalog style, read off the photo and checked against the catalog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where to buy it",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Ferruccio Tucci Crew Neck T-Shirt and Relaxed Pressed Crease Pants 5 locations Capri Vice Beach Vice Beach Vice City Waning Sands"
+      },
+      {
+       "title": "Callus Leather Work Boots 5 locations Capri Vice Beach Vice Beach Vice City Waning Sands"
+      }
+     ]
+    },
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "Budget version $680",
+       "count": 2,
+       "rows": [
+        [
+         "Cheap Crew Neck T-Shirt instead of the Crew Neck T-Shirt",
+         "$8 saves $62"
+        ],
+        [
+         "Old Leather Work Boots instead of the Leather Work Boots",
+         "$28 saves $302"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Where do you buy this outfit in GTA 6?",
+       "a": "Ferruccio Tucci sells 2 of the 4 named pieces. The rest: Alpha Sports, Nola, This / That and Callus."
+      },
+      {
+       "q": "How much does this outfit cost?",
+       "a": "$1,044 for the priced pieces: Fitted Suit Jacket $25, Crew Neck T-Shirt $70, Relaxed Pressed Crease Pants $619 and Leather Work Boots $330."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "YouTube creators: In-game store menus shown in creators' outfit videos (credited per outfit)",
+   "url": "https://www.youtube.com/results?search_query=gta+6+outfits"
+  },
+  {
+   "name": "GTA 6 Fits: GTA 6 clothes list and store stock",
+   "url": "https://gtafits.com/items"
+  }
+ ],
+ "entity": {
+  "subtitle": "Community look · Jason",
+  "facets": {
+   "source": "Community looks"
+  }
+ }
+}

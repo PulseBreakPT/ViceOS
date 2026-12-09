@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-08T23:13:40.561820+00:00",
+ "generated_at": "2026-12-09T01:41:12.153924+00:00",
  "reference": "https://gtatown.com/sitemap-index.xml",
  "discovered": 3251,
  "mapped": 3224,
  "note": "“exact” is a page with the same purpose, “pattern” a dynamic entry route with the same shape, “parent” a page that covers the topic without a dedicated URL. “sheet” means the structure exists and the content is still open.",
  "summary": {
   "exact": 95,
-  "pattern": 2529,
-  "parent": 600,
+  "pattern": 2532,
+  "parent": 597,
   "unmapped": 27,
-  "live": 2683,
-  "sheet": 541
+  "live": 3118,
+  "sheet": 106
  },
  "local_routes": {
-  "total": 152,
-  "live": 99,
-  "sheet": 53,
-  "entity_patterns": 36
+  "total": 156,
+  "live": 129,
+  "sheet": 27,
+  "entity_patterns": 55
  },
  "by_section": [
   {
@@ -29,15 +29,15 @@
   {
    "section": "style",
    "discovered": 667,
-   "live": 250,
-   "sheet": 417,
+   "live": 667,
+   "sheet": 0,
    "unmapped": 0
   },
   {
    "section": "garage",
    "discovered": 637,
-   "live": 636,
-   "sheet": 1,
+   "live": 637,
+   "sheet": 0,
    "unmapped": 0
   },
   {
@@ -50,8 +50,8 @@
   {
    "section": "track",
    "discovered": 183,
-   "live": 182,
-   "sheet": 1,
+   "live": 183,
+   "sheet": 0,
    "unmapped": 0
   },
   {
@@ -78,15 +78,15 @@
   {
    "section": "guides",
    "discovered": 62,
-   "live": 45,
-   "sheet": 17,
+   "live": 52,
+   "sheet": 10,
    "unmapped": 0
   },
   {
    "section": "news",
    "discovered": 54,
-   "live": 52,
-   "sheet": 2,
+   "live": 54,
+   "sheet": 0,
    "unmapped": 0
   },
   {
@@ -155,8 +155,8 @@
   {
    "section": "appearance",
    "discovered": 6,
-   "live": 0,
-   "sheet": 3,
+   "live": 3,
+   "sheet": 0,
    "unmapped": 3
   },
   {
@@ -295,8 +295,8 @@
   {
    "section": "fixes",
    "discovered": 1,
-   "live": 0,
-   "sheet": 1,
+   "live": 1,
+   "sheet": 0,
    "unmapped": 0
   },
   {
@@ -323,8 +323,8 @@
   {
    "section": "patches",
    "discovered": 1,
-   "live": 0,
-   "sheet": 1,
+   "live": 1,
+   "sheet": 0,
    "unmapped": 0
   },
   {
@@ -365,15 +365,15 @@
   {
    "section": "reviews",
    "discovered": 1,
-   "live": 0,
-   "sheet": 1,
+   "live": 1,
+   "sheet": 0,
    "unmapped": 0
   },
   {
    "section": "sales",
    "discovered": 1,
-   "live": 0,
-   "sheet": 1,
+   "live": 1,
+   "sheet": 0,
    "unmapped": 0
   },
   {
@@ -2228,13 +2228,13 @@
    "source": "https://gtatown.com/appearance/hairstyles",
    "local": "/appearance/hairstyles",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/appearance/makeup",
    "local": "/appearance/makeup",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/appearance/masks",
@@ -2252,7 +2252,7 @@
    "source": "https://gtatown.com/appearance/tattoos",
    "local": "/appearance/tattoos",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/brands",
@@ -2852,7 +2852,7 @@
    "source": "https://gtatown.com/fixes",
    "local": "/fixes",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/gangs",
@@ -3002,7 +3002,7 @@
    "source": "https://gtatown.com/garage/builds",
    "local": "/garage/builds",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/garage/car-value",
@@ -6698,7 +6698,7 @@
    "source": "https://gtatown.com/guides/after-the-story",
    "local": "/story/epilogues",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/guides/bank-account",
@@ -6776,7 +6776,7 @@
    "source": "https://gtatown.com/guides/controls",
    "local": "/guides/controls",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/guides/criminal-profile",
@@ -6818,25 +6818,25 @@
    "source": "https://gtatown.com/guides/gear",
    "local": "/guides/gear",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/guides/gear/binoculars",
-   "local": "/guides/gear",
-   "mapping": "parent",
-   "status": "sheet"
+   "local": "/guides/gear/:slug",
+   "mapping": "pattern",
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/guides/gear/dye-pack-jammer",
-   "local": "/guides/gear",
-   "mapping": "parent",
-   "status": "sheet"
+   "local": "/guides/gear/:slug",
+   "mapping": "pattern",
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/guides/gear/slim-jim",
-   "local": "/guides/gear",
-   "mapping": "parent",
-   "status": "sheet"
+   "local": "/guides/gear/:slug",
+   "mapping": "pattern",
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/guides/gestures-and-emotes",
@@ -6944,7 +6944,7 @@
    "source": "https://gtatown.com/guides/phone-apps",
    "local": "/guides/phone-apps",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/guides/police",
@@ -13808,7 +13808,7 @@
    "source": "https://gtatown.com/news/community",
    "local": "/news/community",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/news/cyberleek-claims-to-have-uploaded-a-near-complete-gta-6-xbox",
@@ -14108,7 +14108,7 @@
    "source": "https://gtatown.com/news/rumours",
    "local": "/news/rumours",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/news/second-gta-6-clip-shows-luxury-cars-on-ocean-drive",
@@ -14126,7 +14126,7 @@
    "source": "https://gtatown.com/patches",
    "local": "/patches",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/pc",
@@ -14162,7 +14162,7 @@
    "source": "https://gtatown.com/reviews",
    "local": "/reviews",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/robberies",
@@ -14246,7 +14246,7 @@
    "source": "https://gtatown.com/sales",
    "local": "/sales",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/secrets",
@@ -14522,2503 +14522,2503 @@
    "source": "https://gtatown.com/style/brands",
    "local": "/style/brands",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/brands/eris",
    "local": "/style/brands/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/brands/orson-keele",
    "local": "/style/brands/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes",
    "local": "/style/clothes",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/1-hole-ski-mask",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/aaa-presidents-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/aaa-track-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/abuse-hoodie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/adorn-bandana",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/adorn-long-sleeve-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/adorn-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/adorn-zip-neck-sweater",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ahol-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/aimtru-boonie-hat",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ankle-strap-stilettos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/army-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/army-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/atomik-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/backless-halterneck-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/backlot-city-cropped-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/baddie-cropped-denim-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/baggy-cargo-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/baggy-cargo-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/baggy-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/baggy-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/baggy-trucker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/balcony-bikini-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/balcony-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bandana",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bargain-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/barnett-85-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/baseball-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/basic-crew-neck",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/basic-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/basic-swimsuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/basic-zipped-hoodie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/beaded-bracelet-set",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bejeweled-body-chains",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bigness-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bigness-bomber-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bigness-bra-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bigness-popper-joggers",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bigness-pullover-hoodie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bigness-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bigness-slouch-beanie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/body-armor",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/boned-corset",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/brian-s-marina-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/browline-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/bucket-hat",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/canvas-chore-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/canvas-high-tops",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/canvas-low-tops",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/canvas-slip-ons",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cargo-mini-skirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cheap-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cienfuegos-21-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/classic-biker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/classic-joggers",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/classic-low-tops",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/classic-sneakers",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/classic-tennis-shoes",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/clef-earbuds",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/clef-headphones",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/clive-s-bucket-hat",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/coc-no-regrets-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/collared-bomber-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/combat-boots",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/complete-tools-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/crew-neck-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/crew-neck-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cropped-denim-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cropped-racer-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cropped-thick-fur-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cross-front-halter-bra-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cross-strap-bikini-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/crowex-ambassador",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cuban-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cuffed-denim-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cuffed-sweatpants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cuffed-utility-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cutoff-mini-skirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cutout-strappy-maxi-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/cycle-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/de-luge-embroidered-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/deep-halterneck-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/denim-chore-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/denim-cutoffs",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/deviant-graphic-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/discount-patched-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/disheveled-fitted-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/distressed-denim-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/distressed-regular-fit-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/distressed-trucker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/double-bar-aviators",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/double-cutout-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/double-pocket-zip-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/drawstring-chinos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/drawstring-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/drawstring-split-maxi-skirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/drip-drops-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/drip-drops-track-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-baseball-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-bomber-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-cross-strap-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-cutout-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-cutout-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-hoodie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-leggings",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-long-sleeve-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-regular-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-ringer-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-slides",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-unitard",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basics-windbreaker",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-basketball-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-bomber-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-cross-strap-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-half-zip-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-leggings",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-long-sleeve-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-ringer-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-windbreaker",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-elite-windbreaker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-narcos-merch",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-cross-strap-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-cutout-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-half-zip-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-long-sleeve-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-regular-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-ringer-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-sports-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-origins-track-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-rise-low",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-rook-1-high",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/eris-x-vc-narcos-high-tops",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/f-c-mid-polo-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ferruccio-tucci-blouse",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ferruccio-tucci-cuban-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ferruccio-tucci-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ferruccio-tucci-skull-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/fine-curb-chain",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/flannel-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/flared-leggings",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/floral-stencil-cropped-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/flying-bravo-baseball-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/flying-bravo-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/flying-bravo-polo-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/front-cutouts-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/fur-bucket-hat",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/genuine-cowboy-hat",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/gill-joy-baggy-board-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/grand-senora-desert-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/graphic-patches-biker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/halterneck-cotton-sports-bra",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hawaiian-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-classics-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-cushioned-runners",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-pullover-hoodie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-racerback-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-swimsuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-zip-neck-sweater",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-zipped-hoodie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/heat-zipped-sleeveless-romper",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/henley-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/henley-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/henley-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/high-split-maxi-skirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/high-waist-bike-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/high-waisted-ripped-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/high-waisted-zip-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hinterland-gilet",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hinterland-logo-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hockey-mask",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hoop-bandeau",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/horsebit-loafers",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hotring-sabre-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hunting-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hurricane-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/hurricane-long-sleeve-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/i-love-latinas-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/imorol-racer-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/island-dreams-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/island-dreams-swim-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/kerosene-tuesday-cropped-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/knee-high-leather-boots",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/knee-high-pony-hair-boots",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/kneepad-utility-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/knit-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/large-hoop-earrings",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/large-pocket-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/layered-bralette",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/leather-sneakers",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/leather-strapless-fitted-jumpsuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/leonida-college-polo-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/leonida-marine-center-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/leonida-oranges-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/leonida-windsurf-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/leopard-star-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/liberty-city-swingers-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/liberty-city-wrath-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/liberty-city-wrath-track-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/light-zipped-track-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/lightning-strike-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/lightweight-tactical-boots",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/lightweight-windbreaker",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/lily-graphic-crew-neck",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/linen-dress-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/long-sleeve-bra-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/long-sleeve-crew-neck",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/long-sleeve-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/long-sleeve-cuban-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/long-sleeve-satin-blouse",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/long-sleeve-shrug",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/long-sleeve-trucker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/loose-fit-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/loose-fit-utility-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/loose-linen-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/los-santos-pounders-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/los-santos-pounders-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/los-santos-saints-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/lure-and-reel-graphic-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/map-of-leonida-t-shirt-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/martini-glass-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mesh-plunge-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mid-apparel",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mid-disco-ball-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mid-energy-short-sleeve-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mid-pool-balls-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mid-rib-knit-track-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mid-thigh-swim-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/military-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mr-enigma-x-peewees-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/mud-club-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/muscle-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/nagasaki-racer-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/narcos-rook-5-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/nauti-gal-dirty-buoy-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/neck-gaiter",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/net-sleeveless-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/no-09-raglan-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/novak-laurent-argonaut",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/old-army-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/old-denim-cutoffs",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/old-fitted-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/old-flannel-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/one-shoulder-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/one-shoulder-ruched-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/one-shoulder-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/onguard-fleece-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/open-denim-cutoffs",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ouizi-floral-denim-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/oval-cat-eye-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/oversized-plaid-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/paint-stained-frayed-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/paint-stained-slim-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pair-of-cherries-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/paneled-bustier",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/parachute-bag",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/peachy-chics-tube-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/peaked-lapel-blazer",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/peep-toe-stilettos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/phil-s-ammu-nation-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/plain-sports-socks",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pleated-mini-skirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pre-loved-baggy-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pre-loved-slim-fit-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pre-loved-utility-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pre-owned-straight-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pressed-crease-chino-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/puerto-del-sol-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/pullover-hoodie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/quarter-zip-tactical-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/raffia-panama-hat",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rampageous-graphic-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rampageous-trucker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rear-tied-headscarf",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rectangle-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/regular-cargo-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/regular-fit-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/relaxed-pressed-crease-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/retro-crevis-track-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/retro-menslaughter-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/retro-zipped-windbreaker",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rib-knit-polo-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ribbon-tie-bikini-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/richardson-35-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rimless-metal-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ring-linked-bikini",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ringer-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ripped-denim-cutoffs",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ripped-leaf-denim-cutoffs",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rivers-9-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/round-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/ruched-drawstring-skirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/rusty-anchor-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/san-fierro-football-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/santo-capra-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/santo-capra-slides",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/satin-and-lace-strip-cami",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/satin-slip-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/scarf-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/scoop-neck-side-slit-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/scoop-neck-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/second-hand-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/second-hand-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/shodi-1992-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/shodi-script-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/shodi-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/short-cargo-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/short-cutoffs",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/short-sarong",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/short-sleeve-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/side-stripe-harrington-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/side-stripe-joggers",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/side-stripe-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/single-breasted-blazer",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/single-slit-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/skimpy-hike-bikini-bottoms",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/skinny-thong-flip-flops",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slab-skinny-thong-flip-flops",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/sleeveless-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/sleeveless-turtleneck-bodysuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slim-classic-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slim-crew-neck-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slim-fit-long-sleeve-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slim-second-hand-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slinger-apparel",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slinger-slim-fit-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/slouch-beanie",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/sn-knee-high-boots",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/sn-tied-thong-bikini-bottoms",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/spaghetti-strap-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/split-flared-leggings",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/split-hem-swim-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/sports-wrap-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/square-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/stacha-bikini-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/stacha-short-sleeve-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/stacha-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/stained-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/stitch-detail-cowboy-boots",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/strapless-fitted-jumpsuit",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/strapless-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/strapless-tube-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/strappy-bodycon-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/stretch-bandeau",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/striped-cropped-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/stud-outline-cropped-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/studded-wide-leg-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/superstar-cafe-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/surfing-manatee-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/tactical-cargo-cutoffs",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/tailored-pencil-skirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/take-a-bite-crop-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/thick-strap-sandals",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/thick-wrap-shades",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/thin-cross-strap-romper",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/thin-strap-cropped-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/thin-stretch-bandeau",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/this-that-embroidered-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/thrillbilly-life-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/tie-dye-cropped-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/tie-front-shrug",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/topolski-15-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/twin-shells-t-shirt-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/twisted-strap-stilettos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/us-flag-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/usace-cropped-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/used-marcus-69-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/utility-cargos",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/utility-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vc-manatees-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vc-stylized-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-beach-cap",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-beach-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-beach-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-flamingos-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-graphic-sweatshirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-graphic-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-graphic-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-leonida-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-manatees-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-narcos-jersey",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-narcos-shorts",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-outline-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-stylized-tank",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vice-city-top",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vintage-alpha-gas-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vintage-evacuator-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vintage-popper-joggers",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vintage-striped-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/vintage-track-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/void-varsity-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/weathered-eris-rise-low",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/weathered-eris-rook-1-high",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/weathered-eris-strife-90",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/wide-collar-trucker-jacket",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/wide-leg-dress-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/wingtip-brogues",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/worn-checked-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/worn-frayed-jeans",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/worn-twin-pocket-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/yoke-detail-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/zip-cropped-bustier",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/zip-striped-t-shirt",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/zipped-leather-hot-pants",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/clothes/zkee-cutouts-mini-dress",
    "local": "/style/clothes/:slug",
    "mapping": "pattern",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/creators",
    "local": "/style/creators",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/style/looks",
@@ -18560,7 +18560,7 @@
    "source": "https://gtatown.com/track/endings",
    "local": "/story/endings",
    "mapping": "exact",
-   "status": "sheet"
+   "status": "live"
   },
   {
    "source": "https://gtatown.com/track/missions",

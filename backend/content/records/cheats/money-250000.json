@@ -1,0 +1,141 @@
+{
+ "key": "cheats",
+ "slug": "money-250000",
+ "name": "$250,000",
+ "kicker": null,
+ "summary": "Adds $250,000 cash. Lost on reload, since saving is off while cheating.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/cheats/money-250000",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements are off while it is on."
+      },
+      {
+       "title": "Saving is off until you reload."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to enter it",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Unlock it: Make $250,000 from fenced goods"
+      },
+      {
+       "title": "Press",
+       "text": "[D-pad Up]",
+       "meta": "for the phone"
+      },
+      {
+       "title": "Hold L1 + R1, then Up, Right, Down, Left, Up, Left, Down, Right"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Details",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "What it does",
+       "Adds $250,000 cash. Lost on reload, since saving is off while cheating."
+      ],
+      [
+       "Group",
+       "Player"
+      ],
+      [
+       "Challenge",
+       "Make $250,000 from fenced goods"
+      ],
+      [
+       "Trophies",
+       "Turned off"
+      ],
+      [
+       "Saving",
+       "Turned off"
+      ],
+      [
+       "Code",
+       "From press lists; the game shows it once unlocked"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "After you use it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Trophies and achievements stay off for the rest of that session."
+      },
+      {
+       "title": "Saving stays off, autosave too, so nothing you do from here is kept."
+      },
+      {
+       "title": "To get them back, quit to the menu and load a save from before the cheat."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GamesRadar+: All GTA 6 cheats and how to unlock them for PS5 and Xbox",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+  },
+  {
+   "name": "PC Gamer: All GTA 6 cheats and how to unlock them",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+  },
+  {
+   "name": "Polygon: All cheat codes in GTA 6",
+   "url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/"
+  },
+  {
+   "name": "VICE: All GTA 6 Cheat Codes for PS5 and Xbox",
+   "url": "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+  },
+  {
+   "name": "Red Bull Gaming: GTA 6 cheats: All the codes and how to unlock them",
+   "url": "https://www.redbull.com/us-en/gta-6-cheat-codes"
+  },
+  {
+   "name": "Shacknews: All cheat codes in GTA 6",
+   "url": "https://www.shacknews.com/article/151457/all-cheat-codes-gta6"
+  },
+  {
+   "name": "GameSpot: All GTA 6 Cheats And How To Unlock Them",
+   "url": "https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"
+  },
+  {
+   "name": "Dexerto: GTA 6 cheat codes: Full list and how to unlock them",
+   "url": "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  }
+ ]
+}

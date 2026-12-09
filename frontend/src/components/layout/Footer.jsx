@@ -2,12 +2,17 @@ import { Link } from "react-router-dom";
 import { useApi } from "@/lib/api";
 import { tid, useManifest } from "@/lib/routes";
 
+const PLACES = ["Vice City", "Leonida Keys", "Grassrivers", "Port Gellhorn", "Ambrosia", "Mount Kalaga"];
+
 export const Footer = () => {
   const { data: meta } = useApi("/meta");
   const m = useManifest();
   const synced = meta?.synced_at || meta?.seeded_at;
   return (
     <footer className="relative z-[3] mt-[calc(var(--u)*30)]" data-testid="site-footer">
+      <div className="ticker" aria-hidden="true" data-testid="footer-ticker">
+        <div className="ticker__run">{[0, 1].map((k) => <span key={k}>{PLACES.map((p) => <b key={p}>{p}</b>)}</span>)}</div>
+      </div>
       <Link to="/about" className="banner" data-testid="footer-unofficial-banner">
         Unofficial fan project · Not affiliated with Rockstar Games
       </Link>
@@ -26,7 +31,7 @@ export const Footer = () => {
                 <p className="d4 mb-3"><Link to={s.hub} className="text-inherit no-underline hover:text-white" data-testid={`footer-section-${s.id}`}>{s.label}</Link></p>
                 <ul className="list-none m-0 p-0 grid gap-2">
                   {s.routes.filter((p) => p !== s.hub).slice(0, s.id === "site" ? 11 : 6).map((p) => (
-                    <li key={p}><Link to={p} className="sm soft hover:text-white transition-colors" data-testid={`footer-link-${tid(p)}`}>{m.byPath[p].title}</Link></li>
+                    <li key={p}><Link to={p} className="tap sm soft hover:text-white transition-colors" data-testid={`footer-link-${tid(p)}`}>{m.byPath[p].title}</Link></li>
                   ))}
                 </ul>
               </div>

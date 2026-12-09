@@ -1,0 +1,75 @@
+{
+ "key": "factions",
+ "slug": "duke-arms-company",
+ "name": "Duke Arms Company",
+ "kicker": null,
+ "summary": "Firearms maker with carbines and a sniper rifle due in GTA 6; logos appear in trailer two.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/more/world/duke-arms-company",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Where do you see Duke Arms Company in GTA 6?",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Box in Phil's Ammu-Nation, trailer 2"
+      },
+      {
+       "title": "Sticker on tool cabinet, trailer 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Gun maker"
+      ],
+      [
+       "Where",
+       "Phil's Ammu-Nation; Brian's Boat Works & Marina"
+      ],
+      [
+       "Based on",
+       "Colt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Is Duke Arms Company real?",
+       "a": "No. It is a Rockstar parody of Colt."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "GTA Wiki (Fandom): Duke Arms Company (GTA Wiki, CC BY-SA 3.0)",
+   "url": "https://gta.fandom.com/wiki/Duke_Arms_Company"
+  }
+ ]
+}

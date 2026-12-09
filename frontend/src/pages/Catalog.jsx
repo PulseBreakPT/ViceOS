@@ -6,11 +6,12 @@ import { useApi } from "@/lib/api";
 import { cat, slugify } from "@/lib/categories";
 import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
+import { scrollToY } from "@/lib/fx";
 import { EntityCard } from "@/components/EntityCard";
 import { Empty, Notice, Pager, PlatformToggle } from "@/components/kit";
 import { PageHead } from "@/components/Page";
 
-const MIN = { media: "15rem", spec: "19rem", rows: "20rem", sets: "15rem", cheats: "21rem" };
+const MIN = { media: "15rem", spec: "21rem", rows: "20rem", sets: "15rem", cheats: "21rem" };
 const SKELETON = { media: "aspect-[4/5]", spec: "h-64", rows: "h-44", sets: "h-48", cheats: "h-56" };
 const NONE = [];
 
@@ -61,7 +62,7 @@ export default function Catalog({ route }) {
   });
   const onPage = (p) => {
     patch((n) => (p > 1 ? n.set("page", String(p)) : n.delete("page")));
-    window.scrollTo({ top: (top.current?.getBoundingClientRect().top || 0) + window.scrollY - 140, behavior: "smooth" });
+    scrollToY((top.current?.getBoundingClientRect().top || 0) + window.scrollY - 140);
   };
 
   const api = new URLSearchParams({ page: String(page), limit: "24", sort, spoilers: String(prefs.spoilers) });

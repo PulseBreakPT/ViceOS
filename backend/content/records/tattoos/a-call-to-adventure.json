@@ -1,0 +1,152 @@
+{
+ "key": "tattoos",
+ "slug": "a-call-to-adventure",
+ "name": "A Call To Adventure",
+ "kicker": null,
+ "summary": "A back piece for Lucia, inked only at Electric Fang Tattoo.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/appearance/tattoos",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "726",
+   "designs"
+  ],
+  [
+   "11",
+   "parlors"
+  ],
+  [
+   "10",
+   "styles"
+  ],
+  [
+   "1",
+   "Ultimate Edition only"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Placement",
+       "Back"
+      ],
+      [
+       "Worn by",
+       "Lucia"
+      ],
+      [
+       "Price",
+       "$5,130"
+      ],
+      [
+       "Available at",
+       "Electric Fang Tattoo, Stockyard"
+      ],
+      [
+       "Requires",
+       "Ultimate Edition"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How do tattoos work in GTA 6?",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Pick a parlor by style: each one has its own designs."
+      },
+      {
+       "title": "Choose Jason or Lucia: each has a separate set."
+      },
+      {
+       "title": "Ask for piercings or facial jewelry at the same parlor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where is the Ultimate Edition tattoo parlor?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Electric Fang Tattoo sits in Stockyard, Vice City, and only opens with the Ultimate Edition. Its more than 50 designs are by the art collective FAILE."
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How many tattoo parlors are in GTA 6?",
+       "a": "11, shown as an orange heart under Map, Style, Tattoos once you uncover the area. 1 of them needs the Ultimate Edition."
+      },
+      {
+       "q": "Which GTA 6 tattoo parlor should you pick?",
+       "a": "Most designs (372) are at every regular parlor; 352 are at one parlor only, so filter the list by parlor to see its own. Each studio has a house style, from American Traditional at The Inked Mermaid to Anime at Dominion Ink."
+      },
+      {
+       "q": "Do tattoos count for 100% in GTA 6?",
+       "a": "Bought tattoos do not. Tattoo magazines scanned with WAiNK count toward Discovered Styles."
+      },
+      {
+       "q": "Can you get piercings in GTA 6?",
+       "a": "Yes. Most tattoo parlors also pierce and sell facial jewelry for both characters."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PlayStation: Grand Theft Auto VI - PS5 Games (US)",
+   "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+  },
+  {
+   "name": "Shacknews: What are the Grand Theft Auto 6 exclusive single-player shops?",
+   "url": "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops"
+  },
+  {
+   "name": "GameSpot: How To Get All GTA 6 Ultimate Edition Bonuses",
+   "url": "https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/"
+  },
+  {
+   "name": "Grand Theft Guides: GTA 6: All 11 Tattoo Shop Locations & Every Tattoo Style (Complete Guide)",
+   "url": "https://www.youtube.com/watch?v=2xIRo9TgmgY"
+  },
+  {
+   "name": "EPICTREASURE: GTA6 16 EARRINGS Jewellery for Lucia Twa Pony Tattoo Parlour in La Perle Vice City",
+   "url": "https://www.youtube.com/watch?v=5OxJS_gVxRU"
+  },
+  {
+   "name": "Grand Theft Guides: GTA 6 Tattoos: All 11 Tattoo Shop Locations & 288 Signature Designs",
+   "url": "https://www.youtube.com/watch?v=6VmsusD1_CY"
+  },
+  {
+   "name": "EPICTREASURE: GTA6 ALL16 Signature Tattoos By Layin Ink Tattoo Parlour in Hamlet",
+   "url": "https://www.youtube.com/watch?v=9yX6VNBJnJo"
+  },
+  {
+   "name": "Bit Hectic: GTA 6 Tattoo Shop: Every Tattoo & Price ($8,120 Back Piece)",
+   "url": "https://www.youtube.com/watch?v=EisqGyqq-Vc"
+  }
+ ]
+}

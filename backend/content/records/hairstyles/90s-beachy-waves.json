@@ -1,0 +1,150 @@
+{
+ "key": "hairstyles",
+ "slug": "90s-beachy-waves",
+ "name": "90s Beachy Waves",
+ "kicker": null,
+ "summary": "A hairstyle for Lucia, sold in 25 colours.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/appearance/hairstyles",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "124",
+   "jason only"
+  ],
+  [
+   "90",
+   "lucia only"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Hairstyle"
+      ],
+      [
+       "Worn by",
+       "Lucia"
+      ],
+      [
+       "Price",
+       "$90"
+      ],
+      [
+       "Colours",
+       "25, from $35"
+      ],
+      [
+       "Available at",
+       "2 salons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Which salon has which hairstyle?",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Open a hairstyle to see which salons list it. Some standard cuts are sold by several salons. Sara's Unisex Salon in Hamlet needs the Ultimate Edition."
+    }
+   ]
+  },
+  {
+   "title": "What else can a salon change?",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Facial hair for Jason at barbers"
+      },
+      {
+       "title": "Makeup and nail colour for Lucia at beauty salons"
+      },
+      {
+       "title": "See",
+       "text": "body and looks",
+       "meta": "for everything else"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How many hairstyles are in GTA 6?",
+       "a": "We list 220 distinct styles so far: 124 for Jason only, 90 for Lucia only, 6 for both. This includes 66 creative styles. Each one shows the salons that offer it."
+      },
+      {
+       "q": "Where do you change your hair in GTA 6?",
+       "a": "At any of the 18 hair salons and barbers, shown as orange scissors under Map, Style. The safehouse mirror only trims the cut you already have."
+      },
+      {
+       "q": "How much does a haircut cost in GTA 6?",
+       "a": "It depends on the salon and the cut: 217 of the 220 cuts have a price in our sources, from $30 to $310. Each salon shows its prices on the menu before you pay."
+      },
+      {
+       "q": "What hair colours can you dye each hairstyle in GTA 6?",
+       "a": "Every colour a salon that offers the cut sells to that character: hair colour is its own menu, bought after the cut. Open the colours under any hairstyle or beard below to see each one with its price. Creative styles come in their own colour."
+      },
+      {
+       "q": "Does hair grow in GTA 6?",
+       "a": "Yes, Jason's hair and beard grow out over time until you cut them again."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Beebom: All confirmed GTA 6 hairstyles for Jason and Lucia",
+   "url": "https://beebom.com/gta-6-hairstyles-jason-lucia/"
+  },
+  {
+   "name": "Gfinity Esports: GTA 6 character customization guide",
+   "url": "https://www.gfinityesports.com/article/gta-6-character-customization-guide-clothes-hair-tattoos-and-more"
+  },
+  {
+   "name": "EPICTREASURE: GTA6 24 Nails for Lucia Fabiolas Unisex Salon",
+   "url": "https://www.youtube.com/watch?v=60ZJe4VzoYI"
+  },
+  {
+   "name": "MrRedRivers: GTA 6 - All Jason Hairstyles, Creative Styles & Beard Styles",
+   "url": "https://www.youtube.com/watch?v=8LXpV-dFCuU"
+  },
+  {
+   "name": "MrRedRivers: GTA 6 - ALL Lucia Hairstyles, Makeup & Nails",
+   "url": "https://www.youtube.com/watch?v=B6WzK9cGonc"
+  },
+  {
+   "name": "MrRedRivers: GTA 6 - ALL LUCIA Hairstyles, Creative Styles & Colors",
+   "url": "https://www.youtube.com/watch?v=xfYu3PIdrNk"
+  },
+  {
+   "name": "games.gg: All confirmed hairstyles for Jason and Lucia",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-confirmed-hairstyles-for-jason-and-lucia/"
+  },
+  {
+   "name": "AboutGTA: GTA 6 Lucia Hairstyles: All Styles, Prices and Salons",
+   "url": "https://aboutgta.com/gta-6-lucia-hairstyles/"
+  }
+ ]
+}

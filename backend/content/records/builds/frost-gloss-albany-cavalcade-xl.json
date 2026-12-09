@@ -1,0 +1,62 @@
+{
+ "key": "builds",
+ "slug": "frost-gloss-albany-cavalcade-xl",
+ "name": "Frost Gloss Albany Cavalcade XL",
+ "kicker": null,
+ "summary": "Albany Cavalcade XL build by u/Lowstcustomz on Reddit: frost gloss paint and 3 parts.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/garage/builds/seed-0009c2004f",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "The build",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Car",
+       "Albany Cavalcade XL SUVs"
+      ],
+      [
+       "Paint",
+       "Frost Gloss from $360"
+      ],
+      [
+       "Parts",
+       "Window tint from $155 Front bumper from $180 Headlights from $80"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recipe",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Get the Albany Cavalcade XL",
+       "text": "Steal from traffic or parking, then register it."
+      },
+      {
+       "title": "Take it to Euroform Automotive Vice City · Luxury",
+       "meta": "On the map"
+      },
+      {
+       "title": "Fit the paint and 3 parts",
+       "meta": "$775"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

@@ -1,9 +1,11 @@
-import { Suspense, useEffect, useState } from "react";
-import { Outlet, useLocation } from "react-router-dom";
-import { MotionConfig } from "framer-motion";
+import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
+import { AnimatePresence, MotionConfig, motion } from "framer-motion";
 import { Toaster } from "sonner";
+import { ArrowUp } from "lucide-react";
 import { usePrefs } from "@/lib/store";
 import { AudioBar } from "@/lib/audio";
+import { scrollToY, scrollTop, startFx } from "@/lib/fx";
 import { Header } from "@/components/layout/Header";
 import { Menu } from "@/components/layout/Menu";
 import { SearchOverlay } from "@/components/layout/SearchOverlay";
@@ -18,20 +20,25 @@ const Fallback = () => (
   </div>
 );
 
-export const Layout = () => {
+export const Layout = ({ children }) => {
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
-  const { pathname } = useLocation();
+  const location = useLocation();
+  const { pathname } = location;
   const [prefs] = usePrefs();
   const bare = pathname === "/map" || pathname === "/3d";
   const ready = Boolean(useManifest());
+  const main = useRef(null);
+  const bar = useRef(null);
+  const top = useRef(null);
+  const origin = useRef(pathname);
+  const moved = useRef(false);
+  if (pathname !== origin.current) moved.current = true;
 
   useEffect(() => {
     document.documentElement.dataset.motion = prefs.motion ? "on" : "off";
   }, [prefs.motion]);
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "instant" });
-  }, [pathname]);
+  useLayoutEffect(() => startFx({ main: main.current, bar: bar.current, top: top.current, motion: prefs.motion, glide: !bare }), [prefs.motion, bare]);
   useEffect(() => {
     const onKey = (e) => {
       const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
@@ -47,12 +54,23 @@ export const Layout = () => {
   return (
     <MotionConfig reducedMotion={prefs.motion ? "user" : "always"}>
       <div className="page">
+        <div className="ambient" aria-hidden="true"><i /><i /><i /><b /><em /><em /></div>
+        <div className="progress" aria-hidden="true"><i ref={bar} data-testid="scroll-progress" /></div>
         <a href="#main" className="btn btn--sm skip" data-testid="skip-to-content">Skip to content</a>
         <Header onMenu={() => setMenu(true)} onSearch={() => setSearch(true)} pinned={bare} />
-        <main id="main" className="relative z-[1]">
-          <Suspense fallback={<Fallback />}>{ready ? <Outlet /> : <Fallback />}</Suspense>
+        <main id="main" ref={main} className="relative z-[1]">
+          <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
+            <motion.div key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1, transition: { duration: prefs.motion ? 0.5 : 0, ease: "easeOut" } }}
+              exit={{ opacity: 0, transition: { duration: prefs.motion ? 0.16 : 0, ease: "easeIn" } }}>
+              <Suspense fallback={<Fallback />}>{ready ? children(location) : <Fallback />}</Suspense>
+            </motion.div>
+          </AnimatePresence>
         </main>
+        {moved.current && <i key={pathname} className="wipe" aria-hidden="true" />}
         {!bare && <Footer />}
+        <button type="button" ref={top} className="icon-btn to-top" onClick={() => scrollToY(0)} aria-label="Back to top" data-testid="back-to-top">
+          <svg viewBox="0 0 44 44" className="to-top__ring" aria-hidden="true"><circle cx="22" cy="22" r="20.5" pathLength="1" /></svg><ArrowUp />
+        </button>
         <Rail />
         <Menu open={menu} onOpenChange={setMenu} onSearch={() => setSearch(true)} />
         <SearchOverlay open={search} onOpenChange={setSearch} />

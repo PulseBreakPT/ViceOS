@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useApi } from "@/lib/api";
 import { usePage } from "@/lib/page";
 import { SectionHead, Status } from "@/components/kit";
+import { PageHead } from "@/components/Page";
 
 const LEGEND = [
   ["official", "Published by Rockstar Games on its public Grand Theft Auto VI pages. Shown in Rockstar's own words."],
@@ -22,9 +23,7 @@ export default function About({ route }) {
   const synced = meta?.synced_at || meta?.seeded_at;
   return (
     <div className="wrap page-head" data-testid="about-page">
-      <p className="d4">Tools</p>
-      <h1 className="d1 mt-3">About &amp; Credits</h1>
-      <p className="lead mt-[calc(var(--u)*5)] max-w-[32ch]">An unofficial, fan-made encyclopedia for Grand Theft Auto VI.</p>
+      <PageHead route={route} />
 
       <section className="section grid gap-[calc(var(--u)*4)] lg:grid-cols-2">
         <div className="card p-[calc(var(--u)*7)] gap-4" data-testid="about-disclaimer">
@@ -73,7 +72,9 @@ export default function About({ route }) {
           </p>
         )}
         <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*6)]">
-          <Link to="/db/guides" className="btn" data-testid="about-guides-link">Read the guides</Link>
+          <Link to="/guides" className="btn" data-testid="about-guides-link">Read the guides</Link>
+          <Link to="/methodology" className="btn btn--ghost" data-testid="about-methodology-link">Methodology</Link>
+          <Link to="/licence/data" className="btn btn--ghost" data-testid="about-licence-link">Data License</Link>
           <Link to="/" className="btn btn--ghost" data-testid="about-home-link">Back to home</Link>
         </div>
       </section>

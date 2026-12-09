@@ -1,0 +1,240 @@
+{
+ "key": "clothing",
+ "slug": "aline-s-thrift-store-clothing-068",
+ "name": "Aline's Thrift Store",
+ "kicker": null,
+ "summary": "Aline's Thrift Store is a thrift clothing store in GTA 6 with 1 location (Vice City).",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/style/stores/aline-s-thrift-store",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "1",
+   "location"
+  ],
+  [
+   "104",
+   "pieces"
+  ],
+  [
+   "$9 to $639",
+   "prices"
+  ],
+  [
+   "7",
+   "brands"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Lucia 0 of 77 owned",
+       "meta": "Mark all owned"
+      },
+      {
+       "title": "Jason 0 of 67 owned",
+       "meta": "Mark all owned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Looks made from this store’s pieces",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Jason",
+       "text": "Floral shirt, black tank, grey trousers by dash_GTA"
+      },
+      {
+       "title": "Lucia",
+       "text": "$61 1 piece Manatees 69 jersey, black bikini by themarkplumb"
+      },
+      {
+       "title": "Jason",
+       "text": "Gray floral shirt, cargo shorts by Shax Finds"
+      },
+      {
+       "title": "Jason",
+       "meta": "Black floral shirt, black shorts by EGeralto"
+      },
+      {
+       "title": "Jason",
+       "text": "Brown leather jacket, ivory popper joggers by discophotomode"
+      },
+      {
+       "title": "Lucia",
+       "text": "$63 1 piece Newspaper print mini dress by Vice City Standard"
+      },
+      {
+       "title": "Jason",
+       "meta": "Red varsity jacket, grey cap by Don Mosh"
+      },
+      {
+       "title": "Jason",
+       "text": "Reflective coveralls and green moto helmet by TJRH"
+      },
+      {
+       "title": "Lucia",
+       "text": "Yellow palm shirt, denim shorts by K H A A D I M"
+      },
+      {
+       "title": "Jason",
+       "text": "Green Flying Bravo varsity jacket, camo cargos by xprovenom"
+      },
+      {
+       "title": "Jason",
+       "text": "Narcos jersey, teal shorts by EmergencyGold6799"
+      },
+      {
+       "title": "Jason",
+       "text": "Dark leather jacket, olive pants by 2026_MT07"
+      }
+     ],
+     "more": 12
+    }
+   ]
+  },
+  {
+   "title": "What it sells",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Baseball Cap",
+       "meta": "$17 to $46 · Jason and Lucia"
+      },
+      {
+       "title": "Basic Sweatshirt",
+       "meta": "$23 to $27 · Jason and Lucia"
+      },
+      {
+       "title": "Basic Zipped Hoodie",
+       "meta": "$18 to $23 · Jason and Lucia"
+      },
+      {
+       "title": "Bunch of Pussies T-Shirt",
+       "meta": "$27 · Jason"
+      },
+      {
+       "title": "Canvas Slip-Ons",
+       "meta": "$19 to $70 · Jason and Lucia"
+      },
+      {
+       "title": "Cuffed Sweatpants",
+       "meta": "$22 to $24 · Jason and Lucia"
+      },
+      {
+       "title": "Cycle Shorts",
+       "meta": "$10 to $13 · Lucia"
+      },
+      {
+       "title": "Double Track Baseball Jacket",
+       "meta": "$38 · Jason"
+      },
+      {
+       "title": "Eris Baseball Jacket",
+       "meta": "$47 · Jason"
+      },
+      {
+       "title": "Eris Basketball Jersey",
+       "meta": "$42 to $59 · Jason and Lucia"
+      },
+      {
+       "title": "Eris Track Jacket",
+       "meta": "$59 · Jason"
+      },
+      {
+       "title": "Flying Bravo Baseball Jacket",
+       "meta": "$47 to $64 · Jason and Lucia"
+      }
+     ],
+     "more": 12
+    }
+   ]
+  },
+  {
+   "title": "Where it is",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Vice City Store page and map pin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Thrift"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Where is Aline's Thrift Store in GTA 6?",
+       "a": "There is one Aline's Thrift Store, in Vice City. It is pin 1 on the map on this page."
+      },
+      {
+       "q": "What does Aline's Thrift Store sell in GTA 6?",
+       "a": "104 pieces: 45 tops, 10 jackets, 12 pants and skirts, 7 shorts, 1 dresses and one-pieces, 1 outfits and sets, 12 footwear, 7 hats and caps, 5 glasses, 1 masks, 2 jewelry and piercings and 1 watches. Every Aline's Thrift Store location carries the same stock."
+      },
+      {
+       "q": "Which looks use Aline's Thrift Store pieces in GTA 6?",
+       "a": "Floral shirt, black tank, grey trousers, Manatees 69 jersey, black bikini, Gray floral shirt, cargo shorts and Black floral shirt, black shorts and 24 more: every named piece of these looks is on the Aline's Thrift Store rack."
+      },
+      {
+       "q": "What is the cheapest thing at Aline's Thrift Store?",
+       "a": "The Old Loose Fit T-Shirt at $9."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PowerPyx: All clothing store locations",
+   "url": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+  },
+  {
+   "name": "GTA 6 Fits: GTA 6 clothes list and store stock",
+   "url": "https://gtafits.com/items"
+  }
+ ],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

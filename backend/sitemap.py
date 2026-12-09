@@ -1,6 +1,7 @@
 """Central route registry: the single source for navigation, routing, page sheets, the SEO sitemap and coverage reports."""
 import json
 import re
+import records
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -17,7 +18,7 @@ OUTLINE = {"guide": ["Overview", "How it works", "Tips"], "feed": ["Latest", "Ar
            "place": ["Overview", "List", "On the map"], "story": ["Overview", "Details"]}
 PAGE_TYPE = {"hub": "hub", "catalog": "catalog", "detail": "entity", "map": "map", "sheet": "sheet", "article": "article", "about": "article", "coverage": "article"}
 LIGHT = ("path", "title", "blurb", "section", "template", "entity", "preset", "match", "fixed", "related", "status", "count", "parent", "children", "theme", "nav", "detail",
-         "notes", "form", "kind", "only", "mode", "spoiler")
+         "notes", "form", "kind", "only", "mode", "spoiler", "note", "rkey")
 ROUTES = []
 
 
@@ -45,7 +46,8 @@ r("/locations/businesses", "Food, Bars & Hotels", "map", "catalog", "Bars, clubs
 sheet("/locations/counties", "Cities & Counties", "map", "place", "Cities, counties and neighbourhoods of Leonida.", fields=["Type", "County", "Region", "Known for"])
 r("/shops", "Shops", "map", "catalog", "Ammu-Nation, mod shops, salons, tattoo parlours and more.", entity="shops")
 r("/properties", "Properties", "map", "catalog", "Safehouses and garages for Jason and Lucia.", entity="properties")
-r("/secrets", "Secrets & Easter Eggs", "map", "catalog", "Easter eggs and oddities hidden around Leonida.", entity="secrets")
+r("/secrets", "Secrets", "map", "catalog", "Hidden places and oddities around Leonida.", entity="secrets")
+r("/secrets/easter-eggs", "Easter Eggs", "map", "catalog", "References and in-jokes tucked away across the map.", entity="secrets", preset=["type:Easter egg"])
 r("/activities", "Activities", "map", "catalog", "Races, stunts, hunting, fishing, drone trials and everything else to do.", entity="activities")
 # ---- PROGRESS
 r("/progress", "Progress Dashboard", "progress", "dashboard", "Your save at a glance. Everything here is stored on this device.")
@@ -56,7 +58,9 @@ r("/collectibles/hidden-stashes", "Hidden Stashes", "progress", "detail", "Every
 r("/collectibles/tour", "Collectible Route Planner", "progress", "tour", "Pick a set and get a short route through every pin you have not found yet.")
 r("/garage/collections", "Vehicle Collections", "progress", "collections", "Vehicle classes and standout sets, with a tick-list for each.")
 r("/wildlife", "Wildlife", "progress", "catalog", "Fish species and hunting grounds mapped by the community.", entity="animals")
-r("/track/trophies", "Trophies & Achievements", "progress", "catalog", "All trophies and achievements, with missable flags.", entity="trophies")
+r("/track/trophies", "Trophies", "progress", "catalog", "Every PlayStation trophy, with missable flags.", entity="trophies")
+r("/track/achievements", "Achievements", "progress", "catalog", "The achievement list for Xbox players.", entity="trophies",
+  note="The database holds one list for both platforms. Gamerscore values and any Xbox-specific differences are not in the source data, so they are not shown here.")
 r("/track/missable", "Missable Trophies", "progress", "catalog", "Trophies you can miss if you move on.", entity="trophies", preset=["missable:Missable"])
 r("/track/platinum", "Platinum Roadmap", "progress", "detail", "The trophy list at a glance.", fixed=["guides", "trophy-roadmap"])
 r("/challenges", "Challenges", "progress", "catalog", "Every in-game challenge and what it asks for.", entity="challenges")
@@ -113,7 +117,9 @@ r("/track/side-missions", "Side Missions", "story", "catalog", "Side missions ha
 r("/track/random-encounters", "Random Encounters", "story", "detail", "Random events mapped across the state.", fixed=["activities", "event"])
 r("/robberies", "Robberies", "story", "catalog", "Banks, safes, smash 'n' grabs and gang operations.", entity="robberies")
 r("/robberies/heists", "Heists", "story", "heists", "Every mapped target with a known take, from stores to bank vaults.")
-r("/gangs", "Gangs & Criminal Organizations", "story", "catalog", "Criminal organizations and the operations they run.", entity="gangs")
+r("/gangs", "Gangs", "story", "catalog", "Street gangs and the operations they run.", entity="gangs")
+sheet("/organizations", "Criminal Organizations", "story", "story", "Cartels, syndicates and crews that work above street level.", entity="organizations",
+      fields=["Type", "Territory", "Leader", "Business", "Allies", "Rivals"], related=["/gangs"])
 sheet("/factions", "Factions", "story", "story", "Crews, companies and agencies outside the gangs.", entity="factions", fields=["Type", "Territory", "Leader", "Allies", "Rivals"], related=["/gangs"])
 r("/more/characters", "Characters", "story", "catalog", "The people of Leonida, exactly as Rockstar Games introduces them.", entity="characters")
 sheet("/story/relationships", "Character Relationships", "story", "story", "Who knows whom, and how.", fields=["Character", "Connected to", "Relationship"], related=["/more/characters"], spoiler=True)
@@ -134,7 +140,8 @@ for _path, _title, _blurb in [("/updates", "Updates", "Title updates and what ea
     sheet(_path, _title, "news", "feed", _blurb, fields=["Date", "Summary", "Source link"])
 # ---- TOOLS
 r("/tools", "Tools", "tools", "hub", "Every interactive tool in one place.",
-  related=["/garage/compare", "/garage/compare/weapons", "/money", "/collectibles/tour", "/garage/swap-budget", "/progress/compare", "/garage/tier-lists", "/garage/best-car-for"])
+  related=["/garage/compare", "/garage/compare/weapons", "/collectibles/tour", "/garage/swap-budget", "/progress/compare", "/garage/tier-lists", "/garage/best-car-for"])
+r("/money/calculator", "Money Calculator", "tools", "money", "Set a cash goal and see how many runs of each target it takes.", mode="calculator")
 r("/robberies/planner", "Heist Planner", "tools", "heist", "Pick targets, see the combined take and the security you will face.")
 r("/track/planner", "Completion Planner", "tools", "planner", "What is left, what to do next and how many sessions it will take.")
 # ---- PLAY
@@ -259,7 +266,7 @@ def ensure_pages():
 
 
 def content_signature():
-    stats = [f.stat().st_mtime_ns for f in PAGES.glob("*.json")]
+    stats = [f.stat().st_mtime_ns for f in [*PAGES.glob("*.json"), *records.DIR.glob("*/*.json")]]
     return (len(stats), max(stats, default=0))
 
 
@@ -274,6 +281,7 @@ def build(ents, source_paths):
     paths = {rt["path"] for rt in ROUTES}
     labels = {s[0]: s for s in SECTIONS}
     counts = Counter(e["category"] for e in ents)
+    rkeys = Counter(k for k, _ in records.load())
     routes = []
     for rt in ROUTES:
         p, sec, page = rt["path"], labels[rt["section"]], load_page(rt)
@@ -283,15 +291,17 @@ def build(ents, source_paths):
             parent = sec[2] if sec[2] != p else "/"
         filled = any(s.get("body") for s in page.get("sections", [])) or bool(page.get("records"))
         is_sheet = rt["template"] == "sheet"
+        rkey = (rt.get("entity") or slugify(p)) if is_sheet else None
+        filled = filled or bool(rkeys.get(rkey))
         status = "sheet" if is_sheet and not filled else "live"
-        n = len(page.get("records", [])) or None if is_sheet else None
+        n = (len(page.get("records", [])) + rkeys.get(rkey, 0)) or None if is_sheet else None
         if rt.get("entity") and rt["template"] == "catalog":
             want = [f.split(":", 1) for f in rt.get("preset", [])]
             n = sum(1 for e in ents if e["category"] == rt["entity"] and all(e["facets"].get(k) == v for k, v in want))
         src = rt.get("src") or (p if p in source_paths else None)
         title, blurb = page.get("title") or rt["title"], page.get("summary") or rt["blurb"]
         routes.append({**{k: v for k, v in rt.items() if k not in ("content", "fields", "groups")}, "title": title, "blurb": blurb, "id": slugify(p) or "home", "slug": parts[-1], "parent": parent,
-                       "children": [], "status": status, "validation": "validated" if status == "live" else "structure-only", "detail": is_detail_parent(rt),
+                       "children": [], "status": status, "validation": "validated" if status == "live" else "structure-only", "detail": is_detail_parent(rt) or bool(rkeys.get(rkey)), "rkey": rkey,
                        "notes": filled and rt["template"] not in ("sheet", "article"), "page_type": PAGE_TYPE.get(rt["template"], "game" if rt["section"] == "play" else "tool"),
                        "category": sec[1], "theme": rt.get("theme") or sec[3], "source_url": f"{SRC}{src}" if src else None, "count": n, "checked_at": now, "sheet_file": f"content/pages/{page_file(rt).name}",
                        "seo": {"title": f"{title} — GTA VI Companion (Unofficial)", "description": blurb or f"{title} in the unofficial GTA VI Companion."}})
@@ -301,8 +311,8 @@ def build(ents, source_paths):
             by[rt["parent"]]["children"].append(rt["path"])
         rt["subcategory"] = by[rt["parent"]]["title"] if rt["parent"] in by and rt["parent"] != "/" else None
     patterns = [{"id": f"{rt['id']}-entry", "path": f"{rt['path']}/:slug", "title": f"{rt['title']} — entry", "parent": rt["path"], "children": [], "page_type": "entity", "template": "detail",
-                 "category": rt["category"], "section": rt["section"], "entity": rt["entity"], "pattern": True, "checked_at": now,
-                 "count": counts[rt["entity"]] if rt["template"] == "catalog" else rt["count"] or 0, "source_url": f"{rt['source_url']}/:slug" if rt["source_url"] else None} for rt in routes if rt["detail"]]
+                 "category": rt["category"], "section": rt["section"], "entity": rt.get("entity"), "pattern": True, "checked_at": now,
+                 "count": counts[rt.get("entity")] if rt["template"] == "catalog" else rt["count"] or 0, "source_url": f"{rt['source_url']}/:slug" if rt["source_url"] else None} for rt in routes if rt["detail"]]
     for pt in patterns:
         pt["status"] = "live" if pt["count"] else "sheet"
         pt["validation"] = "validated" if pt["count"] else "structure-only"

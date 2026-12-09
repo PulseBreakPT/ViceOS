@@ -1,0 +1,143 @@
+{
+ "key": "locations",
+ "slug": "hamlet",
+ "name": "Hamlet",
+ "kicker": null,
+ "summary": "32 places · 71 collectibles · 5 stunts · 17 free cars · 7 weapons · 30 cash",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/vice-dale/hamlet",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Places",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "\"Welcome to Hamlet\" Sign",
+       "meta": "Landmark"
+      },
+      {
+       "title": "Al's Food Store",
+       "meta": "Shop"
+      },
+      {
+       "title": "Beacon",
+       "meta": "Leisure spot"
+      },
+      {
+       "title": "Bite",
+       "meta": "Restaurant"
+      },
+      {
+       "title": "Boone Speedway",
+       "meta": "Race track"
+      },
+      {
+       "title": "Burger Shot",
+       "meta": "Shop"
+      },
+      {
+       "title": "Deandra's Beauty Salon & Spa",
+       "meta": "Barber"
+      },
+      {
+       "title": "Kurt's Barber Shop",
+       "meta": "Barber"
+      },
+      {
+       "title": "LTD Gas Station",
+       "meta": "Gas station"
+      },
+      {
+       "title": "Paperclips",
+       "meta": "Shop"
+      },
+      {
+       "title": "Rattlers",
+       "meta": "Shop"
+      },
+      {
+       "title": "Sara's Unisex Salon",
+       "meta": "Barber"
+      }
+     ],
+     "more": 20
+    }
+   ]
+  },
+  {
+   "title": "Collect here",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Collectibles"
+      },
+      {
+       "title": "Stunts"
+      },
+      {
+       "title": "Free cars"
+      },
+      {
+       "title": "Weapons"
+      },
+      {
+       "title": "Cash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shops & services",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "ATMs"
+      },
+      {
+       "title": "Convenience stores"
+      },
+      {
+       "title": "Gas stations"
+      },
+      {
+       "title": "Hair salons"
+      },
+      {
+       "title": "Ammu-Nation"
+      },
+      {
+       "title": "Clothing stores"
+      },
+      {
+       "title": "Tattoo parlors"
+      },
+      {
+       "title": "Pay 'n' Spray garages"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

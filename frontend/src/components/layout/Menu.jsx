@@ -9,11 +9,11 @@ import { PlatformToggle } from "@/components/kit";
 
 const SubNav = ({ section, m, pathname, onPick, className = "", prefix }) => (
   <ul className={`menu-list ${className}`} data-testid={`${prefix}-list-${section.id}`}>
-    {section.routes.map((p) => {
+    {section.routes.map((p, i) => {
       const r = m.byPath[p];
       const child = r.parent !== section.hub && m.byPath[r.parent]?.section === r.section;
       return (
-        <li key={p} className={child ? "is-child" : ""}>
+        <li key={p} className={child ? "is-child" : ""} style={{ "--i": i }}>
           <Link to={p} onClick={onPick} className={pathname === p ? "is-active" : ""} aria-current={pathname === p ? "page" : undefined} data-testid={`${prefix}-link-${tid(p)}`}>
             {r.title}
             {r.count != null && <span className="count">{r.count.toLocaleString()}</span>}

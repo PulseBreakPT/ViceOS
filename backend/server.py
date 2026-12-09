@@ -21,6 +21,7 @@ from pymongo import ASCENDING, IndexModel, ReplaceOne
 from starlette.middleware.cors import CORSMiddleware
 
 import catalog
+import records
 import sitemap
 
 ROOT_DIR = Path(__file__).parent
@@ -50,7 +51,7 @@ SOURCE_PATHS = set(json.loads((catalog.DATA / "source_sitemap.json").read_text()
 
 def data_version():
     h = hashlib.sha1((ROOT_DIR / "catalog.py").read_bytes())
-    for f in sorted(catalog.DATA.glob("*.json")):
+    for f in sorted([*catalog.DATA.glob("*.json"), *records.DIR.glob("*/*.json"), ROOT_DIR / "records.py"]):
         h.update(f"{f.name}:{f.stat().st_size}:{int(f.stat().st_mtime)}".encode())
     return h.hexdigest()
 
@@ -170,7 +171,7 @@ async def list_entities(category: str, q: str | None = None, f: list[str] = Quer
         if re.fullmatch(r"[a-z_]+", key):
             query.setdefault(f"facets.{key}", {"$in": []})["$in"].append(value)
     field = sort.lstrip("-")
-    spec = [("order", 1), ("name", 1)]
+    spec = [("pin", 1), ("order", 1), ("name", 1)]
     if field in ("name", "count", "price") or re.fullmatch(r"stats\.[a-z_]+", field):
         spec = [(field, -1 if sort.startswith("-") else 1), ("name", 1)]
     total = await db.entities.count_documents(query)
@@ -206,7 +207,9 @@ async def get_entity(category: str, slug: str, spoilers: bool = False):
             area = doc.get("extra", {}).get("district") or doc["name"]
             rows = await db.entities.aggregate([{"$match": {"facets.area": area, **LIVE}}, {"$group": {"_id": "$category", "n": {"$sum": 1}}}]).to_list(50)
             areas = sorted(({"category": x["_id"], "count": x["n"], "area": area} for x in rows), key=lambda x: -x["count"])
-    return {"entity": mask(doc, spoilers), "related": [mask(r, spoilers) for r in related], "links": links, "areas": areas}
+    shown = mask(doc, spoilers)
+    rec = None if shown.get("masked") or not doc.get("record") else records.load().get((category, slug))
+    return {"entity": shown, "record": rec, "related": [mask(r, spoilers) for r in related], "links": links, "areas": areas}
 
 
 @api.get("/search")
@@ -365,7 +368,17 @@ async def page(path: str = Query(max_length=200)):
         raise HTTPException(404, "Not found")
     doc = sitemap.load_page(rt)
     doc.pop("record_template", None)
+    if rt.get("rkey"):
+        doc["records"] = [*doc.get("records", []), *[records.card(r) for (k, _), r in records.load().items() if k == rt["rkey"]]]
     return doc
+
+
+@api.get("/records/{key}/{slug}")
+async def get_record(key: str, slug: str):
+    rec = records.load().get((key, slug))
+    if not rec:
+        raise HTTPException(404, "Not found")
+    return rec
 
 
 @api.get("/coverage")

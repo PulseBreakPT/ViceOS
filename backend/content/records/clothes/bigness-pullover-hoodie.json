@@ -1,0 +1,248 @@
+{
+ "key": "clothes",
+ "slug": "bigness-pullover-hoodie",
+ "name": "Bigness Pullover Hoodie",
+ "kicker": null,
+ "summary": "It sells at Suburban.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/style/clothes/bigness-pullover-hoodie",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "$175",
+   "known colourway prices"
+  ],
+  [
+   "4",
+   "colourways"
+  ],
+  [
+   "1",
+   "store"
+  ],
+  [
+   "5",
+   "outfits"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "4 colourways",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "White & Camo Logo $175"
+    },
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "All 4 colourways",
+       "count": 4,
+       "rows": [
+        [
+         "Black & White Text",
+         "$175"
+        ],
+        [
+         "Midnight Blue",
+         "$175"
+        ],
+        [
+         "White & Camo Logo",
+         "$175"
+        ],
+        [
+         "White & Charcoal Text",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where to buy it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Suburban Casual and street · 1 location",
+       "meta": "61 pieces"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Goes with it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Eris Origins Shorts",
+       "meta": "$40 to $52 · Jason and Lucia"
+      },
+      {
+       "title": "1 Hole Ski Mask",
+       "meta": "$110 to $205 · Jason and Lucia"
+      },
+      {
+       "title": "Tall Beanie",
+       "meta": "$12 to $15 · Jason"
+      },
+      {
+       "title": "Classic Curb Chain",
+       "meta": "$185 to $240 · Jason"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Outfits with it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Jason",
+       "text": "$227 2 pieces Black Bigness hoodie, grey shorts by HyKirley"
+      },
+      {
+       "title": "Jason",
+       "text": "Bigness hoodie, ski mask, maroon leggings by TJRH"
+      },
+      {
+       "title": "Jason",
+       "meta": "Bigness hoodie, black logo shorts by TJRH"
+      },
+      {
+       "title": "Jason",
+       "text": "$944 6 pieces Navy hoodie, gold chain and camo shorts by Ok-Entrepreneur553"
+      },
+      {
+       "title": "Jason",
+       "text": "Gray hoodie, black shorts and flip flops by TJRH"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How the Bigness Pullover Hoodie compares",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "14 of 21 priced hoodies cost less than its $175, and six cost more."
+      },
+      {
+       "title": "Drip Drops Lips Hoodie",
+       "text": "is the next step down at $165; Hurricane Cropped Zip Hoodie",
+       "meta": "at Suburban the next step up at $199."
+      },
+      {
+       "title": "Only Jason can wear it. For Lucia,",
+       "text": "Vice Vinyl Zipped Hoodie",
+       "meta": "($85) is the closest match."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where the Bigness Pullover Hoodie fits",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Suburban",
+       "text": ", a clothing store with one location in Vice City, stocks two other hoodies next to this one, out of 61 pieces. Its biggest line: pieces of eyewear (8)."
+      },
+      {
+       "title": "Other clothes shops in Vice City:",
+       "text": "Urban Legendz , Vice Style and Washed Ashore",
+       "meta": ", among 28."
+      },
+      {
+       "title": "Bigness",
+       "text": "is the label: eleven pieces carry it, also sold at Dr Froogal."
+      },
+      {
+       "title": "Four colourways: Black & White Text, Midnight Blue, White & Camo Logo and White & Charcoal Text."
+      },
+      {
+       "title": "It shows up in five outfits on GTA Town:",
+       "text": "Black Bigness hoodie, grey shorts by HyKirley, Bigness hoodie, ski mask, maroon leggings by TJRH , Bigness hoodie, black logo shorts by TJRH",
+       "meta": "and two more."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Brand",
+       "Bigness"
+      ],
+      [
+       "Worn by",
+       "Jason"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How much is the Bigness Pullover Hoodie in GTA 6?",
+       "a": "$175 in 3 of 4 colourways."
+      },
+      {
+       "q": "Where do you buy the Bigness Pullover Hoodie in GTA 6?",
+       "a": "At Suburban: 1 store in Vice City; Suburban on the map."
+      },
+      {
+       "q": "Can Lucia wear the Bigness Pullover Hoodie?",
+       "a": "No, Jason only."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PowerPyx: All clothing store locations",
+   "url": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+  },
+  {
+   "name": "GTA 6 Fits: GTA 6 clothes list and store stock",
+   "url": "https://gtafits.com/items"
+  },
+  {
+   "name": "Dragonsubmann: GTA 6: All Clothes at Suburban, Downtown",
+   "url": "https://www.youtube.com/watch?v=ArBYb0yRh0w&t=0s"
+  }
+ ]
+}

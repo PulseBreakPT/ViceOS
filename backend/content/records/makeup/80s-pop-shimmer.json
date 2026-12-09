@@ -1,0 +1,120 @@
+{
+ "key": "makeup",
+ "slug": "80s-pop-shimmer",
+ "name": "80s Pop Shimmer",
+ "kicker": null,
+ "summary": "A makeup look for Lucia, unlocked through a Magazine Styles location.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/appearance/makeup",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "63",
+   "looks"
+  ],
+  [
+   "63",
+   "lucia"
+  ],
+  [
+   "18",
+   "salons"
+  ],
+  [
+   "91",
+   "nail designs"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Makeup look"
+      ],
+      [
+       "Worn by",
+       "Lucia"
+      ],
+      [
+       "Price",
+       "$90"
+      ],
+      [
+       "Available at",
+       "All 18 salons"
+      ],
+      [
+       "Unlock",
+       "Magazine Styles location"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Can Jason wear makeup in GTA 6?",
+       "a": "No makeup look in our list is for Jason; every one is for Lucia."
+      },
+      {
+       "q": "Where do you get makeup in GTA 6?",
+       "a": "At 18 salons: Captain Starlings Barber Shop, Hair By Clair, Kurt's Barber Shop, Sara's Unisex Salon, Barnacle Beauties, Pearl House Hair Salon, Gabriel Wexler, Oomph!, A Better You, AU Courant, Bellissima Hair Salon, Clip & Fade, Crosstown Cutz, Fabiola's Unisex Salon, Onyx Salon, Salon Belle, Salon Pérez, Lori Scott Hair & Beauty. Each look in the list shows where it is offered."
+      },
+      {
+       "q": "Can you paint your nails in GTA 6?",
+       "a": "Yes, Lucia can. We list 91 nail designs, most in a short and a long length, at 8 salons: Sara's Unisex Salon, Onyx Salon, A Better You, Fabiola's Unisex Salon, Hair By Clair, Gabriel Wexler, Oomph!, Salon Belle. The nail list on this page shows where each one is."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "EPICTREASURE: GTA6 24 Nails for Lucia Fabiolas Unisex Salon",
+   "url": "https://www.youtube.com/watch?v=60ZJe4VzoYI"
+  },
+  {
+   "name": "MrRedRivers: GTA 6 - ALL Lucia Hairstyles, Makeup & Nails",
+   "url": "https://www.youtube.com/watch?v=B6WzK9cGonc"
+  },
+  {
+   "name": "Tech4Gamers: GTA 6 Fabiola's Unisex Salon: Nails, Makeup, Braids",
+   "url": "https://gta.tech4gamers.com/gta-6/properties/fabiolas-unisex-salon/"
+  },
+  {
+   "name": "Tech4Gamers: GTA 6 Gabriel Wexler",
+   "url": "https://gta.tech4gamers.com/gta-6/properties/gabriel-wexler/"
+  },
+  {
+   "name": "Tech4Gamers: GTA 6 Hair By Clair",
+   "url": "https://gta.tech4gamers.com/gta-6/properties/hair-by-clair/"
+  },
+  {
+   "name": "Tech4Gamers: GTA 6 Oomph!",
+   "url": "https://gta.tech4gamers.com/gta-6/properties/oomph/"
+  },
+  {
+   "name": "GTA 6 Fits: GTA 6 hair, makeup and tattoo list",
+   "url": "https://gtafits.com/items"
+  },
+  {
+   "name": "MeowDB: GTA 6 Barbers and Hair Salons: Haircut Prices",
+   "url": "https://meowdb.com/gta6/barbers"
+  }
+ ]
+}

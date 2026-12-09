@@ -1,0 +1,154 @@
+{
+ "key": "landmarks",
+ "slug": "vice-city-hall-l907",
+ "name": "Vice City Hall",
+ "kicker": null,
+ "summary": "Public building Peacock Bay, Vice City",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/vice-city-hall",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Right next to it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Knife flight 24/40: Peacock Bay Luxury Condominiums East #24 Knife flight",
+       "meta": "250 m"
+      },
+      {
+       "title": "Knife flight 25/40: The Fitz-Gerald North #25 Knife flight",
+       "meta": "320 m"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Public building"
+      ],
+      [
+       "District",
+       "Peacock Bay"
+      ],
+      [
+       "County",
+       "Vice-Dale"
+      ],
+      [
+       "Real life",
+       "Miami City Hall"
+      ],
+      [
+       "Coordinates",
+       "-958, -2188"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Getting there",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Bus stop",
+       "meta": "290 m NW"
+      },
+      {
+       "title": "Bus stop",
+       "meta": "410 m W"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Around it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Knife flight 23/40: The Fitz-Gerald #23 Knife flight",
+       "meta": "340 m"
+      },
+      {
+       "title": "WAiNK Sculpture: Colossus #5 WAiNK sculpture",
+       "meta": "340 m"
+      },
+      {
+       "title": "Knife flight 26/40: The Fitz-Gerald South #26 Knife flight",
+       "meta": "360 m"
+      },
+      {
+       "title": "Knife flight 22/40: Peacock Bay Luxury Condominiums South #22 Knife flight",
+       "meta": "390 m"
+      },
+      {
+       "title": "Knife flight 21/40: Peacock Bay Luxury Condominiums North #21 Knife flight",
+       "meta": "410 m"
+      },
+      {
+       "title": "Vice City Flamingos card: Harold Toye (Blue) Collectible card",
+       "meta": "430 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next door",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Bull & Buck Steakhouse Restaurant",
+       "meta": "160 m"
+      },
+      {
+       "title": "Marina Marina",
+       "meta": "170 m"
+      },
+      {
+       "title": "Peacock Bay Luxury Condominiums Residential building",
+       "meta": "410 m"
+      },
+      {
+       "title": "Pompano Bistro Restaurant",
+       "meta": "450 m"
+      },
+      {
+       "title": "Payo Canal Building",
+       "meta": "460 m"
+      },
+      {
+       "title": "Convincing Korean BBQ Restaurant",
+       "meta": "490 m"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

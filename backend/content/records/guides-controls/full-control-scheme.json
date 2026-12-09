@@ -1,0 +1,1275 @@
+{
+ "key": "guides-controls",
+ "slug": "full-control-scheme",
+ "name": "Full control scheme",
+ "kicker": null,
+ "summary": "[L2 trigger] aims, [R2 trigger] shoots, [L3, press the left stick] runs, [R1 bumper] takes cover, [D-pad Up] opens the phone. Every GTA 6 button on PS5 and Xbox.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/guides/controls",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "120",
+   "actions"
+  ],
+  [
+   "13",
+   "sections"
+  ],
+  [
+   "3",
+   "platforms"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[Touchpad button]",
+       "meta": "Map"
+      },
+      {
+       "title": "[D-pad Up]",
+       "meta": "Phone"
+      },
+      {
+       "title": "[D-pad Left]",
+       "meta": "Radio"
+      },
+      {
+       "title": "[D-pad Right]",
+       "meta": "Partner menu"
+      },
+      {
+       "title": "[D-pad Down]",
+       "meta": "Objective and minimap"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Zoom while inspecting"
+      },
+      {
+       "title": "[R1 bumper]",
+       "meta": "Switch Jason / Lucia"
+      },
+      {
+       "title": "[Options button]",
+       "meta": "Pause"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Photo Studio"
+      },
+      {
+       "title": "[Right stick]",
+       "meta": "Look around +3"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Whistle"
+      },
+      {
+       "title": "[L1 bumper]",
+       "meta": "Holster weapon +1"
+      },
+      {
+       "title": "[Left stick]",
+       "meta": "Move +2"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Throw an object"
+      },
+      {
+       "title": "[R1 bumper]",
+       "meta": "Take cover +3"
+      },
+      {
+       "title": "[Triangle button]",
+       "meta": "Interact or enter vehicle"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Shove or flip vehicle +2"
+      },
+      {
+       "title": "[Circle button]",
+       "meta": "Crouch +1"
+      },
+      {
+       "title": "[Cross button]",
+       "meta": "Jump, climb and vault"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Aim"
+      },
+      {
+       "title": "[L1 bumper]",
+       "meta": "Loadout wheel"
+      },
+      {
+       "title": "[D-pad Up]",
+       "meta": "Scope zoom in / out +1"
+      },
+      {
+       "title": "[D-pad Left]",
+       "meta": "Switch shoulder"
+      },
+      {
+       "title": "[D-pad Right]",
+       "meta": "Detonate explosives"
+      },
+      {
+       "title": "[D-pad Down]",
+       "meta": "Scope zoom in / out"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Shoot"
+      },
+      {
+       "title": "[R1 bumper]",
+       "meta": "Quick throw"
+      },
+      {
+       "title": "[Triangle button]",
+       "meta": "Quick swap weapon"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Reload +1"
+      },
+      {
+       "title": "[Right stick]",
+       "meta": "Zoom, sight or throw path"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Lock on and strafe"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Grapple +1"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Punch or kick +4"
+      },
+      {
+       "title": "[Cross button]",
+       "meta": "Block +1"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Brake and reverse"
+      },
+      {
+       "title": "[L1 bumper]",
+       "meta": "Select vehicle weapon"
+      },
+      {
+       "title": "[D-pad Left]",
+       "meta": "Indicate left"
+      },
+      {
+       "title": "[D-pad Right]",
+       "meta": "Indicate right"
+      },
+      {
+       "title": "[Left stick]",
+       "meta": "Steer +2"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Accelerate"
+      },
+      {
+       "title": "[R1 bumper]",
+       "meta": "Shoot from the car +1"
+      },
+      {
+       "title": "[Options button]",
+       "meta": "Cinematic camera"
+      },
+      {
+       "title": "[Triangle button]",
+       "meta": "Exit vehicle +2"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Door hit or kick bikes"
+      },
+      {
+       "title": "[Circle button]",
+       "meta": "Headlights +2"
+      },
+      {
+       "title": "[Cross button]",
+       "meta": "Handbrake"
+      }
+     ],
+     "more": 1
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Stoppie"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Wheelie"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Kick"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Reverse"
+      },
+      {
+       "title": "[L1 bumper]",
+       "meta": "Push a beached boat"
+      },
+      {
+       "title": "[D-pad Left]",
+       "meta": "Drop anchor"
+      },
+      {
+       "title": "[Left stick]",
+       "meta": "Steer +1"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Accelerate"
+      },
+      {
+       "title": "[Triangle button]",
+       "meta": "Walk the deck while moving +1"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Throttle up / down"
+      },
+      {
+       "title": "[D-pad Left]",
+       "meta": "Vehicle menu"
+      },
+      {
+       "title": "[Left stick]",
+       "meta": "Pitch and roll +1"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Throttle up / down"
+      },
+      {
+       "title": "[R1 bumper]",
+       "meta": "Shoot"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Yaw left / right"
+      },
+      {
+       "title": "[Circle button]",
+       "meta": "Yaw left / right"
+      },
+      {
+       "title": "[Right stick]",
+       "meta": "Look behind"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Descend"
+      },
+      {
+       "title": "[Left stick]",
+       "meta": "Fly forward and bank"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Take off and climb"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Yaw left / right"
+      },
+      {
+       "title": "[Circle button]",
+       "meta": "Yaw left / right"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Pedal / brake"
+      },
+      {
+       "title": "[Left stick]",
+       "meta": "Steer and lean +1"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Pedal / brake"
+      },
+      {
+       "title": "[Triangle button]",
+       "meta": "Get off"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Kick"
+      },
+      {
+       "title": "[Circle button]",
+       "meta": "Bunnyhop"
+      },
+      {
+       "title": "[Cross button]",
+       "meta": "Sprint"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[Left stick]",
+       "meta": "Swim +1"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Aim and shoot underwater"
+      },
+      {
+       "title": "[R1 bumper]",
+       "meta": "Dive deeper"
+      },
+      {
+       "title": "[Cross button]",
+       "meta": "Surface +1"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[L2 trigger]",
+       "meta": "Brake left / right"
+      },
+      {
+       "title": "[D-pad Up]",
+       "meta": "WAiNK scanner"
+      },
+      {
+       "title": "[Left stick]",
+       "meta": "Steer"
+      },
+      {
+       "title": "[R2 trigger]",
+       "meta": "Brake left / right"
+      },
+      {
+       "title": "[Triangle button]",
+       "meta": "Detach"
+      },
+      {
+       "title": "[Cross button]",
+       "meta": "Open parachute"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[D-pad Up]",
+       "meta": "WAiNK scanner"
+      },
+      {
+       "title": "[Triangle button]",
+       "meta": "Hide the UI"
+      },
+      {
+       "title": "[Square button]",
+       "meta": "Open Photo Studio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "General",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Pause",
+       "meta": "[Options button]"
+      },
+      {
+       "title": "Map Can be remapped in Controller settings.",
+       "meta": "[Touchpad button]"
+      },
+      {
+       "title": "Phone",
+       "meta": "[D-pad Up]"
+      },
+      {
+       "title": "Objective and minimap Hold for quick navigation.",
+       "meta": "[D-pad Down]"
+      },
+      {
+       "title": "Radio Hold for the radio menu. Double-tap turns it off.",
+       "meta": "[D-pad Left]"
+      },
+      {
+       "title": "Partner menu",
+       "meta": "Hold [D-pad Right]"
+      },
+      {
+       "title": "Switch Jason / Lucia Free switching opens in Chapter 2.",
+       "meta": "Hold [D-pad Right] then [R1 bumper]"
+      },
+      {
+       "title": "Look around",
+       "meta": "[Right stick]"
+      },
+      {
+       "title": "Look behind",
+       "meta": "Hold [R3, press the right stick]"
+      },
+      {
+       "title": "Focus Can move to the touchpad in Accessibility.",
+       "text": "[L3, press the left stick] + [R3, press the right stick]"
+      },
+      {
+       "title": "Inspect surroundings Unarmed and standing still. A first-person look.",
+       "text": "Hold [L2 trigger] + [R3, press the right stick]"
+      },
+      {
+       "title": "Zoom while inspecting",
+       "meta": "Hold [R2 trigger]"
+      }
+     ],
+     "more": 1
+    }
+   ]
+  },
+  {
+   "title": "On foot",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Move",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Run and sprint Classic scheme moves run to [Cross button].",
+       "meta": "[L3, press the left stick]"
+      },
+      {
+       "title": "Jump, climb and vault",
+       "meta": "[Cross button]"
+      },
+      {
+       "title": "Crouch",
+       "meta": "[Circle button]"
+      },
+      {
+       "title": "Rest or lean on a wall Some guides list hold [L3, press the left stick] at railings.",
+       "meta": "Hold [Circle button]"
+      },
+      {
+       "title": "Take cover",
+       "meta": "[R1 bumper]"
+      },
+      {
+       "title": "Interact or enter vehicle",
+       "meta": "[Triangle button]"
+      },
+      {
+       "title": "Holster weapon",
+       "meta": "[L1 bumper]"
+      },
+      {
+       "title": "Whistle Unarmed, to lure someone over.",
+       "meta": "Hold [L2 trigger]"
+      },
+      {
+       "title": "Flip someone off Unarmed.",
+       "meta": "Hold [L2 trigger] + [R1 bumper]"
+      },
+      {
+       "title": "Check engine At the front of a car.",
+       "meta": "[L1 bumper]"
+      },
+      {
+       "title": "Push vehicle Stand at the bumper.",
+       "meta": "[Left stick]"
+      }
+     ],
+     "more": 6
+    }
+   ]
+  },
+  {
+   "title": "Aiming and shooting",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Aim",
+       "meta": "Hold [L2 trigger]"
+      },
+      {
+       "title": "Shoot Without aiming it fires from the hip.",
+       "meta": "[R2 trigger]"
+      },
+      {
+       "title": "Reload",
+       "meta": "[Square button]"
+      },
+      {
+       "title": "Loadout wheel",
+       "meta": "Hold [L1 bumper]"
+      },
+      {
+       "title": "Quick swap weapon While aiming.",
+       "meta": "[Triangle button]"
+      },
+      {
+       "title": "Quick throw",
+       "meta": "Hold [R1 bumper]"
+      },
+      {
+       "title": "Zoom, sight or throw path While aiming.",
+       "meta": "[R3, press the right stick]"
+      },
+      {
+       "title": "Scope zoom in / out",
+       "meta": "[D-pad Up] / [D-pad Down]"
+      },
+      {
+       "title": "Switch shoulder Some guides say hold.",
+       "meta": "[D-pad Left]"
+      },
+      {
+       "title": "Detonate explosives",
+       "meta": "[D-pad Right]"
+      },
+      {
+       "title": "Weapon flashlight",
+       "meta": "Hold [L2 trigger] + [D-pad Up]"
+      },
+      {
+       "title": "Threaten at gunpoint",
+       "meta": "Hold [L2 trigger] + [Square button]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Melee",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Lock on and strafe",
+       "meta": "Hold [L2 trigger]"
+      },
+      {
+       "title": "Punch or kick",
+       "meta": "[Square button]"
+      },
+      {
+       "title": "Heavy attack",
+       "meta": "Hold [Square button]"
+      },
+      {
+       "title": "Block",
+       "meta": "Hold [Cross button]"
+      },
+      {
+       "title": "Dodge",
+       "meta": "Tap [Cross button]"
+      },
+      {
+       "title": "Counter Just before the hit lands.",
+       "meta": "Tap [Cross button] then [Square button]"
+      },
+      {
+       "title": "Grapple",
+       "meta": "[R2 trigger]"
+      },
+      {
+       "title": "Choke out Steer the struggle with the D-pad.",
+       "meta": "[R2 trigger] then Hold [Square button]"
+      },
+      {
+       "title": "Grab from behind",
+       "meta": "Hold [R2 trigger]"
+      },
+      {
+       "title": "Stealth takedown Crouch and sneak up behind first.",
+       "meta": "Hold [R2 trigger] then Mash [Square button]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cars",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Accelerate",
+       "meta": "[R2 trigger]"
+      },
+      {
+       "title": "Brake and reverse",
+       "meta": "[L2 trigger]"
+      },
+      {
+       "title": "Steer",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Handbrake",
+       "meta": "[Cross button]"
+      },
+      {
+       "title": "Horn or nitrous",
+       "meta": "[L3, press the left stick]"
+      },
+      {
+       "title": "Siren Emergency vehicles. Hold and push up to change tone.",
+       "meta": "[L3, press the left stick]"
+      },
+      {
+       "title": "Headlights",
+       "meta": "[Circle button]"
+      },
+      {
+       "title": "Duck",
+       "meta": "Hold [Circle button]"
+      },
+      {
+       "title": "Shoot from the car",
+       "meta": "[R1 bumper]"
+      },
+      {
+       "title": "Select vehicle weapon",
+       "meta": "Hold [L1 bumper]"
+      },
+      {
+       "title": "Indicate left Hold for the vehicle menu.",
+       "meta": "[D-pad Left]"
+      },
+      {
+       "title": "Indicate right",
+       "meta": "[D-pad Right]"
+      }
+     ],
+     "more": 9
+    }
+   ]
+  },
+  {
+   "title": "Motorbikes",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Wheelie Pull the stick back.",
+       "meta": "[Left stick] + [R2 trigger]"
+      },
+      {
+       "title": "Stoppie Push the stick forward.",
+       "meta": "[Left stick] + [L2 trigger]"
+      },
+      {
+       "title": "Kick Knock riders and pedestrians aside.",
+       "meta": "[Square button]"
+      },
+      {
+       "title": "Bunny hop",
+       "meta": "Unknown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Boats",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Accelerate",
+       "meta": "[R2 trigger]"
+      },
+      {
+       "title": "Reverse",
+       "meta": "[L2 trigger]"
+      },
+      {
+       "title": "Steer",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Horn",
+       "meta": "[L3, press the left stick]"
+      },
+      {
+       "title": "Drop anchor Vehicle menu, then Anchor. Some boats only.",
+       "meta": "Hold [D-pad Left]"
+      },
+      {
+       "title": "Walk the deck while moving",
+       "meta": "Double-tap [Triangle button]"
+      },
+      {
+       "title": "Push a beached boat",
+       "meta": "Hold [L1 bumper]"
+      },
+      {
+       "title": "Exit",
+       "meta": "[Triangle button]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Planes",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Throttle up / down",
+       "meta": "[R2 trigger] / [L2 trigger]"
+      },
+      {
+       "title": "Pitch and roll",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Yaw left / right",
+       "meta": "[Square button] / [Circle button]"
+      },
+      {
+       "title": "Landing gear",
+       "meta": "[L3, press the left stick]"
+      },
+      {
+       "title": "Shoot",
+       "meta": "[R1 bumper]"
+      },
+      {
+       "title": "Vehicle menu",
+       "meta": "Hold [D-pad Left]"
+      },
+      {
+       "title": "Look behind",
+       "meta": "Hold [R3, press the right stick]"
+      },
+      {
+       "title": "Flares",
+       "meta": "Unknown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Helicopters",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Take off and climb",
+       "meta": "Hold [R2 trigger]"
+      },
+      {
+       "title": "Descend",
+       "meta": "Hold [L2 trigger]"
+      },
+      {
+       "title": "Yaw left / right Not the bumpers, unlike GTA V.",
+       "meta": "Hold [Square button] / [Circle button]"
+      },
+      {
+       "title": "Fly forward and bank",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Hover Let go of every input.",
+       "meta": "No button"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bicycles",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Pedal / brake",
+       "meta": "[R2 trigger] / [L2 trigger]"
+      },
+      {
+       "title": "Steer and lean",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Sprint",
+       "meta": "[Cross button]"
+      },
+      {
+       "title": "Bunnyhop",
+       "meta": "[Circle button]"
+      },
+      {
+       "title": "Bell",
+       "meta": "[L3, press the left stick]"
+      },
+      {
+       "title": "Kick",
+       "meta": "[Square button]"
+      },
+      {
+       "title": "Get off",
+       "meta": "[Triangle button]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Swimming and diving",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Swim",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Swim faster",
+       "meta": "[L3, press the left stick]"
+      },
+      {
+       "title": "Dive deeper",
+       "meta": "[R1 bumper]"
+      },
+      {
+       "title": "Surface",
+       "meta": "[Cross button]"
+      },
+      {
+       "title": "Aim and shoot underwater",
+       "meta": "[L2 trigger] + [R2 trigger]"
+      },
+      {
+       "title": "Trick dive At the water's edge.",
+       "meta": "Hold [Cross button]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parachute",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Open parachute",
+       "meta": "[Cross button]"
+      },
+      {
+       "title": "Steer",
+       "meta": "[Left stick]"
+      },
+      {
+       "title": "Brake left / right",
+       "meta": "[L2 trigger] / [R2 trigger]"
+      },
+      {
+       "title": "Detach",
+       "meta": "[Triangle button]"
+      },
+      {
+       "title": "WAiNK scanner",
+       "meta": "Hold [D-pad Up]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Phone and Photo Studio",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "WAiNK scanner On foot. In a vehicle it interacts.",
+       "meta": "Hold [D-pad Up]"
+      },
+      {
+       "title": "Open Photo Studio",
+       "meta": "[Options button] then [Square button]"
+      },
+      {
+       "title": "Hide the UI In Photo Studio.",
+       "meta": "[Triangle button]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Movement tips",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "[Cross button] then Tap [Cross button]",
+       "text": "Chain jumps",
+       "meta": "Tap again the moment a climb ends to keep momentum."
+      },
+      {
+       "title": "[L3, press the left stick] then [Cross button]",
+       "text": "Hood slide",
+       "meta": "Run at the side of a car and jump."
+      },
+      {
+       "title": "Hold [Cross button]",
+       "text": "Trick dive",
+       "meta": "At the water's edge, for a showy dive."
+      },
+      {
+       "title": "Double-tap [Triangle button]",
+       "text": "Exit at speed",
+       "meta": "Bail out and leave the engine running."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Change the controls",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "[Options button]",
+       "meta": "Pause Menu"
+      },
+      {
+       "title": "Settings"
+      },
+      {
+       "title": "Control Scheme"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Control Scheme"
+      },
+      {
+       "title": "Controller"
+      },
+      {
+       "title": "Gameplay"
+      },
+      {
+       "title": "Display"
+      },
+      {
+       "title": "UI"
+      },
+      {
+       "title": "Camera"
+      },
+      {
+       "title": "Audio"
+      },
+      {
+       "title": "Account"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Default is the layout on this page. The others change these buttons:"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Classic",
+       "text": "Run [Cross button] Jump [Square button] Melee [Circle button] Crouch [L3, press the left stick]"
+      },
+      {
+       "title": "Left-Handed",
+       "text": "Move [Right stick] Shoot [L2 trigger] Cover [L1 bumper]"
+      }
+     ]
+    },
+    {
+     "t": "sub",
+     "text": "First person"
+    },
+    {
+     "t": "p",
+     "text": "No full first-person mode. These three views get you closest."
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Inspect surroundings Unarmed and standing still. You can look, not walk.",
+       "text": "Hold [L2 trigger] + [R3, press the right stick]"
+      },
+      {
+       "title": "Weapon sight Aim, then click the right stick.",
+       "text": "Hold [L2 trigger] then [R3, press the right stick]"
+      },
+      {
+       "title": "Phone in a vehicle First person while the phone is out. Camera settings, Phone Display.",
+       "meta": "[D-pad Up]"
+      }
+     ]
+    },
+    {
+     "t": "sub",
+     "text": "Controller tab"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Look and aim sensitivity"
+      },
+      {
+       "title": "Response curve and acceleration"
+      },
+      {
+       "title": "Dead zones"
+      },
+      {
+       "title": "Invert look, movement, aircraft"
+      },
+      {
+       "title": "Vibration and haptics"
+      },
+      {
+       "title": "Adaptive triggers (PS5)"
+      },
+      {
+       "title": "Touchpad button"
+      },
+      {
+       "title": "Light bar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Accessibility",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "First boot",
+       "text": "Asked before the game starts Screen narration On / Off UI text size S to XL Subtitles Off to Large"
+      },
+      {
+       "title": "Input",
+       "text": "Gameplay, Accessibility Hold or press Aim, interact, loadout, D-pad Tap Assist Mash with a hold Hold Assist and Hold Delay Tunable Focus button L3 + R3 or touchpad Simplified mini games On / Off Auto-equip helmet On / Off"
+      },
+      {
+       "title": "Aim",
+       "text": "Gameplay, Combat Targeting Partial, Free Aim, Lock-On Aim Assist Strength Default 4 Shooting and drive-by assist On by default"
+      },
+      {
+       "title": "Vision",
+       "text": "UI and Display Colour adjustments Protan, Deutan, Tritan High contrast shaders On / Off Closed captions Speech to environment Subtitle background Off, see-through, solid Map and marker size Bigger blips Centre dot Always on Flashbang Bright or dark"
+      },
+      {
+       "title": "Comfort",
+       "text": "Camera, Comfort and Display Camera shake Adjustable Weapon sway and camera bob Adjustable Motion blur Strength slider Brightness reduction On / Off"
+      },
+      {
+       "title": "Audio",
+       "text": "Audio Mono audio On / Off Tinnitus reduction On / Off Cutscene audio description English only"
+      },
+      {
+       "title": "Not in the game yet",
+       "text": "Remap single buttons Use the console: PS5 Custom Button Assignments or the Xbox Accessories app Difficulty levels Unknown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PC keyboard and mouse",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "GTA 6 launched on PS5 and Xbox Series X|S only. Rockstar has not announced a PC version. PC keys here are the GTA V defaults: a guide to expect, not confirmed. Unknown where GTA V had no match."
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "What are the GTA 6 controls?",
+       "a": "[L2 trigger] aims, [R2 trigger] shoots, [L3, press the left stick] runs, [R1 bumper] takes cover, [D-pad Up] opens the phone. Every GTA 6 button on PS5 and Xbox."
+      },
+      {
+       "q": "How do you sprint in GTA 6?",
+       "a": "Click [L3, press the left stick] on the Default scheme. The Classic scheme puts run back on [Cross button]."
+      },
+      {
+       "q": "How do you switch between Jason and Lucia?",
+       "a": "Hold [D-pad Right] for the partner menu, then press [R1 bumper]. Free switching opens in Chapter 2. More on switching characters."
+      },
+      {
+       "q": "Can you remap buttons in GTA 6?",
+       "a": "Not one by one. You pick Default, Classic or Left-Handed in Pause Menu, Settings, Control Scheme. For single buttons use the console: PS5 Settings, Accessibility, Controllers, Custom Button Assignments, or the Xbox Accessories app."
+      },
+      {
+       "q": "Does GTA 6 have first-person mode?",
+       "a": "No full first-person mode. You get a first-person look by holding [L2 trigger] + [R3, press the right stick] unarmed and standing still, a sight view by pressing [R3, press the right stick] while aiming, and first person while the phone is out in a car (Camera settings)."
+      },
+      {
+       "q": "Is GTA 6 on PC?",
+       "a": "Not yet. It launched on 19 November 2026 for PS5 and Xbox Series X|S only, and Rockstar has not announced a PC version. The PC keys on this page are what to expect from GTA V on PC, not confirmed bindings."
+      },
+      {
+       "q": "How do you turn off aim assist in GTA 6?",
+       "a": "Pause Menu, Settings, Gameplay, Combat: set Targeting to Free Aim. Partial is the default, Lock-On snaps hardest. Aim Assist Strength (default 4) sits on the same screen."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rockstar Games Support: How to change Grand Theft Auto VI settings",
+   "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+  },
+  {
+   "name": "Polygon: GTA 6 PC release date news",
+   "url": "https://www.polygon.com/gta-6-pc-release-date-cloud-streaming-rockstar-news-xbox-mods/"
+  },
+  {
+   "name": "Technobezz: Will GTA 6 be on PC?",
+   "url": "https://www.technobezz.com/will-gta-6-be-on-pc"
+  },
+  {
+   "name": "PCGamingWiki: Grand Theft Auto V",
+   "url": "https://www.pcgamingwiki.com/wiki/Grand_Theft_Auto_V"
+  },
+  {
+   "name": "All Things How: GTA 6 accessibility options",
+   "url": "https://allthings.how/gta-6-accessibility-options/"
+  },
+  {
+   "name": "Beebom: How to Use Photo Mode in GTA 6",
+   "url": "https://beebom.com/gta-6-photo-mode/"
+  },
+  {
+   "name": "BGR: How to adjust aim assist in GTA 6",
+   "url": "https://www.bgr.com/2321914/how-to-adjust-aim-assist-gta-6-guide/"
+  },
+  {
+   "name": "GTA BOOM: GTA 5 controls: PC keyboard, PlayStation and Xbox",
+   "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox-ec1a"
+  }
+ ]
+}

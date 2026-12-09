@@ -4,6 +4,8 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import records
+
 DATA = Path(__file__).parent / "data"
 SRC_RS = {"name": "Rockstar Games", "url": "https://www.rockstargames.com/VI", "licence": "Official"}
 SRC_OGM = {"name": "Open GTA 6 Map", "url": "https://github.com/fbritoferreira/gta6", "licence": "CC BY 4.0"}
@@ -266,6 +268,14 @@ def build():
             ents.append(E("locations", slugify(d["name"]), d["name"], subtitle="District", summary=f"{area_counts.get(d['name'], 0)} mapped places in this district.",
                           order=50, facets={"type": "District"}, map={"x": d["x"], "y": d["y"]}, source=SRC_OGM))
     ents += guide_entities(raw, {"pins": len(pins), "kinds": sum(1 for k in kinds if k["count"])})
+    have = {(e["category"], e["slug"]): e for e in ents}
+    for (key, slug), rec in records.load().items():
+        if (key, slug) in have:
+            have[(key, slug)]["record"] = True
+        elif rec.get("entity"):
+            ents.append(E(key, slug, rec["name"], summary=rec.get("summary"), status=rec.get("status", "community"), source=rec["source"], record=True, **rec["entity"]))
+    for e in ents:
+        e["pin"] = 0 if e.get("record") else 1
     seen = set()
     for e in ents:
         base, n = e["slug"], 2

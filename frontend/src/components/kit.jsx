@@ -1,12 +1,11 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { motion } from "framer-motion";
 import { toast } from "sonner";
 import { ArrowRight, ChevronLeft, ChevronRight, Heart, Link2, Scale } from "lucide-react";
 import { rs } from "@/lib/api";
+import { track } from "@/lib/fx";
 import { useCompare, useFavorites, usePrefs } from "@/lib/store";
 
-const EASE = [0.32, 0.72, 0, 1];
 const STATUS = { official: "Confirmed · Official", community: "Community-sourced", speculative: "Speculative", unknown: "Unknown" };
 
 export const Img = ({ src, w = 960, alt = "", className = "", eager = false }) => {
@@ -37,18 +36,47 @@ export const Notice = ({ status = "unknown", children, action, className = "" })
   </div>
 );
 
-export const Reveal = ({ children, delay = 0, className = "", as = "div", ...rest }) => {
-  const C = motion[as];
-  return (
-    <C className={className} initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-      transition={{ duration: 0.8, delay, ease: EASE }} {...rest}>{children}</C>
-  );
+export const Reveal = ({ children, delay = 0, className = "", as: C = "div", ...rest }) => (
+  <C className={className} data-reveal={delay} {...rest}>{children}</C>
+);
+
+export const Parallax = ({ amount = 8, children }) => {
+  const ref = useRef(null);
+  useEffect(() => track(ref.current), []);
+  return <div ref={ref} className="plx" data-plx={amount}>{children}</div>;
+};
+
+export const CountUp = ({ value }) => {
+  const ref = useRef(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (document.documentElement.dataset.motion === "off" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+    let raf = 0;
+    const io = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      io.disconnect();
+      const from = performance.now();
+      const step = (now) => {
+        const p = Math.min(1, (now - from) / 1500);
+        el.textContent = Math.round(value * (1 - (1 - p) ** 4)).toLocaleString();
+        if (p < 1) raf = requestAnimationFrame(step);
+      };
+      raf = requestAnimationFrame(step);
+    });
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      cancelAnimationFrame(raf);
+    };
+  }, [value]);
+  return <span ref={ref} className="tabular-nums">{value.toLocaleString()}</span>;
 };
 
 export const SectionHead = ({ title, count, to, id, children }) => (
-  <div className="flex items-center justify-between gap-4 mb-[calc(var(--u)*5)]">
+  <div className="sec-head">
     <h2 className="h2 flex items-center gap-3">{title}{count != null && <span className="count">{count}</span>}</h2>
-    <div className="flex items-center gap-2">
+    <i className="sec-head__rule" aria-hidden="true" />
+    <div className="flex items-center gap-2 flex-none">
       {children}
       {to && <Link to={to} className="icon-btn" aria-label={`See all: ${title}`} data-testid={`${id}-see-all`}><ArrowRight /></Link>}
     </div>
@@ -77,7 +105,7 @@ export const Bars = ({ stats = {}, defs = [], best = {} }) => (
       <div key={k} className="grid grid-cols-[minmax(0,6.6em)_1fr_2.4em] items-center gap-3 xs">
         <span className="soft truncate">{label}</span>
         <div className="bar" role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={10} aria-valuenow={stats[k]}>
-          <motion.span initial={{ scaleX: 0 }} whileInView={{ scaleX: Math.min(1, stats[k] / 10) }} viewport={{ once: true }} transition={{ duration: 0.9, ease: EASE }} />
+          <span style={{ transform: `scaleX(${Math.min(1, stats[k] / 10)})` }} />
         </div>
         <span className={`text-right font-semibold tabular-nums ${best[k] ? "text-[var(--accent-1)]" : ""}`}>{Number(stats[k]).toFixed(1)}</span>
       </div>
@@ -103,7 +131,7 @@ export const Pager = ({ page, pages, onPage }) =>
   ) : null;
 
 export const Crumbs = ({ items = [] }) => (
-  <nav aria-label="Breadcrumb" className="xs mute flex flex-wrap items-center gap-x-2 gap-y-1" data-testid="breadcrumbs">
+  <nav aria-label="Breadcrumb" className="crumbs xs mute flex flex-wrap items-center gap-x-2 gap-y-1" data-testid="breadcrumbs">
     <Link to="/" className="hover:text-white" data-testid="crumb-home">Home</Link>
     {items.map(([label, to]) => (
       <span key={label} className="flex items-center gap-2">

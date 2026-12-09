@@ -1,0 +1,273 @@
+{
+ "key": "labels",
+ "slug": "eris",
+ "name": "Eris",
+ "kicker": null,
+ "summary": "Eris is a clothing label in GTA 6, a parody of Nike.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/style/brands/eris",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "103",
+   "pieces"
+  ],
+  [
+   "$8 to $465",
+   "prices"
+  ],
+  [
+   "13",
+   "stores"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Outfits with Eris",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Jason",
+       "text": "Black tank, white shorts and slides by Miitch"
+      },
+      {
+       "title": "Jason",
+       "text": "$227 2 pieces Black Bigness hoodie, grey shorts by HyKirley"
+      },
+      {
+       "title": "Jason",
+       "text": "$327 4 pieces Grey cap, maroon Eris set by Mute"
+      },
+      {
+       "title": "Jason",
+       "text": "Navy varsity jacket, grey shorts by Nat Da ChillGxd"
+      },
+      {
+       "title": "Jason",
+       "text": "Denim shirt, white tee, slate shorts by HarleyQuan"
+      },
+      {
+       "title": "Jason",
+       "text": "$498 4 pieces Dark denim shirt, black Stacha shorts by HarleyQuan"
+      },
+      {
+       "title": "Jason",
+       "text": "$292 3 pieces Maroon long sleeve and Eris shorts by Mute"
+      },
+      {
+       "title": "Jason",
+       "meta": "Gray graphic tank, black logo shorts by TJRH"
+      },
+      {
+       "title": "Jason",
+       "meta": "Red varsity jacket, grey cap by Don Mosh"
+      },
+      {
+       "title": "Jason",
+       "text": "$285 3 pieces Maroon long sleeve and joggers by Mute"
+      },
+      {
+       "title": "Jason",
+       "text": "$292 3 pieces Maroon long sleeve, grey Eris shorts by Mute"
+      },
+      {
+       "title": "Jason",
+       "meta": "Grey tee, black pants, slides by Cinco GTA"
+      }
+     ],
+     "more": 12
+    }
+   ]
+  },
+  {
+   "title": "Every Eris piece",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Eris Baseball Jacket",
+       "meta": "$47 · Jason"
+      },
+      {
+       "title": "Eris Basics Bodysuit",
+       "meta": "$75 · Lucia"
+      },
+      {
+       "title": "Eris Basics Bomber Jacket",
+       "meta": "$115 · Jason and Lucia"
+      },
+      {
+       "title": "Eris Basics Cross Strap Bra",
+       "meta": "$55 · Lucia"
+      },
+      {
+       "title": "Eris Basics Cutout Bra",
+       "meta": "$58 · Lucia"
+      },
+      {
+       "title": "Eris Basics Cutout Top",
+       "meta": "$55 · Lucia"
+      },
+      {
+       "title": "Eris Basics Hoodie",
+       "meta": "$65 to $75 · Lucia"
+      },
+      {
+       "title": "Eris Basics Leggings",
+       "meta": "$40 to $50 · Jason and Lucia"
+      },
+      {
+       "title": "Eris Basics Long Sleeve Top",
+       "meta": "$49 · Lucia"
+      },
+      {
+       "title": "Eris Basics Regular Tank",
+       "meta": "$45 to $55 · Jason"
+      },
+      {
+       "title": "Eris Basics Ringer Tank",
+       "meta": "$40 · Jason"
+      },
+      {
+       "title": "Eris Basics Shorts",
+       "meta": "$39 to $45 · Jason and Lucia"
+      }
+     ],
+     "more": 12
+    }
+   ]
+  },
+  {
+   "title": "Where to buy Eris",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Eris Sportswear · 1 location",
+       "meta": "88 pieces"
+      },
+      {
+       "title": "Aline's Thrift Store Thrift · 1 location",
+       "meta": "104 pieces"
+      },
+      {
+       "title": "Endzone Sportswear · 4 locations",
+       "meta": "66 pieces"
+      },
+      {
+       "title": "Stock 305 Casual and street · Ultimate Edition · 1 location",
+       "meta": "87 pieces"
+      },
+      {
+       "title": "Dr Froogal Thrift · 1 location",
+       "meta": "94 pieces"
+      },
+      {
+       "title": "Podium Sports Shoes · 6 locations",
+       "meta": "17 pieces"
+      },
+      {
+       "title": "Alpha Sports Sportswear · 6 locations",
+       "meta": "41 pieces"
+      },
+      {
+       "title": "Bargain World Thrift · 1 location",
+       "meta": "106 pieces"
+      },
+      {
+       "title": "Hamlet Thrift Thrift · 1 location",
+       "meta": "52 pieces"
+      },
+      {
+       "title": "Nifty Threads Island Wear Thrift · 1 location",
+       "meta": "110 pieces"
+      },
+      {
+       "title": "Suburban Casual and street · 1 location",
+       "meta": "61 pieces"
+      },
+      {
+       "title": "Flip Flop House Shoes · 1 location",
+       "meta": "31 pieces"
+      }
+     ],
+     "more": 1
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Parody of",
+       "Nike"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "What real brand is Eris in GTA 6?",
+       "a": "Eris is a parody of Nike, going by The Tab's GTA 6 brands list."
+      },
+      {
+       "q": "Where do you buy Eris clothes in GTA 6?",
+       "a": "Eris, Aline's Thrift Store, Endzone, Stock 305, Dr Froogal, Podium Sports, Alpha Sports, Bargain World, Hamlet Thrift, Nifty Threads Island Wear, Suburban, Flip Flop House and Nola. Eris carries the most Eris pieces."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Tab: All the parody company names",
+   "url": "https://thetab.com/2026/11/26/gta-6-cant-use-real-brands-so-here-are-all-81-of-the-hilarious-parody-company-names"
+  },
+  {
+   "name": "PowerPyx: All clothing store locations",
+   "url": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+  },
+  {
+   "name": "PowerPyx: All footwear store locations",
+   "url": "https://www.powerpyx.com/gta-6-all-footwear-stores-locations/"
+  },
+  {
+   "name": "GTA 6 Fits: GTA 6 clothes list and store stock",
+   "url": "https://gtafits.com/items"
+  },
+  {
+   "name": "u/LaughinChaos: We need to bring lack of gloves, biker helmets",
+   "url": "https://www.reddit.com/r/GTA6/comments/1y8zbrf/we_need_to_bring_lack_of_gloves_biker_helmets/"
+  },
+  {
+   "name": "Dragonsubmann: GTA 6: All Outfits at Alpha Sports, Ocean Beach",
+   "url": "https://www.youtube.com/watch?v=xEx1QB3v7n8&t=0s"
+  },
+  {
+   "name": "Dragonsubmann: GTA 6: All Clothes at Hamlet Thrift",
+   "url": "https://www.youtube.com/watch?v=FeF9YJiMkBU&t=0s"
+  },
+  {
+   "name": "Dragonsubmann: GTA 6: All Clothes at Nifty Threads Island Wear",
+   "url": "https://www.youtube.com/watch?v=kak6XKJB3o4&t=0s"
+  }
+ ]
+}

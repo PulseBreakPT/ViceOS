@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { useApi } from "@/lib/api";
 import { usePage } from "@/lib/page";
 import { Img, Reveal, SectionHead, Status } from "@/components/kit";
+import { PageHead } from "@/components/Page";
 
 const OPEN = [
   ["unknown", "An online mode for Grand Theft Auto VI", "The Rockstar pages this companion tracks do not describe an online mode for Grand Theft Auto VI. Nothing about it is listed here as confirmed."],
@@ -16,9 +17,7 @@ export default function Online({ route }) {
   const { data: off } = useApi("/official");
   return (
     <div className="wrap page-head" data-testid="online-page">
-      <p className="d4">Guides</p>
-      <h1 className="d1 mt-3">GTA Online</h1>
-      <p className="lead mt-[calc(var(--u)*5)] max-w-[30ch]">What is confirmed for the online side of Grand Theft Auto VI, and what is not.</p>
+      <PageHead route={route} />
 
       <section className="section" data-testid="online-confirmed">
         <SectionHead title="Confirmed" />
@@ -46,8 +45,8 @@ export default function Online({ route }) {
       <section className="section" data-testid="online-open-questions">
         <SectionHead title="Not confirmed" count={OPEN.length} />
         <div className="grid gap-[calc(var(--u)*3)] md:grid-cols-2">
-          {OPEN.map(([status, title, text]) => (
-            <article key={title} className="card p-[calc(var(--u)*6)] gap-3" data-testid={`online-item-${status}`}>
+          {OPEN.map(([status, title, text], i) => (
+            <article key={title} className="card p-[calc(var(--u)*6)] gap-3" data-testid={`online-item-${status}-${i}`}>
               <Status value={status} />
               <h3 className="h3 !text-white">{title}</h3>
               <p className="sm soft m-0">{text}</p>

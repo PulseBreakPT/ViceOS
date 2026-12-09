@@ -6,7 +6,7 @@ import { catalogPath, tid, useManifest } from "@/lib/routes";
 import { usePage } from "@/lib/page";
 import { StationButton } from "@/lib/audio";
 import { EntityCard } from "@/components/EntityCard";
-import { Img, Rail, Reveal, SectionHead } from "@/components/kit";
+import { CountUp, Img, Parallax, Rail, Reveal, SectionHead } from "@/components/kit";
 
 const GROUPS = ["Database", "World", "Story", "Guides", "Media"];
 const TOOLS = [
@@ -23,7 +23,7 @@ const Hero = ({ off, meta }) => {
   const out = new Date(`${off.home.release}T00:00:00Z`) <= new Date();
   return (
     <section className="hero" data-testid="home-hero">
-      <div className="hero__media unveil"><Img src={off.home.hero} w={1920} alt="Jason and Lucia in official Grand Theft Auto VI artwork by Rockstar Games" eager className="w-full h-full" /></div>
+      <div className="hero__media unveil"><Parallax amount={16}><Img src={off.home.hero} w={1920} alt="Jason and Lucia in official Grand Theft Auto VI artwork by Rockstar Games" eager /></Parallax></div>
       <div className="hero__veil" />
       <div className="wrap w-full pt-[calc(var(--header-h)+var(--u)*8)] pb-[calc(var(--u)*12)]">
         <p className="d4 rise">The unofficial Grand Theft Auto VI companion</p>
@@ -50,7 +50,7 @@ const Figures = ({ meta }) => (
     {[["vehicles", "Vehicles"], ["weapons", "Weapons"], ["missions", "Missions"], [null, "Map pins"]].map(([k, label], i) => (
       <Reveal key={label} delay={i * 0.06} className="card p-[calc(var(--u)*5)]">
         <Link to={k ? catalogPath(k) : "/map"} className="card__link" aria-label={label} data-testid={`home-figure-${k || "pins"}`} />
-        <span className="d2 grad-text">{(k ? meta.counts[k] : meta.pins).toLocaleString()}</span>
+        <span className="d2 grad-text"><CountUp value={k ? meta.counts[k] : meta.pins} /></span>
         <span className="sm soft mt-2">{label}</span>
       </Reveal>
     ))}
@@ -60,7 +60,7 @@ const Figures = ({ meta }) => (
 const Synopsis = ({ home }) => (
   <section className="section wrap">
     <Reveal className="card justify-end min-h-[72vh]" data-testid="home-synopsis">
-      <Img src={home.synopsis_bg} w={1920} alt="" className="absolute inset-0 w-full h-full object-cover" />
+      <Parallax><Img src={home.synopsis_bg} w={1920} alt="" /></Parallax>
       <div className="absolute inset-0 media-veil" />
       <div className="relative p-[calc(var(--u)*7)] lg:p-[calc(var(--u)*16)] max-w-[64rem]">
         <p className="d4">The story</p>
@@ -98,7 +98,7 @@ const Sections = ({ m }) => (
             <h3 className="d3"><Link to={s.hub} className="text-inherit no-underline hover:underline" data-testid={`home-section-link-${s.id}`}>{s.label}</Link></h3>
             <ul className="list-none m-0 p-0 grid gap-2">
               {list.slice(0, 5).map((r) => (
-                <li key={r.path}><Link to={r.path} className="sm soft hover:text-white transition-colors flex items-center gap-2" data-testid={`home-link-${tid(r.path)}`}>{r.title}{r.status === "sheet" && <i className="pip" aria-label="Open sheet" />}</Link></li>
+                <li key={r.path}><Link to={r.path} className="tap sm soft hover:text-white transition-colors flex items-center gap-2" data-testid={`home-link-${tid(r.path)}`}>{r.title}{r.status === "sheet" && <i className="pip" aria-label="Open sheet" />}</Link></li>
               ))}
             </ul>
             {list.length > 5 && <Link to={s.hub} className="chip w-fit mt-auto" data-testid={`home-section-more-${s.id}`}>+{list.length - 5} more</Link>}
@@ -143,7 +143,7 @@ const Database = ({ meta }) => (
 const MapPromo = ({ home, meta }) => (
   <section className="section wrap">
     <Reveal className="card card--hover justify-end min-h-[64vh]" data-testid="home-map-promo">
-      <Img src={home.cards.map} w={1920} alt="" className="absolute inset-0 w-full h-full object-cover" />
+      <Parallax><Img src={home.cards.map} w={1920} alt="" /></Parallax>
       <div className="absolute inset-0 media-veil" />
       <div className="relative p-[calc(var(--u)*7)] lg:p-[calc(var(--u)*14)] max-w-[52rem]">
         <p className="d4">Interactive map</p>

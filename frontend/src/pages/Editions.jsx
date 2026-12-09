@@ -3,6 +3,7 @@ import { useApi } from "@/lib/api";
 import { usePage } from "@/lib/page";
 import { Img, Reveal, SectionHead, Status } from "@/components/kit";
 import { Lightbox } from "@/components/Lightbox";
+import { PageHead } from "@/components/Page";
 
 const Item = ({ item, id }) => {
   const [index, setIndex] = useState(null);
@@ -56,15 +57,14 @@ export default function Editions({ route }) {
   const { editions, gtaplus } = off;
   return (
     <div data-testid="editions-page">
-      <header className="wrap page-head">
-        <p className="d4">Guides</p>
-        <h1 className="d1 mt-3">Editions</h1>
-        <p className="lead mt-[calc(var(--u)*5)] max-w-[30ch]">What the Ultimate Edition, the Vintage Vice City Pack and GTA+ add, in Rockstar's own words.</p>
-        <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*6)]">
-          <Status value="official" testid="editions-status" />
-          <a className="credit" href={editions.source} target="_blank" rel="noopener noreferrer">Text and images © Rockstar Games</a>
-        </div>
-      </header>
+      <div className="wrap page-head">
+        <PageHead route={route}>
+          <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*6)]">
+            <Status value="official" testid="editions-status" />
+            <a className="credit" href={editions.source} target="_blank" rel="noopener noreferrer">Text and images © Rockstar Games</a>
+          </div>
+        </PageHead>
+      </div>
       <Pack ed={editions.ultimate} id="ultimate" eyebrow="Premium edition" />
       <Pack ed={editions.vintage} id="vintage" eyebrow="Digital add-on" />
       <section className="section wrap" data-testid="edition-gtaplus">

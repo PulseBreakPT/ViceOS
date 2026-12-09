@@ -1,0 +1,232 @@
+{
+ "key": "activities",
+ "slug": "arcade",
+ "name": "Golf and mini golf",
+ "kicker": null,
+ "summary": "Yes, you can play golf in GTA 6: 3 mini golf courses (2 count for 100%) and 2 full courses, Leaf Links Golf Club and Mount Hailes Country Club, which do not count.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/activities/golf",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "3",
+   "mini golf"
+  ],
+  [
+   "2",
+   "full courses"
+  ],
+  [
+   "2",
+   "needed for 100%"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "At a glance",
+   "blocks": [
+    {
+     "t": "sub",
+     "text": "Mini golf"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "1 King Gator Adventure Golf",
+       "meta": "Buckskin, Kelly County · par 42"
+      },
+      {
+       "title": "2 Frontier Adventure Golf",
+       "meta": "Waning Sands, Leonard County · par 43"
+      },
+      {
+       "title": "3 Dino Golf Challenge",
+       "text": "Frogswater, Kelly County · Medals per hole: Gold 2 strokes, Silver 3, Bronze 4"
+      }
+     ]
+    },
+    {
+     "t": "sub",
+     "text": "Full golf courses"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Leaf Links Golf Club",
+       "meta": "Leaf Links, Vice Beach"
+      },
+      {
+       "title": "Mount Hailes Country Club",
+       "meta": "Waning Sands, Leonard County · 18 holes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Every mini golf hole and its par",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "King Gator Adventure Golf par 42",
+       "a": "$10 front or back nine, $15 for 18. Hole Par 1. Pink Flamingos 2 2. Airboat Ride 2 3. Frog Chorus 3 4. Swamp Shelter 3 5. Loop de Loop 2 6. Palm Spiral 2 7. Gator's Lair 2 8. Boat Wreck 2 9. Target Practice 3 10. Rocky Road 2 11. Rock and a Hard Place 2 12. Winding Ravine 2 13. The Slick Pelican 3 14. The Cage 2 15. Feeding Time 2 16. Fork in the Road 3 17. Snake Pit 3 18. King Gator 2"
+      },
+      {
+       "q": "Frontier Adventure Golf par 43",
+       "a": "$10 for 9, $15 for 18. Hole Par 1. High Noon 2 2. Gallows Hill 2 3. Mine Shaft 3 4. Runaway Train 2 5. Blasting Zone 2 6. Rocky Mountain 2 7. Rotten Springs 3 8. Shifty Bill's Fort 3 9. Lighthouse Bay 2 10. Riverboat Cruise 3 11. Two Post Pass 2 12. Flown the Coop 2 13. Horseshoe Hill 2 14. Frontier Saloon 3 15. The Old Well 3 16. Graveyard Shift 2 17. Main Street 2 18. The Gambler 3"
+      },
+      {
+       "q": "Dino Golf Challenge 18 holes",
+       "a": "Free; pick up a putter lying on course, play holes in any order. Medals per hole: Gold 2 strokes, Silver 3, Bronze 4. Hole 1. Big Boned 2. Carnivore Corner 3. Triceratops Turn 4. Name not known yet 5. Bronto Buster 6. Stego-Slide 7. Magma Madness 8. Savage Slope 9. Lizard Loop 10. Volcano Valley 11. Prehistoric Pass 12. Raptor Ridge 13. Primal Peaks 14. Shell Shocked 15. Marine Monster 16. Cretaceous Crag 17. Diplodocus Drive 18. Great Glacier"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Golf challenges",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Challenge",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Golf Rookie",
+       "Play 18 holes at King Gator or Frontier Adventure Golf within 30 minutes and finish 3 under par or better."
+      ],
+      [
+       "Golf Pro",
+       "Play 18 holes at both King Gator and Frontier Adventure Golf in one in-game day, finishing par or better on each."
+      ],
+      [
+       "Double Hole in One",
+       "Get two holes in one back to back in one round at King Gator or Frontier Adventure Golf."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How to play the full golf courses",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Leaf Links and Mount Hailes are private clubs: walk in, take clubs from a golf cart and tee off at the first hole. Security may chase you off. Neither counts for 100%."
+    }
+   ]
+  },
+  {
+   "title": "Golf in earlier GTA games",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Game",
+      "What you could play"
+     ],
+     "rows": [
+      [
+       "Vice City Stories",
+       "A driving range at Leaf Links."
+      ],
+      [
+       "The Ballad of Gay Tony",
+       "A driving range at the Swingers Golf Club, alone or with friends."
+      ],
+      [
+       "GTA V",
+       "Full rounds at the Los Santos Golf Club, with a choice of clubs, wind and spin."
+      ],
+      [
+       "GTA Online",
+       "Full rounds at the Los Santos Golf Club."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "GTA Wiki, CC BY-SA: Golf"
+    }
+   ]
+  },
+  {
+   "title": "Golf questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Can you play golf in GTA 6?",
+       "a": "Yes. King Gator Adventure Golf, Frontier Adventure Golf, Dino Golf Challenge are mini golf; Leaf Links Golf Club and Mount Hailes Country Club are full courses. Leaf Links and Mount Hailes are private clubs: walk in, take clubs from a golf cart and tee off at the first hole. Security may chase you off. Neither counts for 100%."
+      },
+      {
+       "q": "How many mini golf courses count for 100%?",
+       "a": "2 of the 3. Play a full round at any 2 to tick the line."
+      },
+      {
+       "q": "How much does mini golf cost in GTA 6?",
+       "a": "King Gator Adventure Golf: $10 front or back nine, $15 for 18. Frontier Adventure Golf: $10 for 9, $15 for 18. Dino Golf Challenge: Free; pick up a putter lying on course, play holes in any order."
+      },
+      {
+       "q": "What is par at King Gator Adventure Golf?",
+       "a": "42 over 18 holes. Every hole and its par is in the table on this page."
+      },
+      {
+       "q": "What is par at Frontier Adventure Golf?",
+       "a": "43 over 18 holes. Every hole and its par is in the table on this page."
+      },
+      {
+       "q": "What do you get for golf in GTA 6?",
+       "a": "A Focus stat boost. At Dino Golf, a Focus point for each hole the first time you play it."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PowerPyx: PowerPyx: gta 6 all golf course locations",
+   "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/"
+  },
+  {
+   "name": "The Games Wiki: The Games Wiki: mini golf",
+   "url": "https://thegameswiki.com/gta6/wiki/mini-golf"
+  },
+  {
+   "name": "Insider Gaming: Insider Gaming: mini golf locations gta 6",
+   "url": "https://insider-gaming.com/mini-golf-locations-gta-6/"
+  },
+  {
+   "name": "PlayStationTrophies: PlayStationTrophies: gta 6 all golf course locations mini golf and traditional golf",
+   "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-golf-course-locations-mini-golf-and-traditional-golf"
+  },
+  {
+   "name": "The Click: The Click: gta 6 how to play golf",
+   "url": "https://www.theclick.gg/gta-6-how-to-play-golf/"
+  },
+  {
+   "name": "ALLGTA: ALLGTA: gta 6 golf",
+   "url": "https://allgtaworld.com/guides/gta-6-golf"
+  },
+  {
+   "name": "SixSourced: SixSourced: mini golf",
+   "url": "https://sixsourced.com/activities/mini-golf/"
+  },
+  {
+   "name": "GolfMagic: GolfMagic: you can play golf gta6 and people are already loving it",
+   "url": "https://www.golfmagic.com/news-0/you-can-play-golf-gta6-and-people-are-already-loving-it"
+  }
+ ]
+}

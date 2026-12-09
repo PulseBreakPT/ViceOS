@@ -1,0 +1,110 @@
+{
+ "key": "records",
+ "slug": "launch-sales-records",
+ "name": "Launch sales records",
+ "kicker": null,
+ "summary": "GTA 6 sold 32.5M copies before launch and made $3.79B in day-one retail sales, Take-Two says. An analyst estimate (Alinea Analytics, 23 Nov 2026) puts it near 44.9M copies; Take-Two has not confirmed a newer total.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/sales",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "32.5M",
+   "copies sold before launch"
+  ],
+  [
+   "$3.79B",
+   "day-one retail sales"
+  ],
+  [
+   "~44.9M",
+   "analyst estimate"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "GTA 6 sales records",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Biggest entertainment launch in any medium, on day-one retail sales",
+       "meta": "Take-Two"
+      },
+      {
+       "title": "Most copies sold before release, across all platforms",
+       "meta": "Take-Two"
+      },
+      {
+       "title": "Biggest game launch in PlayStation history",
+       "meta": "PlayStation Blog"
+      },
+      {
+       "title": "Most-played PS5 game in the week to 29 Nov, with more than twice the players of Fortnite (fan tracker, unofficial)",
+       "meta": "Power Up Gaming"
+      },
+      {
+       "title": "Second-biggest retail launch in France, after GTA V",
+       "meta": "VGChartz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What is not known yet",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Take-Two has not given a total since 20 Nov."
+      },
+      {
+       "title": "No Germany or Europe-wide unit figure is out yet, and Japan has a boxed-copy count only (no digital)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Take-Two",
+   "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+  },
+  {
+   "name": "PlayStation Blog",
+   "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/"
+  },
+  {
+   "name": "PSU (Circana data)",
+   "url": "https://www.psu.com/news/grand-theft-auto-vi-launch-day-saw-over-half-of-all-active-console-users-playing-the-game-says-circana/"
+  },
+  {
+   "name": "VGChartz (GfK chart)",
+   "url": "https://www.vgchartz.com/article/469727/uk-weekly-week-47-2026/"
+  },
+  {
+   "name": "Alinea Analytics",
+   "url": "https://alineaanalytics.substack.com/p/gta-6-sells-449m-copies-makes-40b"
+  },
+  {
+   "name": "Investing.com (Citi)",
+   "url": "https://www.investing.com/news/company-news/gta-vi-hits-455m-units-sold-in-first-3-days-93CH-5050276"
+  },
+  {
+   "name": "Alinea Analytics (via TweakTown)",
+   "url": "https://www.tweaktown.com/news/114972/gta-6-has-surpassed-53-million-units-sold-in-one-week-already-close-to-becoming-an-all-time-top-10-best-selling-game/index.html"
+  },
+  {
+   "name": "Rockstar Intel (andshrew PS5 tracker)",
+   "url": "https://rockstarintel.com/playstation-leaks-massive-gta-vi-player-count-gta-online-players-surge/"
+  }
+ ]
+}

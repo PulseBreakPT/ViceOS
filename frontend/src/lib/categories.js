@@ -1,6 +1,8 @@
 import {
   Users, Car, Crosshair, MapPin, Flag, Trophy, Gamepad2, Target, Store, Shirt, Building2, Home, Skull, BadgeCheck,
   Sparkles, Radio, Activity, Gem, Eye, PawPrint, Landmark, Newspaper, BookOpen, Vault, Map, ListChecks, Clapperboard, Wrench, Dices, Camera, User, Info,
+  Scale, BarChart3, Award, Wallet, Banknote, Route, Compass, LayoutDashboard, FolderHeart, Brain, CalendarDays, Heart, History, Settings, Bell, Bookmark,
+  Image, Music, Disc3, Footprints, BookMarked, CircleHelp, Package, Globe, FileText, Network,
 } from "lucide-react";
 
 const VEHICLE_STATS = [["speed", "Speed"], ["acceleration", "Acceleration"], ["handling", "Handling"], ["offroad", "Off-road"], ["strength", "Strength"]];
@@ -44,3 +46,10 @@ export const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-"
 export const mapPath = (m) => (m.pin ? `/map?pin=${encodeURIComponent(m.pin)}` : `/map?x=${m.x}&y=${m.y}`);
 
 export const SECTION_ICONS = { map: Map, progress: ListChecks, style: Shirt, garage: Car, guides: BookOpen, story: Clapperboard, news: Newspaper, tools: Wrench, play: Dices, creators: Camera, account: User, site: Info };
+export const TEMPLATE_ICONS = {
+  map: Map, compare: Scale, tiers: BarChart3, bestfor: Award, budget: Wallet, money: Banknote, heists: Vault, heist: Vault, planner: Route, tour: Compass,
+  tracker: ListChecks, checklist: ListChecks, dashboard: LayoutDashboard, collections: FolderHeart, "progress-compare": Scale, answers: CircleHelp, editions: Package,
+  online: Globe, story: Clapperboard, walkthrough: Footprints, chapters: BookMarked, songs: Disc3, music: Music, media: Image, quiz: Brain, trivia: Brain,
+  daily: CalendarDays, truefalse: Dices, leaderboards: Trophy, favorites: Heart, history: History, settings: Settings, notifications: Bell, saved: Bookmark,
+  stats: BarChart3, profile: User, article: FileText, coverage: Network, about: Info,
+};

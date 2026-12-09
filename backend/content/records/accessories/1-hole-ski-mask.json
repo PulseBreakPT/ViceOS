@@ -1,0 +1,290 @@
+{
+ "key": "accessories",
+ "slug": "1-hole-ski-mask",
+ "name": "1 Hole Ski Mask",
+ "kicker": null,
+ "summary": "It sells at Aline's Thrift Store, Stock 305 and Suburban.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/style/clothes/1-hole-ski-mask",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "$110 to $205",
+   "colourway prices"
+  ],
+  [
+   "9",
+   "colourways"
+  ],
+  [
+   "3",
+   "stores"
+  ],
+  [
+   "6",
+   "outfits"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "9 colourways",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Black Rib Knit $115"
+    },
+    {
+     "t": "groups",
+     "items": [
+      {
+       "name": "All 9 colourways",
+       "count": 9,
+       "rows": [
+        [
+         "Black Rib Knit",
+         "$115"
+        ],
+        [
+         "Blood Red Skull Stack",
+         "$115"
+        ],
+        [
+         "Dollar Bills Print",
+         "$115"
+        ],
+        [
+         "Gray Heather Melange",
+         "$110 to $140"
+        ],
+        [
+         "LMAO Graffiti",
+         "$140"
+        ],
+        [
+         "Navy Barbed Wire",
+         "$115"
+        ],
+        [
+         "Paisley Pattern",
+         "$125 to $205"
+        ],
+        [
+         "White Pierced Skull",
+         "$120"
+        ],
+        [
+         "Yellow Smile",
+         "$140"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where to buy it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Aline's Thrift Store Thrift · 1 location",
+       "meta": "104 pieces"
+      },
+      {
+       "title": "Stock 305 Casual and street · Ultimate Edition · 1 location",
+       "meta": "87 pieces"
+      },
+      {
+       "title": "Suburban Casual and street · 1 location",
+       "meta": "61 pieces"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Check the mask bins at thrift stores for the one-hole ski mask. u/no-nonsense_gaming reports that Sunburn Clothing Store in Vice Dale County also sells it. (one player source, not confirmed yet)"
+    }
+   ]
+  },
+  {
+   "title": "Goes with it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Body Armor",
+       "meta": "$250 to $275 · Jason and Lucia"
+      },
+      {
+       "title": "Lightweight Tactical Boots",
+       "meta": "$165 to $180 · Jason and Lucia"
+      },
+      {
+       "title": "Quarter Zip Tactical Shirt",
+       "meta": "$45 · Jason and Lucia"
+      },
+      {
+       "title": "Bigness Pullover Hoodie",
+       "meta": "$175 · Jason"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Outfits with it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Jason",
+       "text": "Bigness hoodie, ski mask, maroon leggings by TJRH"
+      },
+      {
+       "title": "Jason",
+       "text": "$575 4 pieces Ski mask, gray camo shirt and plate carrier by Arsen Y"
+      },
+      {
+       "title": "Jason",
+       "text": "Ski mask, plate carrier, tiger camo cargos by Arsen Y"
+      },
+      {
+       "title": "Jason",
+       "text": "$194 3 pieces White Heat hoodie and black ski mask by Arsen Y"
+      },
+      {
+       "title": "Lucia",
+       "text": "$839 3 pieces All black with a balaclava by xprovenom"
+      },
+      {
+       "title": "Jason",
+       "text": "$627 5 pieces Black balaclava and camo combat gear by Clean_Squash_6076"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How the 1 Hole Ski Mask compares",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "$110 puts it 16th cheapest of 22 priced masks ($13 to $205)."
+      },
+      {
+       "title": "Bigness Mask",
+       "text": "at Suburban is the next step down at $89; Marcus Blake Ski Mask",
+       "meta": "at Stock 305 the next step up at $115."
+      },
+      {
+       "title": "Both Jason and Lucia can wear it, though three colourways are Jason's alone and three colourways are Lucia's alone."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where the 1 Hole Ski Mask fits",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "It is the only mask among the 104 pieces at",
+       "text": "Aline's Thrift Store , a thrift store with one location in Vice City. Its biggest line: retro sweatpants (9)."
+      },
+      {
+       "title": "Two more stores sell it:",
+       "text": "Stock 305 (clothing store) and Suburban",
+       "meta": "(clothing store)."
+      },
+      {
+       "title": "Nine colourways: Black Rib Knit, Blood Red Skull Stack, Dollar Bills Print and six more; Gray Heather Melange is cheapest at $110, Paisley Pattern dearest at $205."
+      },
+      {
+       "title": "It shows up in six outfits on GTA Town:",
+       "text": "Bigness hoodie, ski mask, maroon leggings by TJRH , Ski mask, gray camo shirt and plate carrier by Arsen Y , Ski mask, plate carrier, tiger camo cargos by Arsen Y",
+       "meta": "and three more."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Key facts",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Worn by",
+       "Jason and Lucia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions people ask",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "How much is the 1 Hole Ski Mask in GTA 6?",
+       "a": "$110 to $205: Gray Heather Melange is the cheapest at $110, Paisley Pattern the priciest at $205."
+      },
+      {
+       "q": "Where do you buy the 1 Hole Ski Mask in GTA 6?",
+       "a": "At Aline's Thrift Store, Stock 305 and Suburban: 3 stores in Vice City and Stockyard; Aline's Thrift Store on the map. Check the mask bins at thrift stores for the one-hole ski mask. u/no-nonsense_gaming reports that Sunburn Clothing Store in Vice Dale County also sells it. (one player source, not confirmed yet)"
+      },
+      {
+       "q": "Where is 1 Hole Ski Mask in GTA 6?",
+       "a": "The 1 Hole Ski Mask is sold at Aline's Thrift Store in La Perle, Vice City, just north of Rockridge and Crosstown. (Source: Postmode)"
+      },
+      {
+       "q": "How much does 1 Hole Ski Mask cost in GTA 6?",
+       "a": "The 1 Hole Ski Mask in Dollar Bills Print costs $115. (Source: Postmode)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PowerPyx: All clothing store locations",
+   "url": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+  },
+  {
+   "name": "GTA 6 Fits: GTA 6 clothes list and store stock",
+   "url": "https://gtafits.com/items"
+  },
+  {
+   "name": "u/ElNicko89: Where to find novelty masks:",
+   "url": "https://www.reddit.com/r/GTAVI/comments/1y3p9xk/where_to_find_novelty_masks/"
+  },
+  {
+   "name": "u/no-nonsense_gaming: Where to Find Tactical Outfit for Jason and Lucia in GTA 6",
+   "url": "https://www.reddit.com/r/GTAVI/comments/1ydgryr/where_to_find_tactical_outfit_for_jason_and_lucia/"
+  },
+  {
+   "name": "Dragonsubmann: GTA 6: All Clothes at Suburban, Downtown",
+   "url": "https://www.youtube.com/watch?v=ArBYb0yRh0w&t=0s"
+  },
+  {
+   "name": "Dragonsubmann: GTA 6: All Clothes at Stock 305, Downtown",
+   "url": "https://www.youtube.com/watch?v=SzejPL-dWF4&t=0s"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "key": "shops",
+ "slug": "electric-fang-tattoo-tattoo-001",
+ "name": "Electric Fang Tattoo",
+ "kicker": null,
+ "summary": "Tattoo parlour Stockyard, Vice City",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/locations/electric-fang-tattoo",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Right next to it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Stunt jump 5/130: Mastodon U.S.A. #5 Stunt jump",
+       "meta": "190 m"
+      },
+      {
+       "title": "Lombank - Bayside Bank job",
+       "meta": "230 m"
+      }
+     ]
+    },
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Type",
+       "Tattoo parlour"
+      ],
+      [
+       "District",
+       "Stockyard"
+      ],
+      [
+       "County",
+       "Vice-Dale"
+      ],
+      [
+       "Inside",
+       "Enterable"
+      ],
+      [
+       "Coordinates",
+       "-379, 1840"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Getting there",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Bus Stop",
+       "meta": "50 m W"
+      },
+      {
+       "title": "Bus stop",
+       "meta": "80 m NE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tattoos at Electric Fang Tattoo",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "A Call To Adventure Back · Lucia",
+       "meta": "$5,130 Only here"
+      },
+      {
+       "title": "Bitch Goddess Back · Jason",
+       "meta": "$3,700 Only here"
+      },
+      {
+       "title": "Butterfly Lady Back · Jason and Lucia",
+       "meta": "$6,620 Only here"
+      },
+      {
+       "title": "Cannonball Right Arm · Jason",
+       "meta": "$490 Only here"
+      },
+      {
+       "title": "Celestial Flowers Back · Lucia",
+       "meta": "$785 Only here"
+      },
+      {
+       "title": "Come Back Left Arm · Lucia",
+       "meta": "$160 Only here"
+      },
+      {
+       "title": "Crazy Young Minds Break Back Left Leg · Lucia",
+       "meta": "$645 Only here"
+      },
+      {
+       "title": "Don't Be Picky 'Pretty' Back · Lucia",
+       "meta": "$635 Only here"
+      },
+      {
+       "title": "Don't Be Picky 'Thorns' Back · Lucia",
+       "meta": "$635 Only here"
+      },
+      {
+       "title": "Endless Anarchy Back · Jason",
+       "meta": "$295 Only here"
+      },
+      {
+       "title": "Fire Clover Back · Jason",
+       "meta": "$85 Only here"
+      },
+      {
+       "title": "Five-Flower Bunch Right Arm · Jason",
+       "meta": "$430 Only here"
+      }
+     ],
+     "more": 12
+    }
+   ]
+  },
+  {
+   "title": "What you can do here",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Clothing store",
+       "text": "Tops, bottoms, hats and sunglasses, footwear (mostly at shoe stores)"
+      },
+      {
+       "title": "Tattoo parlor",
+       "text": "Tattoos for Jason and Lucia, unique designs per studio"
+      },
+      {
+       "title": "Go inside",
+       "meta": "Enterable interior"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Around it",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Delights Dancers card #3: Daisy (Standard) Collectible card",
+       "meta": "250 m"
+      },
+      {
+       "title": "WAiNK Sculpture: Catalan Blvd Garden #9 WAiNK sculpture",
+       "meta": "250 m"
+      },
+      {
+       "title": "Anarchist Dominator (parking garage) #1 Rare car",
+       "meta": "260 m"
+      },
+      {
+       "title": "America's Next Top Hooker card: Chastity Collectible card",
+       "meta": "260 m"
+      },
+      {
+       "title": "Stunt jump 16/130: Interstate 97 East #16 Stunt jump",
+       "meta": "290 m"
+      },
+      {
+       "title": "Pawn Stash Smash 'n' Grab",
+       "meta": "300 m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next door",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "The Hub Gallery Building",
+       "meta": "10 m"
+      },
+      {
+       "title": "Redford Gallery Building",
+       "meta": "10 m"
+      },
+      {
+       "title": "Block Books Building",
+       "meta": "20 m"
+      },
+      {
+       "title": "Avis Building",
+       "meta": "40 m"
+      },
+      {
+       "title": "Lârss & Elbö Building",
+       "meta": "50 m"
+      },
+      {
+       "title": "Arrest Records Building",
+       "meta": "70 m"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "credits": [
+  {
+   "name": "Map data: gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0"
+  }
+ ]
+}

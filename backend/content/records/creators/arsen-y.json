@@ -1,0 +1,64 @@
+{
+ "key": "creators",
+ "slug": "arsen-y",
+ "name": "Arsen Y",
+ "kicker": null,
+ "summary": "@arsen_y Creator on YouTube",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/@arsen_y",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Outfits",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Ski mask, gray camo shirt and plate carrier",
+       "meta": "on YouTube"
+      },
+      {
+       "title": "Black hoodie, plate carrier, AAA track pants",
+       "meta": "on YouTube"
+      },
+      {
+       "title": "Ski mask, plate carrier, tiger camo cargos",
+       "meta": "on YouTube"
+      },
+      {
+       "title": "White Heat hoodie and black ski mask",
+       "meta": "on YouTube"
+      },
+      {
+       "title": "Plate carrier, green hoodie, black joggers",
+       "meta": "on YouTube"
+      },
+      {
+       "title": "Star mask, grey hoodie, plate carrier, cargos",
+       "meta": "on YouTube"
+      },
+      {
+       "title": "Black ski mask and plate carrier",
+       "meta": "on YouTube"
+      },
+      {
+       "title": "Black beanie, plate carrier and black cargos",
+       "meta": "on YouTube"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Credited from their own posts and videos. Every picture links back to where Arsen Y shared it."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

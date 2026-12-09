@@ -9,6 +9,7 @@ import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { Credit, Empty, Img, Notice, SectionHead, ShareButton, Status } from "@/components/kit";
 import { LinkList, PageHead, RouteCard } from "@/components/Page";
+import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 
 const usePageDoc = (route) => {
   const { data, error } = useApi(`/page?path=${encodeURIComponent(route.path)}`);
@@ -84,12 +85,12 @@ export function Sheet({ route }) {
               ) : (
                 <div className="grid-auto" style={{ "--min": "19rem" }}>
                   {records.map((rec) => {
-                    const slug = slugify(rec.name);
+                    const slug = rec.slug || slugify(rec.name);
                     return (
                       <article key={slug} className="card card--hover" data-testid={`sheet-record-${slug}`}>
                         {rec.image && <div className="card__media aspect-[16/10]"><Img src={rec.image} w={720} alt="" className="absolute inset-0" /></div>}
                         <div className="card__body flex-1">
-                          <Status value={rec.status || "community"} />
+                          <div className="flex items-center justify-between gap-2"><Status value={rec.status || "community"} />{rec.record && <span className="chip chip--on">Full record</span>}</div>
                           <h3 className="h3 !text-white">{rec.name}</h3>
                           {rec.summary && <p className="sm soft line-clamp-3 m-0">{rec.summary}</p>}
                           <div className="flex flex-wrap gap-2 mt-auto pt-2">
@@ -122,7 +123,10 @@ export function Sheet({ route }) {
 
 export function SheetRecord({ route, slug }) {
   const { page, error } = usePageDoc(route);
-  const rec = page?.records?.find((x) => slugify(x.name) === slug);
+  const rec = page?.records?.find((x) => (x.slug || slugify(x.name)) === slug);
+  const { data: full } = useApi(rec?.record ? `/records/${route.rkey}/${slug}` : null);
+  const dossier = full?.slug === slug ? full : null;
+  const facts = Object.entries(rec?.fields || {}).filter(([k]) => !(page?.fields || []).includes(k));
   usePage(rec ? rec.name : null, route.theme);
   if (!page && !error) return <div className="wrap page-head pb-24"><Loading /></div>;
   if (!rec) {
@@ -138,14 +142,22 @@ export function SheetRecord({ route, slug }) {
     <article className="wrap page-head" data-testid="record-page">
       <PageHead route={route} title={rec.name} tail={rec.name} lead={rec.summary || false}>
         <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*7)]"><Status value={rec.status || "community"} testid="record-status" /><ShareButton /></div>
+        <RecordMetrics rec={dossier} />
+        <RecordNav rec={dossier} />
       </PageHead>
       <div className="grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] mt-[calc(var(--u)*12)]">
-        <div>{rec.image && <div className="card"><div className="card__media aspect-[16/10]"><Img src={rec.image} w={1280} alt={rec.name} className="absolute inset-0" /></div></div>}</div>
-        <aside className="grid gap-[calc(var(--u)*3)] content-start">
+        <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">
+          {rec.image && <div className="card"><div className="card__media aspect-[16/10]"><Img src={rec.image} w={1280} alt={rec.name} className="absolute inset-0" /></div></div>}
+          {rec.record && !dossier && <Loading />}
+          <RecordSections rec={dossier} />
+        </div>
+        <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">
           <dl className="grid gap-2 m-0" data-testid="record-fields">
             {(page.fields || []).map((f) => <div key={f} className="field sm"><dt>{f}</dt><dd className={rec.fields?.[f] ? "" : "mute"}>{rec.fields?.[f] || "Unknown"}</dd></div>)}
+            {facts.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}
           </dl>
-          {rec.source?.url && <div className="card p-[calc(var(--u)*5)] gap-3"><p className="sm soft m-0">Source for this entry</p><Credit source={rec.source} /></div>}
+          <RecordSource rec={dossier} />
+          {!rec.record && rec.source?.url && <div className="card p-[calc(var(--u)*5)] gap-3"><p className="sm soft m-0">Source for this entry</p><Credit source={rec.source} /></div>}
         </aside>
       </div>
     </article>

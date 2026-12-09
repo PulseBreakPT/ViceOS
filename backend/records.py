@@ -1,0 +1,19 @@
+"""Individual record sheets: one JSON file per record in content/records/<key>/<slug>.json."""
+import json
+from pathlib import Path
+
+DIR = Path(__file__).parent / "content" / "records"
+
+
+def load():
+    out = {}
+    for f in sorted(DIR.glob("*/*.json")):
+        rec = json.loads(f.read_text())
+        out[(rec["key"], rec["slug"])] = rec
+    return out
+
+
+def card(rec):
+    facts = next((b["items"] for s in rec["sections"] for b in s["blocks"] if b["t"] == "facts"), [])
+    return {"name": rec["name"], "slug": rec["slug"], "summary": rec.get("summary"), "status": rec.get("status", "community"),
+            "fields": {k: v for k, v in facts[:8]}, "source": rec["source"], "record": True}

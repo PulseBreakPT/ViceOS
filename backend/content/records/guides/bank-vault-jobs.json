@@ -1,0 +1,247 @@
+{
+ "key": "guides",
+ "slug": "bank-vault-jobs",
+ "name": "Bank Vault Jobs",
+ "kicker": null,
+ "summary": "In GTA 6, vaults open only during a cash delivery: tail a security van, follow the guard in, loot the cart, beat 4 stars.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/guides/bank-vault-jobs",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [
+  [
+   "8",
+   "banks with a vault"
+  ],
+  [
+   "$205k",
+   "top vault take"
+  ]
+ ],
+ "sections": [
+  {
+   "title": "Unlock bank jobs",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Get the Dye Pack Jammer first",
+       "text": "Without it, dye packs ruin bank cash and fences refuse it.",
+       "meta": "Mission details Show spoiler"
+      },
+      {
+       "title": "Wait for the Chapter 4 call",
+       "text": "The Little Cuba fence offers your first vault job.",
+       "meta": "Mission details Show spoiler"
+      },
+      {
+       "title": "Know small banks from vaults",
+       "text": "22 bank jobs: 14 small, 8 large with a vault.",
+       "meta": "All banks"
+      },
+      {
+       "title": "Filter the map to Bank Jobs",
+       "text": "Dark green is still to do, bright green is done."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rob a small bank",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Empty the drawer and the safe",
+       "text": "A small bank only counts once both are looted."
+      },
+      {
+       "title": "Hunt for the safe code",
+       "text": "It sits on sticky notes, screens or downed guards.",
+       "meta": "Safe codes"
+      },
+      {
+       "title": "Case the doors first",
+       "text": "One door often needs explosives, the other a Snap Gun.",
+       "meta": "Sticky Bomb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Open the vault",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Find a security van",
+       "meta": "Tail one, wait outside a bank, or buy a tip."
+      },
+      {
+       "title": "Keep your distance",
+       "meta": "Drive too close and you scare the driver."
+      },
+      {
+       "title": "Follow the guard inside",
+       "text": "His delivery holds the vault open for a short window."
+      },
+      {
+       "title": "Mask up, then hold up",
+       "text": "Disguise first, gun out second.",
+       "meta": "Masks"
+      },
+      {
+       "title": "Blow the back doorway",
+       "text": "Explosives open the way to the vault room.",
+       "meta": "Sticky Bomb"
+      },
+      {
+       "title": "Take out the vault guards",
+       "meta": "Armed guards wait in the back and shoot."
+      },
+      {
+       "title": "Grab the cash cart",
+       "text": "Loot needs a button press; walking over it does nothing."
+      },
+      {
+       "title": "Pass full bags to your partner",
+       "meta": "Two bags cannot hold a whole vault."
+      },
+      {
+       "title": "Clear the drawer and safe too",
+       "text": "A large bank job counts vault, drawer and safe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Get away",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Expect four stars instantly",
+       "text": "Cops arrive fast and start shooting right away.",
+       "meta": "Lose the cops"
+      },
+      {
+       "title": "Stage a car in a garage",
+       "text": "Swap vehicles out of sight once you break contact."
+      },
+      {
+       "title": "Escape on a fast motorbike",
+       "text": "Best through traffic, but a crash can drop your bag."
+      },
+      {
+       "title": "Keep spare clothes in the trunk",
+       "meta": "Police hunt your outfit, not only your car."
+      },
+      {
+       "title": "Take a boat from the beach",
+       "text": "A dock near the first vault bank leads to open water."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cash out and repeat",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      {
+       "title": "Sell marked bills to a fence",
+       "text": "Bank cash is not spendable until a fence takes it.",
+       "meta": "Stash bags Fence ·"
+      },
+      {
+       "title": "Or leave it at a garage",
+       "text": "The Little Cuba fence collects it from there."
+      },
+      {
+       "title": "Buy van tips for repeat vaults",
+       "text": "$10,000 each, after his two payday loan robberies.",
+       "meta": "Show spoiler"
+      },
+      {
+       "title": "Hit the Lombank vaults first",
+       "text": "The Downtown branch and the top beach branch pay up to $205,000.",
+       "meta": "Money guide Lombank - Downtown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "blocks": [
+    {
+     "t": "qa",
+     "items": [
+      {
+       "q": "Can you drill or use thermite on a vault in GTA 6?",
+       "a": "No drill or thermite is documented. Vaults cannot be picked or blown open; the only way in is while a cash delivery holds the door open."
+      },
+      {
+       "q": "How much does a bank vault pay in GTA 6?",
+       "a": "Between $65,000 and $205,000 depending on the bank. Fleeca Tequesta pays least, the two top Lombank vaults pay most. Compare all methods on our money page."
+      },
+      {
+       "q": "What do dye packs do in GTA 6?",
+       "a": "Cash from banks and payday loan stores carries dye packs that burst once you get too far from the building, which ruins all of it. The Dye Pack Jammer from a Chapter 3 story mission stops that."
+      },
+      {
+       "q": "Are there trophies for robbing bank vaults in GTA 6?",
+       "a": "Yes. Hidden trophy 20 is for robbing five vaults and escaping, and the first vault job can also earn A Classic Blitz Play. See Hidden trophy 20."
+      },
+      {
+       "q": "Can you rob bank vaults after finishing GTA 6?",
+       "a": "Yes. Vault jobs stay open after the story, so you do not have to finish them before the ending."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "games.gg: GTA 6 Guide: All 22 Bank Locations",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/"
+  },
+  {
+   "name": "games.gg: Bank Heists Guide: Grand Theft Auto 6 Vaults and Getaways",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/"
+  },
+  {
+   "name": "GameSpot: GTA 6 Safe Codes And Robberies Guide",
+   "url": "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/"
+  },
+  {
+   "name": "MetaForge: GTA 6 Bank Robbery Locations: Every Bank Job and Vault",
+   "url": "https://metaforge.app/gta-6/gta-6-bank-robbery-locations-every-bank-job-and-vault"
+  },
+  {
+   "name": "Output Lag: GTA 6 Robberies: Rob Stores, Jewelry Stores, Banks",
+   "url": "https://outputlag.com/guides/gta-6-how-to-rob-stores-heists/"
+  },
+  {
+   "name": "PowerPyx: GTA 6 a story mission (Wait at the Cafe) Walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/"
+  }
+ ],
+ "entity": {
+  "subtitle": "Robbery guide",
+  "facets": {}
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "key": "gangs",
+ "slug": "kingfishers",
+ "name": "Kingfishers",
+ "kicker": "Swamp smugglers",
+ "summary": "Grassrivers and Pelican Valley. Drug smuggling, Cocaine, Exotic animals. They move drugs and contraband through the swamps into south Leonida.",
+ "status": "community",
+ "checked": "2026-12-08",
+ "source": {
+  "name": "GTA Town",
+  "url": "https://gtatown.com/gangs",
+  "licence": "Data: GTA Town"
+ },
+ "metrics": [],
+ "sections": [
+  {
+   "title": "Territory and operations",
+   "blocks": [
+    {
+     "t": "facts",
+     "items": [
+      [
+       "Story",
+       "Gone Fishing (Ch 1), Gear Up (Ch 1),,"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "title": "Fishing Shacks",
+       "meta": "Southern Grassrivers"
+      },
+      {
+       "title": "Sunrise RV Park",
+       "meta": "Southern Grassrivers"
+      },
+      {
+       "title": "Manatee Motel",
+       "meta": "Southern Grassrivers"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}
