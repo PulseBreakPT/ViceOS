@@ -28,7 +28,6 @@ export const EntityCard = ({ e, layout, compact = false }) => {
       <article className={cardClass} data-testid={`card-${id}`}>
         <div className={`card__media ${ratio}`}>
           {e.image && !e.masked ? <Img src={e.image} w={720} alt={e.category === "characters" ? e.name : ""} className="absolute inset-0" /> : <Tile icon={c.icon} />}
-          {e.category === "characters" && !e.masked && !e.image && <span className="absolute bottom-2 left-2 chip">Portrait pending</span>}
           {over && <div className="absolute inset-0 media-veil" />}
           {over && (
             <div className="absolute inset-x-0 bottom-0 p-[calc(var(--u)*5)]">
@@ -45,7 +44,7 @@ export const EntityCard = ({ e, layout, compact = false }) => {
           </div>
         )}
         {link}
-        <div className="absolute top-3 right-3 z-[2]">{fav}</div>
+        {!e.masked && <div className="absolute top-3 right-3 z-[2]"><FavButton entity={e} /></div>}
       </article>
     );
   }
@@ -54,25 +53,23 @@ export const EntityCard = ({ e, layout, compact = false }) => {
   if (e.category === "vehicles" && L === "spec") {
     return (
       <article className={`card card--hover vehicle-card`} data-testid={`card-${id}`}>
-        <figure className="card__media vehicle-card__media m-0">
-          {e.image && !e.masked ? (
-            <>
-              <Img key={e.image} src={e.image} w={720} alt={e.name} className="absolute inset-0" />
-              {e.image_caption && <figcaption className="vehicle-card__credit">{e.image_caption}</figcaption>}
-            </>
-          ) : (
-            <>
-              <Tile icon={c.icon} />
-              {!e.masked && <span className="vehicle-card__credit">Photo pending</span>}
-            </>
-          )}
-        </figure>
+        <div className="card__media vehicle-card__media">
+          {e.image && !e.masked
+            ? <Img key={e.image} src={e.image} w={720} alt={e.name} className="absolute inset-0" />
+            : <Tile icon={c.icon} />}
+        </div>
         <div className="vehicle-card__body">
           <h3 className="vehicle-card__title">{e.name}</h3>
           {e.masked ? <Masked /> : (
             <>
               <p className="vehicle-card__class">{e.facets.class || e.facets.type}</p>
               <p className="vehicle-card__brand">{e.subtitle}</p>
+              {((e.image && e.image_caption) || e.source?.name === "GTA Town") && (
+                <div className="vehicle-card__attribution">
+                  {e.image && e.image_caption && <span>{e.image_caption}</span>}
+                  {e.source?.name === "GTA Town" && <Credit source={e.source} className="relative z-[2]" />}
+                </div>
+              )}
             </>
           )}
           {link}
