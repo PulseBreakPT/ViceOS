@@ -1819,8 +1819,8 @@
     "ultimate": {
       "name": "Ultimate Edition",
       "hero": "/VI/_next/static/media/ultimate_desktop_en_us.0~shc~hnjifzu.jpg",
-      "summary": "Welcome to Leonida, the state where anything goes. Seize everything this massive world has to offer with the Grand Theft Auto VI: Ultimate Edition, an exclusive collection of premium vehicles, weapons, apparel, and action around every corner.",
-      "note": "Ultimate Edition bonuses are threaded across all aspects of Jason and Lucia’s story, with new items uncovered behind each chapter.",
+      "summary": "The Ultimate Edition adds story-linked vehicles, personalized equipment, styles and access to additional in-game businesses and activities.",
+      "note": "Rockstar describes these bonuses as unlocking across the story. Buying the edition does not mean every item is available from the opening chapter.",
       "items": [
         {
           "kind": "Vehicle",
@@ -1831,7 +1831,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_03.0v3_dryhtjarc.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_04.0caq_y0_f1rvt.jpg"
           ],
-          "text": "Grotti's signature mid '90s sports car and ode to Shore Drive, the ’95 Grotti Cheetah is complete with a minimalist, retro-futuristic livery and available to punctuate later-stage action."
+          "text": "A retro-liveried ’95 Grotti Cheetah included among the Ultimate Edition’s story bonuses. Rockstar describes it as available later in the story, without giving a chapter on this page."
         },
         {
           "kind": "Weapons",
@@ -1840,7 +1840,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_HAWK_AND_LITTLE_MORGAN_REVOLVERS_01.0~3pdc~~sing4.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_HAWK_AND_LITTLE_MORGAN_REVOLVERS_02.04e_9jco7lluf.jpg"
           ],
-          "text": "His and hers versions of this powerful revolver with classic Vice City stylings sourced from the Vercetti Estate, including palm-tree-etched grips, engraved detailing, and high-performance scope."
+          "text": "Jason and Lucia get two personalized versions of the fictional Hawk & Little Morgan revolver as story bonuses. The Rockstar gallery shows their different finishes."
         },
         {
           "kind": "Weapons",
@@ -1848,7 +1848,7 @@
           "images": [
             "/VI/_next/static/media/ULTIMATE_EDITION_WEAPON_VARIANTS_01.12licq0_o7mb5.jpg"
           ],
-          "text": "Personalized sidearms with detailed engravings for Jason's Girardi ES9 pistol and Lucia's Klose K17 pistol."
+          "text": "These Ultimate Edition variants are engraved versions of Jason’s Girardi ES9 and Lucia’s Klose K17. The pack describes variants, not access to every example of either base model."
         },
         {
           "kind": "Looks",
@@ -1860,7 +1860,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_VICE_CITY_STYLE_04.1572kk.expq-n.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_VICE_CITY_STYLE_05.0img~prrjg.bc.jpg"
           ],
-          "text": "Whether poolside or side by side, Jason and Lucia can look the part with exclusive outfits, tattoos, and more."
+          "text": "A selection of edition-specific clothing and tattoos for both protagonists."
         },
         {
           "kind": "Vehicles",
@@ -1870,7 +1870,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02.0-2n5rm9n8.rq.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_03.0c9.qtpdi.tf..jpg"
           ],
-          "text": "Switch gears and soak up the sun in an Army fatigue-tinged Dinka Enduro motorcycle or Crest Kayak."
+          "text": "The safehouse vehicle bonus comprises a Dinka Enduro motorcycle and a Crest Kayak."
         },
         {
           "kind": "Modkit",
@@ -1878,7 +1878,7 @@
           "images": [
             "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.062dgvkwdynw5.jpg"
           ],
-          "text": "Inject some muscle and classic stylings into Jason's well-worn Vapid Ganado low-riding pickup with exclusive mods."
+          "text": "An exclusive customization set for Jason’s existing Vapid Ganado pickup, rather than a separate base model."
         },
         {
           "kind": "Mod Shop",
@@ -1888,7 +1888,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_02.0u9jg4xxbm_yd.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_03.0_n4oqh5f_ar4.jpg"
           ],
-          "text": "Transform vanilla vehicles into magnificent works of art with detailed interiors, exquisite rims, and donk stylings. Only open for business with the Ultimate Edition."
+          "text": "An edition-specific vehicle customization shop with options such as wheels, interiors and donk styling."
         },
         {
           "kind": "Mod Shop",
@@ -1898,7 +1898,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_ONE_EYED_WILLIE_02.0dgnw_y_1bqao.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_ONE_EYED_WILLIE_03.0mhil16bnp3m2.jpg"
           ],
-          "text": "This mod shop in Lake Leonida specializes in off-road modifications and hand-painted automotive artistry. Only open for business with the Ultimate Edition."
+          "text": "This Lake Leonida customization shop is part of the Ultimate Edition and focuses on off-road vehicles and custom paintwork."
         },
         {
           "kind": "Hair Salon",
@@ -1908,7 +1908,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_SARAS_SALON_02.170lw.lgxdghm.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_SARAS_SALON_03.0w1t10_u0yv~b.jpg"
           ],
-          "text": "Get signature salon styles for both Jason and Lucia, including facial hair for Jason and makeup and nails for Lucia. Only open for business with the Ultimate Edition."
+          "text": "This salon is listed as an Ultimate Edition business. Its styles include facial hair for Jason, and makeup and nails for Lucia."
         },
         {
           "kind": "Tattoo Shop",
@@ -1919,7 +1919,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_ELECTRIC_FANG_03.0wd4urd9xwy5..jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_ELECTRIC_FANG_04.0p0qga4w7y5yl.jpg"
           ],
-          "text": "Stockyard’s most iconic ink bar, with over 50 signature tattoos for both Jason and Lucia — all designed by the artist collective FAILE. Only open for business with the Ultimate Edition."
+          "text": "This Stockyard tattoo shop is part of the Ultimate Edition. The in-game designs are credited to the artist collective FAILE."
         },
         {
           "kind": "Clothing Store",
@@ -1930,7 +1930,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_STOCK_305_03.00wltke54q_n0.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_STOCK_305_04.0ipze9~3u6eok.jpg"
           ],
-          "text": "Style various unique and exclusive looks for Jason and Lucia at Stockyard’s premier destination for elevated streetwear. Only open for business with the Ultimate Edition."
+          "text": "An Ultimate Edition clothing shop in Stockyard. Its included looks cover both playable characters."
         },
         {
           "kind": "Apparel",
@@ -1938,7 +1938,7 @@
           "images": [
             "/VI/_next/static/media/ULTIMATE_EDITION_GOODTIME_GEAR_01.0t7de8dow381q.jpg"
           ],
-          "text": "A capsule collection of apparel and accessories inspired by the Goodtime State’s hit TV show character, Macca the Gator."
+          "text": "Clothing and accessories themed around Macca the Gator, a fictional TV character from the game."
         },
         {
           "kind": "Watercraft",
@@ -1949,7 +1949,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_03.0quncwrsw97j1.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_04.00vlesedwtiuy.jpg"
           ],
-          "text": "Perfect for casting in Gambit Bay and reeling in catches of all sorts, this gradient pink and blue Squalo docked at Washington Beach is made open-ocean-ready with an explosives-laden weapons crate."
+          "text": "Rockstar shows a pink-and-blue Shitzu Squalo at Washington Beach as the edition reward. This is the showcased bonus configuration, not a claim about every Squalo in the game."
         },
         {
           "kind": "Vehicle & Garage",
@@ -1960,7 +1960,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_03.0s2rbkg98-0ac.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_04.0_29d.bgfvon7.jpg"
           ],
-          "text": "A Mud Club monster offering impressive off-road handling for the backwoods of Mount Kalaga and beyond. Conveniently store it at the Paradise Garage in Watson Bay, which features a weapon locker plus a secure place to deposit stolen goods to be fenced."
+          "text": "The off-road ’67 Vapid Dominator Buggy comes with access to Paradise Garage in Watson Bay. The publisher highlights Mount Kalaga as a setting for the buggy, not as its confirmed pickup point."
         },
         {
           "kind": "Gang Compound",
@@ -1968,7 +1968,7 @@
           "images": [
             "/VI/_next/static/media/ULTIMATE_EDITION_PTT_STORE_01.0seuocb~7b1-q.jpg"
           ],
-          "text": "Raid the compound of one of Southside Vice City’s loudest and most socially active gangs and escape safely to score some special items and distinct contraband."
+          "text": "An additional in-game encounter at the PTT Youngin$ compound in Southside Vice City, with its own rewards."
         },
         {
           "kind": "Special Commission",
@@ -1981,7 +1981,7 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_05.0e5.kdb~mrdih.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_06.0ikq3r8wnrayv.jpg"
           ],
-          "text": "Track down a variety of abandoned classic and work-in-progress project cars and revitalize them to their former glory in this special commission from eccentric collector and local fixer, Wyman."
+          "text": "Wyman commissions the player to track down and restore classic cars. It is an in-game activity, not an instant bundle of finished cars."
         }
       ]
     },
@@ -1989,8 +1989,8 @@
       "name": "Vintage Vice City Pack",
       "hero": "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_01.05zaof7o1uz.3.jpg",
       "eyebrow": "Digital Add-On",
-      "summary": "Purchase this add-on to get unique benefits that flash back to when the neon burned brightest.",
-      "note": "Featuring a timeless ’55 Vapid Stanier sedan and garage alongside Ocean Beach, decadent outfits and hairstyles for both Jason and Lucia, and an iconic weapon pattern that echoes the excess of the past.",
+      "summary": "A separate add-on with the ’55 Vapid Stanier, a garage near Ocean Beach, outfits, hairstyles and a weapon pattern.",
+      "note": "The contents below describe the Vintage pack itself, not a bonus automatically included with every copy of the game.",
       "items": [
         {
           "kind": "Vehicle & Garage",
@@ -2001,7 +2001,7 @@
             "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.0dzlk-r0ehlu4.jpg",
             "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_04.0n002i9p87b~q.jpg"
           ],
-          "text": "Cruise Shore Drive in this classic sedan and store it in the Shore Court personal garage that's just a stone's throw from the glistening sands of Ocean Beach. It features a weapon locker plus a secure place to deposit stolen goods to be fenced."
+          "text": "The classic ’55 sedan is paired with the Shore Court personal garage near Ocean Beach in the Vintage pack. The official description is about this pack reward, not every catalogue variant of the Stanier."
         },
         {
           "kind": "Outfits & Hairstyles",
@@ -2013,7 +2013,7 @@
             "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_04.04mve901t8b.i.jpg",
             "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_05.01rxi8y_wrmf1.jpg"
           ],
-          "text": "Dress for excess with Jason’s effortlessly chic linen suit in vintage pastel, complemented by the cut and coif of the decade of decadence. Show everyone the world is yours in Lucia’s red sequin mini dress and curls."
+          "text": "The pack includes period-inspired clothing and hairstyles for Jason and Lucia, including Jason’s pastel suit and Lucia’s red sequined dress."
         },
         {
           "kind": "Weapon Pattern",
@@ -2021,7 +2021,25 @@
           "images": [
             "/VI/_next/static/media/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.0gybtumgwdcoi.jpg"
           ],
-          "text": "Adorn most guns with a tropical pattern inspired by Tommy Vercetti's iconic palm tree button-up."
+          "text": "A cosmetic weapon pattern inspired by the palm-print styling associated with Tommy Vercetti."
+        }
+      ]
+    },
+    "buyerGuide": {
+      "source": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+      "updated": "2026-12-09",
+      "items": [
+        {
+          "title": "Already own Standard?",
+          "text": "Rockstar lists the Ultimate Edition Upgrade as a separate digital add-on on PlayStation and Xbox. Redeem your Standard Edition code first if you bought a box."
+        },
+        {
+          "title": "Buying a physical copy?",
+          "text": "The Standard Edition box contains a download code, not a disc. Rockstar does not list a boxed Ultimate Edition. Check that the code’s region matches your platform account before redeeming it."
+        },
+        {
+          "title": "Looking for the Vintage pack?",
+          "text": "The Vintage Vice City Pack is separate from the Ultimate upgrade. It was included in eligible digital purchases before November 20, 2026, and in physical pre-orders. Check your account and storefront for current availability."
         }
       ]
     }

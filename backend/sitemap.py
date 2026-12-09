@@ -99,7 +99,7 @@ r("/guides", "Guides", "guides", "catalog", "Short, sourced explainers built fro
 r("/cheats", "Cheats", "guides", "catalog", "Button codes for PS5 and Xbox. Codes not yet published are marked unknown.", entity="cheats")
 r("/money", "Money Making", "guides", "money", "Known takes for every mapped robbery target, and a calculator for your cash goal.")
 r("/answers", "Questions & Answers", "guides", "answers", "Quick answers computed from the database, each one linked to its source.")
-r("/editions", "Game Editions", "guides", "editions", "What the Ultimate Edition, the Vintage Vice City Pack and GTA+ add, in Rockstar's own words.")
+r("/editions", "Game Editions", "guides", "editions", "Compare Standard and Ultimate, check the boxed release, and see what the separate Vintage Vice City Pack adds.")
 r("/online", "GTA Online", "guides", "online", "What is confirmed for the online side of Grand Theft Auto VI, and what is not.")
 for _slug, _title, _kw in [("beginners-guide", "Beginner's Guide", {}), ("gear", "Equipment", {"fields": ["Use", "How to get it"]}), ("controls", "Controls", {"fields": ["PS5", "Xbox"]}),
                            ("best-settings", "Best Settings", {}), ("saving", "Saving", {}), ("phone-apps", "Phone Apps", {"fields": ["What it does", "Unlocked"]}), ("fast-travel", "Fast Travel", {}),
