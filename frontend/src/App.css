@@ -596,3 +596,5 @@ button.chip--wrapping svg { flex: none; }
 .sec-head { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: calc(var(--u) * 2.5); }
 .sec-head > h2 { justify-content: center; flex-wrap: wrap; text-align: center; max-width: 100%; }
 .sec-head::before, .sec-head__rule, .sec-head > div:empty { display: none; }
+
+.d4.cheat-subtitle { color: var(--accent-1); color: color-mix(in srgb, var(--accent-1) 78%, var(--t-250)); }

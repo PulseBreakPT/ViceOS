@@ -64,8 +64,8 @@ export const EntityCard = ({ e, layout, compact = false }) => {
           </div>
           {!e.masked && L === "cheats" && (
             <dl className="grid gap-3 m-0" data-testid={`cheat-description-${e.slug}`}>
-              <div><dt className="d4">What it does</dt><dd className="sm soft m-0 mt-1">{e.summary || "Effect not documented."}</dd></div>
-              <div><dt className="d4">How to unlock</dt><dd className="sm soft m-0 mt-1">{cheatUnlock(e.slug) || "Requirement not verified."}</dd></div>
+              <div><dt className="d4 cheat-subtitle">What it does</dt><dd className="sm soft m-0 mt-1">{e.summary || "Effect not documented."}</dd></div>
+              <div><dt className="d4 cheat-subtitle">How to unlock</dt><dd className="sm soft m-0 mt-1">{cheatUnlock(e.slug) || "Requirement not verified."}</dd></div>
               {cheatUnlock(e.slug) && <div><dt className="sr-only">Source</dt><dd className="m-0"><a className="credit relative z-[2]" href={CHEAT_UNLOCK_SOURCE} target="_blank" rel="noopener noreferrer">Unlock guide: PowerPyx</a></dd></div>}
             </dl>
           )}
