@@ -14,6 +14,7 @@ import { PageHead } from "@/components/Page";
 const MIN = { media: "15rem", spec: "21rem", rows: "20rem", sets: "15rem", cheats: "21rem" };
 const SKELETON = { media: "aspect-[4/5]", spec: "h-64", rows: "h-44", sets: "h-48", cheats: "h-56" };
 const NONE = [];
+const PAIR_CATALOGUES = new Set(["vehicles", "characters", "weapons"]);
 
 // Framer Motion keeps the outgoing screen mounted briefly. Read the actual browser
 // route so an outgoing catalogue never writes its pending query to another page.
@@ -27,6 +28,8 @@ const browserRoute = () => {
 export default function Catalog({ route }) {
   const category = route.entity;
   const c = cat(category);
+  const paired = PAIR_CATALOGUES.has(category);
+  const gridClass = paired ? "grid-auto catalog-grid--paired" : "grid-auto";
   const preset = route.preset || NONE;
   const locked = preset.map((f) => f.split(":")[0]);
   usePage(route.title, route.theme);
@@ -150,7 +153,7 @@ export default function Catalog({ route }) {
         </p>
 
         {!fresh && (
-          <div className="grid-auto" style={{ "--min": MIN[c.layout] }}>
+          <div className={gridClass} style={{ "--min": MIN[c.layout] }}>
             {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${SKELETON[c.layout]}`} />)}
           </div>
         )}
@@ -160,8 +163,8 @@ export default function Catalog({ route }) {
           </Empty>
         )}
         {fresh && fresh.total > 0 && (
-          <div className="grid-auto" style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
-            {fresh.items.map((e) => <EntityCard key={e.slug} e={e} />)}
+          <div className={gridClass} style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
+            {fresh.items.map((e) => <EntityCard key={e.slug} e={e} compact={paired} />)}
           </div>
         )}
         {fresh && <Pager page={fresh.page} pages={fresh.pages} onPage={onPage} />}

@@ -99,10 +99,10 @@ export const Rail = ({ title, count, to, id, children, style }) => {
   );
 };
 
-export const Bars = ({ stats = {}, defs = [], best = {} }) => (
+export const Bars = ({ stats = {}, defs = [], best = {}, compact = false }) => (
   <div className="grid gap-2">
     {defs.filter(([k]) => stats[k] != null).map(([k, label]) => (
-      <div key={k} className="grid grid-cols-[minmax(0,6.6em)_1fr_2.4em] items-center gap-3 xs">
+      <div key={k} className={`grid grid-cols-[minmax(0,6.6em)_1fr_2.4em] items-center gap-3 xs${compact ? " catalogue-card__stat" : ""}`}>
         <span className="soft truncate">{label}</span>
         <div className="bar" role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={10} aria-valuenow={stats[k]}>
           <span style={{ transform: `scaleX(${Math.min(1, stats[k] / 10)})` }} />

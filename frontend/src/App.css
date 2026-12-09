@@ -498,3 +498,21 @@ html[data-motion="off"] :is(.ambient b, .ambient em, .ticker__run, .hero .plx > 
 .character-editorial__sources { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; border-top: 1px solid var(--t-650); padding-top: 18px; }
 .character-editorial [data-testid="character-editorial-cover"] .shot { aspect-ratio: 16/9; width: 100%; }
 .character-editorial [data-testid="character-editorial-cover"] img { object-fit: contain; background: var(--t-950); }
+
+/* Only the three subject catalogues use paired cards, including while loading. */
+.catalog-grid--paired { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.catalogue-card--paired { min-width: 0; container-type: inline-size; }
+.catalogue-card--paired .card__body { min-width: 0; overflow-wrap: anywhere; }
+@container (max-width: 17rem) {
+    .catalogue-card--paired .card__body { padding: clamp(.55rem, 7cqi, 1rem); }
+    .catalogue-card--paired .card__body :is(.d3, .h3) { font-size: clamp(.98rem, 10cqi, 1.45rem); }
+    .catalogue-card--paired .catalogue-card__spec-head { flex-wrap: wrap; column-gap: .4rem; row-gap: .35rem; }
+    .catalogue-card--paired .catalogue-card__spec-head > :first-child { flex-basis: 100%; }
+    .catalogue-card--paired .catalogue-card__actions { flex-wrap: wrap; max-width: 100%; }
+    .catalogue-card--paired :is(.chip, .credit) { max-width: 100%; }
+    .catalogue-card--paired .card__media .chip { font-size: max(.625rem, var(--fs-xs)); padding-inline: .5rem; }
+    .catalogue-card__stat { grid-template-columns: minmax(0, 1fr) max-content; column-gap: .25rem; row-gap: .2rem; }
+    .catalogue-card__stat > :first-child { white-space: normal; }
+    .catalogue-card__stat > .bar { grid-row: 2; grid-column: 1 / -1; }
+    .catalogue-card__stat > :last-child { grid-row: 1; grid-column: 2; }
+}
