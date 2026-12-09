@@ -10,13 +10,14 @@ import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { scrollToY } from "@/lib/fx";
 import { EntityCard } from "@/components/EntityCard";
-import { Empty, Notice, Pager, PlatformToggle } from "@/components/kit";
+import { Credit, Empty, Notice, Pager, PlatformToggle } from "@/components/kit";
 import { PageHead } from "@/components/Page";
+import { CHEAT_UNLOCK_SOURCE } from "@/lib/cheatUnlocks";
 
 const MIN = { media: "15rem", spec: "21rem", rows: "20rem", sets: "15rem", cheats: "21rem" };
-const SKELETON = { media: "aspect-[4/5]", spec: "h-64", rows: "h-44", sets: "h-48", cheats: "h-56" };
+const SKELETON = { cheats: "h-56" };
 const NONE = [];
-const PAIR_CATALOGUES = new Set(["vehicles", "characters", "weapons"]);
+
 
 // Framer Motion keeps the outgoing screen mounted briefly. Read the actual browser
 // route so an outgoing catalogue never writes its pending query to another page.
@@ -30,9 +31,8 @@ const browserRoute = () => {
 export default function Catalog({ route }) {
   const category = route.entity;
   const c = cat(category);
-  const paired = PAIR_CATALOGUES.has(category);
   const vehicles = category === "vehicles";
-  const gridClass = vehicles ? "grid-auto vehicle-grid" : paired ? "grid-auto catalog-grid--paired" : "grid-auto";
+  const gridClass = c.layout === "cheats" ? "grid-auto universal-cheat-grid" : "grid-auto vehicle-grid";
   const preset = route.preset || NONE;
   const locked = preset.map((f) => f.split(":")[0]);
   usePage(route.title, route.theme);
@@ -95,6 +95,9 @@ export default function Catalog({ route }) {
   if (c.layout === "cheats") api.set("full", "true");
   const { data } = useApi(`/catalog/${category}?${api}`);
   const fresh = data && (!data.items.length || data.items[0].category === category) ? data : null;
+  const sourceMap = new Map((fresh?.items || []).filter(e => !e.masked && e.source?.url).map(e => [e.source.url, e.source]));
+  if (c.layout === "cheats" && fresh?.items.length) sourceMap.set(CHEAT_UNLOCK_SOURCE, {name:"PowerPyx · unlock guide",url:CHEAT_UNLOCK_SOURCE});
+  const imageCredits = [...new Set((fresh?.items || []).filter(e => !e.masked && e.image && e.image_caption).map(e => e.image_caption))];
 
   const facetMeta = meta?.facets?.[category] || {};
   const dock = c.dock && !locked.includes(c.dock) ? c.dock : null;
@@ -161,7 +164,7 @@ export default function Catalog({ route }) {
 
         {!fresh && (
           <div className={gridClass} style={{ "--min": MIN[c.layout] }}>
-            {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${vehicles ? "vehicle-skeleton" : SKELETON[c.layout]}`} />)}
+            {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${c.layout === "cheats" ? SKELETON.cheats : "vehicle-skeleton"}`} />)}
           </div>
         )}
         {fresh && fresh.total === 0 && (
@@ -171,10 +174,11 @@ export default function Catalog({ route }) {
         )}
         {fresh && fresh.total > 0 && (
           <div className={gridClass} style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
-            {fresh.items.map((e) => <EntityCard key={e.slug} e={e} compact={paired} />)}
+            {fresh.items.map((e) => <EntityCard key={e.slug} e={e} />)}
           </div>
         )}
         {fresh && <Pager page={fresh.page} pages={fresh.pages} onPage={onPage} />}
+        {(sourceMap.size > 0 || imageCredits.length > 0) && <details className="catalogue-sources mt-6"><summary className="xs mute cursor-pointer">Catalogue sources &amp; image credits</summary><div className="flex flex-wrap gap-3 mt-2">{[...sourceMap.values()].map(source => <Credit key={source.url} source={source} />)}{imageCredits.map(credit => <span key={credit} className="xs mute">{credit}</span>)}</div></details>}
       </div>
 
       {!vehicles && dockNav}
