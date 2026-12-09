@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { scoreTone, rankTone } from "../src/lib/rankingPalette.mjs";
+import { scoreTone, rankTone, rankingFor, rankableEntity } from "../src/lib/rankingPalette.mjs";
 const css=readFileSync(new URL("../src/App.css",import.meta.url),"utf8");
 const tokens=Object.fromEntries([...css.matchAll(/--(rank-[a-z0-9-]+):\s*(#[0-9a-f]{6})/gi)].map(([,name,value])=>[name,value]));
 const luminance=(hex)=>hex.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
@@ -22,4 +22,19 @@ test("new palette provides readable tier and score contrast on current dark them
   for(const bg of ["#18182d","#1e1728","#151732","#251229","#161733","#0f1e1d","#243152"]) assert.ok(contrast(color,bg)>=4.5,i+" "+bg);
   if(i) assert.ok(luminance(color)>=luminance(tokens["rank-score-"+(i-1)]),String(i));
  }
+});
+
+test("badges use exact API tier, not absolute score or local guesses",()=>{
+ const data={tiers:[{tier:"S",items:[{slug:"alpha",score:5.2}]},{tier:"D",items:[{slug:"beta",score:4.9}]}]};
+ assert.deepEqual(rankingFor(data,"alpha"),{tier:"S",score:5.2});
+ assert.deepEqual(rankingFor(data,"beta"),{tier:"D",score:4.9});
+ assert.equal(rankingFor(data,"missing"),null);
+ assert.equal(rankingFor(undefined,"alpha"),null);
+});
+test("only weapons and vehicles qualify and masked entities never reveal tiers",()=>{
+ assert.equal(rankableEntity({category:"weapons",slug:"alpha",masked:true}),null);
+ assert.equal(rankableEntity({category:"characters",slug:"alpha"}),null);
+ assert.deepEqual(rankableEntity(null,"/garage/vehicles/alpha"),{category:"vehicles",slug:"alpha"});
+ assert.equal(rankableEntity(null,"/garage/vehicles"),null);
+ assert.equal(rankableEntity(null,"/garage/compare/weapons"),null);
 });
