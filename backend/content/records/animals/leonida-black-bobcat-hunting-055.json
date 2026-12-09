@@ -1,0 +1,67 @@
+{
+  "key": "animals",
+  "slug": "leonida-black-bobcat-hunting-055",
+  "name": "Leonida Black Bobcat",
+  "kicker": "Hunting wildlife",
+  "summary": "A regular Leonida Bobcat is not a substitute for this black variant.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: Bret’s Target Decks",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "locus": "Deck 9: Leonida Black Bobcat",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "What to look for",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The ninth deck’s walkthrough favours wooded sections over the open shoreline. Move between patches of tree cover if the Study prompt names the standard bobcat instead.",
+          "claim_source": {
+            "name": "PowerPyx: Bret’s Target Decks",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+            "locus": "Deck 9: Leonida Black Bobcat",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "A study is not a delivery",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "To register the sighting, use the binoculars and hold the Study control when the prompt appears. That fills an Animals log entry; handling a request for Bret is a separate activity.",
+          "claim_source": {
+            "name": "PowerPyx: Hunting study roster",
+            "url": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+            "locus": "Hunting log and binoculars study",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+      "locus": "Deck 9: Leonida Black Bobcat",
+      "status": "reported",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "PowerPyx: Hunting study roster",
+      "url": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "locus": "Hunting log and binoculars study",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}

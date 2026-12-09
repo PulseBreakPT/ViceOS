@@ -1,0 +1,67 @@
+{
+  "key": "challenges",
+  "slug": "zoologist",
+  "name": "Zoologist",
+  "kicker": "Wildlife progress",
+  "summary": "Zoologist is about observing distinct animals, not turning in targets to Bret.",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "PowerPyx: 100% completion checklist",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "locus": "Discovery: study 100 animals",
+    "status": "reported",
+    "checked": "2026-12-09"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Count studies, not errands",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Animals screen to see which entries you’ve registered. For land wildlife, aim the binoculars and use Study. A sighting is separate from making any delivery to Bret.",
+          "claim_source": {
+            "name": "PowerPyx: Hunting study roster",
+            "url": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+            "locus": "Hunting studies vs. Bret’s deliveries",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Keep the two targets separate",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The 100% completion checklist asks for 100 studies. That is a separate target from the challenge shown on this page. Keep checking the relevant in-game counter rather than treating the two targets as the same.",
+          "claim_source": {
+            "name": "PowerPyx: 100% completion checklist",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Discovery: study 100 animals",
+            "status": "reported",
+            "checked": "2026-12-09"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: 100% completion checklist",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "locus": "Discovery: study 100 animals",
+      "status": "reported",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "PowerPyx: Hunting study roster",
+      "url": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+      "locus": "Hunting studies vs. Bret’s deliveries",
+      "status": "reported",
+      "checked": "2026-12-09"
+    }
+  ]
+}
