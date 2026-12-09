@@ -69,8 +69,9 @@ const Radio = ({ x }) => {
 
 const News = ({ e, x }) => (
   <div className="grid gap-[calc(var(--u)*6)]">
-    <div className="card"><div className="card__media aspect-[16/9]"><Img src={e.image} w={1280} alt="" className="absolute inset-0" /></div></div>
-    <p className="body soft max-w-[54ch] m-0">The companion links to official Rockstar Newswire posts instead of republishing them.</p>
+    {e.image && <div className="card"><div className="card__media aspect-[16/9]"><Img src={e.image} w={1280} alt="" className="absolute inset-0" /></div></div>}
+    <p className="body soft max-w-[54ch] m-0">{x.summary || "The companion links to official Rockstar Newswire posts instead of republishing them."}</p>
+    {x.related && <Link className="textlink self-start" to={x.related.path}>{x.related.label}</Link>}
     <a className="btn w-fit" href={x.href} target="_blank" rel="noopener noreferrer" data-testid="news-external-link">Read on Rockstar Newswire <ArrowUpRight aria-hidden="true" /></a>
   </div>
 );

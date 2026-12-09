@@ -1,42 +1,54 @@
 {
   "path": "/patches",
   "title": "Patch Notes",
-  "summary": "Full notes for every patch.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "An index of the publisher’s full title update and launch notes.",
+  "status": "official",
+  "updated": "2026-12-09",
   "sections": [
     {
-      "heading": "Latest",
-      "status": "unknown",
-      "body": []
+      "heading": "Title Update 930.087.001",
+      "status": "official",
+      "body": [
+        "Rockstar labels this support article 930.087.001 and includes sections dated 30 November and 8 December 2026. The page header still shows 30 November; its newest dated section is 8 December.",
+        "The December section does not provide a separate build number. Check the original article when matching a fix to a version."
+      ],
+      "links": [
+        [
+          "Full title update notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Spoiler-light fixes",
+          "/fixes"
+        ]
+      ]
     },
     {
-      "heading": "Archive",
-      "status": "unknown",
-      "body": []
+      "heading": "Launch updates",
+      "status": "official",
+      "body": [
+        "Rockstar lists the 23 November fixes separately. That page does not specify a build number."
+      ],
+      "links": [
+        [
+          "Full launch update notes",
+          "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Update timeline",
+          "/updates"
+        ]
+      ]
     }
   ],
-  "sources": [],
-  "fields": [
-    "Date",
-    "Summary",
-    "Source link"
-  ],
-  "groups": [],
-  "records": [],
-  "record_template": {
-    "name": "",
-    "summary": "",
-    "status": "community",
-    "image": null,
-    "fields": {
-      "Date": "",
-      "Summary": "",
-      "Source link": ""
+  "sources": [
+    {
+      "name": "Rockstar Support: Title Update 930.087.001",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     },
-    "source": {
-      "name": "",
-      "url": ""
+    {
+      "name": "Rockstar Support: Launch Updates",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
     }
-  }
+  ]
 }

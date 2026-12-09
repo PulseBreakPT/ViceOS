@@ -2073,6 +2073,19 @@
   },
   "news": [
     {
+      "slug": "vice-city-dreamin",
+      "title": "CircoLoco Records announces Vice City Dreamin’",
+      "date": "2026-12-04",
+      "image": null,
+      "source": "Rockstar Newswire",
+      "href": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin",
+      "summary": "Rockstar announced a March 2027 compilation covering the tracks heard on CircoLoco Records Radio in GTA VI. It is separate from the main soundtrack and the Justice score.",
+      "related": {
+        "label": "CircoLoco Records Radio",
+        "path": "/more/radio/circoloco-records"
+      }
+    },
+    {
       "slug": "rockstar-store-new-additions",
       "title": "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store",
       "date": "2026-12-03",
