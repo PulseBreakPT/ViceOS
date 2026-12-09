@@ -18,12 +18,18 @@ export default function Media({ route }) {
   const [video, setVideo] = useState(null);
   const [group, setGroup] = useState("All");
   const [shown, setShown] = useState(STEP);
+  const [query, setQuery] = useState("");
   if (!off) return <div className="wrap page-head pb-24" data-testid="media-loading"><div className="skeleton h-[60vh]" /></div>;
 
   const show = (id) => !route.only || route.only === id;
   const tabs = TABS.filter(([id]) => show(id));
   const groups = ["All", ...new Set(off.gallery.map((g) => g.group))];
-  const shots = off.gallery.filter((g) => group === "All" || g.group === group);
+  const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const shots = off.gallery.filter(g =>
+    (group === "All" || g.group === group) &&
+    terms.every(term => [g.mediaTitle, g.alt, g.group, g.caption].filter(Boolean).join(" ").toLowerCase().includes(term))
+  );
+  const index = off.galleryIndex;
   const jump = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
 
   return (
@@ -60,7 +66,19 @@ export default function Media({ route }) {
                 <button key={g} type="button" className="chip" aria-pressed={group === g} onClick={() => { setGroup(g); setShown(STEP); }} data-testid={`media-group-${slugify(g)}`}>{g}</button>
               ))}
             </div>
-            <Gallery key={group} images={shots.slice(0, shown)} id="media-gallery" cols="grid-cols-2 md:grid-cols-3 xl:grid-cols-4" feature={false} />
+            <div className="flex flex-wrap gap-3 items-center mb-5">
+              <label className="block flex-1 max-w-[25rem]">
+                <span className="sr-only">Search screenshots</span>
+                <input type="search" className="input w-full" value={query} onChange={(e) => { setQuery(e.target.value); setShown(STEP); }} placeholder="Search screenshots" data-testid="media-screenshot-search" />
+              </label>
+              <span className="sm soft" aria-live="polite">{shots.length} {shots.length === 1 ? "match" : "matches"}</span>
+            </div>
+            {index && <p className="sm soft mb-5" data-testid="media-screenshot-scope">
+              ViceOS indexes {off.gallery.length} screenshots. Rockstar lists {index.publisherTotal} in its <a className="credit" href={index.source} target="_blank" rel="noopener noreferrer">full screenshot gallery</a>. <a className="credit" href={index.launchSource} target="_blank" rel="noopener noreferrer">Launch Gallery</a>
+            </p>}
+            {shots.length > 0
+              ? <Gallery key={`${group}:${query}`} images={shots.slice(0, shown)} id="media-gallery" cols="grid-cols-2 md:grid-cols-3 xl:grid-cols-4" feature={false} />
+              : <p className="sm soft">No screenshots match these filters.</p>}
             {shown < shots.length && (
               <div className="flex justify-center mt-[calc(var(--u)*8)]">
                 <button type="button" className="btn btn--ghost" onClick={() => setShown((n) => n + STEP)} data-testid="media-show-more">Show more ({shots.length - shown} left)</button>

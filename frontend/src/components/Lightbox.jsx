@@ -18,14 +18,18 @@ export const Lightbox = ({ images, index, onIndex }) => {
         <Dialog.Overlay className="scrim" />
         <Dialog.Content className="lightbox" onKeyDown={onKey} aria-describedby={undefined} data-testid="lightbox">
           <div className="flex items-center justify-between gap-4">
-            <Dialog.Title className="sm soft truncate m-0">{img?.alt || "Image"}</Dialog.Title>
+            <div className="min-w-0">
+              <Dialog.Title className="sm soft truncate m-0">{img?.mediaTitle || img?.alt || "Image"}</Dialog.Title>
+              {img?.caption && <p className="xs soft m-0 mt-1" data-testid="lightbox-caption">{img.caption}</p>}
+              {img?.mediaWidth && img?.mediaHeight && <p className="xs mute m-0 mt-1" data-testid="lightbox-dimensions">{img.mediaWidth} × {img.mediaHeight}</p>}
+            </div>
             <div className="flex items-center gap-3">
               <span className="xs mute tabular-nums" data-testid="lightbox-counter">{open ? index + 1 : 0} / {images.length}</span>
               <Dialog.Close className="icon-btn" aria-label="Close image" data-testid="lightbox-close"><X /></Dialog.Close>
             </div>
           </div>
           <div className="relative min-h-0 h-full">
-            {img && <img key={img.src} src={rs(img.src, 1920)} alt={img.alt || ""} className="absolute inset-0 w-full h-full object-contain rise" data-testid="lightbox-image" />}
+            {img && <img key={img.src} src={rs(img.src, 1920)} alt={img.caption || img.alt || ""} className="absolute inset-0 w-full h-full object-contain rise" data-testid="lightbox-image" />}
           </div>
           <div className="flex items-center justify-between gap-4">
             <span className="credit">Image © Rockstar Games</span>
@@ -50,8 +54,8 @@ export const Gallery = ({ images, id = "gallery", cols = "grid-cols-2 lg:grid-co
       <div className={`grid gap-[calc(var(--u)*3)] ${cols}`} data-testid={id}>
         {list.map((im, i) => (
           <button key={im.src} type="button" className={`shot ${feature && i % 5 === 0 ? "col-span-2" : ""}`} onClick={() => setIndex(i)}
-            aria-label={`Open image ${i + 1}${im.alt ? `: ${im.alt}` : ""}`} data-testid={`${id}-item-${i}`}>
-            <Img src={im.src} w={feature && i % 5 === 0 ? 1280 : 720} alt={im.alt} className="w-full h-full object-cover" />
+            aria-label={`Open image ${i + 1}${im.mediaTitle || im.alt ? `: ${im.mediaTitle || im.alt}` : ""}`} data-testid={`${id}-item-${i}`}>
+            <Img src={im.src} w={feature && i % 5 === 0 ? 1280 : 720} alt={im.caption || im.alt} className="w-full h-full object-cover" />
           </button>
         ))}
       </div>
