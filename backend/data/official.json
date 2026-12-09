@@ -512,7 +512,7 @@
       "slug": "circoloco-records",
       "name": "Circoloco Records",
       "theme": "wine",
-      "description": "Underground house and techno from DJ Seth and DJ Antonio. You’re on the guest list.",
+      "description": "DJ Seth and DJ Antonio host a station for underground house and techno. Rockstar announced a separate compilation, Vice City Dreamin’, for March 2027, covering the music heard on this station.",
       "hosts": "DJ Seth and DJ Antonio",
       "genre": "House & Techno",
       "preview": "/VI/_next/static/media/Circoloco.0-sd~0su.v2t9.mp3",
@@ -535,13 +535,14 @@
           "at": 81
         }
       ],
-      "source": "https://www.rockstargames.com/VI/music"
+      "source": "https://www.rockstargames.com/VI/music",
+      "announcement": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"
     },
     {
       "slug": "cocoteo-fm",
       "name": "Cocoteo FM",
       "theme": "plum",
-      "description": "Modern Latin from El Martillo and La Gata. El party que nunca se apaga.",
+      "description": "El Martillo and La Gata present Cocoteo’s modern Latin selection. The preview includes Bad Bunny and a bachata collaboration between Romeo Santos and El Chaval de la Bachata.",
       "hosts": "El Martillo and La Gata",
       "genre": "Modern Latin",
       "preview": "/VI/_next/static/media/CocoTeo%20FM.0n-4zp0t4l~if.mp3",
@@ -564,13 +565,13 @@
           "at": 85
         }
       ],
-      "source": "https://www.rockstargames.com/VI/music"
+      "source": "https://www.rockstargames.com/VI/music/cocoteo-fm"
     },
     {
       "slug": "back-country-radio",
       "name": "Back Country Radio",
       "theme": "blue",
-      "description": "Airboat-ready renegade country from MW and Delta Dawne.",
+      "description": "MW and Delta Dawne host a country station whose preview pairs Loretta Lynn with a duet by Hank Williams Jr. and Waylon Jennings.",
       "hosts": "MW and Delta Dawne",
       "genre": "Country",
       "preview": "/VI/_next/static/media/Back%20Country%20Radio.08cmgjn3.p-j_.mp3",
@@ -593,13 +594,13 @@
           "at": 79
         }
       ],
-      "source": "https://www.rockstargames.com/VI/music"
+      "source": "https://www.rockstargames.com/VI/music/back-country-radio"
     },
     {
       "slug": "afrobank-fm",
       "name": "AfroBank FM",
       "theme": "green",
-      "description": "Amapiano, African classics, 3-step, and more from Burna and Palmsy. Turn up the gbedu.",
+      "description": "Burna and Palmsy host a programme that ranges from amapiano and 3-step to older African recordings. The sample includes Asake and Pat Thomas with Ebo Taylor.",
       "hosts": "Burna and Palmsy",
       "genre": "Afrobeats & Amapiano",
       "preview": "/VI/_next/static/media/Afrobank.0rtmh0bm33.ky.mp3",
@@ -622,13 +623,13 @@
           "at": 69
         }
       ],
-      "source": "https://www.rockstargames.com/VI/music"
+      "source": "https://www.rockstargames.com/VI/music/afrobank"
     },
     {
       "slug": "the-chamber",
       "name": "The Chamber",
       "theme": "wine",
-      "description": "Crushing metal has landed in Leonida. Jump in the pit with DJ Kerry and DJ Tom.",
+      "description": "DJ Kerry and DJ Tom host this metal station. The preview moves through Black Sabbath, Pantera and Slayer.",
       "hosts": "DJ Kerry and DJ Tom",
       "genre": "Metal",
       "preview": "/VI/_next/static/media/The%20Chamber%20106.6.11_iey2p6kb55.mp3",
@@ -651,13 +652,13 @@
           "at": 96
         }
       ],
-      "source": "https://www.rockstargames.com/VI/music"
+      "source": "https://www.rockstargames.com/VI/music/the-chamber"
     },
     {
       "slug": "flash-fm",
       "name": "Flash FM",
       "theme": "indigo",
-      "description": "The Vice City institution that delivers the best in pop music and guaranteed grooves with Robyn and Alex.",
+      "description": "Robyn and Alex host the pop station. Rockstar’s preview spans MGMT, Charli xcx and a Zara Larsson performance with PinkPantheress.",
       "hosts": "Robyn and Alex",
       "genre": "Pop",
       "preview": "/VI/_next/static/media/Flash%20FM.059xksp1t-k7h.mp3",
@@ -680,13 +681,13 @@
           "at": 91
         }
       ],
-      "source": "https://www.rockstargames.com/VI/music"
+      "source": "https://www.rockstargames.com/VI/music/flash-fm"
     },
     {
       "slug": "dirty-south-classics",
       "name": "Dirty South Classics",
       "theme": "teal",
-      "description": "A little southern hospitality from Trick and Trina, blasting regional rap and hip-hop classics.",
+      "description": "Trick and Trina host the Southern hip-hop station. The preview includes David Banner and JT Money, and closes with a multi-artist DJ Khaled track.",
       "hosts": "Trick and Trina",
       "genre": "Southern Rap",
       "preview": "/VI/_next/static/media/Dirty%20South%20Classics.11o18zry-5mp7.mp3",
@@ -709,7 +710,7 @@
           "at": 101
         }
       ],
-      "source": "https://www.rockstargames.com/VI/music"
+      "source": "https://www.rockstargames.com/VI/music/dirty-south-classics"
     }
   ],
   "album": {
@@ -717,8 +718,8 @@
     "cover": "/VI/_next/static/media/GTAVI_MusicPage_AlbumArt.0kw-0nfi_jivq.jpg",
     "background": "/VI/_next/static/media/album-background-desktop.0sxn7hogv.8xn.jpg",
     "description": [
-      "Grand Theft Auto VI: The Album features a genre-defying roster of the most exciting artists in the world, with 34 original tracks that capture the electric energy of Grand Theft Auto VI’s world of Vice City and Leonida.",
-      "Grand Theft Auto VI: The Album (Deluxe Edition) features 27 bonus tracks from Grand Theft Auto VI, including contributions from The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip, Real Dimez x Sexyy Red, and many more."
+      "The soundtrack gathers 34 original songs from Grand Theft Auto VI. The Deluxe Edition adds another 27, from The Dare and Slayyyter to HEALTH and Power Trip.",
+      "The album is separate from the music heard in radio previews and from the interactive score by Justice. Two Justice singles also appear on the album."
     ],
     "listen": "https://gtavi-thealbum.lnk.to/deluxeedition",
     "shop": "https://gtavithealbum.lnk.to/store",
@@ -1150,6 +1151,16 @@
         "href": "https://gtavi-thealbum.lnk.to/HotelAlphonso",
         "deluxe": true
       }
+    ],
+    "formats": [
+      {
+        "label": "Exclusive vinyl",
+        "href": "https://gtavithealbum.lnk.to/vinyl"
+      },
+      {
+        "label": "Standard vinyl",
+        "href": "https://www.gtavi-thealbum.com/products/grand-theft-auto-vi-the-album-standard-vinyl?variant=71303749763325"
+      }
     ]
   },
   "score": {
@@ -1157,11 +1168,10 @@
     "artist": "Justice",
     "cover": "/VI/_next/static/media/Score_CoverArt_1014_1600x1600.0.5dr9slukqhb.jpg",
     "background": "/VI/_next/static/media/score-background-desktop.00160ew9j.7ha.jpg",
-    "release": "Coming December 11",
+    "release": "December 11, 2026",
     "description": [
-      "The Grand Theft Auto VI: Original Score is composed by Grammy Award winners Justice, the renowned French duo of Gaspard Augé and Xavier de Rosnay.",
-      "Justice bring their signature sound to this adaptive score, featuring expansive compositions all dynamically tuned to the different ways players engage with the world of Vice City and Leonida throughout Jason and Lucia’s story.",
-      "Coming December 11 to all major music streaming services as well as on CD and vinyl, the official Grand Theft Auto VI: Original Score album features 30 tracks, along with a number of digital bonus tracks included across all formats."
+      "Gaspard Augé and Xavier de Rosnay, who perform as Justice, wrote music that changes with the player’s activity in Vice City and Leonida. The score underscores Jason and Lucia’s story; it isn’t a selection from the radio dial.",
+      "Rockstar announced a December 11, 2026 release on streaming, CD and vinyl. The release includes 30 tracks plus digital bonus material. The five singles listed below are the ones featured on Rockstar’s music page, not the complete release."
     ],
     "listen": "https://justice.lnk.to/gtaoriginalscoredigital",
     "shop": "https://justice.lnk.to/gtaoriginalscorephysical",
@@ -1169,10 +1179,6 @@
       {
         "title": "Starting from Zero (feat. Michael McDonald)",
         "href": "https://justice.lnk.to/startingfromzero"
-      },
-      {
-        "title": "Flower in a Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
-        "href": "https://justice.lnk.to/flowerinahurricane"
       },
       {
         "title": "Ambulance Ride",
@@ -1184,9 +1190,25 @@
       },
       {
         "title": "Pusher (feat. Gesaffelstein)",
-        "href": "http://justice.lnk.to/pusher"
+        "href": "https://justice.lnk.to/pusher"
+      },
+      {
+        "title": "Flower in a Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+        "href": "https://justice.lnk.to/flowerinahurricane"
       }
-    ]
+    ],
+    "action": "Digital release",
+    "formats": [
+      {
+        "label": "Limited triple clear vinyl",
+        "href": "https://justice.lnk.to/gtaoriginalscoreccvproduct"
+      },
+      {
+        "label": "Double CD",
+        "href": "https://justice.lnk.to/gtaoriginalscorecdproduct"
+      }
+    ],
+    "announcement": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice"
   },
   "videos": [
     {
