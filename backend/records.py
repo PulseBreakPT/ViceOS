@@ -5,7 +5,7 @@ from pathlib import Path
 DIR = Path(__file__).parent / "content" / "records"
 
 
-def load():
+def load(base=None):
     out = {}
     for f in sorted(DIR.glob("*/*.json")):
         rec = json.loads(f.read_text())
@@ -19,6 +19,11 @@ def load():
     enrich(out)
     overlay_existing(out)
     fish_overlay(out)
+    from hub_editorial import overlay
+    if base is None:
+        from catalog import base_entities
+        base = base_entities()[0]
+    overlay(out, base)
     return out
 
 
