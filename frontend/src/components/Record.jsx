@@ -7,7 +7,7 @@ import { slugify } from "@/lib/categories";
 import { scrollToY } from "@/lib/fx";
 import { Credit, Status } from "@/components/kit";
 
-const TIER = /^[SABCD]$/;
+const TIER = /^[SABCDF]$/;
 const sid = (s) => `rec-${slugify(s.title)}`;
 const jump = (id) => (ev) => {
   ev.preventDefault();
