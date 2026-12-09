@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "character_editorial.json"
-CREDITS = "https://www.rockstargames.com/VI/credits"
+from character_cast_evidence import CREDITS, reviewed_cast_source
 POWER = "https://www.powerpyx.com/gta-6-all-characters/"
 BASE = "https://www.gtabase.com/gta-6/characters"
 OPS = "https://gta6ops.com/story/characters/"
@@ -55,7 +55,10 @@ def enrich(out):
         if entry["analysis"]:
             sections.append(paragraph("Editorial analysis", entry["analysis"], spoiler=slug not in official))
         if entry["actor"]:
-            sections.append(paragraph("Cast credit", "Credited performer: " + entry["actor"] + "."))
+            credit = paragraph("Cast credit", "Credited performer: " + entry["actor"] + ".")
+            if evidence := reviewed_cast_source(slug, entry["actor"]):
+                credit["blocks"][0]["claim_source"] = evidence
+            sections.append(credit)
         prior_titles = {s["title"] for s in sections}
         sections.extend(s for s in rec.get("sections", []) if s["title"] not in prior_titles)
         rec["sections"] = sections
@@ -63,7 +66,7 @@ def enrich(out):
         for name, url in [("Character reference", entry["source"]), ("Rockstar Games credits", CREDITS), ("GTA Base", BASE), ("GTA6Ops", OPS)]:
             if not any(s["url"] == url for s in sources):
                 sources.append({"name": name, "url": url})
-        for url in {entry.get("story_source"), entry.get("biography_source")} - {None}:
+        for url in sorted({entry.get("story_source"), entry.get("biography_source")} - {None}):
             if not any(s["url"] == url for s in sources):
                 sources.append({"name": "PowerPyx: individual character guide", "url": url})
         entity = rec.setdefault("entity", {})

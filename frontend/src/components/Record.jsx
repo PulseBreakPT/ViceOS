@@ -22,15 +22,21 @@ const useChecks = () => {
   return { checks, toggle };
 };
 
-const ClaimSource = ({ value }) => {
-  if (value?.status !== "official" || !value.name || !value.locus) return null;
+export const ClaimSource = ({ value }) => {
+  if (!value?.name || !value.locus) return null;
   let url;
   try { url = new URL(value.url); } catch { return null; }
-  if (url.protocol !== "https:" || url.hostname !== "www.rockstargames.com" || url.port || url.username || url.password) return null;
+  if (url.protocol !== "https:" || url.port || url.username || url.password) return null;
+  const official = value.status === "official" && url.hostname === "www.rockstargames.com";
+  const reported = value.status === "reported" && (
+    (url.hostname === "www.powerpyx.com" && /^\/gta-6-[a-z0-9-]+\/$/.test(url.pathname)) ||
+    (url.hostname === "www.gtabase.com" && /^\/(?:gta-6\/vehicles|vehicles\/gta-6)\/[a-z0-9-]+\/?$/.test(url.pathname))
+  );
+  if (!official && !reported) return null;
   return (
     <a className="credit xs inline-block mt-2" href={url.href} target="_blank" rel="noopener noreferrer"
       title={value.locus} data-testid="claim-source">
-      {value.name}<span className="sr-only">: {value.locus}</span>
+      {value.name}{reported && " · Community source"}<span className="sr-only">: {value.locus}</span>
     </a>
   );
 };
