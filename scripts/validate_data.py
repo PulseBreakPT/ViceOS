@@ -58,7 +58,7 @@ print(f"Character coverage: {len(character_records)} records; {len(used_portrait
 # These deterministic offline checks run in the existing CI validation step.
 engine_tests = unittest.TestSuite(
     unittest.defaultTestLoader.discover(start_dir=str(ROOT / "tests"), pattern=module)
-    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py", "test_source_reconciliation.py", "test_character_cast_evidence.py", "test_vehicle_batch_100.py", "test_hub_vehicle_editorial.py", "test_fish_editorial.py", "test_hub_editorial.py", "test_hub_dossier_refs.py", "test_universal_editorial.py", "test_wildlife_editorial.py")
+    for module in ("test_data_intelligence.py", "test_release_scope.py", "test_editorial_evidence.py", "test_source_reconciliation.py", "test_character_cast_evidence.py", "test_vehicle_batch_100.py", "test_hub_vehicle_editorial.py", "test_fish_editorial.py", "test_hub_editorial.py", "test_hub_dossier_refs.py", "test_universal_editorial.py", "test_wildlife_editorial.py", "test_open_dataset_editorial.py")
 )
 if not unittest.TextTestRunner(verbosity=1).run(engine_tests).wasSuccessful():
     sys.exit(1)
@@ -107,3 +107,13 @@ print(f"Verified mass cast evidence batch: {len(batch_claims())} distinct existi
 vehicle_batch = catalog.load("vehicle_batch_100_review.json")
 assert all(("vehicles", row["slug"]) in set(identities) for row in vehicle_batch["records"])
 print("Verified 100 licensed vehicle dossiers, including 81 reported registration fees and 100 reported location references.")
+
+# Count actually linked records separately from source rows, including wave 2.
+from collections import Counter
+linked = Counter()
+for rec in records.load().values():
+    for ref in rec.get("open_dataset_references", []):
+        linked[(ref["provider"], ref["dataset"])] += 1
+print("Open dataset evidence:", dict(sorted(linked.items())))
+print("Open dataset linked rows:", sum(linked.values()))
+print("Open dataset enriched sheets:", sum(bool(rec.get("open_dataset_references")) for rec in records.load().values()))

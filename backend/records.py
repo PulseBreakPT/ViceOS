@@ -30,6 +30,10 @@ def load(base=None):
     wildlife_overlay(out, base)
     from universal_editorial import overlay as universal_overlay
     universal_overlay(out, base)
+    from open_dataset_editorial import overlay as open_overlay
+    open_overlay(out, base)
+    from open_dataset_wave2 import overlay as wave2_overlay
+    wave2_overlay(out, base)
     return out
 
 
