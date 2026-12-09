@@ -203,7 +203,16 @@ export default function Detail({ route, category, slug, dynamic }) {
       {!story && <p className="sm soft m-0">This vehicle has a catalogue entry. See its source for details; no separate editorial guide has been verified yet.</p>}
       {vehicleReference}
     </div>
-  ) : (block || specs || rec) && <>{block || specs}<RecordSections rec={rec} /></>;
+  ) : (block || specs || rec) && <>
+    {!e.masked && rec?.gallery?.length > 0 && (
+      <section className="grid gap-3" aria-label="Dossier images" data-testid="detail-official-gallery">
+        <Gallery images={rec.gallery} id="detail-official-gallery" cols={rec.gallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
+        {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
+      </section>
+    )}
+    {block || specs}
+    <RecordSections rec={rec} />
+  </>;
 
   return (
     <article data-testid="detail-page">

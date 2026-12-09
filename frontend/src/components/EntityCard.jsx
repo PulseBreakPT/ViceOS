@@ -112,6 +112,14 @@ export const EntityCard = ({ e, layout, compact = false }) => {
           {fav}
         </div>
         {e.masked ? <Masked /> : e.summary && <p className="sm soft line-clamp-3 m-0">{e.summary}</p>}
+        {!e.masked && e.image && ["shops", "clothing", "properties", "businesses", "animals"].includes(e.category) && e.image_caption === "Image © Rockstar Games" && (
+          <figure className="m-0">
+            <div className="card__media aspect-[16/9]">
+              <Img src={e.image} w={720} alt="" className="absolute inset-0" />
+            </div>
+            <figcaption className="xs mute mt-2">{e.image_caption}</figcaption>
+          </figure>
+        )}
         <div className="mt-auto pt-2 flex flex-wrap items-center justify-between gap-2">
           <span className="flex flex-wrap gap-2">
             {e.count != null && <span className="chip">{e.count} {NOUN[e.category] || "entries"}</span>}
