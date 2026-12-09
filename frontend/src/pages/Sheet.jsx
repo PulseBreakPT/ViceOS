@@ -155,7 +155,7 @@ export function SheetRecord({ route, slug }) {
         <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">
           {rec.image && <div className="card"><div className="card__media aspect-[16/10]"><Img src={rec.image} w={1280} alt={rec.name} className="absolute inset-0" /></div></div>}
           {rec.record && !dossier && <Loading />}
-          {!rec.image && gallery.length > 0 && <Gallery images={gallery.slice(0, 1)} id="sheet-record-cover" cols="grid-cols-1" feature={false} />}
+          {!rec.image && gallery.length > 0 && <section className="grid gap-3" aria-label="Record cover"><Gallery images={gallery.slice(0, 1)} id={gallery.length === 1 ? "sheet-record-gallery" : "sheet-record-cover"} cols="grid-cols-1" feature={false} /><p className="xs mute m-0">{gallery[0].credit || "Image © Rockstar Games"}</p></section>}
           <RecordSections rec={dossier} />
           {gallery.length > (rec.image ? 0 : 1) && (
             <section aria-label="Official record gallery" className="grid gap-3">
