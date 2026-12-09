@@ -731,3 +731,16 @@ button.chip--wrapping svg { flex: none; }
 .rank-position[data-rank-tone="1"] { background: var(--rank-gold); color: var(--ink); }
 .rank-position[data-rank-tone="2"] { background: var(--rank-silver); color: var(--ink); }
 .rank-position[data-rank-tone="3"] { background: var(--rank-bronze); color: var(--ink); }
+
+
+/* Compact overall-rank badge: same semantic color as the tier list. */
+.entity-tier-badge {
+    flex: none; width: 2rem; height: 2rem; font-size: 1.15rem;
+    line-height: 1; border-radius: .55rem;
+}
+.entity-tier-badge--corner {
+    position: absolute; top: .55rem; right: .55rem; z-index: 3;
+    pointer-events: none; box-shadow: 0 2px 9px #0005;
+}
+.entity-tier-badge--large { width: clamp(2.8rem, 8vw, 4.5rem); height: clamp(2.8rem, 8vw, 4.5rem); font-size: clamp(1.7rem, 5vw, 2.8rem); }
+.entity-tier-badge--unranked { color: var(--t-200); background: var(--t-650); font-size: .75rem; }
