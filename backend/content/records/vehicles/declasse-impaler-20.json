@@ -472,6 +472,65 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Design reference",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase identifies the tenth-generation Chevrolet Impala as a design reference. That comparison concerns styling, not the actual engine, power or road-test performance of the fictional car.",
+          "claim_source": {
+            "name": "GTABase",
+            "url": "https://www.gtabase.com/vehicles/gta-6/chevrolet-impala-10th-gen",
+            "locus": "Design reference",
+            "checked": "2026-12-09",
+            "status": "reported",
+            "scope": "Individual vehicle research; not official publisher data."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related model references",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'80 Declasse Impaler",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-80"
+              ],
+              "text": "Related model, not an interchangeable variant.",
+              "claim_source": {
+                "name": "GTABase",
+                "url": "https://www.gtabase.com/vehicles/gta-6/impaler-lx",
+                "locus": "Design reference",
+                "checked": "2026-12-09",
+                "status": "reported",
+                "scope": "Individual vehicle research; not official publisher data."
+              }
+            },
+            {
+              "title": "'95 Declasse Impaler SZ",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-sz-95"
+              ],
+              "text": "Related model, not an interchangeable variant.",
+              "claim_source": {
+                "name": "GTABase",
+                "url": "https://www.gtabase.com/vehicles/gta-6/impaler-sz",
+                "locus": "Design reference",
+                "checked": "2026-12-09",
+                "status": "reported",
+                "scope": "Individual vehicle research; not official publisher data."
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -490,6 +549,18 @@
     {
       "name": "Leonida Motor Club: Gloriana Key photographs, map and gameplay evidence",
       "url": "https://leonidamotorclub.com/gta-6/cars/declasse-impaler-20/"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/chevrolet-impala-10th-gen"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/impaler-lx"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/impaler-sz"
     }
   ]
 }

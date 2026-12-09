@@ -1,0 +1,89 @@
+{
+  "key": "vehicles",
+  "slug": "declasse-impaler-80",
+  "name": "'80 Declasse Impaler",
+  "status": "community",
+  "checked": "2026-12-09",
+  "source": {
+    "name": "GTABase",
+    "url": "https://www.gtabase.com/vehicles/gta-6/impaler-lx",
+    "licence": "Reference"
+  },
+  "summary": "GTABase describes this older sedan as drawing on the sixth-generation Chevrolet Impala. Keep it separate from the 1995 SZ and 2020 Impaler when tracking models.",
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Model identity",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase describes this older sedan as drawing on the sixth-generation Chevrolet Impala. Keep it separate from the 1995 SZ and 2020 Impaler when tracking models.",
+          "claim_source": {
+            "name": "GTABase",
+            "url": "https://www.gtabase.com/vehicles/gta-6/impaler-lx",
+            "locus": "Model identity",
+            "checked": "2026-12-09",
+            "status": "reported",
+            "scope": "Individual vehicle research; not official publisher data."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related model references",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'20 Declasse Impaler",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-20"
+              ],
+              "text": "Related model, not an interchangeable variant.",
+              "claim_source": {
+                "name": "GTABase",
+                "url": "https://www.gtabase.com/vehicles/gta-6/chevrolet-impala-10th-gen",
+                "locus": "Model identity",
+                "checked": "2026-12-09",
+                "status": "reported",
+                "scope": "Individual vehicle research; not official publisher data."
+              }
+            },
+            {
+              "title": "'95 Declasse Impaler SZ",
+              "ref": [
+                "vehicles",
+                "declasse-impaler-sz-95"
+              ],
+              "text": "Related model, not an interchangeable variant.",
+              "claim_source": {
+                "name": "GTABase",
+                "url": "https://www.gtabase.com/vehicles/gta-6/impaler-sz",
+                "locus": "Model identity",
+                "checked": "2026-12-09",
+                "status": "reported",
+                "scope": "Individual vehicle research; not official publisher data."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/impaler-lx"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/chevrolet-impala-10th-gen"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/vehicles/gta-6/impaler-sz"
+    }
+  ]
+}

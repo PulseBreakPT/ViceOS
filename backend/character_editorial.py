@@ -15,6 +15,9 @@ OPS = "https://gta6ops.com/story/characters/"
 def paragraph(title, text, spoiler=False):
     return {"title": title, "blocks": [{"t": "p", "text": text}], "spoiler": spoiler}
 
+def reviewed_source(url, locus):
+    return {"name": "PowerPyx", "url": url, "locus": locus, "checked": "2026-12-09", "status": "reported", "scope": "Original editorial summary of a community gameplay guide."}
+
 def enrich(out):
     data = json.loads(DATA.read_text(encoding="utf-8"))
     official = {x["slug"]: x for x in json.loads((DATA.parent / "official.json").read_text(encoding="utf-8"))["characters"]}
@@ -39,7 +42,16 @@ def enrich(out):
         else:
             sections.append(paragraph("Documentation status", "The role is listed in the character references or performance credits. A reliable individual biography is not yet available; identity, appearance and personal history must not be inferred from a name alone."))
         if entry["story"]:
-            sections.append(paragraph("Role in the story", entry["story"], spoiler=slug not in official))
+            section = paragraph("Role in the story", entry["story"], spoiler=slug not in official)
+            if entry.get("story_source"):
+                section["blocks"][0]["claim_source"] = reviewed_source(entry["story_source"], "Character story appearance")
+            sections.append(section)
+        if entry.get("biography_source") and sections[0]["title"] == "Biography":
+            sections[0]["blocks"][0]["claim_source"] = reviewed_source(entry["biography_source"], "Character introduction")
+        if entry.get("reviewed_relations"):
+            sections.append({"title": "Documented character connections", "spoiler": True, "blocks": [{"t": "list", "items": [
+                {"title": data[edge["target"]]["name"], "ref": ["characters", edge["target"]], "claim_source": reviewed_source(edge["source"], "Character relationship")}
+                for edge in entry["reviewed_relations"]]}]})
         if entry["analysis"]:
             sections.append(paragraph("Editorial analysis", entry["analysis"], spoiler=slug not in official))
         if entry["actor"]:
@@ -51,6 +63,9 @@ def enrich(out):
         for name, url in [("Character reference", entry["source"]), ("Rockstar Games credits", CREDITS), ("GTA Base", BASE), ("GTA6Ops", OPS)]:
             if not any(s["url"] == url for s in sources):
                 sources.append({"name": name, "url": url})
+        for url in {entry.get("story_source"), entry.get("biography_source")} - {None}:
+            if not any(s["url"] == url for s in sources):
+                sources.append({"name": "PowerPyx: individual character guide", "url": url})
         entity = rec.setdefault("entity", {})
         entity.setdefault("subtitle", entry["role"])
         entity.setdefault("order", 100 + index)

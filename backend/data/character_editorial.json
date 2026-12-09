@@ -1299,67 +1299,160 @@
     "role": "Supporting cast",
     "actor": "Annie Henk",
     "biography": "Camila Fuentes is a credited senator connected to sensitive information in the later story.",
-    "story": null,
+    "story": "In Chapter 4, Close Surveillance brings Fuentes into the protagonists' investigation. Subsequent negotiations over a pardon connect her to Raul, the protagonists and their lawyer. The guide calls her governor; the existing cast label says senator, so her precise office needs further confirmation.",
     "analysis": null,
-    "relations": [],
+    "relations": [
+      "raul-bautista",
+      "jason-duval",
+      "lucia-caminos",
+      "abe-gonzalez",
+      "giorgio-gallo"
+    ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/",
+    "reviewed_relations": [
+      {
+        "target": "raul-bautista",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "jason-duval",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "abe-gonzalez",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      },
+      {
+        "target": "giorgio-gallo",
+        "source": "https://www.powerpyx.com/gta-6-camila-fuentes-character/"
+      }
+    ]
   },
   "terro": {
     "name": "Terro",
     "role": "Supporting cast",
     "actor": "G.K. Umeh",
     "biography": "Terro leads M7 and becomes involved in the property conflict surrounding Mia Caminos.",
-    "story": null,
+    "story": "During South Leonida Real Estate, Terro becomes a prospective buyer for Mia. His interest in a property with an outdoor oven leads to a sale, but the visit is disrupted by a conflict within M7.",
     "analysis": null,
     "relations": [
       "mia-caminos",
       "viper",
-      "bones"
+      "bones",
+      "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-terro-character/",
+    "reviewed_relations": [
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      },
+      {
+        "target": "viper",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      },
+      {
+        "target": "bones",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-terro-character/"
+      }
+    ]
   },
   "viper": {
     "name": "Viper",
     "role": "Supporting cast",
     "actor": "Maria Del Mar Gonzalez",
     "biography": "Viper is associated with M7 and the dispute concerning Mia's property business.",
-    "story": null,
+    "story": "Mami Knows Best introduces Viper in the Hamlet property dispute. Her opposition to Mia's sale develops into a confrontation involving Terro during South Leonida Real Estate.",
     "analysis": null,
     "relations": [
       "terro",
-      "mia-caminos"
+      "mia-caminos",
+      "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-viper-character/",
+    "reviewed_relations": [
+      {
+        "target": "terro",
+        "source": "https://www.powerpyx.com/gta-6-viper-character/"
+      },
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-viper-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-viper-character/"
+      }
+    ]
   },
   "bones": {
     "name": "Bones",
     "role": "Supporting cast",
     "actor": "Sebastián Arroyo",
     "biography": "Bones is associated with Terro's protective circle.",
-    "story": null,
+    "story": "South Leonida Real Estate introduces Bones as Terro's bodyguard. He accompanies the group while Mia shows properties, illustrating his protective role rather than establishing a separate questline.",
     "analysis": null,
     "relations": [
-      "terro"
+      "terro",
+      "mia-caminos",
+      "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-bones-character/",
+    "reviewed_relations": [
+      {
+        "target": "terro",
+        "source": "https://www.powerpyx.com/gta-6-bones-character/"
+      },
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-bones-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-bones-character/"
+      }
+    ]
   },
   "pedro": {
     "name": "Pedro",
     "role": "Supporting cast",
     "actor": null,
     "biography": "Pedro is a café employee encountered through Mia's storyline.",
-    "story": null,
+    "story": "During Mami Knows Best, Lucia meets Pedro at a café while visiting Mia. Mia mentions his veterinary studies and attempts to introduce him as a potential partner; this is not evidence that he and Lucia become a couple.",
     "analysis": null,
     "relations": [
       "mia-caminos",
       "lucia-caminos"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-pedro-character/",
+    "reviewed_relations": [
+      {
+        "target": "mia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-pedro-character/"
+      },
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-pedro-character/"
+      }
+    ]
   },
   "monterossa": {
     "name": "Monterossa “Monty”",
@@ -1379,27 +1472,50 @@
     "role": "Supporting cast",
     "actor": "Maleek Rae",
     "biography": "Dook belongs to Tyrone Russo's circle and is acquainted with Dre'Quan.",
-    "story": null,
+    "story": "Dealer's Choice introduces Dook during Dre'Quan's visit to Tyrone. He provides security for Tyrone and is already familiar with Dre'Quan.",
     "analysis": null,
     "relations": [
       "tyrone-russo",
       "drequan-priest"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-dook-character/",
+    "reviewed_relations": [
+      {
+        "target": "tyrone-russo",
+        "source": "https://www.powerpyx.com/gta-6-dook-character/"
+      },
+      {
+        "target": "drequan-priest",
+        "source": "https://www.powerpyx.com/gta-6-dook-character/"
+      }
+    ]
   },
   "roscoe": {
     "name": "Roscoe",
     "role": "Supporting cast",
     "actor": "Quaz Degraft",
     "biography": "Roscoe is an associate within Tyrone Russo's criminal network.",
-    "story": null,
+    "story": "Roscoe appears during Dealer's Choice in Chapter 3, at the location Dre'Quan visits to meet Tyrone. His role is within Tyrone's organisation.",
     "analysis": null,
     "relations": [
-      "tyrone-russo"
+      "tyrone-russo",
+      "drequan-priest"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-roscoe-character/",
+    "reviewed_relations": [
+      {
+        "target": "tyrone-russo",
+        "source": "https://www.powerpyx.com/gta-6-roscoe-character/"
+      },
+      {
+        "target": "drequan-priest",
+        "source": "https://www.powerpyx.com/gta-6-roscoe-character/"
+      }
+    ]
   },
   "cecilia-richardson": {
     "name": "Cecilia Richardson",
@@ -1524,24 +1640,40 @@
     "role": "Supporting cast",
     "actor": "Ryan Lee Dunlap",
     "biography": "Andrew works in the commercial environment of Chuck's Gun Shop.",
-    "story": null,
+    "story": "During Chapter 1, Andrew contacts Jason following Gone Fishing. Gear Up introduces his shop as a destination for equipment, and his number remains available through the phone.",
     "analysis": null,
-    "relations": [],
+    "relations": [
+      "jason-duval"
+    ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-andrew-chucks-gun-shop-character/",
+    "reviewed_relations": [
+      {
+        "target": "jason-duval",
+        "source": "https://www.powerpyx.com/gta-6-andrew-chucks-gun-shop-character/"
+      }
+    ]
   },
   "joey": {
     "name": "Joey",
     "role": "Supporting cast",
     "actor": "Michael S. King",
     "biography": "Joey works at Coastal Auto Care and is encountered when Jason brings in his Ganado.",
-    "story": null,
+    "story": "Just a Scratch introduces Joey through Jason's visit to a garage in Key Lento. The visit establishes him as a mechanic and adds him to Jason's phone contacts.",
     "analysis": null,
     "relations": [
       "jason-duval"
     ],
     "source": "https://www.powerpyx.com/gta-6-all-characters/",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-joey-character/",
+    "reviewed_relations": [
+      {
+        "target": "jason-duval",
+        "source": "https://www.powerpyx.com/gta-6-joey-character/"
+      }
+    ]
   },
   "kodak-black": {
     "name": "Kodak Black",
@@ -2419,12 +2551,27 @@
     "name": "Judd Beaven",
     "role": "Credited role",
     "actor": "Brian Hansbury",
-    "biography": null,
-    "story": null,
+    "biography": "Judd is a recruitment contact encountered by Lucia during Chapter 4. His purported acting opportunity forms part of the Amateur Hour storyline.",
+    "story": "Amateur Hour introduces Judd through a call to Lucia after her search for acting work. He arranges a supposed film opportunity at Washington Beach, where Lucia travels with Francisco. The encounter exposes the deceptive nature of the offer.",
     "analysis": null,
-    "relations": [],
+    "relations": [
+      "lucia-caminos",
+      "francisco-delgado"
+    ],
     "source": "https://www.rockstargames.com/VI/credits",
-    "image": null
+    "image": null,
+    "story_source": "https://www.powerpyx.com/gta-6-judd-beavan-character/",
+    "reviewed_relations": [
+      {
+        "target": "lucia-caminos",
+        "source": "https://www.powerpyx.com/gta-6-judd-beavan-character/"
+      },
+      {
+        "target": "francisco-delgado",
+        "source": "https://www.powerpyx.com/gta-6-judd-beavan-character/"
+      }
+    ],
+    "biography_source": "https://www.powerpyx.com/gta-6-judd-beavan-character/"
   },
   "kai": {
     "name": "Kai",

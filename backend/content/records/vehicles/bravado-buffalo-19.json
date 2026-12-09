@@ -589,6 +589,49 @@
           "text": "Read the model year on the in-game label before marking it. The ’07 Buffalo is a separate catalogue entry."
         }
       ]
+    },
+    {
+      "title": "Technical and ownership profile",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase identifies this generation as model buffalo6, with eight gears and a 50-litre fuel tank. The reported registration charge is distinct from the condition-dependent resale value. Its design reference is the 2015 Dodge Charger.",
+          "claim_source": {
+            "name": "GTABase",
+            "url": "https://www.gtabase.com/gta-6/vehicles/buffalo-stx",
+            "locus": "Technical and ownership profile",
+            "checked": "2026-12-09",
+            "status": "reported",
+            "scope": "Individual vehicle research; not official publisher data."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Related model references",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "'07 Bravado Buffalo",
+              "ref": [
+                "vehicles",
+                "bravado-buffalo-07"
+              ],
+              "text": "Related model, not an interchangeable variant.",
+              "claim_source": {
+                "name": "GTABase",
+                "url": "https://www.gtabase.com/gta-6/vehicles/buffalo",
+                "locus": "Technical and ownership profile",
+                "checked": "2026-12-09",
+                "status": "reported",
+                "scope": "Individual vehicle research; not official publisher data."
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -615,6 +658,10 @@
     {
       "name": "GTA Playbook: observed Buffalo sightings",
       "url": "https://gtaplaybook.com/gta6/answers/bravado-buffalo/"
+    },
+    {
+      "name": "GTABase: individual vehicle profile",
+      "url": "https://www.gtabase.com/gta-6/vehicles/buffalo"
     }
   ]
 }

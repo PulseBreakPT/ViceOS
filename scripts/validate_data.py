@@ -80,3 +80,23 @@ for rel in ["backend/content/records/vehicles/vapid-stanier-55.json","backend/co
     assert found > 0, f"Missing reviewed editorial evidence: {rel}"
     reviewed_blocks += found
 print(f"Verified {reviewed_blocks} publisher-backed editorial blocks across 9 documents.")
+
+# Verify individual editorial evidence and relationship targets in the reviewed batch.
+reviewed_chars = catalog.load("character_editorial.json")
+loaded_records = records.load()
+for slug in ["andrew-chucks","joey","camila-fuentes","viper","bones","pedro","terro","dook","roscoe","judd-beaven"]:
+    entry = reviewed_chars[slug]
+    rec = loaded_records[("characters", slug)]
+    assert entry["story"] and entry["story_source"].startswith("https://www.powerpyx.com/gta-6-")
+    assert any(b.get("claim_source", {}).get("url") == entry["story_source"] for s in rec["sections"] for b in s["blocks"])
+    targets = [edge["target"] for edge in entry["reviewed_relations"]]
+    assert len(targets) == len(set(targets)) and all(("characters", t) in loaded_records and t != slug for t in targets)
+for slug in ["bravado-buffalo-19","bravado-buffalo-07","declasse-impaler-20","declasse-impaler-80","declasse-impaler-sz-95"]:
+    rec = loaded_records[("vehicles", slug)]
+    assert ("vehicles", slug) in set(identities)
+    assert any(b.get("claim_source", {}).get("status") == "reported" for s in rec["sections"] for b in s["blocks"])
+    for section in rec["sections"]:
+        if section["title"] == "Related model references":
+            for block in section["blocks"]:
+                assert all(tuple(item["ref"]) in set(identities) for item in block["items"])
+print("Verified 10 character narratives and 5 vehicle profiles with individual evidence.")
