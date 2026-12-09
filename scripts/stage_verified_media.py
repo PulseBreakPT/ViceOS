@@ -26,6 +26,7 @@ VEHICLES = (
     ("shitzu-squalo", "Shitzu Squalo", "ULTIMATE_EDITION_SQUALO_01.0cim7hj58ypb1.jpg", ULTIMATE, "The edition gallery identifies the Shitzu Squalo by name."),
     ("dinka-enduro-72", "’72 Dinka Enduro", "ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02.0-2n5rm9n8.rq.jpg", MEDIA, "Rockstar’s Ultimate Edition screenshot titles this motorcycle Dinka Enduro."),
     ("crest-kayak", "Crest Kayak", "ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_03.0c9.qtpdi.tf..jpg", MEDIA, "The Ultimate Edition screenshot gallery identifies this watercraft as the Crest Kayak."),
+    ("principe-alvino-v1", "Principe Alvino V1", "Jason_Duval_01.07m377xeb6jhq.jpg", MEDIA, "The original Jason Duval 01 screenshot shows the Principe and Alvino V1 badges on the green number 76 bike. This picture illustrates the model in that livery, not the Burnished Alvino variant."),
     ("venturas-blvd-elegy", "Venturas BLVD Elegy", "benefit-car.018spofrgq78n.jpg", PLUS, "Rockstar shows the widebody GTA+ configuration, not the base ’90 Elegy."),
 )
 CHARACTERS = (
@@ -92,7 +93,12 @@ def apply(folder):
             row = {**row, **previous, "image":previous.get("image") or row["image"]}
         rows[slug] = row
         idx[(cat,slug)] = {k:v for k,v in row.items() if k not in ("extra","fields")}
-        records.setdefault(f"{cat}/{slug}", rec)
+        key = f"{cat}/{slug}"
+        existing_record = records.setdefault(key, rec)
+        if cat == "vehicles" and not existing_record.get("gallery"):
+            existing_record["gallery"] = rec["gallery"]
+            if not any(s.get("url") == rec["source"]["url"] for s in existing_record.get("sources", [])):
+                existing_record.setdefault("sources", []).append(rec["source"])
     for cat,rows in cats.items():
         write(f"catalog/{cat}.json", list(rows.values()))
     write("search-index.json",list(idx.values()))
