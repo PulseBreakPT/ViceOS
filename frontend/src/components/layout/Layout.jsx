@@ -22,6 +22,8 @@ const Fallback = () => (
 
 export const Layout = ({ children }) => {
   const [menu, setMenu] = useState(false);
+  const [menuGroup, setMenuGroup] = useState(null);
+  const openMenu = group => { setMenuGroup(group || null); setMenu(true); };
   const [search, setSearch] = useState(false);
   const location = useLocation();
   const { pathname } = location;
@@ -57,7 +59,7 @@ export const Layout = ({ children }) => {
         <div className="ambient" aria-hidden="true"><i /><i /><i /><b /><em /><em /></div>
         <div className="progress" aria-hidden="true"><i ref={bar} data-testid="scroll-progress" /></div>
         <a href="#main" className="btn btn--sm skip" data-testid="skip-to-content">Skip to content</a>
-        <Header onMenu={() => setMenu(true)} onSearch={() => setSearch(true)} pinned={bare} />
+        <Header onMenu={() => openMenu()} onSearch={() => setSearch(true)} pinned={bare} />
         <main id="main" ref={main} className="relative z-[1]">
           <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
             <motion.div key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1, transition: { duration: prefs.motion ? 0.5 : 0, ease: "easeOut" } }}
@@ -71,8 +73,8 @@ export const Layout = ({ children }) => {
         <button type="button" ref={top} className="icon-btn to-top" onClick={() => scrollToY(0)} aria-label="Back to top" data-testid="back-to-top">
           <svg viewBox="0 0 44 44" className="to-top__ring" aria-hidden="true"><circle cx="22" cy="22" r="20.5" pathLength="1" /></svg><ArrowUp />
         </button>
-        <Rail />
-        <Menu open={menu} onOpenChange={setMenu} onSearch={() => setSearch(true)} />
+        <Rail onGroup={openMenu} />
+        <Menu initialGroup={menuGroup} open={menu} onOpenChange={setMenu} onSearch={() => setSearch(true)} />
         <SearchOverlay open={search} onOpenChange={setSearch} />
         <AudioBar />
         <Toaster position="bottom-center" theme="dark" toastOptions={{ className: "toast-pill", duration: 2600 }} />

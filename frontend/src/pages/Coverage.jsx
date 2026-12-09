@@ -18,7 +18,7 @@ export default function Coverage({ route }) {
         <>
           <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "14rem" }} data-testid="coverage-stats">
             <Stat id="coverage-local" label="Pages in this companion" value={cov.local_routes.total} sub={`${cov.local_routes.live} live · ${cov.local_routes.sheet} open sheets`} />
-            <Stat id="coverage-patterns" label="Dynamic entry routes" value={cov.local_routes.entity_patterns} sub="One template, thousands of entries" />
+            <Stat id="coverage-patterns" label="Dynamic entry routes" value={cov.local_routes.entity_patterns} sub="Route patterns for individual entries" />
             <Stat id="coverage-discovered" label="Reference URLs discovered" value={cov.discovered.toLocaleString()} sub="From the public reference sitemap" />
             <Stat id="coverage-mapped" label="Mapped to a route here" value={`${((cov.mapped / cov.discovered) * 100).toFixed(1)}%`} sub={`${cov.summary.exact} exact · ${cov.summary.pattern.toLocaleString()} pattern · ${cov.summary.parent} parent`} />
           </div>

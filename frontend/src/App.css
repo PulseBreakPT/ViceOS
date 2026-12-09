@@ -516,3 +516,38 @@ html[data-motion="off"] :is(.ambient b, .ambient em, .ticker__run, .hero .plx > 
     .catalogue-card__stat > .bar { grid-row: 2; grid-column: 1 / -1; }
     .catalogue-card__stat > :last-child { grid-row: 1; grid-column: 2; }
 }
+
+/* Compact sidebar navigation; the main sitemap and route registry are unchanged. */
+.rail-nav button { position: relative; display: grid; place-items: center; width: 2.35rem; height: 2.35rem; border: 0; border-radius: 50%; color: var(--t-250); background: transparent; cursor: pointer; }
+.rail-nav button:is(:hover, :focus-visible) { color: #fff; background: var(--t-600); }
+.rail-nav button.is-active { color: var(--ink); background: var(--accent-1); }
+.rail-nav button:is(:hover, :focus-visible) span { opacity: 1; transform: translate(0, -50%); }
+.menu__quick { display: flex; align-items: center; gap: .55rem; }
+.nav-dashboard { display: grid; gap: clamp(1.25rem, 3vw, 3rem); max-width: 77rem; margin-inline: auto; padding-block: 1.15rem; }
+.nav-groups ul, .nav-route-list { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.nav-group, .nav-route, .nav-branches summary { display: flex; align-items: center; gap: .65rem; width: 100%; min-width: 0; min-height: 48px; padding: .6rem .8rem; border: 0; border-radius: var(--radius); background: var(--t-800); color: var(--cream); text-align: left; text-decoration: none; cursor: pointer; font: inherit; }
+.nav-group:is(:hover, [data-active="true"]), .nav-route:is(:hover, [aria-current="page"]), .nav-branches summary:hover { background: var(--t-700); }
+.nav-group:focus-visible, .nav-route:focus-visible, .nav-branches summary:focus-visible { outline: 2px solid var(--cream); outline-offset: 2px; }
+.nav-group > span:first-child, .nav-route > span:first-child, .nav-branches summary > b { flex: 1; min-width: 0; }
+.nav-group b, .nav-route b { display: block; font-size: .99rem; font-weight: 650; line-height: 1.2; }
+.nav-group small, .nav-route small { display: block; font-size: .76rem; line-height: 1.28; color: var(--t-250); margin-top: .18rem; }
+.nav-route small { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.nav-count { flex: none; display: grid; min-width: 2.6rem; text-align: right; align-content: center; font-variant-numeric: tabular-nums; }
+.nav-count strong { color: #fff; font-size: .95rem; line-height: 1.15; }
+.nav-count small { color: var(--t-250); font-size: .65rem; line-height: 1.05; margin-top: .12rem; }
+.nav-group svg, .nav-branches summary svg { color: var(--accent-2); flex: none; }
+.nav-details__title { font-family: var(--font-display); color: var(--cream); font-size: 1.6rem; margin: 0 0 .55rem; }
+.nav-details__back { margin: 0 0 .6rem; }
+.nav-branches { display: grid; gap: .4rem; margin-top: .65rem; }
+.nav-branches summary { list-style: none; }
+.nav-branches summary::-webkit-details-marker { display: none; }
+.nav-branches details[open] summary svg { transform: rotate(90deg); }
+.nav-branches details .nav-route-list { padding: .4rem 0 0 .65rem; }
+.nav-preferences { display: flex; flex-wrap: wrap; gap: .4rem; padding: .5rem 0 1.25rem; max-width: 77rem; margin-inline: auto; }
+@media (min-width: 1024px) {
+    .nav-dashboard { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+    .nav-details__back { display: none; }
+}
+@media (max-width: 1023px) {
+    .nav-dashboard:not(.nav-dashboard--drilled) .nav-details, .nav-dashboard--drilled .nav-groups { display: none; }
+}

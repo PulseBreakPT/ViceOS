@@ -232,7 +232,7 @@ export function Leaderboards({ route }) {
   return (
     <div className="wrap page-head" data-testid="leaderboards-page">
       <PageHead route={route} />
-      <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]">There are no accounts, so there is no global leaderboard. This board ranks your own rounds, and it never leaves this device.</Notice>
+      <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]">Personal scores from this device only. No global leaderboard.</Notice>
       <div className="grid gap-[calc(var(--u)*3)] mt-[calc(var(--u)*8)] max-w-[72rem]" data-testid="leaderboards-list">
         {rows.map((r, i) => (
           <article key={r.id} className="card !flex-row flex-wrap items-center gap-[calc(var(--u)*5)] p-[calc(var(--u)*5)]" data-testid={`leaderboard-${r.id}`}>

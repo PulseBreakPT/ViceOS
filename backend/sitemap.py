@@ -328,7 +328,7 @@ def build(ents, source_paths):
 
 
 def light(manifest):
-    return {"sections": manifest["sections"], "routes": [{k: rt[k] for k in LIGHT if rt.get(k) not in (None, [], False)} for rt in manifest["routes"]]}
+    return {"sections": manifest["sections"], "routes": [{k: rt[k] for k in LIGHT if rt.get(k) not in (None, [], False) or (k == "count" and rt.get(k) == 0)} for rt in manifest["routes"]]}
 
 
 def nav_tree(manifest):

@@ -204,7 +204,7 @@ export function Songs({ route }) {
         <Link to={byArtist ? "/music/songs" : "/music/artists"} className="btn btn--ghost" data-testid="songs-mode-link">{byArtist ? "View by song" : "View by artist"}</Link>
         <Status value="official" />
       </div>
-      <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">Only tracks Rockstar has published are listed: the official album, the score singles and the songs heard in the radio previews. Full station playlists are not catalogued yet.</Notice>
+      <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">Official album tracks, score singles and radio previews. This is not a full station playlist.</Notice>
       {total === 0 && <div className="mt-[calc(var(--u)*8)]"><Empty title="Nothing matches">No published track matches “{q.trim()}”.</Empty></div>}
       {byArtist ? (
         <div className="grid-auto mt-[calc(var(--u)*8)]" style={{ "--min": "20rem" }} data-testid="artists-grid">

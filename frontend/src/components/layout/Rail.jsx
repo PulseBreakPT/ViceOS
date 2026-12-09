@@ -1,21 +1,24 @@
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import { SECTION_ICONS } from "@/lib/categories";
+import { menuGroupFor, MENU_GROUPS } from "@/lib/menuGroups";
 import { resolve, useManifest } from "@/lib/routes";
 
-export const Rail = () => {
-  const m = useManifest();
+export const Rail = ({ onGroup }) => {
+  const manifest = useManifest();
   const { pathname } = useLocation();
-  if (!m) return null;
+  if (!manifest) return null;
   const here = resolve(pathname);
-  const current = (here.route || here.parent)?.section;
+  const current = menuGroupFor(here.route || here.parent);
   return (
     <nav className="rail-nav glass" aria-label="Sections" data-testid="site-rail">
-      {m.sections.map((s) => {
-        const Icon = SECTION_ICONS[s.id];
+      {MENU_GROUPS.map(group => {
+        const Icon = SECTION_ICONS[group.id];
+        const active = pathname !== "/" && current === group.id;
         return (
-          <Link key={s.id} to={s.hub} className={current === s.id && pathname !== "/" ? "is-active" : ""} aria-label={s.label} aria-current={current === s.id ? "true" : undefined} data-testid={`rail-${s.id}`}>
-            <Icon aria-hidden="true" /><span>{s.label}</span>
-          </Link>
+          <button key={group.id} type="button" onClick={() => onGroup(group.id)} className={active ? "is-active" : ""}
+            aria-label={group.label} aria-haspopup="dialog" aria-current={active ? "true" : undefined} data-testid={`rail-${group.id}`}>
+            <Icon aria-hidden="true" /><span aria-hidden="true">{group.label}</span>
+          </button>
         );
       })}
     </nav>

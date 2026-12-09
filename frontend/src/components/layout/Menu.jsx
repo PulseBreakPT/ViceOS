@@ -1,78 +1,117 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Link, useLocation } from "react-router-dom";
-import { ChevronRight, Eye, EyeOff, Search, Sparkles, X } from "lucide-react";
+import { ArrowLeft, ChevronRight, Eye, EyeOff, Search, Sparkles, X } from "lucide-react";
+import { useApi } from "@/lib/api";
 import { usePrefs } from "@/lib/store";
 import { resolve, tid, useManifest } from "@/lib/routes";
+import { groupCount, menuCount, menuDescription, menuEntries, menuGroupFor, MENU_GROUPS } from "@/lib/menuGroups";
 import { Mark } from "@/components/layout/Header";
 import { PlatformToggle } from "@/components/kit";
 
-const SubNav = ({ section, m, pathname, onPick, className = "", prefix }) => (
-  <ul className={`menu-list ${className}`} data-testid={`${prefix}-list-${section.id}`}>
-    {section.routes.map((p, i) => {
-      const r = m.byPath[p];
-      const child = r.parent !== section.hub && m.byPath[r.parent]?.section === r.section;
-      return (
-        <li key={p} className={child ? "is-child" : ""} style={{ "--i": i }}>
-          <Link to={p} onClick={onPick} className={pathname === p ? "is-active" : ""} aria-current={pathname === p ? "page" : undefined} data-testid={`${prefix}-link-${tid(p)}`}>
-            {r.title}
-            {r.count != null && <span className="count">{r.count.toLocaleString()}</span>}
-            {r.status === "sheet" && <i className="pip" title="Open sheet" aria-label="Open sheet" />}
-          </Link>
-        </li>
-      );
-    })}
+const SINGULAR = { pages: "page", entries: "entry", pins: "pin" };
+const Count = ({ value }) => value && (
+  <span className="nav-count">
+    <strong>{value[0].toLocaleString("en-US")}</strong><small>{value[0] === 1 ? SINGULAR[value[1]] : value[1]}</small>
+  </span>
+);
+
+const RouteList = ({ routes, pathname, onPick, meta }) => (
+  <ul className="nav-route-list">
+    {routes.map(r => (
+      <li key={r.path}>
+        <Link to={r.path} onClick={onPick} aria-current={pathname === r.path ? "page" : undefined}
+          className="nav-route" data-testid={`menu-link-${tid(r.path)}`}>
+          <span>
+            <b>{r.title}</b>{menuDescription(r) && <small>{menuDescription(r)}</small>}
+          </span>
+          <Count value={menuCount(r, meta)} />
+        </Link>
+      </li>
+    ))}
   </ul>
 );
 
-export const Menu = ({ open, onOpenChange, onSearch }) => {
-  const m = useManifest();
+export const Menu = ({ open, onOpenChange, onSearch, initialGroup }) => {
+  const manifest = useManifest();
+  const { data: meta } = useApi(open ? "/meta" : null);
   const { pathname } = useLocation();
   const [prefs, setPrefs] = usePrefs();
-  const [picked, setPicked] = useState(null);
+  const [picked, setPicked] = useState(initialGroup);
+  const groupButtons = useRef({});
+  const back = useRef(null);
+  const panelTitle = useRef(null);
+  const opener = useRef(null);
+  const focusBack = useRef(false);
+
+  useEffect(() => {
+    if (open) setPicked(initialGroup);
+  }, [open, initialGroup]);
+  useEffect(() => {
+    if (picked && focusBack.current) {
+      const keyboard = focusBack.current === "keyboard";
+      focusBack.current = false;
+      if (back.current?.offsetWidth) back.current.focus();
+      else if (keyboard) panelTitle.current?.focus();
+    }
+  }, [picked]);
+
+  if (!manifest) return null;
   const close = () => onOpenChange(false);
-  if (!m) return null;
-  const here = resolve(pathname);
-  const active = picked ?? (here.route || here.parent)?.section ?? "map";
-  const group = m.sectionById[active];
+  const resolved = resolve(pathname);
+  const current = menuGroupFor(resolved.route || resolved.parent);
+  const group = MENU_GROUPS.find(g => g.id === (picked || (pathname === "/" ? "map" : current))) || MENU_GROUPS[0];
+  const entries = menuEntries(group, manifest);
+  const pick = (id, keyboard) => { focusBack.current = keyboard ? "keyboard" : "pointer"; setPicked(id); };
+
   return (
-    <Dialog.Root open={open} onOpenChange={(o) => { if (!o) setPicked(null); onOpenChange(o); }}>
+    <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
-        <Dialog.Content className="menu" aria-describedby={undefined} data-testid="site-menu">
+        <Dialog.Content className="menu" aria-describedby={undefined} data-testid="site-menu"
+          onOpenAutoFocus={() => { opener.current = document.activeElement; }}
+          onCloseAutoFocus={e => { if (opener.current instanceof HTMLElement) { e.preventDefault(); opener.current.focus(); } }}>
           <Dialog.Title className="sr-only">Site menu</Dialog.Title>
           <div className="wrap">
             <div className="menu__bar">
               <Mark onClick={close} testid="menu-home-link" />
-              <div className="flex items-center gap-3">
+              <div className="menu__quick">
                 <button type="button" className="icon-btn" onClick={() => { close(); onSearch(); }} aria-label="Search the companion" data-testid="menu-search-button"><Search /></button>
                 <Dialog.Close className="icon-btn" aria-label="Close menu" data-testid="menu-close-button"><X /></Dialog.Close>
               </div>
             </div>
-            <div className="grid lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] gap-x-[calc(var(--u)*16)] pt-[calc(var(--u)*4)] pb-[calc(var(--u)*12)]">
-              <nav aria-label="Primary" className="menu-nav menu-nav--compact">
-                <ul className="list-none m-0 p-0">
-                  <li className="rise"><Link to="/" onClick={close} className={pathname === "/" ? "is-active" : ""} data-testid="menu-link-home">Home</Link></li>
-                  {m.sections.map((s, i) => (
-                    <li key={s.id} className="rise" style={{ "--i": i + 1 }}>
-                      <button type="button" onClick={() => setPicked(active === s.id && picked ? "" : s.id)} onMouseEnter={() => window.innerWidth >= 1024 && setPicked(s.id)}
-                        aria-expanded={active === s.id} className={active === s.id ? "is-active" : ""} data-testid={`menu-group-${s.id}`}>
-                        <span>{s.label}</span><ChevronRight aria-hidden="true" style={{ transform: active === s.id ? "rotate(90deg)" : "none", transition: "transform .5s var(--ease)" }} className="lg:!rotate-0" />
+            <div className={`nav-dashboard${picked ? " nav-dashboard--drilled" : ""}`}>
+              <nav className="nav-groups" aria-label="Primary">
+                <ul>
+                  {MENU_GROUPS.map(g => (
+                    <li key={g.id}>
+                      <button type="button" className="nav-group" ref={el => { groupButtons.current[g.id] = el; }}
+                        onClick={e => pick(g.id, e.detail === 0)} data-active={group.id === g.id ? "true" : undefined}
+                        aria-controls="viceos-menu-panel" data-testid={`menu-group-${g.id}`}>
+                        <span><b>{g.label}</b><small>{g.description}</small></span>
+                        <Count value={groupCount(g, menuEntries(g, manifest), meta)} />
+                        <ChevronRight aria-hidden="true" size={16} />
                       </button>
-                      {active === s.id && <SubNav section={s} m={m} pathname={pathname} onPick={close} prefix="menu-m" className="lg:hidden pl-[calc(var(--u)*4)] pb-[calc(var(--u)*4)]" />}
                     </li>
                   ))}
                 </ul>
               </nav>
-              <div className="hidden lg:block" aria-live="polite" data-testid="menu-panel">
-                {group && (
-                  <>
-                    <p className="d4 mb-[calc(var(--u)*5)]">{group.label}</p>
-                    <SubNav key={group.id} section={group} m={m} pathname={pathname} onPick={close} prefix="menu" className="columns-2 xl:columns-3 gap-x-[calc(var(--u)*10)]" />
-                  </>
-                )}
-              </div>
+              <nav id="viceos-menu-panel" className="nav-details" aria-label={group.label} data-testid="menu-panel">
+                <button type="button" className="chip nav-details__back" ref={back} onClick={() => { setPicked(null); requestAnimationFrame(() => groupButtons.current[group.id]?.focus()); }}>
+                  <ArrowLeft aria-hidden="true" /> All sections
+                </button>
+                <h2 className="nav-details__title" tabIndex={-1} ref={panelTitle}>{group.label}</h2>
+                <RouteList routes={entries.featured} pathname={pathname} onPick={close} meta={meta} />
+                <div className="nav-branches" key={group.id}>
+                  {entries.remaining.map(s => (
+                    <details key={s.id}>
+                      <summary><b>{s.label}</b><Count value={[s.routes.length, "pages"]} /><ChevronRight aria-hidden="true" size={16} /></summary>
+                      <RouteList routes={s.routes} pathname={pathname} onPick={close} meta={meta} />
+                    </details>
+                  ))}
+                </div>
+              </nav>
             </div>
-            <div className="flex flex-wrap items-center gap-3 pb-[calc(var(--u)*6)]" data-testid="menu-preferences">
+            <div className="nav-preferences" data-testid="menu-preferences">
               <button type="button" className="chip" aria-pressed={prefs.spoilers} onClick={() => setPrefs({ spoilers: !prefs.spoilers })} data-testid="pref-spoilers-toggle">
                 {prefs.spoilers ? <Eye aria-hidden="true" /> : <EyeOff aria-hidden="true" />} Spoilers {prefs.spoilers ? "shown" : "hidden"}
               </button>
@@ -82,10 +121,6 @@ export const Menu = ({ open, onOpenChange, onSearch }) => {
               <PlatformToggle />
               <Link to="/sitemap" onClick={close} className="chip" data-testid="menu-sitemap-link">All pages</Link>
             </div>
-            <p className="xs mute max-w-[70ch] pb-[calc(var(--u)*10)] m-0">
-              Unofficial fan project. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Preferences, favorites and progress stay on this device.
-              Pages marked with a dot are open sheets: their structure is ready and their facts are still being sourced.
-            </p>
           </div>
         </Dialog.Content>
       </Dialog.Portal>

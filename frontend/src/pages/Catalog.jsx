@@ -1,3 +1,4 @@
+import { ChoicePicker } from "@/components/ChoicePicker";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -111,15 +112,8 @@ export default function Catalog({ route }) {
             <Search className="absolute left-[1.1rem] top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--t-300)]" aria-hidden="true" />
             <input type="search" className="input !pl-11" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder={`Search ${route.title.toLowerCase()}`} data-testid="catalog-search-input" />
           </label>
-          <label>
-            <span className="sr-only">Sort {route.title}</span>
-            <select className="select" value={sort} onChange={(e) => onSort(e.target.value)} data-testid="catalog-sort-select">
-              <option value="default">Featured order</option>
-              <option value="name">Name A–Z</option>
-              <option value="-name">Name Z–A</option>
-              {(c.sorts || []).map(([v, label]) => <option key={v} value={v}>{label}</option>)}
-            </select>
-          </label>
+          <ChoicePicker label={`Sort ${route.title}`} value={sort} onChange={onSort} testId="catalog-sort-select"
+            options={[["default", "Featured order"], ["name", "Name A–Z"], ["-name", "Name Z–A"], ...(c.sorts || [])]} />
           {facets.length > 0 && (
             <button type="button" className="btn btn--ghost" onClick={() => setSheet(true)} data-testid="catalog-filters-button">
               <SlidersHorizontal aria-hidden="true" /> Filters{filters.length > 0 && <span className="count" data-testid="catalog-filters-count">{filters.length}</span>}

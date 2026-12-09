@@ -25,14 +25,15 @@ export function Sheet({ route }) {
   const [prefs, setPrefs] = usePrefs();
   const m = useManifest();
   const records = page?.records || [];
-  const filled = Boolean(page) && (page.sections.some((s) => s.body?.length) || records.length > 0);
+  const sections = (page?.sections || []).filter((s) => s.body?.length || s.links?.length);
+  const filled = sections.some((s) => s.body?.length) || records.length > 0;
   const hidden = route.spoiler && filled && !prefs.spoilers;
   const related = (route.related || []).map((p) => m.byPath[p]).filter(Boolean);
   return (
     <div className="wrap page-head" data-testid="sheet-page">
       <PageHead route={route} count={records.length || undefined}>
         <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*7)]">
-          <Status value={filled ? page.status : "unknown"} label={filled ? undefined : "Open sheet · Unknown"} testid="sheet-status" />
+          <Status value={filled ? page.status : "unknown"} label={filled ? undefined : "Awaiting sources"} testid="sheet-status" />
           {page?.updated && <span className="xs mute">Updated {page.updated}</span>}
           <ShareButton />
         </div>
@@ -41,7 +42,7 @@ export function Sheet({ route }) {
       {page && !filled && (
         <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]"
           action={<Link to={`/corrections?page=${encodeURIComponent(route.path)}`} className="btn btn--sm" data-testid="sheet-contribute-link">Suggest a source</Link>}>
-          This sheet is open. Its structure is ready, and its facts will be filled in from a licensed source — nothing on it is guessed.
+          No sourced entries yet.
         </Notice>
       )}
       {hidden && (
@@ -53,28 +54,28 @@ export function Sheet({ route }) {
 
       {page && !hidden && (
         <>
-          <section className="section" data-testid="sheet-sections">
-            <SectionHead title={filled ? "On this page" : "What this page will cover"} count={page.sections.length} />
-            <div className={`grid gap-[calc(var(--u)*3)] ${filled ? "max-w-[64rem]" : "md:grid-cols-2 xl:grid-cols-3"}`}>
-              {page.sections.map((s) => (
+          {sections.length > 0 && <section className="section" data-testid="sheet-sections">
+            <SectionHead title="On this page" count={sections.length} />
+            <div className="grid gap-[calc(var(--u)*3)] max-w-[64rem]">
+              {sections.map((s) => (
                 <section key={s.heading} className="card p-[calc(var(--u)*6)] gap-3 prose" data-testid={`sheet-section-${slugify(s.heading)}`}>
                   <div className="flex items-start justify-between gap-3">
                     <h2 className="d3">{s.heading}</h2>
                     <Status value={s.body?.length ? s.status || page.status : "unknown"} />
                   </div>
-                  {s.body?.length ? <Body section={s} /> : <p className="sm mute m-0">Not documented yet.</p>}
+                  {s.body?.length > 0 && <Body section={s} />}
                   <LinkList links={s.links} id="sheet-link" />
                 </section>
               ))}
             </div>
-          </section>
+          </section>}
 
           {page.fields && (
             <section className="section" data-testid="sheet-records">
               <SectionHead title="Entries" count={records.length} />
               {records.length === 0 ? (
                 <div className="card p-[calc(var(--u)*6)] gap-4 max-w-[64rem]" data-testid="sheet-schema">
-                  <p className="body soft m-0">No entries yet. Each entry on this page gets its own record with these fields:</p>
+                  <p className="body soft m-0">Fields tracked for this catalogue:</p>
                   <div className="flex flex-wrap gap-2">{["Name", ...page.fields, "Status", "Source"].map((f) => <span key={f} className="chip">{f}</span>)}</div>
                   {page.groups?.length > 0 && (
                     <>
@@ -114,7 +115,7 @@ export function Sheet({ route }) {
 
       {related.length > 0 && (
         <section className="section" data-testid="sheet-related">
-          <SectionHead title="Available now" count={related.length} />
+          <SectionHead title="Related pages" count={related.length} />
           <div className="grid-auto" style={{ "--min": "17rem" }}>{related.map((r) => <RouteCard key={r.path} route={r} small />)}</div>
         </section>
       )}

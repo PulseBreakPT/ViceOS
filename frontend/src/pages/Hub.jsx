@@ -22,8 +22,7 @@ export default function Hub({ route }) {
       </div>
       {open.length > 0 && (
         <section className="section" data-testid="hub-open-sheets">
-          <SectionHead title="Open sheets" count={open.length} />
-          <p className="sm soft max-w-[64ch] -mt-2 mb-[calc(var(--u)*5)]">These pages have their structure in place. Facts are added only when a licensed source exists, so nothing here is guessed.</p>
+          <SectionHead title="Awaiting sources" count={open.length} />
           <div className="grid-auto" style={{ "--min": "14rem" }}>
             {open.map((r) => <RouteCard key={r.path} route={r} small />)}
           </div>

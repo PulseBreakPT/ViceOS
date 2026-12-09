@@ -1,3 +1,4 @@
+import { ChoicePicker } from "@/components/ChoicePicker";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -313,16 +314,10 @@ export function Tour({ route }) {
     <div className="wrap page-head" data-testid="tour-page">
       <PageHead route={route} />
       <div className="flex flex-wrap items-end gap-4 mt-[calc(var(--u)*10)]">
-        <label><span className="label">Collectible set</span>
-          <select className="select" value={set.key} onChange={(e) => patch("set", e.target.value)} data-testid="tour-set-select">
-            {sets.map((k) => <option key={k.key} value={k.key}>{k.name} ({k.count})</option>)}
-          </select>
-        </label>
-        <label><span className="label">Start from</span>
-          <select className="select" value={from.name} onChange={(e) => patch("from", e.target.value)} data-testid="tour-from-select">
-            {geo.districts.map((d) => <option key={d.name} value={d.name}>{d.name}</option>)}
-          </select>
-        </label>
+        <ChoicePicker showLabel label="Collectible set" value={set.key} onChange={(v) => patch("set", v)}
+          options={sets.map((k) => [k.key, `${k.name} (${k.count})`])} testId="tour-set-select" />
+        <ChoicePicker showLabel label="Start from" value={from.name} onChange={(v) => patch("from", v)}
+          options={geo.districts.map((d) => [d.name, d.name])} testId="tour-from-select" />
         <Link to={`/map?layers=${set.key}`} className="btn btn--ghost" data-testid="tour-map-link"><MapPin aria-hidden="true" /> Open this layer on the map</Link>
       </div>
       <div className="grid gap-[calc(var(--u)*8)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] mt-[calc(var(--u)*8)] items-start">

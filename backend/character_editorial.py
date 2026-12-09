@@ -30,7 +30,7 @@ def enrich(out):
                    "url": entry["source"], "licence": "Reference"}
             rec = {"key": "characters", "slug": slug, "name": entry["name"],
                    "kicker": entry["role"], "status": "community", "checked": "2026-12-09",
-                   "source": src, "summary": entry["biography"] or "Named performance role; individual story details are not yet documented.",
+                   "source": src, "summary": entry["biography"],
                    "metrics": [], "sections": [], "sources": []}
             out[key] = rec
         rec["kicker"] = entry["role"]
@@ -40,7 +40,7 @@ def enrich(out):
         if entry["biography"]:
             sections.append(paragraph("Biography", entry["biography"]))
         else:
-            sections.append(paragraph("Documentation status", "The role is listed in the character references or performance credits. A reliable individual biography is not yet available; identity, appearance and personal history must not be inferred from a name alone."))
+            sections.append(paragraph("Biography", "No verified biography."))
         if entry["story"]:
             section = paragraph("Role in the story", entry["story"], spoiler=slug not in official)
             if entry.get("story_source"):
