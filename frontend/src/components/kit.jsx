@@ -1,3 +1,4 @@
+import { scoreTone } from "@/lib/rankingPalette.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
@@ -108,7 +109,7 @@ export const Bars = ({ stats = {}, defs = [], best = {}, compact = false }) => (
         <div className="bar" role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={10} aria-valuenow={stats[k]}>
           <span style={{ transform: `scaleX(${Math.min(1, stats[k] / 10)})` }} />
         </div>
-        <span className={`text-right font-semibold tabular-nums ${best[k] ? "text-[var(--accent-1)]" : ""}`}>{Number(stats[k]).toFixed(1)}</span>
+        <span className="rank-score text-right font-semibold tabular-nums" data-score-tone={scoreTone(stats[k])} data-best={best[k] || undefined}>{Number(stats[k]).toFixed(1)}</span>
       </div>
     ))}
   </div>
