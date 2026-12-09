@@ -1,0 +1,21 @@
+{
+  "name": "Spotted Eagle Ray",
+  "slug": "spotted-eagle-ray",
+  "group": "Aquatic",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
+      "locus": "Aquatic roster: Spotted Eagle Ray"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Aquatic: Spotted Eagle Ray"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Short-Beaked Common Dolphin",
+  "slug": "short-beaked-common-dolphin",
+  "group": "Mammals",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-mammals/",
+      "locus": "Mammals roster: Short-Beaked Common Dolphin"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Mammals: Short-Beaked Common Dolphin"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Boxer",
+  "slug": "boxer",
+  "group": "Cats & Dogs",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-cats-dogs/",
+      "locus": "Cats & Dogs roster: Boxer"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Cats & Dogs: Boxer"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

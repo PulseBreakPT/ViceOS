@@ -1,0 +1,21 @@
+{
+  "name": "Northern Gannet",
+  "slug": "northern-gannet",
+  "group": "Birds",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-birds/",
+      "locus": "Birds roster: Northern Gannet"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Birds: Northern Gannet"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

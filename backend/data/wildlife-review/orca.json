@@ -1,0 +1,21 @@
+{
+  "name": "Orca",
+  "slug": "orca",
+  "group": "Mammals",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-mammals/",
+      "locus": "Mammals roster: Orca"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Mammals: Orca"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

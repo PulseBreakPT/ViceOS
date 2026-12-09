@@ -1,0 +1,21 @@
+{
+  "name": "Rhesus Macaque",
+  "slug": "rhesus-macaque",
+  "group": "Mammals",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-mammals/",
+      "locus": "Mammals roster: Rhesus Macaque"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Mammals: Rhesus Macaque"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

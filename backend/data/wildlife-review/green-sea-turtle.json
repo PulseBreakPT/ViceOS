@@ -1,0 +1,21 @@
+{
+  "name": "Green Sea Turtle",
+  "slug": "green-sea-turtle",
+  "group": "Reptiles & Amphibians",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-reptiles-amphibians/",
+      "locus": "Reptiles & Amphibians roster: Green Sea Turtle"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Reptiles & Amphibians: Green Sea Turtle"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}

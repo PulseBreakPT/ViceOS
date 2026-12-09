@@ -1,0 +1,21 @@
+{
+  "name": "Gopher Tortoise",
+  "slug": "gopher-tortoise",
+  "group": "Reptiles & Amphibians",
+  "sources": [
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-all-reptiles-amphibians/",
+      "locus": "Reptiles & Amphibians roster: Gopher Tortoise"
+    },
+    {
+      "name": "Gameta",
+      "url": "https://gameta.gg/gta6/animals/",
+      "locus": "Reptiles & Amphibians: Gopher Tortoise"
+    }
+  ],
+  "aliases": [],
+  "checked": "2026-12-09",
+  "status": "reported",
+  "image_status": "unreviewed"
+}
