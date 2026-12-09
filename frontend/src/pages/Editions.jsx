@@ -1,12 +1,13 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useApi } from "@/lib/api";
+import { entityPath } from "@/lib/routes";
 import { usePage } from "@/lib/page";
 import { Img, Reveal, SectionHead, Status } from "@/components/kit";
 import { Lightbox } from "@/components/Lightbox";
 import { PageHead } from "@/components/Page";
 
-const Item = ({ item, id, article }) => {
+const Item = ({ item, id }) => {
   const [index, setIndex] = useState(null);
   const images = (item.images || (item.image ? [item.image] : [])).map((src) => ({ src, alt: item.name }));
   return (
@@ -22,7 +23,11 @@ const Item = ({ item, id, article }) => {
         {item.kind && <p className="d4">{item.kind}</p>}
         <h3 className="d3">{item.name}</h3>
         <p className="sm soft m-0 mt-1">{item.text}</p>
-        {article && <Link className="textlink self-start" to={article}>Read the vehicle profile</Link>}
+        {item.related?.length > 0 && (
+          <div className="flex flex-wrap gap-3 mt-2">
+            {item.related.map(ref => <Link key={`${ref.category}/${ref.slug}`} className="textlink" to={entityPath(ref)}>{ref.label}</Link>)}
+          </div>
+        )}
       </div>
       <Lightbox images={images} index={index} onIndex={setIndex} />
     </article>
@@ -44,6 +49,7 @@ const Pack = ({ ed, id, eyebrow }) => (
       </Reveal>
       <div className="mt-[calc(var(--u)*10)]">
         <SectionHead title="What's included" count={ed.items.length} />
+        {ed.source && <a className="credit inline-block mb-4" href={ed.source} target="_blank" rel="noopener noreferrer">Check the add-on on Rockstar</a>}
         <div className="grid-auto" style={{ "--min": "20rem" }}>
           {ed.items.map((it, i) => <Reveal key={it.name} delay={(i % 3) * 0.05}><Item item={it} id={`${id}-${i}`} /></Reveal>)}
         </div>
@@ -63,6 +69,9 @@ const BuyerGuide = ({ guide }) => guide?.items?.length ? (
         </article>
       ))}
     </div>
+    {guide.links?.length > 0 && <div className="flex flex-wrap gap-2 mt-4" aria-label="Official edition references">
+      {guide.links.map(link => <a key={link.url} className="chip no-underline" href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
+    </div>}
     <a className="credit inline-block mt-[calc(var(--u)*5)]" href={guide.source} target="_blank" rel="noopener noreferrer">Edition and redemption details: Rockstar Support</a>
   </section>
 ) : null;
@@ -89,8 +98,9 @@ export default function Editions({ route }) {
         <SectionHead title="GTA+ benefits in GTA VI" count={gtaplus.benefits.length} />
         <p className="body soft max-w-[60ch] -mt-2 mb-[calc(var(--u)*6)]">{gtaplus.intro}</p>
         <div className="grid-auto" style={{ "--min": "17rem" }}>
-          {gtaplus.benefits.map((b, i) => <Reveal key={b.name} delay={i * 0.05}><Item item={b} id={`gtaplus-${i}`} article={b.image?.includes("/benefit-car.") ? "/garage/vehicles/venturas-blvd-elegy" : null} /></Reveal>)}
+          {gtaplus.benefits.map((b, i) => <Reveal key={b.name} delay={i * 0.05}><Item item={b} id={`gtaplus-${i}`} /></Reveal>)}
         </div>
+        {gtaplus.conditions && <p className="sm soft mt-4" data-testid="edition-gtaplus-conditions">{gtaplus.conditions}{" "}<a className="credit" href={gtaplus.terms} target="_blank" rel="noopener noreferrer">Read the terms</a></p>}
         <a className="credit inline-block mt-[calc(var(--u)*5)]" href={gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</a>
       </section>
     </div>

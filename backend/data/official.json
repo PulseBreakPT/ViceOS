@@ -1853,7 +1853,14 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_03.0v3_dryhtjarc.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_04.0caq_y0_f1rvt.jpg"
           ],
-          "text": "A retro-liveried ’95 Grotti Cheetah included among the Ultimate Edition’s story bonuses. Rockstar describes it as available later in the story, without giving a chapter on this page."
+          "text": "A retro-liveried ’95 Grotti Cheetah included among the Ultimate Edition’s story bonuses. Rockstar describes it as available later in the story, without giving a chapter on this page.",
+          "related": [
+            {
+              "category": "vehicles",
+              "slug": "grotti-cheetah-95",
+              "label": "Cheetah profile"
+            }
+          ]
         },
         {
           "kind": "Weapons",
@@ -1900,7 +1907,14 @@
           "images": [
             "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.062dgvkwdynw5.jpg"
           ],
-          "text": "An exclusive customization set for Jason’s existing Vapid Ganado pickup, rather than a separate base model."
+          "text": "An exclusive customization set for Jason’s existing Vapid Ganado pickup, rather than a separate base model.",
+          "related": [
+            {
+              "category": "vehicles",
+              "slug": "vapid-ganado-70",
+              "label": "Base Ganado profile"
+            }
+          ]
         },
         {
           "kind": "Mod Shop",
@@ -1910,7 +1924,14 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_02.0u9jg4xxbm_yd.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_03.0_n4oqh5f_ar4.jpg"
           ],
-          "text": "An edition-specific vehicle customization shop with options such as wheels, interiors and donk styling."
+          "text": "An edition-specific vehicle customization shop with options such as wheels, interiors and donk styling.",
+          "related": [
+            {
+              "category": "shops",
+              "slug": "rideout-customs-vehicle-mod-shop-001",
+              "label": "Rideout Customs profile"
+            }
+          ]
         },
         {
           "kind": "Mod Shop",
@@ -1930,7 +1951,14 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_SARAS_SALON_02.170lw.lgxdghm.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_SARAS_SALON_03.0w1t10_u0yv~b.jpg"
           ],
-          "text": "This salon is listed as an Ultimate Edition business. Its styles include facial hair for Jason, and makeup and nails for Lucia."
+          "text": "This salon is listed as an Ultimate Edition business. Its styles include facial hair for Jason, and makeup and nails for Lucia.",
+          "related": [
+            {
+              "category": "shops",
+              "slug": "sara-s-unisex-salon-haircut-001",
+              "label": "Salon profile"
+            }
+          ]
         },
         {
           "kind": "Tattoo Shop",
@@ -1941,7 +1969,14 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_ELECTRIC_FANG_03.0wd4urd9xwy5..jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_ELECTRIC_FANG_04.0p0qga4w7y5yl.jpg"
           ],
-          "text": "This Stockyard tattoo shop is part of the Ultimate Edition. The in-game designs are credited to the artist collective FAILE."
+          "text": "Rockstar lists more than 50 FAILE-designed tattoos at this edition-exclusive Stockyard studio, with options for Jason and Lucia.",
+          "related": [
+            {
+              "category": "shops",
+              "slug": "electric-fang-tattoo-tattoo-001",
+              "label": "Electric Fang profile"
+            }
+          ]
         },
         {
           "kind": "Clothing Store",
@@ -1952,7 +1987,14 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_STOCK_305_03.00wltke54q_n0.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_STOCK_305_04.0ipze9~3u6eok.jpg"
           ],
-          "text": "An Ultimate Edition clothing shop in Stockyard. Its included looks cover both playable characters."
+          "text": "An Ultimate Edition clothing shop in Stockyard. Its included looks cover both playable characters.",
+          "related": [
+            {
+              "category": "clothing",
+              "slug": "stock-305-clothing-001",
+              "label": "Stock 305 profile"
+            }
+          ]
         },
         {
           "kind": "Apparel",
@@ -1982,7 +2024,19 @@
             "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_03.0s2rbkg98-0ac.jpg",
             "/VI/_next/static/media/ULTIMATE_EDITION_VAPID_BUGGY_04.0_29d.bgfvon7.jpg"
           ],
-          "text": "The off-road ’67 Vapid Dominator Buggy comes with access to Paradise Garage in Watson Bay. The publisher highlights Mount Kalaga as a setting for the buggy, not as its confirmed pickup point."
+          "text": "The off-road ’67 Vapid Dominator Buggy comes with access to Paradise Garage in Watson Bay. The publisher highlights Mount Kalaga as a setting for the buggy, not as its confirmed pickup point. Rockstar also identifies a weapon locker and a deposit point for goods to be fenced at Paradise Garage.",
+          "related": [
+            {
+              "category": "vehicles",
+              "slug": "vapid-dominator-buggy-67",
+              "label": "Buggy profile"
+            },
+            {
+              "category": "properties",
+              "slug": "paradise-garage-garage-001",
+              "label": "Paradise Garage"
+            }
+          ]
         },
         {
           "kind": "Gang Compound",
@@ -2005,7 +2059,8 @@
           ],
           "text": "Wyman commissions the player to track down and restore classic cars. It is an in-game activity, not an instant bundle of finished cars."
         }
-      ]
+      ],
+      "source": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
     },
     "vintage": {
       "name": "Vintage Vice City Pack",
@@ -2023,7 +2078,19 @@
             "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.0dzlk-r0ehlu4.jpg",
             "/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_04.0n002i9p87b~q.jpg"
           ],
-          "text": "The classic ’55 sedan is paired with the Shore Court personal garage near Ocean Beach in the Vintage pack. The official description is about this pack reward, not every catalogue variant of the Stanier."
+          "text": "The classic ’55 sedan is paired with the Shore Court personal garage near Ocean Beach in the Vintage pack. The official description is about this pack reward, not every catalogue variant of the Stanier. The garage includes a weapon locker and a deposit point for goods to be fenced.",
+          "related": [
+            {
+              "category": "vehicles",
+              "slug": "vapid-stanier-55",
+              "label": "Stanier profile"
+            },
+            {
+              "category": "properties",
+              "slug": "shore-court-garage-garage-014",
+              "label": "Shore Court Garage"
+            }
+          ]
         },
         {
           "kind": "Outfits & Hairstyles",
@@ -2045,7 +2112,8 @@
           ],
           "text": "A cosmetic weapon pattern inspired by the palm-print styling associated with Tommy Vercetti."
         }
-      ]
+      ],
+      "source": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
     },
     "buyerGuide": {
       "source": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
@@ -2057,11 +2125,37 @@
         },
         {
           "title": "Buying a physical copy?",
-          "text": "The Standard Edition box contains a download code, not a disc. Rockstar does not list a boxed Ultimate Edition. Check that the code’s region matches your platform account before redeeming it."
+          "text": "The Standard Edition box contains a download voucher, not a disc. There is no boxed Ultimate Edition."
         },
         {
           "title": "Looking for the Vintage pack?",
           "text": "The Vintage Vice City Pack is separate from the Ultimate upgrade. It was included in eligible digital purchases before November 20, 2026, and in physical pre-orders. Check your account and storefront for current availability."
+        },
+        {
+          "title": "Redeeming a code",
+          "text": "For PlayStation, Rockstar groups codes by account region and lists Portugal in the Rest of EMEA and Asia group. Rockstar states that Xbox codes are not region-locked."
+        },
+        {
+          "title": "Launch offers are not new-purchase entitlements",
+          "text": "Before November 20, 2026, qualifying digital purchases of either edition included Vintage and one month of GTA+. Rockstar lists the Vintage pack for physical pre-orders, but does not list the GTA+ month for that offer."
+        }
+      ],
+      "links": [
+        {
+          "label": "Standard Edition",
+          "url": "https://www.rockstargames.com/VI/editions/standard-edition"
+        },
+        {
+          "label": "Ultimate Edition",
+          "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+        },
+        {
+          "label": "Ultimate Upgrade",
+          "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+        },
+        {
+          "label": "Vintage Pack",
+          "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
         }
       ]
     }
@@ -2069,12 +2163,19 @@
   "gtaplus": {
     "source": "https://www.rockstargames.com/VI/gta-plus",
     "hero": "/VI/_next/static/media/hero-desktop.0efzw_xttlnm7.jpg",
-    "intro": "GTA+ Members on console can enjoy benefits including access to the Games Library and perks in GTA Online. Explore optional benefits in GTAVI below.",
+    "intro": "GTA+ is an optional, renewing console subscription. The four GTA VI features below are separate from perks for GTA Online.",
     "benefits": [
       {
         "name": "‘90 Annis Venturas BLVD Elegy",
         "image": "/VI/_next/static/media/benefit-car.018spofrgq78n.jpg",
-        "text": "Get the high-performance ‘90 Annis Venturas BLVD Elegy widebody sports car and a garage in the Crosstown District. Available to claim from Chapter 3."
+        "text": "Get the high-performance ‘90 Annis Venturas BLVD Elegy widebody sports car and a garage in the Crosstown District. Available to claim from Chapter 3.",
+        "related": [
+          {
+            "category": "vehicles",
+            "slug": "venturas-blvd-elegy",
+            "label": "Elegy profile"
+          }
+        ]
       },
       {
         "name": "Increased Sell Value",
@@ -2091,7 +2192,9 @@
         "image": "/VI/_next/static/media/benefit-store.0yoqzzxz~_dtz.jpg",
         "text": "Get a 10% discount from select businesses across Leonida, including weapons and clothes shops, hairdressers, tattooists, vehicle mod shops, and more."
       }
-    ]
+    ],
+    "conditions": "Rockstar requires an active membership and an internet connection to access or claim GTA+ benefits. Subscription and availability terms can change.",
+    "terms": "https://www.rockstargames.com/gta-plus/legal"
   },
   "news": [
     {
