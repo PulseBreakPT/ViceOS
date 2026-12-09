@@ -285,7 +285,7 @@ def build():
                 cover = rec["gallery"][0].get("src", "")
                 if cover.startswith("/VI/_next/static/media/"):
                     have[(key, slug)]["image"] = cover
-                    have[(key, slug)]["image_caption"] = "Official edition image"
+                    have[(key, slug)]["image_caption"] = rec["gallery"][0].get("credit") or "Official edition image"
         elif rec.get("entity"):
             ents.append(E(key, slug, rec["name"], summary=rec.get("summary"), status=rec.get("status", "community"), source=rec["source"], record=True, **rec["entity"]))
     for e in ents:
