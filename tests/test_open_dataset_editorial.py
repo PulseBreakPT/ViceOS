@@ -49,5 +49,32 @@ class OpenDatasetTests(unittest.TestCase):
         self.assertEqual(rec["sections"][0]["blocks"][1]["items"],[["Artist","Song"]])
         self.assertEqual(len(rec["open_dataset_references"]),2)
 
+class Wave2Tests(unittest.TestCase):
+    def test_complete_wave2(self):
+        import open_dataset_wave2 as wave
+        data=wave.load()
+        self.assertEqual(len(data),5)
+        self.assertEqual(sum(map(len,data.values())),1121)
+
+    def test_exact_identity_and_no_coordinate_mixing(self):
+        import open_dataset_wave2 as wave
+        base=[{"category":"locations","slug":"hotel","name":"Hotel","status":"community","map":{"x":10,"y":20}},
+              {"category":"missions","slug":"mission","name":"Mission","spoiler":True}]
+        data={"mapheist":[{"id":"case","game_name_en":"Hotel","kind":"place","confidence":"community","leonida_x":1000,"leonida_y":2000}],
+              "gta6maps":[{"id":"different-id","name":"Hotel","x":0.5,"y":0.6}],
+              "safe_codes":[{"id":"lock","unlock":"Mission","code":"0420","status":"Reported"}]}
+        records={}
+        result=wave.overlay(records,base,data)
+        self.assertEqual(result["mapheist_linked"],1)
+        self.assertEqual(result["gta6maps_unresolved"],1)
+        self.assertEqual(result["safe_codes_linked"],1)
+        self.assertEqual(base[0]["map"],{"x":10,"y":20})
+        mission=records[("missions","mission")]
+        self.assertTrue(mission["sections"][0]["spoiler"])
+        self.assertIn(["Reported game code","0420"],mission["sections"][0]["blocks"][1]["items"])
+        wave.overlay(records,base,data)
+        self.assertEqual(len(mission["sections"]),1)
+        self.assertEqual(len(mission["open_dataset_references"]),1)
+
 if __name__=="__main__":
     unittest.main()
