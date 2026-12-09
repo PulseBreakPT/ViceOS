@@ -1,0 +1,1981 @@
+{
+  "revision": "fa199cc412d1ef2db51bf594ffde01d658455d64",
+  "rows": [
+    {
+      "slug": "jackie",
+      "name": "Jackie",
+      "summary": "Jackie appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/jackie"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "jackson",
+      "name": "Jackson",
+      "summary": "Jackson appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/jackson"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "janice",
+      "name": "Janice",
+      "summary": "Janice appears in GTA VI as a minor character. Credited performance: Gemma Dawson.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/janice"
+      ],
+      "credit": {
+        "role": "Janice",
+        "performer": "Gemma Dawson"
+      },
+      "photos": []
+    },
+    {
+      "slug": "jaylah",
+      "name": "Jaylah",
+      "summary": "Jaylah appears in GTA VI as a minor character. Credited performance: Heather Alicia Simms.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/jaylah"
+      ],
+      "credit": {
+        "role": "Jaylah",
+        "performer": "Heather Alicia Simms"
+      },
+      "photos": []
+    },
+    {
+      "slug": "jenna",
+      "name": "Jenna",
+      "summary": "Jenna appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/jenna"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "jimmy-de-santa",
+      "name": "Jimmy De Santa",
+      "summary": "Jimmy De Santa appears in GTA VI as a minor character. Credited performance: Danny Tamberelli. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/jimmy-de-santa",
+        "https://www.gtabase.com/gta-6/characters/jimmy-de-santa"
+      ],
+      "credit": {
+        "role": "Jimmy De Santa",
+        "performer": "Danny Tamberelli"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/jimmy-de-santa.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/jimmy-de-santa",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "judd-beavan",
+      "name": "Judd Beavan",
+      "summary": "Judd Beavan appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/judd-beavan"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "kamal",
+      "name": "Kamal",
+      "summary": "Kamal appears in GTA VI as a minor character. Credited performance: Arron Lloyd.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/kamal"
+      ],
+      "credit": {
+        "role": "Kamal",
+        "performer": "Arron Lloyd"
+      },
+      "photos": []
+    },
+    {
+      "slug": "kd",
+      "name": "KD",
+      "summary": "KD appears in GTA VI as a minor character. Credited performance: Jordan J. Adams.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/kd"
+      ],
+      "credit": {
+        "role": "KD",
+        "performer": "Jordan J. Adams"
+      },
+      "photos": []
+    },
+    {
+      "slug": "kyle-mckittrick",
+      "name": "Kyle McKittrick",
+      "summary": "Kyle McKittrick appears in GTA VI as a minor character. Credited performance: Jared Canfield. Documented location: McKittrick Farm.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/kyle-mckittrick",
+        "https://www.gtabase.com/gta-6/characters/kyle"
+      ],
+      "credit": {
+        "role": "Kyle McKittrick",
+        "performer": "Jared Canfield"
+      },
+      "photos": []
+    },
+    {
+      "slug": "levaughn",
+      "name": "LeVaughn",
+      "summary": "LeVaughn appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/levaughn"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "levi",
+      "name": "Levi",
+      "summary": "Levi appears in GTA VI as a minor character. Credited performance: Matt Van Orden.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/levi"
+      ],
+      "credit": {
+        "role": "Levi",
+        "performer": "Matt Van Orden"
+      },
+      "photos": []
+    },
+    {
+      "slug": "linda",
+      "name": "Linda",
+      "summary": "Linda appears in GTA VI as a minor character. Credited performance: Lisa Emery. Documented location: Starlet Motel, Kelly County.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/linda",
+        "https://www.gtabase.com/gta-6/characters/linda"
+      ],
+      "credit": {
+        "role": "Linda",
+        "performer": "Lisa Emery"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/linda.png",
+          "source": "https://www.gtabase.com/gta-6/characters/linda",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "lorena-caminos",
+      "name": "Lorena Caminos",
+      "summary": "Lorena Caminos appears in GTA VI as a minor character. Credited performance: Yadira Correa.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/lorena-caminos",
+        "https://www.gtabase.com/gta-6/characters/lorena-caminos"
+      ],
+      "credit": {
+        "role": "Lorena Caminos",
+        "performer": "Yadira Correa"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/lorena-caminos.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/lorena-caminos",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "lucky",
+      "name": "Lucky",
+      "summary": "Lucky appears in GTA VI as a minor character. Credited performance: Jake Ryan Lozano.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/lucky"
+      ],
+      "credit": {
+        "role": "Lucky",
+        "performer": "Jake Ryan Lozano"
+      },
+      "photos": []
+    },
+    {
+      "slug": "maleek-rivers",
+      "name": "Maleek Rivers",
+      "summary": "Maleek Rivers appears in GTA VI as a minor character. Credited performance: Tyreek Hill.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/maleek-rivers"
+      ],
+      "credit": {
+        "role": "Maleek Rivers",
+        "performer": "Tyreek Hill"
+      },
+      "photos": []
+    },
+    {
+      "slug": "manuel",
+      "name": "Manuel",
+      "summary": "Manuel appears in GTA VI as a minor character. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/manuel",
+        "https://www.gtabase.com/gta-6/characters/manuel"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/manuel.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/manuel",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "mario",
+      "name": "Mario",
+      "summary": "Mario appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/mario"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "marti",
+      "name": "Marti",
+      "summary": "Marti appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/marti"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "martin",
+      "name": "Martin",
+      "summary": "Martin appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/martin"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "marv",
+      "name": "Marv",
+      "summary": "Marv appears in GTA VI as a minor character. Credited performance: Mandal Man.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/marv"
+      ],
+      "credit": {
+        "role": "Marv",
+        "performer": "Mandal Man"
+      },
+      "photos": []
+    },
+    {
+      "slug": "monty",
+      "name": "Monty",
+      "summary": "Monty appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/monty"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "nico",
+      "name": "Nico",
+      "summary": "Nico appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://gtatown.com/more/characters/nico"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "noah",
+      "name": "Noah",
+      "summary": "Noah appears in GTA VI as a minor character. Credited performance: Zane Pais.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-3.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/noah",
+        "https://www.gtabase.com/gta-6/characters/noah"
+      ],
+      "credit": {
+        "role": "Dodo Noah",
+        "performer": "Zane Pais"
+      },
+      "photos": []
+    },
+    {
+      "slug": "omar-dawoud",
+      "name": "Omar Dawoud",
+      "summary": "Omar Dawoud appears in GTA VI as a minor character. Credited performance: Barzin Akhavan. Documented location: Vice City, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/omar-dawoud",
+        "https://www.gtabase.com/gta-6/characters/omar-dawoud"
+      ],
+      "credit": {
+        "role": "Omar Dawoud",
+        "performer": "Barzin Akhavan"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/omar-dawoud.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/omar-dawoud",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "papa-audacity",
+      "name": "Papa Audacity",
+      "summary": "Papa Audacity appears in GTA VI as a minor character. Credited performance: Brian Furey.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/papa-audacity",
+        "https://www.gtabase.com/gta-6/characters/papa-audacity"
+      ],
+      "credit": {
+        "role": "Papa Audacity",
+        "performer": "Brian Furey"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/papa-audacity.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/papa-audacity",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "paulo",
+      "name": "Paulo",
+      "summary": "Paulo appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://gtatown.com/more/characters/paulo"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "pedro",
+      "name": "Pedro",
+      "summary": "Pedro appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://gtatown.com/more/characters/pedro"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "pooch",
+      "name": "Pooch",
+      "summary": "Pooch appears in GTA VI as a minor character. Credited performance: Ralph Adriel Johnson.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/pooch"
+      ],
+      "credit": {
+        "role": "Pooch",
+        "performer": "Ralph Adriel Johnson"
+      },
+      "photos": []
+    },
+    {
+      "slug": "rafa-de-leon-navarro",
+      "name": "Rafa de León Navarro",
+      "summary": "Rafa de León Navarro appears in GTA VI as a minor character. Credited performance: Sebastian Montañez.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/rafa-de-leon-navarro",
+        "https://www.gtabase.com/gta-6/characters/rafa"
+      ],
+      "credit": {
+        "role": "Rafa de León Navarro",
+        "performer": "Sebastian Montañez"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/rafa-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/rafa",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "raph",
+      "name": "Raph",
+      "summary": "Raph appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://gtatown.com/more/characters/raph"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "raymond",
+      "name": "Raymond",
+      "summary": "Raymond appears in GTA VI as a minor character. Credited performance: Jaime Lincoln Smith. Documented location: Venture Apartments, Rockridge, Vice City, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/raymond",
+        "https://www.gtabase.com/characters/gta-6/raymond"
+      ],
+      "credit": {
+        "role": "Raymond",
+        "performer": "Jaime Lincoln Smith"
+      },
+      "photos": [
+        {
+          "url": "https://gtarookie.com/_astro/raymond.tA9YvujM_28oyCP.png",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        }
+      ]
+    },
+    {
+      "slug": "ricky",
+      "name": "Ricky",
+      "summary": "Ricky appears in GTA VI as a minor character. Credited performance: Sage Ftacek.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/ricky"
+      ],
+      "credit": {
+        "role": "Ricky",
+        "performer": "Sage Ftacek"
+      },
+      "photos": []
+    },
+    {
+      "slug": "rob",
+      "name": "Rob",
+      "summary": "Rob appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://gtatown.com/more/characters/rob"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "roscoe",
+      "name": "Roscoe",
+      "summary": "Roscoe appears in GTA VI as a minor character. Credited performance: Quaz Degraft.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/roscoe"
+      ],
+      "credit": {
+        "role": "Roscoe",
+        "performer": "Quaz Degraft"
+      },
+      "photos": []
+    },
+    {
+      "slug": "rosebud",
+      "name": "Rosebud",
+      "summary": "Rosebud appears in GTA VI as a minor character. Credited performance: Alexandra Zellerbach.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/rosebud",
+        "https://www.gtabase.com/gta-6/characters/rosebud"
+      ],
+      "credit": {
+        "role": "Dodo Rosebud",
+        "performer": "Alexandra Zellerbach"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/rosebud.png",
+          "source": "https://www.gtabase.com/gta-6/characters/rosebud",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "santiago",
+      "name": "Santiago",
+      "summary": "Santiago appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://gtatown.com/more/characters/santiago"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "sarah-fitzroy",
+      "name": "Deputy Sarah Fitzroy",
+      "summary": "Deputy Sarah Fitzroy appears in GTA VI as a minor character. Credited performance: Kelly Grago.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/sarah-fitzroy"
+      ],
+      "credit": {
+        "role": "Deputy Sarah Fitzroy",
+        "performer": "Kelly Grago"
+      },
+      "photos": []
+    },
+    {
+      "slug": "shayna",
+      "name": "Shayna",
+      "summary": "Shayna appears in GTA VI as a minor character. Credited performance: Lindsey Akers.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/shayna",
+        "https://www.gtabase.com/gta-6/characters/shayna"
+      ],
+      "credit": {
+        "role": "Shayna",
+        "performer": "Lindsey Akers"
+      },
+      "photos": []
+    },
+    {
+      "slug": "terro",
+      "name": "Terro",
+      "summary": "Terro appears in GTA VI as a minor character. Credited performance: G.K. Umeh.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/terro"
+      ],
+      "credit": {
+        "role": "Terro",
+        "performer": "G.K. Umeh"
+      },
+      "photos": []
+    },
+    {
+      "slug": "todd-bancroft",
+      "name": "Sir Todd Bancroft",
+      "summary": "Sir Todd Bancroft appears in GTA VI as a minor character. Credited performance: Seán Mahon.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/todd-bancroft",
+        "https://www.gtabase.com/gta-6/characters/sir-todd-bancroft"
+      ],
+      "credit": {
+        "role": "Sir Todd Bancroft",
+        "performer": "Seán Mahon"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/todd-bancroft.png",
+          "source": "https://www.gtabase.com/gta-6/characters/sir-todd-bancroft",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "tommy",
+      "name": "Tommy",
+      "summary": "Tommy appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://gtatown.com/more/characters/tommy"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "tyler",
+      "name": "Tyler",
+      "summary": "Tyler appears in GTA VI as a minor character. Credited performance: Niguel Quinn.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/tyler",
+        "https://www.gtabase.com/gta-6/characters/tyler"
+      ],
+      "credit": {
+        "role": "Dodo Tyler",
+        "performer": "Niguel Quinn"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/tyler.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/tyler",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "viper",
+      "name": "Viper",
+      "summary": "Viper appears in GTA VI as a minor character. Credited performance: Maria Del Mar Gonzalez.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/viper"
+      ],
+      "credit": {
+        "role": "Viper",
+        "performer": "Maria Del Mar Gonzalez"
+      },
+      "photos": []
+    },
+    {
+      "slug": "yvonne",
+      "name": "Yvonne",
+      "summary": "Yvonne appears in GTA VI as a minor character. Credited performance: Kit Flanagan.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/yvonne",
+        "https://www.gtabase.com/gta-6/characters/yvonne"
+      ],
+      "credit": {
+        "role": "Mother Dodo Yvonne",
+        "performer": "Kit Flanagan"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/yvonne.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/yvonne",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "zach",
+      "name": "Zach",
+      "summary": "Zach appears in GTA VI as a minor character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://gtatown.com/more/characters/zach"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "chase",
+      "name": "Chase",
+      "summary": "Chase appears in a Crosstown encounter that can lead to the optional No Paws Clause mission.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/chase"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/chase-the-fox.png",
+          "source": "https://www.gtabase.com/gta-6/characters/chase",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "bailey-the-pillar",
+      "name": "Bailey the Pillar",
+      "summary": "Bailey the Pillar appears in GTA VI as a minor character. Credited performance: Tess Marshall.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-4.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://www.gtabase.com/gta-6/characters/bailey-the-pillar"
+      ],
+      "credit": {
+        "role": "Bailey the Pillar",
+        "performer": "Tess Marshall"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/bailey-the-pillar.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/bailey-the-pillar",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "cecilia-richardson",
+      "name": "Cecilia Richardson",
+      "summary": "Cecilia is the founder of Cellerica. Lucia encounters her through the optional questline that begins with Andy.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/cecilia-richardson"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/cecilia-richardson.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/cecilia-richardson",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "doctor-bill",
+      "name": "Doctor Bill",
+      "summary": "Doctor Bill appears in GTA VI as a minor character. Credited performance: J. Anthony Crane.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/doctor-bill"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/doctor-bill.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/doctor-bill",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "felix-the-ten",
+      "name": "Felix the Ten",
+      "summary": "Felix the Ten appears in GTA VI as a minor character. Credited performance: Eli Kennedy.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://www.gtabase.com/gta-6/characters/felix-the-ten"
+      ],
+      "credit": {
+        "role": "Felix the Ten",
+        "performer": "Eli Kennedy"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/felix.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/felix-the-ten",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "cast-katerina-rosselli",
+      "name": "Katerina Rosselli",
+      "summary": "Katerina Rosselli appears in GTA VI as a minor character. Credited performance: Edwina Rai.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://www.gtabase.com/gta-6/characters/kat"
+      ],
+      "credit": {
+        "role": "Katerina Rosselli",
+        "performer": "Edwina Rai"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/kat-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/kat",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "kodak-black",
+      "name": "Kodak Black",
+      "summary": "Kodak Black appears in GTA VI as a minor character. Credited performance: Kodak Black (self). Documented location: Vice City, Leonida.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://www.gtabase.com/characters/gta-6/kodak-black"
+      ],
+      "credit": {
+        "role": "Kodak Black",
+        "performer": "Kodak Black (self)"
+      },
+      "photos": []
+    },
+    {
+      "slug": "tomas-caminos",
+      "name": "Tomas Caminos",
+      "summary": "Tomas Caminos appears in GTA VI as a minor character. Documented location: Liberty State.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/tomas-caminos"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/tomas-caminos.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/tomas-caminos",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "cool-dog",
+      "name": "Cool Dog",
+      "summary": "Cool Dog appears in GTA VI as a random character. Documented location: Open waters of Leonida (random).",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/cool-dog"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "hammer-lady",
+      "name": "Hammer Lady",
+      "summary": "Hammer Lady appears in GTA VI as a minor character. Documented location: Leonida.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/hammer-lady"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/hammer-lady.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/hammer-lady",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "macca-the-gator",
+      "name": "Macca the Gator",
+      "summary": "Macca the Gator appears in GTA VI as a minor character. Credited performance: Darius Marquis Johnson. Documented location: Weazel television channel.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/characters/gta-6/macca-the-gator"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "phil",
+      "name": "Phil",
+      "summary": "Phil is the face of the Southside Ammu-Nation’s commercials. He also appears in the second official trailer.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/characters/gta-6/phil"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/phil.jpg",
+          "source": "https://www.gtabase.com/characters/gta-6/phil",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "president-joe-russo",
+      "name": "President Joe Russo",
+      "summary": "President Joe Russo appears in GTA VI as a minor character.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/president-joe-russo"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/president-joe-russo.png",
+          "source": "https://www.gtabase.com/gta-6/characters/president-joe-russo",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "rita",
+      "name": "Rita",
+      "summary": "Rita reads palms at her house in Grayson. Her readings can reflect the player’s progress and choices.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/minor-characters-5.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/rita"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/rita.png",
+          "source": "https://www.gtabase.com/gta-6/characters/rita",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "jason-duval",
+      "name": "Jason Duval",
+      "summary": "Former soldier working for drug smugglers in the Keys. He and Lucia are the playable protagonists.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/protagonists-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/jason-duval",
+        "https://www.rockstargames.com/VI/only-in-leonida",
+        "https://www.gtabase.com/gta-6/characters/jason"
+      ],
+      "credit": {
+        "role": "Jason Duval",
+        "performer": "Dylan Rourke"
+      },
+      "photos": [
+        {
+          "url": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_01.07m377xeb6jhq.jpg?akim=1&imdensity=1&imwidth=3840",
+          "source": "https://www.rockstargames.com/VI/media/screenshots",
+          "credit": "Rockstar Games"
+        }
+      ]
+    },
+    {
+      "slug": "lucia-caminos",
+      "name": "Lucia Caminos",
+      "summary": "A boxer who learned the sport from her father. After her release from prison, she works alongside Jason.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/protagonists-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/lucia-caminos",
+        "https://www.rockstargames.com/VI/only-in-leonida",
+        "https://www.gtabase.com/gta-6/characters/lucia"
+      ],
+      "credit": {
+        "role": "Lucia Caminos",
+        "performer": "Manni L. Perez"
+      },
+      "photos": [
+        {
+          "url": "https://www.rockstargames.com/VI/_next/static/media/Lucia_Caminos_01.0a7yqvewctkfp.jpg?akim=1&imdensity=1&imwidth=3840",
+          "source": "https://www.rockstargames.com/VI/media/screenshots",
+          "credit": "Rockstar Games"
+        }
+      ]
+    },
+    {
+      "slug": "real-dimez",
+      "name": "Real Dimez",
+      "summary": "Bae-Luxe and Roxy are the duo Real Dimez, featured in Rockstar's character presentation alongside the Only Raw Records storyline.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/only-in-leonida"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "lori-heder",
+      "name": "Lori Heder",
+      "summary": "Brian Heder's third wife.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/lori-heder",
+        "https://www.gtabase.com/characters/gta-6/lori-heder"
+      ],
+      "credit": {
+        "role": "Lori Heder",
+        "performer": "Orlagh Cassidy"
+      },
+      "photos": [
+        {
+          "url": "https://gtarookie.com/_astro/lori-heder.aeGEMYOs_MHq4W.jpg",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/lori-heder-3.jpg",
+          "source": "https://www.gtabase.com/characters/gta-6/lori-heder",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "kenton-rees",
+      "name": "Kenton Rees",
+      "summary": "Treasure hunter in the Keys who commissions wreck dives and buys valuables.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/kenton-rees",
+        "https://www.gtabase.com/gta-6/characters/kenton"
+      ],
+      "credit": {
+        "role": "Kenton Rees",
+        "performer": "Machel Montano"
+      },
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/CbcFcRSppqMvzRFfdWzX24.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/kenton-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/kenton",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "bae-luxe",
+      "name": "Bae-Luxe",
+      "summary": "Performs in the rap duo Real Dimez.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/bae-luxe"
+      ],
+      "credit": {
+        "role": "Bae-Luxe",
+        "performer": "Hood Brat"
+      },
+      "photos": []
+    },
+    {
+      "slug": "roxy-rashad",
+      "name": "Roxy Rashad",
+      "summary": "Performs with Bae-Luxe in Real Dimez.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/roxy-rashad"
+      ],
+      "credit": {
+        "role": "Roxy Rashad",
+        "performer": "Krissy Celess"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dwnply",
+      "name": "DWNPLY",
+      "summary": "Rapper associated with Real Dimez's earlier music and subsequent rivalry.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/dwnply",
+        "https://www.gtabase.com/gta-6/characters/dwnply"
+      ],
+      "credit": {
+        "role": "DWNPLY",
+        "performer": "Denzel Curry"
+      },
+      "photos": [
+        {
+          "url": "https://gtatown.com/img/rs/dwnply_face-656.avif",
+          "source": "https://gtatown.com/more/characters/dwnply",
+          "credit": "Rockstar Games / GTA Town"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/dwnply.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/dwnply",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "andrea",
+      "name": "Andrea",
+      "summary": "Andrea is part of Raul Bautista’s crew. She helps Lucia make contact with La Polilla Negra while the group prepares its bank job.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/andrea",
+        "https://www.gtabase.com/gta-6/characters/andrea"
+      ],
+      "credit": {
+        "role": "Andrea",
+        "performer": "Christine Spang"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/andrea.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/andrea",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "andy",
+      "name": "Andy",
+      "summary": "Andy appears in GTA VI as a supporting character. Credited performance: Mallory Wu. Documented location: Key Lento; Bellville.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/andy",
+        "https://www.gtabase.com/gta-6/characters/andy"
+      ],
+      "credit": {
+        "role": "Andy",
+        "performer": "Mallory Wu"
+      },
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/owR9tXrrejQ5AG7aZAZ2xd.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/andy-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/andy",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "billy",
+      "name": "Billy",
+      "summary": "Billy appears in GTA VI as a supporting character. Credited performance: Spenser Granese.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/billy",
+        "https://www.gtabase.com/gta-6/characters/billy"
+      ],
+      "credit": {
+        "role": "Billy",
+        "performer": "Spenser Granese"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/billy-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/billy",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "bret-vogel",
+      "name": "Bret Vogel",
+      "summary": "Bret Vogel appears in GTA VI as a supporting character. Credited performance: Jariko Denman. Documented location: Lummox County.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/bret-vogel",
+        "https://www.gtabase.com/gta-6/characters/bret"
+      ],
+      "credit": {
+        "role": "Bret Vogel",
+        "performer": "Jariko Denman"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/bret.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/bret",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "cesar-navarro",
+      "name": "César Navarro",
+      "summary": "César Navarro appears in GTA VI as a supporting character. Credited performance: Anthony Ruiz.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/cesar-navarro",
+        "https://www.gtabase.com/gta-6/characters/cesar-navarro"
+      ],
+      "credit": {
+        "role": "César Navarro",
+        "performer": "Anthony Ruiz"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/cesar-navarro.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/cesar-navarro",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "donnie-carter",
+      "name": "Donnie Carter",
+      "summary": "Donnie Carter appears in GTA VI as a supporting character. Credited performance: Brad Carter.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/donnie-carter"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "dook",
+      "name": "Dook",
+      "summary": "Dook appears in GTA VI as a supporting character. Credited performance: Maleek Rae.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/dook"
+      ],
+      "credit": {
+        "role": "Dook",
+        "performer": "Maleek Rae"
+      },
+      "photos": []
+    },
+    {
+      "slug": "dunk-porter",
+      "name": "Dunk Porter",
+      "summary": "Dunk Porter appears in GTA VI as a supporting character. Credited performance: Brad Fleischer.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/dunk-porter"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "felipe",
+      "name": "Felipe",
+      "summary": "Felipe appears in GTA VI as a supporting character. Credited performance: Alfredo Diaz.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/felipe",
+        "https://www.gtabase.com/gta-6/characters/felipe"
+      ],
+      "credit": {
+        "role": "Felipe",
+        "performer": "Alfredo Diaz"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/felipe.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/felipe",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "francisco-delgado",
+      "name": "Cisco",
+      "summary": "Cisco appears in GTA VI as a supporting character. Credited performance: Mario D'Leon. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/francisco-delgado",
+        "https://www.gtabase.com/gta-6/characters/francisco-delgado"
+      ],
+      "credit": {
+        "role": "Francisco \"Cisco\" Delgado",
+        "performer": "Mario D'Leon"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/francisco-delgado.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/francisco-delgado",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "karim",
+      "name": "Karim",
+      "summary": "Karim appears in GTA VI as a supporting character. Credited performance: Rafi Silver.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/karim",
+        "https://www.gtabase.com/gta-6/characters/karim"
+      ],
+      "credit": {
+        "role": "Karim",
+        "performer": "Rafi Silver"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/karim.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/karim",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "katerina-rosselli",
+      "name": "Kat",
+      "summary": "Kat appears in GTA VI as a supporting character. Credited performance: Edwina Rai.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/katerina-rosselli"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/FA5wZ4TvmVzCS3YjFhDgR8.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        }
+      ]
+    },
+    {
+      "slug": "kevin-kueh",
+      "name": "Kevin Kueh",
+      "summary": "Kevin Kueh appears in GTA VI as a supporting character. Credited performance: Abraham Lim.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/kevin-kueh"
+      ],
+      "credit": {
+        "role": "Kevin Kueh",
+        "performer": "Abraham Lim"
+      },
+      "photos": []
+    },
+    {
+      "slug": "liz-jackson",
+      "name": "Liz Jackson",
+      "summary": "Liz works with wildlife and becomes one of the contacts tied to the Bird in the Hand activities.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/liz-jackson",
+        "https://www.gtabase.com/gta-6/characters/liz"
+      ],
+      "credit": {
+        "role": "Liz Jackson",
+        "performer": "Tifané Williams"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/liz.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/liz",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "mia-caminos",
+      "name": "Mia Caminos",
+      "summary": "Mia Caminos appears in GTA VI as a supporting character. Credited performance: Roselyn Sanchez.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/mia-caminos",
+        "https://www.gtabase.com/gta-6/characters/mia-caminos"
+      ],
+      "credit": {
+        "role": "Mia Caminos",
+        "performer": "Roselyn Sanchez"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/mia.png",
+          "source": "https://www.gtabase.com/gta-6/characters/mia-caminos",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "moses-watkins",
+      "name": "Moses Watkins",
+      "summary": "Moses Watkins appears in GTA VI as a supporting character. Credited performance: Aaron Morton. Documented location: Port Gellhorn.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://gtatown.com/more/characters/moses-watkins",
+        "https://www.gtabase.com/gta-6/characters/moses"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ihJYtEfDiT7FB4semVTwwJ.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/moses.png",
+          "source": "https://www.gtabase.com/gta-6/characters/moses",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "nate-bozer",
+      "name": "Nate Bozer",
+      "summary": "Nate Bozer appears in GTA VI as a supporting character. Credited performance: Brendan Sagalow.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/nate-bozer",
+        "https://www.gtabase.com/gta-6/characters/nate"
+      ],
+      "credit": {
+        "role": "Nathan \"Nate\" Bozer",
+        "performer": "Brendan Sagalow"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/nate.png",
+          "source": "https://www.gtabase.com/gta-6/characters/nate",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "nicole-park",
+      "name": "Nicole Park",
+      "summary": "Nicole Park appears in GTA VI as a supporting character. Credited performance: Sierra Katow.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-1.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/nicole-park",
+        "https://www.gtabase.com/gta-6/characters/nicole-park"
+      ],
+      "credit": {
+        "role": "Nicole Park",
+        "performer": "Sierra Katow"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/nicole-park.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/nicole-park",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "niko-bellic",
+      "name": "Niko Bellic",
+      "summary": "Niko Bellic appears in GTA VI as a supporting character. Credited performance: Michael Hollick.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/niko-bellic",
+        "https://www.gtabase.com/gta-6/characters/niko-bellic"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/niko.png",
+          "source": "https://www.gtabase.com/gta-6/characters/niko-bellic",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "petra-navarro",
+      "name": "Petra Navarro",
+      "summary": "Petra Navarro appears in GTA VI as a supporting character. Credited performance: Elaine Del Valle. Documented location: Vice City, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/petra-navarro",
+        "https://www.gtabase.com/characters/gta-6/petra-navarro"
+      ],
+      "credit": {
+        "role": "Petra Navarro",
+        "performer": "Elaine Del Valle"
+      },
+      "photos": [
+        {
+          "url": "https://gtarookie.com/_astro/petra-navarro.CMw-MBKr_ZPgGCr.png",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        }
+      ]
+    },
+    {
+      "slug": "pilot-pete",
+      "name": "Pilot Pete",
+      "summary": "Pilot Pete appears in GTA VI as a supporting character. Credited performance: Carl Palmer.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/pilot-pete",
+        "https://www.gtabase.com/gta-6/characters/pilot-pete"
+      ],
+      "credit": {
+        "role": "Pilot Pete",
+        "performer": "Carl Palmer"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/pilot-pete.png",
+          "source": "https://www.gtabase.com/gta-6/characters/pilot-pete",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "raina-koleva",
+      "name": "Raina Koleva",
+      "summary": "Raina Koleva appears in GTA VI as a supporting character. Credited performance: Oksana Grishina. Documented location: Vice City, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/raina-koleva",
+        "https://www.gtabase.com/gta-6/characters/raina-koleva"
+      ],
+      "credit": {
+        "role": "Raina Koleva",
+        "performer": "Oksana Grishina"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/raina.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/raina-koleva",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "randy-kozlov",
+      "name": "Randy Kozlov",
+      "summary": "Randy is a vehicle fence who deals in high-end stolen cars. His requests become available after Lucia unlocks the Key Cloner.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/randy-kozlov",
+        "https://www.gtabase.com/gta-6/characters/randy"
+      ],
+      "credit": {
+        "role": "Randy Kozlov",
+        "performer": "Serge Didenko"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/randy.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/randy",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "rocco",
+      "name": "Rocco",
+      "summary": "Rocco appears in GTA VI as a supporting character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/rocco"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "royce-jones",
+      "name": "Royce Jones",
+      "summary": "Royce Jones appears in GTA VI as a supporting character. Credited performance: Charles S. Holt. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/royce-jones",
+        "https://www.gtabase.com/gta-6/characters/royce-jones"
+      ],
+      "credit": {
+        "role": "Royce Jones",
+        "performer": "Charles S. Holt"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/royce-jones.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/royce-jones",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "sandy",
+      "name": "Sandy",
+      "summary": "Sandy appears in GTA VI as a supporting character.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://gtatown.com/more/characters/sandy"
+      ],
+      "credit": null,
+      "photos": []
+    },
+    {
+      "slug": "santino",
+      "name": "Santino",
+      "summary": "Santino appears in GTA VI as a supporting character. Credited performance: Samuel Maria Gomez. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/santino",
+        "https://www.gtabase.com/gta-6/characters/santino"
+      ],
+      "credit": {
+        "role": "Santino",
+        "performer": "Samuel Maria Gomez"
+      },
+      "photos": []
+    },
+    {
+      "slug": "tyrone-russo",
+      "name": "Tyrone Russo",
+      "summary": "Tyrone Russo appears in GTA VI as a supporting character. Credited performance: Taylor Novak.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/tyrone-russo",
+        "https://www.gtabase.com/gta-6/characters/tyrone"
+      ],
+      "credit": {
+        "role": "Tyrone Russo",
+        "performer": "Taylor Novak"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/tyrone.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/tyrone",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "vicki",
+      "name": "Vicki",
+      "summary": "Vicki appears in GTA VI as a supporting character. Credited performance: Taryn Manning. Documented location: Starlet Motel, Kelly County.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/vicki",
+        "https://www.gtabase.com/gta-6/characters/vicki"
+      ],
+      "credit": {
+        "role": "Vicki",
+        "performer": "Taryn Manning"
+      },
+      "photos": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/qLP8g8yRSpfjWtY7UipvU6.jpg",
+          "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+          "credit": "Rockstar Games / PC Gamer"
+        },
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/vicki.png",
+          "source": "https://www.gtabase.com/gta-6/characters/vicki",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "vinny-capsik",
+      "name": "Vinny Capsik",
+      "summary": "Vinny Capsik appears in GTA VI as a supporting character. Credited performance: Roger Wayne. Documented location: Vice City.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/vinny-capsik",
+        "https://www.gtabase.com/gta-6/characters/vinny-capsik"
+      ],
+      "credit": {
+        "role": "Vinny Capsik",
+        "performer": "Roger Wayne"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/vinny.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/vinny-capsik",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "wyman",
+      "name": "Wyman",
+      "summary": "Wyman appears in GTA VI as a supporting character. Credited performance: David Stishan. Documented location: Port Gellhorn, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/wyman",
+        "https://www.gtabase.com/characters/gta-6/wyman"
+      ],
+      "credit": {
+        "role": "Wyman",
+        "performer": "David Stishan"
+      },
+      "photos": [
+        {
+          "url": "https://gtarookie.com/_astro/wyman.DBXvtd8D_ZFp5xw.png",
+          "source": "https://gtarookie.com/gta-6/characters/",
+          "credit": "Rockstar Games / GTA Rookie"
+        }
+      ]
+    },
+    {
+      "slug": "yago-jimenez",
+      "name": "Yago Jiménez",
+      "summary": "Yago Jiménez appears in GTA VI as a supporting character. Credited performance: Victor Almanzar. Documented location: Vice City, Leonida.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/yago-jimenez",
+        "https://www.gtabase.com/characters/gta-6/yago"
+      ],
+      "credit": {
+        "role": "Yago Jiménez",
+        "performer": "Victor Almanzar"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/temp/yago.jpg",
+          "source": "https://www.gtabase.com/characters/gta-6/yago",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "yasmani-cabrera",
+      "name": "Yasmani Cabrera",
+      "summary": "Yasmani Cabrera appears in GTA VI as a supporting character. Credited performance: Hiram Delgado.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://gtatown.com/more/characters/yasmani-cabrera",
+        "https://www.gtabase.com/gta-6/characters/yasmani"
+      ],
+      "credit": {
+        "role": "Yasmani Cabrera",
+        "performer": "Hiram Delgado"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/yasmani.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/yasmani",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "donnie",
+      "name": "Donnie",
+      "summary": "Donnie appears in GTA VI as a supporting character. Credited performance: Brad Carter.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://www.gtabase.com/gta-6/characters/donnie"
+      ],
+      "credit": {
+        "role": "Donnie",
+        "performer": "Brad Carter"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/donnie-2.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/donnie",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "dunk",
+      "name": "Dunk",
+      "summary": "Dunk appears in GTA VI as a supporting character. Credited performance: Brad Fleischer. Documented location: Port Gellhorn.",
+      "spoiler": true,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://www.gtabase.com/gta-6/characters/dunk"
+      ],
+      "credit": {
+        "role": "Dunk",
+        "performer": "Brad Fleischer"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/dunk.png",
+          "source": "https://www.gtabase.com/gta-6/characters/dunk",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "alvan-west",
+      "name": "Alvan West",
+      "summary": "Alvan West appears in GTA VI as a stranger & freaks. Credited performance: David Beach. Documented location: Port Gellhorn.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.rockstargames.com/VI/credits#cast",
+        "https://www.gtabase.com/gta-6/characters/alvan-west"
+      ],
+      "credit": {
+        "role": "Alvan West",
+        "performer": "David Beach"
+      },
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/alvan-west.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/alvan-west",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "mister-mangrove",
+      "name": "Mister Mangrove",
+      "summary": "Mister Mangrove appears in GTA VI as a stranger & freaks. Documented location: Grassrivers.",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/mister-mangrove"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/mister-mangrove.png",
+          "source": "https://www.gtabase.com/gta-6/characters/mister-mangrove",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    },
+    {
+      "slug": "scarlet-sun",
+      "name": "Scarlet Sun",
+      "summary": "Scarlet Sun appears in GTA VI as a stranger & freaks. Documented location: Grayson, Lummox County (and other spots).",
+      "spoiler": false,
+      "source": "https://github.com/PulseBreakPT/hub/blob/fa199cc412d1ef2db51bf594ffde01d658455d64/backend/data/characters/supporting-cast-2.json",
+      "sources": [
+        "https://www.gtabase.com/gta-6/characters/scarlet-sun"
+      ],
+      "credit": null,
+      "photos": [
+        {
+          "url": "https://www.gtabase.com/images/gta-6/characters/scarlet-sun.jpg",
+          "source": "https://www.gtabase.com/gta-6/characters/scarlet-sun",
+          "credit": "Rockstar Games / GTA Base"
+        }
+      ]
+    }
+  ]
+}
