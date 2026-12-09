@@ -221,7 +221,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
       </section>
     )}
-    {editorialEquipment ? <><RecordSections rec={story} />{vehicleReference}</> : <>{block || specs}<RecordSections rec={rec} /></>}
+    {editorialEquipment ? <><RecordSections rec={story} />{vehicleReference}</> : rec?.progressEditorial ? <><RecordSections rec={rec} />{block || specs}</> : <>{block || specs}<RecordSections rec={rec} /></>}
   </>;
 
   return (
