@@ -57,6 +57,47 @@
           "api:/sitemap.xml"
         ]
       ]
+    },
+    {
+      "heading": "Official Rockstar references",
+      "status": "official",
+      "body": [
+        "Use the publisher’s pages for first-hand credits, media and announcements. For issues and settings, refer to Support instead of inferring a fix from a trailer or marketing page."
+      ],
+      "links": [
+        [
+          "GTA VI overview",
+          "https://www.rockstargames.com/VI"
+        ],
+        [
+          "Only in Leonida",
+          "https://www.rockstargames.com/VI/only-in-leonida"
+        ],
+        [
+          "Music",
+          "https://www.rockstargames.com/VI/music"
+        ],
+        [
+          "Launch Gallery",
+          "https://www.rockstargames.com/VI/launch-gallery"
+        ],
+        [
+          "Editions and add-ons",
+          "https://www.rockstargames.com/VI/editions"
+        ],
+        [
+          "Game credits",
+          "https://www.rockstargames.com/VI/credits"
+        ],
+        [
+          "Newswire: GTA VI",
+          "https://www.rockstargames.com/newswire?tag=vi"
+        ],
+        [
+          "Rockstar Support",
+          "https://support.rockstargames.com/VI"
+        ]
+      ]
     }
   ],
   "sources": []
