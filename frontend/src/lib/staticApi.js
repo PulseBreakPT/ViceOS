@@ -1,5 +1,6 @@
 import { createGtaTownClient } from "./gtatownLive.mjs";
 import { createDisplayProjection } from "./gtatownDisplay.mjs";
+import { makeLiveEditorial } from "./liveEditorial.mjs";
 // Read-only GitHub Pages transport. Uses the same source snapshots as FastAPI.
 export const STATIC_DATA_BASE = (process.env.PUBLIC_URL || "").replace(/\/+$/, "") + "/data";
 const cache = new Map();
@@ -101,7 +102,7 @@ async function request(path) {
       if(!entity)throw fail(404,"Not found");
       const key=["class","type","chapter","category","grade","region","genre","group","source"].find(k=>k in entity.facets);
       const related=key?rows.filter(e=>e.slug!==id&&e.facets[key]===entity.facets[key]).sort(rank).slice(0,8).map(e=>mask(e,spoilers,false)):[];
-      const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&cat==="vehicles"))?{}:await json("records");
+      const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&["vehicles","weapons"].includes(cat)))?{}:await json("records");
       const links=[], areas=[];
       if(!shown.masked){
         const f=entity.facets, want=[];
@@ -113,7 +114,9 @@ async function request(path) {
         for(const [label,c,s] of want){const e=all.find(x=>x.category===c&&x.slug===s);if(e)links.push({label,category:c,slug:s,name:e.name,facets:e.facets});}
         if(cat==="locations"){const area=entity.extra?.district||entity.name, counts={};for(const e of all)if(e.facets.area===area)counts[e.category]=(counts[e.category]||0)+1;for(const [category,count] of Object.entries(counts))areas.push({category,count,area});areas.sort((a,b)=>b.count-a.count);}
       }
-      return {entity:shown,record:own(records,cat+"/"+id)||null,related,links,areas};
+      const original=own(records,cat+"/"+id)||null;
+      const record=live&&!shown.masked?makeLiveEditorial(entity,rows,original):original;
+      return {entity:shown,record,related,links,areas};
     }
     const filters=new Map();
     for(const f of p.getAll("f")){const i=f.indexOf(":");if(i>0){const k=f.slice(0,i);if(!filters.has(k))filters.set(k,[]);filters.get(k).push(f.slice(i+1));}}

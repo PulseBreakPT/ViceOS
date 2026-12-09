@@ -119,7 +119,9 @@ export default function Detail({ route, category, slug, dynamic }) {
   const rec = e.masked ? null : data.record;
   const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
   const vehicle = e.category === "vehicles" && !e.masked;
-  const [story, reference] = vehicle ? splitVehicleRecord(rec) : [rec, null];
+  const editorialEquipment = vehicle || (e.category === "weapons" && rec?.liveEditorial);
+  const [story, reference] = editorialEquipment ? splitVehicleRecord(rec) : [rec, null];
+  const technicalFields = (e.fields || []).filter(([label]) => !(rec?.liveEditorialFields || []).includes(label));
   const gallery = vehicle ? rec?.gallery || [] : [];
   const block = blockFor(e);
   const hasStats = c.stats && Object.keys(e.stats || {}).length > 0;
@@ -128,7 +130,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   const links = data.links || [];
   const areas = data.areas || [];
 
-  const specs = (hasStats || e.fields?.length > 0) && (
+  const specs = (hasStats || technicalFields.length > 0) && (
     <>
       {hasStats && (
         <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
@@ -137,9 +139,9 @@ export default function Detail({ route, category, slug, dynamic }) {
           <p className="xs mute mt-4 mb-0">Stat bars use the game's 0 to 10 scale.</p>
         </div>
       )}
-      {e.fields?.length > 0 && (
+      {technicalFields.length > 0 && (
         <dl className={`grid gap-2 m-0 ${block ? "" : "sm:grid-cols-2"}`} data-testid="detail-fields">
-          {e.fields.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}
+          {technicalFields.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}
         </dl>
       )}
     </>
@@ -182,8 +184,8 @@ export default function Detail({ route, category, slug, dynamic }) {
     </>
   );
 
-  const vehicleReference = vehicle && (specs || reference || rec?.metrics?.length > 0) ? (
-    <details className="card p-[calc(var(--u)*5)] gap-3" data-testid="vehicle-technical">
+  const vehicleReference = editorialEquipment && (specs || reference || rec?.metrics?.length > 0) ? (
+    <details className="card p-[calc(var(--u)*5)] gap-3" data-testid={vehicle ? "vehicle-technical" : "weapon-technical"}>
       <summary className="cursor-pointer sm font-semibold">Technical reference</summary>
       <div className="grid gap-3 pt-4">
         <RecordMetrics rec={rec} />
@@ -219,8 +221,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
       </section>
     )}
-    {block || specs}
-    <RecordSections rec={rec} />
+    {editorialEquipment ? <><RecordSections rec={story} />{vehicleReference}</> : <>{block || specs}<RecordSections rec={rec} /></>}
   </>;
 
   return (
@@ -236,7 +237,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           {hasStats && <CompareButton entity={e} full />}
           {e.map && <Link to={mapPath(e.map)} className="btn btn--ghost btn--sm" data-testid="detail-map-link"><MapPin aria-hidden="true" /> Show on map</Link>}
         </div>
-        {!vehicle && <RecordMetrics rec={rec} />}
+        {!editorialEquipment && <RecordMetrics rec={rec} />}
         <RecordNav rec={story} />
         {e.masked && (
           <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[60rem]"
