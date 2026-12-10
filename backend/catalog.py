@@ -331,6 +331,8 @@ def base_entities(*, include_legacy=True):
     add_business_map_notes(pins)
     from shop_observations import add_shop_map_notes
     add_shop_map_notes(pins)
+    from field_observations import add_field_map_notes
+    add_field_map_notes(pins)
     ents += m_ents
     area_counts = Counter(p.get("area") for p in pins)
     official_names = {e["name"] for e in ents if e["category"] == "locations"}
