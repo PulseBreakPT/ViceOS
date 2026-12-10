@@ -1,3 +1,5 @@
+import { canonicalFilters, positiveInt } from "@/lib/siteIntelligence.mjs";
+import { DataUnavailable } from "@/components/RouteRecovery";
 import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -43,10 +45,11 @@ export default function Catalog({ route }) {
   const sheetFocus = useDialogReturnFocus();
   const top = useRef(null);
 
-  const q = params.get("q") || "";
-  const sort = params.get("sort") || "default";
-  const page = Math.max(1, Number(params.get("page")) || 1);
-  const filters = params.getAll("f");
+  const q = (params.get("q") || "").trim().slice(0,120);
+  const requestedSort = params.get("sort");
+  const sort = ["name","-name",...(c.sorts||[]).map(([v])=>v)].includes(requestedSort) ? requestedSort : "default";
+  const page = positiveInt(params.get("page"));
+  const filters = canonicalFilters([],params.getAll("f")).filter(f=>!locked.includes(f.split(":")[0])&&c.facets.some(([key])=>key===f.split(":")[0]));
   const [draft, setDraft] = useState(q);
   useEffect(() => setDraft(q), [q]);
 
@@ -57,11 +60,11 @@ export default function Catalog({ route }) {
   }, { replace: true }), [setParams]);
   const ownRoute = useRef(browserRoute());
   useEffect(() => {
-    if (draft === q) return undefined;
+    if (draft.trim().slice(0,120) === q) return undefined;
     const t = setTimeout(() => {
       if (browserRoute() !== ownRoute.current) return;
       patch((n) => {
-        if (draft) n.set("q", draft);
+        if (draft.trim()) n.set("q", draft.trim().slice(0,120));
         else n.delete("q");
         n.delete("page");
       });
@@ -91,9 +94,10 @@ export default function Catalog({ route }) {
 
   const api = new URLSearchParams({ page: String(page), limit: "24", sort, spoilers: String(prefs.spoilers) });
   if (q) api.set("q", q);
-  [...preset, ...filters.filter((f) => !locked.includes(f.split(":")[0]))].forEach((f) => api.append("f", f));
+  canonicalFilters(preset,filters).forEach((f) => api.append("f", f));
   if (c.layout === "cheats") api.set("full", "true");
-  const { data } = useApi(`/catalog/${category}?${api}`);
+  const { data,error,mutate } = useApi(`/catalog/${category}?${api}`);
+  useEffect(()=>{if(data?.pages&&page>data.pages)patch(n=>{if(data.pages===1)n.delete("page");else n.set("page",String(data.pages));});},[data?.pages,page,patch]);
   const fresh = data && (!data.items.length || data.items[0].category === category) ? data : null;
   const sourceMap = new Map((fresh?.items || []).filter(e => !e.masked && e.source?.url).map(e => [e.source.url, e.source]));
   if (c.layout === "cheats" && fresh?.items.length) sourceMap.set(CHEAT_UNLOCK_SOURCE, {name:"PowerPyx · unlock guide",url:CHEAT_UNLOCK_SOURCE});
@@ -162,7 +166,8 @@ export default function Catalog({ route }) {
           {q && c.spoilers && !prefs.spoilers ? " · entries hidden as spoilers are left out of search" : ""}
         </p>
 
-        {!fresh && (
+        {error && !fresh && <DataUnavailable retry={()=>mutate()} />}
+        {!fresh && !error && (
           <div className={gridClass} style={{ "--min": MIN[c.layout] }}>
             {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${c.layout === "cheats" ? SKELETON.cheats : "vehicle-skeleton"}`} />)}
           </div>
