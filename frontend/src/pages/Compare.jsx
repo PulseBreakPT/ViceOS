@@ -78,7 +78,7 @@ export default function Compare({ route }) {
             </ul>
           )}
         </div>
-        {picked.length > 0 && <button type="button" className="btn btn--ghost" onClick={clear} data-testid="compare-clear">Clear</button>}
+        {picked.length > 0 && <button type="button" className="btn btn--ghost" onClick={()=>clear(category)} data-testid="compare-clear">Clear</button>}
       </div>
 
       {picked.length>1&&<div className="flex flex-wrap items-center gap-3 mt-4"><ChoicePicker label="Compare view" value={differencesOnly?"differences":"all"} onChange={v=>setDifferencesOnly(v==="differences")} options={[["all","All statistics"],["differences","Differences only"]]} testId="compare-view" /><span className="xs mute">{ready?`${comparison.common.length} of ${c.stats.length} statistics documented for every visible selection`:"Loading comparable data…"}</span></div>}
@@ -110,7 +110,7 @@ export default function Compare({ route }) {
                   <dl className="grid gap-2 m-0">
                     {labels.map((label) => {
                       const v = (e.fields || []).find(([k]) => k === label)?.[1];
-                      return <div key={label} className="field sm"><dt>{label}</dt><dd className={v ? "" : "mute"}>{v || "Unknown"}</dd></div>;
+                      return <div key={label} className="field sm"><dt>{label}</dt><dd className={v!=null&&v!==""?"":"mute"}>{v!=null&&v!==""?v:"Unknown"}</dd></div>;
                     })}
                   </dl>
                   <Credit source={e.source} className="mt-auto" />
