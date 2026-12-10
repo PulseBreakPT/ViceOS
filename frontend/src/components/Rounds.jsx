@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { cleanQuestions } from "@/lib/pageIntelligence.mjs";
+import { useRef, useState } from "react";
 import { ArrowRight, Check, RotateCcw, X } from "lucide-react";
 import { best, useScores } from "@/lib/store";
 import { usePage } from "@/lib/page";
@@ -38,30 +39,38 @@ export const Rounds = ({ route, id, intro, load, onDone, children, cta = "Start 
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState(null);
   const [log, setLog] = useState([]);
+  const answered=useRef(false),finished=useRef(false),loading=useRef(false);
   const score = log.filter((x) => x.ok).length;
   const q = qs[i];
 
   const start = async () => {
+    if(loading.current)return;
+    loading.current=true;
     setState("loading");
     try {
-      const list = await load();
+      const list = cleanQuestions(await load());
       if (!list?.length) throw new Error("empty");
       setQs(list);
       setI(0);
       setPicked(null);
       setLog([]);
+      answered.current=false;finished.current=false;
       setState("play");
     } catch {
       setState("error");
-    }
+    }finally{loading.current=false;}
   };
   const answer = (idx) => {
-    if (picked != null) return;
+    if (answered.current||picked!=null||!q||idx<0||idx>=q.options.length)return;
+    answered.current=true;
     setPicked(idx);
     setLog((l) => [...l, { topic: q.topic, ok: idx === q.answer }]);
   };
   const next = () => {
+    if(!answered.current||finished.current||picked==null)return;
+    answered.current=false;
     if (i + 1 >= qs.length) {
+      finished.current=true;
       add(id, score, qs.length);
       onDone?.(log);
       setState("done");
