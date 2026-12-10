@@ -16,6 +16,24 @@ import { PageHead } from "@/components/Page";
 const TABS = [["videos", "Videos"], ["screenshots", "Screenshots"], ["artwork", "Artwork"]];
 const STEP = 24;
 
+function OfficialArchive({ artworkOnly = false }) {
+  const [pack, setPack] = useState("artwork-wallpapers");
+  const [limit, setLimit] = useState(STEP);
+  const options = [["artwork-wallpapers", "Wallpapers"], ["ultimate-edition", "Ultimate Edition"], ["vintage-vice-city", "Vintage Vice City"], ["videos", "Character clips"]].filter(([key]) => !artworkOnly || key === "artwork-wallpapers");
+  const assets = officialAssets.filter(a => a.pack === pack);
+  if (!assets.length) return null;
+  const images = assets.filter(a => !a.video).map(a => ({src: officialRef(a.key), alt: a.title, mediaTitle: a.title, mediaWidth: a.width, mediaHeight: a.height}));
+  return <section className="section" aria-label="Original official archive" data-testid="official-local-archive">
+    <SectionHead title="Official media archive" count={assets.length} />
+    <p className="sm soft mb-4">Original Rockstar Games media packs, optimized for browsing. Wallpapers include different aspect ratios.</p>
+    {!artworkOnly && <div className="flex flex-wrap gap-2 mb-5" role="group" aria-label="Archive packs">{options.map(([key,label]) => <button key={key} type="button" className="chip" aria-pressed={key === pack} onClick={() => {setPack(key); setLimit(STEP);}}>{label}</button>)}</div>}
+    {images.length > 0 && <Gallery key={pack} images={images.slice(0,limit)} id="official-archive-gallery" cols="grid-cols-2 md:grid-cols-3 xl:grid-cols-4" feature={false} />}
+    {pack === "videos" && <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">{assets.map(a => <article key={a.key} className="card"><video controls preload="none" playsInline className="w-full aspect-video bg-black" aria-label={a.title} src={rs(officialRef(a.key))} poster={rs(officialRef(a.key.replace(/_video_clip$/, "_01")) || officialRef("official_cover_art_landscape"), 960)} /><div className="card__body"><h3 className="h3 !text-white">{a.title}</h3><span className="xs mute">© Rockstar Games</span></div></article>)}</div>}
+    {images.length > limit && <div className="flex justify-center mt-6"><button type="button" className="btn btn--ghost" onClick={() => setLimit(n => n + STEP)}>Show more ({images.length-limit} left)</button></div>}
+    <p className="xs mute mt-4">All media © Rockstar Games.</p>
+  </section>;
+}
+
 export default function Media({ route }) {
   usePage(route.title, route.theme);
   const { data: off } = useApi("/official");
@@ -90,7 +108,7 @@ export default function Media({ route }) {
               <span className="sm soft" aria-live="polite">{shots.length} {shots.length === 1 ? "match" : "matches"}</span>
             </div>
             {index && <p className="sm soft mb-5" data-testid="media-screenshot-scope">
-              ViceOS indexes {off.gallery.length} screenshots; the complete Rockstar collection lists {index.publisherTotal}.
+              ViceOS indexes {gallery.length} screenshots; the complete Rockstar collection lists {index.publisherTotal}.
               <ReferenceLink href={index.source} target="_blank" rel="noopener noreferrer">Rockstar Games — screenshot gallery</ReferenceLink>
               <ReferenceLink href={index.launchSource} target="_blank" rel="noopener noreferrer">Rockstar Games — Launch Gallery</ReferenceLink>
             </p>}
@@ -128,6 +146,7 @@ export default function Media({ route }) {
             </div>
           </section>
         )}
+        <OfficialArchive artworkOnly={route.only === "artwork"} />
         <div className="flex flex-wrap items-center gap-4 mt-[calc(var(--u)*10)]">
           {route.only && <Link to="/media" className="btn btn--ghost btn--sm" data-testid="media-all-link">All screenshots and videos</Link>}
           <ReferenceLink className="credit" href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">All media © Rockstar Games</ReferenceLink>
