@@ -116,6 +116,8 @@ def write_base(out):
     apply_bus_gym_locations(pins)
     from bottle_shore_editorial import apply_bottle_panels
     apply_bottle_panels(pins)
+    from standout_sighting_editorial import apply_sighting_panels
+    apply_sighting_panels(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -223,6 +225,8 @@ def prepare(out):
     append_observations(dossiers)
     from bottle_shore_editorial import append_bottle_series
     append_bottle_series(dossiers)
+    from standout_sighting_editorial import append_sighting_articles
+    append_sighting_articles(dossiers)
     write(out, "records", dossiers)
 
 

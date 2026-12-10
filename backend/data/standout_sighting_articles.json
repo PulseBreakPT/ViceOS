@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "andrew-nodes-thrax",
+    "pin": "standout-vehicle-049",
+    "title": "The blue Thrax in the residence garage",
+    "note": "The garage is a better check than the colour on its own. In the archived gameplay frame, the blue Thrax sits across the back of a dark garage with several overhead spotlights. Approach the mansion bay from outside and check the named vehicle entry before logging it: the regular Truffade Thrax is a separate catalogue entry.",
+    "source": "playbook"
+  },
+  {
+    "slug": "class-act-comet",
+    "pin": "standout-vehicle-052",
+    "title": "The Comet outside the arched garage",
+    "note": "The photographed Class Act is the dark coupe parked on courtyard paving in front of two broad arched doors. It is not in the closed garage in this sighting. The photographed parking position is more useful than trying to identify it by colour in the deep shadow.",
+    "source": "town"
+  },
+  {
+    "slug": "enforcer-coquette",
+    "pin": "standout-vehicle-053",
+    "title": "A police display car, not a patrol sighting",
+    "note": "The Enforcer shown in Capri has a white body, dark graphics and a rooftop light bar. The circular department display is directly underneath it in the gameplay frame. That is the strongest location clue: merely seeing another Coquette near police buildings does not establish that it is the named Law & Order build.",
+    "source": "town"
+  },
+  {
+    "slug": "black-moth-kamacho",
+    "pin": "standout-vehicle-071",
+    "title": "Recognising the Black Moth at Watson Bay",
+    "note": "The reference frame shows the black off-roader nose-out in a single lit garage bay. The lattice facing and the low indoor light make the roof and the oversized front tyres easier to pick out than trim details. Use that garage cue for the named Black Moth rather than trying to match it to an ordinary Kamacho parked away from the property.",
+    "source": "playbook"
+  },
+  {
+    "slug": "cousin-carlos-akane",
+    "pin": "standout-vehicle-085",
+    "title": "The pizzeria’s delivery Akane",
+    "note": "This compact Declasse is the one with the pizza shop’s roof sign, not the differently decorated Akane seen in another Key Lento garage. The gameplay guide shows the car beside Cousin Carlo’s pizzeria; in the night reference the lit shop sign is visible before the car itself is easy to make out.",
+    "source": "carlogameplay"
+  },
+  {
+    "slug": "buckingham-maverick",
+    "pin": "vehicle-spawn-174",
+    "title": "An open-airfield sighting",
+    "note": "The field reference documents a Maverick with dark paint and a diagonal side stripe, on skids within broad white airfield markings. It is a useful recognition angle for the cabin and skid gear. The frame records one parked aircraft, not a timetable, spawn guarantee, or new acquisition method.",
+    "source": "frame"
+  },
+  {
+    "slug": "classique-stallion-68",
+    "pin": "vehicle-spawn-257",
+    "title": "A parked 1968 Stallion sighting",
+    "note": "A period Stallion can be hard to pick out against the other old coupes in traffic. The reference here shows its squared nose and long bonnet clearly: a pale example is parked beside the windows of a dark-sided building, on a gravel lane. Treat the frame as a documented sighting rather than an unlock or permanent spawn.",
+    "source": "frame"
+  }
+]
