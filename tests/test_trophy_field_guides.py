@@ -34,7 +34,7 @@ class TrophyFieldGuidesTests(unittest.TestCase):
         self.assertNotIn("trophies/hidden-20", added)
         self.assertFalse(add_trophy_and_range_guides(synthetic))
         self.assertEqual(synthetic[RANGE_GUIDE]["sections"][0], dossier["sections"][0])
-        self.assertEqual(len(synthetic[RANGE_GUIDE]["sections"][-1]["blocks"]), 3)
+        self.assertEqual(len(synthetic[RANGE_GUIDE]["sections"][-1]["blocks"]), 5)
         self.assertEqual(sum(synthetic[key]["sections"][0]["spoiler"] for key in added
                              if key.startswith("trophies/")), 5)
         for key in added:

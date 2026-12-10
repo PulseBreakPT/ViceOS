@@ -81,14 +81,15 @@ def add_trophy_and_range_guides(dossiers, rows=None):
         name = "Griffin" if row["name"].startswith("Griffin ") else "Rodgers Ranch"
         by_venue.setdefault(name, []).append({
             "title": row["name"].removeprefix(name + " "),
-            "text": "Watch this course’s recorded run.",
-            "claim_source": clip(row),
+            "meta": f"{row['offset'] // 60}:{row['offset'] % 60:02}",
         })
     if set(by_venue) != {"Griffin", "Rodgers Ranch"} or any(len(v) != 6 for v in by_venue.values()):
         raise ValueError("Incomplete range guide roster")
     section = {"title": anchor, "spoiler": False, "blocks": [
-        {"t": "p", "text": "A Griffin result is timed; a Rodgers Ranch result is points-based. In the Griffin list, the third tier can be called Advanced or Master depending on the course. Rodgers lists four tiers per course. Find the missing tier in the game’s Shooting Ranges menu before choosing a course below.", "claim_source": ref},
-        *[{"t": "list", "title": venue, "track": False, "items": choices} for venue, choices in by_venue.items()],
+        {"t": "p", "text": "A Griffin result is timed; a Rodgers Ranch result is points-based. In the Griffin list, the third tier can be called Advanced or Master depending on the course. Rodgers lists four tiers per course. Find the missing tier in the game’s Shooting Ranges menu, then use the chapter times below in the video embedded in the linked walkthrough. The matching map marker links straight to its chapter.", "claim_source": ref},
+        *[block for venue, choices in by_venue.items() for block in (
+            {"t": "sub", "text": venue}, {"t": "list", "track": False, "items": choices}
+        )],
     ]}
     previous = [s for s in guide["sections"] if s["title"] == anchor]
     if previous and previous != [section]:
