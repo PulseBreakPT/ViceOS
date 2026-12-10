@@ -6,8 +6,6 @@ const marker = "viceos-official:";
 export const officialRef = (key) => index[key] ? marker + key : null;
 const aliases = {
   gtavi_official_cover_art_landscape: "official_cover_art_landscape",
-  jason_lucia_lock_and_load_landscape: "jason_and_lucia_lock_and_load_landscape",
-  jason_lucia_rooftop_landscape: "jason_and_lucia_rooftop_landscape",
 };
 function keyFor(src) {
   if (typeof src !== "string") return null;
@@ -17,11 +15,12 @@ function keyFor(src) {
   if (!["www.rockstargames.com", "rockstargames.com", "media-rockstargames-com.akamaized.net"].includes(u.hostname)) return null;
   if (!/^\/VI\/(?:_next\/static\/media\/|downloads\/)/i.test(u.pathname)) return null;
   const key = u.pathname.split("/").pop().split(".")[0].toLowerCase();
-  return aliases[key] || key;
+  return /\.mp4$/i.test(u.pathname) ? key : aliases[key] || key;
 }
 export function localMedia(src, width = 1280) {
   const item = index[keyFor(src)];
   if (!item) return null;
+  if (item.video && typeof src === "string" && !src.startsWith(marker) && !/\.mp4(?:[?#]|$)/i.test(src)) return null;
   if (item.video) return root + item.video;
   const widths = Object.keys(item.variants).map(Number).sort((a,b) => a-b);
   const selected = widths.find(w => w >= width) || widths[widths.length-1];
