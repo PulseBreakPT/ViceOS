@@ -25,6 +25,8 @@
 }
 .card.pwa-install:has([data-install-steps="open"]) { border-radius: calc(var(--radius) + 7px); }
 .pwa-install .pwa-install-minimize, .pwa-install .pwa-install-pill { width: 44px; height: 44px; }
+.pwa-install .pwa-install-pill { background-color: transparent; }
+.pwa-install .pwa-install-pill:hover { background-color: color-mix(in srgb, var(--accent-2) 14%, transparent); }
 .pwa-install .btn { --btn-h: 44px; padding-inline: 13px; font-size: 13px; }
 .pwa-install-card #pwa-home-steps { grid-column: 1/-1; padding: 5px 7px 7px; max-height: 48dvh; overflow-y: auto; }
 .pwa-install button:focus-visible { outline: 2px solid var(--cream); outline-offset: -3px; }
