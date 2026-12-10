@@ -1,47 +1,14 @@
-/* Art-led pages. Keep backdrop compositing on floating controls, off the card grid. */
-:root {
-  --rim: inset 0 1px 0 #ffffff63, inset 0 0 0 1px #ffffff1f, inset 0 -1px 0 #ffffff14;
-  --lens: linear-gradient(155deg, #ffffff29, transparent 44%, #fff1) #12112694;
-  --floating: var(--rim), 0 8px 26px #03021140;
-  --glass-filter: saturate(165%) blur(20px);
-}
+/* Art-led pages. The original, solid navigation surfaces are defined by the site theme. */
 .header.wrap { padding-inline: clamp(16px, 3.6vw, 90px); }
 .header .mark, .menu .mark { font-weight: 900; letter-spacing: -.09em; color: white; }
 .mark small { color: white; letter-spacing: .09em; font-size: .44em; }
-.header > div, .glass, .dock, .audio-bar, .choice-picker__menu, .story-tiles__go,
-.sheet, .dialog, .to-top.icon-btn {
-  background: var(--lens);
-  box-shadow: var(--floating);
-  -webkit-backdrop-filter: var(--glass-filter);
-  backdrop-filter: var(--glass-filter);
-}
-.header > div { padding: 5px; border-radius: 99px; gap: 4px; --btn-h: 44px; }
-.header .icon-btn, .burger { color: white; background: transparent; box-shadow: none; border-radius: 50%; }
-.header :is(.icon-btn,.burger):hover { background: #ffffff24; }
-.burger i { width: 22px; height: 3px; border-radius: 3px; }
-.header .btn { margin-inline: 4px; }
-.btn { box-shadow: inset 0 1px #ffffff70, inset 0 -2px #16093014; font-weight: 600; }
-.btn--ghost, .choice-picker__trigger.select, .search__input, .hit, .check, .icon-btn {
-  background-color: color-mix(in srgb, var(--t-750) 82%, white 9%);
-  box-shadow: inset 0 1px #ffffff30, inset 0 0 0 1px #ffffff10;
-  color: #fff;
-}
-.btn--ghost:hover, .choice-picker__trigger.select:hover { background-color: var(--t-550); }
-.btn--ghost[aria-pressed=true] { background: var(--cream); color: var(--ink); }
-.menu, .search {
-  background: radial-gradient(ellipse at 90% 0%, #8d43704d, transparent 64%), #0c0d1bee;
-}
-.sheet, .dialog, .choice-picker__menu { background-color: #111124ef; }
 .menu-nav a, .menu-nav button { letter-spacing: .012em; }
 .menu-nav .is-active { color: #ffb7cb; }
 .card, .text-catalogue-row {
-  background: linear-gradient(145deg, #ffffff0d, transparent 55%), color-mix(in srgb, var(--t-750) 86%, #100e20);
   border-radius: clamp(16px, 1.6vw, 26px);
-  box-shadow: inset 0 1px #ffffff20, 0 8px 28px #04041724;
 }
 .card__body, .vehicle-card__body { padding: clamp(16px, 1.6vw, 26px); }
 .card__body .d3, .vehicle-card__title { letter-spacing: .012em; line-height: 1.06; }
-.card--hover:hover { box-shadow: var(--rim), 0 14px 35px #04031159; }
 .head { isolation: isolate; }
 .head:not(.page-head) { padding-block: clamp(14px, 3vw, 58px); }
 .head::before {
@@ -83,7 +50,7 @@
 .premiere__platforms { text-align: right; }
 .premiere__platforms strong { font-size: clamp(13px, 1.1vw, 20px); }
 .premiere__bar p { font-size: clamp(11px, .88vw, 15px); color: #dfd9f2; margin: .25rem 0 0; }
-.premiere__bar .btn { --btn-h: clamp(48px, 4.2vw, 62px); box-shadow: var(--rim), 0 5px 28px #ff8caf2b; }
+.premiere__bar .btn { --btn-h: clamp(48px, 4.2vw, 62px); }
 .premiere__next {
   display: grid; place-items: center; width: 60px; height: 52px;
   color: #ffbaca; background: none; border: 0; cursor: pointer;
@@ -105,7 +72,7 @@
 .story-tiles .d4 { color: white; }
 .story-tiles__go {
   position: absolute; top: 48%; transform: translateY(-50%); display: grid; place-items: center;
-  width: 56px; height: 56px; color: white; border-radius: 50%;
+  width: 56px; height: 56px; color: white; background: var(--t-800); border-radius: 50%;
 }
 @media (min-aspect-ratio: 2/1) {
   .premiere__stage picture, .premiere__bar { width: min(100%, calc((100svh - var(--header-h) - 134px) * 2.37)); }
@@ -130,7 +97,6 @@
   html:not([data-motion="off"]) .story-tiles img { transition: transform .85s var(--ease), opacity .4s; }
   html:not([data-motion="off"]) .story-tiles a:is(:hover,:focus-visible) img { transform: scale(1.06); }
 }
-@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
-  :root { --lens: #171629; --glass-filter: none; }
+@media (forced-colors: active) {
   .head__title .w > span, .premiere__guide h2, [data-testid="detail-title"] { color: var(--cream); background: none; }
 }
