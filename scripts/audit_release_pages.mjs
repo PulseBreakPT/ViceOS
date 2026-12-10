@@ -2,7 +2,7 @@
 // sizes. It does not redistribute data, perform mutations or click game actions.
 import { existsSync, statSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { resolve, extname, sep, dirname } from "node:path";
+import { resolve, sep, dirname } from "node:path";
 import { createRequire } from "node:module";
 import { performance } from "node:perf_hooks";
 
@@ -71,6 +71,7 @@ try{
           if(wrapper?.getAttribute("data-resolved-path")!==path)return false;
           if(wrapper.querySelector(blockers))return true;
           if(!wrapper.querySelector("h1"))return false;
+          if(wrapper.querySelector("[data-testid=\"detail-page\"]")&&wrapper.querySelector("[data-testid=\"detail-loading\"]"))return false;
           if(wrapper.querySelector('[data-testid="page-loading"],[data-testid="sheet-loading"],[data-testid="detail-loading"],[data-testid="map-loading"]'))return false;
           if(template==="catalog"&&/Loading/i.test(wrapper.querySelector('[data-testid="catalog-result-count"]')?.textContent||"Loading"))return false;
           return true;
