@@ -181,7 +181,7 @@ a.tick__name:hover { text-decoration: underline; text-underline-offset: 3px; }
 .sec-head { display: flex; align-items: center; gap: calc(var(--u) * 4); margin-bottom: calc(var(--u) * 5); }
 .sec-head > h2 { flex: 0 1 auto; min-width: 0; }
 .sec-head__rule { flex: 1 1 0; min-width: 0; height: 1px; background: linear-gradient(90deg, var(--t-550), transparent); transform-origin: left; }
-.sec-head[data-rv] .sec-head__rule { transform: scaleX(0); }
+.sec-head[data-rv] .sec-head__rule { transform: none; }
 .sec-head[data-rv="in"] .sec-head__rule { transform: none; transition: transform 1.2s var(--ease) calc(var(--rd, 0ms) + .15s); }
 .route-card { height: 100%; justify-content: space-between; gap: calc(var(--u) * 7); padding: calc(var(--u) * 5); text-decoration: none; }
 .route-card--small { gap: calc(var(--u) * 3); }
@@ -258,10 +258,10 @@ a.tick__name:hover { text-decoration: underline; text-underline-offset: 3px; }
     -webkit-text-stroke: 1px color-mix(in srgb, var(--accent-2) 24%, transparent); -webkit-mask-image: linear-gradient(180deg, #000 8%, transparent 94%); mask-image: linear-gradient(180deg, #000 8%, transparent 94%);
     animation: ghost-in 1.9s var(--ease) both; }
 @keyframes ghost-in { from { opacity: 0; } }
-.head > h1.split { animation-name: fade-in; animation-duration: .5s; }
+.head > h1.split { animation-name: readable-enter; animation-duration: .35s; }
 .split .w { display: inline-block; max-width: 100%; overflow: hidden; vertical-align: top; padding: .12em 0 .05em; margin: -.12em 0 -.05em; }
 .split .w > span { display: block; overflow-wrap: anywhere; transform-origin: 0 100%; animation: word-in 1.05s var(--ease) both; animation-delay: calc(var(--w, 0) * 75ms + 60ms); }
-@keyframes word-in { from { transform: translate3d(0, 114%, 0) rotate(5deg); } }
+@keyframes word-in { from { transform: translate3d(0, 4px, 0); } to { transform: none; } }
 .notice .status i, .head .status i { position: relative; }
 .notice .status i::after, .head .status i::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: currentColor; animation: pulse-ring 2.6s ease-out infinite; }
 
@@ -749,7 +749,7 @@ button.chip--wrapping svg { flex: none; }
 /* Official archive imagery: existing layout and typography, with a theme-aware edge fade. */
 .official-media-head { isolation: isolate; min-height: clamp(12rem, 27vw, 22rem); padding: clamp(1.25rem, 4vw, 3.5rem) clamp(.75rem, 3vw, 2rem); display: flex; flex-direction: column; justify-content: center; }
 .official-media-head::after { content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; border-radius: var(--radius); background-image: linear-gradient(90deg, var(--t-800) 0%, transparent 18%, transparent 82%, var(--t-800) 100%), linear-gradient(180deg, rgba(0,0,0,.42), rgba(0,0,0,.72) 58%, var(--t-800) 100%), var(--scene); background-size: cover; background-position: center; }
-.official-media-head .head__title, .official-media-head .head__lead { text-shadow: 0 2px 12px rgba(0,0,0,.7); }
+.official-media-head .head__title, .official-media-head .head__lead { text-shadow: none; }
 @media (max-width: 640px) { .official-media-head { min-height: 12rem; padding-inline: .75rem; } .official-media-head::after { background-position: center; } }
 
 /* Map keeps its full-screen canvas; the page banner blends behind the toolbar without intercepting gestures. */
