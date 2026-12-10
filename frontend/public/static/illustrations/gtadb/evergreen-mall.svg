@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+<title id="title">Evergreen Mall locator</title><desc id="desc">Evergreen Mall schematic relative to Evergreen Mall Sign, Arrow Gas Station and Thundergolf. No roads or distances.</desc>
+<defs><linearGradient id="depth" x2="1" y2="1"><stop stop-color="#1b2445"/><stop offset="1" stop-color="#30264e"/></linearGradient><pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0V31" stroke="#ada7e1" stroke-opacity=".16" fill="none"/></pattern></defs>
+<rect width="720" height="360" fill="url(#depth)"/><rect x="34" y="106" width="310" height="210" rx="14" fill="#121831"/><rect x="34" y="106" width="310" height="210" rx="14" fill="url(#grid)" stroke="#68618e"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="45" fill="#c6c2f4" font-size="21">Waning Sands</text><text x="34" y="81" fill="#fbe8b6" font-size="30" font-weight="750">EVERGREEN MALL</text>
+<path d="M318 139v-17m-5 5 5-5 5 5" stroke="#bdb9ec" fill="none" stroke-width="2"/><text x="318" y="155" text-anchor="middle" fill="#c6c2f4" font-size="13">N</text>
+<circle cx="71.5" cy="254.0" r="12" fill="#c6c2f4" stroke="#121831" stroke-width="1"/>
+<text x="71.5" y="259.0" text-anchor="middle" fill="#171c34" font-size="15" font-weight="750">2</text>
+<circle cx="210.3" cy="181.0" r="12" fill="#c6c2f4" stroke="#121831" stroke-width="1"/>
+<text x="210.3" y="186.0" text-anchor="middle" fill="#171c34" font-size="15" font-weight="750">3</text>
+<circle cx="306.5" cy="158.7" r="12" fill="#c6c2f4" stroke="#121831" stroke-width="1"/>
+<text x="306.5" y="163.7" text-anchor="middle" fill="#171c34" font-size="15" font-weight="750">4</text>
+<circle cx="194.0" cy="263.3" r="19" stroke="#f6d79d" stroke-width="2" fill="none"/>
+<circle cx="194.0" cy="263.3" r="14" fill="#f6d79d" stroke="#121831" stroke-width="1"/>
+<text x="194.0" y="268.3" text-anchor="middle" fill="#171c34" font-size="15" font-weight="750">1</text>
+<text x="376" y="146" fill="#f6d79d" font-size="20" font-weight="700">1</text><text x="406" y="146" fill="#f6d79d" font-size="21">Evergreen Mall</text>
+<text x="376" y="191" fill="#c6c2f4" font-size="20" font-weight="700">2</text><text x="406" y="191" fill="#c6c2f4" font-size="21">Evergreen Mall Sign</text>
+<text x="376" y="236" fill="#c6c2f4" font-size="20" font-weight="700">3</text><text x="406" y="236" fill="#c6c2f4" font-size="21">Arrow Gas Station</text>
+<text x="376" y="281" fill="#c6c2f4" font-size="20" font-weight="700">4</text><text x="406" y="281" fill="#c6c2f4" font-size="21">Thundergolf</text>
+<text x="34" y="342" fill="#c6c2f4" font-size="14">Schematic reference · Adapted from GTADB / GTA VI Landmarks Data</text></g></svg>

@@ -539,5 +539,165 @@
     "alt": "Turquoise map pin carrying a question mark",
     "caption": "Community map symbol for random events. A marker is not a guarantee that an encounter is active.",
     "sha256": "9acda0d01839f960d281cf5a9415d100203efeec01c23232991e49ebbb77b867"
+  },
+  {
+    "key": "landmarks/vice-museum-of-art-l85",
+    "name": "Vice Museum of Art",
+    "asset": "gtadb/vice-museum-of-art.svg",
+    "kind": "locator",
+    "source_id": "L85",
+    "alt": "Vice Museum of Art schematic relative to Crayshaw Park, Museum Sculpture and Dystopia Gallery.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "00a1b671d86f4b84c4e9a03868f3c1830567e7c15624827bd09017e99f24400f",
+    "source_rows": [
+      "L85",
+      "L428",
+      "L1865",
+      "L5132"
+    ],
+    "wayfinding": {
+      "title": "Museum or gallery?",
+      "note": "In the community map, Crayshaw Park sits just east of the museum marker. The outdoor museum sculpture is separately marked to the southeast; Dystopia Gallery on Barlow Street is farther south and is a different destination."
+    }
+  },
+  {
+    "key": "landmarks/elliott-design-museum-l38",
+    "name": "Elliott Design Museum",
+    "asset": "gtadb/elliott-design-museum.svg",
+    "kind": "locator",
+    "source_id": "L38",
+    "alt": "Elliott Design Museum schematic relative to Ocean View Hotel, Seven Seas Seafood and Boardwalk.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "e7a0e4a95a948f1b73ad31034ebf8c256ebedbef213136129e27e6bb4c054002",
+    "source_rows": [
+      "L38",
+      "L36",
+      "L4845",
+      "L40"
+    ],
+    "wayfinding": {
+      "title": "Use the Shore Drive references",
+      "note": "Start with the three named Shore Drive reference points: Ocean View Hotel is northwest of the museum marker, Seven Seas Seafood is nearly due west, and the Boardwalk reference is farther southwest."
+    }
+  },
+  {
+    "key": "landmarks/capri-city-jackals-stadium-l1064",
+    "name": "Capri City Jackals Stadium",
+    "asset": "gtadb/capri-city-jackals-stadium.svg",
+    "kind": "locator",
+    "source_id": "L1064",
+    "alt": "Capri City Jackals Stadium schematic relative to Capri Footbridge, Xero Gas Station and Capri Welcome Sign.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "c3f2a0f1a2764fa34a84b7d1e48ed0f376b0b4d7aab9fa74aaf99da0de2c21f6",
+    "source_rows": [
+      "L1064",
+      "L1726",
+      "L1619",
+      "L1615"
+    ],
+    "wayfinding": {
+      "title": "Three cues on the Capri map",
+      "note": "The stadium marker sits east of the Xero station and southeast of the footbridge. The town welcome sign is farther south than both the stadium and the station, so it is a separate reference when approaching Capri."
+    }
+  },
+  {
+    "key": "landmarks/henry-j-edwards-airport-l1561",
+    "name": "Henry J Edwards Airport",
+    "asset": "gtadb/henry-j-edwards-airport.svg",
+    "kind": "locator",
+    "source_id": "L1561",
+    "alt": "Henry J Edwards Airport schematic relative to Bobcat Creek, Tola Bay and Experimental Home.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "db385896d1e4d24d8b3a7ee8a5f7e082ff8844f76f0d538f42f579e04d82f027",
+    "source_rows": [
+      "L1561",
+      "L4473",
+      "L3440",
+      "L430"
+    ],
+    "wayfinding": {
+      "title": "Distinguish the airport from Bobcat Key",
+      "note": "The airport marker lies between Tola Bay to the north and Bobcat Creek to the south. The Experimental Home marker is much farther west on Bobcat Key; the diagram does not identify a runway entrance or a surface route between them."
+    }
+  },
+  {
+    "key": "landmarks/evergreen-mall-l163",
+    "name": "Evergreen Mall",
+    "asset": "gtadb/evergreen-mall.svg",
+    "kind": "locator",
+    "source_id": "L163",
+    "alt": "Evergreen Mall schematic relative to Evergreen Mall Sign, Arrow Gas Station and Thundergolf.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "447246c7790380ccfe255984265b8a5724b231a1ce4ef12c244a8b84fd569593",
+    "source_rows": [
+      "L163",
+      "L549",
+      "L161",
+      "L158"
+    ],
+    "wayfinding": {
+      "title": "The sign and the mall are separate",
+      "note": "The Evergreen Mall sign is west of the mall marker. Arrow Gas Station is north and slightly east of the mall, and Thundergolf is farther northeast. The sign is a wayfinding cue, not the location of the mall itself."
+    }
+  },
+  {
+    "key": "landmarks/cipher-mall-l677",
+    "name": "Cipher Mall",
+    "asset": "gtadb/cipher-mall.svg",
+    "kind": "locator",
+    "source_id": "L677",
+    "alt": "Cipher Mall schematic relative to Core Software, Rockridge Blood Center and Rewind Video.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "503715d3dc61bbb8f6b5b272c875ae9b0e4a2b3e5010ccd94aec8a0caa14527c",
+    "source_rows": [
+      "L677",
+      "L1101",
+      "L199",
+      "L3762"
+    ],
+    "wayfinding": {
+      "title": "Recognise the Rockridge cluster",
+      "note": "The Core Software marker is just north of the mall in Rockridge. The Blood Center is southwest of the mall and Rewind Video is northwest. These nearby points establish the cluster without implying which buildings can be entered."
+    }
+  },
+  {
+    "key": "landmarks/crossroad-park-minimall-l615",
+    "name": "Crossroad Park Minimall",
+    "asset": "gtadb/crossroad-park-minimall.svg",
+    "kind": "locator",
+    "source_id": "L615",
+    "alt": "Crossroad Park Minimall schematic relative to Whiz, Game Horde and Gellhorn Roadhouse.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "17a69c12a736da147787abad8618e0c877c593fabffb629315985c2413618d8e",
+    "source_rows": [
+      "L615",
+      "L2019",
+      "L1107",
+      "L1383"
+    ],
+    "wayfinding": {
+      "title": "Minimall or Roadhouse?",
+      "note": "The map separates the minimall from Gellhorn Roadhouse, which is southeast of it. Whiz is southwest of the minimall marker, with Game Horde farther south. The markers do not specify operating hours, interiors or services."
+    }
+  },
+  {
+    "key": "landmarks/bocamar-bridge-l317",
+    "name": "Bocamar Bridge",
+    "asset": "gtadb/bocamar-bridge.svg",
+    "kind": "locator",
+    "source_id": "L317",
+    "alt": "Bocamar Bridge schematic relative to Bocamar Bay, Mason’s Shrimp Shack and Gowing Railroad Bridge.",
+    "caption": "Original ViceOS locator made from reported map points. It shows relative positions, not routes or entrances, and is not a game screenshot.",
+    "sha256": "6ed7862346aa207965a099c2f81488945ba192e662a5835e95ed851ab12941b7",
+    "source_rows": [
+      "L317",
+      "L2620",
+      "L943",
+      "L597"
+    ],
+    "wayfinding": {
+      "title": "Do not confuse the two bridges",
+      "note": "Bocamar Bridge is northeast of the Bocamar Bay marker. The Gowing Railroad Bridge is further southwest, while Mason’s Shrimp Shack is southeast of the Bocamar crossing. The graphic does not establish a driving route or direction of travel."
+    }
   }
 ]

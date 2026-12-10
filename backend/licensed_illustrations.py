@@ -50,6 +50,14 @@ PLACEMENTS = {
     "landmarks/lighthouse-l1362": ("hq/landmark.svg", "landmark"),
     "secrets/arthur-morgan-plushie-easter-egg-188": ("hq/easter-egg.svg", "easter-egg"),
     "activities/event": ("hq/random-event.svg", "random-event"),
+    "landmarks/vice-museum-of-art-l85": ("gtadb/vice-museum-of-art.svg", "L85"),
+    "landmarks/elliott-design-museum-l38": ("gtadb/elliott-design-museum.svg", "L38"),
+    "landmarks/capri-city-jackals-stadium-l1064": ("gtadb/capri-city-jackals-stadium.svg", "L1064"),
+    "landmarks/henry-j-edwards-airport-l1561": ("gtadb/henry-j-edwards-airport.svg", "L1561"),
+    "landmarks/evergreen-mall-l163": ("gtadb/evergreen-mall.svg", "L163"),
+    "landmarks/cipher-mall-l677": ("gtadb/cipher-mall.svg", "L677"),
+    "landmarks/crossroad-park-minimall-l615": ("gtadb/crossroad-park-minimall.svg", "L615"),
+    "landmarks/bocamar-bridge-l317": ("gtadb/bocamar-bridge.svg", "L317"),
 }
 
 
@@ -71,6 +79,14 @@ WAYFINDING_ROWS = {
     "landmarks/starlet-motel-l304": ('L304', 'L308', 'L4079', 'L305'),
     "landmarks/easy-inn-motel-l309": ('L309', 'L310', 'L316', 'L413'),
     "landmarks/x-hotel-l565": ('L565', 'L2445', 'L2446', 'L2424'),
+    "landmarks/vice-museum-of-art-l85": ('L85', 'L428', 'L1865', 'L5132'),
+    "landmarks/elliott-design-museum-l38": ('L38', 'L36', 'L4845', 'L40'),
+    "landmarks/capri-city-jackals-stadium-l1064": ('L1064', 'L1726', 'L1619', 'L1615'),
+    "landmarks/henry-j-edwards-airport-l1561": ('L1561', 'L4473', 'L3440', 'L430'),
+    "landmarks/evergreen-mall-l163": ('L163', 'L549', 'L161', 'L158'),
+    "landmarks/cipher-mall-l677": ('L677', 'L1101', 'L199', 'L3762'),
+    "landmarks/crossroad-park-minimall-l615": ('L615', 'L2019', 'L1107', 'L1383'),
+    "landmarks/bocamar-bridge-l317": ('L317', 'L2620', 'L943', 'L597'),
 }
 RACEWAY_VIDEO = "https://www.youtube.com/watch?v=4udwRnNKGk8"
 
