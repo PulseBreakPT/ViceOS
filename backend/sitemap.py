@@ -121,6 +121,8 @@ for _slug, _title, _kw in [("beginners-guide", "Beginner's Guide", {}), ("gear",
         "health": "Read the health bar and distinguish recovery items from temporary buffs.",
         "hud": "Read status symbols and adjust the minimap, GPS, captions and HUD visibility.",
         "focus": "Read the Focus meter, build the character stat and adjust the activation input.",
+        "aircraft": "Find the Dodo and Maverick at Southwind, check flight controls and choose a landing surface.",
+        "enterable-buildings": "Find documented walk-in shops and distinguish an open interior from a map marker.",
         "pc-version": "Rockstar lists PS5 and Xbox Series X|S. See how streaming differs from running GTA VI natively on a PC.",
     }
     sheet(f"/guides/{_slug}", _title, "guides", "guide", guide_leads.get(_slug, ""), **_kw)
