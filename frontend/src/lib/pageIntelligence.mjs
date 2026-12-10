@@ -94,7 +94,7 @@ export function routeDistance(start,pins){
 // distance only; it has no road graph, traffic or measured travel time.
 export function planPins(start,pins){
   if(!Array.isArray(start)||start.length!==2||!start.every(Number.isFinite))return [];
-  const pool=pins.filter(p=>Array.isArray(p)&&Number.isFinite(p[2])&&Number.isFinite(p[3])).sort((a,b)=>cmp(String(a[0]),String(b[0])));
+  const pool=pins.filter(p=>Array.isArray(p)&&Number.isFinite(p[2])&&Number.isFinite(p[3])).sort((a,b)=>cmp(String(b[0]),String(a[0])));
   const out=[];let current=start;
   while(pool.length){
     let best=0,dist=Infinity;
