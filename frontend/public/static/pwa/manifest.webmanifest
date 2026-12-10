@@ -1,0 +1,17 @@
+{
+  "id": "/ViceOS/",
+  "name": "ViceOS — GTA VI Companion",
+  "short_name": "ViceOS",
+  "description": "Open the Leonida map, guides and your saved progress from your home screen. An unofficial GTA VI fan project.",
+  "start_url": "/ViceOS/",
+  "scope": "/ViceOS/",
+  "display": "standalone",
+  "background_color": "#0c0d1b",
+  "theme_color": "#0c0d1b",
+  "lang": "en",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

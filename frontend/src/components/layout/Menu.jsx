@@ -8,6 +8,7 @@ import { usePrefs } from "@/lib/store";
 import { resolve, tid, useManifest } from "@/lib/routes";
 import { Mark } from "@/components/layout/Header";
 import { PlatformToggle } from "@/components/kit";
+import { InstallMenuAction } from "@/components/layout/InstallPromotion";
 
 const SubNav = ({ entries, meta, pathname, onPick, className = "", prefix, id }) => (
   <ul id={id} className={`menu-list ${className}`} data-testid={`${prefix}-list`}>
@@ -96,6 +97,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus }) => {
               </button>
               <PlatformToggle />
               <Link to="/sitemap" onClick={close} className="chip" data-testid="menu-sitemap-link">All pages</Link>
+              <InstallMenuAction />
             </div>
             <p className="xs mute max-w-[70ch] pb-[calc(var(--u)*10)] m-0">
               Unofficial fan project. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Preferences, favorites and progress stay on this device.
