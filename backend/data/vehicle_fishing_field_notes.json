@@ -1,0 +1,53 @@
+{
+  "pins": [
+    {
+      "id": "fishing-005",
+      "name": "Hotspot - Stoplight Parrotfish",
+      "before": "",
+      "body": "The archive frame here names Stoplight Parrotfish on the catch HUD beside a wooden jetty. It is evidence of the species, not proof this is Cal’s specific objective spot; the first Cal challenge uses its own active marker west of Key Lento.",
+      "evidence": "frame"
+    },
+    {
+      "id": "fishing-010",
+      "name": "Hotspot - Atlantic Spadefish",
+      "before": "",
+      "body": "The catch HUD identifies Atlantic Spadefish, but the same frame is also attached to the southern Spadefish marker. Treat this as a separate community search point rather than using the image to identify the precise casting spot or Cal’s challenge marker.",
+      "evidence": "frame"
+    },
+    {
+      "id": "fishing-014",
+      "name": "Hotspot - Common Snook",
+      "before": "",
+      "body": "Use this east-coast marker as a search lead. The referenced gameplay chapter shows how to identify a landed Common Snook. The cropped archive image does not show enough of the catch label or coastline to establish this exact point.",
+      "evidence": "video"
+    },
+    {
+      "id": "fishing-021",
+      "name": "Hotspot - Red Lionfish",
+      "before": "",
+      "body": "The wide striped fins are a useful way to recognize the fish in the footage, not a coordinate check. The linked chapter is a Red Lionfish catch example; the marked spot is a community lead, not a guaranteed location.",
+      "evidence": "video"
+    },
+    {
+      "id": "fishing-036",
+      "name": "Hotspot - Atlantic Spadefish",
+      "before": "Part of Cal's fishing quest.",
+      "body": "The project’s capture frame is shared with the separate northern Spadefish marker, so it cannot identify either exact cast.",
+      "evidence": "cal"
+    }
+  ],
+  "essays": [
+    {
+      "id": "activities/fishing",
+      "title": "Read the prompt before reeling",
+      "body": "The fishing tutorial distinguishes the hook prompt from the earlier lure movement. After hooking, watch for the fish’s fight-and-rest cycle: reel in the quiet interval and stop while it is pulling. Open Leonida documents this as a line-tension mechanic, not a requirement to use more expensive tackle.",
+      "evidence": "open"
+    },
+    {
+      "id": "animals/atlantic-spadefish-fish",
+      "title": "Two markers, one shared reference frame",
+      "body": "The northern and southern community markers currently use a byte-identical image with Atlantic Spadefish on its catch HUD. It confirms the label in that example, not that the fish was captured at both mapped coordinates. Use Cal’s own active objective marker if you are following the dare.",
+      "evidence": "asset"
+    }
+  ]
+}

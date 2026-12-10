@@ -18,7 +18,7 @@ class ChallengeFieldGuides(unittest.TestCase):
         identities = {("challenges", row["slug"]) for row in upstream["entries"]}
         originals = copy.deepcopy(self.local)
         new = stage_challenge_guides(self.local)
-        self.assertEqual(len(new), 43)
+        self.assertEqual(len(new), 50)
         self.assertLessEqual(new, identities)
         self.assertEqual({key: self.local[key] for key in originals}, originals)
         for key in new:

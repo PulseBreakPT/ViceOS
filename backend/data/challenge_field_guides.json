@@ -342,5 +342,61 @@
     "title": "Reserve time to travel between venues",
     "text": "Choose an event before starting at all three venues: Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway. The run is one win per venue during a single game day, with no reset after the first win. Use the harder course first if you need warm-up attempts.",
     "evidence": "races"
+  },
+  {
+    "slug": "wheelie",
+    "name": "Wheelie",
+    "locus": "Vehicle 2",
+    "title": "One wheelie, not four short ones",
+    "text": "The Vehicle card checks a quarter-mile (0.4 km) in one uninterrupted wheelie on an in-game motorbike. The distance is not accumulated between attempts. Check the completion pop-up before changing bikes or moving to the next challenge.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "throttled",
+    "name": "Throttled",
+    "locus": "Vehicle 4",
+    "title": "Sustained speed versus peak speed",
+    "text": "The in-game speed threshold is above 100 mph for two continuous miles. Briefly crossing the threshold does not complete it, and separate runs do not add up. The walkthrough demonstrates a qualifying run in the Waning Sands area; this is a distance test, not the Top Speed card.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "drawbridge-jump",
+    "name": "Drawbridge Jump",
+    "locus": "Vehicle 5",
+    "title": "Three successful jumps in the same vehicle",
+    "text": "This game objective checks three separate drawbridge jumps of more than 100 feet while you stay in the vehicle. The filmed site is the bridge linking Bayside and Washington Beach via Penmarch Isle. Ordinary stunt-ramp jumps do not substitute for the drawbridge requirement.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "top-speed",
+    "name": "Top Speed",
+    "locus": "Vehicle 6",
+    "title": "Read the challenge threshold, not a stat bar",
+    "text": "This game card is satisfied by hitting 175 mph once, not maintaining that speed for a set distance. It accepts a car, truck or motorcycle; the guide demonstrates an upgraded vehicle with boost. The number is the challenge target, not a stock top-speed claim for any model.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "train-landing",
+    "name": "Train Landing",
+    "locus": "Vehicle 7",
+    "title": "A completed landing, not contact",
+    "text": "The in-game challenge checks a flying airplane touching down on a moving train and surviving the landing; the completion in the walkthrough appears after the aircraft settles on the train. Its demonstrated rail corridor runs from Southside toward Capri. This is separate from the motorcycle Train Jump.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "oceanarium-jump",
+    "name": "Oceanarium Jump",
+    "locus": "Vehicle 8",
+    "title": "The aircraft exit and the right pool both matter",
+    "text": "At Catalan Key’s Vice City Oceanarium, the game checks an aircraft exit at a height of at least half a mile (0.8 km), then a surviving parachute landing in the orca or dolphin tank. The on-screen altitude reading is the useful check; an ordinary BASE-jump marker is not this challenge.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "train-jump",
+    "name": "Train Jump",
+    "locus": "Vehicle 10",
+    "title": "Two registered landings in the same window",
+    "text": "The in-game timer gives 20 real-time minutes for two 75-foot motorcycle jumps that end on a moving train. An aircraft landing does not count. Manifest Canyon is the documented gameplay example, not a promise of a fixed train schedule.",
+    "evidence": "challenge"
   }
 ]
