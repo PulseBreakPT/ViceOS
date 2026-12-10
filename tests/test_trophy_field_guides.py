@@ -1,7 +1,10 @@
 from copy import deepcopy
+import json
+from pathlib import Path
 import unittest
 
 import catalog
+import sitemap
 from trophy_field_guides import CONTEXT, RANGE_GUIDE, add_trophy_and_range_guides, apply_range_panels, review
 
 
@@ -46,3 +49,20 @@ class TrophyFieldGuidesTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             add_trophy_and_range_guides(existing)
         self.assertEqual(existing, snapshot)
+
+
+    def test_arcade_guide_and_trophy_link_to_the_same_cabinet(self):
+        root = Path(__file__).resolve().parents[1]
+        routes = {route["path"]: route for route in sitemap.ROUTES}
+        guide = sitemap.load_page(routes["/guides/arcade-games"])
+        media = sitemap.load_page(routes["/media/in-game"])
+        trophy = json.loads((root / "backend/content/records/trophies/stick-fiddler.json").read_text())
+        links = [link[1] for section in guide["sections"] for link in section["links"]]
+        self.assertIn("/map?pin=arcade-009", links)
+        self.assertIn("/track/trophies/stick-fiddler", links)
+        self.assertIn("/guides/arcade-games", [link[1] for section in media["sections"] for link in section["links"]])
+        cabinet = trophy["sections"][0]["blocks"][1]["items"][0]
+        self.assertEqual(cabinet["map_pin"], "arcade-009")
+        self.assertNotIn("ref", cabinet)
+        _, pins, _, _ = catalog.base_entities(include_legacy=False)
+        self.assertEqual(next(p["name"] for p in pins if p["id"] == cabinet["map_pin"]), "Bang For Your Buck")
