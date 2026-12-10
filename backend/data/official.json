@@ -2565,7 +2565,7 @@
     },
     "buyerGuide": {
       "source": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "items": [
         {
           "title": "Already own Standard?",
@@ -2586,6 +2586,18 @@
         {
           "title": "Launch offers are not new-purchase entitlements",
           "text": "Before November 20, 2026, qualifying digital purchases of either edition included Vintage and one month of GTA+. Rockstar lists the Vintage pack for physical pre-orders, but does not list the GTA+ month for that offer."
+        },
+        {
+          "title": "Find the reward in the game",
+          "text": "In the pause menu, open Store and select Ultimate Edition or Vintage Vice City Pack, depending on the reward. Open the named item to see its requirement, then return to the game to collect it. Having the add-on on your account does not skip the story milestone."
+        },
+        {
+          "title": "GTA+ launch month on PlayStation",
+          "text": "If your digital copy qualified, redeem the included month from the GTA+ page on PlayStation Store by March 31, 2027. This is the deadline to redeem an existing offer, not a new purchase window."
+        },
+        {
+          "title": "GTA+ launch month on Xbox",
+          "text": "On Microsoft Store, look in Offers & Credits and redeem the included month within 180 days of the qualifying purchase. On both platforms, the subscription renews unless cancelled; existing members who redeem the offer get an extra month before their next billing date."
         }
       ],
       "links": [
@@ -2604,6 +2616,18 @@
         {
           "label": "Vintage Pack",
           "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+        },
+        {
+          "label": "Rockstar Support: claim Ultimate bonuses",
+          "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
+        },
+        {
+          "label": "Rockstar Support: claim Vintage bonuses",
+          "url": "https://support.rockstargames.com/articles/6jNu7A4boeV6E2GHuEuNuv/claiming-vintage-vice-city-pack-pre-order-bonuses-in-grand-theft-auto-vi"
+        },
+        {
+          "label": "Rockstar Support: redeem the included GTA+ month",
+          "url": "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order"
         }
       ]
     }
@@ -2675,10 +2699,7 @@
       "href": "https://www.rockstargames.com/newswire/article/178ok8411a55o5",
       "source": "Rockstar Newswire",
       "summary": "Rockstar announced the expanded soundtrack on November 23. The announcement listed 23 bonus tracks at the time, while Rockstar’s current Music catalogue lists 27 Deluxe tracks. ViceOS uses the current catalogue for its tracklist.",
-      "related": {
-        "path": "/music",
-        "label": "See the soundtrack and score"
-      }
+      "related": {"path": "/music", "label": "See the soundtrack and score"}
     },
     {
       "slug": "gta-vi-now-available",

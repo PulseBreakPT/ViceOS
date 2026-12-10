@@ -3,8 +3,30 @@
   "title": "Console Setup",
   "summary": "Installation space, platform compatibility and ways to play remotely.",
   "status": "official",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sections": [
+    {
+      "heading": "A boxed copy is a voucher, not a disc",
+      "status": "official",
+      "body": [
+        "Redeem a boxed Standard copy on the console account you want to own the download. On PS5, open PlayStation Store, press Triangle for the menu, then use More and Redeem Code. After the 12-digit voucher is accepted, download the game from that account.",
+        "If a PlayStation code fails, check the account region against the voucher. If it says the code has already been used, check that account’s transaction history before buying another copy. Xbox owners should use Microsoft’s redemption support for their console."
+      ],
+      "links": [
+        [
+          "Rockstar: game activation",
+          "https://support.rockstargames.com/articles/5gwDh0peG05GQhMej2ukbY/game-activation-for-grand-theft-auto-vi"
+        ],
+        [
+          "PlayStation: voucher steps and restrictions",
+          "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/"
+        ],
+        [
+          "Compare the editions",
+          "/editions"
+        ]
+      ]
+    },
     {
       "heading": "Before installing",
       "status": "official",
@@ -26,7 +48,8 @@
       "heading": "If the download or installation fails",
       "status": "official",
       "body": [
-        "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide."
+        "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide.",
+        "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked."
       ],
       "links": [
         [
@@ -36,6 +59,10 @@
         [
           "Check title update notes",
           "/patches"
+        ],
+        [
+          "Rockstar: official console error-code help",
+          "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
         ]
       ]
     }
@@ -52,6 +79,18 @@
     {
       "name": "Platforms and Remote Play",
       "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+      "name": "Rockstar: game activation",
+      "url": "https://support.rockstargames.com/articles/5gwDh0peG05GQhMej2ukbY/game-activation-for-grand-theft-auto-vi"
+    },
+    {
+      "name": "PlayStation voucher redemption",
+      "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/"
+    },
+    {
+      "name": "Rockstar: console error codes",
+      "url": "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
     }
   ]
 }

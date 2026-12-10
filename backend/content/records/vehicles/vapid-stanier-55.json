@@ -5,7 +5,7 @@
   "kicker": null,
   "summary": "The ’55 Stanier illustrated here belongs to the Vintage Vice City Pack, alongside a personal garage near Ocean Beach. The classic sedan is distinct from later Stanier models and their custom liveries.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
     "name": "GTA Town",
     "url": "https://gtatown.com/garage/vehicles/vapid-stanier-55",
@@ -82,6 +82,22 @@
           }
         }
       ]
+    },
+    {
+      "title": "Recognise the claim in Chapter 3",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the documented Chapter 3 pickup, the pause map marks the Vintage sedan near the Ocean View Hotel. Entering the parked two-tone car as Jason switches its name to Jason’s ’55 Stanier. The vehicle menu then identifies it as registered, so the recorded claim did not require a separate garage registration visit.",
+          "claim_source": {
+            "name": "All Things How: recorded Stanier pickup",
+            "url": "https://allthings.how/gta-6-vintage-vice-city-pack-what-s-inside-and-how-to-claim-it/",
+            "locus": "Map card, claim notification and vehicle menu",
+            "checked": "2026-12-10",
+            "status": "community"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -100,6 +116,10 @@
     {
       "name": "Rockstar Games Support",
       "url": "https://support.rockstargames.com/articles/6jNu7A4boeV6E2GHuEuNuv/claiming-vintage-vice-city-pack-pre-order-bonuses-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "All Things How: recorded Stanier pickup",
+      "url": "https://allthings.how/gta-6-vintage-vice-city-pack-what-s-inside-and-how-to-claim-it/"
     }
   ]
 }

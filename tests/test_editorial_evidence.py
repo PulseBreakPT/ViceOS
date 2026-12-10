@@ -89,11 +89,12 @@ class OfficialEditionEvidenceTests(unittest.TestCase):
         data = official['editions']
         self.assertEqual(len(data['ultimate']['items']), 16)
         self.assertEqual(len(data['vintage']['items']), 3)
-        self.assertEqual(len(data['buyerGuide']['links']), 4)
+        self.assertEqual(len(data['buyerGuide']['links']), 7)
         self.assertIn('Xbox codes are not region-locked', data['buyerGuide']['items'][3]['text'])
         self.assertIn('one month of GTA+', data['buyerGuide']['items'][4]['text'])
         self.assertNotEqual(data['ultimate']['source'], data['vintage']['source'])
-        self.assertTrue(all('rockstargames.com/VI/' in link['url'] for link in data['buyerGuide']['links']))
+        self.assertTrue(all('rockstargames.com/VI/' in link['url'] for link in data['buyerGuide']['links'][:4]))
+        self.assertTrue(all(link['url'].startswith('https://support.rockstargames.com/articles/') for link in data['buyerGuide']['links'][4:]))
         identities = {(e['category'], e['slug']) for e in catalog.build()[0]}
         items = data['ultimate']['items'] + data['vintage']['items'] + official['gtaplus']['benefits']
         refs = [(r['category'], r['slug']) for item in items for r in item.get('related', [])]
@@ -101,6 +102,27 @@ class OfficialEditionEvidenceTests(unittest.TestCase):
         self.assertEqual(len(set(refs)), len(refs))
         self.assertTrue(set(refs) <= identities)
         self.assertIn('active membership', official['gtaplus']['conditions'])
+
+    def test_new_platform_claims_and_vintage_sheets_keep_their_evidence(self):
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        read = lambda rel: json.loads((root / ('backend/' + rel)).read_text())
+        data = read('data/official.json')['editions']['buyerGuide']
+        claims = {r['title']:r['text'] for r in data['items']}
+        self.assertIn('does not skip the story milestone', claims['Find the reward in the game'])
+        self.assertIn('March 31, 2027', claims['GTA+ launch month on PlayStation'])
+        self.assertIn('within 180 days', claims['GTA+ launch month on Xbox'])
+        self.assertIn('renews unless cancelled', claims['GTA+ launch month on Xbox'])
+        for path, phrase, host in [
+            ('vehicles/vapid-stanier-55', 'registered', 'allthings.how'),
+            ('properties/shore-court-garage-garage-014', 'pale roll-up door', 'grandleonida.com'),
+            ('outfits/dress-for-excess', 'Sequin Mini Dress', 'howtovideogame.com'),
+        ]:
+            item = read(f'content/records/{path}.json')
+            b = item['sections'][-1]['blocks'][0]
+            self.assertIn(phrase, b['text'])
+            self.assertTrue(b['claim_source']['url'].startswith(f'https://{host}/'))
+            self.assertEqual(b['claim_source']['status'], 'community')
 
     def test_garage_evidence_stays_on_the_matching_property(self):
         from pathlib import Path

@@ -5,7 +5,7 @@
   "kicker": "Edition reference",
   "summary": "The Vintage Vice City Pack includes a distinct outfit and hairstyle for each protagonist.",
   "status": "official",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
     "name": "PlayStation Store",
     "url": "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001/",
@@ -30,6 +30,22 @@
           }
         }
       ]
+    },
+    {
+      "title": "Find the two looks in the safehouse",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A PS5 recording shows both outfits under Outfits in the home wardrobe after the Stanier pickup. On Jason, look for Pastel Linen Suit & Slip-Ons; on Lucia, look for Sequin Mini Dress & Stilettos. Each is listed below Saved Outfits with the Vintage pack label. The salon hairstyles are separate from clothing.",
+          "claim_source": {
+            "name": "How To Video Game: recorded PS5 wardrobes",
+            "url": "https://howtovideogame.com/gta-6-vintage-vice-city-pack-outfits/",
+            "locus": "Jason and Lucia wardrobe screens",
+            "checked": "2026-12-10",
+            "status": "community"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -39,6 +55,14 @@
       "locus": "Dress for Excess",
       "checked": "2026-12-09",
       "status": "official"
+    },
+    {
+      "name": "How To Video Game: recorded PS5 wardrobes",
+      "url": "https://howtovideogame.com/gta-6-vintage-vice-city-pack-outfits/"
+    },
+    {
+      "name": "All Things How: claim and salon prompts",
+      "url": "https://allthings.how/gta-6-vintage-vice-city-pack-what-s-inside-and-how-to-claim-it/"
     }
   ]
 }

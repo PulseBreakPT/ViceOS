@@ -4,7 +4,7 @@
   "name": "Shore Court Garage",
   "summary": "The Vintage Vice City Pack pairs this Ocean Beach garage with the ’55 Vapid Stanier.",
   "status": "official",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
     "name": "Rockstar Games",
     "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
@@ -27,12 +27,36 @@
           }
         }
       ]
+    },
+    {
+      "title": "The hotel pickup opens the garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The car is collected near the Ocean View Hotel; its storage address is a different stop. The recorded Chapter 3 claim notification awards the garage together with the car. Once the garage appears on the map in Ocean Beach, the matching gameplay view shows a teal garage marker on a pale roll-up door off the main road.",
+          "claim_source": {
+            "name": "Grand Leonida: gameplay garage entrance",
+            "url": "https://grandleonida.com/guides/gta-6-vintage-vice-city-pack-claim-stanier/",
+            "locus": "Claim notification and Ocean Beach entrance",
+            "checked": "2026-12-10",
+            "status": "community"
+          }
+        }
+      ]
     }
   ],
   "sources": [
     {
       "name": "Rockstar Games: Vintage Vice City Pack",
       "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+    },
+    {
+      "name": "All Things How: recorded claim notification",
+      "url": "https://allthings.how/gta-6-vintage-vice-city-pack-what-s-inside-and-how-to-claim-it/"
+    },
+    {
+      "name": "Grand Leonida: gameplay garage entrance",
+      "url": "https://grandleonida.com/guides/gta-6-vintage-vice-city-pack-claim-stanier/"
     }
   ]
 }

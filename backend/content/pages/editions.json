@@ -3,7 +3,7 @@
   "title": "Game Editions",
   "summary": "Compare Standard and Ultimate, check the boxed release, and see what the separate Vintage Vice City Pack adds.",
   "status": "live",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sections": [
     {
       "title": "Standard to Ultimate",
@@ -40,6 +40,33 @@
       ]
     },
     {
+      "title": "Find the reward in the game",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the pause menu, open Store and select Ultimate Edition or Vintage Vice City Pack, depending on the reward. Open the named item to see its requirement, then return to the game to collect it. Having the add-on on your account does not skip the story milestone.",
+          "claim_source": {
+            "name": "Rockstar Support: claim Ultimate bonuses",
+            "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi",
+            "locus": "Ultimate Edition in the pause-menu Store",
+            "checked": "2026-12-10",
+            "status": "official"
+          }
+        },
+        {
+          "t": "p",
+          "text": "The Vintage pack has its own entry in that Store. For a Vintage item, use the pack entry rather than the Ultimate list.",
+          "claim_source": {
+            "name": "Rockstar Support: claim Vintage bonuses",
+            "url": "https://support.rockstargames.com/articles/6jNu7A4boeV6E2GHuEuNuv/claiming-vintage-vice-city-pack-pre-order-bonuses-in-grand-theft-auto-vi",
+            "locus": "Vintage pack entry",
+            "checked": "2026-12-10",
+            "status": "official"
+          }
+        }
+      ]
+    },
+    {
       "title": "Bonus eligibility",
       "blocks": [
         {
@@ -55,12 +82,56 @@
           }
         }
       ]
+    },
+    {
+      "title": "GTA+ launch month on PlayStation",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If your digital copy qualified, redeem the included month from the GTA+ page on PlayStation Store by March 31, 2027. This is the deadline to redeem an existing offer, not a new purchase window.",
+          "claim_source": {
+            "name": "Rockstar Support: redeem the included GTA+ month",
+            "url": "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order",
+            "locus": "Platform redemption dates and renewal",
+            "checked": "2026-12-10",
+            "status": "official"
+          }
+        }
+      ]
+    },
+    {
+      "title": "GTA+ launch month on Xbox",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "On Microsoft Store, look in Offers & Credits and redeem the included month within 180 days of the qualifying purchase. On both platforms, the subscription renews unless cancelled; existing members who redeem the offer get an extra month before their next billing date.",
+          "claim_source": {
+            "name": "Rockstar Support: redeem the included GTA+ month",
+            "url": "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order",
+            "locus": "Platform redemption dates and renewal",
+            "checked": "2026-12-10",
+            "status": "official"
+          }
+        }
+      ]
     }
   ],
   "sources": [
     {
       "name": "Rockstar Games Support",
       "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+      "name": "Rockstar Support: claim Ultimate bonuses",
+      "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "Rockstar Support: claim Vintage bonuses",
+      "url": "https://support.rockstargames.com/articles/6jNu7A4boeV6E2GHuEuNuv/claiming-vintage-vice-city-pack-pre-order-bonuses-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "Rockstar Support: redeem the included GTA+ month",
+      "url": "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order"
     }
   ]
 }
