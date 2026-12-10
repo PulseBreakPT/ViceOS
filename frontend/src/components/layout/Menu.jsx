@@ -1,108 +1,116 @@
-import { useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Link, useLocation } from "react-router-dom";
-import { ChevronRight, Eye, EyeOff, Search, Sparkles, X } from "lucide-react";
-import { useApi } from "@/lib/api";
-import { MENU_GROUPS, groupCount, menuCount, menuDescription, menuEntries, menuGroupFor } from "@/lib/menuGroups";
-import { usePrefs } from "@/lib/store";
-import { resolve, tid, useManifest } from "@/lib/routes";
+import { ArrowLeft, ChevronRight, Eye, EyeOff, Heart, Search, Sparkles, X } from "lucide-react";
+import { NAV_GROUPS, navigationModel, initialNavigation, quickLinks, recentPages } from "@/lib/navigation2.mjs";
+import { useFavorites, useHistory, usePrefs, useStored } from "@/lib/store";
+import { tid, useManifest } from "@/lib/routes";
 import { Mark } from "@/components/layout/Header";
 import { PlatformToggle } from "@/components/kit";
 import { InstallMenuAction } from "@/components/layout/InstallPromotion";
 
-const SubNav = ({ entries, meta, pathname, onPick, className = "", prefix, id }) => (
-  <ul id={id} className={`menu-list ${className}`} data-testid={`${prefix}-list`}>
-    {entries.map((r, i) => {
-      const count = menuCount(r, meta);
-      return (
-        <li key={r.path} style={{ "--i": i }}>
-          <Link to={r.path} onClick={onPick} className={pathname === r.path ? "is-active" : ""}
-            aria-current={pathname === r.path ? "page" : undefined} data-testid={`${prefix}-link-${tid(r.path)}`}>
-            <span className="min-w-0">
-              {r.title}
-              {i < 5 && menuDescription(r) && <small className="menu-note">{menuDescription(r)}</small>}
-            </span>
-            {count && <span className="count menu-count" aria-label={`${count[0]} ${count[1]}`}>{count[0].toLocaleString("en-US")}</span>}
-            {r.status === "sheet" && <i className="pip" title="Open sheet" aria-label="Open sheet" />}
-          </Link>
-        </li>
-      );
-    })}
+const LinkRows = ({ entries, pathname, onPick, prefix = "menu" }) => (
+  <ul className="menu-list nav2-links">
+    {entries.map(r => <li key={r.path}>
+      <Link to={r.path} onClick={onPick} className={pathname === r.path ? "is-active" : ""}
+        aria-current={pathname === r.path ? "page" : undefined} data-testid={`${prefix}-link-${tid(r.path)}`}>
+        <span>{r.title}</span><ChevronRight aria-hidden="true" />
+      </Link>
+    </li>)}
   </ul>
 );
 
-export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus }) => {
+export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requestedGroup }) => {
   const m = useManifest();
-  const { data: meta } = useApi("/meta");
   const { pathname } = useLocation();
   const [prefs, setPrefs] = usePrefs();
-  const [picked, setPicked] = useState(null);
-  const close = () => { setPicked(null); onOpenChange(false); };
-  if (!m) return null;
-  const here = resolve(pathname);
-  const preferred = menuGroupFor(here.route || here.parent) || "map";
-  const active = picked ?? (pathname === "/" ? "" : preferred);
-  const groups = MENU_GROUPS.map((group) => {
-    const entries = menuEntries(group, m);
-    return { ...group, entries, paths: [...entries.featured, ...entries.remaining.flatMap((s) => s.routes)] };
-  });
-  const group = groups.find((g) => g.id === active) || groups.find((g) => g.id === preferred);
+  const [memory, setMemory] = useStored("vi.navigation.group", null);
+  const { items: history } = useHistory();
+  const { favs } = useFavorites();
+  const [selection, setSelection] = useState({group:null,topic:null});
+  const panel = useRef(null);
+  const root = useRef(null);
+  const groups = useMemo(()=>navigationModel(m,prefs.spoilers),[m,prefs.spoilers]);
+  useEffect(()=>{
+    if(open&&m)setSelection(initialNavigation(m,pathname,memory,requestedGroup));
+    // Keep an explicit selection while the dialog is open, including storage updates.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  },[open,pathname,requestedGroup,Boolean(m)]);
+  const close=()=>onOpenChange(false);
+  const choose=(group,topic=null)=>{
+    setSelection({group,topic});
+    if(group)setMemory(group);
+    requestAnimationFrame(()=>{if(window.matchMedia("(max-width: 1023px)").matches)(group?panel:root).current?.focus();});
+  };
+  if(!m)return null;
+  const group=groups.find(g=>g.id===selection.group);
+  const topic=group?.topics.find(t=>t.id===selection.topic);
+  const quick=quickLinks(m,history,favs,pathname,prefs.spoilers);
+  const recent=recentPages(m,history,pathname,prefs.spoilers);
+  const remembered=NAV_GROUPS.find(g=>g.id===memory);
   return (
-    <Dialog.Root open={open} onOpenChange={(o) => { if (!o) setPicked(null); onOpenChange(o); }}>
+    <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
-        <Dialog.Content className="menu" onCloseAutoFocus={onCloseAutoFocus} aria-describedby={undefined} data-testid="site-menu">
+        <Dialog.Content className="menu nav2" onCloseAutoFocus={onCloseAutoFocus} aria-describedby={undefined} data-testid="site-menu">
           <Dialog.Title className="sr-only">Site menu</Dialog.Title>
           <div className="wrap">
-            <div className="menu__bar">
+            <div className="menu__bar nav2-bar">
               <Mark onClick={close} testid="menu-home-link" />
               <div className="flex items-center gap-3">
-                <button type="button" className="icon-btn" onClick={() => { close(); onSearch(); }} aria-label="Search the companion" data-testid="menu-search-button"><Search /></button>
+                <button type="button" className="icon-btn" onClick={()=>{close();onSearch();}} aria-label="Search the companion" data-testid="menu-search-button"><Search /></button>
                 <Dialog.Close className="icon-btn" aria-label="Close menu" data-testid="menu-close-button"><X /></Dialog.Close>
               </div>
             </div>
-            <div className="grid lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] gap-x-[calc(var(--u)*16)] pt-[calc(var(--u)*4)] pb-[calc(var(--u)*12)]">
-              <nav aria-label="Primary" className="menu-nav menu-nav--compact">
-                <ul className="list-none m-0 p-0">
-                  <li className="rise"><Link to="/" onClick={close} className={pathname === "/" ? "is-active" : ""} data-testid="menu-link-home">Home</Link></li>
-                  <li className="rise"><Link to="/gta6-statistics" onClick={close} className={pathname === "/gta6-statistics" ? "is-active" : ""} aria-current={pathname === "/gta6-statistics" ? "page" : undefined} data-testid="menu-link-statistics">GTA6 statistics</Link></li>
-                  {groups.map((s, i) => {
-                    const [count, unit] = groupCount(s, s.entries, meta);
-                    return (
-                    <li key={s.id} className="rise" style={{ "--i": i + 1 }}>
-                      <button type="button" onClick={() => setPicked(active === s.id && !window.matchMedia("(min-width: 1024px)").matches ? "" : s.id)} onPointerEnter={(event) => { if (event.pointerType === "mouse" && window.innerWidth >= 1024) setPicked(s.id); }}
-                        aria-expanded={active === s.id} className={active === s.id ? "is-active" : ""} data-testid={`menu-group-${s.id}`}>
-                        <span>{s.label}<small className="menu-note">{s.description}</small></span>
-                        <span className="menu-summary"><span className="menu-count">{count.toLocaleString("en-US")} <small>{unit}</small></span><ChevronRight aria-hidden="true" style={{ transform: active === s.id ? "rotate(90deg)" : "none", transition: "transform .5s var(--ease)" }} className="lg:!rotate-0" /></span>
+            <div className="nav2-layout" data-group-open={Boolean(group)}>
+              <div className="nav2-root" ref={root} tabIndex={-1}>
+                <nav aria-label="Primary" className="menu-nav menu-nav--compact">
+                  <ul className="list-none m-0 p-0">
+                    <li><Link to="/" onClick={close} className={pathname==="/"?"is-active":""} aria-current={pathname==="/"?"page":undefined} data-testid="menu-link-home">Home</Link></li>
+                    {groups.map(g=><li key={g.id}>
+                      <button type="button" onClick={()=>choose(g.id)} aria-expanded={group?.id===g.id} aria-controls="nav2-panel" className={group?.id===g.id?"is-active":""} data-testid={`menu-group-${g.id}`}>
+                        <span>{g.label}</span><ChevronRight aria-hidden="true"/>
                       </button>
-                      {active === s.id && <SubNav entries={s.paths} meta={meta} pathname={pathname} onPick={close} prefix="menu-m" id={`menu-links-${s.id}`} className="lg:hidden pl-[calc(var(--u)*4)] pb-[calc(var(--u)*4)]" />}
-                    </li>
-                  ); })}
-                </ul>
-              </nav>
-              <div className="hidden lg:block" aria-live="polite" data-testid="menu-panel">
-                {group && (
-                  <>
-                    <p className="d4 mb-[calc(var(--u)*5)]">{group.label}</p>
-                    <SubNav key={group.id} entries={group.paths} meta={meta} pathname={pathname} onPick={close} prefix="menu" className="columns-2 xl:columns-3 gap-x-[calc(var(--u)*10)]" />
-                  </>
-                )}
+                    </li>)}
+                  </ul>
+                </nav>
+                <div className="nav2-quick">
+                  <p className="d4 m-0">Quick access</p>
+                  <div className="flex flex-wrap gap-2">
+                    {quick.map(r=><Link className="chip" to={r.path} onClick={close} key={r.path} data-testid={`nav-quick-${tid(r.path)}`}>{r.title}</Link>)}
+                    <Link to="/favorites" className="chip" onClick={close}><Heart aria-hidden="true"/> Favorites</Link>
+                  </div>
+                  {remembered&&<button type="button" className="btn btn--ghost btn--sm w-fit" onClick={()=>choose(remembered.id)} data-testid="nav-resume-group">Continue browsing {remembered.label}</button>}
+                </div>
               </div>
+              <section id="nav2-panel" className="nav2-panel" ref={panel} tabIndex={-1} data-testid="menu-panel" aria-label={group?.label||"Explore ViceOS"}>
+                {group ? <>
+                  <button type="button" className="nav2-back btn btn--ghost btn--sm" onClick={()=>choose(topic?group.id:null)} data-testid="nav-back"><ArrowLeft aria-hidden="true"/> {topic?group.label:"All categories"}</button>
+                  <h2 className="d3 m-0">{topic?.label||group.label}</h2>
+                  {topic ? <LinkRows entries={topic.routes} pathname={pathname} onPick={close}/> : <>
+                    {group.overview&&<Link to={group.overview.path} onClick={close} className="btn btn--ghost btn--sm w-fit" data-testid={`nav-overview-${group.id}`}>Open {group.overview.title}<ChevronRight aria-hidden="true"/></Link>}
+                    <div className="nav2-topics">
+                      {group.topics.map(t=><div className="nav2-topic" key={t.id}>
+                        <button type="button" className="nav2-topic-button" onClick={()=>choose(group.id,t.id)} aria-expanded="false" data-testid={`nav-topic-${t.id}`}><span>{t.label}</span><ChevronRight aria-hidden="true"/></button>
+                        {t.routes[0]&&<Link to={t.routes[0].path} onClick={close} className="nav2-direct" data-testid={`nav-direct-${tid(t.routes[0].path)}`}>{t.routes[0].title}</Link>}
+                      </div>)}
+                    </div>
+                  </>}
+                </>:<div className="nav2-recent">
+                  <h2 className="d3 m-0">Jump back in</h2>
+                  {recent.length?<LinkRows entries={recent} pathname={pathname} onPick={close} prefix="nav-recent"/>:<p className="soft">Choose a category or search the companion.</p>}
+                  <Link to="/account/history" className="btn btn--ghost btn--sm w-fit" onClick={close}>Recently viewed</Link>
+                </div>}
+              </section>
             </div>
-            <div className="flex flex-wrap items-center gap-3 pb-[calc(var(--u)*6)]" data-testid="menu-preferences">
-              <button type="button" className="chip" aria-pressed={prefs.spoilers} onClick={() => setPrefs({ spoilers: !prefs.spoilers })} data-testid="pref-spoilers-toggle">
-                {prefs.spoilers ? <Eye aria-hidden="true" /> : <EyeOff aria-hidden="true" />} Spoilers {prefs.spoilers ? "shown" : "hidden"}
-              </button>
-              <button type="button" className="chip" aria-pressed={prefs.motion} onClick={() => setPrefs({ motion: !prefs.motion })} data-testid="pref-motion-toggle">
-                <Sparkles aria-hidden="true" /> Motion {prefs.motion ? "on" : "off"}
-              </button>
-              <PlatformToggle />
+            <div className="nav2-footer flex flex-wrap items-center gap-3 pb-[calc(var(--u)*6)]" data-testid="menu-preferences">
+              <button type="button" className="chip" aria-pressed={prefs.spoilers} onClick={()=>setPrefs({spoilers:!prefs.spoilers})} data-testid="pref-spoilers-toggle">{prefs.spoilers?<Eye aria-hidden="true"/>:<EyeOff aria-hidden="true"/>} Spoilers {prefs.spoilers?"shown":"hidden"}</button>
+              <details className="nav2-settings"><summary className="chip cursor-pointer">Preferences</summary><div className="flex flex-wrap gap-2 mt-3">
+                <button type="button" className="chip" aria-pressed={prefs.motion} onClick={()=>setPrefs({motion:!prefs.motion})} data-testid="pref-motion-toggle"><Sparkles aria-hidden="true"/> Motion {prefs.motion?"on":"off"}</button>
+                <PlatformToggle/><InstallMenuAction/>
+              </div></details>
               <Link to="/sitemap" onClick={close} className="chip" data-testid="menu-sitemap-link">All pages</Link>
-              <InstallMenuAction />
             </div>
-            <p className="xs mute max-w-[70ch] pb-[calc(var(--u)*10)] m-0">
-              Unofficial fan project. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Preferences, favorites and progress stay on this device.
-              A dot marks a page still awaiting sources.
-            </p>
+            <p className="xs mute max-w-[70ch] pb-6 m-0">Unofficial fan project. Preferences, favorites and browsing history stay on this device.</p>
           </div>
         </Dialog.Content>
       </Dialog.Portal>
