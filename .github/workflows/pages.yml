@@ -13,7 +13,8 @@ concurrency:
 jobs:
   build:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
-    runs-on: ubuntu-latest
+    # Playwright 1.56.1 supports Ubuntu 24.04; ubuntu-latest moved to 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     env:
       REACT_APP_BACKEND_URL: ${{ vars.VICEOS_API_URL }}
