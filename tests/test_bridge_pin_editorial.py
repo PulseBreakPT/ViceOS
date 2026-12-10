@@ -17,7 +17,7 @@ class BridgePinEditorialTests(unittest.TestCase):
         self.assertEqual(len(raw), 202)
         self.assertEqual(set(raw), {p["id"] for p in self.pins})
         notes = {r["id"]: r for r in self.rows}
-        self.assertEqual(len(notes), 118)
+        self.assertEqual(len(notes), 202)
         for pin in self.pins:
             key = pin["id"]
             self.assertEqual([pin[k] for k in ("name", "x", "y")],
@@ -35,7 +35,7 @@ class BridgePinEditorialTests(unittest.TestCase):
         chosen = next(p for p in edited if p["id"] == self.rows[0]["id"])
         chosen["description"] = "Already reviewed separately."
         before = copy.deepcopy(edited)
-        self.assertEqual(len(add_bridge_notes(edited)), 118)
+        self.assertEqual(len(add_bridge_notes(edited)), 202)
         self.assertEqual(edited, before)
 
     def test_invalid_batch_cannot_partially_apply(self):

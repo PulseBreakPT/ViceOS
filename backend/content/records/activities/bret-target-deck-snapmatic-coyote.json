@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-snapmatic-coyote",
+  "name": "Snapmatic Coyote",
+  "kicker": "Bret’s Target Decks · 14 of 15",
+  "summary": "The search area is beyond the large houses north of town.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 14",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-coyote",
+    "locus": "Target Deck 14: Snapmatic Coyote",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 14",
+    "order": 114,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Follow the field north of Belville",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The search area is beyond the large houses north of town. The walkthrough found the Unique Coyote near the ditch on the eastern side of the field; that is a useful landmark, not a guaranteed fixed spawn.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 14",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-coyote",
+            "locus": "Target Deck 14: Snapmatic Coyote",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bring the requested target back",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Unlike the previous panther deck, this target is brought back to Bret's shop. An ordinary or Northern Silver Coyote is a separate animal and will not fill the Snapmatic Coyote card.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 14",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-coyote",
+            "locus": "Target Deck 14: Snapmatic Coyote",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Snapmatic Panther",
+              "text": "Previous deck · 13",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-panther"
+              ]
+            },
+            {
+              "title": "Snapmatic White Fox",
+              "text": "Next deck · 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-white-fox"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 14",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-coyote",
+      "locus": "Target Deck 14: Snapmatic Coyote",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}

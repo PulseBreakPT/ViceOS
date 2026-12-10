@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-rare-pelts-rarer-glands",
+  "name": "Rare Pelts and Rarer Glands",
+  "kicker": "Bret’s Target Decks · 12 of 15",
+  "summary": "The Soot-Spotted Cottontail is the small, fast-moving target; the walkthrough looked between Gullet Marsh and Pelican River and also found activity in the wooded marsh.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 12",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#rare-pelts-rarer-glands",
+    "locus": "Target Deck 12: Rare Pelts and Rarer Glands",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 12",
+    "order": 112,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Check the rabbit's variant first",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Soot-Spotted Cottontail is the small, fast-moving target; the walkthrough looked between Gullet Marsh and Pelican River and also found activity in the wooded marsh. These are search leads, not a fixed spawn guarantee.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 12",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#rare-pelts-rarer-glands",
+            "locus": "Target Deck 12: Rare Pelts and Rarer Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "One coyote, one caiman",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Northern Silver Coyote is distinct from the ordinary coyote and the Northern Black Coyote from deck 5. The last slot is an Albino Spectacled Caiman, not the much earlier albino alligator. Check its in-game name near the water's edge.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 12",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#rare-pelts-rarer-glands",
+            "locus": "Target Deck 12: Rare Pelts and Rarer Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Iguana Glands and Turtle Meat",
+              "text": "Previous deck · 11",
+              "ref": [
+                "activities",
+                "bret-target-deck-iguana-glands-turtle-meat"
+              ]
+            },
+            {
+              "title": "Snapmatic Panther",
+              "text": "Next deck · 13",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-panther"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 12",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#rare-pelts-rarer-glands",
+      "locus": "Target Deck 12: Rare Pelts and Rarer Glands",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}
