@@ -1,0 +1,452 @@
+[
+  {
+    "id": "magazine-034",
+    "group": "J",
+    "title": "Square Goatee",
+    "offset": 37,
+    "body": "Look in the Shoeless Keys trailer. The scan adds this style to Jason’s facial-hair catalogue; it is not the other magazine sitting on the circular-building roof.",
+    "before_name": "Styling Magazine: Square Goatee (Jason)",
+    "before_type": "Magazine",
+    "before_sha256": "e6e97809843a9570d9bf4f282391ed14aea0879de1c10e248f4823c7215ee493"
+  },
+  {
+    "id": "magazine-036",
+    "group": "J",
+    "title": "Red Braided Cornrows Top Knot",
+    "offset": 0,
+    "body": "The roof of the circular building is the target, not a room in the trailer below. The demonstrated scan unlocks this hairstyle for Jason.",
+    "before_name": "Styling Magazine (Waink scan)",
+    "before_type": "Magazine",
+    "before_sha256": "6c8773db749909ac6d95ef47612ac9b76d0242e26893ecade872186ec275efc7"
+  },
+  {
+    "id": "magazine-059",
+    "group": "J",
+    "title": "Cowboy Horseshoe Moustache",
+    "offset": 68,
+    "body": "The bedroom chair is the reference point. This is Jason’s horseshoe moustache, not the Hipster Mustache on the hotel terrace in Tequesta.",
+    "before_name": "Styling Magazine: Cowboy Horseshoe Mustache",
+    "before_type": "Magazine",
+    "before_sha256": "57c4daae0b82226069a9f6a098a5594b28713063dc077571427118559dad39ce"
+  },
+  {
+    "id": "style-magazine-001",
+    "group": "J",
+    "title": "Mutton Chops",
+    "offset": 102,
+    "body": "This is the Plaza Island Motel facial-hair scan. It goes to Jason’s salon selection, not the reading checklist.",
+    "before_name": "Styling Magazine: Mutton Chops",
+    "before_type": "Style Magazine",
+    "before_sha256": "7e10f19dfe16c5db69d449fa427def3a75d5edab397b14836f9c69a7cda8dbe7"
+  },
+  {
+    "id": "style-magazine-017",
+    "group": "J",
+    "title": "Green & Red Shards Buzz Cut",
+    "offset": 416,
+    "body": "The Southside scan is the dual-colour Shards design. Keep it separate from the Bayside Leopard magazine when checking Jason’s buzz cuts.",
+    "before_name": "Styling Magazine: Green & Red Shards Buzz Cut",
+    "before_type": "Style Magazine",
+    "before_sha256": "8699940933ec64ff4a449aa8c523a502ec58313e90fa8f86f638d50c295670e5"
+  },
+  {
+    "id": "style-magazine-009",
+    "group": "J",
+    "title": "Rainbow Leopard Buzz Cut",
+    "offset": 253,
+    "body": "The Bayside magazine unlocks the patterned Leopard buzz cut. Check the Rainbow Leopard name, not merely the presence of a buzz cut in the salon list.",
+    "before_name": "Styling Magazine: Rainbow Leopard Buzz Cut",
+    "before_type": "Style Magazine",
+    "before_sha256": "5116db401dd6df5da5f29f1e7c4d2dfdffa3ac4e033bc1bf420bb4c96e744b7f"
+  },
+  {
+    "id": "style-magazine-016",
+    "group": "J",
+    "title": "Hipster Mustache",
+    "offset": 363,
+    "body": "At the hotel terrace in Tequesta, use the raised deck as the reference. This is a separate facial-hair entry from the bedroom horseshoe scan.",
+    "before_name": "Styling Magazine: Hipster Mustache",
+    "before_type": "Style Magazine",
+    "before_sha256": "9d892d0b47d327925ba2f9c253dc09056a7960bd4d2eca9949f05106513c8bf1"
+  },
+  {
+    "id": "magazine-080",
+    "group": "J",
+    "title": "Light Blonde Wavy Spikes",
+    "offset": 329,
+    "body": "The poolside bed is the reference for this blonde cut. It is not the Emerald Hotel roof scan for the two-tone Side Part Curtains.",
+    "before_name": "Styling Magazine: Light Blonde Wavy Spikes",
+    "before_type": "Magazine",
+    "before_sha256": "e584e5c10150a783f25c1c884cfbb826a2e4ac45834b231ad19ba46d51c25f03"
+  },
+  {
+    "id": "style-magazine-005",
+    "group": "J",
+    "title": "Lumberjack",
+    "offset": 186,
+    "body": "Use the trailer couch in Balsero. This scan unlocks Jason’s beard, not the nearby Balsero buzz cut on the coffee table.",
+    "before_name": "Styling Magazine: Lumberjack",
+    "before_type": "Style Magazine",
+    "before_sha256": "c24f06edad16a3ef3f591e2bea87f9745f7ab864d576e2bae54e7525022baba9"
+  },
+  {
+    "id": "style-magazine-006",
+    "group": "J",
+    "title": "Rose Buzz Cut",
+    "offset": 222,
+    "body": "The Balsero coffee-table magazine is the Rose cut for Jason. The other Balsero magazine is on a couch and unlocks Lumberjack instead.",
+    "before_name": "Styling Magazine: Jason Hair Style",
+    "before_type": "Style Magazine",
+    "before_sha256": "9a6bfa65242387811f91058041c21a67f2cfbdd349e71857ab77ec697fc3f4a4"
+  },
+  {
+    "id": "magazine-089",
+    "group": "J",
+    "title": "Van Dyke",
+    "offset": 158,
+    "body": "The round stair structure in the shopping centre is the landmark for this facial-hair scan. A similarly named marker does not establish a second Van Dyke unlock.",
+    "before_name": "Styling Magazine: Van Dyke",
+    "before_type": "Magazine",
+    "before_sha256": "98489bc7d217054d789e67f2064eb10cacc65a9c9b8586ad4d53207ce37ef1e1"
+  },
+  {
+    "id": "style-magazine-019",
+    "group": "J",
+    "title": "Blonde-Brown Side Part Curtains",
+    "offset": 278,
+    "body": "Take the Emerald Hotel elevator to its rooftop pool. This is the two-tone parted cut, distinct from the poolside Wavy Spikes magazine.",
+    "before_name": "Styling Magazine: Blonde-Brown Side Part Curtains",
+    "before_type": "Style Magazine",
+    "before_sha256": "6c118ee49f22952b22043cf2dbd3caed316efa9376e075b032ca4815f5bafa13"
+  },
+  {
+    "id": "style-magazine-014",
+    "group": "J",
+    "title": "Platinum Undercut Mullet",
+    "offset": 128,
+    "body": "The Port Gellhorn magazine is the Platinum Undercut Mullet. Compare its name in Jason’s salon catalogue rather than treating a report of a generic mullet as another scan.",
+    "before_name": "Styling Magazine: Platinum Undercut Mullet",
+    "before_type": "Style Magazine",
+    "before_sha256": "e3b0e11415152c9e535066c32f1673fac77df3b67e3d908b35435a1c42afad5a"
+  },
+  {
+    "id": "style-magazine-007",
+    "group": "L",
+    "title": "Pop Star",
+    "offset": 497,
+    "body": "The rear chair at the house in Abismo Key is the gameplay reference. The nearby staff-door marker may be another view of the same unlock, not another Pop Star style.",
+    "before_name": "Styling Magazine: Pop Star Make-up",
+    "before_type": "Style Magazine",
+    "before_sha256": "af99eb48ed434453fedb191071f20b2042d3c4ad6822c7fd5b47fd0a18486856"
+  },
+  {
+    "id": "magazine-049",
+    "group": "L",
+    "title": "Sunset Blush",
+    "offset": 523,
+    "body": "The Key Lento bed magazine supplies the Sunset look for Lucia. Some written guides label the same scan Sunset Beach; check the magazine on the bed rather than seeking a second look with that label.",
+    "before_name": "Styling Magazine: Lucia Make-up",
+    "before_type": "Magazine",
+    "before_sha256": "b186ac4ba725f4f9eab31aae1a7c0db0462d88329207ef8b4f8b41c9fb058f98"
+  },
+  {
+    "id": "magazine-053",
+    "group": "L",
+    "title": "High Bun & MyMy Clip",
+    "offset": 624,
+    "body": "At Capri, find the chair on the upper floor. The floor number varies with how the entrance level is counted; use the chair above the stairs rather than relying on a number alone.",
+    "before_name": "Dazzle",
+    "before_type": "Magazine",
+    "before_sha256": "1bee58ffe6f8c7d9af03edf6225a044b42d1d74694339ba06db8c2c5b2dd2931"
+  },
+  {
+    "id": "magazine-082",
+    "group": "L",
+    "title": "Gothic Garnet",
+    "offset": 559,
+    "body": "The street-side entrance opposite the police station in Hamlet is the documented approach. This scan is for a makeup look, not for the nearby Ear Web haircut.",
+    "before_name": "Styling Magazine: Gothic Garnet",
+    "before_type": "Magazine",
+    "before_sha256": "ed0cafff5516977c55699bfadca74a7701dcfedd1002a33d912a03623eea3803"
+  },
+  {
+    "id": "magazine-074",
+    "group": "L",
+    "title": "Ear Web Buzz Cut",
+    "offset": 589,
+    "body": "The Hamlet coffee-table magazine is the Ear Web haircut. The nearby Gothic Garnet magazine belongs to Lucia’s makeup list, not the same haircut slot.",
+    "before_name": "Styling Magazine: Lucia Buzz Cut",
+    "before_type": "Magazine",
+    "before_sha256": "1178d2b73d39dba7b3052b811e32ef3c88b7c1863948d0625490875e55a18feb"
+  },
+  {
+    "id": "style-magazine-020",
+    "group": "L",
+    "title": "80s Pop Shimmer",
+    "offset": 861,
+    "body": "The Little Cuba scan unlocks 80s Pop Shimmer. It is distinct from Pop Star at Abismo Key even though both appear under Lucia’s makeup.",
+    "before_name": "Styling Magazine: 80s Pop Shimmer",
+    "before_type": "Style Magazine",
+    "before_sha256": "d419b9e603a88fabf07428d2a225968703fe678d1fd0add6d44a2cc687012b74"
+  },
+  {
+    "id": "style-magazine-013",
+    "group": "L",
+    "title": "Rose High Twin Buns",
+    "offset": 830,
+    "body": "In La Perle, use the ground-floor room marked 05. The scan is Rose High Twin Buns; visiting the building alone does not add the style.",
+    "before_name": "Styling Magazine: Rose High Twin Buns",
+    "before_type": "Style Magazine",
+    "before_sha256": "394edf7781602213e38dbfedc8684f0dd08d58aec6766fd4c61c9a1f37925d36"
+  },
+  {
+    "id": "magazine-085",
+    "group": "L",
+    "title": "Floral Bun & Wavy Framing",
+    "offset": 748,
+    "body": "This scan is the Flora-themed bun with wavy framing, not the Spiky Bun on the Annabelle rooftop. Look for its full hairstyle name in the salon.",
+    "before_name": "Styling Magazine: Floral Bun with Wavy Framing",
+    "before_type": "Magazine",
+    "before_sha256": "ccbeb03843501260c7b972a76d5f2d09b0c1fc405fc2d5e691062eae8e169321"
+  },
+  {
+    "id": "magazine-060",
+    "group": "L",
+    "title": "Tiger Eyes",
+    "offset": 781,
+    "body": "The Pout magazine here unlocks Tiger Eyes for Lucia. Compare the full makeup name rather than merging it with the other Cat Eye looks.",
+    "before_name": "Pout: Tiger Eyes Makeup",
+    "before_type": "Magazine",
+    "before_sha256": "4c09da84900f0e780fadbf899da26bf8eb637e967ecf2ec6de77ccaf1b7860e3"
+  },
+  {
+    "id": "style-magazine-004",
+    "group": "L",
+    "title": "Pixie Cut",
+    "offset": 889,
+    "body": "At Washington Beach, the demonstrated magazine is by the small pool on the lower rooftop terrace. Check that terrace, not the top of the roof.",
+    "before_name": "Styling Magazine: Pixie Cut",
+    "before_type": "Style Magazine",
+    "before_sha256": "7d5dbb43c1ae47622b72e2e572c3ee9428c7598b8d88acd5d1bc259005195427"
+  },
+  {
+    "id": "style-magazine-002",
+    "group": "L",
+    "title": "Orange-Purple Neon Cat Eye",
+    "offset": 961,
+    "body": "Use the elevator and check the lower penthouse, not the topmost one. This neon look is separate from the pink Cat Eye at Belville.",
+    "before_name": "Styling Magazine: Cat Eyes (Orange Neon & Purple)",
+    "before_type": "Style Magazine",
+    "before_sha256": "47064b9e52734fcc697c491ad386546eb460c22f9f43fe9a62b31c2cac04280e"
+  },
+  {
+    "id": "style-magazine-012",
+    "group": "L",
+    "title": "Spiky Bun & Framing",
+    "offset": 1018,
+    "body": "The Annabelle rooftop scan is reached from the Thompson Avenue side entrance and elevator. It is a different bun style from Floral Bun & Wavy Framing.",
+    "before_name": "Styling Magazine: Spiky Bun & Framing",
+    "before_type": "Style Magazine",
+    "before_sha256": "3b79a0a81217f623d91cabf52fc52927bb7e2c7b58ba3549914460047f3cf044"
+  },
+  {
+    "id": "magazine-071",
+    "group": "L",
+    "title": "Diamond Adorned Pink Cat Eye",
+    "offset": 708,
+    "body": "The Belville reference is the dolls’ house northwest of Peewees. The scan is for the pink Cat Eye; the orange-purple version is the penthouse magazine.",
+    "before_name": "Styling Magazine (Lucia's make-up)",
+    "before_type": "Magazine",
+    "before_sha256": "e7beef5bdb4732baf0f8af1909222531a8d5119babdde632b4a2dc29ef77bd4e"
+  },
+  {
+    "id": "style-magazine-003",
+    "group": "L",
+    "title": "Smokey Blue",
+    "offset": 660,
+    "body": "The Port Gellhorn poolside floor is the reference. Guides also write the same makeup name as Smoky Blue or Blue Smoky; these are not separate unlocks.",
+    "before_name": "Styling Magazine: Smokey Blue Make-up",
+    "before_type": "Style Magazine",
+    "before_sha256": "281071b29cec556d69aaa7381d5c1ccd3576c5477c824f5884255f944679a2ea"
+  },
+  {
+    "id": "magazine-083",
+    "group": "L",
+    "title": "Lilac-Brown 90s Beachy Waves",
+    "offset": 680,
+    "body": "At the Starlet Motel pool in Port Gellhorn, check the ground by the blue folding chairs and depth marking. This is the Dazzle scan for Lucia’s waves, not the generic reading item of that name.",
+    "before_name": "Dazzle",
+    "before_type": "Magazine",
+    "before_sha256": "9a15cb450d6f9e15228651af48cb32b7add81b51af9fd85ec9b5bc0c4102abf6"
+  },
+  {
+    "id": "magazine-031",
+    "group": "T",
+    "title": "Home Street Home",
+    "offset": 1514,
+    "body": "This scan adds Home Street Home to the tattoo catalogue. A read prompt does not satisfy this unlock; verify the tattoo name after the phone scan.",
+    "before_name": "Tattoo Magazine: Home Street Home",
+    "before_type": "Magazine",
+    "before_sha256": "4c0ce3dd8e8921c7395b61f942ac61cca0bc5c89cc4a50e80bbf30cf2cdef7a2"
+  },
+  {
+    "id": "magazine-042",
+    "group": "T",
+    "title": "Circles of Hell Skull",
+    "offset": 1497,
+    "body": "Check behind the garage for the skull design magazine. The gameplay example names Circles of Hell Skull, not a generic skull or a second published style.",
+    "before_name": "Tattoo Magazine: Circles of Hell Skull",
+    "before_type": "Magazine",
+    "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "magazine-044",
+    "group": "T",
+    "title": "Glide or Die Hovercraft",
+    "offset": 1205,
+    "body": "The camp beside the hovercraft wreck is the location cue. The scan is for the Glide or Die design, not an interaction with the wreck itself.",
+    "before_name": "Tattoo Magazine: Hovercraft",
+    "before_type": "Magazine",
+    "before_sha256": "e3155dae4f9de4a8c4b82448d5b722d9c5a9860fdcc6b70244987ffd9cd8e5ed"
+  },
+  {
+    "id": "magazine-047",
+    "group": "T",
+    "title": "Tee’d Off Dino",
+    "offset": 1560,
+    "body": "The magazine on the table at Emerald Springs is the Tee’d Off Dino tattoo. Scan it as an appearance unlock; the standing map kind for magazines does not make this a reading title.",
+    "before_name": "Tee'd Off Dino",
+    "before_type": "Magazine",
+    "before_sha256": "da8e75db1bf54009954434c91328cc8993ed48d65d4e5da774c8e0a7b9b6ec6b"
+  },
+  {
+    "id": "magazine-050",
+    "group": "T",
+    "title": "The Freedom Raft",
+    "offset": 1161,
+    "body": "This Permit Keys pin is the Freedom Raft tattoo scan. The clip shows the appearance unlock; it is not an entry for finding a drivable raft.",
+    "before_name": "Tattoo Magazine: The Freedom Raft",
+    "before_type": "Magazine",
+    "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "magazine-051",
+    "group": "T",
+    "title": "Backyard Wrestler Belt & Luchadora",
+    "offset": 1178,
+    "body": "The sofa beside the B.A.M. flag is the cue. The Belt and Luchadora designs come from the same magazine, so this is one scan for the style total.",
+    "before_name": "Tattoo Magazine: Backyard Wrestling Belt & Luchadora",
+    "before_type": "Magazine",
+    "before_sha256": "6a14b82492fc42e67e178cd4d1ff434bb93726a415fdd78e117a423e66e6d6b4"
+  },
+  {
+    "id": "magazine-055",
+    "group": "T",
+    "title": "Graffiti Point",
+    "offset": 1349,
+    "body": "Use the room at the top of the Grayson tower. This is the Graffiti Point tattoo magazine, not the separate WAiNK landmark or a graffiti collectible.",
+    "before_name": "Waink Tattoo Style (tower)",
+    "before_type": "Magazine",
+    "before_sha256": "0e55b34c081de3925c909413d7248f050904083df7a7f7efcdd922f2bbb159ab"
+  },
+  {
+    "id": "magazine-064",
+    "group": "T",
+    "title": "Humanatee & Seductive Mermaid",
+    "offset": 1637,
+    "body": "Follow the door around the building containing the mermaid figures. The paired tattoo names come from this one magazine; the statues themselves are not the scan target.",
+    "before_name": "Mermaid Tattoo Book",
+    "before_type": "Magazine",
+    "before_sha256": "307bb32a5ee6ce472f2544a686a61ba5fc3d0402ad9973d7677c0bb72929a688"
+  },
+  {
+    "id": "magazine-066",
+    "group": "T",
+    "title": "Even Death Can’t Part Us & One Life, One Love",
+    "offset": 1319,
+    "body": "The magazine is beside the bed at the Moreau lovers’ camp. The paired designs are awarded by the same scan; don't treat each name as a separate visit.",
+    "before_name": "Tattoo Magazine (lovers' camp)",
+    "before_type": "Magazine",
+    "before_sha256": "31250a4921992fbdb52309112c9ee9906b3b93430ef427d9da5f07d99cdea1f9"
+  },
+  {
+    "id": "magazine-073",
+    "group": "T",
+    "title": "Beached Cargo",
+    "offset": 1229,
+    "body": "Look inside the Featherstone Islands container. Beached Cargo is the demonstrated tattoo; a nearby unlabeled container marker is not evidence of another tattoo magazine.",
+    "before_name": "Tattoo Magazine: Beached Cargo",
+    "before_type": "Magazine",
+    "before_sha256": "18836a94f20d5e991b60fd05561a9db079ff4f61744aa969d5ccf12cb3f0e3b8"
+  },
+  {
+    "id": "magazine-078",
+    "group": "T",
+    "title": "The Bridge to Enlightenment",
+    "offset": 1537,
+    "body": "Use the yellow tent as the identifying cue at Emerald Springs. The separate generic magazine-under-the-bridge marker is not an additional confirmed tattoo unlock.",
+    "before_name": "Tattoo Magazine: The Bridge to Enlightenment",
+    "before_type": "Magazine",
+    "before_sha256": "3f4e136a0e44afbb0a218fb78955b8a2152306e6fda365324e362c52af4c4644"
+  },
+  {
+    "id": "magazine-086",
+    "group": "T",
+    "title": "The Tower & The High Priestess Tarot",
+    "offset": 1281,
+    "body": "At the lower level of the Ambrosia observatory, scan the card on the mattress. The two Tarot designs come from this one scan.",
+    "before_name": "Tattoos - Tarot card",
+    "before_type": "Magazine",
+    "before_sha256": "7a7901aa1f8e4e721f7ccdd6c48ec84df04e3d2a8c16cfe0d07ffdd5b93e9723"
+  },
+  {
+    "id": "magazine-096",
+    "group": "T",
+    "title": "Wandering Cowboy & Wandering Cowgirl",
+    "offset": 1253,
+    "body": "Inside the abandoned Bonanza church, the magazine is on a pew. The Cowboy and Cowgirl are paired designs; there is one magazine location here.",
+    "before_name": "Tattoo Magazine: Wandering Cowboy & Cowgirl",
+    "before_type": "Magazine",
+    "before_sha256": "fe2b49a4aa064578cd9b559f84a91ff10811b8b1d5440a1987974d9d1b42ff83"
+  },
+  {
+    "id": "magazine-111",
+    "group": "T",
+    "title": "Vice City Monster Sculpture",
+    "offset": 1616,
+    "body": "Behind Neptune Rises, look below the bridge support beside the white chair. Scan the publication on the ground, not the sculpture’s separate landmark entry.",
+    "before_name": "Magazine (behind Neptune Rises)",
+    "before_type": "Magazine",
+    "before_sha256": "0f12a0735a3704b7d4284fb6da73e21e9da757e4ef68b446100b0e50c106ae33"
+  },
+  {
+    "id": "style-magazine-010",
+    "group": "T",
+    "title": "Zombie Deer",
+    "offset": 1382,
+    "body": "This scan belongs to the Grayson pet-cemetery chain and the abandoned shop that opens during it. A regular visit to the shop location does not by itself unlock the design.",
+    "before_name": "Tattoo Magazine: Zombie Deer",
+    "before_type": "Style Magazine",
+    "before_sha256": "57fdd8291646e962b67071af1f89db7c4f17597a2053741019b8da621044a6df"
+  },
+  {
+    "id": "style-magazine-015",
+    "group": "T",
+    "title": "Men From Mars & Women From Venus",
+    "offset": 1587,
+    "body": "This is the Ambrosia magazine associated with the house and spaceship display. Both names belong to one style scan, not separate alien encounters.",
+    "before_name": "Tattoo Magazine: Men From Mars / Women From Venus",
+    "before_type": "Style Magazine",
+    "before_sha256": "75d088645787e7df5e0330f1a9248b39dc71a824a017704e47ed44da8573947c"
+  },
+  {
+    "id": "style-magazine-018",
+    "group": "T",
+    "title": "Fairyland Forest Gnome",
+    "offset": 1475,
+    "body": "This is the Lummox woodland tattoo magazine. Keep it separate from Zombie Deer in the Grayson event chain; the two unlock different tattoo designs.",
+    "before_name": "Tattoo Magazine: Fairyland Forest Gnome",
+    "before_type": "Style Magazine",
+    "before_sha256": "8f56550eb8230ba2d4de1d89c5858d6a08490fb43852b8a61ef5acc5620d31d1"
+  }
+]
