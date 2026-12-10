@@ -36,3 +36,16 @@ class ChallengeFieldGuides(unittest.TestCase):
         with self.assertRaises(ValueError):
             stage_challenge_guides(self.local, self.rows + self.rows[-1:])
         self.assertEqual(self.local, original)
+
+    def test_rooftop_sections_keep_original_guidance_and_distinct_goals(self):
+        from challenge_field_guides import ROOFTOP_GUIDES
+
+        stage_challenge_guides(self.local)
+        sky = self.local["challenges", "skyscrapers"]
+        fly = self.local["challenges", "helipad-flyovers"]
+        self.assertEqual(sky["sections"][0]["title"], "Reach the top, not just the roof")
+        self.assertEqual(fly["sections"][0]["title"], "Read the challenge counter, not the map total")
+        self.assertEqual(len(sky["sections"][1]["blocks"][0]["items"]), 5)
+        for slug, record in (("skyscrapers", sky), ("helipad-flyovers", fly)):
+            self.assertEqual(record["sources"][1:], ROOFTOP_GUIDES[slug]["sources"])
+            self.assertTrue(all(not s["spoiler"] for s in record["sections"]))

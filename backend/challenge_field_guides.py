@@ -41,6 +41,122 @@ REFS = {
 LOCI = re.compile(r"(Exploration|Fitness|Shopping|Sports|Survival|Vehicle) (10|[1-9])")
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
+# Additional, individually reviewed walkthroughs for two existing records.
+ROOFTOP_GUIDES = {'skyscrapers': {'sources': [{'name': 'Recorded Skyscrapers route',
+                              'url': 'https://www.youtube.com/watch?v=ldd-j5W_nCE',
+                              'locus': 'Five rooftop approaches and highest points',
+                              'checked': '2026-12-10',
+                              'status': 'reported'}],
+                 'sections': [{'title': 'Use landmarks to identify the right buildings',
+                               'blocks': [{'t': 'list',
+                                           'track': False,
+                                           'items': [{'title': 'Tequesta Retreat',
+                                                      'text': 'Start at the rooftop helipad at Pegassi '
+                                                              'Residences, on the island off '
+                                                              'Tequesta.'},
+                                                     {'title': 'Tequesta',
+                                                      'text': 'Use Grand Majestic Gym as an '
+                                                              'orientation point. The target is the '
+                                                              'high-rise east of the gym; go up to the '
+                                                              'smaller tower that tops its main roof.'},
+                                                     {'title': 'Downtown',
+                                                      'text': 'From Mamma Cita’s Cafe, look east for '
+                                                              'the rooftop with the BASE jump and '
+                                                              'mural. Once there, climb the tower '
+                                                              'above that roof.'},
+                                                     {'title': 'Bayside',
+                                                      'text': 'From Jack of Hearts, look southeast for '
+                                                              'the high-rise. The highest point is '
+                                                              'above the rooftop air-conditioning '
+                                                              'equipment.'},
+                                                     {'title': 'Washington Beach',
+                                                      'text': 'Look southeast from the Aichi outdoor '
+                                                              'gym for the high-rise rooftop '
+                                                              'helipad.'}]},
+                                          {'t': 'p',
+                                           'text': 'The gym, café and club names are places to orient '
+                                                   'yourself, not completion targets. Compare the roof '
+                                                   'shape with the filmed route before landing.',
+                                           'claim_source': {'name': 'Recorded Skyscrapers route',
+                                                            'url': 'https://www.youtube.com/watch?v=ldd-j5W_nCE',
+                                                            'locus': 'Five rooftop approaches and '
+                                                                     'highest points',
+                                                            'checked': '2026-12-10',
+                                                            'status': 'reported'}}],
+                               'spoiler': False},
+                              {'title': 'Stand at the high point',
+                               'blocks': [{'t': 'p',
+                                           'text': 'Use the helicopter to reach the roof where needed, '
+                                                   'then get out and go to its highest point. A pass '
+                                                   'over the roof is not a climb. Check the '
+                                                   'Skyscrapers entry under Progress › Challenges › '
+                                                   'Exploration once you have visited the five '
+                                                   'buildings.',
+                                           'claim_source': {'name': 'PowerPyx: five rooftop locations',
+                                                            'url': 'https://www.powerpyx.com/gta-6-all-challenges-guide/',
+                                                            'locus': 'Exploration #2: Skyscrapers',
+                                                            'checked': '2026-12-10',
+                                                            'status': 'reported'}},
+                                          {'t': 'list',
+                                           'track': False,
+                                           'items': [{'title': 'Helipad Flyovers',
+                                                      'ref': ['challenges', 'helipad-flyovers'],
+                                                      'text': 'A separate challenge where staying '
+                                                              'airborne is the point.'}]}],
+                               'spoiler': False}]},
+ 'helipad-flyovers': {'sources': [{'name': 'Recorded low flyover circuit',
+                                   'url': 'https://www.youtube.com/watch?v=54Qe0Ovhll8',
+                                   'locus': 'Vice City and Vice Beach qualifying pads',
+                                   'checked': '2026-12-10',
+                                   'status': 'reported'}],
+                      'sections': [{'title': 'Plan the flight before the timer',
+                                    'blocks': [{'t': 'p',
+                                                'text': 'Before attempting the ten-minute circuit, '
+                                                        'watch the recorded sequence through Vice City '
+                                                        'and Vice Beach. Use it to recognise the order '
+                                                        'of the rooftop passes. If you have been '
+                                                        'working on Skyscrapers, clear that route '
+                                                        'first rather than stopping to climb during '
+                                                        'the timed flight.',
+                                                'claim_source': {'name': 'Recorded low flyover circuit',
+                                                                 'url': 'https://www.youtube.com/watch?v=54Qe0Ovhll8',
+                                                                 'locus': 'Vice City and Vice Beach '
+                                                                          'qualifying pads',
+                                                                 'checked': '2026-12-10',
+                                                                 'status': 'reported'}},
+                                               {'t': 'p',
+                                                'text': 'The challenge allows at most 100 ft (about '
+                                                        '30.5 m) above each qualifying pad. A separate '
+                                                        'practice pass lets you recognise the pad from '
+                                                        'above without depending on the in-game timer.',
+                                                'claim_source': {'name': 'PowerPyx: Helipad Flyovers',
+                                                                 'url': 'https://www.powerpyx.com/gta-6-all-challenges-guide/',
+                                                                 'locus': 'Exploration #10: Helipad '
+                                                                          'Flyovers',
+                                                                 'checked': '2026-12-10',
+                                                                 'status': 'reported'}}],
+                                    'spoiler': False},
+                                   {'title': 'Use the challenge entry, not a landmark count',
+                                    'blocks': [{'t': 'p',
+                                                'text': 'Look for completion under Progress › '
+                                                        'Challenges › Exploration after the circuit. '
+                                                        'This differs from Skyscrapers, where you '
+                                                        'leave your aircraft and reach the highest '
+                                                        'point of five buildings.',
+                                                'claim_source': {'name': 'PowerPyx: Helipad Flyovers',
+                                                                 'url': 'https://www.powerpyx.com/gta-6-all-challenges-guide/',
+                                                                 'locus': 'Exploration #10: Helipad '
+                                                                          'Flyovers',
+                                                                 'checked': '2026-12-10',
+                                                                 'status': 'reported'}},
+                                               {'t': 'list',
+                                                'track': False,
+                                                'items': [{'title': 'Skyscrapers',
+                                                           'ref': ['challenges', 'skyscrapers'],
+                                                           'text': 'The separate five-building '
+                                                                   'challenge.'}]}],
+                                    'spoiler': False}]}}
+
 
 def stage_challenge_guides(dossiers, rows=None):
     rows = json.loads(DATA.read_text(encoding="utf-8")) if rows is None else rows
@@ -73,5 +189,11 @@ def stage_challenge_guides(dossiers, rows=None):
                         "metrics":[], "sources":[claim] + ([other] if other_url != GUIDE else []),
                         "sections":[{"title":row["title"], "blocks":blocks,
                                      "spoiler":False}]}
+    for slug, extension in ROOFTOP_GUIDES.items():
+        key = ("challenges", slug)
+        record = pending.get(key)
+        if record:
+            record["sections"].extend(extension["sections"])
+            record["sources"].extend(extension["sources"])
     dossiers.update(pending)
     return set(pending)
