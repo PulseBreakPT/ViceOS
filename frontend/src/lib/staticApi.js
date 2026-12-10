@@ -1,3 +1,4 @@
+import { positiveInt, searchRelevance } from "./siteIntelligence.mjs";
 import { BEST_TIER_SORT, sortByOverallTier } from "./rankingPalette.mjs";
 import { createGtaTownClient } from "./gtatownLive.mjs";
 import { createDisplayProjection } from "./gtatownDisplay.mjs";
@@ -11,10 +12,12 @@ const cache = new Map();
 const fail = (status, message) => Object.assign(new Error(message), { response: { status, data: { detail: message } } });
 const staticFile = (path) => {
   if (!cache.has(path)) {
-    const promise = fetch(STATIC_DATA_BASE + "/" + path + ".json", path === "routes" ? { cache: "no-cache" } : undefined).then(r => {
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),20000);
+    const promise = fetch(STATIC_DATA_BASE + "/" + path + ".json", {cache:"no-cache",signal:controller.signal}).then(r => {
       if (!r.ok) throw fail(r.status, "Data unavailable: " + path);
       return r.json();
-    }).catch(e => { cache.delete(path); throw e; });
+    }).catch(e => { cache.delete(path); throw e; }).finally(()=>clearTimeout(timeout));
     cache.set(path, promise);
   }
   return cache.get(path);
@@ -132,20 +135,20 @@ async function request(path) {
     const filters=new Map();
     for(const f of p.getAll("f")){const i=f.indexOf(":");if(i>0){const k=f.slice(0,i);if(!filters.has(k))filters.set(k,[]);filters.get(k).push(f.slice(i+1));}}
     const q=(p.get("q")||"").trim().toLowerCase(),max=p.has("max_price")?Number(p.get("max_price")):null;
-    const list=rows.filter(e=>(!q||((spoilers||!e.spoiler)&&String(e.search||e.name).toLowerCase().includes(q)))&&(max===null||(!e.spoiler&&e.price>0&&e.price<=max))&&[...filters].every(([k,v])=>v.includes(String(e.facets[k]))));
+    const list=rows.filter(e=>(!q||((spoilers||!e.spoiler)&&searchRelevance(q,e.name,e.search)>=0))&&(max===null||(!e.spoiler&&e.price>0&&e.price<=max))&&[...filters].every(([k,v])=>v.includes(String(e.facets[k]))));
     const sort=p.get("sort")||"default", field=sort.replace(/^-/,""), direction=sort.startsWith("-")?-1:1;
     const val=e=>field.startsWith("stats.")?e.stats[field.slice(6)]:e[field];
     if(sort===BEST_TIER_SORT && ["vehicles","weapons"].includes(cat)) {
       const overall=live ? await live.tiers(cat,"overall") : (await json("tiers/"+cat)).overall.all;
       list.splice(0,list.length,...sortByOverallTier(list,{[cat]:overall}));
     } else list.sort(["name","count","price"].includes(field)||field.startsWith("stats.")?(a,b)=>direction*cmp(val(a),val(b))||cmp(a.name,b.name):rank);
-    const page=Math.max(1,Number(p.get("page")||1)),limit=Math.max(1,Math.min(100,Number(p.get("limit")||24)));
+    const page=positiveInt(p.get("page")),limit=positiveInt(p.get("limit"),24,100);
     return {items:list.slice((page-1)*limit,page*limit).map(e=>mask(e,spoilers,p.get("full")==="true")),total:list.length,page,pages:Math.max(1,Math.ceil(list.length/limit))};
   }
   if(kind==="search"){
-    const q=(p.get("q")||"").trim().toLowerCase(),per=Number(p.get("per")||6),groups=new Map();
-    const matches=(await json("search-index")).filter(e=>(spoilers||!e.spoiler)&&String(e.search||e.name).toLowerCase().includes(q)).slice(0,600);
-    const r=e=>e.name.toLowerCase().startsWith(q)?0:e.name.toLowerCase().includes(q)?1:2;
+    const q=(p.get("q")||"").trim().slice(0,120),per=positiveInt(p.get("per"),6,20),groups=new Map();
+    const r=e=>searchRelevance(q,e.name,e.search);
+    const matches=(await json("search-index")).filter(e=>(spoilers||!e.spoiler)&&r(e)>=0).sort((a,b)=>r(a)-r(b)||cmp(a.name,b.name)||cmp(a.slug,b.slug)).slice(0,600);
     for(const e of matches){if(!groups.has(e.category))groups.set(e.category,[]);groups.get(e.category).push(e);}
     return {q:p.get("q"),total:matches.length,groups:[...groups].map(([category,items])=>{items.sort((a,b)=>r(a)-r(b)||cmp(a.name,b.name));return {category,total:items.length,best:r(items[0]),items:items.slice(0,per).map(e=>mask(e,spoilers,false))};}).sort((a,b)=>a.best-b.best||b.total-a.total)};
   }
