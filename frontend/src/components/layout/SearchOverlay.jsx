@@ -27,7 +27,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   }, [q]);
   const active = open && term.length >= 2;
   const { data, isLoading,error,mutate } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
-  const results = active && data?.q?.trim().toLowerCase() === term.trim().toLowerCase() ? data : null;
+  const results = active && data?.q?.trim().toLowerCase() === term.trim().toLowerCase() && Array.isArray(data.groups) ? data : null;
   const needle = term.toLowerCase();
   const pages = active && m ? rankedRouteSearch(m.routes,term,8,prefs.spoilers) : [];
   const commands = [
@@ -41,7 +41,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   };
   const onKey = (e) => {
     if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
-    const hits = [...box.current.querySelectorAll("[data-hit]")];
+    const hits = [...(box.current?.querySelectorAll("[data-hit]") || [])];
     if (!hits.length) return;
     e.preventDefault();
     const at = hits.indexOf(document.activeElement);
