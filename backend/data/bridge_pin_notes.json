@@ -1,0 +1,710 @@
+[
+  {
+    "id": "under-the-bridge-032",
+    "name": "Under the Bridge: Waning Sands Overpass",
+    "description": "The overpass is west of the Leith crossing near the spaghetti-like bends in the open land. Its marker is over the parallel north–south routes, not over the broad water toward the beach.",
+    "evidence": "gta-6-bridge-125-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-033",
+    "name": "Under the Bridge: Leith River North",
+    "description": "The northern crossing reaches the green beach strip immediately below the sand peninsula's tip. The target lies where the road breaks from the mainland's parallel corridor across the river.",
+    "evidence": "gta-6-bridge-124-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-048",
+    "name": "Under the Bridge: Leith River Central",
+    "description": "Above the broad complex to the west, a thinner street crosses the Leith toward the landscaped coastal strip. It is between the beach approaches at Leith South and North.",
+    "evidence": "gta-6-bridge-123-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-049",
+    "name": "Under the Bridge: Leith River South",
+    "description": "Leith South crosses from the big complex side to the beachside strip above the marina. The Waning Sands Central marker is on the landward approach, not the span across the river.",
+    "evidence": "gta-6-bridge-122-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-050",
+    "name": "Under the Bridge: Tybee Channel Central",
+    "description": "Tybee Central is at the channel crossing on the bend into the developed side, north of West Mall Drive. The looping ramps west of the water provide a distinct map landmark.",
+    "evidence": "gta-6-bridge-120-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-051",
+    "name": "Under the Bridge: Waning Sands Central",
+    "description": "The Central marker is at the crossing along the straight north–south route between the huge complex and the beach strip. The Leith River South marker is farther east, on the water crossing itself.",
+    "evidence": "gta-6-bridge-121-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-055",
+    "name": "Under the Bridge: West Mall Drive",
+    "description": "West Mall Drive is beside the northern tip of the tight triangle of roads by the canal. The mall buildings are to the east, with the long straight corridor on the opposite bank.",
+    "evidence": "gta-6-bridge-119-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-059",
+    "name": "Under the Bridge: Tybee Channel Railroad South",
+    "description": "The railroad crosses diagonally over the water west of the neighbourhood built around the long pond. It is above the Evergreen Mall road bridge on the same reach.",
+    "evidence": "gta-6-bridge-118-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-060",
+    "name": "Evergreen Mall Bridge",
+    "description": "West of the long narrow pond and its row of houses, a curving access road crosses the channel. The next crossing north is the railway rather than the mall road.",
+    "evidence": "gta-6-bridge-117-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-062",
+    "name": "Under the Bridge: Flamingo Parkway North",
+    "description": "At the northern tip of the loop-shaped island, the bridge continues toward a longer, narrow strip of land. That upper gap is Flamingo North; the next gap to the south is tracked separately.",
+    "evidence": "gta-6-bridge-100-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-063",
+    "name": "Under the Bridge: Belville North Railroad",
+    "description": "North of the oval and larger building, the rail marker sits just above the local road's bend. It is west of the canal-side lawns and distinct from the east railway crossing by the oval itself.",
+    "evidence": "gta-6-bridge-114-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-064",
+    "name": "Under the Bridge: Tybee Channel South",
+    "description": "West of the docks, the canal passes through diagonal streets near the oval. Tybee South is on the local connection above the bigger causeway and inland of the mouth marker.",
+    "evidence": "gta-6-bridge-116-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-065",
+    "name": "Under the Bridge: Tybee Channel Mouth East",
+    "description": "The east mouth marker sits by the rectangular docks north of the wide bay causeway. Use the thin connection at the side of the waterfront strip, not the nearby diagonal canal crossing inland.",
+    "evidence": "gta-6-bridge-115-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-066",
+    "name": "Under the Bridge: Atlantic Causeway",
+    "description": "Trace the wide causeway heading east from the mainland highway ramps across the bay. Its target is at mid-channel before reaching the island roads and the Delamore crossing.",
+    "evidence": "gta-6-bridge-103-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-071",
+    "name": "Delamore Bridge",
+    "description": "Delamore is the little branch off the curving causeway between the green island and the beach side. The wide bay span west of that junction is flagged Atlantic Causeway.",
+    "evidence": "gta-6-bridge-102-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-072",
+    "name": "Under the Bridge: Belville East Railroad",
+    "description": "At Belville's oval ground, the railway crosses the straight through road near the southwest corner. The route runs west into open blocks instead of following the nearby loop interchange.",
+    "evidence": "gta-6-bridge-113-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-073",
+    "name": "Under the Bridge: Tidal Avenue",
+    "description": "Tidal Avenue uses the inside approach beside the winding island and just before the coastal road reaches the denser blocks. Atlantic Avenue and the two Flamingo spans are close but not the same entry.",
+    "evidence": "gta-6-bridge-101-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-074",
+    "name": "Under the Bridge: Flamingo Parkway South",
+    "description": "The southern Flamingo crossing is at the lower end of the small island with looping roads. It connects toward the beach strip, apart from Flamingo North at the island's other end.",
+    "evidence": "gta-6-bridge-99-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-076",
+    "name": "Under the Bridge: Belville East Overpass",
+    "description": "The eastern Belville overpass sits on the broad diagonal carriageway above the cluster of loop ramps, beside the west bank. The low rail crossing inland is a separate marker.",
+    "evidence": "gta-6-bridge-112-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-080",
+    "name": "Under the Bridge: Atlantic Avenue",
+    "description": "Atlantic Avenue sits on the southeast side of the winding island road, at the narrow gap near the beach strip. The big Atlantic Causeway crosses the bay to the west and is a different target.",
+    "evidence": "gta-6-bridge-98-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-083",
+    "name": "Oleander Bridge",
+    "description": "Oleander Bridge is the diagonal span out of the curving green island streets toward the beach-side buildings. It is the open-water crossing, not Oleander Boulevard inside the developed canals.",
+    "evidence": "gta-6-bridge-97-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-084",
+    "name": "Under the Bridge: Catalan Boulevard",
+    "description": "The boulevard crosses the next water gap east of the tangled mainland ramps, landing by the green island's curving roads. This is separate from the canal crossings to the west.",
+    "evidence": "gta-6-bridge-104-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-085",
+    "name": "Under the Bridge: Mariposa Avenue",
+    "description": "Mariposa crosses diagonally from the green shore toward the city on the barrier strip. It spans open water southwest of the parallel big road and has a long slim island just down-channel.",
+    "evidence": "gta-6-bridge-95-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-086",
+    "name": "Under the Bridge: Belville Town Overpass",
+    "description": "The town overpass is at the west edge of the large ramp area. The thin route across the canal approaches the dense motorway fan from the open green blocks.",
+    "evidence": "gta-6-bridge-111-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-087",
+    "name": "Under the Bridge: Del Rio Boulevard",
+    "description": "Del Rio crosses the canal on the west side of the city blocks, just by the diverging motorway ramps. Catalan Boulevard is on the other side of the interchange closer to the island.",
+    "evidence": "gta-6-bridge-105-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-088",
+    "name": "Under the Bridge: Caledonia Boulevard",
+    "description": "Caledonia Boulevard crosses the canal on the thin diagonal link near the green square. The crowded freeway junction lies off to the southeast and is not the target.",
+    "evidence": "gta-6-bridge-110-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-091",
+    "name": "S-17 Canal Drawbridge North",
+    "description": "Look at the upper end of the drawbridge cluster, where the diagonal expressway ramps meet the canal corridor. The central crossing is farther down where the roads run closely alongside one another.",
+    "evidence": "gta-6-bridge-106-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-092",
+    "name": "Under the Bridge: Vineyard Drive East",
+    "description": "The East marker sits beside the angled road at the curved end of the Vineyard crossing pair. Use the opening on the side toward the beach rather than the wider west span by the oval landmass.",
+    "evidence": "gta-6-bridge-94-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-093",
+    "name": "Under the Bridge: Belville Canal East",
+    "description": "Belville Canal East is on the short span crossing the curving water before it reaches the divided highway. Use the bend by the edge of the green neighbourhood as the landmark, not the highway deck.",
+    "evidence": "gta-6-bridge-109-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-096",
+    "name": "Under the Bridge: Vineyard Drive West",
+    "description": "Vineyard's western arm crosses first, on the west side of the compact island inside the channel bend. The second Vineyard marker is farther east at the other water gap.",
+    "evidence": "gta-6-bridge-90-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-097",
+    "name": "Bonita Court Footbridge",
+    "description": "Bonita Court's footbridge sits in the little side basin just behind the beachfront grid. The main curved channel and Vineyard's crossings are farther west.",
+    "evidence": "gta-6-bridge-93-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-098",
+    "name": "Under the Bridge: Washington Beach West",
+    "description": "Washington Beach West is on the straight main causeway between the mainland and the city. Near the end of the green divider, the wide channel opens out on both sides of the roadway.",
+    "evidence": "gta-6-bridge-96-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-100",
+    "name": "Under the Bridge: Oleander Boulevard",
+    "description": "Oleander Boulevard is the short east-side crossing beside the curved shore of the small developed peninsula. It is farther inland from the north–south beach strip and separate from the Vineyard markers.",
+    "evidence": "gta-6-bridge-91-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-102",
+    "name": "Under the Bridge: Ajax Gym / Lawton Theater",
+    "description": "The marked crossing is on the inland channel beside the wedge of waterfront blocks. It is just south of the broader northern span, on the corridor between the gym and theater.",
+    "evidence": "gta-6-bridge-89-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-103",
+    "name": "S-17 Canal Drawbridge Central",
+    "description": "Three drawbridge targets follow the same canal. The middle point is where the large diagonal road passes between the northern approach loops and the southern street-grid crossings.",
+    "evidence": "gta-6-bridge-107-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-106",
+    "name": "Washington Beach Footbridge",
+    "description": "The footbridge marker is over the narrow north–south water beside the beachside blocks. Pick that slim crossing above the broad roads at the mouth, not the westbound Washington Beach causeway.",
+    "evidence": "gta-6-bridge-92-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-108",
+    "name": "S-17 Canal Drawbridge South",
+    "description": "The southern drawbridge is the short cross-link at the downstream end of the three. It is next to the corner of the built-up grid across from the broad landscaped plots.",
+    "evidence": "gta-6-bridge-108-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-112",
+    "name": "Under the Bridge: Leonida Canal Southwest",
+    "description": "This is the higher crossing on the long straight canal by the ponds. Look for its east-bank connection at the top end of the landscaped industrial grounds.",
+    "evidence": "gta-6-bridge-60-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-113",
+    "name": "Casanova Island Bridge",
+    "description": "Casanova is the long diagonal connector leading off the little oval island's eastern tip to the mainland blocks. The island sits free in the bay, unlike the hooked neighbourhoods closer to the beach.",
+    "evidence": "gta-6-bridge-88-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-114",
+    "name": "Under the Bridge: Leonida Canal Southeast",
+    "description": "On the straight north–south canal by the ponds, the Southeast marker is the lower of the two small cross-links. It sits before the canal bends toward the main divided roads.",
+    "evidence": "gta-6-bridge-59-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-115",
+    "name": "Under the Bridge: Balsero Overpass East",
+    "description": "The East overpass is where the wide diagonal highway climbs over the north–south connector beside the river. The stadium and its own water crossing are southeast of this point.",
+    "evidence": "gta-6-bridge-62-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-117",
+    "name": "Under the Bridge: Leonida Power and Light",
+    "description": "The road by the power facility crosses at the elbow of two channels. The pair of parallel routes to the south are separate; use the link nearest the green industrial compound.",
+    "evidence": "gta-6-bridge-58-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-118",
+    "name": "Under the Bridge: RON Gas - Balsero",
+    "description": "Opposite the round stadium, a north–south road takes the shorter route over the canal just above the big highway. The marker is on that local crossing, west of the stadium's own bridge.",
+    "evidence": "gta-6-bridge-63-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-119",
+    "name": "Rivo Bridge",
+    "description": "This is the narrow city-side link to the long, rectangular island in open water. The Rivo marker is just off the island's southwestern end, not the crossing at its far eastern end.",
+    "evidence": "gta-6-bridge-87-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-120",
+    "name": "Under the Bridge: Fleeca Field Stadium",
+    "description": "The big road passes across the mouth of the canal immediately west of the stadium's circular footprint. The RON crossing is on a thinner road slightly farther upriver.",
+    "evidence": "gta-6-bridge-64-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-122",
+    "name": "S-17 Canal Swing Bridge",
+    "description": "The swing-bridge marker sits above the point where the diagonal canal meets the wider east–west water. Find the crossing between Omega Parkway to the south and the power facility approach to the north.",
+    "evidence": "gta-6-bridge-57-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-125",
+    "name": "Under the Bridge: Omega Parkway",
+    "description": "Follow the broad road just north of the residential grid until it crosses the angled canal. Omega Parkway is above Auto World and below the separate swing-bridge marker.",
+    "evidence": "gta-6-bridge-56-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-126",
+    "name": "Under the Bridge: Tisha-Wocka Flea Market East",
+    "description": "At the northeast corner of the market complex, the busy east–west road crosses the last north–south connector before the canal district. Central sits one ramp crossing back toward Balsero.",
+    "evidence": "gta-6-bridge-53-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-127",
+    "name": "Under the Bridge: Tisha-Wocka Flea Market Central",
+    "description": "The middle flea-market overpass sits beside the long, skinny set of Balsero ramps. Use the crossing at the north edge of the large block of market buildings, west of the East marker.",
+    "evidence": "gta-6-bridge-52-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-129",
+    "name": "Under the Bridge: Balsero Overpass Central",
+    "description": "Central is in the thicker set of side-by-side ramps at the Balsero interchange. It is east of the crossing beside the river and just before the eastern street grid on the through road.",
+    "evidence": "gta-6-bridge-50-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-130",
+    "name": "Under the Bridge: Balsero Overpass West",
+    "description": "On the west side of the Balsero interchanges, the straight east–west road meets the outer curving ramps. The river is immediately to the west; the denser parallel ramp stack is the Central marker.",
+    "evidence": "gta-6-bridge-49-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-132",
+    "name": "Under the Bridge: Leonida Auto World",
+    "description": "This one is over the diagonal canal on the southeast side of the big Auto World complex. It is not the higher straight highway crossing to the northeast, which is marked Omega Parkway.",
+    "evidence": "gta-6-bridge-55-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-134",
+    "name": "Under the Bridge: Capri Island",
+    "description": "Vela Rota Drive leads onto the curved residential island. Capri's marker is on the small bridge from the mainland blocks, across the mouth of the inlet on the island's inner side.",
+    "evidence": "gta-6-bridge-40-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-135",
+    "name": "Under the Bridge: Macalister Causeway",
+    "description": "The divided road from the built-up western bank bends toward the long pier-like strip. Macalister Causeway is the gap right before that bend, with the green island farther across the water.",
+    "evidence": "gta-6-bridge-86-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-136",
+    "name": "Under the Bridge: Vice River North",
+    "description": "The North marker sits at the wide motorway span where the urban river kinks. Vice River South is on the narrow diagonal city street farther down the same waterway.",
+    "evidence": "gta-6-bridge-65-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-137",
+    "name": "Tisha-Wocka Flea Market Bridge",
+    "description": "This crossing is farther north on the flea-market corridor, between the western water and built-up blocks on the east. It is above the Salton ramp loops on the close map.",
+    "evidence": "gta-6-bridge-48-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-138",
+    "name": "Under the Bridge: Muspachee River East",
+    "description": "This road crosses the river near where the straight channel opens into a broader bend. The same access road keeps going south toward the motorway, where Cargo Road is a different target.",
+    "evidence": "gta-6-bridge-42-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-141",
+    "name": "Under the Bridge: Cargo Road",
+    "description": "Cargo Road is the highway crossing south of the river, at the road linking the landscaped loops to the river bridge. The river span itself is Muspachee River East.",
+    "evidence": "gta-6-bridge-43-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-142",
+    "name": "Under the Bridge: Salton Overpass",
+    "description": "Salton is inside the large cloverleaf on the main east–west road. Line it up with the northbound connector toward the city grid, rather than the smaller West Vice-Dale crossings to the west.",
+    "evidence": "gta-6-bridge-47-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-143",
+    "name": "Under the Bridge: West Vice-Dale County North",
+    "description": "The North marker sits farther east along the main carriageway, at the west edge of the large loop-ramp interchange. It is not on the same pair of short stacked ramps as South and Northeast.",
+    "evidence": "gta-6-bridge-46-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-144",
+    "name": "Under the Bridge: West Vice-Dale County Northeast",
+    "description": "At the interchange alongside the southern blocks, use the western cluster of ramps. The Northeast marker is at the upper leg of the narrow connector beside the small loop, before the larger interchange to the east.",
+    "evidence": "gta-6-bridge-44-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-145",
+    "name": "Under the Bridge: Starfish Island",
+    "description": "Starfish is the spur from the causeway north into the small island's curving residential streets. Its short north–south crossing is separate from the main causeway spans on either side.",
+    "evidence": "gta-6-bridge-85-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-146",
+    "name": "Under the Bridge: West Vice-Dale County South",
+    "description": "West Vice-Dale South is in the same compact cluster as Northeast, but closer to the parallel surface road and the developed blocks. The thin connector crosses several separate road decks here.",
+    "evidence": "gta-6-bridge-45-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-147",
+    "name": "Under the Bridge: Waxman Island East",
+    "description": "Where the broad causeway reaches the dense city street grid, this is the eastern water gap. The grassy Starfish Island spur branches off the causeway much farther to the west.",
+    "evidence": "gta-6-bridge-84-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-148",
+    "name": "Under the Bridge: Vice River South",
+    "description": "The river has an angled little street bridge beyond the broad northern highway crossing. Follow the blocks on either bank to find that lower urban crossing, not the bridge by the port.",
+    "evidence": "gta-6-bridge-66-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-150",
+    "name": "Under the Bridge: West Royale Street",
+    "description": "Royale Street crosses the river on an east–west line just west of the large motorway interchange. The western bank here borders the airport-side road network rather than a tight grid of city blocks.",
+    "evidence": "gta-6-bridge-67-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-151",
+    "name": "Under the Bridge: Nehrling River Railroad",
+    "description": "Just south of the oval venue, the railway crosses between the big highway span and the road bend by the lake. All three are separate map challenges.",
+    "evidence": "gta-6-bridge-35-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-152",
+    "name": "Under the Bridge: Nehrling River West",
+    "description": "Below the oval venue, the divided highway and the railway cross the same water. The West marker is on the broad highway, before the railway and the curved road farther east.",
+    "evidence": "gta-6-bridge-34-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-153",
+    "name": "Port VC Bridge",
+    "description": "The straight arterial from the city reaches the port across a channel. The marker is on the crossing at the west end of the dock complex, between the bulkier grid blocks and the port approach lanes.",
+    "evidence": "gta-6-bridge-80-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-154",
+    "name": "Under the Bridge: Nehrling River East",
+    "description": "Find the road curving around the long lake at the east end of the Nehrling bridge cluster. It crosses the channel after the rail line, not at either of the two straight spans farther west.",
+    "evidence": "gta-6-bridge-36-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-155",
+    "name": "Under the Bridge: Caprice City Canal",
+    "description": "The canal here runs diagonally alongside the airport grounds. The marked road takes it across toward the airfield-side buildings, with a cluster of short rail branches on the opposite side.",
+    "evidence": "gta-6-bridge-30-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-156",
+    "name": "Under the Bridge: Downtown Southeast",
+    "description": "Look inside the mouth of the downtown channel, before it opens into the bay. The Southeast marker is on the short crossing closest to that opening, east of its Southwest counterpart.",
+    "evidence": "gta-6-bridge-78-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-157",
+    "name": "Under the Bridge: Downtown Southwest",
+    "description": "Southwest is the upstream downtown crossing beside the blocks on the inner curve. The close map puts it west of the Southeast point, farther from the open bay.",
+    "evidence": "gta-6-bridge-79-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-158",
+    "name": "Under the Bridge: Bobcat Key North",
+    "description": "Follow the forked sandy shore of Bobcat Key to the small link that reaches the mainland by the divided highway. This is the island chain's northern exit.",
+    "evidence": "gta-6-bridge-33-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-159",
+    "name": "Under the Bridge: Gloriana Key North",
+    "description": "Gloriana North spans the broad water from the port edge to the northern tip of the green island. Look for the lone connector halfway across the open channel, not the road toward Catalan Key.",
+    "evidence": "gta-6-bridge-81-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-160",
+    "name": "Under the Bridge: Breakwater Quarry",
+    "description": "At Breakwater Quarry the relevant crossing is near the road entrance, not down inside the pit. Use the tight loops of the excavation roads as the landmark for the nearby junction.",
+    "evidence": "gta-6-bridge-31-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-161",
+    "name": "Tequesta Bridge",
+    "description": "Tequesta's stub of an island has one narrow road connection back to the city blocks. The marked bridge is immediately off the island's west shore, north of the larger Catalan Key crossing.",
+    "evidence": "gta-6-bridge-77-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-162",
+    "name": "Under the Bridge: Seabell Avenue",
+    "description": "The canal separates the airfield's long edge from the developed area to the west. Seabell is the short link into the airfield-side road system, along the bank that runs toward the runway.",
+    "evidence": "gta-6-bridge-16-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-163",
+    "name": "Under the Bridge: North Mariana County Railroad West",
+    "description": "The western North Mariana rail crossing is at the narrow branch beside the motorway. In the close map view, the industrial buildings sit across the large parallel road lanes to the northeast.",
+    "evidence": "gta-6-bridge-32-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-164",
+    "name": "Under the Bridge: Catalan Key East",
+    "description": "Catalan East is the short gap in the shore road between the green park side and the rectangular plots on the sandy coast. The marker is over the narrow pinch point between the two islands.",
+    "evidence": "gta-6-bridge-82-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-165",
+    "name": "Under the Bridge: Goliath Global Quarry",
+    "description": "The quarry-side crossing sits between two road junctions, at the rail line bending past the industrial blocks. The winding excavation roads lie farther into the site.",
+    "evidence": "gta-6-bridge-29-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-166",
+    "name": "Under the Bridge: Catalan Key West",
+    "description": "At the western inlet to Catalan Key, the bridge leads directly toward the island's circular venue. It is the route from the mainland freeway side, not the crossing on the far side of the island.",
+    "evidence": "gta-6-bridge-76-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-167",
+    "name": "Under the Bridge: Fuzzard Drain Canal Railroad East",
+    "description": "At the east end of the straight drain, the named railroad line crosses just before the water branches. The nearby Southside West marker sits on the city side of the same junction.",
+    "evidence": "gta-6-bridge-68-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-168",
+    "name": "Under the Bridge: Bluegrass North",
+    "description": "Find the north–south waterway along the west edge of the developed blocks. Bluegrass North is the road across it above the east–west railway, not the rail bridge itself.",
+    "evidence": "gta-6-bridge-15-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-169",
+    "name": "SND Station Footbridge",
+    "description": "The target is the pedestrian crossing by the station and rail corridor, not an ordinary road ramp. It lies where the long motorway bands pass the station block.",
+    "evidence": "gta-6-bridge-28-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-170",
+    "name": "Under the Bridge: Southside West",
+    "description": "Follow the drain to the verge of the Southside streets. This marker is at the outlet-side crossing near the next bend in the water, just beyond the railroad marker.",
+    "evidence": "gta-6-bridge-69-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-171",
+    "name": "Bluegrass Railroad Bridge",
+    "description": "The Bluegrass target is on the rail crossing beside the parallel canal bank, north of the park-like oval. The adjacent local-road bridge across the drain is marked separately.",
+    "evidence": "gta-6-bridge-70-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-172",
+    "name": "Under the Bridge: Gloriana Key West",
+    "description": "The major road curves from the residential shore on the west to the sandy land by the runway. The marker is near the airport end of the bridge, rather than at the branching ramps on the west bank.",
+    "evidence": "gta-6-bridge-83-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-173",
+    "name": "Under the Bridge: Fuzzard Drain Canal",
+    "description": "The drain bridge cuts across the straight waterway above the curved residential streets. Its marker is slightly west of Bluegrass Railroad Bridge; keep the two challenges separate.",
+    "evidence": "gta-6-bridge-71-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-174",
+    "name": "Under the Bridge: Fuzzard Drain Canal Railroad West",
+    "description": "The rail target lies on the northwest side of the Bluegrass street grid. Its map line cuts over the canal between the upstream road crossing and the bend leading toward the airfield.",
+    "evidence": "gta-6-bridge-14-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-175",
+    "name": "Under the Bridge: North Mariana County Railroad Southeast",
+    "description": "In the open land just north of the motorway, the rail line cuts across a diagonal local road. This is the eastern railroad marker in the cluster; the broad motorway underpass has its own entry.",
+    "evidence": "gta-6-bridge-17-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-176",
+    "name": "Under the Bridge: North Mariana County Railroad Southwest",
+    "description": "The western rail marker in this overpass cluster sits on a bend in the tracks just above the motorway. The local road continues through to a small group of buildings on its south side.",
+    "evidence": "gta-6-bridge-18-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-177",
+    "name": "Under the Bridge: Bobcat Key Central",
+    "description": "The tiny connector leaves the beach strip for a narrow green island with large pale building outlines. The marker is over the small break between the two pieces of land.",
+    "evidence": "gta-6-bridge-27-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-178",
+    "name": "Under the Bridge: North Mariana County Overpass",
+    "description": "Look for the crossing on the main divided highway beside the little group of roadside buildings. The two nearby rail challenges sit on thinner lines to the north, separate from the highway.",
+    "evidence": "gta-6-bridge-19-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-179",
+    "name": "Under the Bridge: Bluegrass South",
+    "description": "Start with the streets on the east bank of the canal and look at the southern bend. The road here crosses just before the water widens near the airfield; the rail crossing is farther upstream.",
+    "evidence": "gta-6-bridge-13-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-180",
+    "name": "Under the Bridge: South Vice-Dale County Overpass",
+    "description": "The broad diagonal highway passes above the canal next to the square ponds. The marker is on the main roads, separate from the smaller Emory Avenue crossing farther south.",
+    "evidence": "gta-6-bridge-75-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-181",
+    "name": "Under the Bridge: North Watson Bay",
+    "description": "The bay's northern exit is crossed by a road from the town peninsula into a mostly wooded bank. It is above the inner-water crossing marked Gavin's Creek West.",
+    "evidence": "gta-6-bridge-24-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-182",
+    "name": "Under the Bridge: East Big Pine",
+    "description": "At the top of the branching Big Pine waterways, the road crosses north–south. A small land pocket with buildings lies to the east, set inside the tangle of shallow channels.",
+    "evidence": "gta-6-bridge-20-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-183",
+    "name": "Under the Bridge: Pelican River",
+    "description": "The Pelican marker is just upstream of the road bend by the large site with the inner oval. The road spans the water between the developed eastern bank and the southern edge of the wetland.",
+    "evidence": "gta-6-bridge-12-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-184",
+    "name": "Under the Bridge: Catalan Key South",
+    "description": "At Catalan's southern edge, a thin connector crosses a small break between two sand spits. The bigger links farther north lead back toward the island park rather than the exposed coastal tip.",
+    "evidence": "gta-6-bridge-10-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-185",
+    "name": "Under the Bridge: Gavin's Creek West",
+    "description": "Inside the developed bay, take the short link across the water between opposing waterfront streets. North Watson Bay is on the road farther out, where the town gives way to woodland.",
+    "evidence": "gta-6-bridge-25-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-186",
+    "name": "Under the Bridge: Bobcat Key South",
+    "description": "At the southern end of Bobcat Key, a short diagonal link joins the sandy coast road to the dock-lined town shore. The other Bobcat crossings sit farther along the island chain.",
+    "evidence": "gta-6-bridge-26-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-187",
+    "name": "Under the Bridge: Atlee River",
+    "description": "The target is the straight road between the winding marsh roads and the city grid, west of Boone Speedway. The Atlee branches into multiple channels on the marsh side of the crossing.",
+    "evidence": "gta-6-bridge-11-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-188",
+    "name": "Under the Bridge: Emory Avenue",
+    "description": "The road from the city edge spans the curving channel just west of the row of pools. Emory is the local crossing below the northern motorway ramps.",
+    "evidence": "gta-6-bridge-74-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-189",
+    "name": "Under the Bridge: Gavin's Creek East",
+    "description": "The east end of Gavin's Creek has a north–south crossing beside a long waterfront block. Look for its narrower inlet, with the loop-street neighbourhood sitting farther to the east.",
+    "evidence": "gta-6-bridge-23-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-190",
+    "name": "Under the Bridge: East Watson Bay",
+    "description": "The eastern Watson Bay crossing sits at a fork below the neighbourhood with the radiating circular street plan. The road to the other Watson Bay marker follows the shore to the west.",
+    "evidence": "gta-6-bridge-21-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-191",
+    "name": "Under the Bridge: North Isla Maldia",
+    "description": "Trace the barrier island north to the long, straight span crossing a blue channel, with sandy points on both ends. The road stays far to the east of the land with the lagoon.",
+    "evidence": "gta-6-bridge-9-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-192",
+    "name": "Under the Bridge: Watson Bay",
+    "description": "On the east road out of town, this span crosses the broad opening before the road reaches the fork at East Watson Bay. It is the western of the two nearby roadside markers.",
+    "evidence": "gta-6-bridge-22-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-193",
+    "name": "Under the Bridge: Hamlet Overpass",
+    "description": "On the east edge of the Hamlet streets, the local grid reaches a broad north–south highway. The overpass marker is on that urban crossing, before Bright Maw Pass takes you over the river.",
+    "evidence": "gta-6-bridge-72-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-194",
+    "name": "Under the Bridge: Bright Maw Pass",
+    "description": "East of the Hamlet highway, the target spans the blue water just above the rectangular agricultural strips. It is the road across the river rather than the nearby overpass over land.",
+    "evidence": "gta-6-bridge-73-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-195",
+    "name": "Under the Bridge: Isla Maldia",
+    "description": "This is the break in the narrow beach strip itself. The inland shore and airfield are off to the west; the marker sits above the gap where the coast road stays on the ocean side.",
+    "evidence": "gta-6-bridge-8-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-196",
+    "name": "Under the Bridge: South Isla Maldia",
+    "description": "Across from the marsh, a diagonal road makes landfall on the exposed barrier island. It is the mainland-to-island leg, not the next bridge along the beach strip.",
+    "evidence": "gta-6-bridge-7-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-197",
+    "name": "Under the Bridge: Lento Causeway",
+    "description": "Look offshore from the long developed peninsula for a straight causeway threaded through little sand islands. The stunt marker is on the open-water stretch on the peninsula's east side.",
+    "evidence": "gta-6-bridge-5-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-198",
+    "name": "Old Fort Road Bridge",
+    "description": "Find the loop road that almost encircles the little wetland. Old Fort Road leaves the loop on its east side and crosses the channel before the shoreline breaks into sandbars.",
+    "evidence": "gta-6-bridge-4-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-199",
+    "name": "Under the Bridge: North Key Lento",
+    "description": "At the north edge of the Key Lento street grid, a diagonal bridge heads directly onto a sandy island. The road forks near the town-side landing, with a large property pin on the grassy shoulder.",
+    "evidence": "gta-6-bridge-6-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-200",
+    "name": "Under the Bridge: Permit Causeway",
+    "description": "Use the wider of the two links on the west side of the island airfield. The road sweeps across open water on a shallow curve, while Saltrock takes the straighter line farther south.",
+    "evidence": "gta-6-bridge-2-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-201",
+    "name": "Under the Bridge: Keylime Causeway",
+    "description": "The crossing runs diagonally toward the runway island. On the other bank, the approach road curves around a peninsula with a conspicuous round facility; the marker is on the main span rather than the thin parallel line.",
+    "evidence": "gta-6-bridge-3-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-202",
+    "name": "Saltrock Bridge",
+    "description": "At the airfield end of the Keys, two spans cross the same channel. Saltrock is the thin line on the south side, not the broad Permit Causeway to its north.",
+    "evidence": "gta-6-bridge-1-close-2d.jpg"
+  }
+]

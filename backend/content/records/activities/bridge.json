@@ -5,7 +5,7 @@
   "kicker": "Exploration",
   "summary": "There are 202 documented bridge flights. They count toward the shared stunt total, not a separate 100% quota.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
     "name": "PowerPyx: GTA VI stunt guide",
     "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/",
@@ -26,6 +26,33 @@
             "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/",
             "locus": "Under the Bridges: named markers, totals and regional tracker",
             "checked": "2026-12-09",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Identify the exact crossing",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Keys airfield, Saltrock Bridge and Permit Causeway span the same channel, but the game tracks them separately. Saltrock is the thin line to the south; Permit is the wider road to the north. Match the marker name before going back for a missed pass.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI stunt guide",
+            "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/",
+            "locus": "Named map cards: Saltrock Bridge, Permit Causeway, North Mariana County overpasses, SND Station Footbridge",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "Some challenges are over land. The North Mariana cluster has a motorway crossing and two distinct railroad crossings. The SND Station target is the footbridge by the rail corridor, not an ordinary road ramp. Use the individual map notes to identify which span the named card points to.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI stunt guide",
+            "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/",
+            "locus": "Named map cards: Saltrock Bridge, Permit Causeway, North Mariana County overpasses, SND Station Footbridge",
+            "checked": "2026-12-10",
             "status": "reported"
           }
         }
