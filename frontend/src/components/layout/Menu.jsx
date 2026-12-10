@@ -31,11 +31,12 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
   const panel = useRef(null);
   const root = useRef(null);
   const groups = useMemo(()=>navigationModel(m,prefs.spoilers),[m,prefs.spoilers]);
+  const ready=Boolean(m);
   useEffect(()=>{
-    if(open&&m)setSelection(initialNavigation(m,pathname,memory,requestedGroup));
+    if(open&&ready)setSelection(initialNavigation(m,pathname,memory,requestedGroup));
     // Keep an explicit selection while the dialog is open, including storage updates.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  },[open,pathname,requestedGroup,Boolean(m)]);
+  },[open,pathname,requestedGroup,ready]);
   const close=()=>onOpenChange(false);
   const choose=(group,topic=null)=>{
     setSelection({group,topic});
