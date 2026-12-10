@@ -135,10 +135,10 @@ export const Pager = ({ page, pages, onPage }) =>
 export const Crumbs = ({ items = [] }) => (
   <nav aria-label="Breadcrumb" className="crumbs xs mute flex flex-wrap items-center gap-x-2 gap-y-1" data-testid="breadcrumbs">
     <Link to="/" className="hover:text-white" data-testid="crumb-home">Home</Link>
-    {items.map(([label, to]) => (
-      <span key={label} className="flex items-center gap-2">
+    {items.map(([label, to], i) => (
+      <span key={`${i}-${label}`} className="flex items-center gap-2">
         <span aria-hidden="true">/</span>
-        {to ? <Link to={to} className="hover:text-white" data-testid={`crumb-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{label}</Link> : <span>{label}</span>}
+        {to ? <Link to={to} className="hover:text-white" data-testid={`crumb-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{label}</Link> : <span aria-current={i === items.length - 1 ? "page" : undefined}>{label}</span>}
       </span>
     ))}
   </nav>
