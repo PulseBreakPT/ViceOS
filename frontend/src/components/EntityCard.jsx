@@ -1,7 +1,7 @@
 import { TierBadge } from "@/components/TierBadge";
 import { cheatUnlock } from "@/lib/cheatUnlocks";
 import { Link } from "react-router-dom";
-import { Lock, MapPin } from "lucide-react";
+import { ChevronRight, Lock, MapPin } from "lucide-react";
 import { cat, entityPath } from "@/lib/categories";
 import { fmtDate } from "@/lib/api";
 import { usePrefs } from "@/lib/store";
@@ -10,6 +10,13 @@ import { CheatCode } from "@/components/CheatCode";
 
 const GRADE = { Platinum: "#dfe7f5", Gold: "#f6c453", Silver: "#c3cbd6", Bronze: "#cf8f63" };
 const NOUN = { brands: "models", gangs: "operations" };
+const CheatFields = ({ e, platform }) => <>
+  <dl className="grid gap-3 m-0" data-testid={`cheat-description-${e.slug}`}>
+    <div><dt className="d4 cheat-subtitle">What it does</dt><dd className="sm soft m-0 mt-1">{e.summary || "Effect not documented."}</dd></div>
+    <div><dt className="d4 cheat-subtitle">How to unlock</dt><dd className="sm soft m-0 mt-1">{cheatUnlock(e.slug) || "Requirement not verified."}</dd></div>
+  </dl>
+  <CheatCode extra={e.extra} platform={platform} testid={`cheat-code-${e.slug}`} />
+</>;
 const Masked = () => <span className="chip w-fit"><Lock aria-hidden="true" /> Spoiler hidden</span>;
 
 // Shared anatomy uses the existing vehicle-card design tokens and components.
@@ -41,8 +48,39 @@ export const EntityCard = ({ e, layout }) => {
   const [prefs] = usePrefs();
   const id = `${e.category}-${e.slug}`;
   const facets = e.facets || {};
-  const link = L === "cheats" ? null : <Link to={entityPath(e)} className="card__link" aria-label={e.masked ? `${e.name} — spoiler hidden` : e.name} data-testid={`card-link-${id}`} />;
+  const isCheat = L === "cheats" || (L === "text-list" && e.category === "cheats");
+  const link = isCheat ? null : <Link to={entityPath(e)} className="card__link" aria-label={e.masked ? `${e.name} — spoiler hidden` : e.name} data-testid={`card-link-${id}`} />;
   const fav = <FavButton entity={e} className="relative z-[2]" />;
+
+  // Compact lookup pages mount no artwork or placeholder media. The
+  // original image stays available for any dossier or infographic using it.
+  if (L === "text-list") {
+    const labels = [...new Set([facets.category, facets.difficulty, facets.grade, facets.type].filter(Boolean))];
+    return (
+      <article className="card card--hover text-catalogue-row" data-testid={`card-${id}`}>
+        <div className="text-catalogue-row__text">
+          <h3 className="vehicle-card__title">{e.name}</h3>
+          {e.masked ? <Masked /> : <>
+            {labels.length > 0 && <p className="vehicle-card__class">{labels.join(" · ")}</p>}
+            {!isCheat && e.summary && <p className="sm soft m-0">{e.summary}</p>}
+            {(e.count != null || e.map || facets.missable === "Yes") && (
+              <div className="universal-card__facts">
+                {e.count != null && <span className="chip">{e.count} locations</span>}
+                {e.map && <span className="chip"><MapPin aria-hidden="true" /> On the map</span>}
+                {facets.missable === "Yes" && <span className="chip">Missable</span>}
+              </div>
+            )}
+          </>}
+        </div>
+        <div className="text-catalogue-row__actions">
+          {!e.masked && fav}
+          {link && <ChevronRight className="text-catalogue-row__chevron" aria-hidden="true" />}
+        </div>
+        {link}
+        {isCheat && !e.masked && <div className="text-catalogue-row__cheat"><CheatFields e={e} platform={prefs.platform} /></div>}
+      </article>
+    );
+  }
 
   // Preserve the approved automotive card exactly, except inline credits.
   if (e.category === "vehicles" && L === "spec") {
@@ -87,13 +125,7 @@ export const EntityCard = ({ e, layout }) => {
     <CatalogueCard name={e.name} image={e.image} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
       masked={e.masked} testId={`card-${id}`} link={link} actions={actions} badge={<TierBadge entity={e} className="entity-tier-badge--corner" />}
       className={`catalogue-card--paired ${L === "cheats" ? "universal-card--cheat" : ""}`}>
-      {L === "cheats" ? <>
-        <dl className="grid gap-3 m-0" data-testid={`cheat-description-${e.slug}`}>
-          <div><dt className="d4 cheat-subtitle">What it does</dt><dd className="sm soft m-0 mt-1">{e.summary || "Effect not documented."}</dd></div>
-          <div><dt className="d4 cheat-subtitle">How to unlock</dt><dd className="sm soft m-0 mt-1">{cheatUnlock(e.slug) || "Requirement not verified."}</dd></div>
-        </dl>
-        <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} />
-      </> : <>
+      {L === "cheats" ? <CheatFields e={e} platform={prefs.platform} /> : <>
         {e.summary && !compare && <p className="sm soft line-clamp-2 m-0 universal-card__summary">{e.summary}</p>}
         {(e.count != null || e.map || e.record || GRADE[facets.grade] || (e.category === "missions" && facets.protagonist && facets.protagonist !== "Unknown")) && (
           <div className="universal-card__facts">

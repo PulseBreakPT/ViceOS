@@ -1,3 +1,4 @@
+import { usesTextList } from "@/lib/cataloguePresentation.mjs";
 import { canonicalFilters, positiveInt } from "@/lib/siteIntelligence.mjs";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
@@ -34,6 +35,7 @@ export default function Catalog({ route }) {
   const category = route.entity;
   const c = cat(category);
   const vehicles = category === "vehicles";
+  const textList = usesTextList(category);
   const gridClass = c.layout === "cheats" ? "grid-auto universal-cheat-grid" : "grid-auto vehicle-grid";
   const preset = route.preset || NONE;
   const locked = preset.map((f) => f.split(":")[0]);
@@ -102,7 +104,7 @@ export default function Catalog({ route }) {
   const fresh = data && (!data.items.length || data.items[0].category === category) ? data : null;
   const sourceMap = new Map((fresh?.items || []).filter(e => !e.masked && e.source?.url).map(e => [e.source.url, e.source]));
   if (c.layout === "cheats" && fresh?.items.length) sourceMap.set(CHEAT_UNLOCK_SOURCE, {name:"PowerPyx · unlock guide",url:CHEAT_UNLOCK_SOURCE});
-  const imageCredits = [...new Set((fresh?.items || []).filter(e => !e.masked && e.image && e.image_caption).map(e => e.image_caption))];
+  const imageCredits = textList ? [] : [...new Set((fresh?.items || []).filter(e => !e.masked && e.image && e.image_caption).map(e => e.image_caption))];
 
   const facetMeta = meta?.facets?.[category] || {};
   const dock = c.dock && !locked.includes(c.dock) ? c.dock : null;
@@ -168,23 +170,31 @@ export default function Catalog({ route }) {
         </p>
 
         {error && !fresh && <DataUnavailable retry={()=>mutate()} />}
-        {!fresh && !error && (
+        {!fresh && !error && (textList ? (
+          <div className="text-catalogue" aria-hidden="true">
+            {Array.from({ length: 5 }, (_, i) => <div key={i} className="skeleton h-24" />)}
+          </div>
+        ) : (
           <div className={gridClass} style={{ "--min": MIN[c.layout] }}>
             {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${c.layout === "cheats" ? SKELETON.cheats : "vehicle-skeleton"}`} />)}
           </div>
-        )}
+        ))}
         {fresh && fresh.total === 0 && (
           <Empty title="Nothing matches" action={<button type="button" className="btn mt-2" onClick={clear} data-testid="catalog-empty-clear">Clear search and filters</button>}>
             Nothing in {route.title} matches the current search and filters.
           </Empty>
         )}
-        {fresh && fresh.total > 0 && (
+        {fresh && fresh.total > 0 && (textList ? (
+          <ul className="text-catalogue" role="list" aria-label={route.title} data-testid="catalog-text-list">
+            {fresh.items.map((e) => <li key={e.slug}><EntityCard e={e} layout="text-list" /></li>)}
+          </ul>
+        ) : (
           <div className={gridClass} style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
             {fresh.items.map((e) => <EntityCard key={e.slug} e={e} />)}
           </div>
-        )}
+        ))}
         {fresh && <Pager page={fresh.page} pages={fresh.pages} onPage={onPage} />}
-        {(sourceMap.size > 0 || imageCredits.length > 0) && <details className="catalogue-sources mt-6"><summary className="xs mute cursor-pointer">Catalogue sources &amp; image credits</summary><div className="flex flex-wrap gap-3 mt-2">{[...sourceMap.values()].map(source => <Credit key={source.url} source={source} />)}{imageCredits.map(credit => <span key={credit} className="xs mute">{credit}</span>)}</div></details>}
+        {(sourceMap.size > 0 || imageCredits.length > 0) && <details className="catalogue-sources mt-6"><summary className="xs mute cursor-pointer">{textList ? "Catalogue sources" : "Catalogue sources & image credits"}</summary><div className="flex flex-wrap gap-3 mt-2">{[...sourceMap.values()].map(source => <Credit key={source.url} source={source} />)}{imageCredits.map(credit => <span key={credit} className="xs mute">{credit}</span>)}</div></details>}
       </div>
 
       {!vehicles && dockNav}
