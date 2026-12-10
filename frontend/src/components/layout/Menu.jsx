@@ -13,8 +13,8 @@ const LinkRows = ({ entries, pathname, onPick, prefix = "menu" }) => (
   <ul className="menu-list nav2-links">
     {entries.map(r => <li key={r.path}>
       <Link to={r.path} onClick={onPick} className={pathname === r.path ? "is-active" : ""}
-        aria-current={pathname === r.path ? "page" : undefined} data-testid={`${prefix}-link-${tid(r.path)}`}>
-        <span>{r.title}</span><ChevronRight aria-hidden="true" />
+        aria-current={pathname === r.path ? "page" : undefined} data-nav-path={r.path} data-testid={`${prefix}-link-${tid(r.path)}`}>
+        <span>{r.title}{r.spoiler&&<small className="nav2-spoiler"> · Spoilers</small>}</span><ChevronRight aria-hidden="true" />
       </Link>
     </li>)}
   </ul>
@@ -30,7 +30,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
   const [selection, setSelection] = useState({group:null,topic:null});
   const panel = useRef(null);
   const root = useRef(null);
-  const groups = useMemo(()=>navigationModel(m,prefs.spoilers),[m,prefs.spoilers]);
+  const groups = useMemo(()=>navigationModel(m,true),[m]);
   const ready=Boolean(m);
   useEffect(()=>{
     if(open&&ready)setSelection(initialNavigation(m,pathname,memory,requestedGroup));
@@ -58,6 +58,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
             <div className="menu__bar nav2-bar">
               <Mark onClick={close} testid="menu-home-link" />
               <div className="flex items-center gap-3">
+                <Link to="/sitemap" onClick={close} className="nav2-all-pages" data-testid="menu-sitemap-link">All pages</Link>
                 <button type="button" className="icon-btn" onClick={()=>{close();onSearch();}} aria-label="Search the companion" data-testid="menu-search-button"><Search /></button>
                 <Dialog.Close className="icon-btn" aria-label="Close menu" data-testid="menu-close-button"><X /></Dialog.Close>
               </div>
@@ -66,7 +67,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
               <div className="nav2-root" ref={root} tabIndex={-1}>
                 <nav aria-label="Primary" className="menu-nav menu-nav--compact">
                   <ul className="list-none m-0 p-0">
-                    <li><Link to="/" onClick={close} className={pathname==="/"?"is-active":""} aria-current={pathname==="/"?"page":undefined} data-testid="menu-link-home">Home</Link></li>
+                    <li><Link to="/" onClick={close} className={pathname==="/"?"is-active":""} aria-current={pathname==="/"?"page":undefined} data-nav-path="/" data-testid="menu-link-home">Home</Link></li>
                     {groups.map(g=><li key={g.id}>
                       <button type="button" onClick={()=>choose(g.id)} aria-expanded={group?.id===g.id} aria-controls="nav2-panel" className={group?.id===g.id?"is-active":""} data-testid={`menu-group-${g.id}`}>
                         <span>{g.label}</span><ChevronRight aria-hidden="true"/>
@@ -88,11 +89,11 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
                   <button type="button" className="nav2-back btn btn--ghost btn--sm" onClick={()=>choose(topic?group.id:null)} data-testid="nav-back"><ArrowLeft aria-hidden="true"/> {topic?group.label:"All categories"}</button>
                   <h2 className="d3 m-0">{topic?.label||group.label}</h2>
                   {topic ? <LinkRows entries={topic.routes} pathname={pathname} onPick={close}/> : <>
-                    {group.overview&&<Link to={group.overview.path} onClick={close} className="btn btn--ghost btn--sm w-fit" data-testid={`nav-overview-${group.id}`}>Open {group.overview.title}<ChevronRight aria-hidden="true"/></Link>}
+                    {group.overview&&<Link to={group.overview.path} onClick={close} className="btn btn--ghost btn--sm w-fit" data-nav-path={group.overview.path} data-testid={`nav-overview-${group.id}`}>Open {group.overview.title}<ChevronRight aria-hidden="true"/></Link>}
                     <div className="nav2-topics">
                       {group.topics.map(t=><div className="nav2-topic" key={t.id}>
-                        <button type="button" className="nav2-topic-button" onClick={()=>choose(group.id,t.id)} aria-expanded="false" data-testid={`nav-topic-${t.id}`}><span>{t.label}</span><ChevronRight aria-hidden="true"/></button>
-                        {t.routes[0]&&<Link to={t.routes[0].path} onClick={close} className="nav2-direct" data-testid={`nav-direct-${tid(t.routes[0].path)}`}>{t.routes[0].title}</Link>}
+                        <button type="button" className="nav2-topic-button" onClick={()=>choose(group.id,t.id)} aria-expanded="false" data-testid={`nav-topic-${t.id}`}><span>{t.label} <small className="nav2-topic-count">({t.routes.length} pages)</small></span><ChevronRight aria-hidden="true"/></button>
+                        {t.routes[0]&&<Link to={t.routes[0].path} onClick={close} className="nav2-direct" data-testid={`nav-direct-${tid(t.routes[0].path)}`}>{t.routes[0].title}{t.routes[0].spoiler&&<small className="nav2-spoiler"> · Spoilers</small>}</Link>}
                       </div>)}
                     </div>
                   </>}
@@ -109,7 +110,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
                 <button type="button" className="chip" aria-pressed={prefs.motion} onClick={()=>setPrefs({motion:!prefs.motion})} data-testid="pref-motion-toggle"><Sparkles aria-hidden="true"/> Motion {prefs.motion?"on":"off"}</button>
                 <PlatformToggle/><InstallMenuAction/>
               </div></details>
-              <Link to="/sitemap" onClick={close} className="chip" data-testid="menu-sitemap-link">All pages</Link>
+              <span className="xs soft">Spoiler pages remain listed with a warning. Content and search follow your spoiler preference.</span>
             </div>
             <p className="xs mute max-w-[70ch] pb-6 m-0">Unofficial fan project. Preferences, favorites and browsing history stay on this device.</p>
           </div>
