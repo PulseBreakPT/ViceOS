@@ -57,7 +57,8 @@ for e in cats["vehicles"]:
     g["slugs"].append(e["slug"])
     g["standout"] += e["facets"].get("kind") == "Standout"
 write("collections", {"items": sorted(groups.values(), key=lambda g: g["name"])})
-for cat, stats, groupkey in [("vehicles", ["overall", "speed", "acceleration", "handling", "offroad", "strength"], "type"), ("weapons", ["overall", "damage", "fire_rate", "accuracy", "range"], "class")]:
+for cat, groupkey in [("vehicles", "type"), ("weapons", "class")]:
+    stats = sitemap.tier_intelligence.modes(cat)
     groups = sorted({e["facets"][groupkey] for e in cats[cat] if e["facets"].get(groupkey)})
     write("tiers/" + cat, {stat: {"all": sitemap.tiers(ents, cat, stat, None, groupkey), "groups": {g: sitemap.tiers(ents, cat, stat, g, groupkey) for g in groups}} for stat in stats})
 for name, data in {"route-manifest": manifest, "navigation-tree": sitemap.nav_tree(manifest), "entity-relations": sitemap.relations(ents), "route-coverage": sitemap.coverage(manifest, source_paths), "source-sitemap": {"reference": f"{sitemap.SRC}/sitemap-index.xml", "paths": sorted(source_paths)}}.items():
