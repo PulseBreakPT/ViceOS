@@ -14,7 +14,7 @@ import { SpoilerToggle } from "@/pages/Progress";
 
 const Skeleton = () => <div className="skeleton h-[40vh] mt-[calc(var(--u)*10)]" />;
 const isChapter = (name) => name.startsWith("Chapter");
-const chaptersOf = (meta) => Object.keys(meta?.facets?.missions?.chapter || {}).filter(isChapter).sort();
+const chaptersOf = (meta) => Object.keys(meta?.facets?.missions?.chapter || {}).filter(isChapter).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
 const split = (name) => { const [n, ...rest] = name.split(": "); return [n, rest.join(": ")]; };
 const SOURCES = { "GTA Town": "https://gtatown.com/creators/data", "Rockstar Games": "https://www.rockstargames.com/VI", "Open GTA 6 Map": "https://github.com/fbritoferreira/gta6" };
 
@@ -24,7 +24,7 @@ export function Story({ route }) {
   const { data: meta } = useApi("/meta");
   const { data: leads } = useApi("/catalog/characters?limit=2");
   if (!off || !meta) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
-  const types = meta.facets.missions.type;
+  const types = meta.facets?.missions?.type || {};
   const chapters = chaptersOf(meta);
   return (
     <div data-testid="story-page">
@@ -82,7 +82,8 @@ export function Walkthrough({ route }) {
   const missions = useAll("missions", prefs.spoilers);
   const [params, setParams] = useSearchParams();
   const chapters = chaptersOf(meta);
-  const at = Math.min(Math.max(1, Number(params.get("chapter")) || 1), Math.max(1, chapters.length));
+  const rawChapter=Number(params.get("chapter"));
+  const at = Math.min(Math.max(1, Number.isFinite(rawChapter)?Math.floor(rawChapter):1), Math.max(1, chapters.length));
   const active = chapters[at - 1];
   const inChapter = (missions || []).filter((e) => e.facets.chapter === active);
   const main = inChapter.filter((e) => e.facets.type !== "Side mission");
