@@ -1,4 +1,4 @@
-import { progressPinKind } from "./mapLayers.mjs";
+import { AQUATIC_PIN, LEGACY_LEVIATHAN_PIN, progressPinKind } from "./mapLayers.mjs";
 // Deterministic page-specific decision rules. All inputs are game-catalogue records.
 export const TRACKED = [["missions","Missions","/walkthrough"],["trophies","Trophies","/track/trophies"],["challenges","Challenges","/challenges"],["vehicles","Vehicle collections","/garage/collections"],["outfits","Wardrobe","/style/wardrobe"]];
 export const PIN_GROUPS = ["Collectibles","Activities","Crime"];
@@ -125,4 +125,16 @@ export function toggleComparison(list,entry){
   const others=rows.filter(e=>e.category!==entry.category);
   const own=rows.filter(e=>e.category===entry.category).slice(-2);
   return [...others,...own,{category:entry.category,slug:entry.slug,name:entry.name}];
+}
+
+// Copy a pre-correction dive mark once without deleting either map pin's mark.
+// A subsequent unmark is intentional and must not be re-imported on reload.
+const AQUATIC_MIGRATION = "migration:aquatic-bones-v1";
+export function migrateAquaticBonesProgress(input) {
+  const done = input && typeof input === "object" && !Array.isArray(input) ? input : {};
+  if (done[AQUATIC_MIGRATION] === true) return done;
+  const from = foundKey("x-easter-egg", LEGACY_LEVIATHAN_PIN);
+  const to = foundKey("x-easter-egg", AQUATIC_PIN);
+  const copy = done[from] === true && done[to] !== true ? { [to]: true } : {};
+  return { ...done, ...copy, [AQUATIC_MIGRATION]: true };
 }

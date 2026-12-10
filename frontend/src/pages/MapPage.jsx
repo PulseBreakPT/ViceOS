@@ -1,4 +1,4 @@
-import { aliasLayerIndex, displayedPinKind, readMapLayers, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
+import { AQUATIC_PIN, aliasLayerIndex, displayedPinKind, readMapLayers, resolveMapPinId, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -290,7 +290,7 @@ export default function MapPage({ route }) {
     booted.current = true;
     const want = readMapLayers(params);
     setOn(pinData.kinds.map((kd) => (want ? want.has(kd.key) : true)));
-    const id = params.get("pin");
+    const id = resolveMapPinId(params.get("pin"), want, pinData.aliases);
     const p = id && pinData.pins.find((q) => q[0] === id);
     if (p) select(p, true);
     else if (params.get("x")) flyTo(Number(params.get("x")), Number(params.get("y")), fit.current * 7);
@@ -448,6 +448,9 @@ export default function MapPage({ route }) {
   const setAll = (value, items) => setOn((o) => o.map((v, i) => (!items || items.some((it) => it.i === i) ? value : v)));
   const selKind = sel && kinds ? kinds[sel.kind] : null;
   const selKey = sel && selKind ? foundKey(selKind.key, sel.id) : null;
+  const selAlias = sel && aliases?.[sel.id];
+  const aliasSelected = sel?.id === AQUATIC_PIN && selAlias && !on?.[sel.kind] && on?.[aliasLayerIndex(kinds, selAlias)];
+  const selTitle = aliasSelected ? selAlias.name : sel?.name;
   const copy = async () => {
     try { await navigator.clipboard.writeText(window.location.href); toast("Pin link copied"); }
     catch { toast("Copy the address bar link to share this pin"); }
@@ -556,7 +559,7 @@ export default function MapPage({ route }) {
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <span className="chip"><i className="dot" style={{ background: selKind.colour }} />{sel.type || selKind.name}</span>
-              <h2 className="d3 mt-3 break-words" data-testid="map-pin-name">{sel.name}</h2>
+              <h2 className="d3 mt-3 break-words" data-testid="map-pin-name">{selTitle}</h2>
               {sel.area && <p className="sm soft mt-1 mb-0">{sel.area}</p>}
             </div>
             <button type="button" className="icon-btn icon-btn--sm" onClick={deselect} aria-label="Close pin details" data-testid="map-pin-close"><X /></button>

@@ -1,5 +1,5 @@
-import { validScore, toggleComparison } from "./pageIntelligence.mjs";
-import { useSyncExternalStore, useCallback } from "react";
+import { migrateAquaticBonesProgress, validScore, toggleComparison } from "./pageIntelligence.mjs";
+import { useSyncExternalStore, useCallback, useMemo } from "react";
 
 const listeners = new Set();
 const cache = {};
@@ -53,10 +53,11 @@ export const useFavorites = () => {
 };
 
 export const useProgress = () => {
-  const [done, set] = useStored("vi.progress", EMPTY);
+  const [raw, set] = useStored("vi.progress", EMPTY);
+  const done = useMemo(() => migrateAquaticBonesProgress(raw), [raw]);
   const toggle = (id) =>
     set((d) => {
-      const next = { ...d };
+      const next = { ...migrateAquaticBonesProgress(d) };
       if (next[id]) delete next[id];
       else next[id] = true;
       return next;

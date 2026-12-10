@@ -4,7 +4,7 @@ from copy import deepcopy
 import unittest
 
 import catalog
-from underwater_discoveries import add_dive_sections, prepare_dives, rows
+from underwater_discoveries import AQUATIC, LEGACY_LEVIATHAN, add_dive_sections, prepare_dives, rows
 
 
 class UnderwaterDiscoveriesTests(unittest.TestCase):
@@ -16,7 +16,7 @@ class UnderwaterDiscoveriesTests(unittest.TestCase):
         self.assertEqual(len([p for p in new if p["kind"] == "underwater"]) + len(aliases), 33)
         self.assertEqual([p["id"] for p in old], [p["id"] for p in new])
         self.assertEqual([p["id"] for p in new if p.get("discovery")],
-                         [p["id"] for p in old if p["id"] in aliases])
+                         [p["id"] for p in old if p["id"] in aliases or p["id"] == LEGACY_LEVIATHAN])
         self.assertEqual(sum(a.get("description") != b.get("description") for a, b in zip(old, new)), 4)
         for previous, candidate in zip(old, new):
             self.assertEqual(tuple(previous[k] for k in ("kind","x","y","name")),
@@ -31,6 +31,7 @@ class UnderwaterDiscoveriesTests(unittest.TestCase):
         dossiers = {r["dossier"]: {"name": r["local_name"], "sections": []}
                     for r in source if "dossier" in r}
         dossiers["collectibles/underwater"] = {"sections": []}
+        dossiers["secrets/leviathan-bones-easter-egg-113"] = {"sections": []}
         add_dive_sections(dossiers)
         rows_in_guide = dossiers["collectibles/underwater"]["sections"][-1]["blocks"][-1]
         self.assertFalse(rows_in_guide["track"])
@@ -48,3 +49,14 @@ class UnderwaterDiscoveriesTests(unittest.TestCase):
         old = next(p for p in pins if p["id"] == row["pin"])
         self.assertEqual((old["x"], old["y"]), (474.0625, 700.6875))
         self.assertEqual(prepare_dives(pins)[row["pin"]], {"layer": "underwater", "name": "Freighter Wreck"})
+
+    def test_aquatic_bones_only_northern_pin_is_a_discovery(self):
+        _, pins, _, _ = catalog.base_entities(include_legacy=False)
+        anchors = {p["id"]:p for p in pins}
+        aliases = prepare_dives(pins)
+        self.assertEqual(aliases[AQUATIC], {"layer": "underwater", "name": "Aquatic Bones"})
+        self.assertNotIn(LEGACY_LEVIATHAN, aliases)
+        self.assertEqual((anchors[AQUATIC]["x"], anchors[AQUATIC]["y"]), (278.4375, 603.5))
+        self.assertEqual((anchors[LEGACY_LEVIATHAN]["x"], anchors[LEGACY_LEVIATHAN]["y"]), (288.25, 609.6875))
+        self.assertIn("northwest", anchors[LEGACY_LEVIATHAN]["discovery"]["name"])
+        self.assertEqual(rows()[27]["map_image"], 55)
