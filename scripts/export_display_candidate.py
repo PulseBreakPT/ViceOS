@@ -114,6 +114,8 @@ def write_base(out):
     apply_style_locations(pins)
     from bus_gym_field_notes import apply_bus_gym_locations
     apply_bus_gym_locations(pins)
+    from effigy_field_notes import apply_effigy_field_notes
+    apply_effigy_field_notes(pins)
     from bottle_shore_editorial import apply_bottle_panels
     apply_bottle_panels(pins)
     from standout_sighting_editorial import apply_sighting_panels

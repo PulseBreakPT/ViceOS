@@ -1,0 +1,98 @@
+{
+  "path": "/guides/tree-effigies",
+  "title": "Search for Tree Effigies",
+  "summary": "Locate the three carved figures in Pelican Valley without spoiling the end of Kirk’s story.",
+  "updated": "2026-12-10",
+  "status": "community",
+  "sections": [
+    {
+      "heading": "Wait for the search circle",
+      "status": "community",
+      "body": [
+        "Finish Search for the Skunk Ape first. Kirk follows up by text, which marks the search area in the Pelican Valley swamps. If the area is not marked yet, carry on with other activities rather than assuming a marker on the companion map starts the mission."
+      ],
+      "links": [
+        [
+          "PowerPyx: mission start and search area",
+          "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"
+        ],
+        [
+          "Recorded mission map and approach",
+          "https://www.gta6heists.com/missions/search-for-tree-effigies"
+        ]
+      ]
+    },
+    {
+      "heading": "Inspect the figure at each tree",
+      "status": "community",
+      "body": [
+        "Find the figure fixed to each trunk and use the inspection prompt. A visit without inspection does not send the location to Kirk. The three spots can be checked in any order; the directions below describe their positions, not a required route."
+      ],
+      "links": [
+        [
+          "Northwest effigy: orange-brown figure near pointed leaves",
+          "/map?pin=random-event-055"
+        ],
+        [
+          "Southern effigy: shaded grove",
+          "/map?pin=random-event-056"
+        ],
+        [
+          "Eastern effigy: pale forked trunk",
+          "/map?pin=random-event-057"
+        ],
+        [
+          "GTABase: comparison map of the three positions",
+          "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies"
+        ],
+        [
+          "PowerPyx’s recorded walkthrough",
+          "https://www.youtube.com/watch?v=iGKI2nryW_M"
+        ]
+      ]
+    },
+    {
+      "heading": "Stop after the third inspection",
+      "status": "community",
+      "body": [
+        "The third inspection completes this search. Other effigy markers on the world map are not additional targets for this step. Kirk’s strand continues later, so a pause before his next message does not mean you missed a fourth figure. The questline’s next meeting is a night encounter."
+      ],
+      "links": [
+        [
+          "PowerPyx: completion and follow-up",
+          "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"
+        ],
+        [
+          "Kirk’s mission order in the walkthrough",
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        ],
+        [
+          "Strangers & Freaks trophy",
+          "/track/trophies/strangers-and-freaks"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Search for Tree Effigies",
+      "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"
+    },
+    {
+      "name": "GTABase: annotated search-area map",
+      "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies"
+    },
+    {
+      "name": "PowerPyx: original mission gameplay",
+      "url": "https://www.youtube.com/watch?v=iGKI2nryW_M"
+    },
+    {
+      "name": "GTA6 Heists: recorded inspection and map",
+      "url": "https://www.gta6heists.com/missions/search-for-tree-effigies"
+    },
+    {
+      "name": "PowerPyx: sequence and availability",
+      "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+    }
+  ]
+}
