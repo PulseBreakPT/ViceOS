@@ -1,0 +1,111 @@
+{
+  "path": "/guides/ps5-remote-play",
+  "title": "GTA VI on PS Remote Play",
+  "summary": "Stream your installed GTA VI session from your own PS5 to a supported phone or tablet.",
+  "status": "official",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Pair the phone at home before trying away",
+      "status": "official",
+      "body": [
+        "Set up PS Remote Play while you have access to the console. Enable Remote Play under System for the PS5 user who plays GTA VI, then use the same PlayStation account in the mobile app.",
+        "Start a test session and confirm that the console’s GTA VI home tile appears before leaving home."
+      ],
+      "links": [
+        [
+          "PlayStation · Remote Play on mobile",
+          "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+        ],
+        [
+          "Rockstar Support · Platforms and remote play",
+          "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+        ]
+      ]
+    },
+    {
+      "heading": "Enable wake from Rest Mode separately",
+      "status": "official",
+      "body": [
+        "A successful connection while your PS5 is awake does not prove it can wake remotely. In the console’s Rest Mode features, allow the network to stay available and the console to turn on over the network.",
+        "Put the PS5 in Rest Mode, disconnect from the first session and try connecting again from the app."
+      ],
+      "links": [
+        [
+          "PlayStation · Remote Play on mobile",
+          "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+        ]
+      ]
+    },
+    {
+      "heading": "Measure both directions before changing game settings",
+      "status": "official",
+      "body": [
+        "If you can connect but GTA VI feels laggy, test both download and upload on the networks involved. Sony’s advice starts at 5 Mbps in each direction and recommends 15 Mbps for best performance.",
+        "Treat these as connection guidelines, not a guarantee of low latency; lowering an in-game visual effect is not the first fix for a poor stream."
+      ],
+      "links": [
+        [
+          "PlayStation · Remote Play on mobile",
+          "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+        ]
+      ]
+    },
+    {
+      "heading": "Choose mobile data deliberately",
+      "status": "official",
+      "body": [
+        "If you want to play away from Wi-Fi, enable mobile data inside the Remote Play app first. Test briefly before a long drive in Leonida, since the connection and data charge depend on your carrier and plan.",
+        "If the stream works on Wi-Fi but not on data, check the app permission and carrier support before resetting console settings."
+      ],
+      "links": [
+        [
+          "PlayStation · Remote Play on mobile",
+          "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check the controller with a quiet free-roam test",
+      "status": "official",
+      "body": [
+        "Pair a supported wireless controller with the phone rather than assuming it is still talking directly to the PS5. In quiet free roam, check both sticks and the triggers before entering a timed challenge.",
+        "If the app connects but inputs feel wrong, isolate controller pairing before changing your saved GTA VI layout."
+      ],
+      "links": [
+        [
+          "PlayStation · Remote Play on mobile",
+          "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+        ]
+      ]
+    },
+    {
+      "heading": "Use a remote session for your own save",
+      "status": "official",
+      "body": [
+        "Launch GTA VI from the PS5’s screen inside Remote Play rather than looking for a native phone copy. It is the same console session: you can pick up where you left the game, using the saves on your console.",
+        "If a different character load or progress appears, check the active PlayStation user before troubleshooting cloud files."
+      ],
+      "links": [
+        [
+          "PlayStation · Remote Play on mobile",
+          "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+        ],
+        [
+          "Rockstar Support · Platforms and remote play",
+          "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PlayStation · Remote Play on mobile",
+      "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+    },
+    {
+      "name": "Rockstar Support · Platforms and remote play",
+      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    }
+  ]
+}

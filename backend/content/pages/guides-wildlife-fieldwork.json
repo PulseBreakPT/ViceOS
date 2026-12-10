@@ -1,0 +1,109 @@
+{
+  "path": "/guides/wildlife-fieldwork",
+  "title": "Wildlife Fieldwork",
+  "summary": "Find missing animal entries by habitat and choose how to study them on land or in water.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Look in residential streets for breed gaps",
+      "status": "community",
+      "body": [
+        "If your missing entries are cats or dogs, take a loop through a town’s residential streets. A neighbourhood spawn can change, so scan new-looking animals rather than waiting at a single pin for a specific breed.",
+        "Use Progress, Animals, then Cats & Dogs to verify the breed you added; do not assume two coat variants share an entry."
+      ],
+      "links": [
+        [
+          "PowerPyx · Cats and dogs",
+          "https://www.powerpyx.com/gta-6-all-cats-dogs"
+        ]
+      ]
+    },
+    {
+      "heading": "Audit birds independently from mammals",
+      "status": "community",
+      "body": [
+        "When an outing is focused on birds, check that category first and take time to identify a new bird through binoculars before moving on. A species already studied belongs in the list even if you see it in a different district.",
+        "Compare the Birds list before and after the outing, not the number of point markers you visited."
+      ],
+      "links": [
+        [
+          "PowerPyx · Bird collection",
+          "https://www.powerpyx.com/gta-6-all-birds/"
+        ],
+        [
+          "PowerPyx · Animal discovery categories",
+          "https://www.powerpyx.com/gta-6-all-animals/"
+        ]
+      ]
+    },
+    {
+      "heading": "Move closer to an aquatic subject",
+      "status": "community",
+      "body": [
+        "For an animal that the field reference places in the Aquatic Animals list, approach it by swimming and wait for the study prompt. A scan on land is not a necessary preliminary step.",
+        "Only move on after the new entry appears in the aquatic category; no catch or hunt is required."
+      ],
+      "links": [
+        [
+          "PowerPyx · Aquatic observation",
+          "https://www.powerpyx.com/gta-6-all-aquatic-animals"
+        ]
+      ]
+    },
+    {
+      "heading": "Keep fish and aquarium-style sightings in their proper lists",
+      "status": "community",
+      "body": [
+        "If you are looking for a named fish, compare the Fishing category before setting out. A catch can register it, but a study while swimming can fill the same discovery entry.",
+        "Check Fishing rather than treating every underwater sighting as a new entry in Aquatic Animals."
+      ],
+      "links": [
+        [
+          "PowerPyx · Fish discoveries",
+          "https://www.powerpyx.com/gta-6-all-fish-fishing/"
+        ],
+        [
+          "PowerPyx · Animal discovery categories",
+          "https://www.powerpyx.com/gta-6-all-animals/"
+        ]
+      ]
+    },
+    {
+      "heading": "Diagnose a missing animal with the right filter",
+      "status": "community",
+      "body": [
+        "If the total you remember does not match your present results, open the Animals menu and check the category suggested by the original field reference. Use the named entry there to distinguish a repeat sighting from a genuinely missing species.",
+        "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list."
+      ],
+      "links": [
+        [
+          "PowerPyx · Animal discovery categories",
+          "https://www.powerpyx.com/gta-6-all-animals/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Cats and dogs",
+      "url": "https://www.powerpyx.com/gta-6-all-cats-dogs"
+    },
+    {
+      "name": "PowerPyx · Bird collection",
+      "url": "https://www.powerpyx.com/gta-6-all-birds/"
+    },
+    {
+      "name": "PowerPyx · Animal discovery categories",
+      "url": "https://www.powerpyx.com/gta-6-all-animals/"
+    },
+    {
+      "name": "PowerPyx · Aquatic observation",
+      "url": "https://www.powerpyx.com/gta-6-all-aquatic-animals"
+    },
+    {
+      "name": "PowerPyx · Fish discoveries",
+      "url": "https://www.powerpyx.com/gta-6-all-fish-fishing/"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "path": "/guides/field-manual",
+  "title": "Leonida Field Manual",
+  "summary": "Nine focused guides with 52 practical tips for exploration, racing, console play and troubleshooting.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Exploration and racing",
+      "status": "community",
+      "body": [
+        "Pick a WAiNK route or wildlife checklist, then use the two separate racing guides for ordinary wins and timed medals. Each guide links to the evidence behind every tip."
+      ],
+      "links": [
+        [
+          "WAiNK Field Routes",
+          "/guides/waink-field-routes"
+        ],
+        [
+          "Wildlife Fieldwork",
+          "/guides/wildlife-fieldwork"
+        ],
+        [
+          "Race Medal Workshop",
+          "/guides/race-medal-workshop"
+        ],
+        [
+          "Race Meet Playbook",
+          "/guides/race-meet-playbook"
+        ]
+      ]
+    },
+    {
+      "heading": "Play and capture on PS5",
+      "status": "official",
+      "body": [
+        "Use the console support guides for recording, playing remotely, checking the most recent save or diagnosing a stalled download. A console save, a capture and a live Remote Play session are three separate things."
+      ],
+      "links": [
+        [
+          "PS5 Gameplay Captures",
+          "/guides/ps5-gameplay-captures"
+        ],
+        [
+          "GTA VI on PS Remote Play",
+          "/guides/ps5-remote-play"
+        ],
+        [
+          "Check a GTA VI Cloud Save on PS5",
+          "/guides/ps5-cloud-save-check"
+        ],
+        [
+          "Fix GTA VI Download and Licence Issues on PS5",
+          "/guides/ps5-download-licence-fixes"
+        ]
+      ]
+    },
+    {
+      "heading": "Check a problem against the patch notes",
+      "status": "official",
+      "body": [
+        "Start with a cautious, repeatable check before changing settings or overwriting a save. The diagnostics guide distinguishes similar symptoms and links back to the official update."
+      ],
+      "links": [
+        [
+          "Diagnose Common GTA VI Patch Symptoms",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,119 @@
+{
+  "path": "/guides/waink-field-routes",
+  "title": "WAiNK Field Routes",
+  "summary": "Plan a few useful scan stops in Ambrosia, Vice Beach, Bobcat Key and the city.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Pair two different scans in Ambrosia",
+      "status": "community",
+      "body": [
+        "Use Old Goliath as your landmark stop, then look for Anti Sugar Residence on the curiosity list for the same town. Select each name in its own category before you set a destination.",
+        "After the outing, confirm one change under Landmarks and one under Curiosities. A pin next to another object does not identify which one you scanned."
+      ],
+      "links": [
+        [
+          "PowerPyx · Landmark scan locations",
+          "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+        ],
+        [
+          "PowerPyx · Curiosity scan locations",
+          "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+        ]
+      ]
+    },
+    {
+      "heading": "Treat Bobcat Key as its own stop",
+      "status": "community",
+      "body": [
+        "Pick Bobcat Key Experimental Home from Landmarks before heading towards Watson Bay, then check the key rather than searching around the airport terminal for the named structure.",
+        "The progress entry should match the house name, not Henry J Edwards Airport or the town marker."
+      ],
+      "links": [
+        [
+          "PowerPyx · Landmark scan locations",
+          "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+        ]
+      ]
+    },
+    {
+      "heading": "Scan the outdoor piece at the Vice Museum of Art",
+      "status": "community",
+      "body": [
+        "At the Vice Museum of Art stop in Vice Beach, put the phone scanner on the exterior sculpture rather than the building sign or a gallery doorway.",
+        "Check Sculptures for the museum piece before leaving the area. You do not need to use the museum interior as a landmark cue."
+      ],
+      "links": [
+        [
+          "PowerPyx · Sculpture scan locations",
+          "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+        ]
+      ]
+    },
+    {
+      "heading": "Keep the Vice City Sign separate from downtown stops",
+      "status": "community",
+      "body": [
+        "For the scan named Vice City Sign, start the search around Three Toe Lake in western Vice-Dale. Do not follow a map search result that simply matches the words Vice City.",
+        "Confirm the exact landmark in the game tracker so this outer-city stop does not get confused with a downtown scan."
+      ],
+      "links": [
+        [
+          "PowerPyx · Landmark scan locations",
+          "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+        ]
+      ]
+    },
+    {
+      "heading": "Finish the billboard branch before visiting Belville",
+      "status": "community",
+      "body": [
+        "If you are following the Peewees line, clear each of the four billboards in its own list before heading to the Peewees location in Belville.",
+        "Open the billboard subsection and check that all four registered. Do not mistake unrelated ads with the same brand for additional required scans."
+      ],
+      "links": [
+        [
+          "PowerPyx · Peewees billboards",
+          "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations"
+        ]
+      ]
+    },
+    {
+      "heading": "Track ground tags outside the game if needed",
+      "status": "community",
+      "body": [
+        "Take a quick note of the street or map pin each time a No Flusher marking registers. The game records this subcategory as a count rather than the same kind of individual list as the named landmark scans.",
+        "When you are missing one, compare your notes with the locations instead of trying to infer the missing tag from the counter alone."
+      ],
+      "links": [
+        [
+          "PowerPyx · No Flusher ground tags",
+          "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Landmark scan locations",
+      "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+    },
+    {
+      "name": "PowerPyx · Curiosity scan locations",
+      "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+    },
+    {
+      "name": "PowerPyx · Sculpture scan locations",
+      "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+    },
+    {
+      "name": "PowerPyx · Peewees billboards",
+      "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations"
+    },
+    {
+      "name": "PowerPyx · No Flusher ground tags",
+      "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    }
+  ]
+}

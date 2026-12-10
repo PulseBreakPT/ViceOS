@@ -1,0 +1,123 @@
+{
+  "path": "/guides/ps5-download-licence-fixes",
+  "title": "Fix GTA VI Download and Licence Issues on PS5",
+  "summary": "Separate a stalled download from a licence problem or a bonus that has not unlocked yet.",
+  "status": "official",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Resume a stalled queue item first",
+      "status": "official",
+      "body": [
+        "In the PS5 downloads queue, select GTA VI and try pausing and resuming it before starting a fresh download. If that still fails, Sony suggests cancelling that download and starting again from your library.",
+        "Use the queue action, not the saved-data menu. Check whether the transferred amount begins rising again."
+      ],
+      "links": [
+        [
+          "PlayStation · GTA VI troubleshooting",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check for a service outage before reinstalling",
+      "status": "official",
+      "body": [
+        "When a download stalls and other Store functions are also failing, check PlayStation’s live status page before removing the installation. A listed network or Store outage calls for a different response than a broken local download.",
+        "Retry once the relevant service is back rather than changing your saved data during an outage."
+      ],
+      "links": [
+        [
+          "PlayStation · GTA VI troubleshooting",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ],
+        [
+          "PlayStation · Live service status",
+          "https://status.playstation.com/"
+        ]
+      ]
+    },
+    {
+      "heading": "Find the current size on your console",
+      "status": "official",
+      "body": [
+        "On the PS5 game’s product page, look for its displayed free-space requirement and compare it with console storage. If you move a PS5 game to USB extended storage to make room, remember the PS5 title must be moved back or to a compatible M.2 SSD to play.",
+        "Leave enough playable storage for GTA VI and confirm the installer now proceeds."
+      ],
+      "links": [
+        [
+          "PlayStation · GTA VI troubleshooting",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ],
+        [
+          "PlayStation · PS5 storage destinations",
+          "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/"
+        ]
+      ]
+    },
+    {
+      "heading": "Restore a missing PS5 licence without touching saves",
+      "status": "official",
+      "body": [
+        "If GTA VI shows a padlock despite ownership, use the purchasing user, highlight the game and use the title’s licence-restore action. A missing entitlement is not a reason to reset campaign progress.",
+        "Sony says the licence restoration does not affect your data. Try opening the game again before changing its installation."
+      ],
+      "links": [
+        [
+          "PlayStation · Restore licences",
+          "https://www.playstation.com/en-au/support/games/restore-licences-playstation/"
+        ],
+        [
+          "PlayStation · GTA VI troubleshooting",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check the account that shares the PS5",
+      "status": "official",
+      "body": [
+        "If the owner can launch GTA VI but a second local user cannot, check Console Sharing and Offline Play on that console from the account that owns the game. Do not assume the second user needs to buy it.",
+        "Test the second user separately after confirming the owner can still open the same installed copy."
+      ],
+      "links": [
+        [
+          "PlayStation · GTA VI troubleshooting",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ]
+      ]
+    },
+    {
+      "heading": "Verify a missing bonus at the right chapter",
+      "status": "official",
+      "body": [
+        "If the main game opens but an Ultimate Edition item is absent, first confirm the edition on the purchasing account. Individual benefits can appear as the story progresses; a valid licence does not make all rewards appear at the first launch.",
+        "Make sure you are checking the right item and chapter before reporting a missing entitlement or buying another upgrade."
+      ],
+      "links": [
+        [
+          "PlayStation · GTA VI troubleshooting",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PlayStation · GTA VI troubleshooting",
+      "url": "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+    },
+    {
+      "name": "PlayStation · Live service status",
+      "url": "https://status.playstation.com/"
+    },
+    {
+      "name": "PlayStation · PS5 storage destinations",
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/"
+    },
+    {
+      "name": "PlayStation · Restore licences",
+      "url": "https://www.playstation.com/en-au/support/games/restore-licences-playstation/"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "path": "/guides/ps5-gameplay-captures",
+  "title": "PS5 Gameplay Captures",
+  "summary": "Capture GTA VI on PS5, recover a moment you missed and get a usable copy on another device.",
+  "status": "official",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Save a moment that already happened",
+      "status": "official",
+      "body": [
+        "If you missed a sunset or a stunt, open the DualSense Create menu and use the recent-gameplay option rather than starting a new recording. Choose a clip long enough to include the approach, then open it in Media Gallery.",
+        "The console can keep a recent window of up to an hour, but blocked scenes can be excluded from a recording."
+      ],
+      "links": [
+        [
+          "PlayStation · PS5 Create menu",
+          "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/"
+        ]
+      ]
+    },
+    {
+      "heading": "Start a deliberate recording before an activity",
+      "status": "official",
+      "body": [
+        "For a race replay or a comparison between two settings, begin a new recording before the activity starts. Stop it after the result screen instead of trusting the rolling recent buffer to keep your entire attempt.",
+        "Play back the start and finish in Media Gallery before clearing old takes. Sony lists a maximum recording length of an hour."
+      ],
+      "links": [
+        [
+          "PlayStation · PS5 Create menu",
+          "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/"
+        ]
+      ]
+    },
+    {
+      "heading": "Enable uploads before taking the shot",
+      "status": "official",
+      "body": [
+        "Pair the PS5 with PlayStation App and enable Captures before recording an image you want on your phone. On the console you can find Auto-Upload in the Captures settings and leave it connected in Rest Mode.",
+        "Make one test screenshot and check Library › Captures in the mobile app before relying on automatic delivery."
+      ],
+      "links": [
+        [
+          "PlayStation · App capture requirements",
+          "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check resolution before waiting for a phone upload",
+      "status": "official",
+      "body": [
+        "If a gameplay clip is missing from PlayStation App, open the original on PS5 and check its format before redoing the capture. Sony’s automatic mobile workflow does not accept 4K clips and has a three-minute cap.",
+        "Keep the original locally and choose a compatible shorter clip or USB export when phone delivery is not suitable."
+      ],
+      "links": [
+        [
+          "PlayStation · App capture requirements",
+          "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/"
+        ],
+        [
+          "PlayStation · Media Gallery and USB export",
+          "https://www.playstation.com/en-ie/support/games/ps5-media-gallery-view-screenshots/"
+        ]
+      ]
+    },
+    {
+      "heading": "Download favourites before the app window closes",
+      "status": "official",
+      "body": [
+        "When a GTA VI capture appears in PlayStation App, tap Download to keep a copy on your phone. Do this for screenshots you want to compare later, not just clips you plan to post immediately.",
+        "The app’s fourteen-day availability is not permanent backup; make sure the downloaded file opens outside the app."
+      ],
+      "links": [
+        [
+          "PlayStation · App capture requirements",
+          "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/"
+        ]
+      ]
+    },
+    {
+      "heading": "Use USB for an original capture you want to keep",
+      "status": "official",
+      "body": [
+        "Connect a compatible USB device, find the screenshot or clip in PS5 Media Gallery and use its copy option. This is useful for retaining a long original clip or moving a file to a computer without the phone rules.",
+        "Open the exported file from the USB device before deleting your console copy."
+      ],
+      "links": [
+        [
+          "PlayStation · Media Gallery and USB export",
+          "https://www.playstation.com/en-ie/support/games/ps5-media-gallery-view-screenshots/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PlayStation · PS5 Create menu",
+      "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/"
+    },
+    {
+      "name": "PlayStation · App capture requirements",
+      "url": "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/"
+    },
+    {
+      "name": "PlayStation · Media Gallery and USB export",
+      "url": "https://www.playstation.com/en-ie/support/games/ps5-media-gallery-view-screenshots/"
+    }
+  ]
+}
