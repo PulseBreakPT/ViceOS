@@ -321,6 +321,13 @@ export default function Detail({ route, category, slug, dynamic }) {
           {e.map && <Link to={mapPath(e.map)} className="btn btn--ghost btn--sm" data-testid="detail-map-link"><MapPin aria-hidden="true" /> Show on map</Link>}
         </div>
         {!editorialEquipment && <RecordMetrics rec={rec} />}
+        {!e.masked && e.extra?.trophyAccess && (
+          <section aria-label="ViceOS trophy access review" className="card grid gap-2 p-4 mt-6 max-w-[44rem]" data-testid="trophy-access-review">
+            <h2 className="h3">{e.extra.trophyAccess.title}</h2>
+            <p className="sm soft m-0">{e.extra.trophyAccess.note}</p>
+            <ClaimSource value={e.extra.trophyAccess.source} />
+          </section>
+        )}
         <RecordNav rec={story} />
         {e.masked && (
           <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[60rem]"

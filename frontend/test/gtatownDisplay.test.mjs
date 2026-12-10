@@ -42,3 +42,35 @@ test("tiers preserve order, groups and credits, and exclude spoilers",()=>{
   assert.equal(displayTiers(rows,"vehicles","speed").tiers.flatMap(t=>t.items)[0].source.url,source.url);
   assert.deepEqual(displayCollections(rows).items[0].slugs,["sample","hidden"]);
 });
+
+test("the verified meditation exception does not appear among permanently missable trophies", async () => {
+  const town = {
+    slug:"positive-mental-attitude", name:"Positive Mental Attitude", grade:"bronze",
+    description:"Test trophy", missable:true, hidden:false, spoiler:false,
+    source:{name:"GTA Town",licence:"Data: GTA Town",url:"https://gtatown.com/track/trophies/positive-mental-attitude"},
+  };
+  Object.freeze(town);
+  const control = {...town, slug:"another-trophy", name:"Unreviewed trophy",
+    source:{...town.source,url:"https://gtatown.com/track/trophies/another-trophy"}};
+  const trophyRoutes = {sections:[],routes:[
+    {path:"/track/trophies",template:"catalog",entity:"trophies",count:0},
+    {path:"/track/missable",template:"catalog",entity:"trophies",preset:["missable:Missable"],count:0},
+  ]};
+  const a = createDisplayProjection({
+    local: async p => ({meta:{catalogueDistribution:DISPLAY_ONLY},routes:trophyRoutes,"search-index":[],"catalog/trophies":[]})[p],
+    provider: {load:async category=>category==="trophies"?[town,control]:[]},
+  });
+  const result = await a.catalogue("trophies");
+  const hit = result.find(r=>r.slug===town.slug);
+  assert.equal(hit.facets.missable,"Not missable");
+  assert.equal(hit.extra.trophyAccess.source.url,"https://www.powerpyx.com/gta-6-all-meditation-spot-locations/");
+  assert.deepEqual(hit.source,town.source);
+  assert.equal(Object.fromEntries(hit.fields)["Missable (GTA Town flag)"],"Yes");
+  assert.equal(town.missable,true);
+  const other = result.find(r=>r.slug===control.slug);
+  assert.equal(other.facets.missable,"Missable");
+  assert.equal(Object.fromEntries(other.fields).Missable,"Yes");
+  assert.equal(other.extra?.trophyAccess,undefined);
+  assert.deepEqual((await a.routes()).routes.map(x=>x.count),[2,1]);
+  assert.equal((await a.meta()).facets.trophies.missable["Not missable"],1);
+});

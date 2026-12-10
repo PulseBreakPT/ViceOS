@@ -119,6 +119,20 @@ const yes = (value) => value ? "Yes" : "No";
 const inputList = (value) => (value ?? "").split(";").map((v) => v.trim()).filter(Boolean);
 const ranks = Object.freeze({platinum:0,gold:1,silver:2,bronze:3});
 
+// Independent ViceOS editorial classification. It is not a GTA Town fact.
+const MEDITATION_ACCESS = Object.freeze({
+  label: "Not missable",
+  title: "The trophy is still obtainable",
+  note: "The Chapter 1 tutorial is optional. If you miss it, Learn to Meditate Together becomes available after both characters can be played.",
+  source: Object.freeze({
+    name: "PowerPyx · alternate meditation unlock",
+    url: "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+    locus: "Chapter 1 tutorial and alternate tutorial after Coffee Break",
+    status: "reported",
+    checked: "2026-12-10",
+  }),
+});
+
 export function toGtaTownEntry(category, row) {
   schemaFor(category);
   const base = { category, slug:row.slug, name:row.name, subtitle:null, summary:null, status:"community", spoiler:row.spoiler,
@@ -154,11 +168,15 @@ export function toGtaTownEntry(category, row) {
         facets:{type:kind,chapter,protagonist:who},fields:fields(["Order",row.order],["Chapter",chapter],["Given by",value.split(" - ")[1]],["Played as",who])});
       break;
     }
-    case "trophies":
+    case "trophies": {
+      const review = row.slug === "positive-mental-attitude" ? MEDITATION_ACCESS : null;
       Object.assign(base,{subtitle:title(row.grade),summary:row.description,order:hasOwn(ranks,row.grade)?ranks[row.grade]:9,masked_name:"Hidden trophy",
-        facets:{grade:title(row.grade),missable:row.missable ? "Missable":"Not missable"},
-        fields:fields(["Grade",title(row.grade)],["Gamerscore",row.gamerscore||null],["Missable",yes(row.missable)],["Hidden in-game",yes(row.hidden)])});
+        facets:{grade:title(row.grade),missable:review?.label || (row.missable ? "Missable":"Not missable")},
+        fields:fields(["Grade",title(row.grade)],["Gamerscore",row.gamerscore||null],
+          [review ? "Missable (GTA Town flag)" : "Missable",yes(row.missable)],["Hidden in-game",yes(row.hidden)]),
+        ...(review ? {extra:{trophyAccess:review}} : {})});
       break;
+    }
     case "cheats": {
       const inputs = inputList(row.inputs);
       Object.assign(base,{subtitle:title(row.category),summary:row.effect,
