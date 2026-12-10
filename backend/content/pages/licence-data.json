@@ -3,13 +3,13 @@
   "title": "Data License",
   "summary": "The licences behind the data shown here.",
   "status": "live",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sections": [
     {
       "heading": "GTA Town and catalogue data",
       "body": [
         "GTA Town is a source for vehicles, weapons, cheats, trophies, missions and challenges. Its website licence requires visible, record-specific attribution and does not grant permission to redistribute the data as a standalone file or dataset.",
-        "ViceOS’s static build currently exports catalogue data for the site to read. A source credit, or the fact that a file is publicly reachable, does not give a new right to redistribute that data."
+        "The production build publishes ViceOS’s own data and independently licensed references. Covered GTA Town records are loaded for display from GTA Town rather than bundled in the production export as a standalone snapshot. A source credit, or the fact that a file is publicly reachable, does not create a new right to redistribute that data."
       ],
       "links": [
         [
@@ -63,6 +63,27 @@
         [
           "Rockstar Games GTA VI",
           "https://www.rockstargames.com/VI"
+        ]
+      ]
+    },
+    {
+      "heading": "Illustrations and map icons",
+      "status": "official",
+      "body": [
+        "The four ViceOS landmark diagrams are new illustrations derived from credited GTADB map data. The selected GTA 6 HQ map icons are separately attributed Material Symbols distributed under Apache 2.0. These permissions apply to the identified items, not the other files in the GTA 6 HQ media index."
+      ],
+      "links": [
+        [
+          "GTADB data licence",
+          "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA"
+        ],
+        [
+          "GTA 6 HQ: asset rights index",
+          "https://github.com/xpbeats00-sudo/gta6-hq/blob/main/data/media.json"
+        ],
+        [
+          "Apache 2.0 licence",
+          "https://www.apache.org/licenses/LICENSE-2.0"
         ]
       ]
     }

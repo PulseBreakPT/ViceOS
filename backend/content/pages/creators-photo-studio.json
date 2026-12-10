@@ -1,25 +1,89 @@
 {
   "path": "/creators/photo-studio",
   "title": "Photo Studio",
-  "summary": "Frame and caption screenshots.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Open GTA VI’s photo mode, compose a shot and find the saved capture.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "What's included",
-      "status": "unknown",
-      "body": []
+      "heading": "Open Photo Studio from Pause",
+      "status": "community",
+      "body": [
+        "Photo Studio is a mode inside GTA VI. Pause the game and select Photo Studio, or press Square on PlayStation or X on Xbox while the pause menu is open. This page is a guide, not an editor that accepts uploads.",
+        "Some controls can be unavailable during cutscenes. If a setting is locked, try the shot again in normal free roam."
+      ],
+      "links": [
+        [
+          "Insider Gaming: in-game photo menus",
+          "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/"
+        ],
+        [
+          "GTA6.house: Photo Studio controls",
+          "https://gta6.house/library/activities/photo-mode"
+        ]
+      ]
     },
     {
-      "heading": "How to use",
-      "status": "unknown",
-      "body": []
+      "heading": "Frame for the screen where it will be seen",
+      "status": "community",
+      "body": [
+        "Turn on the grid to place the subject first. Choose an aspect ratio before moving the camera so the edges you judge are the edges you keep. For a character portrait, use Focus Distance to keep the face sharp before adjusting the amount of background blur.",
+        "Use small field-of-view changes to check whether the background still identifies the location. Those changes affect the frame, not the in-game time or weather."
+      ],
+      "links": [
+        [
+          "GTA6.house: Photo Studio controls",
+          "https://gta6.house/library/activities/photo-mode"
+        ],
+        [
+          "Insider Gaming: in-game photo menus",
+          "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/"
+        ]
+      ]
     },
     {
-      "heading": "Licence",
-      "status": "unknown",
-      "body": []
+      "heading": "Find the image in the right gallery",
+      "status": "community",
+      "body": [
+        "Use the studio’s save or capture action before leaving. On PS5, check Media Gallery to find console screenshots and clips. If you took the picture with the character’s phone instead, look in the in-game Gallery first.",
+        "Snapmatic is a different app. It lets you browse depicted locations and mark them on the in-game map, rather than upload your own picture to the feed."
+      ],
+      "links": [
+        [
+          "GTA Guide: where GTA VI photos save",
+          "https://gta.guide/gta-6/guides/photo-mode-where-photos-saved"
+        ],
+        [
+          "PlayStation Support: view and share console captures",
+          "https://www.playstation.com/en-us/support/games/ps5-edit-share-screenshots-clips/"
+        ],
+        [
+          "Insider Gaming: in-game photo menus",
+          "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/"
+        ],
+        [
+          "Phone Camera, Gallery and Snapmatic",
+          "/guides/phone-apps"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Insider Gaming: in-game photo menus",
+      "url": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/"
+    },
+    {
+      "name": "GTA6.house: Photo Studio controls",
+      "url": "https://gta6.house/library/activities/photo-mode"
+    },
+    {
+      "name": "GTA Guide: where GTA VI photos save",
+      "url": "https://gta.guide/gta-6/guides/photo-mode-where-photos-saved"
+    },
+    {
+      "name": "PlayStation Support: view and share console captures",
+      "url": "https://www.playstation.com/en-us/support/games/ps5-edit-share-screenshots-clips/"
+    }
+  ]
 }

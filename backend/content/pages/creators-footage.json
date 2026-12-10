@@ -1,25 +1,84 @@
 {
   "path": "/creators/footage",
   "title": "Footage Search",
-  "summary": "Find clips by subject.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Find publisher trailers and character clips without confusing them with your own captures.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "What's included",
-      "status": "unknown",
-      "body": []
+      "heading": "Start with Rockstar’s clip list",
+      "status": "official",
+      "body": [
+        "Open Rockstar’s Videos page. The full videos and trailers are listed separately from short clips. If you need a single character, look in Clips for the named Jason Duval, Lucia Caminos, Cal Hampton or Real Dimez entry instead of scrubbing a trailer.",
+        "The same section includes the cover-art animation, which is not an in-game character shot. Use the original title and timestamp when citing a moment."
+      ],
+      "links": [
+        [
+          "Rockstar Games: videos and character clips",
+          "https://www.rockstargames.com/VI/media/videos"
+        ],
+        [
+          "Browse media on ViceOS",
+          "/media"
+        ]
+      ]
     },
     {
-      "heading": "How to use",
-      "status": "unknown",
-      "body": []
+      "heading": "Keep your own capture separate",
+      "status": "community",
+      "body": [
+        "If you need to show a gameplay step, your console capture can show what you actually did instead of implying a trailer demonstrates it. On PS5, you can review and trim a clip in Media Gallery.",
+        "Before recording, check Rockstar’s setting for muting licensed music. Muting music does not grant rights to the remaining material or make it automatically suitable for a public upload."
+      ],
+      "links": [
+        [
+          "PlayStation Support: view and share console captures",
+          "https://www.playstation.com/en-us/support/games/ps5-edit-share-screenshots-clips/"
+        ],
+        [
+          "Rockstar Support: licensed music in captures",
+          "https://support.rockstargames.com/articles/3imCdEnB8z1bwQ6MNVL8Tr/"
+        ],
+        [
+          "Music and streaming",
+          "/creators/music"
+        ]
+      ]
     },
     {
-      "heading": "Licence",
-      "status": "unknown",
-      "body": []
+      "heading": "Link back to the original",
+      "status": "official",
+      "body": [
+        "A download button is a way to obtain a file, not blanket permission to redistribute it. Read Rockstar’s posting policy for the type of footage and venue you intend to use. For this reference list, ViceOS links to the publisher rather than republishing its videos."
+      ],
+      "links": [
+        [
+          "Rockstar Support: posting game material",
+          "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+        ],
+        [
+          "Credit and reuse guide",
+          "/creators/guide"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Games: videos and character clips",
+      "url": "https://www.rockstargames.com/VI/media/videos"
+    },
+    {
+      "name": "Rockstar Support: posting game material",
+      "url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+    },
+    {
+      "name": "Rockstar Support: licensed music in captures",
+      "url": "https://support.rockstargames.com/articles/3imCdEnB8z1bwQ6MNVL8Tr/"
+    },
+    {
+      "name": "PlayStation Support: view and share console captures",
+      "url": "https://www.playstation.com/en-us/support/games/ps5-edit-share-screenshots-clips/"
+    }
+  ]
 }

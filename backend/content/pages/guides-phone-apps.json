@@ -1,9 +1,9 @@
 {
   "path": "/guides/phone-apps",
   "title": "Phone Apps",
-  "summary": "What BuckMe, RydeMe and WAiNK do, and how to tell them apart.",
+  "summary": "BuckMe, RydeMe, WAiNK and the difference between Camera, Gallery and Snapmatic.",
   "status": "official",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sections": [
     {
       "heading": "BuckMe: a deposit no longer fits",
@@ -25,6 +25,28 @@
       "body": [
         "PowerPyx demonstrates using WAiNK on the in-game phone to scan a vehicle. This registers the vehicle for progress; it is separate from buying one or saving it to a garage."
       ]
+    },
+    {
+      "heading": "Camera, Gallery and Snapmatic serve different jobs",
+      "status": "community",
+      "body": [
+        "Use the in-game Camera to take a phone picture and Gallery to look for that saved shot. For a composed screenshot from the pause menu, use Photo Studio instead and check the console’s capture gallery after saving.",
+        "Use Snapmatic to look through in-game posts. When you want to visit a pictured place, set a map destination from the post; the feed is not the place to send your own studio capture."
+      ],
+      "links": [
+        [
+          "Insider Gaming: in-game photo menus",
+          "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/"
+        ],
+        [
+          "GTA Guide: where GTA VI photos save",
+          "https://gta.guide/gta-6/guides/photo-mode-where-photos-saved"
+        ],
+        [
+          "In-game Photo Studio",
+          "/creators/photo-studio"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -39,6 +61,14 @@
     {
       "name": "PowerPyx: study and scan walkthrough",
       "url": "https://www.powerpyx.com/gta-6-how-to-study-animals-scan-vehicles/"
+    },
+    {
+      "name": "Insider Gaming: in-game photo menus",
+      "url": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/"
+    },
+    {
+      "name": "GTA Guide: where GTA VI photos save",
+      "url": "https://gta.guide/gta-6/guides/photo-mode-where-photos-saved"
     }
   ],
   "fields": [

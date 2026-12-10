@@ -1,25 +1,74 @@
 {
   "path": "/creators/graphics",
   "title": "Graphics",
-  "summary": "Lower thirds, thumbnails and badges.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Find official artwork, screenshots and sizes, and keep each asset’s origin clear.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "What's included",
-      "status": "unknown",
-      "body": []
+      "heading": "Choose artwork or a gameplay screenshot",
+      "status": "official",
+      "body": [
+        "Rockstar separates Artwork & Wallpapers from Screenshots. Use the screenshots tab for reference to an actual scene. Use Artwork & Wallpapers for posters, character artwork and regional postcards. Do not describe a postcard or promotional illustration as a frame captured in the game."
+      ],
+      "links": [
+        [
+          "Rockstar Games: artwork and wallpapers",
+          "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+        ],
+        [
+          "Rockstar Games: screenshots",
+          "https://www.rockstargames.com/VI/media/screenshots"
+        ]
+      ]
     },
     {
-      "heading": "How to use",
-      "status": "unknown",
-      "body": []
+      "heading": "Choose an actual version, not an accidental crop",
+      "status": "official",
+      "body": [
+        "Rockstar lists Jason and Lucia Rooftop with and without logos as separate entries, and the Leonida Map & Cover Art Poster has its own set of sizes. Start with the version and shape you need instead of chopping off a watermark or stretching a narrow image."
+      ],
+      "links": [
+        [
+          "Rockstar Games: artwork and wallpapers",
+          "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+        ],
+        [
+          "Browse wallpapers",
+          "/media/wallpapers"
+        ]
+      ]
     },
     {
-      "heading": "Licence",
-      "status": "unknown",
-      "body": []
+      "heading": "Record the original title and source",
+      "status": "official",
+      "body": [
+        "Write down the asset title, its original page and any changes before publishing. A credit does not grant permission, and licensing for an open map dataset does not carry over to Rockstar artwork. ViceOS does not provide a downloadable graphics pack on this page."
+      ],
+      "links": [
+        [
+          "Rockstar Support: posting game material",
+          "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+        ],
+        [
+          "Data licences and credits",
+          "/licence/data"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Games: artwork and wallpapers",
+      "url": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+    },
+    {
+      "name": "Rockstar Games: screenshots",
+      "url": "https://www.rockstargames.com/VI/media/screenshots"
+    },
+    {
+      "name": "Rockstar Support: posting game material",
+      "url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+    }
+  ]
 }
