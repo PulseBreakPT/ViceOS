@@ -83,7 +83,7 @@ const Features = ({ off }) => (
       ["/locations/region", "Discover", "Leonida", off.home.cards?.leonida],
     ].map(([path, label, title, art]) => (
       <Link key={path} to={path}>
-        <Img src={routeOfficialArt({path, section: path === "/media" ? "creators" : path === "/story" ? "story" : path === "/editions" ? "guides" : undefined}) || art || off.home.hero} w={960} alt="" />
+        <Img src={routeOfficialArt({path, section: path === "/media" ? "creators" : path === "/more/characters" ? "story" : "map", entity: path === "/more/characters" ? "characters" : undefined}) || art || off.home.hero} w={960} alt="" />
         <span className="story-tiles__go"><ArrowRight aria-hidden="true" /></span>
         <span className="d4">{label}</span>
         <span className="d2">{title}</span>
