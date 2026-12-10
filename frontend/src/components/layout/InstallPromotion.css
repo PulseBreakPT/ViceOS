@@ -25,10 +25,10 @@
   overflow-y: auto;
 }
 .pwa-install-copy h2 { font-size: 24px; margin: 0 0 4px; }
-.pwa-install-copy p { margin: 0; }
+.pwa-install-copy p { margin: 0; font-size: 13px; }
 .pwa-install .pwa-install-minimize { width: 44px; height: 44px; }
 .pwa-install-actions { grid-column: 1/-1; display: flex; flex-wrap: wrap; align-items: center; gap: calc(var(--u) * 1.6); }
-.pwa-install .btn { --btn-h: 44px; font-size: var(--fs-sm); }
+.pwa-install .btn { --btn-h: 44px; padding-inline: 13px; font-size: 13px; }
 .pwa-install-card #pwa-home-steps { grid-column: 1/-1; }
 .pwa-install button:focus-visible { outline: 2px solid var(--cream); outline-offset: -3px; }
 .pwa-install-steps { padding-left: 1.2rem; margin: 0; font-size: var(--fs-sm); line-height: 1.6; }
