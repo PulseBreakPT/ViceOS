@@ -1,3 +1,4 @@
+import { rankRound } from "@/lib/pageIntelligence.mjs";
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, RotateCcw } from "lucide-react";
@@ -83,16 +84,17 @@ export function RankIt({ route }) {
   const [order, setOrder] = useState([]);
   const [checked, setChecked] = useState(false);
   const [score, setScore] = useState(0);
-  const correct = data ? [...data.items].sort((a, b) => b.value - a.value).map((x) => x.slug) : [];
+  const result=rankRound(data?.items,order);
+  const correct=result?.correct||[];
   const fetchRound = async () => {
     setData(null);
     setOrder([]);
     setChecked(false);
-    try { setData((await http.get("/play/rank")).data); } catch { setState("error"); }
+    try {const response=(await http.get("/play/rank")).data;if(!rankRound(response?.items,[]))throw Error("Incomplete round");setData(response);} catch { setState("error"); }
   };
   const start = () => { setRound(1); setScore(0); setState("play"); fetchRound(); };
   const pick = (slug) => { if (!checked) setOrder((o) => (o.includes(slug) ? o.filter((x) => x !== slug) : [...o, slug])); };
-  const check = () => { setChecked(true); setScore((s) => s + order.filter((slug, i) => slug === correct[i]).length); };
+  const check = () => { if(checked||!result||order.length!==4)return;setChecked(true);setScore((s)=>s+result.score); };
   const next = () => {
     if (round >= RANK_ROUNDS) { add("rank", score, RANK_ROUNDS * 4); setState("done"); } else { setRound(round + 1); fetchRound(); }
   };
@@ -115,7 +117,7 @@ export function RankIt({ route }) {
               <div className="grid gap-[calc(var(--u)*3)] sm:grid-cols-2 mt-[calc(var(--u)*6)]">
                 {data.items.map((e) => {
                   const at = order.indexOf(e.slug);
-                  const right = checked && correct[at] === e.slug;
+                  const right = checked && at>=0 && data.items.find(x=>x.slug===correct[at])?.value===e.value;
                   return (
                     <div key={e.slug} className="grid gap-2">
                       <button type="button" disabled={checked} onClick={() => pick(e.slug)} className={`opt ${checked ? (right ? "opt--right" : "opt--wrong") : ""}`} aria-pressed={at >= 0} data-testid={`rank-item-${e.slug}`}>
