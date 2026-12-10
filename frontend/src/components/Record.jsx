@@ -102,7 +102,7 @@ const Block = ({ b, id, tick }) => {
     if (!asset || !b.source || !b.alt) return null;
     return (
       <figure className="grid gap-3 m-0" data-testid="record-licensed-illustration">
-        <img src={`${process.env.PUBLIC_URL || ""}/illustrations/${asset}`} alt={b.alt}
+        <img src={`${process.env.PUBLIC_URL || ""}/static/illustrations/${asset}`} alt={b.alt}
           loading="lazy" decoding="async" width={b.kind === "icon" ? 64 : 720} height={b.kind === "icon" ? 72 : 360}
           className={b.kind === "icon" ? "w-16 h-auto max-w-full" : "block max-w-full h-auto rounded-xl"} />
         <figcaption className="grid gap-1">

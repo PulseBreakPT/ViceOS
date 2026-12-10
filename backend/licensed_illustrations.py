@@ -6,7 +6,7 @@ import re
 from xml.etree import ElementTree
 
 DATA = Path(__file__).parent / "data" / "licensed_illustrations.json"
-ASSETS = DATA.parents[1].parent / "frontend" / "public" / "illustrations"
+ASSETS = DATA.parents[1].parent / "frontend" / "public" / "static" / "illustrations"
 HQ = "https://github.com/xpbeats00-sudo/gta6-hq/blob/e5a5b74b8bbc15e7b5412a3f18a7385231c4f7d8"
 GTADB = "https://github.com/rolux/gtadb.org/blob/12a297d7fabe492437eb124c4fb9388a9ca7b432"
 BY = "https://creativecommons.org/licenses/by/4.0/"
