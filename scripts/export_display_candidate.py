@@ -60,6 +60,8 @@ def write_base(out):
     add_business_editorial(dossiers)
     from shop_observations import add_shop_editorial
     add_shop_editorial(dossiers)
+    from listening_dossiers import add_station_editorial
+    add_station_editorial(dossiers, official["radio"])
     ents, _, meta, _ = catalog.assemble(base, pins, kinds, official, dossiers)
     if any(gta_town_primary(row) for row in ents):
         raise ValueError("GTA Town catalogue payload in display bootstrap")
@@ -82,6 +84,8 @@ def write_base(out):
     aliases = prepare_dives(pins)
     from top_fun_trials import apply_top_fun_pins
     apply_top_fun_pins(pins)
+    from listening_dossiers import add_playlist_notes
+    add_playlist_notes(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -158,6 +162,8 @@ def prepare(out):
     add_dive_sections(dossiers)
     from top_fun_trials import add_top_fun_editorial
     add_top_fun_editorial(dossiers)
+    from listening_dossiers import add_playlist_editorial
+    add_playlist_editorial(dossiers)
     write(out, "records", dossiers)
 
 

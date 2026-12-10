@@ -1,0 +1,51 @@
+[
+  {
+    "id": "playlist-001",
+    "name": "The Sniper of La Perle 4",
+    "description": "Inside Drip Drops, check the counter beside the clerk. The poster lies flat near the register, with the shop's red back-room door behind the counter. This is one of the four Sniper scans.",
+    "evidence": "gta6-playlist-001.webp",
+    "confirmed_capture": 12
+  },
+  {
+    "id": "playlist-002",
+    "name": "The Sniper of La Perle 3",
+    "description": "At TWA Ponya Tattoo, look down at the little table next to the entrance. The checkerboard floor and purple window lining help identify the spot. Use WAiNK on the poster lying flat on the table.",
+    "evidence": "gta6-playlist-002.webp",
+    "confirmed_capture": 8
+  },
+  {
+    "id": "playlist-003",
+    "name": "The Sniper of La Perle 2",
+    "description": "Check the wall near the cashier at Aunt Zola’s Soul Food. The poster is on the wall beside the ATM area, not on the restaurant’s menu board. The field capture shows the Sniper collection prompt here.",
+    "evidence": "gta6-playlist-003.webp",
+    "confirmed_capture": 4
+  },
+  {
+    "id": "playlist-004",
+    "name": "The Sniper of La Perle 1",
+    "description": "At Jack of Hearts, go to the second-floor recording booth when it is accessible. The poster sits low on a crate between the couch and the mixing desk. If the booth is locked, return after the chapter-three visit.",
+    "evidence": "gta6-playlist-004.webp",
+    "confirmed_capture": 16
+  },
+  {
+    "id": "playlist-005",
+    "name": "The Vault Radio 2",
+    "description": "This reference shows red Vault artwork in the entry vestibule by the open street door. It is an alternate map reference for the same radio unlock, not another required scan. The confirmed scan is the red poster beside the blue flyer farther in.",
+    "evidence": "gta6-playlist-005.webp",
+    "confirmed_capture": null
+  },
+  {
+    "id": "playlist-006",
+    "name": "The Vault Radio 3",
+    "description": "This reference shows the red Vault artwork below the purple stage lights. The Vault unlock is a single playlist; do not treat the stage marker as a second scan objective. The documented scan is in the entrance hallway.",
+    "evidence": "gta6-playlist-006.webp",
+    "confirmed_capture": null
+  },
+  {
+    "id": "playlist-007",
+    "name": "The Vault Radio 1",
+    "description": "Inside The Vault, look for the red poster next to a blue flyer before the lit passage into the club. The original gameplay capture shows that poster scanned. It is the only scan needed for this playlist.",
+    "evidence": "gta6-playlist-007.webp",
+    "confirmed_capture": 20
+  }
+]
