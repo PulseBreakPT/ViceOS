@@ -1,60 +1,111 @@
 #!/usr/bin/env python3
-"""Build a local, responsive official media library from the verified original packs."""
+"""Build once per original asset tree; verify the explicit route assignments on every build."""
+import argparse
 import json
+import os
 import re
 import shutil
+import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "media" / "gtavi"
 TARGET = ROOT / "frontend" / "public" / "static" / "official-gtavi"
 INDEX = ROOT / "frontend" / "src" / "lib" / "officialMedia.generated.json"
+ASSIGNMENTS = INDEX.with_name("pageBannerAssignments.json")
 PACKS = {"artwork-wallpapers": 146, "screenshots": 138, "ultimate-edition": 51,
          "vintage-vice-city": 12, "videos": 9}
 
-def main():
+def sources():
+    files = []
+    keys = set()
     for pack, count in PACKS.items():
-        files = [p for p in (SOURCE / pack).rglob("*") if p.is_file()]
-        if len(files) != count:
-            raise SystemExit(f"{pack}: expected {count}, found {len(files)}")
-    if TARGET.exists():
-        shutil.rmtree(TARGET)
-    TARGET.mkdir(parents=True)
-    index = {}
-    for pack in PACKS:
-        for path in sorted((SOURCE / pack).rglob("*")):
-            if not path.is_file():
-                continue
+        paths = sorted(p for p in (SOURCE / pack).rglob("*") if p.is_file())
+        if len(paths) != count:
+            raise SystemExit(f"{pack}: expected {count}, found {len(paths)}")
+        for path in paths:
             key = path.stem.lower()
-            if key in index:
-                raise SystemExit(f"Duplicate media identifier: {key}")
-            if not re.fullmatch(r"[a-z0-9_]+", key):
-                raise SystemExit(f"Unexpected media identifier: {key}")
-            rel = path.relative_to(SOURCE)
-            group = rel.parts[-2].replace("_", " ") if len(rel.parts) > 2 else pack
-            item = {"key": key, "pack": pack, "group": group,
-                    "title": path.stem.replace("_", " "), "variants": {}}
-            if path.suffix.lower() == ".mp4":
-                name = key + ".mp4"
-                shutil.copyfile(path, TARGET / name)
-                item["video"] = name
-            else:
-                with Image.open(path) as original:
-                    im = ImageOps.exif_transpose(original).convert("RGB")
-                    item["width"], item["height"] = im.size
-                    # Actual intrinsic widths, without upscaling or distorted aspect ratios.
-                    widths = sorted({min(im.width, w) for w in (480, 960, 1600, 2560)})
-                    for width in widths:
-                        height = max(1, round(im.height * width / im.width))
-                        variant = im.resize((width, height), Image.Resampling.LANCZOS)
-                        name = f"{key}-{width}.webp"
-                        variant.save(TARGET / name, "WEBP", quality=84, method=4)
-                        item["variants"][str(width)] = name
-            index[key] = item
-    assert len(index) == sum(PACKS.values())
-    INDEX.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print(f"Prepared {len(index)} official assets, {sum(p.stat().st_size for p in TARGET.iterdir()) / 1024**2:.1f} MiB")
+            if key in keys or not re.fullmatch(r"[a-z0-9_]+", key):
+                raise SystemExit(f"Duplicate or invalid media identifier: {key}")
+            keys.add(key)
+            files.append((pack, path))
+    return files
+
+def convert(job):
+    from PIL import Image, ImageOps
+    pack, path = job
+    key = path.stem.lower()
+    rel = path.relative_to(SOURCE)
+    group = rel.parts[-2].replace("_", " ") if len(rel.parts) > 2 else pack
+    item = {"key": key, "pack": pack, "group": group,
+            "title": path.stem.replace("_", " "), "variants": {}}
+    if path.suffix.lower() == ".mp4":
+        name = key + ".mp4"
+        shutil.copyfile(path, TARGET / name)
+        item["video"] = name
+    else:
+        with Image.open(path) as original:
+            im = ImageOps.exif_transpose(original).convert("RGB")
+            item["width"], item["height"] = im.size
+            for width in sorted({min(im.width, w) for w in (480, 960, 1600)}):
+                height = max(1, round(im.height * width / im.width))
+                variant = im.resize((width, height), Image.Resampling.LANCZOS)
+                name = f"{key}-{width}.webp"
+                variant.save(TARGET / name, "WEBP", quality=83, method=2)
+                item["variants"][str(width)] = name
+    return key, item
+
+def validate_routes(keys):
+    sys.path.insert(0, str(ROOT / "backend"))
+    from sitemap import ROUTES
+    assignments = json.loads(ASSIGNMENTS.read_text())
+    registered = {r["path"] for r in ROUTES}
+    missing = registered - assignments.keys()
+    extra = assignments.keys() - registered
+    if missing or extra:
+        raise SystemExit(f"Banner route coverage: missing={sorted(missing)}, extra={sorted(extra)}")
+    if len(set(assignments.values())) != len(assignments):
+        raise SystemExit("Duplicate banner image across registered pages")
+    # Reject alternate dimensions, logo treatments or printable versions of the same art.
+    canonical = [re.sub(r"_(?:with_logos?|printable|landscape|portrait|square|phone(?:_[ab])?|tablet|ultrawide)(?=_|$)", "", k) for k in assignments.values()]
+    if len(set(canonical)) != len(canonical):
+        raise SystemExit("Duplicate artwork family across registered pages")
+    unknown = set(assignments.values()) - keys
+    if unknown:
+        raise SystemExit(f"Unknown banner assets: {sorted(unknown)}")
+    if any(k.endswith("_video_clip") or k == "gtavi_official_cover_art_landscape" for k in assignments.values()):
+        raise SystemExit("Banner must be a still image")
+    print(f"Verified {len(registered)} registered page banners; zero duplicate artwork families.")
+
+def verify(files):
+    keys = {p.stem.lower() for _, p in files}
+    validate_routes(keys)
+    index = json.loads(INDEX.read_text())
+    if set(index) != keys:
+        raise SystemExit("Media index does not match the source inventory")
+    for key, item in index.items():
+        names = [item["video"]] if item.get("video") else list(item["variants"].values())
+        if not names or any(not (TARGET / name).is_file() or not (TARGET / name).stat().st_size for name in names):
+            raise SystemExit(f"Missing or empty media output: {key}")
+    print(f"Verified {len(index)} prepared media assets.")
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--verify-only", action="store_true")
+    args = parser.parse_args()
+    files = sources()
+    validate_routes({p.stem.lower() for _, p in files})
+    if not args.verify_only:
+        if TARGET.exists():
+            shutil.rmtree(TARGET)
+        TARGET.mkdir(parents=True)
+        workers = min(4, max(1, os.cpu_count() or 1))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            index = dict(pool.map(convert, files))
+        INDEX.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+        print(f"Prepared {len(index)} official assets, {sum(p.stat().st_size for p in TARGET.iterdir()) / 1024**2:.1f} MiB")
+    verify(files)
 
 if __name__ == "__main__":
     main()

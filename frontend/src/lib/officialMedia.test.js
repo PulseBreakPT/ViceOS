@@ -7,6 +7,8 @@ jest.mock("./officialMedia.generated.json", () => {
     ultimate_edition_safehouse_vehicles_02: shot("ultimate_edition_safehouse_vehicles_02", "ultimate-edition"),
     jason_and_lucia_20: shot("jason_and_lucia_20"),
     leonida_map_poster: shot("leonida_map_poster", "artwork-wallpapers"),
+    jason_and_lucia_03: shot("jason_and_lucia_03"),
+    vice_city_27: shot("vice_city_27"),
     jason_duval_01: shot("jason_duval_01"),
     jason_duval_02: shot("jason_duval_02"),
     vice_city_01: shot("vice_city_01"),
@@ -42,15 +44,15 @@ test("deduplicates equivalent official URLs without losing existing caption", ()
   expect(mergeOfficialGallery([a],[b])).toEqual([a]);
 });
 test("avoids spoiler backdrops and selects the named region", () => {
-  expect(routeOfficialArt({path:"/locations/vice-city",section:"map"})).toBe(officialRef("vice_city_01"));
+  expect(routeOfficialArt({path:"/locations",section:"map"})).toBe(officialRef("vice_city_27"));
   expect(routeOfficialArt({path:"/locations/vice-city",section:"map",spoiler:true})).toBeNull();
 });
 
 test("registered routes always receive safe artwork and use the original vehicle banner", () => {
   expect(routeBannerArt({path:"/garage/vehicles",section:"garage",entity:"vehicles"})).toBe(officialRef("jason_and_lucia_20"));
   expect(routeBannerArt({path:"/map",section:"map"})).toBe(officialRef("leonida_map_poster"));
-  expect(routeBannerArt({path:"/story/endings",section:"story",spoiler:true})).toBe(officialRef("official_cover_art_landscape"));
-  expect(routeBannerArt({path:"/unknown-registered-page",section:"new"})).toBe(officialRef("official_cover_art_landscape"));
+  expect(routeBannerArt({path:"/story/endings",section:"story",spoiler:true})).toBe(officialRef("jason_and_lucia_03"));
+  expect(routeBannerArt({path:"/unknown-registered-page",section:"new"})).toBeNull();
 });
 test("verified vehicles and paired weapon variants use only identified images", () => {
   expect(entityOfficialImage({category:"vehicles",slug:"dinka-enduro-72"})).toBe(officialRef("ultimate_edition_safehouse_vehicles_02"));
@@ -58,3 +60,4 @@ test("verified vehicles and paired weapon variants use only identified images", 
   expect(entityOfficialGallery({category:"weapons",slug:"unrelated"})).toEqual([]);
   expect(entityOfficialGallery({category:"weapons",slug:"duval-signature-es9",masked:true})).toEqual([]);
 });
+

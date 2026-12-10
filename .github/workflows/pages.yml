@@ -80,12 +80,28 @@ jobs:
             echo "::warning::No yarn.lock committed; dependency resolution is not reproducible."
             yarn install --non-interactive
           fi
+      - name: Identify immutable media source tree
+        id: media-tree
+        working-directory: .
+        run: echo "sha=$(git rev-parse HEAD:media/gtavi)" >> "$GITHUB_OUTPUT"
+      - name: Restore prepared official media
+        id: media-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            frontend/public/static/official-gtavi
+            frontend/src/lib/officialMedia.generated.json
+          key: official-media-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py') }}
       - name: Prepare responsive official media
+        if: steps.media-cache.outputs.cache-hit != 'true'
         working-directory: .
         run: |
           python3 -m venv "$RUNNER_TEMP/viceos-media-venv"
           "$RUNNER_TEMP/viceos-media-venv/bin/python" -m pip install Pillow==11.3.0
           "$RUNNER_TEMP/viceos-media-venv/bin/python" scripts/prepare_official_media.py
+      - name: Verify unique banner coverage and cached media
+        working-directory: .
+        run: python3 scripts/prepare_official_media.py --verify-only
       - name: Build frontend
         working-directory: frontend
         run: |
