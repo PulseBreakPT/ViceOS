@@ -15,7 +15,7 @@ class BusGymFieldTests(unittest.TestCase):
     def test_exact_pins_only_and_idempotent(self):
         out = deepcopy(self.base)
         expected = {r["id"] for r in self.rows}
-        self.assertEqual(len(expected), 88)
+        self.assertEqual(len(expected), 189)
         self.assertEqual(apply_bus_gym_locations(out), expected)
         self.assertFalse(apply_bus_gym_locations(out))
         for before, after in zip(self.base, out, strict=True):
@@ -39,5 +39,5 @@ class BusGymFieldTests(unittest.TestCase):
             p = sitemap.load_page(routes[path])
             self.assertEqual(p["path"], path)
             anchors = [link[1].split("?pin=",1)[1] for s in p["sections"] for link in s["links"] if "?pin=" in link[1]]
-            self.assertEqual(len(anchors), 2)
+            self.assertEqual(len(anchors), 5 if path == "/guides/public-buses" else 2)
             self.assertTrue(set(anchors) <= known)
