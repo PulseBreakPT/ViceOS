@@ -90,8 +90,8 @@ export const EntityCard = ({ e, layout }) => {
       <article className="card card--hover vehicle-card" data-testid={`card-${id}`}>
         <TierBadge entity={e} className="entity-tier-badge--corner" />
         <div className="card__media vehicle-card__media">
-          {e.image && !e.masked
-            ? <Img key={e.image} src={e.image} w={720} alt={e.name} className="absolute inset-0" />
+          {image && !e.masked
+            ? <Img key={image} src={image} w={720} alt={e.name} className="absolute inset-0" />
             : <Tile icon={c.icon} />}
         </div>
         <div className="vehicle-card__body">
