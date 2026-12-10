@@ -1,3 +1,4 @@
+import { rankEquipment, validMode } from "./tierIntelligence.mjs";
 import { GTA_TOWN_CATEGORIES, toGtaTownEntry } from "./gtatownLive.mjs";
 
 // Opt-in for an independently reviewed build only; never load the legacy
@@ -7,12 +8,6 @@ const upstreamCategories = new Set(GTA_TOWN_CATEGORIES);
 const key = (row) => row.category + "/" + row.slug;
 const slug = (value) => String(value).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const cmp = (a,b) => a === b ? 0 : a < b ? -1 : 1;
-const rankStats = {
-  vehicles: new Set(["overall","speed","acceleration","handling","offroad","strength"]),
-  weapons: new Set(["overall","damage","fire_rate","accuracy","range"])
-};
-const tierGroup = {vehicles:"type",weapons:"class"};
-
 const hasSource = (row) => {
   const name=row?.source?.name;
   if (name === "GTA Town") return true;
@@ -36,22 +31,8 @@ function overlay(internal, live) {
   return [...rows.values()];
 }
 
-const halveEven = (n) => n % 1 === 0.5 ? Math.floor(n) + (Math.floor(n) % 2) : Math.round(n);
 export function displayTiers(rows, category, by, group) {
-  if (!rankStats[category]?.has(by)) return null;
-  const eligible=rows.filter(e=>e.category===category&&!e.spoiler&&(!group||e.facets[tierGroup[category]]===group));
-  const ranked=eligible.flatMap(e=>{
-    const values=by==="overall" ? Object.values(e.stats).filter(Number.isFinite) : [e.stats[by]].filter(Number.isFinite);
-    if (!values.length) return [];
-    return [{slug:e.slug,category,name:e.name,subtitle:e.subtitle,facets:e.facets,
-      score:Number((values.reduce((sum,n)=>sum+n,0)/values.length).toFixed(2)),source:e.source}];
-  }).sort((a,b)=>b.score-a.score||cmp(a.name,b.name));
-  let start=0;
-  const tiers=[["S",.10],["A",.30],["B",.60],["C",.85],["D",1]].map(([tier,share])=>{
-    const end=tier==="D"?ranked.length:Math.max(start,halveEven(ranked.length*share));
-    const items=ranked.slice(start,end); start=end; return {tier,items};
-  });
-  return {total:ranked.length,tiers};
+  return rankEquipment(rows, category, by, group);
 }
 
 export function displayCollections(rows) {
@@ -178,5 +159,5 @@ export function createDisplayProjection({local, provider, now=Date.now}) {
 
   return {catalogue,index,meta,routes,
     collections:async()=>displayCollections(await catalogue("vehicles")),
-    tiers:async(category,by,group)=>rankStats[category]?.has(by)?displayTiers(await catalogue(category),category,by,group):null};
+    tiers:async(category,by,group)=>validMode(category,by)?displayTiers(await catalogue(category),category,by,group):null};
 }
