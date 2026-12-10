@@ -92,7 +92,7 @@ export default function Media({ route }) {
               <ReferenceLink href={index.launchSource} target="_blank" rel="noopener noreferrer">Rockstar Games — Launch Gallery</ReferenceLink>
             </p>}
             {shots.length > 0
-              ? <Gallery key={`${group}:${query}`} images={shots.slice(0, shown)} id="media-gallery" cols="grid-cols-2 md:grid-cols-3 xl:grid-cols-4" feature={false} />
+              ? <Gallery key={`${group}:${query}`} images={shots.slice(0, shown)} id="media-gallery" cols="grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" feature={false} editorial />
               : <p className="sm soft">No screenshots match these filters.</p>}
             {shown < shots.length && (
               <div className="flex justify-center mt-[calc(var(--u)*8)]">

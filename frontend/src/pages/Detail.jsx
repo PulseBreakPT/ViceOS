@@ -1,3 +1,4 @@
+import { PageHead } from "@/components/Page";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
@@ -85,6 +86,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   if (!e && error) {
     return (
       <div className="wrap page-head pb-24" data-testid="detail-not-found">
+        <PageHead route={route} title={dynamic ? "Entry not found" : route.title} lead={false} />
         <Empty title="Entry not found" action={<Link to={home} className="btn mt-2" data-testid="detail-back-link">Back to {dynamic ? route.title : c.label}</Link>}>
           This entry is not in the database. It may have been renamed or removed by its source.
         </Empty>

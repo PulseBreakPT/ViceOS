@@ -869,3 +869,22 @@ button.chip--wrapping svg { flex: none; }
 @media (forced-colors: active) {
     .vice-banner:not(.vice-banner--photo) { color: CanvasText; background: Canvas; border-color: CanvasText; }
 }
+
+
+/* Media tiles: an unobstructed 16:9 image above a quiet, solid caption. */
+.media-editorial-grid { gap: clamp(.85rem, 2vw, 1.65rem); }
+.media-editorial-card {
+    display: flex; flex-direction: column; min-width: 0; overflow: hidden;
+    background: var(--t-800); color: var(--t-150, #e5e3fc);
+    border: 0; padding: 0; border-radius: clamp(.75rem, 1.5vw, 1.05rem);
+    text-align: left; cursor: zoom-in; font: inherit;
+    transition: background-color .18s ease, box-shadow .18s ease;
+}
+.media-editorial-card__image { display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--t-850); }
+.media-editorial-card__body { display: grid; align-content: center; gap: .35rem; padding: clamp(1.05rem, 1.85vw, 1.65rem); flex: 1; }
+.media-editorial-card__title { font-size: clamp(1.08rem, 1.5vw, 1.35rem); line-height: 1.25; font-weight: 650; color: var(--t-100, #ededff); overflow-wrap: anywhere; }
+.media-editorial-card__meta { font-size: clamp(.82rem, 1.2vw, .98rem); color: var(--t-300); line-height: 1.35; }
+@media (hover: hover) { .media-editorial-card:hover { background-color: var(--t-750); } }
+.media-editorial-card:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .media-editorial-card { transition: none; } }
+@media (forced-colors: active) { .media-editorial-card { outline: 1px solid CanvasText; } }

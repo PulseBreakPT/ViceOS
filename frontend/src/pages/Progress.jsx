@@ -41,7 +41,7 @@ const closest = quickWins;
 export function Dashboard({ route }) {
   usePage(route.title, route.theme);
   const comp = useCompletion();
-  if (!comp) return <div className="wrap page-head"><Skeleton /></div>;
+  if (!comp) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
   const near = closest(comp.sets);
   return (
     <div className="wrap page-head" data-testid="dashboard-page">
@@ -82,7 +82,7 @@ export function Planner({ route }) {
   const [savedPace, setPace] = useStored("vi.pace", 15);
   const pace=normalizedPace(savedPace);
   const missions = useAll("missions", prefs.spoilers);
-  if (!comp) return <div className="wrap page-head"><Skeleton /></div>;
+  if (!comp) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
   const left = comp.total - comp.got;
   const next = nextMissions(missions || [],done);
   const near = closest(comp.sets);
@@ -145,7 +145,7 @@ export function ProgressCompare({ route }) {
   const comp = useCompletion();
   const [profile] = useProfile();
   const [theirs, setTheirs] = useStored("vi.friend", "");
-  if (!comp) return <div className="wrap page-head"><Skeleton /></div>;
+  if (!comp) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
   const code = encode({ v: 1, n: profile.name || "Player", r: comp.rows.map((r) => [r.key, r.n, r.total]) });
   const friend = theirs ? decode(theirs) : null;
   const copy = async () => {
@@ -243,7 +243,7 @@ export function Collections({ route, slug }) {
   usePage(group ? group.name : slug ? null : route.title, route.theme);
   const list = useAll(group ? "vehicles" : null, prefs.spoilers, group ? `&f=${encodeURIComponent(`class:${group.name}`)}` : "");
   const count = (g) => g.slugs.filter((s) => done[`vehicles/${s}`]).length;
-  if (!data) return <div className="wrap page-head"><Skeleton /></div>;
+  if (!data) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
   if (slug && !group) {
     return (
       <div className="wrap page-head pb-24" data-testid="collection-not-found">
