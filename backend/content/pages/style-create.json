@@ -1,25 +1,89 @@
 {
   "path": "/style/create",
-  "title": "Outfit Creator",
-  "summary": "Build an outfit piece by piece and share it.",
-  "status": "unknown",
-  "updated": null,
+  "title": "Build and Save an Outfit",
+  "summary": "Put together a look in GTA VI, save it and decide whether to carry it with you.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "What it does",
-      "status": "unknown",
-      "body": []
+      "heading": "Choose garments at a wardrobe",
+      "status": "community",
+      "body": [
+        "Open the wardrobe in the game and build your look from Tops, Bottoms, Footwear and Accessories. The Outfits tab is for a whole look. Start from the item you want to keep, then try the other pieces without overwriting an outfit you already saved.",
+        "A piece bought at a shop can be selected at home later. For clothing picked up in the world, VGC observed that it entered the collection after returning to a safehouse."
+      ],
+      "links": [
+        [
+          "All Things How: captured wardrobe and trunk prompts",
+          "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+        ],
+        [
+          "VGC: safehouse wardrobe and clothing pickups",
+          "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
+        ],
+        [
+          "Browse clothing stores",
+          "/style/stores"
+        ]
+      ]
     },
     {
-      "heading": "Inputs",
-      "status": "unknown",
-      "body": []
+      "heading": "Save the current look in an empty slot",
+      "status": "community",
+      "body": [
+        "Go to Outfits, open Saved Outfits and select an Empty slot. The captured PlayStation menu shows Save Current Outfit on Triangle. Choose an empty slot first so a different look is not replaced.",
+        "The Current Outfit row shows what you are wearing and is different from the saved slots beneath it. Follow the button shown by your own controller layout."
+      ],
+      "links": [
+        [
+          "All Things How: captured wardrobe and trunk prompts",
+          "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+        ],
+        [
+          "GTA6 GPS: in-game wardrobe and trunk guide",
+          "https://gta6gps.com/guides/clothes"
+        ],
+        [
+          "Track owned outfits on ViceOS",
+          "/style/wardrobe"
+        ]
+      ]
     },
     {
-      "heading": "Results",
-      "status": "unknown",
-      "body": []
+      "heading": "Save at home, carry in the car",
+      "status": "community",
+      "body": [
+        "Saving a look does not pack it. Highlight the saved outfit and choose Add to Trunk, shown on Square in the PS5 capture and X for Xbox in GTA6 GPS. The car icon on the outfit means it is packed.",
+        "To change later, open the trunk and check Loadout > Items for the clothes hanger. To free space, remove a look from the trunk at the wardrobe without deleting the saved look itself."
+      ],
+      "links": [
+        [
+          "All Things How: captured wardrobe and trunk prompts",
+          "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+        ],
+        [
+          "GTA6 GPS: in-game wardrobe and trunk guide",
+          "https://gta6gps.com/guides/clothes"
+        ],
+        [
+          "Style challenges",
+          "/style/challenges"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "All Things How: captured wardrobe and trunk prompts",
+      "url": "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+    },
+    {
+      "name": "VGC: safehouse wardrobe and clothing pickups",
+      "url": "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
+    },
+    {
+      "name": "GTA6 GPS: in-game wardrobe and trunk guide",
+      "url": "https://gta6gps.com/guides/clothes"
+    }
+  ]
 }
