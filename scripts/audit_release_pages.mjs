@@ -1,3 +1,4 @@
+import { auditNavigation } from "./audit_navigation2.mjs";
 // Release gate: inspect every named route of the built site at two viewport
 // sizes. It does not redistribute data, perform mutations or click game actions.
 import { existsSync, statSync } from "node:fs";
@@ -47,6 +48,7 @@ for(const route of routes){
 }
 const targets=[...routes,...slugSamples];
 const results=[];
+const navigation=[];
 const started=performance.now();
 let browser;
 try{
@@ -58,6 +60,15 @@ try{
     const page=await context.newPage();
     let errors=[];
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
+    try {
+      const counts=await auditNavigation(page,base,routes);
+      navigation.push({viewport:viewport.name,passed:true,...counts});
+      console.log("Navigation",viewport.name,JSON.stringify(counts));
+    }catch(error){
+      navigation.push({viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000)});
+      console.error("Navigation",viewport.name,error.message);
+      await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
+    }
     const blockers='[data-testid="data-unavailable"],[data-testid="not-found-page"],[data-testid="detail-not-found"],[data-testid="record-not-found"]';
     for(const route of targets){
       const start=performance.now(), path=route.path;
@@ -115,8 +126,9 @@ try{
   await browser?.close();
   const failed=results.filter(x=>!x.passed);
   const complete=results.length===targets.length*2;
+  const navigationPassed=navigation.length===2&&navigation.every(x=>x.passed);
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*2,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed,navigation,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*2,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
   console.log("Release routes:",results.length,"/",targets.length*2,"checks;",failed.length,"failed");
-  if(!complete||failed.length)process.exitCode=1;
+  if(!complete||failed.length||!navigationPassed)process.exitCode=1;
 }

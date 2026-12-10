@@ -367,3 +367,5 @@
 .nav2-spoiler,.nav2-topic-count { color:var(--t-200);font-family:var(--font-text);font-size:.8rem;font-weight:500; }
 .nav2-index-link { min-height:44px;overflow-wrap:anywhere; }
 @media (max-width:380px) { .nav2-bar .mark { font-size:1.55rem; } .nav2-bar > div { gap:.3rem; } .nav2-all-pages { font-size:.8rem; } }
+
+.nav2-directory-section { scroll-margin-top:calc(var(--header-h) + 1rem); }

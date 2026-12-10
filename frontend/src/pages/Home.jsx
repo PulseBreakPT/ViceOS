@@ -149,13 +149,13 @@ const Sections = ({ m }) => {
         return (
           <Reveal key={s.id} delay={(i % 3) * 0.05} className="card p-[calc(var(--u)*5)] gap-[calc(var(--u)*4)]" data-testid={`home-section-${s.id}`}>
             <span className="flex items-center justify-between"><Icon className="w-6 h-6 text-[var(--accent-2)]" aria-hidden="true" /><span className="count count--lg">{count}</span></span>
-            <h3 className="d3"><Link to={s.hub} className="text-inherit no-underline hover:underline" data-testid={`home-section-link-${s.id}`}>{s.label}</Link></h3>
+            <h3 className="d3"><Link to={`/sitemap?category=${s.id}`} className="text-inherit no-underline hover:underline" data-testid={`home-section-link-${s.id}`}>{s.label}</Link></h3>
             <ul className="list-none m-0 p-0 grid gap-2">
               {list.slice(0, 5).map((r) => (
                 <li key={r.path}><Link to={r.path} className="tap sm soft hover:text-white transition-colors flex items-center gap-2" data-testid={`home-link-${tid(r.path)}`}>{r.title}{r.status === "sheet" && <i className="pip" aria-label="Open sheet" />}</Link></li>
               ))}
             </ul>
-            <Link to={s.hub} className="chip w-fit mt-auto" data-testid={`home-section-more-${s.id}`}>Open overview</Link>
+            <Link to={`/sitemap?category=${s.id}`} className="chip w-fit mt-auto" data-testid={`home-section-more-${s.id}`}>All {s.label} pages</Link>
           </Reveal>
         );
       })}

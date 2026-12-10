@@ -1,11 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { navigationModel } from "@/lib/navigation2.mjs";
 import { textKey } from "@/lib/sssIntelligence.mjs";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { API, useApi } from "@/lib/api";
 import { tid, useManifest } from "@/lib/routes";
 import { usePage } from "@/lib/page";
-import { Notice, SectionHead, Status } from "@/components/kit";
+import { Notice, SectionHead } from "@/components/kit";
 import { LinkList, PageHead, Stat } from "@/components/Page";
 
 const REPORTS = ["route-manifest", "navigation-tree", "entity-relations", "route-coverage", "source-sitemap"];
@@ -15,6 +15,11 @@ export default function Coverage({ route }) {
   const m = useManifest();
   const { data: cov } = useApi("/coverage");
   const [query,setQuery]=useState("");
+  const [params]=useSearchParams();
+  const category=params.get("category");
+  useEffect(()=>{
+    if(category)document.getElementById("directory-"+category)?.scrollIntoView({block:"start"});
+  },[category]);
   const groups=navigationModel(m,true);
   const needle=textKey(query);
   const matches=r=>r&&(!needle||textKey(r.title+" "+r.path).includes(needle));
@@ -31,12 +36,13 @@ export default function Coverage({ route }) {
           {query&&<button type="button" className="chip" onClick={()=>setQuery("")}>Clear search</button>}
           <span className="sm soft" aria-live="polite">{total} of {m.routes.length} pages</span>
         </div>
+        <nav className="flex flex-wrap gap-2 mb-6" aria-label="Jump to category">{groups.map(g=><button type="button" className="chip" key={g.id} onClick={()=>{setQuery("");requestAnimationFrame(()=>document.getElementById("directory-"+g.id)?.scrollIntoView({block:"start"}));}}>{g.label}</button>)}</nav>
         {matches(m.byPath["/"])&&<ul className="list-none p-0 mb-4">{pageLink(m.byPath["/"])}</ul>}
         {groups.map(g=>{
           const topics=g.topics.map(t=>({...t,routes:t.routes.filter(matches)})).filter(t=>t.routes.length);
           const overview=matches(g.overview)?g.overview:null;
           if(!overview&&!topics.length)return null;
-          return <section key={g.id} className="mt-8" data-testid={`sitemap-section-${g.id}`}>
+          return <section key={g.id} id={"directory-"+g.id} className="mt-8 nav2-directory-section" data-testid={`sitemap-section-${g.id}`}>
             <h2 className="d3 mb-4">{g.label}</h2>
             {overview&&<ul className="list-none p-0 mb-4">{pageLink(overview)}</ul>}
             {topics.map(t=><div key={t.id} className="mb-5">

@@ -41,7 +41,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
   const choose=(group,topic=null)=>{
     setSelection({group,topic});
     if(group)setMemory(group);
-    requestAnimationFrame(()=>{if(window.matchMedia("(max-width: 1023px)").matches)(group?panel:root).current?.focus();});
+    requestAnimationFrame(()=>{const target=group?panel:root; target.current?.focus({preventScroll:true}); target.current?.closest(".menu")?.scrollTo({top:0});});
   };
   if(!m)return null;
   const group=groups.find(g=>g.id===selection.group);
@@ -92,7 +92,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
                     {group.overview&&<Link to={group.overview.path} onClick={close} className="btn btn--ghost btn--sm w-fit" data-nav-path={group.overview.path} data-testid={`nav-overview-${group.id}`}>Open {group.overview.title}<ChevronRight aria-hidden="true"/></Link>}
                     <div className="nav2-topics">
                       {group.topics.map(t=><div className="nav2-topic" key={t.id}>
-                        <button type="button" className="nav2-topic-button" onClick={()=>choose(group.id,t.id)} aria-expanded="false" data-testid={`nav-topic-${t.id}`}><span>{t.label} <small className="nav2-topic-count">({t.routes.length} pages)</small></span><ChevronRight aria-hidden="true"/></button>
+                        <button type="button" className="nav2-topic-button" onClick={()=>choose(group.id,t.id)} aria-controls="nav2-panel" data-testid={`nav-topic-${t.id}`}><span>{t.label} <small className="nav2-topic-count">({t.routes.length} pages)</small></span><ChevronRight aria-hidden="true"/></button>
                         {t.routes[0]&&<Link to={t.routes[0].path} onClick={close} className="nav2-direct" data-testid={`nav-direct-${tid(t.routes[0].path)}`}>{t.routes[0].title}{t.routes[0].spoiler&&<small className="nav2-spoiler"> · Spoilers</small>}</Link>}
                       </div>)}
                     </div>

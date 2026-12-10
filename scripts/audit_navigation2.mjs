@@ -1,0 +1,67 @@
+// Real browser traversal: enumerate the visible links in every menu topic,
+// then independently verify the complete page index against the release manifest.
+import assert from "node:assert/strict";
+export async function auditNavigation(page,base,routes){
+  const expected=routes.map(r=>r.path).sort();
+  const found=new Set();
+  const visiblePaths=async (root,attribute)=>{
+    return root.locator("a["+attribute+"]").evaluateAll((links,attribute)=>links.filter(a=>a.getClientRects().length&&getComputedStyle(a).visibility!=="hidden").map(a=>({
+      path:a.getAttribute(attribute),href:a.getAttribute("href")
+    })),attribute);
+  };
+  const capture=async (root,attribute,seen)=>{
+    for(const {path,href} of await visiblePaths(root,attribute)){
+      assert.ok(path&&href,"Missing real link destination");
+      assert.ok(href.endsWith("#"+path)||href===path,"Incorrect link destination: "+path+" → "+href);
+      seen.add(path);
+    }
+  };
+  await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
+  await page.locator('#main > [data-resolved-path="/"] h1').first().waitFor({state:"visible",timeout:20000});
+  await page.getByTestId("header-menu-button").click();
+  const menu=page.getByTestId("site-menu"),panel=page.getByTestId("menu-panel");
+  await menu.waitFor({state:"visible"});
+  await menu.getByTestId("menu-link-home").waitFor({state:"visible"});
+  await capture(menu,"data-nav-path",found);
+  const groups=await menu.locator('[data-testid^="menu-group-"]').evaluateAll(els=>els.map(el=>el.getAttribute("data-testid")));
+  assert.equal(groups.length,6);
+  for(const id of groups){
+    await menu.getByTestId(id).click();
+    await menu.getByTestId("nav-back").waitFor({state:"visible"});
+    await menu.getByTestId("menu-sitemap-link").waitFor({state:"visible"});
+    await capture(panel,"data-nav-path",found);
+    const topics=await panel.locator('[data-testid^="nav-topic-"]').evaluateAll(els=>els.map(el=>el.getAttribute("data-testid")));
+    assert.ok(topics.length,id+" has no topics");
+    for(const topic of topics){
+      await panel.getByTestId(topic).click();
+      await panel.locator(".nav2-links a").first().waitFor({state:"visible"});
+      await capture(panel,"data-nav-path",found);
+      await menu.getByTestId("nav-back").click();
+      await panel.getByTestId(topic).waitFor({state:"visible"});
+    }
+    await menu.getByTestId("nav-back").click();
+    await menu.getByTestId("menu-link-home").waitFor({state:"visible"});
+  }
+  assert.deepEqual([...found].sort(),expected,"Registered pages missing from actual menu");
+  // A real navigation click, rather than a synthetic hash change.
+  await menu.getByTestId("menu-group-garage").click();
+  await panel.getByTestId("nav-topic-weapons").click();
+  await panel.getByTestId("menu-link-garage-weapons").click();
+  await page.locator('#main > [data-resolved-path="/garage/weapons"] h1').first().waitFor({state:"visible",timeout:20000});
+  await menu.waitFor({state:"hidden",timeout:10000});
+  await page.evaluate(()=>window.scrollTo(0,0));
+  await page.getByTestId("header-menu-button").click();
+  await menu.getByTestId("menu-sitemap-link").click();
+  const index=page.getByTestId("navigation-index");
+  await index.waitFor({state:"visible",timeout:20000});
+  const indexed=new Set();
+  await capture(index,"data-sitemap-path",indexed);
+  assert.deepEqual([...indexed].sort(),expected,"Registered pages missing from actual full index");
+  const count=await index.locator("a[data-sitemap-path]").count();
+  assert.equal(count,expected.length,"Duplicate index links");
+  await index.getByTestId("sitemap-search").fill("weapons");
+  await index.getByTestId("sitemap-link-garage-weapons").waitFor({state:"visible"});
+  await index.getByTestId("sitemap-search").fill("");
+  assert.equal(await index.locator("a[data-sitemap-path]").count(),expected.length);
+  return {menuLinks:found.size,indexLinks:indexed.size,registered:expected.length};
+}
