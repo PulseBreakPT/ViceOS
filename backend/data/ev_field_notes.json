@@ -142,5 +142,149 @@
     "name": "EV Charger: Belville #5",
     "note": "The Belville shopping sign marks the approach; the vehicle loading area helps distinguish this side of the complex from the customer-facing entrances.",
     "frame": "gta6-ev-charger-117.webp"
+  },
+  {
+    "id": "ev-charger-002",
+    "name": "Electric Vehicle Charger",
+    "note": "The charging stalls sit along a timber privacy fence with signs and streetlights beyond it. Use the marked bays at the edge of the lot.",
+    "frame": "gta6-ev-charger-002.webp"
+  },
+  {
+    "id": "ev-charger-005",
+    "name": "Electric Vehicle Charger",
+    "note": "The wide paved lot faces a low roadside building. Look for the repeated green rectangles in the row nearest the building.",
+    "frame": "ev-charger-005.webp"
+  },
+  {
+    "id": "ev-charger-007",
+    "name": "Electric Vehicle Charger",
+    "note": "Follow the charging posts along the side of the small sloped-roof building. Its wall-mounted electrical boxes and the red building behind it are the identifying cues.",
+    "frame": "gta6-ev-charger-007.webp"
+  },
+  {
+    "id": "ev-charger-010",
+    "name": "Electric Vehicle Charger",
+    "note": "Two bright green charging bays face a low landscaped hedge. Look along the hedge line rather than in the middle of the parking area.",
+    "frame": "gta6-ev-charger-010.webp"
+  },
+  {
+    "id": "ev-charger-024",
+    "name": "Electric Vehicle Charger",
+    "note": "The two posts stand in front of a plain dark wall. The white lettering on each green space is easier to distinguish than the wall at night.",
+    "frame": "gta6-ev-charger-024.webp"
+  },
+  {
+    "id": "ev-charger-032",
+    "name": "Electric Vehicle Charger",
+    "note": "The two green bays lie below a wall-mounted air-conditioning unit. A short strip of palms and shrubs separates the wall from the chargers.",
+    "frame": "gta6-ev-charger-032.webp"
+  },
+  {
+    "id": "ev-charger-033",
+    "name": "Electric Vehicle Charger",
+    "note": "Look below the tan overhang in front of the glass wall. The two charging stalls are alongside a diagonally striped section of pavement.",
+    "frame": "gta6-ev-charger-033.webp"
+  },
+  {
+    "id": "ev-charger-035",
+    "name": "Electric Vehicle Charger",
+    "note": "A small white utility wall with electrical boxes backs the charging stalls. Use that wall to distinguish the bays from adjacent parking.",
+    "frame": "gta6-ev-charger-035.webp"
+  },
+  {
+    "id": "ev-charger-044",
+    "name": "Electric Vehicle Charger",
+    "note": "Inside the garage, look for the ceiling's yellow beam grid and the striped base of the nearby column. The charging stalls are set behind that column line.",
+    "frame": "gta6-ev-charger-044.webp"
+  },
+  {
+    "id": "ev-charger-048",
+    "name": "Electric Vehicle Charger",
+    "note": "The lighted charging posts are deeper inside the concrete garage, beyond the yellow bollards in the foreground. Check the indoor row.",
+    "frame": "gta6-ev-charger-048.webp"
+  },
+  {
+    "id": "ev-charger-058",
+    "name": "Electric Vehicle Charger",
+    "note": "The two posts stand against a tall hedge at the far end of the paved approach. Look for the marked spaces between the parked cars and the hedge.",
+    "frame": "gta6-ev-charger-058.webp"
+  },
+  {
+    "id": "ev-charger-064",
+    "name": "Electric Vehicle Charger",
+    "note": "A line of charging spaces runs towards the gap between two apartment buildings. Trees frame the lot on either side of the painted bays.",
+    "frame": "gta6-ev-charger-064.webp"
+  },
+  {
+    "id": "ev-charger-069",
+    "name": "Electric Vehicle Charger",
+    "note": "The unit stands beside a bend in the kerb, just behind an orange cone in the reference. A light-coloured building is across the lawn.",
+    "frame": "gta6-ev-charger-069.webp"
+  },
+  {
+    "id": "ev-charger-071",
+    "name": "Electric Vehicle Charger",
+    "note": "The short row looks across the open space towards a low white building. Broad palms and a tall lattice structure make the background easy to distinguish.",
+    "frame": "gta6-ev-charger-071.webp"
+  },
+  {
+    "id": "ev-charger-073",
+    "name": "Electric Vehicle Charger",
+    "note": "The charger row faces dry grass and tall dark uprights. Check the roadside edge of the marked spaces rather than looking for a station building.",
+    "frame": "gta6-ev-charger-073.webp"
+  },
+  {
+    "id": "ev-charger-074",
+    "name": "Electric Vehicle Charger",
+    "note": "The outdoor row sits at the foot of a grassy slope. Tall palms behind the posts distinguish this stretch from the covered chargers elsewhere.",
+    "frame": "gta6-ev-charger-074.webp"
+  },
+  {
+    "id": "ev-charger-081",
+    "name": "Electric Vehicle Charger",
+    "note": "A broad tree stands between two charging posts, with a low bridge visible in the distance. Look for the pair beside the exposed gravel.",
+    "frame": "gta6-ev-charger-081.webp"
+  },
+  {
+    "id": "ev-charger-082",
+    "name": "Electric Vehicle Charger",
+    "note": "The two charging posts stand in front of a tan wall below a tree shadow. Their adjacent bays are marked with large white charging lettering.",
+    "frame": "ev-charger-082.webp"
+  },
+  {
+    "id": "ev-charger-083",
+    "name": "Electric Vehicle Charger",
+    "note": "The charging pair faces a small gravel pull-in. Look for the green bay markings next to the hedge at the back rather than across the road.",
+    "frame": "ev-charger-083.webp"
+  },
+  {
+    "id": "ev-charger-085",
+    "name": "Electric Vehicle Charger",
+    "note": "The open sides of the garage show palms beyond the chargers. A wide concrete column separates the bays visible on either side.",
+    "frame": "gta6-ev-charger-085.webp"
+  },
+  {
+    "id": "ev-charger-109",
+    "name": "EV Charger: Belville #4",
+    "note": "Look along the row of light-coloured chargers in front of the glazed building. The bright green bays are the clearest markers in the night view.",
+    "frame": "gta6-ev-charger-109.webp"
+  },
+  {
+    "id": "ev-charger-110",
+    "name": "EV Charger: Watson Bay",
+    "note": "The unsheltered row stands in front of a chain-link enclosure. Tall mesh fencing and the open grassy area behind it identify this set of bays.",
+    "frame": "gta6-ev-charger-110.webp"
+  },
+  {
+    "id": "ev-charger-118",
+    "name": "EV Charger: Lummox County #3",
+    "note": "At night the tall light pole and illuminated terminals pick out the row. The charging posts face the open paved area rather than a shop wall.",
+    "frame": "gta6-ev-charger-118.webp"
+  },
+  {
+    "id": "ev-charger-122",
+    "name": "EV Charger: Belville #6",
+    "note": "Look along the curb in front of the beige storefronts with raised parapets. The posts are beside the parked cars, facing the shops.",
+    "frame": "gta6-ev-charger-122.webp"
   }
 ]

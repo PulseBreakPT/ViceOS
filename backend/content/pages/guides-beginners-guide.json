@@ -1,25 +1,74 @@
 {
   "path": "/guides/beginners-guide",
   "title": "Beginner's Guide",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Set up a readable screen, protect your progress and make your first free-roam drives easier.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Make the HUD readable before driving",
+      "status": "official",
+      "body": [
+        "From the Pause Menu, open Settings and look under UI for scaling and readability and subtitle controls. Controller layouts are grouped separately under Control Scheme, including On Foot and Land or Water Vehicles. If a change does not suit you, the menu offers Restore Default and Restore All."
+      ],
+      "links": [
+        [
+          "Rockstar Support · Settings menu",
+          "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+        ],
+        [
+          "Full controller layouts",
+          "/guides/controls"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Keep one checkpoint you can return to",
+      "status": "community",
+      "body": [
+        "When you first get free roam, make a manual save in a slot you are willing to keep. Use another slot for routine updates. This lets you keep the early checkpoint without overwriting it as soon as you have made progress."
+      ],
+      "links": [
+        [
+          "PowerPyx · free-roam saves and autosave",
+          "https://www.powerpyx.com/gta-6-how-to-save"
+        ],
+        [
+          "Saving and autosave",
+          "/guides/saving"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Plan the first stop by vehicle type",
+      "status": "community",
+      "body": [
+        "If the car is low on petrol, look for a pump. If you are in an electric car, use a charging marker instead. The action to look for is Charge Vehicle at the post, not the petrol pump’s Services menu."
+      ],
+      "links": [
+        [
+          "PC Gamer · first-hand fuel, charging and repair",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/"
+        ],
+        [
+          "Fuel, Charging and Repairs",
+          "/guides/fuel-and-charging"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Support · Settings menu",
+      "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+      "name": "PowerPyx · free-roam saves and autosave",
+      "url": "https://www.powerpyx.com/gta-6-how-to-save"
+    },
+    {
+      "name": "PC Gamer · first-hand fuel, charging and repair",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/"
+    }
+  ]
 }
