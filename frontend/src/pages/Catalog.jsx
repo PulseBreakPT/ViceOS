@@ -97,7 +97,8 @@ export default function Catalog({ route }) {
   canonicalFilters(preset,filters).forEach((f) => api.append("f", f));
   if (c.layout === "cheats") api.set("full", "true");
   const { data,error,mutate } = useApi(`/catalog/${category}?${api}`);
-  useEffect(()=>{if(data?.pages&&page>data.pages)patch(n=>{if(data.pages===1)n.delete("page");else n.set("page",String(data.pages));});},[data?.pages,page,patch]);
+  const totalPages=data?.pages;
+  useEffect(()=>{if(totalPages&&page>totalPages)patch(n=>{if(totalPages===1)n.delete("page");else n.set("page",String(totalPages));});},[totalPages,page,patch]);
   const fresh = data && (!data.items.length || data.items[0].category === category) ? data : null;
   const sourceMap = new Map((fresh?.items || []).filter(e => !e.masked && e.source?.url).map(e => [e.source.url, e.source]));
   if (c.layout === "cheats" && fresh?.items.length) sourceMap.set(CHEAT_UNLOCK_SOURCE, {name:"PowerPyx · unlock guide",url:CHEAT_UNLOCK_SOURCE});
