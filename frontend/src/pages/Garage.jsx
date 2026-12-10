@@ -1,3 +1,4 @@
+import { scoreTone, rankTone } from "@/lib/rankingPalette.mjs";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
@@ -59,7 +60,7 @@ export function Tiers({ route }) {
                   <div className="grid gap-2 md:grid-cols-2 2xl:grid-cols-3">
                     {items.map((e) => (
                       <Row key={e.slug} id={`tier-item-${e.slug}`} name={e.name} sub={[e.subtitle, e.facets[GROUP[kind][0]]].filter(Boolean).join(" · ")} to={entityPath(e)} source={e.source}>
-                        <span className="font-semibold tabular-nums flex-none">{e.score.toFixed(1)}</span>
+                        <span className="rank-score font-semibold tabular-nums flex-none" data-score-tone={scoreTone(e.score)}>{e.score.toFixed(1)}</span>
                       </Row>
                     ))}
                   </div>
@@ -88,8 +89,8 @@ const TopList = ({ stat, label, type }) => {
         <ol className="list-none m-0 p-0 grid gap-2">
           {items.map((e, i) => (
             <li key={e.slug}>
-              <Row id={`bestfor-${stat}-${e.slug}`} name={e.name} sub={e.subtitle} to={entityPath(e)} source={e.source} lead={<span className="count flex-none">{i + 1}</span>}>
-                <span className="font-semibold tabular-nums flex-none">{Number(e.stats[stat]).toFixed(1)}</span>
+              <Row id={`bestfor-${stat}-${e.slug}`} name={e.name} sub={e.subtitle} to={entityPath(e)} source={e.source} lead={<span className="count rank-position flex-none" data-rank-tone={rankTone(i + 1)}>{i + 1}</span>}>
+                <span className="rank-score font-semibold tabular-nums flex-none" data-score-tone={scoreTone(e.stats[stat])}>{Number(e.stats[stat]).toFixed(1)}</span>
               </Row>
             </li>
           ))}

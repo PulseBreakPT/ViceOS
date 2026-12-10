@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Fragment } from "react";
 import { Link } from "react-router-dom";
@@ -136,7 +137,7 @@ export const Tick = ({ id, name, sub, to, source, masked, lead }) => {
         {to && !masked ? <Link to={to} className="tick__name block truncate" data-testid={`tick-link-${key}`}>{name}</Link> : <span className="tick__name block truncate">{name}</span>}
         {sub && <span className="xs mute block truncate">{sub}</span>}
       </span>
-      {masked && <Lock className="w-4 h-4 flex-none text-[var(--t-400)]" aria-label="Spoiler hidden" />}
+      {!masked && <TierBadge path={to} />}{masked && <Lock className="w-4 h-4 flex-none text-[var(--t-400)]" aria-label="Spoiler hidden" />}
       {source && <Credit source={source} className="flex-none hidden sm:inline" />}
     </div>
   );
@@ -150,6 +151,7 @@ export const Row = ({ lead, name, sub, to, source, children, id }) => (
       {sub && <span className="xs mute block truncate">{sub}</span>}
     </span>
     {children}
+    <TierBadge path={to} />
     {source && <Credit source={source} className="flex-none hidden sm:inline" />}
   </div>
 );

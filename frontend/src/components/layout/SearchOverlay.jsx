@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Link } from "react-router-dom";
@@ -82,7 +83,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                   <div data-testid="search-visited">
                     <p className="d4 mb-3">Recently viewed</p>
                     <div className="flex flex-wrap gap-2">
-                      {visited.slice(0, 6).map((v) => <Link key={v.path} to={v.path} className="chip" data-hit onClick={done} data-testid={`search-visited-${tid(v.path)}`}>{v.title}</Link>)}
+                      {visited.slice(0, 6).map((v) => <Link key={v.path} to={v.path} className="chip" data-hit onClick={done} data-testid={`search-visited-${tid(v.path)}`}>{v.title}<TierBadge path={v.path} /></Link>)}
                     </div>
                   </div>
                 )}
@@ -147,6 +148,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                                 <span className="block truncate font-medium">{e.name}</span>
                                 {e.subtitle && <span className="xs mute block truncate">{e.subtitle}</span>}
                               </span>
+                              <TierBadge entity={e} />
                               </Link>
                               {e.source?.name === "GTA Town" && <div className="px-3"><Credit source={e.source} /></div>}
                             </div>

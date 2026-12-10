@@ -1,3 +1,4 @@
+import { TierBadge } from "@/components/TierBadge";
 import { cheatUnlock } from "@/lib/cheatUnlocks";
 import { Link } from "react-router-dom";
 import { Lock, MapPin } from "lucide-react";
@@ -13,9 +14,10 @@ const Masked = () => <span className="chip w-fit"><Lock aria-hidden="true" /> Sp
 
 // Shared anatomy uses the existing vehicle-card design tokens and components.
 export function CatalogueCard({ name, image, icon, eyebrow, subtitle, masked = false,
-  testId, link, actions, children, className = "" }) {
+  testId, link, actions, children, badge, className = "" }) {
   return (
     <article className={`card card--hover vehicle-card universal-card ${className}`} data-testid={testId}>
+      {badge}
       <div className="card__media vehicle-card__media">
         {image && !masked ? <Img key={image} src={image} w={720} alt={name} className="absolute inset-0" /> : <Tile icon={icon} />}
       </div>
@@ -46,6 +48,7 @@ export const EntityCard = ({ e, layout }) => {
   if (e.category === "vehicles" && L === "spec") {
     return (
       <article className="card card--hover vehicle-card" data-testid={`card-${id}`}>
+        <TierBadge entity={e} className="entity-tier-badge--corner" />
         <div className="card__media vehicle-card__media">
           {e.image && !e.masked
             ? <Img key={e.image} src={e.image} w={720} alt={e.name} className="absolute inset-0" />
@@ -83,7 +86,7 @@ export const EntityCard = ({ e, layout }) => {
 
   return (
     <CatalogueCard name={e.name} image={e.image} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
-      masked={e.masked} testId={`card-${id}`} link={link} actions={actions}
+      masked={e.masked} testId={`card-${id}`} link={link} actions={actions} badge={<TierBadge entity={e} className="entity-tier-badge--corner" />}
       className={`catalogue-card--paired ${L === "cheats" ? "universal-card--cheat" : ""}`}>
       {L === "cheats" ? <>
         <dl className="grid gap-3 m-0" data-testid={`cheat-description-${e.slug}`}>
