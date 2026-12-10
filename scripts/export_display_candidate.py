@@ -141,6 +141,10 @@ def prepare(out):
     apply_widget_links(out, EXPECTED_WIDGETS)
     from stage_official_configurations import apply as configurations
     configurations(out)
+    from vehicle_observations import add_vehicle_profiles
+    dossiers = read(out, "records")
+    add_vehicle_profiles(dossiers)
+    write(out, "records", dossiers)
 
 
 def main():
