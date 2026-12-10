@@ -1,4 +1,4 @@
-import { contextualLinks, NAV_GROUPS, navLocation } from "@/lib/navigation2.mjs";
+import { contextualLinks } from "@/lib/navigation2.mjs";
 import { safeSummary, titleSize } from "@/lib/sssIntelligence.mjs";
 import { routeBannerArt } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
@@ -53,7 +53,6 @@ export const RouteCard = ({ route: r, small = false, feature = false }) => {
 export const SectionStrip = ({ route }) => {
   const m=useManifest();
   const [prefs]=usePrefs();
-  const loc=navLocation(route),group=NAV_GROUPS.find(g=>g.id===loc?.group);
   const ordered=contextualLinks(route,m,prefs.spoilers,6);
   if(!ordered.length)return null;
   return (
@@ -61,7 +60,6 @@ export const SectionStrip = ({ route }) => {
       <p className="d4 mb-[calc(var(--u)*3)]">Related pages</p>
       <div className="flex flex-wrap gap-2">
         {ordered.map(r=><Link key={r.path} to={r.path} className="chip" data-testid={`strip-${tid(r.path)}`}>{r.title}</Link>)}
-        {group?.hub&&group.hub!==route.path&&m?.byPath[group.hub]&&!ordered.some(r=>r.path===group.hub)&&<Link className="chip" to={group.hub}>Explore {group.label}</Link>}
         <Link className="chip" to="/sitemap">All pages</Link>
       </div>
     </nav>
