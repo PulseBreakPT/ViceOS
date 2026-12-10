@@ -1,0 +1,189 @@
+[
+  {
+    "key": "activities",
+    "slug": "basejump",
+    "name": "BASE jumps and parachuting",
+    "kicker": "Exploration",
+    "summary": "The 25 timed in-game BASE jumps are a separate layer from free parachute pickups.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "PowerPyx: GTA VI BASE jump list",
+      "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/",
+      "locus": "BASE jump locations and completion requirements",
+      "checked": "2026-12-10",
+      "status": "reported"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Challenges and gear are separate",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The BASE jumps layer shows the 25 timed routes. Turn on Parachute pickups separately if you are looking for equipment in the world. Picking up a chute is not a completed BASE route."
+          }
+        ]
+      },
+      {
+        "title": "Finish the course before chasing par",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "In Story Mode, look for the start on a roof, mast or outcrop rather than at street level. Follow the in-game checkpoints to the marked landing target. A valid finish counts towards stunt progress even when you miss the par time.",
+            "claim_source": {
+              "name": "PowerPyx: GTA VI BASE jump list",
+              "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/",
+              "locus": "BASE jump locations and completion requirements",
+              "checked": "2026-12-10",
+              "status": "reported"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Three courses at Tequesta Tides",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "North, West and South are separate entries even though the hotel is shared. Check the course you activated in the game's BASE Jumps list rather than assuming a single landing completes the whole hotel."
+          }
+        ]
+      },
+      {
+        "title": "On the road to 100%",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The base jumps contribute to the same stunt total as vehicle jumps, Under the Bridge flights and Knife Flights. The 100% checklist asks for any 300 of the 397, not all 25 BASE jumps. Use Progress → Activities → Stunts → BASE Jumps to see which routes are done.",
+            "claim_source": {
+              "name": "PowerPyx: GTA VI BASE jump list",
+              "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/",
+              "locus": "BASE jump locations and completion requirements",
+              "checked": "2026-12-10",
+              "status": "reported"
+            }
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "PowerPyx: GTA VI BASE jump list",
+        "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/",
+        "locus": "BASE jump locations and completion requirements",
+        "checked": "2026-12-10",
+        "status": "reported"
+      },
+      {
+        "name": "PS5Trophies: all 25 BASE jumps in GTA VI",
+        "url": "https://www.youtube.com/watch?v=mCiDsn9LMkQ"
+      },
+      {
+        "name": "Leonida Guide: recorded par times",
+        "url": "https://leonidaguide.com/guides/gta-6-base-jump-locations"
+      }
+    ]
+  },
+  {
+    "key": "activities",
+    "slug": "knife",
+    "name": "Knife flights",
+    "kicker": "Exploration",
+    "summary": "The 40 Knife Flight markers are narrow in-game flight passages, not parachute drops.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "PowerPyx: GTA VI Knife Flights",
+      "url": "https://www.powerpyx.com/gta-6-all-knife-flight-locations/",
+      "locus": "In-game Knife Flight overview and 40 named locations",
+      "checked": "2026-12-10",
+      "status": "reported"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Tell the cut-outs apart from the street gaps",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The Flora Hotel and the connected Aurum condominium complex are openings through a building. Most other markers are gaps between neighbours. Use the individual map notes to identify the faces of the two buildings or the actual cut-out before you approach."
+          }
+        ]
+      },
+      {
+        "title": "Read the map proof",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "In the game, go to Exploration → Stunt Spots → Knife Flights. A purple marker is a discovered gap; look for the completed state after passing through it. The shore has several close pairs, so check the name rather than assuming any flight beside the same tower counts."
+          }
+        ]
+      },
+      {
+        "title": "Count the stunt once",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "One Stracathro, Arcadia and Tequesta also have BASE routes. A parachute descent and a banked-plane pass have separate completion entries. Knife Flights count towards the shared stunt total, not a standalone requirement to finish all forty for 100%."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "PowerPyx: GTA VI Knife Flights",
+        "url": "https://www.powerpyx.com/gta-6-all-knife-flight-locations/",
+        "locus": "In-game Knife Flight overview and 40 named locations",
+        "checked": "2026-12-10",
+        "status": "reported"
+      }
+    ]
+  },
+  {
+    "key": "activities",
+    "slug": "parachute",
+    "name": "Parachute pickups",
+    "kicker": "Exploration",
+    "summary": "This ViceOS map layer lists gear locations, not the 25 timed BASE challenges.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "PowerPyx: GTA VI BASE jump list",
+      "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/",
+      "locus": "BASE jump locations and completion requirements",
+      "checked": "2026-12-10",
+      "status": "reported"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Pick the layer that matches the trip",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Use Parachute pickups if you need gear from a tower, rooftop or similar marked spot. Use BASE jumps if you want to find the start of a timed stunt course. A gear marker next to a course does not count as a second challenge."
+          }
+        ]
+      },
+      {
+        "title": "What the found badge measures",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Mark as found records which spots you have checked on this device. It is not a GTA VI inventory, and the map also preserves the gear markers you marked before the two layers were split."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "PowerPyx: GTA VI BASE jump list",
+        "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/",
+        "locus": "BASE jump locations and completion requirements",
+        "checked": "2026-12-10",
+        "status": "reported"
+      }
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+import { displayedPinKind, readMapLayers, writeMapLayers } from "@/lib/mapLayers.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -285,8 +286,8 @@ export default function MapPage({ route }) {
   useEffect(() => {
     if (!pinData || !geo || booted.current) return;
     booted.current = true;
-    const want = params.get("layers")?.split(",");
-    setOn(pinData.kinds.map((kd) => (want ? want.includes(kd.key) : true)));
+    const want = readMapLayers(params);
+    setOn(pinData.kinds.map((kd) => (want ? want.has(kd.key) : true)));
     const id = params.get("pin");
     const p = id && pinData.pins.find((q) => q[0] === id);
     if (p) select(p, true);
@@ -296,9 +297,10 @@ export default function MapPage({ route }) {
   useEffect(() => {
     if (!on || !kinds) return;
     const keys = kinds.filter((_, i) => on[i]).map((kd) => kd.key);
-    const value = keys.length === kinds.length ? null : keys.join(",");
-    if ((params.get("layers") ?? null) === value) return;
-    setParams((prev) => { const n = new URLSearchParams(prev); if (value == null) n.delete("layers"); else n.set("layers", value); return n; }, { replace: true });
+    const all = keys.length === kinds.length;
+    const updated = writeMapLayers(params, keys, all);
+    if (updated.toString() === params.toString()) return;
+    setParams((prev) => writeMapLayers(prev, keys, all), { replace: true });
   }, [on]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
@@ -430,7 +432,12 @@ export default function MapPage({ route }) {
     : []), [kinds]);
   const found = useMemo(() => {
     const m = {};
-    Object.keys(done).forEach((key) => { if (key.startsWith("pin:")) { const kd = key.split(":")[1]; m[kd] = (m[kd] || 0) + 1; } });
+    for (const [key, checked] of Object.entries(done)) {
+      if (!checked || !key.startsWith("pin:")) continue;
+      const [, kind, id] = key.split(":");
+      const layer = displayedPinKind(kind, id);
+      m[layer] = (m[layer] || 0) + 1;
+    }
     return m;
   }, [done]);
   const activeCount = on ? on.filter(Boolean).length : 0;

@@ -49,6 +49,8 @@ def write_base(out):
     restore_display_dossiers(dossiers, base)
     from clothing_display import restore as restore_clothing
     restore_clothing(dossiers, base)
+    from flight_pin_editorial import restore_flight_guides
+    restore_flight_guides(dossiers, base)
     ents, _, meta, _ = catalog.assemble(base, pins, kinds, official, dossiers)
     if any(gta_town_primary(row) for row in ents):
         raise ValueError("GTA Town catalogue payload in display bootstrap")

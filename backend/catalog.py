@@ -153,10 +153,15 @@ def map_entities(raw):
     """Returns (entities, pins, kinds) from the Open GTA 6 Map snapshot."""
     cats = raw["categories"]
     kinds = {k["key"]: {**k, "count": 0} for k in cats["kinds"]}
+    if "basejump" in kinds:
+        kinds["basejump"]["name"] = "BASE jumps"
+        kinds["parachute"] = {**kinds["basejump"], "key": "parachute", "name": "Parachute pickups", "colour": "#91dce3"}
     ents, pins = [], []
     fish, gangs = defaultdict(list), defaultdict(list)
     for loc in raw["locations"]:
         kind, typ, name, desc = loc["kind"], (loc.get("type") or "").strip(), loc["name"], loc.get("description") or ""
+        if kind == "basejump" and typ == "Parachuting" and loc["id"].startswith("parachuting-"):
+            kind, typ = "parachute", "Parachute pickup"
         if kind == "other":
             typ = typ[:1].upper() + typ[1:] if typ else "Other"
             kind = f"x-{slugify(typ)}"
@@ -307,6 +312,8 @@ def base_entities(*, include_legacy=True):
     m_ents, pins, kinds = map_entities(raw)
     from stunt_pin_editorial import add_notes
     add_notes(pins)
+    from flight_pin_editorial import add_flight_notes
+    add_flight_notes(pins)
     ents += m_ents
     area_counts = Counter(p.get("area") for p in pins)
     official_names = {e["name"] for e in ents if e["category"] == "locations"}
