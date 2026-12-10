@@ -34,6 +34,7 @@ PLACEMENTS = {
     "landmarks/vice-city-hospital-l2760": ("hq/hospital.svg", "hospital"),
     "collectibles/x-wyman-car": ("hq/wyman-car.svg", "wyman-car"),
     "shops/primo-electronics-phone-store-004": ("hq/phone-store.svg", "phone-store"),
+    "collectibles/meteorite": ("hq/meteorite.svg", "meteorite"),
 }
 
 

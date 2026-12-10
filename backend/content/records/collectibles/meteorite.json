@@ -1,293 +1,133 @@
 {
   "key": "collectibles",
   "slug": "meteorite",
-  "name": "Meteorite Fragments",
-  "kicker": null,
-  "summary": "This is a community map of reported Meteorite Fragment pickups. The map’s marker count is not an official total.",
+  "name": "Meteorites",
+  "kicker": "Optional exploration",
+  "summary": "Follow ground and underwater pickup references, find buyers and keep meteorites separate from the 100% checklist.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
-    "name": "GTA Town",
-    "url": "https://gtatown.com/collectibles/meteorites",
-    "licence": "Data: GTA Town"
+    "name": "Open GTA 6 Map · meteorite layer",
+    "url": "https://github.com/fbritoferreira/gta6",
+    "licence": "CC BY 4.0"
   },
   "metrics": [],
   "sections": [
     {
-      "title": "At a glance",
+      "title": "Pick up the piece, not the marker",
+      "spoiler": false,
       "blocks": [
         {
           "t": "p",
-          "text": "These location groups are from an older 315-marker reference. The 9 December map check found 327 markers. Neither is a confirmed total for the game."
+          "text": "Look for the Meteorite prompt as you approach the ground. A glow can help, but the prompt and the pickup notification are better confirmation than a bright spot in the scenery. A map marker can cover more than one fragment, and different mapping projects may count the same area differently.",
+          "claim_source": {
+            "name": "GTA6Ops · pickup examples and map counts",
+            "url": "https://gta6ops.com/collectibles/meteorites/",
+            "locus": "Pickup notes and different published map counts",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Two routes you can recognise",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the ruined tower west of Lake Tallaloko, check the floor below the bell in its upper chamber. The video starts that final approach on an outside ledge; use it to identify the pickup, not as a complete climbing route.",
+          "claim_source": {
+            "name": "xGarbett · bell chamber pickup",
+            "url": "https://www.youtube.com/watch?v=bgX_osam5iU&t=258s",
+            "locus": "Bell chamber interaction at 04:18 and pickup confirmation",
+            "status": "observed",
+            "checked": "2026-12-10"
+          }
         },
         {
-          "t": "groups",
-          "items": [
-            {
-              "name": "Kelly",
-              "count": 59,
-              "rows": [
-                [
-                  "1 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "2 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "3 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "4 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "5 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "6 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "7 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "8 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "9 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ],
-                [
-                  "10 Meteorite Fragment",
-                  "Sandbars & Crude Islands"
-                ]
-              ]
-            },
-            {
-              "name": "Mariana",
-              "count": 58,
-              "rows": [
-                [
-                  "60 Meteorite",
-                  "Leonida Bay"
-                ],
-                [
-                  "61 Meteorite (Dudz Island)",
-                  "Leonida Bay"
-                ],
-                [
-                  "62 Meteorite Fragment",
-                  "Leonida Bay"
-                ],
-                [
-                  "63 Meteorite Fragment",
-                  "Leonida Bay"
-                ],
-                [
-                  "64 Meteorite Fragment",
-                  "Leonida Bay"
-                ],
-                [
-                  "65 Meteorite Fragment",
-                  "Leonida Bay"
-                ],
-                [
-                  "66 Meteorite Fragment",
-                  "Leonida Bay"
-                ],
-                [
-                  "67 Meteorite Fragment",
-                  "Leonida Bay"
-                ],
-                [
-                  "68 Meteorite Fragment",
-                  "Leonida Bay"
-                ],
-                [
-                  "69 Meteorite Fragment",
-                  "Leonida Bay"
-                ]
-              ]
-            },
-            {
-              "name": "Leonard",
-              "count": 14,
-              "rows": [
-                [
-                  "118 Meteorite Fragment",
-                  "Mount Leonida"
-                ],
-                [
-                  "119 Meteorite Fragment",
-                  "Mount Leonida"
-                ],
-                [
-                  "120 Behind the waterfall",
-                  "Mount Leonida"
-                ],
-                [
-                  "121 Meteorite Fragment: Mount Kalaga #9",
-                  "Mount Leonida"
-                ],
-                [
-                  "122 Meteorite Fragment",
-                  "Little Hardin Island"
-                ],
-                [
-                  "123 Meteorite Fragment",
-                  "Little Hardin Island"
-                ],
-                [
-                  "124 Tree",
-                  "Little Hardin Island"
-                ],
-                [
-                  "125 Office",
-                  "Sundown Beach"
-                ],
-                [
-                  "126 Pool",
-                  "Sundown Beach"
-                ],
-                [
-                  "127 Roof",
-                  "Sundown Beach"
-                ]
-              ]
-            },
-            {
-              "name": "Lummox",
-              "count": 85,
-              "rows": [
-                [
-                  "132 Meteorite",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "133 Meteorite fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "134 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "135 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "136 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "137 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "138 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "139 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "140 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ],
-                [
-                  "141 Meteorite Fragment",
-                  "Frampton, Hyde & Saint Attaway Islands"
-                ]
-              ]
-            },
-            {
-              "name": "Leonida",
-              "count": 99,
-              "rows": [
-                [
-                  "217 Burg base meteorites",
-                  "Leonida"
-                ],
-                [
-                  "218 Meteorite",
-                  "Leonida"
-                ],
-                [
-                  "219 Meteorite",
-                  "Leonida"
-                ],
-                [
-                  "220 Meteorite",
-                  "Leonida"
-                ],
-                [
-                  "221 Meteorite",
-                  "Leonida"
-                ],
-                [
-                  "222 Meteorite",
-                  "Leonida"
-                ],
-                [
-                  "223 Meteorite",
-                  "Leonida"
-                ],
-                [
-                  "224 Meteorite",
-                  "Leonida"
-                ],
-                [
-                  "225 Meteorite Fragment",
-                  "Leonida"
-                ],
-                [
-                  "226 Meteorite Fragment",
-                  "Leonida"
-                ]
-              ]
-            }
-          ]
+          "t": "p",
+          "text": "Selkie Hole has a flooded cave route. In the recorded dive, the first pickup is on a pale, irregular cave floor; the second is farther along in a darker passage. Both trigger a Meteorito pickup in the Portuguese interface. That recording does not cover every branch.",
+          "claim_source": {
+            "name": "Vice Truth · two pickups in recorded gameplay",
+            "url": "https://www.youtube.com/watch?v=7o-uNJXB25c&t=70s",
+            "locus": "Two pickup notifications around 01:10 and 02:00",
+            "status": "observed",
+            "checked": "2026-12-10"
+          }
         }
       ]
     },
     {
-      "title": "Meteorite fragments questions",
-      "blocks": [
-        {
-          "t": "qa",
-          "items": [
-            {
-              "q": "How do meteorite fragments work in GTA 6?",
-              "a": "Walk up and pick it up. Many sit off-road: bring a bike or 4x4."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Do meteorites count toward 100%?",
+      "title": "Compare the buyer and the price",
+      "spoiler": false,
       "blocks": [
         {
           "t": "p",
-          "text": "Meteorite Fragments do not have a dedicated line on the published in-game 100% checklist. Treat this map as an optional exploration aid and compare locations in the active map layer, not against an official quota."
+          "text": "Kenton sends a message identifying a strange piece as meteorite and offering to buy any more you find. The message is evidence of interest, not a quoted price, an on-demand shop menu or a chapter-wide unlock rule.",
+          "claim_source": {
+            "name": "PS5 location guide · Kenton’s buying offer",
+            "url": "https://www.youtube.com/watch?v=svqOeluRX9E&t=165s",
+            "locus": "Kenton’s on-screen text at 02:45",
+            "status": "observed",
+            "checked": "2026-12-10"
+          }
+        },
+        {
+          "t": "p",
+          "text": "GTA6Ops also documents the Hamlet Pawn route through Sell Collectibles, then Collectible Items, then Meteorites. Check the displayed quantity and offer before accepting; a price for a bundle of dive finds is not a price for one meteorite.",
+          "claim_source": {
+            "name": "GTA6Ops · documented Hamlet Pawn menu",
+            "url": "https://gta6ops.com/collectibles/meteorites/",
+            "locus": "Sell a Meteorite at a pawn shop",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Separate from 100% completion",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "There is no standalone meteorite quota on the documented in-game 100% checklist. Five of Kenton’s seven treasure sets and all 33 underwater discoveries are separate requirements. Use the ViceOS map as a guide to search areas, not as an official fragment total.",
+          "claim_source": {
+            "name": "PowerPyx · in-game completion checklist",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Exploration & Activities; Kenton sets",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
         }
       ]
     }
   ],
   "sources": [
     {
-      "name": "Open GTA 6 Map: Open GTA 6 Map dataset (CC BY 4.0)",
-      "url": "https://github.com/fbritoferreira/gta6"
+      "name": "Open GTA 6 Map · meteorite layer",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
     },
     {
-      "name": "PowerPyx: complete in-game 100% checklist",
+      "name": "xGarbett · bell chamber pickup",
+      "url": "https://www.youtube.com/watch?v=bgX_osam5iU&t=258s"
+    },
+    {
+      "name": "Vice Truth · two pickups in recorded gameplay",
+      "url": "https://www.youtube.com/watch?v=7o-uNJXB25c&t=70s"
+    },
+    {
+      "name": "PS5 location guide · Kenton’s buying offer",
+      "url": "https://www.youtube.com/watch?v=svqOeluRX9E&t=165s"
+    },
+    {
+      "name": "GTA6Ops · documented Hamlet Pawn menu",
+      "url": "https://gta6ops.com/collectibles/meteorites/"
+    },
+    {
+      "name": "PowerPyx · in-game completion checklist",
       "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
     }
   ]
