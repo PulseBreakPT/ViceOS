@@ -1,0 +1,245 @@
+[
+  {
+    "id": "shipwreck-001",
+    "type": "x-shipwreck",
+    "name": "Nuestra Señora de la Ética Laxa",
+    "source": "laxa",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "Start with the early five-item set off the southern Keys. Before returning to Kenton, compare the chest counter with the named entries; the Ceremonial Spoon and the Golden Chalice are separate finds, not the Chapter 1 story doubloons."
+  },
+  {
+    "id": "shipwreck-002",
+    "type": "x-shipwreck",
+    "name": "Nuestra Señora de la Noche",
+    "source": "noche",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "This chest marks the seven-item set, the largest of the seven post-introduction dives. Check for the Ivory Saint and the Serpentine Statue separately before leaving; the nearby other wrecks have their own counters."
+  },
+  {
+    "id": "shipwreck-003",
+    "type": "x-shipwreck",
+    "name": "Bobcat Dive Site",
+    "source": "bobcat",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "West of Bobcat Key, work around the search circle rather than looking for a single hull entrance. The six finds include a buried buckle in sand and objects beside exposed crates; the detector cue matters even if you see nothing at first."
+  },
+  {
+    "id": "shipwreck-004",
+    "type": "x-shipwreck",
+    "name": "Urca de Cinco Torres",
+    "source": "cinco",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "Check that the marker says Cinco Torres rather than Lujuriosa. The walkthrough approaches the hulk southeast of Key Lento and finds pickups on more than one side; check the clear count before moving to the neighbouring wreck."
+  },
+  {
+    "id": "shipwreck-005",
+    "type": "x-shipwreck",
+    "name": "Nuestra Señora Lujuriosa",
+    "source": "lujuriosa",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "Choose the Lujuriosa chest in the group southeast of Key Lento. The Shiny Doubloon belongs to this dive, not the Rusty Doubloon from nearby Cinco Torres. Match the collection’s name if your detector run ends with one coin still missing."
+  },
+  {
+    "id": "shipwreck-006",
+    "type": "x-shipwreck",
+    "name": "Urca de Santa Sierra",
+    "source": "sierra",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "The Santa Sierra marker is east of Key Lento. The bell, pocket watch and compass are distinct pickups in its six-item set; finish the chest’s count before switching to the western seabed sites."
+  },
+  {
+    "id": "shipwreck-007",
+    "type": "x-shipwreck",
+    "name": "Belpoint Strait",
+    "source": "belpoint",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "Use the marker off Belpoint and follow the deep channel between the underwater cliffs. This is a five-item seabed search, not a hull to enter. The completion notification is a better check than counting every bit of debris as another pickup."
+  },
+  {
+    "id": "treasure-004",
+    "type": "treasure",
+    "name": "Urca de Cinco Torres Treasure",
+    "source": "sets",
+    "seconds": 0,
+    "prior": "7f9e38d83e377b639ca5a0e66dc463e258209b12a3c856d962389f0279f00ef1",
+    "note": "Use the Cinco Torres group of the purple chests. PowerPyx records Kenton marking this group after the first two named sets were returned and the check-in was completed. Do not look for six additional finds on top of the six shown on this group marker."
+  },
+  {
+    "id": "treasure-010",
+    "type": "treasure",
+    "name": "Lover's Grail (Belpoint Strait)",
+    "source": "belpoint",
+    "seconds": 0,
+    "prior": "54625906ec4946135e11e74dc20f66d0c06af529e8ae284e8b77aa96c882b7a8",
+    "note": "At the northwestern side of the search circle, the recorded Grail pickup is by wooden boxes and purple growth. Treat this as a channel landmark rather than looking for a door into a wreck."
+  },
+  {
+    "id": "treasure-011",
+    "type": "treasure",
+    "name": "Ancient Bracelet (Belpoint Strait)",
+    "source": "belpoint",
+    "seconds": 48,
+    "prior": "403dfe00b19e77b436bbae65271049762872500cc07801ccf1786f789203910a",
+    "note": "The Bracelet is across the deep channel from the Grail search, where the walkthrough passes a cluster of cages. Follow the in-game detector along that bank rather than searching the same pile of boxes twice."
+  },
+  {
+    "id": "treasure-012",
+    "type": "treasure",
+    "name": "Avian Plate (Belpoint Strait)",
+    "source": "belpoint",
+    "seconds": 104,
+    "prior": "46ae4397ca2cb0f5daeffdb32172d25d4e9df7e75ad395492506f4969d20fb03",
+    "note": "On the eastern side of the Belpoint search area, use the pair of crates beside scattered remains as the reference for the Plate. This is a distinct spot from the coral barrel used for the Ingot."
+  },
+  {
+    "id": "treasure-013",
+    "type": "treasure",
+    "name": "Ancient Ingot (Belpoint Strait)",
+    "source": "belpoint",
+    "seconds": 67,
+    "prior": "b0f8585f3f283af84394244d5b4d371620d5478472fac5bdf13703d5a08a6146",
+    "note": "Follow the channel to the barrel in coral near the middle of the search area. This is the Ingot point in the clip; the Bracelet is at the cages on the preceding leg."
+  },
+  {
+    "id": "treasure-014",
+    "type": "treasure",
+    "name": "Golden Fish (Belpoint Strait)",
+    "source": "belpoint",
+    "seconds": 92,
+    "prior": "c359d712581aac787ff942eb086229829ecb1e6e398d00b3a868dacb7273e2c3",
+    "note": "The Golden Fish is the collectible object beside a box with a starfish south of the central channel. It is not a species catch and does not require the fishing rod."
+  },
+  {
+    "id": "treasure-015",
+    "type": "treasure",
+    "name": "Ceramic Pirate (Bobcat Dive Site)",
+    "source": "bobcat",
+    "seconds": 106,
+    "prior": "56db4ef100286f3a68a382e81e5c1feabedf6b941f0eb95665a195aa5cdc451b",
+    "note": "Look for the low crate by the rock north of the Hourglass search. The detector leads to the Ceramic Pirate here, not to the similar debris on the other side of the reef."
+  },
+  {
+    "id": "treasure-016",
+    "type": "treasure",
+    "name": "Astrolabe (Bobcat Dive Site)",
+    "source": "bobcat",
+    "seconds": 86,
+    "prior": "ab493aeb4de780444cc845b873550da2da4522e8475a81c1fca362531e5d1122",
+    "note": "From the Ceramic Pirate’s crate, check east along the northern edge of the Bobcat circle. Scan beside the rock and debris; the Astrolabe is not at the southern buried-buckle spot."
+  },
+  {
+    "id": "treasure-017",
+    "type": "treasure",
+    "name": "Captain's Whistle (Bobcat Dive Site)",
+    "source": "bobcat",
+    "seconds": 65,
+    "prior": "e0cf03a998eba24858b4abf8c9ebe5295ddb8a02ec9a8e331739a70e3b22bcac",
+    "note": "The Whistle reference is a wooden crate close to a large rock, northeast of the centre of the Bobcat circle. Use it as a landmark before setting off for the buried item farther south."
+  },
+  {
+    "id": "treasure-018",
+    "type": "treasure",
+    "name": "Naval Hourglass (Bobcat Dive Site)",
+    "source": "bobcat",
+    "seconds": 124,
+    "prior": "44811a726b08baa2fcf031af66773304babb4d179c6fdd194a5cfd95cc3402d1",
+    "note": "West of the Sundial barrel, the walkthrough checks underneath a rock with purple growth for the Hourglass. Keep the detector aimed at the seabed rather than the top of the outcrop."
+  },
+  {
+    "id": "treasure-019",
+    "type": "treasure",
+    "name": "Ivory Sundial (Bobcat Dive Site)",
+    "source": "bobcat",
+    "seconds": 0,
+    "prior": "51652ac96e74a722df846218c9f13145d6ab9b73f2529286df03266f072dade3",
+    "note": "For the Sundial, look for a barrel near broken timbers on the western leg of the Bobcat search. The scattered fragments are a landmark, not an entrance to a ship you must explore."
+  },
+  {
+    "id": "treasure-020",
+    "type": "treasure",
+    "name": "Pirate's Buckle (Bobcat Dive Site)",
+    "source": "bobcat",
+    "seconds": 41,
+    "prior": "80470552bbee9725560c5b49c3b8c9a6f7be3e749ec1e5b7a640d4349206f8b6",
+    "note": "The Buckle is buried. Sweep the sand and low vegetation just south of the first crate until the Treasure prompt appears; searching only visible objects can leave this one unchecked."
+  },
+  {
+    "id": "treasure-021",
+    "type": "treasure",
+    "name": "Ceremonial Plate (Urca de Cinco Torres)",
+    "source": "cinco",
+    "seconds": 84,
+    "prior": "8710797223e1c3cea7d6ac41c1a00c84ce5094b1110a40ebb6b3c3492f33d7ec",
+    "note": "The Plate is the north-side pickup near a prominent coral rock. Look at the base of the growth rather than at the south-side sand where the mask and doubloon were recovered."
+  },
+  {
+    "id": "treasure-022",
+    "type": "treasure",
+    "name": "Golden Glove (Urca de Cinco Torres)",
+    "source": "cinco",
+    "seconds": 71,
+    "prior": "223db0a2b585cb57f51ddb378245121fc3106951ea216b9f858c109c14e7873f",
+    "note": "Search the eastern debris field, around the low grating and broken timbers, for the Golden Glove. Do not take a second pass along the south side unless you still need one of its two finds."
+  },
+  {
+    "id": "treasure-023",
+    "type": "treasure",
+    "name": "Jade-Eye Cup (Urca de Cinco Torres)",
+    "source": "cinco",
+    "seconds": 90,
+    "prior": "93ff7274a6e8e74774401d6355b39869703d51010c4d006a5a1d737498948437",
+    "note": "The Cup is the west-side pickup beyond the broken bow. In the walkthrough it completes the set; a different pickup order is possible, so use the named object rather than the clip’s number."
+  },
+  {
+    "id": "treasure-024",
+    "type": "treasure",
+    "name": "Rusty Doubloon (Urca de Cinco Torres)",
+    "source": "cinco",
+    "seconds": 34,
+    "prior": "2dd36192455692be14b4b669782c4b70fbc1f76f6d4efd0a19edb50aa6c4ed50",
+    "note": "Look close to the south side of the hull for the Rusty Doubloon. The Mask is also south of the hull but farther out among the seagrass; check the collection name after the detector prompt."
+  },
+  {
+    "id": "treasure-025",
+    "type": "treasure",
+    "name": "Sacred Necklace (Urca de Cinco Torres)",
+    "source": "cinco",
+    "seconds": 57,
+    "prior": "d59c8f7cb6fff9f48a76f8a6012fdbcb8eb9d512d26e86dad1dd79a06ea35fc0",
+    "note": "The Necklace search is southeast of the wreck. The walkthrough distinguishes this outlying pickup from the two on the south side; stay with the detector cue after leaving the broken timbers."
+  },
+  {
+    "id": "treasure-026",
+    "type": "treasure",
+    "name": "Ancient Ceremonial Mask (Urca de Cinco Torres)",
+    "source": "cinco",
+    "seconds": 0,
+    "prior": "56894037570149a72e9be526a72912ea31553c1940cca493bfd549ad03f36063",
+    "note": "Check the seagrass a short distance south of the wreck for the Mask. The nearby Rusty Doubloon is closer to the hull, so watch for the item name before marking either point complete."
+  },
+  {
+    "id": "fishing-019",
+    "type": "fishing",
+    "name": "Hotspot - Red Northern Snapper",
+    "source": "fish",
+    "seconds": 0,
+    "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "This map label reverses the words in Northern Red Snapper, the name in the Fishing progress log. Keep this reported hotspot distinct from the other map point. It is not evidence of an additional species."
+  },
+  {
+    "id": "fishing-038",
+    "type": "fishing",
+    "name": "Hotspot - Northern Red Snapper",
+    "source": "fish",
+    "seconds": 0,
+    "prior": "2121e41f1a403e1917b9b7f60d265e887b38f4049e7ac583678bf45e2ce644d3",
+    "note": "Use Northern Red Snapper in the in-game Fishing log and check the catch or study name. The separately mapped Red Northern Snapper hotspot is a label variant, not another slot in the 35-species roster."
+  }
+]
