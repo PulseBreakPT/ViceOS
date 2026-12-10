@@ -100,6 +100,8 @@ def write_base(out):
     apply_range_panels(pins)
     from fishing_evidence import apply_fishing_evidence
     apply_fishing_evidence(pins)
+    from style_scan_map import apply_style_scan_panels
+    apply_style_scan_panels(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -193,6 +195,8 @@ def prepare(out):
     add_trophy_and_range_guides(dossiers)
     from fishing_evidence import append_fishing_evidence
     append_fishing_evidence(dossiers)
+    from style_scan_map import extend_style_reference
+    extend_style_reference(dossiers)
     write(out, "records", dossiers)
 
 
