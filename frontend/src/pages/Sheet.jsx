@@ -1,3 +1,4 @@
+import { DataUnavailable } from "@/components/RouteRecovery";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -16,15 +17,15 @@ import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/compon
 import { Gallery } from "@/components/Lightbox";
 
 const usePageDoc = (route) => {
-  const { data, error } = useApi(`/page?path=${encodeURIComponent(route.path)}`);
-  return { page: data?.path === route.path ? data : null, error };
+  const { data, error, mutate } = useApi(`/page?path=${encodeURIComponent(route.path)}`);
+  return { page: data?.path === route.path ? data : null, error, mutate };
 };
 const Loading = () => <div className="skeleton h-[40vh] mt-[calc(var(--u)*10)]" data-testid="sheet-loading" />;
 const Body = ({ section }) => section.body.map((p) => <p key={p.slice(0, 48)} className="body soft m-0">{p}</p>);
 
 export function Sheet({ route }) {
   usePage(route.title, route.theme);
-  const { page } = usePageDoc(route);
+  const { page,error,mutate } = usePageDoc(route);
   const [prefs, setPrefs] = usePrefs();
   const m = useManifest();
   const records = page?.records || [];
@@ -40,7 +41,7 @@ export function Sheet({ route }) {
           <ShareButton />
         </div>
       </PageHead>
-      {!page && <Loading />}
+      {!page && (error ? <DataUnavailable retry={()=>mutate()} /> : <Loading />)}
       {page && !filled && (
         <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]"
           action={<Link to={`/corrections?page=${encodeURIComponent(route.path)}`} className="btn btn--sm" data-testid="sheet-contribute-link">Suggest a source</Link>}>
@@ -125,7 +126,7 @@ export function Sheet({ route }) {
 }
 
 export function SheetRecord({ route, slug }) {
-  const { page, error } = usePageDoc(route);
+  const { page, error,mutate } = usePageDoc(route);
   const rec = page?.records?.find((x) => (x.slug || slugify(x.name)) === slug);
   const { data: full } = useApi(rec?.record ? `/records/${route.rkey}/${slug}` : null);
   const dossier = full?.slug === slug ? orderCategoryRecord(full, route.rkey || full.key) : null;
@@ -134,6 +135,7 @@ export function SheetRecord({ route, slug }) {
   const primaryFields = (page?.fields || []).filter(f => known(rec?.fields?.[f]));
   const gallery = (dossier?.gallery || []).filter(im => (typeof im === "string" ? im : im.src) !== rec?.image);
   usePage(rec ? rec.name : null, route.theme);
+  if (!page && error && error.response?.status!==404)return <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} /></div>;
   if (!page && !error) return <div className="wrap page-head pb-24"><Loading /></div>;
   if (!rec) {
     return (
@@ -234,11 +236,11 @@ const MessageForm = ({ kind }) => {
 
 export function Article({ route }) {
   usePage(route.title, route.theme);
-  const { page } = usePageDoc(route);
+  const { page,error,mutate } = usePageDoc(route);
   return (
     <article className="wrap page-head" data-testid="article-page">
       <PageHead route={route} />
-      {!page ? <Loading /> : (
+      {!page ? (error ? <DataUnavailable retry={()=>mutate()} /> : <Loading />) : (
         <div className="grid gap-[calc(var(--u)*12)] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] mt-[calc(var(--u)*14)]">
           <div className="grid gap-[calc(var(--u)*10)] content-start prose" data-testid="article-body">
             {page.sections.map((s) => (
