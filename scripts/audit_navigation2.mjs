@@ -49,6 +49,7 @@ export async function auditNavigation(page,base,routes){
   await panel.getByTestId("menu-link-garage-weapons").click();
   await page.locator('#main > [data-resolved-path="/garage/weapons"] h1').first().waitFor({state:"visible",timeout:20000});
   await menu.waitFor({state:"hidden",timeout:10000});
+  await page.evaluate(()=>window.scrollTo(0,0));
   await page.getByTestId("header-menu-button").click();
   await menu.getByTestId("menu-sitemap-link").click();
   const index=page.getByTestId("navigation-index");
