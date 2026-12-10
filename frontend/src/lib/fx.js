@@ -25,30 +25,36 @@ const smooth = () => {
   };
 };
 
+// Optional, non-blocking decoration: never pre-hide content or require an observer.
 const reveal = (root) => {
+  if (!root || typeof IntersectionObserver !== "function" || typeof MutationObserver !== "function") return () => {};
+  const seen = new WeakSet();
+  const timers = new Map();
+  const clear = (el) => {
+    el.removeAttribute("data-rv");
+    el.style.removeProperty("--rd");
+    timers.delete(el);
+  };
   const io = new IntersectionObserver((entries) => {
     let i = 0;
     entries.forEach(({ isIntersecting, target: el }) => {
       if (!isIntersecting) return;
       io.unobserve(el);
-      const wait = Math.max(Number(el.dataset.reveal || 0) * 1000, Math.min(i, 9) * STEP);
-      i += 1;
+      if (!el.isConnected) return;
+      const wait = Math.min(120, Math.max(0, Number(el.dataset.reveal || 0) * 1000 || 0, i++ * STEP));
       el.style.setProperty("--rd", `${wait}ms`);
       el.dataset.rv = "in";
-      setTimeout(() => {
-        el.removeAttribute("data-rv");
-        el.style.removeProperty("--rd");
-      }, wait + 1600);
+      timers.set(el, setTimeout(() => clear(el), wait + 650));
     });
-  }, { rootMargin: "0px 0px -5% 0px" });
+  }, { rootMargin: "0px" });
   const scan = (node) => {
     if (node.nodeType !== 1) return;
     const found = [...(node.matches(REVEAL) ? [node] : []), ...node.querySelectorAll(REVEAL)];
     let n = 0;
     found.forEach((el) => {
-      if (n >= BATCH || el.matches(SKIP) || el.closest("[data-rv]")) return;
+      if (n >= BATCH || seen.has(el) || el.matches(SKIP) || el.closest(".map")) return;
+      seen.add(el);
       n += 1;
-      el.dataset.rv = "";
       io.observe(el);
     });
   };
@@ -58,7 +64,8 @@ const reveal = (root) => {
   return () => {
     mo.disconnect();
     io.disconnect();
-    root.querySelectorAll("[data-rv]").forEach((el) => el.removeAttribute("data-rv"));
+    timers.forEach((timer, el) => { clearTimeout(timer); clear(el); });
+    root.querySelectorAll("[data-rv]").forEach(clear);
   };
 };
 
