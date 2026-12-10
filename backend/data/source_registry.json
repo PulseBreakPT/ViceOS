@@ -64,6 +64,20 @@
       "landmarks_sha256": "143c0e5a32386a6a038211b0d7b096b30b4024b0037023371eb4c6874c2d2faa"
     },
     {
+      "id": "gta6-databank",
+      "name": "GTA 6 Databank API",
+      "url": "https://gta6databank.com/developers",
+      "endpoint": "https://gta6databank.com/api/v1",
+      "policy": "reviewed_import",
+      "checked": "2026-12-10",
+      "revision": "2026-11-29",
+      "snapshot_sha256": "6c64d85fe8810e83c8a21b81e34dda4535ea349457913577060e3854c4119422",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "GTA 6 Databank, with data from the GTA Wiki (gta.fandom.com) and Wikipedia contributors, and gtadb.org and all contributors.",
+      "limitation": "Exact-name cross-references only. Preserve every Databank record URL and upstream sourceUrl. Do not copy earlier-game prices or statistics, infer playability from technical identifiers, or import coordinates without their separate GTADB attribution. Adapted data remains CC BY-SA 4.0."
+    },
+    {
       "id": "durtyfree",
       "name": "DurtyFree GTA VI Data Dumps",
       "url": "https://github.com/DurtyFree/gta-vi-data-dumps",
