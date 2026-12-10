@@ -115,3 +115,13 @@ export function planPins(start,pins){
   }
   return out;
 }
+
+export function toggleComparison(list,entry){
+  if(!entry||!["vehicles","weapons"].includes(entry.category)||!entry.slug)return list;
+  const rows=Array.isArray(list)?list:[];
+  const same=e=>e.category===entry.category&&e.slug===entry.slug;
+  if(rows.some(same))return rows.filter(e=>!same(e));
+  const others=rows.filter(e=>e.category!==entry.category);
+  const own=rows.filter(e=>e.category===entry.category).slice(-2);
+  return [...others,...own,{category:entry.category,slug:entry.slug,name:entry.name}];
+}
