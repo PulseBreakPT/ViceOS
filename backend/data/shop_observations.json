@@ -1,0 +1,870 @@
+[
+  {
+    "id": "ammu-nation-002",
+    "name": "Pawn & Gun - Port Gellhorn",
+    "slug": "pawn-gun-port-gellhorn-ammu-nation-002",
+    "evidence": "ammu-nation-002.webp",
+    "description": "The Port Gellhorn branch sits in a flat-roofed concrete row facing an open road. Its faded red Pawn & Gun letters are over the left bays; the lattice power tower is up behind the roofline."
+  },
+  {
+    "id": "ammu-nation-003",
+    "name": "Vice City Gun & Pawn",
+    "slug": "vice-city-gun-pawn-ammu-nation-003",
+    "evidence": "gta6-ammu-nation-003.webp",
+    "description": "At night, look for the stacked yellow Gun & Pawn signs, one at the roofline and one over the entrance. The doors are on the left side of the frontage at the end of the forecourt."
+  },
+  {
+    "id": "ammu-nation-004",
+    "name": "Iron & Oak",
+    "slug": "iron-oak-ammu-nation-004",
+    "evidence": "gta6-ammu-nation-004.webp",
+    "description": "Iron & Oak is built into a vivid pink, violet and green mural rather than a plain retail fascia. Its black name panel sits over the central glass entrance between barred windows."
+  },
+  {
+    "id": "ammu-nation-005",
+    "name": "Barrage Gun Supply",
+    "slug": "barrage-gun-supply-ammu-nation-005",
+    "evidence": "gta6-ammu-nation-005.webp",
+    "description": "Barrage's low shopfront has a large red GUNS sign on the roof and a matching pole sign by the road. The glass double doors sit beneath a weathered green canopy."
+  },
+  {
+    "id": "ammu-nation-006",
+    "name": "Chuck’s Tackle & Shot",
+    "slug": "chuck-s-tackle-shot-ammu-nation-006",
+    "evidence": "gta6-ammu-nation-006.webp",
+    "description": "A round fish logo fills the wall above Chuck's shopfront. The shop is identifiable by the glazed frontage and smaller Ammu-Nation fascia below that much larger Tackle & Shot sign."
+  },
+  {
+    "id": "ammu-nation-007",
+    "name": "Guns Aplenty!",
+    "slug": "guns-aplenty-ammu-nation-007",
+    "evidence": "gta6-ammu-nation-007.webp",
+    "description": "Guns Aplenty occupies the ground floor of a two-storey building, beneath the balcony. The glass entry is beside yellow bollards and a blue wall-mounted machine facing the parking bays."
+  },
+  {
+    "id": "ammu-nation-008",
+    "name": "Richardson Hunting Supplies",
+    "slug": "richardson-hunting-supplies-ammu-nation-008",
+    "evidence": "gta6-ammu-nation-008.webp",
+    "description": "Richardson's uses the pink timber front immediately alongside the Gator Shack. The name is on a low white sign above the doorway, and the parking apron opens toward a palm at the right edge."
+  },
+  {
+    "id": "ammu-nation-009",
+    "name": "Woodhatch",
+    "slug": "woodhatch-ammu-nation-009",
+    "evidence": "gta6-ammu-nation-009.webp",
+    "description": "Woodhatch uses broad pale fascia panels above its glass bays. The lit company name and animal crest identify it from the pavement; the awnings mark the recessed front below."
+  },
+  {
+    "id": "ammu-nation-010",
+    "name": "Big Shots",
+    "slug": "big-shots-ammu-nation-010",
+    "evidence": "gta6-ammu-nation-010.webp",
+    "description": "Big Shots has brown-red letters spaced across a corrugated upper wall. Look below the palm at the building corner, where a short metal canopy marks the narrow street-level entry."
+  },
+  {
+    "id": "ammu-nation-011",
+    "name": "Hamlet Traders",
+    "slug": "hamlet-traders-ammu-nation-011",
+    "evidence": "gta6-ammu-nation-011.webp",
+    "description": "Hamlet Traders is on the bright corner of a long low building with a red fascia. The white pawn-shop panel tops its glass entrance at the end nearest the parking entrance."
+  },
+  {
+    "id": "ammu-nation-012",
+    "name": "Tequesta Guns & Ammo",
+    "slug": "tequesta-guns-ammo-ammu-nation-012",
+    "evidence": "gta6-ammu-nation-012.webp",
+    "description": "The Tequesta shop is beneath the middle arch of the plaza, beside the beauty salon. Its tall red sign is above the arch and a matching dark red panel shades the recessed windows."
+  },
+  {
+    "id": "ammu-nation-014",
+    "name": "Martez Empenos",
+    "slug": "martez-empenos-ammu-nation-014",
+    "evidence": "gta6-ammu-nation-014.webp",
+    "description": "Martez is tucked beneath the terracotta canopy of a brick-paved strip. Its glass door and poster-filled window sit just left of the large barred display window."
+  },
+  {
+    "id": "ammu-nation-015",
+    "name": "Jackson Firearms",
+    "slug": "jackson-firearms-ammu-nation-015",
+    "evidence": "gta6-ammu-nation-015.webp",
+    "description": "Jackson Firearms occupies the pale corner building with a star-covered panel wrapping its right end. Red stripes and the roof-height sign are visible before you reach the front entrance."
+  },
+  {
+    "id": "ammu-nation-017",
+    "name": "Quickscope",
+    "slug": "quickscope-ammu-nation-017",
+    "evidence": "gta6-ammu-nation-017.webp",
+    "description": "The Quickscope name is lit on a broad black fascia with a crest on either side. The two wall lamps frame a central pair of glass doors and a separate display window to the right."
+  },
+  {
+    "id": "ammu-nation-018",
+    "name": "Black Eagle",
+    "slug": "black-eagle-ammu-nation-018",
+    "evidence": "gta6-ammu-nation-018.webp",
+    "description": "Black Eagle's large green sign runs along the roof above a tan metal-sided frontage. A bird mural covers the brick below, beside the front doorway and below the corner identification panel."
+  },
+  {
+    "id": "ammu-nation-019",
+    "name": "Zenon’s Pawn Shop",
+    "slug": "zenon-s-pawn-shop-ammu-nation-019",
+    "evidence": "gta6-ammu-nation-019.webp",
+    "description": "Zenon's faces blue-marked parking bays under a long, faded yellow fascia. The name runs above the left end of the glass, with the smaller Ammu-Nation sign further right."
+  },
+  {
+    "id": "ammu-nation-021",
+    "name": "Prestige Firearms",
+    "slug": "prestige-firearms-ammu-nation-021",
+    "evidence": "gta6-ammu-nation-021.webp",
+    "description": "Prestige occupies a pale multi-storey frontage with red sign panels divided by a blue badge. Its compact door sits immediately beside the display window, rather than in a freestanding roadside store."
+  },
+  {
+    "id": "ammu-nation-023",
+    "name": "Gellhorn Outfitters",
+    "slug": "gellhorn-outfitters-ammu-nation-023",
+    "evidence": "gta6-ammu-nation-023.webp",
+    "description": "Gellhorn Outfitters has a large oval pole sign facing the road. The shop itself is lower and further back beneath a sloping roof with several glass sections across the front."
+  },
+  {
+    "id": "ammu-nation-024",
+    "name": "Biff’s Gun Supply",
+    "slug": "biff-s-gun-supply-ammu-nation-024",
+    "evidence": "gta6-ammu-nation-024.webp",
+    "description": "Biff's stands on its own beside the gravel shoulder in a squat concrete building. The small name panel above the entrance is easier to spot once you are off the road facing the porch."
+  },
+  {
+    "id": "ammu-nation-025",
+    "name": "Rusty Willis Jr. Hunting Supplies",
+    "slug": "rusty-willis-jr-hunting-supplies-ammu-nation-025",
+    "evidence": "gta6-ammu-nation-025.webp",
+    "description": "Rusty Willis Jr. uses the dark green timber front beneath a long porch, against a rocky hillside. An adjoining building has a rust-red roof; use the larger sign above the porch to identify the shop."
+  },
+  {
+    "id": "car-wash-002",
+    "name": "RON Car Wash - Salton",
+    "slug": "ron-car-wash-salton-car-wash-002",
+    "evidence": "gta6-car-wash-002.webp",
+    "description": "The Salton wash is the cream and rust-coloured building with three lamps over a CAR WASH sign. Its lit vehicle entrance sits to the right of that wall, beyond the low concrete divider."
+  },
+  {
+    "id": "car-wash-004",
+    "name": "RON Car Wash - Balsero",
+    "slug": "ron-car-wash-balsero-car-wash-004",
+    "evidence": "gta6-car-wash-004.webp",
+    "description": "The Balsero wash is a narrow pass-through bay in a pale freestanding block. The lamp above the opening and the pale bollards on either side make it visible after dark."
+  },
+  {
+    "id": "car-wash-005",
+    "name": "Xero Car Wash - Southside",
+    "slug": "xero-car-wash-southside-car-wash-005",
+    "evidence": "gta6-car-wash-005.webp",
+    "description": "In Southside, look for the small white drive-through building under turquoise trim. It faces an open asphalt apron with raised kerbs, with palms and a fence along the far side."
+  },
+  {
+    "id": "car-wash-006",
+    "name": "Xero Car Wash - La Perle",
+    "slug": "xero-car-wash-la-perle-car-wash-006",
+    "evidence": "gta6-car-wash-006.webp",
+    "description": "La Perle's drive-through is at the far end of the paved approach. The turquoise strip crosses the face above an orange-edged bay, with a single tall lamp standing to its right."
+  },
+  {
+    "id": "car-wash-008",
+    "name": "RON Car Wash - Bayside",
+    "slug": "ron-car-wash-bayside-car-wash-008",
+    "evidence": "car-wash-008.webp",
+    "description": "The in-game map places the Bayside wash in the low block just south of the elevated main road. The pin sits inside the looping access road, beside the shoreline rather than on the highway."
+  },
+  {
+    "id": "electronics-001",
+    "name": "Zekes Gadgets",
+    "slug": "zekes-gadgets-electronics-001",
+    "evidence": "gta6-electronics-001.webp",
+    "description": "Zekes Gadgets occupies an arched bay in a cream strip mall. Approach across the parking spaces to the dark name panel above the centre shopfront, immediately beside the lighter sign next door."
+  },
+  {
+    "id": "electronics-002",
+    "name": "Tech Point - Tequesta",
+    "slug": "tech-point-tequesta-electronics-002",
+    "evidence": "gta6-electronics-002.webp",
+    "description": "The Tequesta Tech Point is set far back behind tall columns, off a broad pedestrian area. Its sign sits above the middle glass entry reached by the short steps and ramp."
+  },
+  {
+    "id": "electronics-003",
+    "name": "Electronick",
+    "slug": "electronick-electronics-003",
+    "evidence": "gta6-electronics-003.webp",
+    "description": "Electronick's orange oval sign is above a wide roller-door opening. Repair notices sit either side of the entrance, with display cases just inside the open frontage."
+  },
+  {
+    "id": "electronics-004",
+    "name": "Simply Sound",
+    "slug": "simply-sound-electronics-004",
+    "evidence": "gta6-electronics-004.webp",
+    "description": "The Simply Sound sign is in raised lettering above a glass shopfront beneath the rows of ceiling lights. Audio sale posters cover the windows on either side of the door."
+  },
+  {
+    "id": "electronics-005",
+    "name": "Super Friki Inc.",
+    "slug": "super-friki-inc-electronics-005",
+    "evidence": "gta6-electronics-005.webp",
+    "description": "Super Friki Inc. sits under a tall pink facade across from the road sign bearing an aircraft symbol. Green strip lighting frames the shop's street-facing glass."
+  },
+  {
+    "id": "electronics-006",
+    "name": "Cell Phone Zone",
+    "slug": "cell-phone-zone-electronics-006",
+    "evidence": "gta6-electronics-006.webp",
+    "description": "Cell Phone Zone has yellow lettering overhead and matching yellow panels on the lower windows. The fascia advertises electronics repair and trade, making it easier to pick out in the tight row."
+  },
+  {
+    "id": "electronics-009",
+    "name": "Tech Point - Ocean Beach",
+    "slug": "tech-point-ocean-beach-electronics-009",
+    "evidence": "gta6-electronics-009.webp",
+    "description": "The Ocean Beach Tech Point is recessed beneath a covered walkway. Its white-framed door and two planters are close to the glass, unlike the wide columned approach at Tequesta."
+  },
+  {
+    "id": "electronics-010",
+    "name": "Beta Audio and Electronics",
+    "slug": "beta-audio-and-electronics-electronics-010",
+    "evidence": "gta6-electronics-010.webp",
+    "description": "The lettering at Beta is fixed high on a square-panel metal wall, well above the pedestrian entrance. The building continues along the pavement under a lower corrugated section."
+  },
+  {
+    "id": "electronics-011",
+    "name": "Easy Electronics",
+    "slug": "easy-electronics-electronics-011",
+    "evidence": "gta6-electronics-011.webp",
+    "description": "The Easy Electronics fascia lights up in white over a display with blue-lit cases. The smaller Sneaker Vault sign at the next bay makes this stretch of shopfront recognisable after dark."
+  },
+  {
+    "id": "electronics-012",
+    "name": "ACPC",
+    "slug": "acpc-electronics-012",
+    "evidence": "gta6-electronics-012.webp",
+    "description": "ACPC has a pale sign panel at the top and dark tile around its low window. Look for its broad black canopy just back from the yellow kerb ramp."
+  },
+  {
+    "id": "electronics-013",
+    "name": "Aural Expert",
+    "slug": "aural-expert-electronics-013",
+    "evidence": "gta6-electronics-013.webp",
+    "description": "Aural Expert faces the covered walkway with a white-framed entrance between postered windows. Home-theatre lettering and the floor displays outside mark out the audio shop frontage."
+  },
+  {
+    "id": "electronics-014",
+    "name": "Empowered Electronics",
+    "slug": "empowered-electronics-electronics-014",
+    "evidence": "gta6-electronics-014.webp",
+    "description": "The Empowered Electronics name sits under a rounded parapet above two arches. Brick piers frame the recess, which opens on a broad paved forecourt with a palm and benches."
+  },
+  {
+    "id": "electronics-017",
+    "name": "Phone Stand",
+    "slug": "phone-stand-electronics-017",
+    "evidence": "gta6-electronics-017.webp",
+    "description": "This phone counter is a freestanding Re:Pear kiosk, not an enclosed shop. The light sign is above the display cases in the covered passage, next to the multicoloured wall."
+  },
+  {
+    "id": "gas-station-002",
+    "name": "Xero Gas Station",
+    "slug": "xero-gas-station-gas-station-002",
+    "evidence": "gta6-gas-station-002.webp",
+    "description": "This Xero station places the small white store below the left end of a long turquoise canopy. The uncovered forecourt continues to the right of several turquoise pump islands."
+  },
+  {
+    "id": "gas-station-004",
+    "name": "Waning Sands Gas Station",
+    "slug": "waning-sands-gas-station-gas-station-004",
+    "evidence": "gta6-gas-station-004.webp",
+    "description": "The Waning Sands station has two separate dark canopies edged with yellow along the wide road. A planted strip and several palms mark the break between the forecourt and pavement."
+  },
+  {
+    "id": "gas-station-009",
+    "name": "Port Gellhorn Gas Station",
+    "slug": "port-gellhorn-gas-station-gas-station-009",
+    "evidence": "gta6-gas-station-009.webp",
+    "description": "The Port Gellhorn station uses a long dark blue facade lettered Arrow Gasoline in yellow. The store windows and machines run along one side of the forecourt, under that same low fascia."
+  },
+  {
+    "id": "gas-station-011",
+    "name": "Xero Gas Station (Capri South)",
+    "slug": "xero-gas-station-capri-south-gas-station-011",
+    "evidence": "gta6-gas-station-011.webp",
+    "description": "The southern Capri station's white canopy glows over rows of turquoise pumps. The front shop is set off to one side with blue light and a red display, beyond the pump row."
+  },
+  {
+    "id": "gas-station-012",
+    "name": "Xero Gas Station (Capri North)",
+    "slug": "xero-gas-station-capri-north-gas-station-012",
+    "evidence": "gta6-gas-station-012.webp",
+    "description": "The northern Capri Xero is on a raised forecourt behind a low pale wall. Find the long turquoise canopy under the roadside sign, opposite the curb where the approach widens."
+  },
+  {
+    "id": "gas-station-017",
+    "name": "Ron Gas",
+    "slug": "ron-gas-gas-station-017",
+    "evidence": "gas-station-017.webp",
+    "description": "The in-game map identifies this RON point as Bayside. It is below the raised highway inside the curved shoreline access road, beside the separate car-wash point."
+  },
+  {
+    "id": "gas-station-018",
+    "name": "Xero Gas - Hamlet",
+    "slug": "xero-gas-hamlet-gas-station-018",
+    "evidence": "gta6-gas-station-018.webp",
+    "description": "The Hamlet Xero canopy fronts the road, with the low white store behind the pumps. Two palms on the grassy edge frame the approach to the broad paved forecourt."
+  },
+  {
+    "id": "gas-station-019",
+    "name": "LTD Gas - Hamlet",
+    "slug": "ltd-gas-hamlet-gas-station-019",
+    "evidence": "gta6-gas-station-019.webp",
+    "description": "The Hamlet LTD uses a red canopy and a separate illuminated shop face on its left. The circular logo on the wall over the corner is a better landmark than the pump colours at dusk."
+  },
+  {
+    "id": "gas-station-021",
+    "name": "Globe Oil Gas - Hamlet",
+    "slug": "globe-oil-gas-hamlet-gas-station-021",
+    "evidence": "gta6-gas-station-021.webp",
+    "description": "At Hamlet's Globe Oil, the red-and-white fuel islands stand directly in front of the Food Center. The words are high above the glass on the rear wall, under the same canopy."
+  },
+  {
+    "id": "gas-station-022",
+    "name": "Arrow Gas - Hamlet",
+    "slug": "arrow-gas-hamlet-gas-station-022",
+    "evidence": "gta6-gas-station-022.webp",
+    "description": "The Hamlet Arrow station faces a broad road with the price pylon near the left entrance. The low canopy has a yellow band alongside the little store across the forecourt."
+  },
+  {
+    "id": "gas-station-023",
+    "name": "247 Gas - Key Lento",
+    "slug": "247-gas-key-lento-gas-station-023",
+    "evidence": "gas-station-023.webp",
+    "description": "This Key Lento garage is easiest to spot by the green-striped 24/7 Supermarket front. The glass entrance faces a wide yellow-hatched parking apron, with a vending row around the corner."
+  },
+  {
+    "id": "gas-station-024",
+    "name": "Xero Gas - Southwind",
+    "slug": "xero-gas-southwind-gas-station-024",
+    "evidence": "gta6-gas-station-024.webp",
+    "description": "The Southwind Xero has a tall X on the roadside pylon, above the price board. Its boxy shop sits beyond the turquoise canopy, behind a verge planted around the forecourt."
+  },
+  {
+    "id": "gas-station-025",
+    "name": "Xero Gas - South Kelly County",
+    "slug": "xero-gas-south-kelly-county-gas-station-025",
+    "evidence": "gta6-gas-station-025.webp",
+    "description": "South Kelly County's Xero has a wide turquoise canopy with room for a truck in the forecourt. The right edge of the canopy meets a low retaining wall and a wooded slope."
+  },
+  {
+    "id": "gas-station-028",
+    "name": "LTD Gas - Capri",
+    "slug": "ltd-gas-capri-gas-station-028",
+    "evidence": "gta6-gas-station-028.webp",
+    "description": "At the Capri LTD, the price pylon is separate from the brightly lit white canopy. The end pump island is blue, and the lights from surrounding buildings sit across the approach."
+  },
+  {
+    "id": "gas-station-029",
+    "name": "247 Gas - West Vice-Dale County",
+    "slug": "247-gas-west-vice-dale-county-gas-station-029",
+    "evidence": "gta6-gas-station-029.webp",
+    "description": "The West Vice-Dale 24/7 pumps sit under a deep canopy edged in green. The supermarket is visible through the supports to the left, at the rear of the open concrete yard."
+  },
+  {
+    "id": "gas-station-030",
+    "name": "RON Gas - Salton",
+    "slug": "ron-gas-salton-gas-station-030",
+    "evidence": "gta6-gas-station-030.webp",
+    "description": "The Salton RON has an orange pylon above a tall price board. At night the pump islands are visible behind the palms and low planting, under a white-lit canopy with a red edge."
+  },
+  {
+    "id": "gas-station-031",
+    "name": "Xero Gas - Salton",
+    "slug": "xero-gas-salton-gas-station-031",
+    "evidence": "gta6-gas-station-031.webp",
+    "description": "Salton's Xero uses a triangular corner of dark turquoise fascia over the pumps. A string of coloured pennants crosses the forecourt, with a stop sign at the nearest road corner."
+  },
+  {
+    "id": "gas-station-032",
+    "name": "Arrow Gas - VCIA",
+    "slug": "arrow-gas-vcia-gas-station-032",
+    "evidence": "gta6-gas-station-032.webp",
+    "description": "The airport Arrow stop sits beyond a planted verge with its sign and red price board to one side. The square canopy lights the turquoise-edged pump islands against the dark approach."
+  },
+  {
+    "id": "gas-station-033",
+    "name": "Arrow Gas - Decor District",
+    "slug": "arrow-gas-decor-district-gas-station-033",
+    "evidence": "gta6-gas-station-033.webp",
+    "description": "The Decor District Arrow canopy has a dark fascia split by a strong yellow line. Its pumps stand beside a long concrete approach, with painted building walls visible past the canopy."
+  },
+  {
+    "id": "gas-station-034",
+    "name": "Xero Gas - La Perle",
+    "slug": "xero-gas-la-perle-gas-station-034",
+    "evidence": "gta6-gas-station-034.webp",
+    "description": "La Perle's branch is identifiable after sundown by the illuminated XERO name at the end of the low turquoise canopy. Past the pump rows, the lit shop front continues off to the right."
+  },
+  {
+    "id": "gas-station-035",
+    "name": "RON Gas - Washington Beach",
+    "slug": "ron-gas-washington-beach-gas-station-035",
+    "evidence": "gta6-gas-station-035.webp",
+    "description": "The Washington Beach RON canopy fronts a wide pavement. Its orange-topped price pylon is off to the right, with a tall block behind it rather than an attached shop facade."
+  },
+  {
+    "id": "gas-station-037",
+    "name": "RON Gas - Balsero",
+    "slug": "ron-gas-balsero-gas-station-037",
+    "evidence": "gta6-gas-station-037.webp",
+    "description": "The Balsero RON in this capture has a short orange canopy with the RON name on the end. The pumps stand beside a dark low building with a lit window near the forecourt."
+  },
+  {
+    "id": "gas-station-038",
+    "name": "Vargo's Gas",
+    "slug": "vargo-s-gas-gas-station-038",
+    "evidence": "gta6-gas-station-038.webp",
+    "description": "Vargo's is the pale green shop tucked below the elevated road. Its small pumps sit close to the walls, with the pylon at the edge of a narrow concrete apron."
+  },
+  {
+    "id": "gas-station-040",
+    "name": "Globe Oil Gas - Crosstown",
+    "slug": "globe-oil-gas-crosstown-gas-station-040",
+    "evidence": "gta6-gas-station-040.webp",
+    "description": "The Crosstown Globe Oil canopy meets the Food Center shop at its back. Look for the station name high on the pale canopy edge and the red-and-white pump islands towards the road."
+  },
+  {
+    "id": "gas-station-041",
+    "name": "Ron Gas - Little Cuba",
+    "slug": "ron-gas-little-cuba-gas-station-041",
+    "evidence": "gta6-gas-station-041.webp",
+    "description": "Little Cuba's RON sits across a broad multi-lane junction. Its orange canopy and droplet pylon mark the site below the cluster of tall buildings behind the far side of the road."
+  },
+  {
+    "id": "gas-station-042",
+    "name": "LTD Gas - Ocean Beach",
+    "slug": "ltd-gas-ocean-beach-gas-station-042",
+    "evidence": "gta6-gas-station-042.webp",
+    "description": "The Ocean Beach LTD has rounded, disc-like canopy ends over the pumps. A low pale building with a red band sits across the forecourt near the high-rise skyline."
+  },
+  {
+    "id": "gas-station-043",
+    "name": "Xero Gas - Tequesta",
+    "slug": "xero-gas-tequesta-gas-station-043",
+    "evidence": "gta6-gas-station-043.webp",
+    "description": "The Tequesta Xero is recognisable by the angled corner of its long turquoise canopy. The retail building is behind the island, and the price pylon stands near the road at one end."
+  },
+  {
+    "id": "gas-station-047",
+    "name": "247 Gas - Belville",
+    "slug": "247-gas-belville-gas-station-047",
+    "evidence": "gta6-gas-station-047.webp",
+    "description": "The Belville 24/7 shop has a largely straight green-and-white frontage with a roller door at the right. The yellow hatch lines lead to the shop beside the canopy's edge."
+  },
+  {
+    "id": "gas-station-048",
+    "name": "Xero Gas - Belville",
+    "slug": "xero-gas-belville-gas-station-048",
+    "evidence": "gta6-gas-station-048.webp",
+    "description": "At Belville's Xero, a string of pennants follows the long turquoise roofline toward a palm by the driveway. The pumps are set back across a wide, dark forecourt."
+  },
+  {
+    "id": "gas-station-049",
+    "name": "RON Gas - Balsero",
+    "slug": "ron-gas-balsero-gas-station-049",
+    "evidence": "gta6-gas-station-049.webp",
+    "description": "The other Balsero RON frame shows a large orange droplet pylon between the street and a low block with a rust-coloured roof. The shop is distinct from the pylon at the edge of the apron."
+  },
+  {
+    "id": "gas-station-051",
+    "name": "Vortex & Percy's General Store",
+    "slug": "vortex-percy-s-general-store-gas-station-051",
+    "evidence": "gta6-gas-station-051.webp",
+    "description": "The general store faces a small forecourt with two blue pumps under a plain roof. The white garage door and narrow pedestrian door sit together in the pale block to the right."
+  },
+  {
+    "id": "gas-station-052",
+    "name": "Oyster Point Gas Stop",
+    "slug": "oyster-point-gas-stop-gas-station-052",
+    "evidence": "gta6-gas-station-052.webp",
+    "description": "The Oyster Point pump canopy is beside a broad gravelly apron and a long straight road. The sign stands by the entrance, with timber structures visible behind the far edge of the pumps."
+  },
+  {
+    "id": "gas-station-053",
+    "name": "247 Gas - Emerald Springs",
+    "slug": "247-gas-emerald-springs-gas-station-053",
+    "evidence": "gta6-gas-station-053.webp",
+    "description": "The Emerald Springs 24/7 shop front has large glass display windows and green bollards along the short paved strip. The entrance is under the stripe, between the window displays."
+  },
+  {
+    "id": "gas-station-055",
+    "name": "Xero Gas - Millport",
+    "slug": "xero-gas-millport-gas-station-055",
+    "evidence": "gta6-gas-station-055.webp",
+    "description": "Millport's Xero has a turquoise canopy on the far side of a broad bend in the road. The white store runs off to its right, with overhead lines crossing the grass-edged approach."
+  },
+  {
+    "id": "gas-station-056",
+    "name": "247 Gas - Millport",
+    "slug": "247-gas-millport-gas-station-056",
+    "evidence": "gta6-gas-station-056.webp",
+    "description": "The Millport 24/7 has a long green-edged canopy in front of the low white shop. A tall billboard rises directly over the canopy, above a wide paved area with room around the pumps."
+  },
+  {
+    "id": "gas-station-058",
+    "name": "Redshaw's Gasoline",
+    "slug": "redshaw-s-gasoline-gas-station-058",
+    "evidence": "gta6-gas-station-058.webp",
+    "description": "Redshaw's pump island and store sit beneath rusty red roofs against an exposed rocky slope. The small sign near the road is dwarfed by the old canopy above the forecourt."
+  },
+  {
+    "id": "gas-station-059",
+    "name": "Globe Oil Gas - Grayson",
+    "slug": "globe-oil-gas-grayson-gas-station-059",
+    "evidence": "gta6-gas-station-059.webp",
+    "description": "The Grayson Globe Oil has a dark canopy projecting from a roadside building and a squat sign on a tall pole. Both stand close to the bend where the pavement narrows into a wooded stretch."
+  },
+  {
+    "id": "gas-station-060",
+    "name": "247 Gas - West Kalaga",
+    "slug": "247-gas-west-kalaga-gas-station-060",
+    "evidence": "gta6-gas-station-060.webp",
+    "description": "At West Kalaga, the forecourt is easiest to recognise at night by the broad canopy lit in pinkish white. The 24/7 frontage sits at its left end beyond the open pump bays."
+  },
+  {
+    "id": "haircut-004",
+    "name": "Barnacle Beauties",
+    "slug": "barnacle-beauties-haircut-004",
+    "evidence": "gta6-haircut-004.webp",
+    "description": "Barnacle Beauties is in the left bay of a small white building with a deep blue roof band. Its weathered name panel faces the yellow-marked spaces at the driveway."
+  },
+  {
+    "id": "haircut-005",
+    "name": "Lori Scott Hair & Beauty",
+    "slug": "lori-scott-hair-beauty-haircut-005",
+    "evidence": "gta6-haircut-005.webp",
+    "description": "The doors and shutters at Lori Scott's are painted dusty pink beneath a timber porch. The window has a circular graphic, and the bench sits below the projecting sign to the left."
+  },
+  {
+    "id": "haircut-006",
+    "name": "Hair By Clair",
+    "slug": "hair-by-clair-haircut-006",
+    "evidence": "gta6-haircut-006.webp",
+    "description": "Hair By Clair has its name set directly into the brick wall above a terracotta awning. The corner display window sits behind a narrow bench along the well-lit pavement."
+  },
+  {
+    "id": "haircut-007",
+    "name": "AU Courant",
+    "slug": "au-courant-haircut-007",
+    "evidence": "gta6-haircut-007.webp",
+    "description": "Au Courant shares a pedestrian courtyard with café seating and planted beds. Find the black unisex hair salon sign above the central glass doors between the brick walls."
+  },
+  {
+    "id": "haircut-008",
+    "name": "Salon Pérez",
+    "slug": "salon-p-rez-haircut-008",
+    "evidence": "gta6-haircut-008.webp",
+    "description": "Salon Pérez uses diagonal red, white and blue stripes around its front. The lettering is on the terracotta roof above the recess, which faces a grass verge rather than parking bays."
+  },
+  {
+    "id": "haircut-009",
+    "name": "Bellissima Hair Salon",
+    "slug": "bellissima-hair-salon-haircut-009",
+    "evidence": "gta6-haircut-009.webp",
+    "description": "Bellissima's light sign is set above a raised white shutter. The frontage is open to a tiled covered passage, with the chairs set just inside opposite the large columns."
+  },
+  {
+    "id": "haircut-010",
+    "name": "Salon Belle",
+    "slug": "salon-belle-haircut-010",
+    "evidence": "gta6-haircut-010.webp",
+    "description": "Salon Belle is set inside a courtyard surrounded by two levels of balconies. Locate the white projecting sign over the ground-floor walkway beyond the hedge."
+  },
+  {
+    "id": "haircut-011",
+    "name": "Fabiola’s Unisex Salon",
+    "slug": "fabiola-s-unisex-salon-haircut-011",
+    "evidence": "gta6-haircut-011.webp",
+    "description": "Fabiola's low shopfront is painted violet and turquoise and stretches along the grass verge. Its long lettering sits above the dark doors; a utility cabinet is on the right of that entrance."
+  },
+  {
+    "id": "haircut-012",
+    "name": "Crosstown Cutz",
+    "slug": "crosstown-cutz-haircut-012",
+    "evidence": "gta6-haircut-012.webp",
+    "description": "Crosstown Cutz occupies the ground floor of the white building on the junction. Its script sign runs along the corner frontage, immediately beside the green Discount Liquor sign."
+  },
+  {
+    "id": "haircut-014",
+    "name": "Oomph!",
+    "slug": "oomph-haircut-014",
+    "evidence": "gta6-haircut-014.webp",
+    "description": "Oomph! uses a white wordmark above a dark, reflective storefront. The upper floor's long horizontal fins run along the glass facade on the palm-lined pavement."
+  },
+  {
+    "id": "haircut-015",
+    "name": "Gabriel Wexler",
+    "slug": "gabriel-wexler-haircut-015",
+    "evidence": "gta6-haircut-015.webp",
+    "description": "Gabriel Wexler has its name spread over a pale yellow wall next to tall windows. The narrow doorway is on the glass side, behind a low step off the paved approach."
+  },
+  {
+    "id": "haircut-016",
+    "name": "A Better You",
+    "slug": "a-better-you-haircut-016",
+    "evidence": "gta6-haircut-016.webp",
+    "description": "A Better You faces a palm and bench in the plaza. Its name is high within a rounded parapet above the brick pillars, behind the tall advertising panel near the arcade."
+  },
+  {
+    "id": "haircut-017",
+    "name": "Pearl House Hair Salon",
+    "slug": "pearl-house-hair-salon-haircut-017",
+    "evidence": "gta6-haircut-017.webp",
+    "description": "Pearl House occupies a brick unit under a sloping metal canopy. The front window's script lettering sits below the projecting high sign, with a bench facing the pavement."
+  },
+  {
+    "id": "haircut-018",
+    "name": "Captain Starlings Barber Shop",
+    "slug": "captain-starlings-barber-shop-haircut-018",
+    "evidence": "gta6-haircut-018.webp",
+    "description": "Captain Starlings uses a blue front with raised red BARBER SHOP lettering. Find the entrance between large display windows where the paved walkway meets the grass."
+  },
+  {
+    "id": "haircut-019",
+    "name": "Onyx Salon",
+    "slug": "onyx-salon-haircut-019",
+    "evidence": "gta6-haircut-019.webp",
+    "description": "Onyx is written in gold above two tall gold-framed glass bays. A narrow band of planting runs across the white facade, behind the columns edging the paved frontage."
+  },
+  {
+    "id": "phone-store-002",
+    "name": "Game Horde",
+    "slug": "game-horde-phone-store-002",
+    "evidence": "gta6-phone-store-002.webp",
+    "description": "Game Horde is the yellow sign in the middle of a dark fascia above the brick shop row. The main illuminated display stands beneath it, between the neighbouring doors."
+  },
+  {
+    "id": "phone-store-003",
+    "name": "Gadget Jim's Wholesale Electronics",
+    "slug": "gadget-jim-s-wholesale-electronics-phone-store-003",
+    "evidence": "gta6-phone-store-003.webp",
+    "description": "Gadget Jim's occupies an open market bay framed in pale boards. The repair banner hangs inside the roller-door opening, over displays that sit on a checker-pattern floor."
+  },
+  {
+    "id": "tattoo-002",
+    "name": "The Inked Mermaid",
+    "slug": "the-inked-mermaid-tattoo-002",
+    "evidence": "gta6-tattoo-002.webp",
+    "description": "The Inked Mermaid uses a green timber facade beneath a red roof edge. The bright TATTOO sign sits over glass doors edged by vertical purple lights."
+  },
+  {
+    "id": "tattoo-003",
+    "name": "Layin’ Ink",
+    "slug": "layin-ink-tattoo-003",
+    "evidence": "gta6-tattoo-003.webp",
+    "description": "Layin' Ink occupies a narrow bay between two other shops in a low strip mall. Its pale tattoo panel hangs over a long red awning, with the glass doors facing the parking spaces."
+  },
+  {
+    "id": "tattoo-004",
+    "name": "Dominion Ink",
+    "slug": "dominion-ink-tattoo-004",
+    "evidence": "gta6-tattoo-004.webp",
+    "description": "The Dominion Ink lettering is on the pale panel over a purple-lit doorway. Its corner shopfront sits beside the crossing signal, under a narrow dark canopy."
+  },
+  {
+    "id": "tattoo-005",
+    "name": "Hyper Ink",
+    "slug": "hyper-ink-tattoo-005",
+    "evidence": "gta6-tattoo-005.webp",
+    "description": "Hyper Ink occupies a weathered white storefront with a deep violet awning. Look for the small white tattoo sign above the front, just beyond the adjoining fenced section."
+  },
+  {
+    "id": "tattoo-006",
+    "name": "Cross My Heart Tattoos",
+    "slug": "cross-my-heart-tattoos-tattoo-006",
+    "evidence": "gta6-tattoo-006.webp",
+    "description": "Cross My Heart has raised red lettering along the pale roof line. Look beneath it for a black frontage with tattoo artwork and painted lettering around the windows."
+  },
+  {
+    "id": "tattoo-007",
+    "name": "Inkomplete Tattoo Co.",
+    "slug": "inkomplete-tattoo-co-tattoo-007",
+    "evidence": "gta6-tattoo-007.webp",
+    "description": "Inkomplete uses a straight red awning beneath a rectangular TATTOO sign. Its white-framed door and illustrated windows sit next to a blue-and-white striped canopy."
+  },
+  {
+    "id": "tattoo-008",
+    "name": "Twa Ponya Tattoo",
+    "slug": "twa-ponya-tattoo-tattoo-008",
+    "evidence": "gta6-tattoo-008.webp",
+    "description": "Twa Ponya's name is on a purple wall above a shallow canopy, and it repeats in script across the glass. The lower shopfront is framed by the shade of trees along the pavement."
+  },
+  {
+    "id": "tattoo-009",
+    "name": "Black Spot Tattoo",
+    "slug": "black-spot-tattoo-tattoo-009",
+    "evidence": "gta6-tattoo-009.webp",
+    "description": "Black Spot has a broad TATTOO mark over a dark awning and a low golden-slatted wall. Its recessed doorway faces the road beside the shop with the red canopy."
+  },
+  {
+    "id": "tattoo-010",
+    "name": "Blood Sugar Tattoo",
+    "slug": "blood-sugar-tattoo-tattoo-010",
+    "evidence": "gta6-tattoo-010.webp",
+    "description": "The Blood Sugar shop is cut into a low white corner building. Red, white and blue bunting runs around the parapet above the glass entrance facing the broad paved forecourt."
+  },
+  {
+    "id": "vehicle-mod-shop-004",
+    "name": "Whisler Motorsport",
+    "slug": "whisler-motorsport-vehicle-mod-shop-004",
+    "evidence": "gta6-vehicle-mod-shop-004.webp",
+    "description": "Whisler is set back at the end of a broad curved approach. A landscaped island frames the sign on the way in, before the long workshop facade and its parking spaces."
+  },
+  {
+    "id": "vehicle-mod-shop-006",
+    "name": "Coastal Auto Care",
+    "slug": "coastal-auto-care-vehicle-mod-shop-006",
+    "evidence": "gta6-vehicle-mod-shop-006.webp",
+    "description": "Coastal Auto Care's two green roller doors sit under one long cream fascia. The service bays face an unpaved forecourt framed by bunting and a portable garage sign."
+  },
+  {
+    "id": "vehicle-mod-shop-007",
+    "name": "Capri Classic",
+    "slug": "capri-classic-vehicle-mod-shop-007",
+    "evidence": "gta6-vehicle-mod-shop-007.webp",
+    "description": "Capri Classic is a low workshop with a broad, dark central bay and a pitched grey roof. The space in front of the opening runs straight onto the wide paved approach."
+  },
+  {
+    "id": "vehicle-mod-shop-008",
+    "name": "Two Wheel Fury Motorsports",
+    "slug": "two-wheel-fury-motorsports-vehicle-mod-shop-008",
+    "evidence": "gta6-vehicle-mod-shop-008.webp",
+    "description": "Two Wheel Fury uses a mostly black frontage behind a chain-link fence. The lettering and logos line the upper wall; the pavement runs past the gravel yard rather than directly to the workshop door."
+  },
+  {
+    "id": "vehicle-mod-shop-009",
+    "name": "Vice Auto Customs",
+    "slug": "vice-auto-customs-vehicle-mod-shop-009",
+    "evidence": "gta6-vehicle-mod-shop-009.webp",
+    "description": "Vice Auto Customs sits beneath the elevated roadway beside a broad approach. The VAC logos are on two faces of the dark roadside workshop and green awnings mark the ground-floor bays."
+  },
+  {
+    "id": "vehicle-mod-shop-010",
+    "name": "Lowballers Customs",
+    "slug": "lowballers-customs-vehicle-mod-shop-010",
+    "evidence": "gta6-vehicle-mod-shop-010.webp",
+    "description": "Lowballers sits below an elevated road beside a yard with painted walls. Look for the bright mural at the outside corner, then the low workshop to its right across the concrete apron."
+  },
+  {
+    "id": "vehicle-mod-shop-011",
+    "name": "Vice Vinyl",
+    "slug": "vice-vinyl-vehicle-mod-shop-011",
+    "evidence": "gta6-vehicle-mod-shop-011.webp",
+    "description": "Vice Vinyl has its name painted across a wall of coloured blocks and stripes. The dark entrance interrupts the mural in the middle, at the edge of the wide yard."
+  },
+  {
+    "id": "vehicle-mod-shop-012",
+    "name": "Stockyard Speedshop",
+    "slug": "stockyard-speedshop-vehicle-mod-shop-012",
+    "evidence": "gta6-vehicle-mod-shop-012.webp",
+    "description": "The Stockyard Speedshop sign is above the decorated wall under the overpass. Its workshop bays are recessed past the mural, where the yard runs away from the roadside."
+  },
+  {
+    "id": "vehicle-mod-shop-013",
+    "name": "Dirt Merchants",
+    "slug": "dirt-merchants-vehicle-mod-shop-013",
+    "evidence": "gta6-vehicle-mod-shop-013.webp",
+    "description": "Dirt Merchants faces a rough yard behind a low brick facade. The workshop name sits above white roller doors; stacks of tyres sit near the entrance from the paved edge."
+  },
+  {
+    "id": "vehicle-mod-shop-014",
+    "name": "Wasteland Off-Road",
+    "slug": "wasteland-off-road-vehicle-mod-shop-014",
+    "evidence": "gta6-vehicle-mod-shop-014.webp",
+    "description": "Wasteland Off-Road is set around a wide unpaved commercial yard. The raised off-road display and broad billboard sit between the workshop fronts and the turn in from the street."
+  },
+  {
+    "id": "vehicle-mod-shop-015",
+    "name": "One-Eyed Willie’s Auto Shop",
+    "slug": "one-eyed-willie-s-auto-shop-vehicle-mod-shop-015",
+    "evidence": "gta6-vehicle-mod-shop-015.webp",
+    "description": "One-Eyed Willie's is set back from the road in a gravel yard against a wooded rise. A large purple mural marks the corner of the long workshop, beside the open vehicle bay."
+  },
+  {
+    "id": "vehicle-mod-shop-016",
+    "name": "Ledford Motorcycle Workshop",
+    "slug": "ledford-motorcycle-workshop-vehicle-mod-shop-016",
+    "evidence": "gta6-vehicle-mod-shop-016.webp",
+    "description": "The Ledford shop has one tall dark bay at the front of a pale corrugated building. The paved road gives way to an open gravel yard beside the workshop and timber fencing."
+  },
+  {
+    "id": "vehicle-rental-001",
+    "name": "Thrillbilly Mud Club Rentals",
+    "slug": "thrillbilly-mud-club-rentals-vehicle-rental-001",
+    "evidence": "gta6-vehicle-rental-001.webp",
+    "description": "Look for the open-sided pavilion with ATV & Bike Rentals across the front. Under that arched roof the vehicles sit around the dirt clearing, not behind a conventional shop front."
+  },
+  {
+    "id": "vehicle-rental-003",
+    "name": "Y Hotel Rentals",
+    "slug": "y-hotel-rentals-vehicle-rental-003",
+    "evidence": "gta6-vehicle-rental-003.webp",
+    "description": "The Y Hotel rental lineup sits outside the green-glass frontage. The captured selection screen shows the parked cars on the paved approach by the hedges, not inside a rental garage."
+  },
+  {
+    "id": "vehicle-rental-004",
+    "name": "LomBike Rental ($5)",
+    "slug": "lombike-rental-5-vehicle-rental-004",
+    "evidence": "gta6-vehicle-rental-004.webp",
+    "description": "The Lombike dock is installed directly outside a shop window and faces the curb. The parked bicycles sit in a short rack beside a payment terminal where a rent prompt is shown."
+  },
+  {
+    "id": "vehicle-rental-006",
+    "name": "LomBike Rental",
+    "slug": "lombike-rental-vehicle-rental-006",
+    "evidence": "gta6-vehicle-rental-006.webp",
+    "description": "This Lombike station has a tall white reader at the roadside, among a short rank of white bicycles. The rack runs parallel to the marked parking apron, not across the pavement."
+  },
+  {
+    "id": "vehicle-rental-007",
+    "name": "LomBike Rental",
+    "slug": "lombike-rental-vehicle-rental-007",
+    "evidence": "gta6-vehicle-rental-007.webp",
+    "description": "Here the compact black reader and cycle rack sit just back from the parking lines. The grass strip and palms separate the bicycles from the pink paving on the other side."
+  },
+  {
+    "id": "vehicle-rental-008",
+    "name": "LomBike Rental",
+    "slug": "lombike-rental-vehicle-rental-008",
+    "evidence": "gta6-vehicle-rental-008.webp",
+    "description": "This Lombike dock stands beside a paved promenade across from the waterfront. The terminal is at the edge of a planting bed, with bicycles on both sides of the reader."
+  },
+  {
+    "id": "vehicle-request-017",
+    "name": "Benefactor Dubsta (Randy's request)",
+    "slug": "benefactor-dubsta-randy-s-request-vehicle-request-017",
+    "evidence": "gta6-vehicle-request-017.webp",
+    "description": "Randy's Dubsta is shown parked beside other cars outside a pale building with a pitched roof. The captured red SUV's rear-mounted spare is a useful landmark in that row."
+  },
+  {
+    "id": "vehicle-request-020",
+    "name": "Grotti Itali RSX (Randy's request)",
+    "slug": "grotti-itali-rsx-randy-s-request-vehicle-request-020",
+    "evidence": "gta6-vehicle-request-020.webp",
+    "description": "The requested Itali RSX is shown in a marked bay opposite the neon Nine1Nine entrance. Look for the cars angled into the roadside row, not inside the club or at the front door."
+  },
+  {
+    "id": "vehicle-request-022",
+    "name": "Truffade Thrax (Randy's request)",
+    "slug": "truffade-thrax-randy-s-request-vehicle-request-022",
+    "evidence": "gta6-vehicle-request-022.webp",
+    "description": "The Thrax is shown on a narrow paved approach between pale walls. The lime-green car faces out toward the lane, with the raised roadway at the far end of the frame."
+  },
+  {
+    "id": "vehicle-request-023",
+    "name": "Declasse Mamba GT (Randy's request)",
+    "slug": "declasse-mamba-gt-randy-s-request-vehicle-request-023",
+    "evidence": "gta6-vehicle-request-023.webp",
+    "description": "The requested Mamba GT appears beside an arched stone entry, below the two wall lamps. The dark blue car is near the short steps, with a pale car parked further left."
+  }
+]

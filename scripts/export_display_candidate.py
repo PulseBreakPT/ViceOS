@@ -58,6 +58,8 @@ def write_base(out):
     reading_records(dossiers, base)
     from business_observations import add_business_editorial
     add_business_editorial(dossiers)
+    from shop_observations import add_shop_editorial
+    add_shop_editorial(dossiers)
     ents, _, meta, _ = catalog.assemble(base, pins, kinds, official, dossiers)
     if any(gta_town_primary(row) for row in ents):
         raise ValueError("GTA Town catalogue payload in display bootstrap")
