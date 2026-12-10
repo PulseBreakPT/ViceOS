@@ -20,7 +20,8 @@ export const rs = (src, w = 1280) => {
   if (local) return local;
   if (src.startsWith("viceos-official:")) return null;
   if (/^https?:\/\//i.test(src)) return src;
-  if (!src.startsWith("/") || src.startsWith("//")) return null;
+  if (/^[a-z][a-z0-9+.-]*:/i.test(src) || src.startsWith("//")) return null;
+  if (!src.startsWith("/")) src="/"+src;
   return /\.(svg|mp3|mp4)$/.test(src) ? `${RS}${src}` : `${RS}${src}?akim=1&imdensity=1&imwidth=${w}`;
 };
 
