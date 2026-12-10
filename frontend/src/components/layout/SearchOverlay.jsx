@@ -22,10 +22,10 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   const m = useManifest();
   const box = useRef(null);
   useEffect(() => {
-    const t = setTimeout(() => setTerm(q.trim()), 220);
+    const t = setTimeout(() => setTerm(q.trim().slice(0,120)), 220);
     return () => clearTimeout(t);
   }, [q]);
-  const active = term.length >= 2;
+  const active = open && term.length >= 2;
   const { data, isLoading,error,mutate } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
   const results = active && data?.q?.trim().toLowerCase() === term.trim().toLowerCase() ? data : null;
   const needle = term.toLowerCase();
@@ -107,7 +107,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                       {pages.map((r) => (
                         <Link key={r.path} to={r.path} onClick={done} className="hit" data-hit data-testid={`search-page-${tid(r.path)}`}>
                           <FileText aria-hidden="true" />
-                          <span className="min-w-0"><span className="block truncate font-medium">{r.title}</span><span className="xs mute block truncate">{m.sectionById[r.section].label}{r.status === "sheet" ? " · open sheet" : ""}</span></span>
+                          <span className="min-w-0"><span className="block truncate font-medium">{r.title}</span><span className="xs mute block truncate">{m.sectionById[r.section]?.label || r.section}{r.status === "sheet" ? " · open sheet" : ""}</span></span>
                         </Link>
                       ))}
                     </div>
