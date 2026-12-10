@@ -12,6 +12,7 @@ import { Menu } from "@/components/layout/Menu";
 import { SearchOverlay } from "@/components/layout/SearchOverlay";
 import { Footer } from "@/components/layout/Footer";
 import { Rail } from "@/components/layout/Rail";
+import { InstallPromotion } from "@/components/layout/InstallPromotion";
 import { useManifestState } from "@/lib/routes";
 import { RouteRecovery, DataUnavailable } from "@/components/RouteRecovery";
 
@@ -94,6 +95,7 @@ export const Layout = ({ children }) => {
         <Menu open={menu} onOpenChange={setMenu} onSearch={searchFromMenu} onCloseAutoFocus={menuFocus.restore} />
         <SearchOverlay open={search} onOpenChange={setSearch} onCloseAutoFocus={searchFocus.restore} />
         <AudioBar />
+        <InstallPromotion home={ready && pathname === "/"} obscured={menu || search} motionEnabled={prefs.motion} />
         <Toaster position="bottom-center" theme="dark" toastOptions={{ className: "toast-pill", duration: 2600 }} />
       </div>
     </MotionConfig>
