@@ -240,6 +240,21 @@ async def search(q: str = Query(min_length=2, max_length=60), spoilers: bool = F
     return {"q": q, "total": len(docs), "groups": out}
 
 
+@api.get("/progress-index")
+async def progress_index():
+    categories = ("missions", "trophies", "challenges", "vehicles", "outfits")
+    entities = {key: [] for key in categories}
+    for row in STATE["ents"]:
+        if row.get("category") in entities:
+            entities[row["category"]].append(row["slug"])
+    kinds = {k["key"]: {**{field: k.get(field) for field in ("key", "name", "colour", "group")}, "ids": []}
+             for k in STATE["meta"]["kinds"]}
+    for pin in STATE["pins"]:
+        if pin.get("kind") in kinds:
+            kinds[pin["kind"]]["ids"].append(pin["id"])
+    return {"entities": entities, "kinds": list(kinds.values())}
+
+
 @api.get("/map/geometry")
 async def map_geometry():
     return Response(STATE["geometry"], media_type="application/json", headers={"Cache-Control": "public, max-age=86400"})
