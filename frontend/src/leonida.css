@@ -102,52 +102,176 @@
 }
 
 
-/* Transparent cinematic headings: one full-bleed image layer, never a card. */
+
+/* Readable cinematic headings. Only the artwork is shaded, never the text.
+   Profiles were derived from the central-region 95th-percentile luminance of the
+   347 original stills. Unknown/new banners default to the conservative bright profile.
+   These static selectors add no image processing, runtime canvas, or build step. */
 .head.official-media-head {
+  --header-scrim: .76;
   background: transparent;
   border: 0;
   border-radius: 0;
   box-shadow: none;
   backdrop-filter: none;
 }
+.head.official-media-head[data-banner="viceos-official:ambrosia_02"],
+.head.official-media-head[data-banner="viceos-official:brian_heder_02"],
+.head.official-media-head[data-banner="viceos-official:grassrivers_03"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_12"],
+.head.official-media-head[data-banner="viceos-official:jason_duval_05"],
+.head.official-media-head[data-banner="viceos-official:jason_duval_10"],
+.head.official-media-head[data-banner="viceos-official:jason_duval_19"],
+.head.official-media-head[data-banner="viceos-official:lucia_caminos_04"],
+.head.official-media-head[data-banner="viceos-official:lucia_caminos_10"],
+.head.official-media-head[data-banner="viceos-official:port_gellhorn_01"],
+.head.official-media-head[data-banner="viceos-official:real_dimez_01"],
+.head.official-media-head[data-banner="viceos-official:real_dimez_04"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_vice_city_style_05"],
+.head.official-media-head[data-banner="viceos-official:vice_city_12"] { --header-scrim: 0.62; }
+
+.head.official-media-head[data-banner="viceos-official:ambrosia_05"],
+.head.official-media-head[data-banner="viceos-official:boobie_ike_01"],
+.head.official-media-head[data-banner="viceos-official:boobie_ike_02"],
+.head.official-media-head[data-banner="viceos-official:boobie_ike_04"],
+.head.official-media-head[data-banner="viceos-official:boobie_ike_landscape"],
+.head.official-media-head[data-banner="viceos-official:brian_heder_01"],
+.head.official-media-head[data-banner="viceos-official:cal_hampton_02"],
+.head.official-media-head[data-banner="viceos-official:cal_hampton_04"],
+.head.official-media-head[data-banner="viceos-official:drequan_priest_01"],
+.head.official-media-head[data-banner="viceos-official:drequan_priest_04"],
+.head.official-media-head[data-banner="viceos-official:drequan_priest_landscape"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_05"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_07"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_10"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_14"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_18"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_19"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_20"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_motel_landscape"],
+.head.official-media-head[data-banner="viceos-official:jason_and_lucia_robbery_landscape"],
+.head.official-media-head[data-banner="viceos-official:jason_duval_13"],
+.head.official-media-head[data-banner="viceos-official:jason_duval_15"],
+.head.official-media-head[data-banner="viceos-official:jason_duval_16"],
+.head.official-media-head[data-banner="viceos-official:jason_duval_18"],
+.head.official-media-head[data-banner="viceos-official:jason_lucia_rooftop_landscape"],
+.head.official-media-head[data-banner="viceos-official:leonida_map_poster"],
+.head.official-media-head[data-banner="viceos-official:lucia_caminos_01"],
+.head.official-media-head[data-banner="viceos-official:lucia_caminos_12"],
+.head.official-media-head[data-banner="viceos-official:lucia_caminos_14"],
+.head.official-media-head[data-banner="viceos-official:port_gellhorn_03"],
+.head.official-media-head[data-banner="viceos-official:port_gellhorn_06"],
+.head.official-media-head[data-banner="viceos-official:port_gellhorn_postcard_landscape"],
+.head.official-media-head[data-banner="viceos-official:raul_bautista_01"],
+.head.official-media-head[data-banner="viceos-official:raul_bautista_02"],
+.head.official-media-head[data-banner="viceos-official:raul_bautista_04"],
+.head.official-media-head[data-banner="viceos-official:real_dimez_02"],
+.head.official-media-head[data-banner="viceos-official:real_dimez_landscape"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_electric_fang_04"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_hawk_and_little_morgan_revolvers_01"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_hawk_and_little_morgan_revolvers_02"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_one_eyed_willie_02"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_rideout_customs_02"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_saras_salon_01"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_saras_salon_02"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_stock_305_02"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_vapid_buggy_02"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_weapon_variants_01"],
+.head.official-media-head[data-banner="viceos-official:ultimate_edition_wyman_car_collection_05"],
+.head.official-media-head[data-banner="viceos-official:vice_city_02"],
+.head.official-media-head[data-banner="viceos-official:vice_city_06"],
+.head.official-media-head[data-banner="viceos-official:vice_city_08"],
+.head.official-media-head[data-banner="viceos-official:vice_city_11"],
+.head.official-media-head[data-banner="viceos-official:vice_city_16"],
+.head.official-media-head[data-banner="viceos-official:vice_city_18"],
+.head.official-media-head[data-banner="viceos-official:vice_city_20"],
+.head.official-media-head[data-banner="viceos-official:vice_city_21"],
+.head.official-media-head[data-banner="viceos-official:vice_city_22"],
+.head.official-media-head[data-banner="viceos-official:vice_city_27"],
+.head.official-media-head[data-banner="viceos-official:vintage_vice_city_pack_exclusive_looks_01"] { --header-scrim: 0.69; }
+
 .head.official-media-head::after { content: none; }
 .head.official-media-head::before {
-  background: linear-gradient(180deg, #090a191a 0%, #090a1952 55%, #090a1966 100%),
+  /* Extend the fade beyond the content, so no rounded or rectangular panel is visible. */
+  bottom: -5rem;
+  background: linear-gradient(180deg,
+    rgb(8 10 20 / .34) 0%,
+    rgb(8 10 20 / var(--header-scrim)) 20%,
+    rgb(8 10 20 / var(--header-scrim)) 100%),
     var(--scene, none) center 40% / cover no-repeat;
   border-radius: 0;
   box-shadow: none;
   opacity: 1;
-  -webkit-mask-image: linear-gradient(#000 0%, #000 45%, transparent 100%);
-  mask-image: linear-gradient(#000 0%, #000 45%, transparent 100%);
+  -webkit-mask-image: linear-gradient(#000 0%, #000 calc(100% - 5rem), transparent 100%);
+  mask-image: linear-gradient(#000 0%, #000 calc(100% - 5rem), transparent 100%);
 }
-.head.official-media-head .head__title,
+.head .crumbs {
+  font-size: clamp(.875rem, 1.15vw, 1.0625rem);
+  font-weight: 600;
+  line-height: 1.5;
+  gap: .35rem .65rem;
+  color: #fff;
+  text-shadow: 0 1px 4px #080a14;
+  background: transparent;
+}
+.head .crumbs a { color: #fff; text-decoration: none; }
+.head .crumbs a:hover, .head .crumbs a:focus-visible {
+  color: #fffbd6;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.head .crumbs a:focus-visible { outline: 2px solid #fffbd6; outline-offset: 3px; border-radius: 2px; }
+.head .crumbs [aria-hidden="true"] { color: #f0dfeb; }
+.head .crumbs [aria-current="page"] { color: #fffbd6; font-weight: 700; }
+.head.official-media-head .head__title {
+  filter: drop-shadow(0 2px 3px rgb(5 6 13 / .8));
+  opacity: 1;
+}
 .head.official-media-head .head__title .w,
 .head.official-media-head .head__title .w > span {
   text-shadow: none;
   opacity: 1;
-  filter: none;
 }
-.head.official-media-head .head__title .w > span {
-  background-image: linear-gradient(#fffbd6 8%, #ffbbca 96%);
-  color: transparent;
-  -webkit-background-clip: text;
+.head.official-media-head .head__title .w > span,
+.head.official-media-head [data-testid="detail-title"] {
+  background-image: linear-gradient(180deg, #fffef1 0%, #fffbd6 38%, #ffdfeb 100%);
   background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
 }
-.head.official-media-head .head__lead {
-  color: #fff4ec;
+.head.official-media-head .head__title .count { color: #fff; }
+.head .head__lead,
+.head.official-media-head [data-testid="detail-lead"] {
+  max-width: min(100%, 49ch);
+  font-size: clamp(1rem, 1.1vw + .65rem, 1.375rem);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: #fffaf5;
   background: transparent;
-  text-shadow: 0 1px 5px #090a1980;
+  text-shadow: 0 1px 4px #080a14;
   opacity: 1;
+  text-wrap: pretty;
 }
 @media (max-width: 640px) {
   .head.official-media-head[data-banner]::before {
-    background-image: linear-gradient(180deg, #090a191a 0%, #090a1952 55%, #090a1966 100%),
+    background-image: linear-gradient(180deg,
+      rgb(8 10 20 / .34) 0%,
+      rgb(8 10 20 / var(--header-scrim)) 20%,
+      rgb(8 10 20 / var(--header-scrim)) 100%),
       var(--scene-small, var(--scene, none));
   }
+  .head .crumbs { gap: .3rem .5rem; }
 }
 @media (forced-colors: active) {
-  .head.official-media-head .head__title .w > span {
+  .head.official-media-head::before { content: none; }
+  .head.official-media-head .head__title { filter: none; }
+  .head.official-media-head .head__title .w > span,
+  .head.official-media-head [data-testid="detail-title"] {
     background: none;
     color: CanvasText;
   }
+  .head .head__lead, .head .crumbs, .head .crumbs [aria-current="page"],
+  .head.official-media-head [data-testid="detail-lead"] { color: CanvasText; text-shadow: none; }
+  .head .crumbs a { color: LinkText; text-decoration: underline; }
 }
