@@ -1,0 +1,107 @@
+// Release gate: inspect every named route of the built site at two viewport
+// sizes. It does not redistribute data, perform mutations or click game actions.
+import { createServer } from "node:http";
+import { createReadStream, existsSync, statSync } from "node:fs";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { resolve, extname, sep, dirname } from "node:path";
+import { createRequire } from "node:module";
+import { performance } from "node:perf_hooks";
+
+const [buildArg, reportArg, playwrightModule, apiOrigin] = process.argv.slice(2);
+if(!buildArg||!reportArg||!playwrightModule)throw new Error("Usage: node audit_release_pages.mjs BUILD REPORT PLAYWRIGHT_MODULE [API_ORIGIN]");
+const build=resolve(buildArg), report=resolve(reportArg);
+const {chromium}=createRequire(import.meta.url)(resolve(playwrightModule));
+const manifest=JSON.parse(await readFile(resolve(build,"data/routes.json"),"utf8").catch(async e=>{
+  if(!apiOrigin)throw e;
+  const response=await fetch(apiOrigin.replace(/\/$/,"")+"/api/routes",{signal:AbortSignal.timeout(20000)});
+  if(!response.ok)throw Error("Unable to read configured API routes: "+response.status);
+  return response.text();
+}));
+const routes=manifest.routes;
+if(!Array.isArray(routes)||!routes.length||new Set(routes.map(r=>r.path)).size!==routes.length)throw Error("Invalid release route manifest");
+const types={".html":"text/html; charset=utf-8",".js":"text/javascript",".css":"text/css",".json":"application/json",".webp":"image/webp",".jpg":"image/jpeg",".png":"image/png",".svg":"image/svg+xml",".woff2":"font/woff2",".mp4":"video/mp4",".ico":"image/x-icon"};
+const server=createServer((req,res)=>{
+  let url;
+  try{url=decodeURIComponent(new URL(req.url,"http://localhost").pathname);}catch{res.writeHead(400).end();return;}
+  if(!url.startsWith("/ViceOS/")){res.writeHead(404).end();return;}
+  const path=resolve(build,"."+url.slice("/ViceOS".length));
+  const file=path===build?resolve(build,"index.html"):path;
+  if((file!==build&&!file.startsWith(build+sep))||!existsSync(file)||!statSync(file).isFile()){res.writeHead(404).end();return;}
+  res.writeHead(200,{"content-type":types[extname(file)]||"application/octet-stream"});
+  createReadStream(file).pipe(res);
+});
+await new Promise(r=>server.listen(0,"127.0.0.1",r));
+const base="http://127.0.0.1:"+server.address().port+"/ViceOS/";
+const results=[];
+const started=performance.now();
+let browser;
+try{
+  browser=await chromium.launch({headless:true,args:["--disable-dev-shm-usage"]});
+  // One persistent context per viewport preserves the normal SPA's in-memory cache.
+  await Promise.all([{name:"mobile",width:390,height:844},{name:"desktop",width:1440,height:900}].map(async viewport=>{
+    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height}});
+    const page=await context.newPage();
+    let errors=[];
+    page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
+    const blockers='[data-testid="data-unavailable"],[data-testid="not-found-page"],[data-testid="detail-not-found"],[data-testid="record-not-found"]';
+    for(const route of routes){
+      const start=performance.now(), path=route.path;
+      const item={path,viewport:viewport.name,passed:false,issues:[]};
+      errors=[];
+      try{
+        if(!page.url().startsWith(base))await page.goto(base+"#"+path,{waitUntil:"domcontentloaded",timeout:20000});
+        else await page.evaluate(p=>{window.location.hash=p;},path);
+        await page.waitForFunction(({path,blockers,template})=>{
+          const wrapper=document.querySelector("#main > [data-resolved-path]");
+          if(wrapper?.getAttribute("data-resolved-path")!==path)return false;
+          if(wrapper.querySelector(blockers))return true;
+          if(!wrapper.querySelector("h1"))return false;
+          if(wrapper.querySelector('[data-testid="page-loading"],[data-testid="sheet-loading"],[data-testid="detail-loading"],[data-testid="map-loading"]'))return false;
+          if(template==="catalog"&&/Loading/i.test(wrapper.querySelector('[data-testid="catalog-result-count"]')?.textContent||"Loading"))return false;
+          return true;
+        },{path,blockers,template:route.template},{timeout:20000});
+        const issues=await page.evaluate(({blockers,template})=>{
+          const root=document.querySelector("#main > [data-resolved-path]");
+          const list=[];
+          if(root.querySelector(blockers))list.push("Route error / unavailable data");
+          if(template==="map"&&!root.querySelector('[data-testid="map-canvas"]'))list.push("Map canvas missing");
+          if(document.documentElement.scrollWidth>innerWidth+3)list.push("Horizontal page overflow");
+          const nodes=root.querySelectorAll('h1,h2,.head__lead,.body,.prose p,.crumbs a,.crumbs [aria-current="page"]');
+          for(const node of nodes){
+            if(!node.textContent.trim()||!node.getClientRects().length||node.closest('.sr-only,[aria-hidden="true"]'))continue;
+            if(node.closest('details:not([open])')&&!node.closest("summary"))continue;
+            let alpha=1,visible=true;
+            for(let el=node;el&&el!==root.parentElement;el=el.parentElement){
+              const style=getComputedStyle(el);
+              if(style.display==="none"||style.visibility==="hidden"){visible=false;break;}
+              alpha*=Number(style.opacity);
+            }
+            if(!visible)continue;
+            const style=getComputedStyle(node);
+            const transparent=style.color==="transparent"||/^rgba\([^)]*,\s*0(?:\.0+)?\)$/.test(style.color);
+            const clipped=style.backgroundClip==="text"||style.webkitBackgroundClip==="text";
+            const children=[...node.children].some(child=>child.textContent.trim());
+            if(alpha<.35||(transparent&&!clipped&&!children))list.push("Unreadable text: "+node.textContent.trim().slice(0,65));
+            if(list.length>=12)break;
+          }
+          return [...new Set(list)];
+        },{blockers,template:route.template});
+        item.issues.push(...issues,...errors);
+        item.passed=item.issues.length===0;
+      }catch(error){item.issues.push(String(error.message).split("\n")[0].slice(0,300),...errors);}
+      item.ms=Math.round(performance.now()-start);
+      results.push(item);
+      if(!item.passed)console.error(viewport.name,path,item.issues.join(" | "));
+    }
+    await context.close();
+  }));
+}finally{
+  await browser?.close();
+  await new Promise(r=>server.close(r));
+  const failed=results.filter(x=>!x.passed);
+  const complete=results.length===routes.length*2;
+  await mkdir(dirname(report),{recursive:true});
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length,registeredRoutes:routes.length,expectedChecks:routes.length*2,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  console.log("Release routes:",results.length,"/",routes.length*2,"checks;",failed.length,"failed");
+  if(!complete||failed.length)process.exitCode=1;
+}
