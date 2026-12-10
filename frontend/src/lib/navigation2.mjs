@@ -104,8 +104,9 @@ export function initialNavigation(manifest,path,memory,requested){
   const here=resolveRoute(manifest,path);
   const loc=navLocation(here.route||here.parent);
   if(NAV_GROUPS.some(g=>g.id===requested))return {group:requested,topic:null};
-  // Home starts at the uncluttered root; remembered group is a separate shortcut.
-  return loc||{group:null,topic:null};
+  // Always start at the current category (not a deep topic) so all choices remain discoverable.
+  // Home keeps the full root with a separate remembered-category shortcut.
+  return loc?{group:loc.group,topic:null}:{group:null,topic:null};
 }
 export function contextualLinks(route,manifest,spoilers=false,limit=6){
   const loc=navLocation(route),group=navigationModel(manifest,spoilers).find(g=>g.id===loc?.group);
