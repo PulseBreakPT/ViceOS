@@ -779,6 +779,7 @@ button.chip--wrapping svg { flex: none; }
 .text-catalogue-row .vehicle-card__class { font-size: .82rem; }
 
 /* Shared button sheen: tint the surface without replacing its state color. */
+.burger { border-radius: 50%; }
 :root {
     --button-sheen: linear-gradient(155deg, #fff2, #fff0 58%, #08071914 100%);
 }
