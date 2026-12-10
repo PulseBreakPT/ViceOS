@@ -25,9 +25,26 @@
 }
 .card.pwa-install:has([data-install-steps="open"]) { border-radius: calc(var(--radius) + 7px); }
 .pwa-install .pwa-install-minimize, .pwa-install .pwa-install-pill { width: 44px; height: 44px; }
+.pwa-install .pwa-install-pill { background-color: transparent; }
+.pwa-install .pwa-install-pill:hover { background-color: color-mix(in srgb, var(--accent-2) 14%, transparent); }
 .pwa-install .btn { --btn-h: 44px; padding-inline: 13px; font-size: 13px; }
 .pwa-install-card #pwa-home-steps { grid-column: 1/-1; padding: 5px 7px 7px; max-height: 48dvh; overflow-y: auto; }
 .pwa-install button:focus-visible { outline: 2px solid var(--cream); outline-offset: -3px; }
 .pwa-install-steps { padding-left: 1.2rem; margin: 0; font-size: var(--fs-sm); line-height: 1.6; }
 .pwa-install-menu .pwa-install-steps { margin-top: .55rem; }
 .pwa-install-card [hidden], .pwa-install-menu [hidden] { display: none; }
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .card.pwa-install {
+    background-color: color-mix(in srgb, var(--t-750) 79%, transparent);
+    -webkit-backdrop-filter: blur(14px) saturate(120%);
+    backdrop-filter: blur(14px) saturate(120%);
+  }
+  @media (forced-colors: active) {
+    .card.pwa-install {
+      background-color: Canvas;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+}
