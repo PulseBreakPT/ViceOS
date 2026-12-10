@@ -46,6 +46,22 @@
           }
         }
       ]
+    },
+    {
+      "title": "Find the missed jump without redoing the challenge",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For a county audit, open Progress, then Activities and Stunts. Press the right stick on the Stunt Jumps entry to switch to the regional breakdown. In the game's Stunt Spots map view, the purple markers are discoveries and the white ones are completions. A clean landing counts toward the total; a separate condition on the pin, such as a radio station or paired jump, is not required for the 100% counter.",
+          "claim_source": {
+            "name": "PowerPyx: Stunt Jumps walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+            "locus": "In-game Stunt Spots, regional view, and optional requirements",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -54,6 +70,13 @@
       "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
       "locus": "Stunts: requirements by stunt type",
       "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx: Stunt Jumps walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+      "locus": "In-game Stunt Spots, regional view, and optional requirements",
+      "checked": "2026-12-10",
       "status": "reported"
     }
   ]
