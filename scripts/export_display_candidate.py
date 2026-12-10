@@ -104,6 +104,8 @@ def write_base(out):
     apply_style_scan_panels(pins)
     from card_coordinate_notes import apply_verified_cards
     apply_verified_cards(pins)
+    from helipad_field_notes import apply_helipad_notes
+    apply_helipad_notes(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -201,6 +203,8 @@ def prepare(out):
     extend_style_reference(dossiers)
     from card_coordinate_notes import append_card_variant_guide
     append_card_variant_guide(dossiers)
+    from helipad_field_notes import append_helipad_guide
+    append_helipad_guide(dossiers)
     write(out, "records", dossiers)
 
 
