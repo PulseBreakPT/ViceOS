@@ -1,25 +1,76 @@
 {
   "path": "/guides/health",
   "title": "Health",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Read the health bar, use an in-game recovery item and tell restored health from a temporary buff.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Read the health bar first",
+      "status": "community",
+      "body": [
+        "The in-game Help page places the health bar in the upper-left HUD area. Some health can return on its own, but waiting is not the same as restoring the whole bar. A gap that remains is a reason to check your recovery items or head to a safehouse.",
+        "In Help, look under Basics and Health for the recovery explanations. In Settings, check the player-status display if you cannot see the bar."
+      ],
+      "links": [
+        [
+          "All Things How: captured Health help and prompts",
+          "https://allthings.how/gta-6-how-to-heal-with-l1-and-square-on-ps5/"
+        ],
+        [
+          "HUD and player status",
+          "/guides/hud"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Use Zombix or look for the heart icon",
+      "status": "community",
+      "body": [
+        "Zombix is a fictional recovery item carried in the character’s loadout. A captured PS5 prompt shows holding L1 and pressing Square to use it. If you changed your controls, follow the prompt shown in your game.",
+        "Look for the heart icon when choosing in-game food or drink intended to restore health. Some consumables temporarily extend the bar as well; do not assume every snack, or every dose of Zombix, restores the same amount."
+      ],
+      "links": [
+        [
+          "All Things How: captured Health help and prompts",
+          "https://allthings.how/gta-6-how-to-heal-with-l1-and-square-on-ps5/"
+        ],
+        [
+          "Check the controls",
+          "/guides/controls"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "A larger health bar is a separate goal",
+      "status": "community",
+      "body": [
+        "Sleeping at a safehouse is one documented recovery option. For a permanent increase in maximum health, check Strength in the character profile and training progress in the Fitness app. Neither the temporary buff nor recovery changes what the Strength entry measures."
+      ],
+      "links": [
+        [
+          "All Things How: captured Health help and prompts",
+          "https://allthings.how/gta-6-how-to-heal-with-l1-and-square-on-ps5/"
+        ],
+        [
+          "PowerPyx: character stats in the release build",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "Beginner’s Guide",
+          "/guides/beginners-guide"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "All Things How: captured Health help and prompts",
+      "url": "https://allthings.how/gta-6-how-to-heal-with-l1-and-square-on-ps5/"
+    },
+    {
+      "name": "PowerPyx: character stats in the release build",
+      "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+    }
+  ]
 }

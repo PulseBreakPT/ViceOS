@@ -1,25 +1,89 @@
 {
   "path": "/guides/hud",
   "title": "HUD",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Make the in-game minimap, status bars, subtitles and directions easier to read.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Start at Settings > UI",
+      "status": "official",
+      "body": [
+        "The UI tab separates readability from the controls themselves. Check Scaling and Readability for text and HUD size, Navigation for map guidance, and Player and Vehicle Status or the notification categories for items you want to keep visible.",
+        "Rockstar lists separate adjustments for minimap size and for markers on the map, minimap and world. Change one at a time so you can tell which option solved the problem."
+      ],
+      "links": [
+        [
+          "Rockstar Support: Settings menu",
+          "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+        ],
+        [
+          "Rockstar Support: accessibility options",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Identify status symbols without relying on colour alone",
+      "status": "community",
+      "body": [
+        "The release-build character profile uses a heart for Strength and maximum health, a lightning bolt for Cardio and stamina, and an eye for Focus. The current bars on the HUD and the trained stat in the profile are not the same readout.",
+        "When you call a ride, its white car icon is a different marker on the minimap. If it is hard to spot, start with minimap size rather than changing the movement controls."
+      ],
+      "links": [
+        [
+          "PowerPyx: character stats in the release build",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "PowerPyx: taxi and RydeMe walkthrough",
+          "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+        ],
+        [
+          "Fast Travel",
+          "/guides/fast-travel"
+        ],
+        [
+          "Focus",
+          "/guides/focus"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Use turn cues and readable captions",
+      "status": "official",
+      "body": [
+        "The GPS can show upcoming turns visually or give spoken directions or tones. Subtitle settings separately let you adjust text size, give captions a background and make the speaker name visible.",
+        "If colour contrast is the problem, Rockstar documents alternative UI colours and independent high-contrast display settings. These do different jobs: one changes interface cues, the other changes how the world is rendered."
+      ],
+      "links": [
+        [
+          "Rockstar Support: accessibility options",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ],
+        [
+          "More display settings",
+          "/guides/best-settings"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Support: accessibility options",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+    },
+    {
+      "name": "Rockstar Support: Settings menu",
+      "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+      "name": "PowerPyx: character stats in the release build",
+      "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+    },
+    {
+      "name": "PowerPyx: taxi and RydeMe walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+    }
+  ]
 }

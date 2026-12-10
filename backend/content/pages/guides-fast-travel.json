@@ -1,25 +1,73 @@
 {
   "path": "/guides/fast-travel",
   "title": "Fast Travel",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Call a taxi or book a ride, then decide whether to pay to skip it.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Call a taxi before RydeMe unlocks",
+      "status": "community",
+      "body": [
+        "The world map sets your destination; it does not teleport you there. Early in Chapter 1, use the phone contacts to call Paradise Taxi once the initial mission is complete. Set a waypoint, wait for the car and get in.",
+        "From Chapter 2, the RydeMe app is another option. If it cannot find a driver, try the Paradise Taxi contact instead."
+      ],
+      "links": [
+        [
+          "PowerPyx: taxi and RydeMe walkthrough",
+          "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+        ],
+        [
+          "Phone Apps",
+          "/guides/phone-apps"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Skipping the ride costs extra",
+      "status": "community",
+      "body": [
+        "In the release build checked by PowerPyx, you can focus on the driver with L2 on PlayStation or LT on Xbox. Use the Triangle or Y prompt to skip the drive. The guide recorded a $100 in-game skip charge on top of the regular fare.",
+        "If you want to keep that $100, take the same ride without selecting the skip prompt. The RydeMe fare itself can vary by distance."
+      ],
+      "links": [
+        [
+          "PowerPyx: taxi and RydeMe walkthrough",
+          "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+        ],
+        [
+          "Controller layouts",
+          "/guides/controls"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Check the minimap while you wait",
+      "status": "community",
+      "body": [
+        "The incoming car appears as a white car on the minimap in the walkthrough. If you have configured the HUD to hide the map, bring it back before assuming the ride has not arrived.",
+        "Use the interactive map to choose an in-game destination. The ViceOS map does not send the waypoint to your console."
+      ],
+      "links": [
+        [
+          "PowerPyx: taxi and RydeMe walkthrough",
+          "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+        ],
+        [
+          "HUD and minimap options",
+          "/guides/hud"
+        ],
+        [
+          "Interactive map",
+          "/map"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "PowerPyx: taxi and RydeMe walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+    }
+  ]
 }
