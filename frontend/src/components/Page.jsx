@@ -18,7 +18,8 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
   const backdrop = tail ? null : routeBannerArt(route);
   const text = title || route.title;
   const size = titleSize(text);
-  const blurb = lead === false ? null : safeSummary(lead || route.blurb);
+  const copy = lead || route.blurb;
+  const blurb = lead === false ? null : typeof copy === "string" ? safeSummary(copy) : copy;
   return (
     <header className={`head${backdrop ? " official-media-head" : ""}`} style={backdrop ? { "--scene": `url("${rs(backdrop, 1600)}")`, "--scene-small": `url("${rs(backdrop, 960)}")` } : undefined} data-banner={backdrop || undefined} data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
       <Crumbs items={[...crumbsFor(route, Boolean(tail)), ...(tail ? [[tail]] : [])]} />
