@@ -1,4 +1,4 @@
-import { validScore } from "./pageIntelligence.mjs";
+import { validScore, toggleComparison } from "./pageIntelligence.mjs";
 import { useSyncExternalStore, useCallback } from "react";
 
 const listeners = new Set();
@@ -68,8 +68,8 @@ export const useCompare = () => {
   const [list, set] = useStored("vi.compare", NONE);
   const same = (e) => (x) => x.category === e.category && x.slug === e.slug;
   const toggle = (e) =>
-    set((l) => (l.some(same(e)) ? l.filter((x) => !same(e)(x)) : [...l.filter((x) => x.category === e.category), { category: e.category, slug: e.slug, name: e.name }].slice(-3)));
-  return { list, has: (e) => list.some(same(e)), toggle, clear: () => set(NONE) };
+    set(l=>toggleComparison(l,e));
+  return { list, has: (e) => list.some(same(e)), toggle, clear: category => set(l=>category?l.filter(e=>e.category!==category):NONE) };
 };
 
 const PROFILE = { name: "", lead: "both" };
