@@ -1,3 +1,4 @@
+import { contextualFacets, uniqueEntries } from "./sssIntelligence.mjs";
 import { positiveInt, searchRelevance } from "./siteIntelligence.mjs";
 import { BEST_TIER_SORT, sortByOverallTier } from "./rankingPalette.mjs";
 import { createGtaTownClient } from "./gtatownLive.mjs";
@@ -43,6 +44,9 @@ const mask = (entry, spoilers, full = true) => {
   if (entry.spoiler && !spoilers) {
     Object.assign(rest, { name: masked_name || "Hidden — spoiler", summary: null, masked: true, fields: [], stats: {} });
     delete rest.extra;
+    delete rest.image;
+    delete rest.image_caption;
+    delete rest.subtitle;
   }
   return rest;
 };
@@ -103,12 +107,12 @@ async function request(path) {
   const [kind, cat, id]=url.pathname.split("/").filter(Boolean).map(decodeURIComponent);
   const spoilers=p.get("spoilers")==="true";
   if(kind==="catalog"&&cat) {
-    const rows=await json("catalog/"+encodeURIComponent(cat)).catch(e=>{if(e.response?.status===404)return [];throw e;});
+    const rows=uniqueEntries(await json("catalog/"+encodeURIComponent(cat)).catch(e=>{if(e.response?.status===404)return [];throw e;}),cat);
     if(id) {
       const entity=rows.find(e=>e.slug===id);
       if(!entity)throw fail(404,"Not found");
       const key=["class","type","chapter","category","grade","region","genre","group","source"].find(k=>k in entity.facets);
-      const related=key?rows.filter(e=>e.slug!==id&&e.facets[key]===entity.facets[key]).sort(rank).slice(0,8).map(e=>mask(e,spoilers,false)):[];
+      const related=key?rows.filter(e=>e.slug!==id&&(spoilers||!e.spoiler)&&e.facets?.[key]===entity.facets[key]).sort(rank).slice(0,8).map(e=>mask(e,spoilers,false)):[];
       const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&["vehicles","weapons","missions","challenges","trophies"].includes(cat)))?{}:await json("records");
       const links=[], areas=[];
       if(!shown.masked){
@@ -118,7 +122,7 @@ async function request(path) {
         if(cat==="missions")for(const [n,s] of [["Jason","jason-duval"],["Lucia","lucia-caminos"]])if([n,"Both","Either"].includes(f.protagonist))want.push(["Played as","characters",s]);
         if(f.area)want.push(["District","locations",slugify(f.area)]);
         const all=await json("search-index");
-        for(const [label,c,s] of want){const e=all.find(x=>x.category===c&&x.slug===s);if(e)links.push({label,category:c,slug:s,name:e.name,facets:e.facets});}
+        for(const [label,c,s] of want){const e=all.find(x=>x.category===c&&x.slug===s);if(e&&(spoilers||!e.spoiler))links.push({label,category:c,slug:s,name:e.name,facets:e.facets});}
         if(cat==="locations"){const area=entity.extra?.district||entity.name, counts={};for(const e of all)if(e.facets.area===area)counts[e.category]=(counts[e.category]||0)+1;for(const [category,count] of Object.entries(counts))areas.push({category,count,area});areas.sort((a,b)=>b.count-a.count);}
       }
       const original=own(records,cat+"/"+id)||null;
@@ -135,7 +139,10 @@ async function request(path) {
     const filters=new Map();
     for(const f of p.getAll("f")){const i=f.indexOf(":");if(i>0){const k=f.slice(0,i);if(!filters.has(k))filters.set(k,[]);filters.get(k).push(f.slice(i+1));}}
     const q=(p.get("q")||"").trim().toLowerCase(),max=p.has("max_price")?Number(p.get("max_price")):null;
-    const list=rows.filter(e=>(!q||((spoilers||!e.spoiler)&&searchRelevance(q,e.name,e.search)>=0))&&(max===null||(!e.spoiler&&e.price>0&&e.price<=max))&&[...filters].every(([k,v])=>v.includes(String(e.facets[k]))));
+    const matchesText=e=>(!q||((spoilers||!e.spoiler)&&searchRelevance(q,e.name,e.search)>=0))&&(max===null||(!e.spoiler&&e.price>0&&e.price<=max));
+    const matching=rows.filter(matchesText);
+    const list=matching.filter(e=>[...filters].every(([k,v])=>v.includes(String(e.facets?.[k]))));
+    const facets=p.get("facets")==="true"?contextualFacets(matching,filters,e=>spoilers||!e.spoiler):undefined;
     const sort=p.get("sort")||"default", field=sort.replace(/^-/,""), direction=sort.startsWith("-")?-1:1;
     const val=e=>field.startsWith("stats.")?e.stats[field.slice(6)]:e[field];
     if(sort===BEST_TIER_SORT && ["vehicles","weapons"].includes(cat)) {
@@ -143,14 +150,13 @@ async function request(path) {
       list.splice(0,list.length,...sortByOverallTier(list,{[cat]:overall}));
     } else list.sort(["name","count","price"].includes(field)||field.startsWith("stats.")?(a,b)=>direction*cmp(val(a),val(b))||cmp(a.name,b.name):rank);
     const page=positiveInt(p.get("page")),limit=positiveInt(p.get("limit"),24,100);
-    return {items:list.slice((page-1)*limit,page*limit).map(e=>mask(e,spoilers,p.get("full")==="true")),total:list.length,page,pages:Math.max(1,Math.ceil(list.length/limit))};
+    return {items:list.slice((page-1)*limit,page*limit).map(e=>mask(e,spoilers,p.get("full")==="true")),total:list.length,page,pages:Math.max(1,Math.ceil(list.length/limit)),...(facets?{facets}:{})};
   }
   if(kind==="search"){
     const q=(p.get("q")||"").trim().slice(0,120),per=positiveInt(p.get("per"),6,20),groups=new Map();
-    const r=e=>searchRelevance(q,e.name,e.search);
-    const matches=(await json("search-index")).filter(e=>(spoilers||!e.spoiler)&&r(e)>=0).sort((a,b)=>r(a)-r(b)||cmp(a.name,b.name)||cmp(a.slug,b.slug)).slice(0,600);
-    for(const e of matches){if(!groups.has(e.category))groups.set(e.category,[]);groups.get(e.category).push(e);}
-    return {q:p.get("q"),total:matches.length,groups:[...groups].map(([category,items])=>{items.sort((a,b)=>r(a)-r(b)||cmp(a.name,b.name));return {category,total:items.length,best:r(items[0]),items:items.slice(0,per).map(e=>mask(e,spoilers,false))};}).sort((a,b)=>a.best-b.best||b.total-a.total)};
+    const matches=uniqueEntries(await json("search-index")).filter(e=>spoilers||!e.spoiler).map(e=>({e,score:searchRelevance(q,e.name,e.search)})).filter(x=>x.score>=0).sort((a,b)=>a.score-b.score||cmp(a.e.name,b.e.name)||cmp(a.e.slug,b.e.slug)).slice(0,600);
+    for(const hit of matches){const {e}=hit;if(!groups.has(e.category))groups.set(e.category,[]);groups.get(e.category).push(hit);}
+    return {q:p.get("q"),total:matches.length,groups:[...groups].map(([category,items])=>({category,total:items.length,best:items[0].score,items:items.slice(0,per).map(({e})=>mask(e,spoilers,false))})).sort((a,b)=>a.best-b.best||b.total-a.total)};
   }
   if(kind==="page"){const data=own(await json("pages"),p.get("path"));if(!data)throw fail(404,"Not found");return data;}
   if(kind==="records"){const data=own(await json("records"),cat+"/"+id);if(!data)throw fail(404,"Not found");return data;}

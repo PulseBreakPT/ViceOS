@@ -14,10 +14,14 @@ export const useApi = (path, opts) =>
 
 const RS = "https://www.rockstargames.com";
 export const rs = (src, w = 1280) => {
-  if (!src) return null;
+  if (typeof src !== "string" || !src.trim()) return null;
+  src=src.trim();
   const local = localMedia(src, w);
   if (local) return local;
-  if (src.startsWith("http")) return src;
+  if (src.startsWith("viceos-official:")) return null;
+  if (/^https?:\/\//i.test(src)) return src;
+  if (/^[a-z][a-z0-9+.-]*:/i.test(src) || src.startsWith("//")) return null;
+  if (!src.startsWith("/")) src="/"+src;
   return /\.(svg|mp3|mp4)$/.test(src) ? `${RS}${src}` : `${RS}${src}?akim=1&imdensity=1&imwidth=${w}`;
 };
 

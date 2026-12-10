@@ -1,3 +1,4 @@
+import { rankedRelated, safeSummary, titleSize } from "@/lib/sssIntelligence.mjs";
 import { routeBannerArt } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
@@ -6,8 +7,8 @@ import { Link } from "react-router-dom";
 import { ArrowUpRight, Check, Lock } from "lucide-react";
 import { API, STATIC_MODE, rs } from "@/lib/api";
 import { CATS, SECTION_ICONS, TEMPLATE_ICONS, slugify } from "@/lib/categories";
-import { crumbsFor, sectionOf, siblings, tid } from "@/lib/routes";
-import { useProgress } from "@/lib/store";
+import { crumbsFor, routeAt, sectionOf, siblings, tid } from "@/lib/routes";
+import { usePrefs, useProgress } from "@/lib/store";
 import { Credit, Crumbs, Status } from "@/components/kit";
 
 const R = 54;
@@ -16,8 +17,9 @@ const CIRC = 2 * Math.PI * R;
 export const PageHead = ({ route, title, count, lead, tail, children }) => {
   const backdrop = tail ? null : routeBannerArt(route);
   const text = title || route.title;
-  const size = text.length <= 14 ? "d1" : text.length <= 30 ? "d2" : "d3";
-  const blurb = lead === false ? null : lead || route.blurb;
+  const size = titleSize(text);
+  const copy = lead || route.blurb;
+  const blurb = lead === false ? null : typeof copy === "string" ? safeSummary(copy) : copy;
   return (
     <header className={`head${backdrop ? " official-media-head" : ""}`} style={backdrop ? { "--scene": `url("${rs(backdrop, 1600)}")`, "--scene-small": `url("${rs(backdrop, 960)}")` } : undefined} data-banner={backdrop || undefined} data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
       <Crumbs items={[...crumbsFor(route, Boolean(tail)), ...(tail ? [[tail]] : [])]} />
@@ -49,12 +51,15 @@ export const RouteCard = ({ route: r, small = false, feature = false }) => {
 
 export const SectionStrip = ({ route }) => {
   const sec = sectionOf(route);
+  const [prefs] = usePrefs();
   if (!sec) return null;
+  const pool = [...new Map([...siblings(route),...(route.related||[]).map(routeAt).filter(Boolean)].map(r=>[r.path,r])).values()];
+  const ordered = [route,...rankedRelated(route,pool,prefs.spoilers)];
   return (
     <nav className="wrap section" aria-label={`More in ${sec.label}`} data-testid="section-strip">
       <p className="d4 mb-[calc(var(--u)*3)]">More in {sec.label}</p>
       <div className="flex flex-wrap gap-2">
-        {siblings(route).map((r) => (
+        {ordered.map((r) => (
           <Link key={r.path} to={r.path} className={`chip ${r.path === route.path ? "chip--on" : ""}`} aria-current={r.path === route.path ? "page" : undefined} data-testid={`strip-${tid(r.path)}`}>
             {r.status === "sheet" && <i className="pip" aria-label="Awaiting sources" />}{r.title}
           </Link>

@@ -1,3 +1,4 @@
+import { fuzzyTitle, textKey, uniqueEntries } from "./sssIntelligence.mjs";
 // Shared route/data intelligence. Pure functions; safe for tests and browser.
 export const normalizePath = value => {
   if(typeof value !== "string" || !value.startsWith("/") || value.startsWith("//")) return "/";
@@ -53,7 +54,7 @@ export function canonicalFilters(preset=[],filters=[]){
   const valid=f=>typeof f==="string"&&/^[a-z_]+:.+$/i.test(f);
   return [...new Set([...preset.filter(valid),...filters.filter(f=>valid(f)&&!locked.has(f.split(":")[0]))])];
 }
-export const normalizeSearch = value => String(value??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
+export const normalizeSearch = textKey;
 export function searchRelevance(query,title,secondary=""){
   const q=normalizeSearch(query),t=normalizeSearch(title),s=normalizeSearch(secondary);
   if(!q)return -1;
@@ -63,7 +64,7 @@ export function searchRelevance(query,title,secondary=""){
   const tokens=q.split(" ");
   if(tokens.every(x=>t.includes(x)))return 3;
   if(tokens.every(x=>(t+" "+s).includes(x)))return 4;
-  return -1;
+  return fuzzyTitle(q,t);
 }
 export function rankedRouteSearch(routes,query,limit=8,spoilers=false){
   return routes.filter(r=>r.path!=="/"&&(spoilers||!r.spoiler))
@@ -74,14 +75,13 @@ export function rankedRouteSearch(routes,query,limit=8,spoilers=false){
 export async function collectCatalogue(fetchPage,category){
   const first=await fetchPage(1);
   if(!Array.isArray(first?.items))throw Error("Invalid catalogue response");
-  const pages=positiveInt(first.pages);
+  const pages=positiveInt(first.pages,1,10000);
+  if(first.pages>10000)throw Error("Catalogue page count exceeds safety limit");
   // Batch requests to avoid flooding the browser or provider.
   const result=[...first.items];
   for(let i=2;i<=pages;i+=4){
     const batch=await Promise.all(Array.from({length:Math.min(4,pages-i+1)},(_,k)=>fetchPage(i+k)));
     for(const page of batch){if(!Array.isArray(page?.items))throw Error("Invalid catalogue page");result.push(...page.items);}
   }
-  const unique=new Map();
-  for(const item of result)if(item.category===category&&item.slug)unique.set(item.slug,item);
-  return [...unique.values()];
+  return uniqueEntries(result,category);
 }

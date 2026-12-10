@@ -1,3 +1,4 @@
+import { facetOptions, uniqueEntries } from "@/lib/sssIntelligence.mjs";
 import { usesTextList } from "@/lib/cataloguePresentation.mjs";
 import { canonicalFilters, positiveInt } from "@/lib/siteIntelligence.mjs";
 import { DataUnavailable } from "@/components/RouteRecovery";
@@ -94,25 +95,27 @@ export default function Catalog({ route }) {
     scrollToY((top.current?.getBoundingClientRect().top || 0) + window.scrollY - 140);
   };
 
-  const api = new URLSearchParams({ page: String(page), limit: "24", sort, spoilers: String(prefs.spoilers) });
+  const api = new URLSearchParams({ page: String(page), limit: "24", sort, spoilers: String(prefs.spoilers), facets: "true" });
   if (q) api.set("q", q);
   canonicalFilters(preset,filters).forEach((f) => api.append("f", f));
   if (c.layout === "cheats") api.set("full", "true");
   const { data,error,mutate } = useApi(`/catalog/${category}?${api}`);
   const totalPages=data?.pages;
   useEffect(()=>{if(totalPages&&page>totalPages)patch(n=>{if(totalPages===1)n.delete("page");else n.set("page",String(totalPages));});},[totalPages,page,patch]);
-  const fresh = data && (!data.items.length || data.items[0].category === category) ? data : null;
+  const fresh = Array.isArray(data?.items) && (!data.items.length || data.items[0].category === category) ? {...data, items:uniqueEntries(data.items,category)} : null;
   const sourceMap = new Map((fresh?.items || []).filter(e => !e.masked && e.source?.url).map(e => [e.source.url, e.source]));
   if (c.layout === "cheats" && fresh?.items.length) sourceMap.set(CHEAT_UNLOCK_SOURCE, {name:"PowerPyx · unlock guide",url:CHEAT_UNLOCK_SOURCE});
   const imageCredits = textList ? [] : [...new Set((fresh?.items || []).filter(e => !e.masked && e.image && e.image_caption).map(e => e.image_caption))];
 
-  const facetMeta = meta?.facets?.[category] || {};
+  const facetMeta = fresh?.facets || meta?.facets?.[category] || {};
+  const selectedFor = key => filters.filter(f=>f.startsWith(key+":")).map(f=>f.slice(key.length+1));
+  const optionsFor = key => facetOptions(facetMeta[key],selectedFor(key));
   const dock = c.dock && !locked.includes(c.dock) ? c.dock : null;
-  const dockValues = dock ? Object.keys(facetMeta[dock] || {}) : NONE;
-  const dockActive = dock ? filters.find((f) => f.startsWith(`${dock}:`))?.slice(dock.length + 1) : null;
-  const facets = c.facets.filter(([key]) => !locked.includes(key) && Object.keys(facetMeta[key] || {}).length > 1);
+  const dockValues = dock ? optionsFor(dock).map(([v])=>v) : NONE;
+  const dockActive = dock ? selectedFor(dock)[0] : null;
+  const facets = c.facets.filter(([key]) => !locked.includes(key) && (optionsFor(key).length > 1 || selectedFor(key).length));
 
-  const dockNav = dockValues.length > 1 && (
+  const dockNav = (dockValues.length > 1 || Boolean(dockActive)) && (
     <nav className={vehicles ? "vehicle-dock" : "dock no-scrollbar"} aria-label={`Filter ${route.title}`} data-testid="catalog-dock">
       <button type="button" aria-pressed={!dockActive} onClick={() => setFilter(dock, null, true)} data-testid="dock-all">All</button>
       {dockValues.map((v) => (
@@ -216,7 +219,7 @@ export default function Catalog({ route }) {
               <fieldset key={key} className="mb-[calc(var(--u)*7)] p-0 m-0 border-0">
                 <legend className="d4 mb-3 p-0">{label}</legend>
                 <div className="flex flex-wrap gap-2 max-h-64 overflow-y-auto">
-                  {Object.entries(facetMeta[key]).map(([v, n]) => (
+                  {optionsFor(key).map(([v, n]) => (
                     <button key={v} type="button" className="chip chip--wrapping" aria-pressed={filters.includes(`${key}:${v}`)} onClick={() => setFilter(key, v)} data-testid={`filter-${key}-${slugify(v)}`}>
                       {v} <span className="opacity-60 tabular-nums">{n}</span>
                     </button>

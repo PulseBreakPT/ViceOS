@@ -1,3 +1,4 @@
+import { imageIdentity } from "./sssIntelligence.mjs";
 import assignments from "./pageBannerAssignments.json";
 import index from "./officialMedia.generated.json";
 
@@ -24,11 +25,12 @@ export function localMedia(src, width = 1280) {
   if (!item) return null;
   if (item.video && typeof src === "string" && !src.startsWith(marker) && !/\.mp4(?:[?#]|$)/i.test(src)) return null;
   if (item.video) return root + item.video;
-  const widths = Object.keys(item.variants).map(Number).sort((a,b) => a-b);
+  const widths = widthsByKey.get(key) || [];
   const selected = widths.find(w => w >= width) || widths[widths.length-1];
   return selected ? root + item.variants[selected] : null;
 }
 export const officialAssets = Object.values(index);
+const widthsByKey = new Map(officialAssets.map(item=>[item.key,Object.keys(item.variants||{}).map(Number).sort((a,b)=>a-b)]));
 const keyName = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
 const entityGroups = {
   characters: {jason_duval:"jason_duval", lucia_caminos:"lucia_caminos", cal_hampton:"cal_hampton",
@@ -74,8 +76,9 @@ export function mergeOfficialGallery(existing = [], added = []) {
   return [...existing, ...added].filter(image => {
     const src = typeof image === "string" ? image : image?.src;
     if (!src) return false;
-    const k = index[keyFor(src)] ? keyFor(src) : src;
-    if (seen.has(k)) return false;
+    const key = keyFor(src);
+    const k = key&&Object.prototype.hasOwnProperty.call(index,key) ? key : imageIdentity(src);
+    if (!k || seen.has(k)) return false;
     seen.add(k);
     return true;
   });
@@ -95,6 +98,7 @@ export function routeBannerArt(route) {
   return officialRef(assignments[route.path]);
 }
 export function officialSrcSet(src) {
-  const item = index[keyFor(src)];
+  const key = keyFor(src);
+  const item = key && Object.prototype.hasOwnProperty.call(index,key) ? index[key] : null;
   return item?.variants ? Object.entries(item.variants).map(([width, file]) => root + file + " " + width + "w").join(", ") : "";
 }

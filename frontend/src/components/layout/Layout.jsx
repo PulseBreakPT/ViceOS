@@ -1,3 +1,4 @@
+import { pagePolicy } from "@/lib/sssIntelligence.mjs";
 import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
@@ -13,7 +14,7 @@ import { SearchOverlay } from "@/components/layout/SearchOverlay";
 import { Footer } from "@/components/layout/Footer";
 import { Rail } from "@/components/layout/Rail";
 import { InstallPromotion } from "@/components/layout/InstallPromotion";
-import { useManifestState } from "@/lib/routes";
+import { resolve, useManifestState } from "@/lib/routes";
 import { RouteRecovery, DataUnavailable } from "@/components/RouteRecovery";
 
 const Fallback = () => (
@@ -44,6 +45,8 @@ export const Layout = ({ children }) => {
   const bare = pathname === "/map" || pathname === "/3d";
   const {manifest,error,mutate}=useManifestState();
   const ready=Boolean(manifest);
+  const resolved=ready?resolve(pathname):{};
+  const policy=pagePolicy(resolved.route||resolved.parent,resolved.slug);
   const main = useRef(null);
   const bar = useRef(null);
   const top = useRef(null);
@@ -78,9 +81,9 @@ export const Layout = ({ children }) => {
         <div className="progress" aria-hidden="true"><i ref={bar} data-testid="scroll-progress" /></div>
         <a href="#main" onClick={e=>{e.preventDefault();main.current?.focus();}} className="btn btn--sm skip" data-testid="skip-to-content">Skip to content</a>
         <Header onMenu={openMenu} onSearch={openSearch} pinned={bare} />
-        <main id="main" tabIndex={-1} ref={main} className="relative z-[1]">
+        <main id="main" tabIndex={-1} ref={main} className="relative z-[1]" data-page-intent={policy.intent} data-content-density={policy.density}>
           <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
-            <motion.div key={pathname} initial={false} animate={{ opacity: 1 }} exit={{ opacity: 1 }}>
+            <motion.div key={pathname} data-resolved-path={pathname} initial={false} animate={{ opacity: 1 }} exit={{ opacity: 1 }}>
               <RouteRecovery key={pathname}><Suspense fallback={<Fallback />}>{ready ? children(location) : error ? <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} title="Navigation unavailable" /></div> : <Fallback />}</Suspense></RouteRecovery>
             </motion.div>
           </AnimatePresence>

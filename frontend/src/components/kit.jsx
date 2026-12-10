@@ -1,3 +1,4 @@
+import { officialSrcSet } from "@/lib/officialMedia";
 import { scoreTone } from "@/lib/rankingPalette.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useEffect, useRef, useState } from "react";
@@ -10,12 +11,18 @@ import { useCompare, useFavorites, usePrefs } from "@/lib/store";
 
 const STATUS = { official: "Confirmed · Official", community: "Community-sourced", speculative: "Speculative", unknown: "Unknown" };
 
-export const Img = ({ src, w = 960, alt = "", className = "", eager = false }) => {
-  const [state, setState] = useState("loading");
+// Loading state belongs to the actual URL: a failed previous image cannot
+// poison the next record after filters or navigation. Only media may fade.
+export const Img = ({ src, w = 960, alt = "", className = "", eager = false, sizes }) => {
   const url = rs(src, w);
+  return <ImageResource key={url || "missing"} url={url} src={src} w={w} alt={alt} className={className} eager={eager} sizes={sizes} />;
+};
+const ImageResource = ({ url, src, w, alt, className, eager, sizes }) => {
+  const [state, setState] = useState("loading");
   if (!url || state === "error") return <div className={`img-fallback ${className}`} role="img" aria-label={alt} />;
+  const set = officialSrcSet(src);
   return (
-    <img src={url} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" className={`img-fade ${className}`} style={{ opacity: state === "ok" ? 1 : 0 }}
+    <img src={url} srcSet={set || undefined} sizes={set ? (sizes || `(max-width: 640px) 100vw, ${w}px`) : undefined} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" className={`img-fade ${className}`} style={{ opacity: state === "ok" ? 1 : 0 }}
       ref={(el) => { if (el?.complete && el.naturalWidth) setState("ok"); }} onLoad={() => setState("ok")} onError={() => setState("error")} />
   );
 };
