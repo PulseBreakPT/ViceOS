@@ -237,6 +237,8 @@ def prepare(out):
     append_meteorite_connections(dossiers)
     from playable_sports_notes import append_sports_notes
     append_sports_notes(dossiers)
+    from edition_claims import append_independent_stanier_claim
+    append_independent_stanier_claim(dossiers)
     write(out, "records", dossiers)
 
 

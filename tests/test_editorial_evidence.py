@@ -124,6 +124,19 @@ class OfficialEditionEvidenceTests(unittest.TestCase):
             self.assertTrue(b['claim_source']['url'].startswith(f'https://{host}/'))
             self.assertEqual(b['claim_source']['status'], 'community')
 
+    def test_stanier_display_overlay_retains_independent_provenance(self):
+        from edition_claims import append_independent_stanier_claim, URL
+        old = {'title':'Pictured configuration','blocks':[]}
+        state = {'vehicles/vapid-stanier-55': {'sections':[old], 'gallery':['prior image']}}
+        self.assertTrue(append_independent_stanier_claim(state))
+        row = state['vehicles/vapid-stanier-55']
+        self.assertEqual(row['sections'][0], old)
+        self.assertEqual(row['sections'][1]['blocks'][0]['claim_source']['url'], URL)
+        self.assertEqual(row['gallery'], ['prior image'])
+        self.assertEqual(len(row['sources']), 1)
+        self.assertFalse(append_independent_stanier_claim(state))
+        self.assertFalse(append_independent_stanier_claim({}))
+
     def test_garage_evidence_stays_on_the_matching_property(self):
         from pathlib import Path
         root = Path(__file__).resolve().parents[1]
