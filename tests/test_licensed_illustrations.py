@@ -8,7 +8,7 @@ class LicensedIllustrationsTest(unittest.TestCase):
     def test_only_exact_original_assets_are_allowed(self):
         rows = reviewed()
         self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 20)
-        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 14)
+        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 18)
         altered = deepcopy(rows)
         altered[-1]["asset"] = "hq/unreviewed.svg"
         with self.assertRaises(ValueError):
@@ -59,3 +59,17 @@ class LicensedIllustrationsTest(unittest.TestCase):
             self.assertEqual(doc["sections"][1]["blocks"][0]["t"], "licensed-illustration")
         raceway = docs["landmarks/ambrosia-raceway-park-l590"]
         self.assertEqual(raceway["sections"][0]["blocks"][1]["claim_source"]["status"], "observed")
+
+    def test_exact_archive_icons_have_specific_context_and_no_photo_claim(self):
+        rows = {r["source_id"]: r for r in reviewed()}
+        expected = {
+            "city-town": "locations/waning-sands",
+            "landmark": "landmarks/lighthouse-l1362",
+            "easter-egg": "secrets/arthur-morgan-plushie-easter-egg-188",
+            "random-event": "activities/event",
+        }
+        for source_id, target in expected.items():
+            r = rows[source_id]
+            self.assertEqual(r["key"], target)
+            self.assertIn("Community", r["caption"])
+            self.assertNotIn("wayfinding", r)

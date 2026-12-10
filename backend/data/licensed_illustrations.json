@@ -499,5 +499,45 @@
     "alt": "Shield-and-star reference symbol for the Tequesta police station.",
     "caption": "Police station reference symbol in the ViceOS style. Adapted from Google Material Symbols, not a Rockstar map marker.",
     "sha256": "50d38726db6c799c64d22902a9d0c883bd37cf2de866b3aa5f28c30c4ad6e054"
+  },
+  {
+    "key": "locations/waning-sands",
+    "name": "Waning Sands",
+    "asset": "hq/city-town.svg",
+    "kind": "icon",
+    "source_id": "city-town",
+    "alt": "Orange map pin showing a cluster of civic buildings",
+    "caption": "Community town symbol for the Waning Sands reference. This is a map key, not an image of the town.",
+    "sha256": "643121f1885abca11fcddca6723c0ff830b58cd5bba98ac225e599b7679d7bea"
+  },
+  {
+    "key": "landmarks/lighthouse-l1362",
+    "name": "Lighthouse",
+    "asset": "hq/landmark.svg",
+    "kind": "icon",
+    "source_id": "landmark",
+    "alt": "Blue landmark map pin with a small camera",
+    "caption": "Community landmark symbol on the lighthouse reference. It does not show the lighthouse or its entrance.",
+    "sha256": "d530442c5003bb0d667fddc48b8e2d3c7410238b2b3f57f987691845f8b59ab1"
+  },
+  {
+    "key": "secrets/arthur-morgan-plushie-easter-egg-188",
+    "name": "Arthur Morgan Plushie",
+    "asset": "hq/easter-egg.svg",
+    "kind": "icon",
+    "source_id": "easter-egg",
+    "alt": "Purple map pin with a globe and magnifying glass",
+    "caption": "Community easter-egg symbol for the plushie reference. It is not a screenshot of the collectible.",
+    "sha256": "1b855a3a9a32cfd7708d4332e7f85e40fdc9f43887b6c6108e860759b89dc798"
+  },
+  {
+    "key": "activities/event",
+    "name": "Random events",
+    "asset": "hq/random-event.svg",
+    "kind": "icon",
+    "source_id": "random-event",
+    "alt": "Turquoise map pin carrying a question mark",
+    "caption": "Community map symbol for random events. A marker is not a guarantee that an encounter is active.",
+    "sha256": "9acda0d01839f960d281cf5a9415d100203efeec01c23232991e49ebbb77b867"
   }
 ]

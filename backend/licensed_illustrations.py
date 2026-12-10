@@ -46,6 +46,10 @@ PLACEMENTS = {
     "landmarks/easy-inn-motel-l309": ("gtadb/easy-inn-motel.svg", "L309"),
     "landmarks/x-hotel-l565": ("gtadb/x-hotel.svg", "L565"),
     "landmarks/police-station-l1954": ("hq/police-station.svg", "police-station"),
+    "locations/waning-sands": ("hq/city-town.svg", "city-town"),
+    "landmarks/lighthouse-l1362": ("hq/landmark.svg", "landmark"),
+    "secrets/arthur-morgan-plushie-easter-egg-188": ("hq/easter-egg.svg", "easter-egg"),
+    "activities/event": ("hq/random-event.svg", "random-event"),
 }
 
 
