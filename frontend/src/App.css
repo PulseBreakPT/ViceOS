@@ -745,3 +745,9 @@ button.chip--wrapping svg { flex: none; }
     .home-actions { justify-content: center; }
     .home-actions > .btn { flex: 0 1 auto; }
 }
+
+/* Official archive imagery: existing layout and typography, with a theme-aware edge fade. */
+.official-media-head { isolation: isolate; min-height: clamp(12rem, 27vw, 22rem); padding: clamp(1.25rem, 4vw, 3.5rem) clamp(.75rem, 3vw, 2rem); display: flex; flex-direction: column; justify-content: center; }
+.official-media-head::after { content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; border-radius: var(--radius); background-image: linear-gradient(90deg, var(--t-800) 0%, transparent 18%, transparent 82%, var(--t-800) 100%), linear-gradient(180deg, rgba(0,0,0,.42), rgba(0,0,0,.72) 58%, var(--t-800) 100%), var(--scene); background-size: cover; background-position: center; }
+.official-media-head .head__title, .official-media-head .head__lead { text-shadow: 0 2px 12px rgba(0,0,0,.7); }
+@media (max-width: 640px) { .official-media-head { min-height: 12rem; padding-inline: .75rem; } .official-media-head::after { background-position: center; } }
