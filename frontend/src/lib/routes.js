@@ -13,6 +13,7 @@ const FALLBACK = cached();
 let last = null, INDEX = null;
 const index = (m) => {
   if (m === last) return INDEX;
+  if(!validManifest(m))return null;
   const next = createRouteIndex(withStatisticsRoute(m));
   if(!next)return null;
   last = m; INDEX = next;
