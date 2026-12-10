@@ -14,15 +14,18 @@ class TestStuntPinEditorial(unittest.TestCase):
     def test_exact_pins_render_original_notes_and_keep_map_credit(self):
         by_id = {p["id"]: p for p in self.pins if p["kind"] == "stunt"}
         self.assertEqual(len(by_id), 130)
-        self.assertEqual(len(self.rows), 28)
-        self.assertEqual(len({r["description"] for r in self.rows}), 28)
+        self.assertEqual({row["id"] for row in self.rows}, set(by_id))
+        self.assertEqual(len(self.rows), 130)
+        self.assertEqual(len({r["description"] for r in self.rows}), 130)
+        self.assertEqual(len({r["source"]["url"] for r in self.rows}), 130)
         for row in self.rows:
             published = by_id[row["id"]]
             self.assertEqual(published["description"], row["description"])
             self.assertEqual(published["reference_source"], row["source"])
             self.assertEqual(published["source"], catalog.SRC_OGM)
-        for key in ("stunt-jump-001", "stunt-jump-034"):
-            self.assertFalse(by_id[key]["description"])
+        # Aliases must not change the stable names, IDs, timings or source.
+        self.assertIn("Southpoint", by_id["stunt-jump-001"]["description"])
+        self.assertIn("Thundergulf", by_id["stunt-jump-034"]["description"])
 
     def test_idempotent_and_does_not_replace_valid_text(self):
         before = copy.deepcopy(self.pins)
