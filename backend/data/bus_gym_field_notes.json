@@ -1321,5 +1321,19 @@
     "kind": "transport",
     "note": "The plain illuminated shelter faces the marked lane, with trees and dark railings behind it. The tall stop post stands separate on the left.",
     "frame": "gta6-bus-stop-179.webp"
+  },
+  {
+    "id": "gym-005",
+    "name": "Y Hotel Fitness Club",
+    "kind": "leisure",
+    "note": "At the Y Hotel, use the lobby stairs and look for the Zenith-branded fitness desk on the second floor. The ground-floor reception is for the hotel, not the gym.",
+    "frame": "https://www.youtube.com/watch?v=EGKRyhN9z18&t=257s"
+  },
+  {
+    "id": "gym-008",
+    "name": "Zenith",
+    "kind": "leisure",
+    "note": "In Downtown, look for the Zenith sign over the glass entrance behind the columns at street level. This is the standalone club, not the Zenith desk inside the Y Hotel.",
+    "frame": "https://www.youtube.com/watch?v=EGKRyhN9z18&t=185s"
   }
 ]

@@ -7,6 +7,17 @@ from card_pin_editorial import _evidence
 
 DATA = Path(__file__).parent / "data" / "bus_gym_field_notes.json"
 KEY = re.compile(r"(?:bus-stop|gym)-[0-9]{3}")
+GYM_VIDEO = "https://www.youtube.com/watch?v=EGKRyhN9z18"
+GYM_VIDEO_TIMES = {"gym-005": "257s", "gym-008": "185s"}
+
+
+def _reference(key, value):
+    if key in GYM_VIDEO_TIMES:
+        url = f"{GYM_VIDEO}&t={GYM_VIDEO_TIMES[key]}"
+        if value == url:
+            return {"name": "HarryNinetyFour · Gym entrance gameplay", "url": url}
+        raise ValueError(f"Unverified gym video: {key}")
+    return _evidence(key, value)
 
 
 def apply_bus_gym_locations(pins, rows=None):
@@ -20,7 +31,7 @@ def apply_bus_gym_locations(pins, rows=None):
                 or p["name"] != r["name"] or p["kind"] != r["kind"]
                 or not isinstance(note, str) or not 95 <= len(note) <= 275):
             raise ValueError(f"Unverified bus/gym location: {key}")
-        ref = _evidence(key, r["frame"])
+        ref = _reference(key, r["frame"])
         seen.add(key)
         notes.add(note)
         if p.get("description") == note and p.get("reference_source") == ref:
