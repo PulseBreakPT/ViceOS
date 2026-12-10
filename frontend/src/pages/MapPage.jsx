@@ -1,4 +1,4 @@
-import { AQUATIC_PIN, aliasLayerIndex, displayedPinKind, readMapLayers, resolveMapPinId, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
+import { AQUATIC_PIN, aliasLayerIndex, displayedPinKind, readMapFocus, readMapLayers, selectMapPinUrl, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -49,17 +49,31 @@ export default function MapPage({ route }) {
   const live = useRef({});
   const ptrs = useRef(new Map());
   const gesture = useRef(null);
-  const booted = useRef(false);
+  const skipFlight = useRef(null);
   const animate = useRef(true);
   animate.current = prefs.motion;
-  const [on, setOn] = useState(null);
-  const [sel, setSel] = useState(null);
+  const [pinDetails, setPinDetails] = useState(null);
   const [panel, setPanel] = useState(() => window.innerWidth >= 1024);
   const [query, setQuery] = useState("");
   const kinds = pinData?.kinds;
   const pins = pinData?.pins;
 
   const aliases = pinData?.aliases;
+  const pinIndex = useMemo(() => new Map((pins || []).map(p => [p[0], p])), [pins]);
+  const layers = useMemo(() => readMapLayers(params), [params]);
+  const on = useMemo(() => kinds?.map(k => !layers || layers.has(k.key)), [kinds, layers]);
+  const { pin: focusedPin, x: linkedX, y: linkedY } = readMapFocus(params, pinIndex, aliases, layers);
+  const sel = useMemo(() => focusedPin ? {
+    id: focusedPin[0], x: focusedPin[2], y: focusedPin[3], name: focusedPin[4],
+    ...(pinDetails?.id === focusedPin[0] ? pinDetails.data : {}), kind: focusedPin[1],
+  } : null, [focusedPin, pinDetails]);
+
+  const setOn = update => {
+    const values = update(on);
+    const keys = kinds.filter((_, i) => values[i]).map(k => k.key);
+    const next = writeMapLayers(params, keys, keys.length === kinds.length);
+    if (next.toString() !== params.toString()) setParams(next, { replace: true });
+  };
   const byKind = useMemo(() => pinData ? visiblePinGroups(pinData, on) : null, [pinData, on]);
   const aliasCounts = useMemo(() => {
     const counts = {};
@@ -229,21 +243,21 @@ export default function MapPage({ route }) {
   }, [schedule]);
 
   const select = useCallback((p, fly) => {
-    setSel({ id: p[0], kind: p[1], x: p[2], y: p[3], name: p[4] });
-    const alternative = aliasLayerIndex(kinds || [], aliases?.[p[0]]);
-    setOn((o) => (o && !o[p[1]] && !o[alternative] ? o.map((v, i) => (i === p[1] ? true : v)) : o));
-    setParams((prev) => { const n = new URLSearchParams(prev); n.set("pin", p[0]); n.delete("x"); n.delete("y"); return n; }, { replace: true });
-    if (fly) flyTo(p[2], p[3], Math.max(view.current.k, 14));
-    if (compactMap()) setPanel(false);
-    http.get(`/map/pins/${encodeURIComponent(p[0])}`)
-      .then((r) => setSel((s) => (s && s.id === p[0] ? { ...s, ...r.data, kind: p[1] } : s)))
-      .catch(() => {});
-  }, [flyTo, setParams, kinds, aliases]);
+    const next = selectMapPinUrl(params, p, kinds, aliases);
+    if (focusedPin === p) {
+      if (fly) flyTo(p[2], p[3], Math.max(view.current.k, 14));
+      if (compactMap()) setPanel(false);
+    } else {
+      skipFlight.current = fly ? null : p[0];
+    }
+    if (next.toString() !== params.toString()) setParams(next, { replace: true });
+  }, [params, kinds, aliases, focusedPin, flyTo, setParams]);
 
   const deselect = useCallback(() => {
-    setSel(null);
-    setParams((prev) => { const n = new URLSearchParams(prev); n.delete("pin"); return n; }, { replace: true });
-  }, [setParams]);
+    const next = new URLSearchParams(params);
+    next.delete("pin");
+    if (next.toString() !== params.toString()) setParams(next, { replace: true });
+  }, [params, setParams]);
 
   useEffect(() => {
     const el = wrap.current;
@@ -285,25 +299,29 @@ export default function MapPage({ route }) {
     if (document.fonts?.ready) document.fonts.ready.then(schedule);
   }, [geo]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // The URL is the source of truth for both links and browser history.
+  // Layer toggles leave the pin and camera alone unless a legacy alias changes identity.
   useEffect(() => {
-    if (!pinData || !geo || booted.current) return;
-    booted.current = true;
-    const want = readMapLayers(params);
-    setOn(pinData.kinds.map((kd) => (want ? want.has(kd.key) : true)));
-    const id = resolveMapPinId(params.get("pin"), want, pinData.aliases);
-    const p = id && pinData.pins.find((q) => q[0] === id);
-    if (p) select(p, true);
-    else if (params.get("x")) flyTo(Number(params.get("x")), Number(params.get("y")), fit.current * 7);
-  }, [pinData, geo]); // eslint-disable-line react-hooks/exhaustive-deps
+    if (!pinData || !geo) return;
+    if (focusedPin) {
+      if (skipFlight.current !== focusedPin[0]) flyTo(focusedPin[2], focusedPin[3], Math.max(view.current.k, 14));
+      if (compactMap()) setPanel(false);
+    } else if (linkedX !== null && linkedY !== null) {
+      const [minX, minY, maxX, maxY] = geo.bbox;
+      flyTo(clamp(linkedX, minX, maxX), clamp(linkedY, minY, maxY), fit.current * 7);
+    }
+    skipFlight.current = null;
+  }, [pinData, geo, focusedPin, linkedX, linkedY, flyTo]);
 
   useEffect(() => {
-    if (!on || !kinds) return;
-    const keys = kinds.filter((_, i) => on[i]).map((kd) => kd.key);
-    const all = keys.length === kinds.length;
-    const updated = writeMapLayers(params, keys, all);
-    if (updated.toString() === params.toString()) return;
-    setParams((prev) => writeMapLayers(prev, keys, all), { replace: true });
-  }, [on]); // eslint-disable-line react-hooks/exhaustive-deps
+    if (!focusedPin) return;
+    let active = true;
+    const id = focusedPin[0];
+    http.get(`/map/pins/${encodeURIComponent(id)}`)
+      .then(({ data }) => { if (active) setPinDetails({ id, data }); })
+      .catch(() => {});
+    return () => { active = false; };
+  }, [focusedPin]);
 
   useEffect(() => {
     live.current = { on, sel, done, groups: byKind, kinds, districts: geo?.districts };

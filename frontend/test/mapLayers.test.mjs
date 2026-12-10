@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readMapLayers, writeMapLayers, mapLayerHref, displayedPinKind, visiblePinGroups, aliasLayerIndex } from "../src/lib/mapLayers.mjs";
+import { readMapFocus, selectMapPinUrl, readMapLayers, writeMapLayers, mapLayerHref, displayedPinKind, visiblePinGroups, aliasLayerIndex } from "../src/lib/mapLayers.mjs";
 import { foundKey, completionFromIndex } from "../src/lib/pageIntelligence.mjs";
 
 test("legacy links include gear while new links can filter individually",()=>{
@@ -40,4 +40,52 @@ test("dive aliases remain the same marker and saved key in either layer", () => 
   assert.equal(aliasLayerIndex(data.kinds, data.aliases[sub[0]]), 0);
   assert.equal(aliasLayerIndex(data.kinds, data.aliases[galleon[0]]), -1);
   assert.equal(foundKey(data.kinds[sub[1]].key, sub[0]), "pin:x-easter-egg:easter-egg-058");
+});
+
+const bottle = ["message-bottle-002", 1, 347.2, 505.1, "Bottle 1"];
+const secondBottle = ["message-bottle-006", 1, 351, 508, "Bottle 5"];
+const aquatic = ["easter-egg-051", 2, 340, 577, "Aquatic Bone"];
+const levy = ["easter-egg-113", 2, 344, 585, "Leviathan"];
+const pinsById = new Map([bottle, secondBottle, aquatic, levy].map(pin => [pin[0], pin]));
+const kinds = [{ key: "underwater" }, { key: "bottle" }, { key: "x-easter-egg" }, { key: "parachute" }];
+const aliases = { [aquatic[0]]: { layer: "underwater" } };
+const focus = query => readMapFocus(new URLSearchParams(query), pinsById, aliases);
+
+test("each change of the shared link targets exactly the indicated marker", () => {
+  assert.equal(focus("pin=message-bottle-002&layers=bottle").pin, bottle);
+  assert.equal(focus("pin=message-bottle-006&layers=bottle").pin, secondBottle);
+  assert.equal(focus("pin=message-bottle-002&layers=bottle").pin, bottle);
+  assert.equal(focus("pin=not-a-pin").pin, null);
+  assert.equal(focus("layers=bottle").pin, null);
+});
+
+test("pin links win over coordinates; incomplete and non-finite coordinates are ignored", () => {
+  assert.deepEqual(focus("pin=message-bottle-002&x=0&y=500"), { pin: bottle, x: null, y: null });
+  assert.deepEqual(focus("x=0&y=500.5"), { pin: null, x: 0, y: 500.5 });
+  for (const q of ["x=&y=500", "x=300", "x=abc&y=500", "x=Infinity&y=500", "x=300&y=NaN"]) {
+    assert.deepEqual(focus(q), { pin: null, x: null, y: null }, q);
+  }
+});
+
+test("query changes resolve the legacy Aquatic Bone alias only on the underwater-only layer", () => {
+  assert.equal(focus("pin=easter-egg-113&layers=underwater").pin, aquatic);
+  assert.equal(focus("pin=easter-egg-113&layers=x-easter-egg").pin, levy);
+  assert.equal(focus("pin=easter-egg-113&layers=underwater,x-easter-egg").pin, levy);
+});
+
+test("a local selection retains filters, only adds a missing layer, and clears coordinate mode", () => {
+  const prior = new URLSearchParams("layers=parachute&layers_v=2&x=355&y=507&view=low");
+  const next = selectMapPinUrl(prior, bottle, kinds, aliases);
+  assert.deepEqual([...readMapLayers(next)], ["bottle", "parachute"]);
+  assert.equal(next.get("layers_v"), "2");
+  assert.equal(next.get("pin"), bottle[0]);
+  assert.equal(next.get("view"), "low");
+  assert.equal(next.get("x"), null);
+  assert.equal(next.get("y"), null);
+  assert.equal(prior.get("x"), "355");
+});
+
+test("local alias selection does not turn on the unrequested duplicate layer", () => {
+  assert.deepEqual([...readMapLayers(selectMapPinUrl("layers=underwater", aquatic, kinds, aliases))], ["underwater"]);
+  assert.equal(readMapLayers(selectMapPinUrl("", bottle, kinds, aliases)), null);
 });
