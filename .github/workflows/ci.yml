@@ -21,6 +21,7 @@ jobs:
       - name: Validate Python and catalogue data
         run: |
           python -m compileall -q backend tests
+          python -m unittest discover -s tests -p test_sss_intelligence.py
           python scripts/validate_data.py
           python scripts/export_static.py
       - name: Validate the separate Pages data candidate
