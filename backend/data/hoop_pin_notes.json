@@ -210,6 +210,12 @@
     "evidence": "gta6-basketball-035.webp"
   },
   {
+    "id": "basketball-036",
+    "name": "Hoop 65 - Vice-Dale County",
+    "description": "Stay at ground level in the small park by the High Tide Hotel poolside bar. The transparent backboard is along the path opposite the restrooms, with the hotel’s illuminated facade behind the basket.",
+    "evidence": "gta-6-basketball-hoop-50.jpg"
+  },
+  {
     "id": "basketball-037",
     "name": "Hoop 48 - Kelly County",
     "description": "The target is on a green painted court inside a high-walled compound. The square watchtower beyond the rim identifies this location; this is the Kelly County prison yard, not the separate Hamlet prison complex.",
@@ -478,6 +484,12 @@
     "name": "Hoop 22 - Vice-Dale County",
     "description": "The pole sits on the brick drive directly in front of the mansion's arched garage bays. From the middle of the drive the light-coloured backboard lines up between the dark doors.",
     "evidence": "gta6-basketball-081.webp"
+  },
+  {
+    "id": "basketball-082",
+    "name": "Hoop 16 - Vice-Dale County",
+    "description": "This is the northeastern of the two baskets in the western yards of Hamlet Prison. Use the yard closest to the long block shown east of the marker; the other western-yard basket is Hoop 15.",
+    "evidence": "gta-6-basketball-hoop-97.jpg"
   },
   {
     "id": "basketball-083",

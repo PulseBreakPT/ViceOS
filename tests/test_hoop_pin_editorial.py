@@ -17,8 +17,8 @@ class HoopPinEditorialTests(unittest.TestCase):
         self.assertEqual(len(baseline), 100)
         self.assertEqual(set(self.pins), set(baseline))
         notes = {r["id"]: r for r in self.rows}
-        self.assertEqual(len(notes), 98)
-        self.assertEqual(set(baseline) - set(notes), {"basketball-082", "basketball-036"})
+        self.assertEqual(len(notes), 100)
+        self.assertEqual(set(baseline), set(notes))
         for key, pin in self.pins.items():
             for field in ("name", "x", "y", "kind", "type"):
                 self.assertEqual(pin[field], baseline[key][field])
@@ -34,7 +34,7 @@ class HoopPinEditorialTests(unittest.TestCase):
         pins = copy.deepcopy(list(self.pins.values()))
         next(pin for pin in pins if pin["id"] == self.rows[0]["id"])["description"] = "Already reviewed."
         before = copy.deepcopy(pins)
-        self.assertEqual(len(add_hoop_notes(pins)), 98)
+        self.assertEqual(len(add_hoop_notes(pins)), 100)
         self.assertEqual(pins, before)
 
     def test_exact_identity_and_source_reject_bad_batch_atomically(self):

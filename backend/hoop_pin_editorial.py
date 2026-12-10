@@ -7,11 +7,13 @@ DATA = Path(__file__).parent / "data" / "hoop_pin_notes.json"
 OGM_REVISION = "e91031995f3057fe850b88e31cf71dabf270fcef"
 OGM_FRAMES = f"https://github.com/fbritoferreira/gta6/blob/{OGM_REVISION}/public/screenshots/"
 POWERPYX_FRAMES = "https://www.powerpyx.com/wp-content/uploads/"
-# Close in-game maps for two ends of the overpass courts and the named hangar shot.
+# Individually matched frames where the map pack could not distinguish the basket.
 POWERPYX_BY_PIN = {
     "basketball-055": "gta-6-basketball-hoop-37.jpg",
     "basketball-056": "gta-6-basketball-hoop-38.jpg",
     "basketball-006": "gta-6-basketball-hoop-82.jpg",
+    "basketball-036": "gta-6-basketball-hoop-50.jpg",
+    "basketball-082": "gta-6-basketball-hoop-97.jpg",
 }
 
 
@@ -19,7 +21,7 @@ def hoop_evidence(key, filename):
     if key in POWERPYX_BY_PIN and filename == POWERPYX_BY_PIN[key]:
         return {"name": "PowerPyx · In-game hoop location", "url": POWERPYX_FRAMES + filename}
     expected = f"gta6-{key}.webp" if key != "basketball-090" else f"{key}.webp"
-    if key not in {"basketball-055", "basketball-056"} and filename == expected:
+    if key not in POWERPYX_BY_PIN and filename == expected:
         return {"name": "Open GTA 6 Map · Gameplay reference", "url": OGM_FRAMES + filename}
     raise ValueError(f"Unverified hoop evidence: {key}")
 

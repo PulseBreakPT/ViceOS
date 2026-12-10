@@ -1,0 +1,608 @@
+[
+  {
+    "id": "card-americas-next-top-hooker-018",
+    "name": "America's Next Top Hooker card: Skyla",
+    "description": "Look inside the room lit by the pink and purple signs. The card prompt appears near the chairs under the window, on the same side of the room as the neon-lit seating.",
+    "evidence": "gta6-card-americas-next-top-hooker-018.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-028",
+    "name": "America's Next Top Hooker card: Diego (Standard)",
+    "description": "Look just inside the open doorway with the metal railing visible outside. The pickup spot is by the wall on the room side of the threshold, not out on the landing.",
+    "evidence": "gta6-card-americas-next-top-hooker-028.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-029",
+    "name": "America's Next Top Hooker card: Angel (Silver)",
+    "description": "Use the printed name to check the pickup: the reference shows ANGEL across the lower half of the card face. The close-up identifies the card artwork, but does not show its approach or container.",
+    "evidence": "gta6-card-americas-next-top-hooker-029.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-030",
+    "name": "America's Next Top Hooker card: Boris (Silver)",
+    "description": "Check the foot of the rust-stained wall next to the thin black pole. The pickup prompt is low against the concrete strip, by the bags rather than higher up on the wall.",
+    "evidence": "gta6-card-americas-next-top-hooker-030.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-031",
+    "name": "America's Next Top Hooker card: Boris (Gold)",
+    "description": "Look on the small exterior landing beside the warning-marked door. The rail and the heap of broken concrete off to one side distinguish this landing from the other entrances.",
+    "evidence": "gta6-card-americas-next-top-hooker-031.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-032",
+    "name": "America's Next Top Hooker card: Beverly (Silver)",
+    "description": "Inside, find the wooden shelving stacked with boxes. The interaction point is by the shelves at the side of the room, not by the lit machine deeper inside.",
+    "evidence": "gta6-card-americas-next-top-hooker-032.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-033",
+    "name": "America's Next Top Hooker card: Boris (Bronze)",
+    "description": "Check the cluttered floor at the foot of the steps. The useful landmarks are the plain white wall and the pink packaging on the floor, not the door on the landing above.",
+    "evidence": "gta6-card-americas-next-top-hooker-033.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-034",
+    "name": "America's Next Top Hooker card: Angel (Gold)",
+    "description": "Look along the upper terrace beside its patterned metal rail. The pickup prompt is on the terrace side with the red-tiled roofs in view, not on the roofs themselves.",
+    "evidence": "gta6-card-americas-next-top-hooker-034.webp"
+  },
+  {
+    "id": "card-americas-next-top-hooker-035",
+    "name": "America's Next Top Hooker card: Kalisha (Silver)",
+    "description": "At this shoreline spot, aim the light low across the sand. The reference shows the pickup area on the beach with open water ahead, rather than in a dock building.",
+    "evidence": "gta6-card-americas-next-top-hooker-035.webp"
+  },
+  {
+    "id": "card-backyard-wrestling-002",
+    "name": "Backyard Wrestling card: Axel Hughes",
+    "description": "The reference is the collection screen, not a pickup photo. It shows Axel Hughes with one arm raised in the ring, framed by a blue border with white stars; use that artwork to distinguish this card in the collection.",
+    "evidence": "card-backyard-wrestling-002.webp"
+  },
+  {
+    "id": "card-backyard-wrestling-005",
+    "name": "Backyard Wrestling card: BAM Shovel",
+    "description": "Inside the small wood-panelled room, check beside the padded armchair nearest the window. The card prompt is low next to the seat, across the room from the CRT television.",
+    "evidence": "gta6-card-backyard-wrestling-005.webp"
+  },
+  {
+    "id": "card-backyard-wrestling-016",
+    "name": "Backyard Wrestling card: Danny McLean",
+    "description": "Search the gravel by the scattered blue containers. The gameplay reference pairs the outdoor ground-level pickup with a Backyard Wrestling card thumbnail and shows the card was collected at that outdoor spot.",
+    "evidence": "gta6-card-backyard-wrestling-016.webp"
+  },
+  {
+    "id": "card-delights-006",
+    "name": "Delights card: Cleo",
+    "description": "Check the wooden walkway immediately beside the grey siding. The overhead view shows a yellow box and a red round object right at the corner, below the raised part of the deck.",
+    "evidence": "card-delights-006.webp"
+  },
+  {
+    "id": "card-ed-comics-023",
+    "name": "Ed Comics Universe card: Diagnosis (Pink)",
+    "description": "Follow the exterior metal stair to the grated landing above the road. The pickup prompt is beside the railing, at the edge facing out towards the street.",
+    "evidence": "gta6-card-ed-comics-023.webp"
+  },
+  {
+    "id": "card-ed-comics-025",
+    "name": "Ed Comics Universe card: Side Effect (Pink)",
+    "description": "Look for the rounded green kiosk with the large yellow design across its side. The reference faces the closed serving hatch, so start on the public-facing side rather than searching behind the building.",
+    "evidence": "gta6-card-ed-comics-025.webp"
+  },
+  {
+    "id": "card-ed-comics-027",
+    "name": "Ed Comics Universe card: Ratface (Gold)",
+    "description": "Climb to the grated platform that overlooks the green helipad. Use the curved guardrail and broad view of the buildings below to confirm that you are on the upper level, not beside the helipad.",
+    "evidence": "gta6-card-ed-comics-027.webp"
+  },
+  {
+    "id": "card-ed-comics-028",
+    "name": "Ed Comics Universe card: MR.I (Orange)",
+    "description": "From the flat rooftop, find the folding chair next to the short parapet. The prompt sits beside that chair, with the road and parked vehicles on the far side of the low wall.",
+    "evidence": "gta6-card-ed-comics-028.webp"
+  },
+  {
+    "id": "card-ed-comics-029",
+    "name": "Ed Comics Universe card: Rightwing (Silver)",
+    "description": "Go to the purple-lit corner where the hexagonal floor ends. The prompt appears beside the low square stand near the doorway, away from the pipes along the far wall.",
+    "evidence": "gta6-card-ed-comics-029.webp"
+  },
+  {
+    "id": "card-ed-comics-030",
+    "name": "Ed Comics Universe card: MR.I (Light Blue)",
+    "description": "On the wooden boardwalk, follow the rail to the round bin. The prompt is on the deck above the marshy ground, not down among the reeds.",
+    "evidence": "gta6-card-ed-comics-030.webp"
+  },
+  {
+    "id": "card-ed-comics-031",
+    "name": "Ed Comics Universe card: Femi-Nemesis (Silver)",
+    "description": "Inside the narrow room, check the dresser with the bottles and flowers. The prompt is over the furniture beside the green wall, not at the door behind the player.",
+    "evidence": "gta6-card-ed-comics-031.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-008",
+    "name": "Legends of Ratface card: Ratster",
+    "description": "Check the concrete at the foot of the railing by the blue folding chair. The card prompt is on the upper surface beside the chair; the green-lit space beyond the rail is only a landmark.",
+    "evidence": "gta6-card-legends-of-ratface-008.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-028",
+    "name": "The Legends of Ratface card: Illuminaughty (Maroon)",
+    "description": "On the paved area under the purple-and-yellow sign, find the little garden gnome. The nearby overturned chair is an extra landmark for the ground-level spot.",
+    "evidence": "gta6-card-legends-of-ratface-028.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-030",
+    "name": "The Legends of Ratface card: Todd (Maroon)",
+    "description": "In the screened sitting area, check the small wood table beside the blue sofa. The reference shows the table against the mesh wall, not out in the yard beyond it.",
+    "evidence": "gta6-card-legends-of-ratface-030.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-031",
+    "name": "The Legends of Ratface card: Captain Krueks (Purple)",
+    "description": "Look outside the mint-green building at the white door. The wooden chair on one side and the small plant on the other distinguish this entrance from the rest of the exterior.",
+    "evidence": "gta6-card-legends-of-ratface-031.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-032",
+    "name": "The Legends of Ratface card: iFred (Purple)",
+    "description": "Inside the dim room, follow the wall beneath the small high window. The prompt is next to the clutter and furniture on the right, with the bright opening behind it.",
+    "evidence": "gta6-card-legends-of-ratface-032.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-033",
+    "name": "The Legends of Ratface card: Ratface (Purple)",
+    "description": "Look at the low red bench in the landscaped gravel bed. The prompt is beside the bench behind the row of spiky plants, with tree trunks marking the edge of the bed.",
+    "evidence": "gta6-card-legends-of-ratface-033.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-034",
+    "name": "The Legends of Ratface card: Diddler (Blue)",
+    "description": "Head into the narrow gap between the graffiti-painted surfaces. The reference puts the pickup on the dirt floor just around the painted corner, rather than outside the passage.",
+    "evidence": "gta6-card-legends-of-ratface-034.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-035",
+    "name": "The Legends of Ratface card: Disastrous Duo (Purple)",
+    "description": "At the small wooden viewing deck, check the corner of the rail facing the water. A pale box on the planks marks the spot in the night-time reference.",
+    "evidence": "gta6-card-legends-of-ratface-035.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-036",
+    "name": "The Legends of Ratface card: Swallow (Maroon)",
+    "description": "Use the covered walkway to reach the lift doors. The spot is by the doors between the open railing on one side and the brightly lit wall on the other.",
+    "evidence": "gta6-card-legends-of-ratface-036.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-038",
+    "name": "The Legends of Ratface card: Silver Age Betrayal (Blue)",
+    "description": "In the room with mustard-yellow walls, look below the round clock between the framed pictures. The red door and blue chair are on opposite sides of this pickup area.",
+    "evidence": "gta6-card-legends-of-ratface-038.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-039",
+    "name": "The Legends of Ratface card: Wokester (Maroon)",
+    "description": "In the tiled interior, check the small drawer unit beside the propped-up sign. The prompt is on the unit, with the stacked boxes behind it.",
+    "evidence": "gta6-card-legends-of-ratface-039.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-021",
+    "name": "Liberty City Penetrators card: Wenyen Deng (Standard)",
+    "description": "Find the opening in the corrugated-metal wall with a red hand truck leaning nearby. The reference places the pickup area just inside the dark opening rather than outside the siding.",
+    "evidence": "gta6-card-liberty-city-penetrators-021.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-022",
+    "name": "Liberty City Penetrators card: D'Angelou Miles (Standard)",
+    "description": "Use the covered deck beside the water. Look by the dark sofa on the planks; the blue chairs sit closer to the rail overlooking the canal.",
+    "evidence": "gta6-card-liberty-city-penetrators-022.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-023",
+    "name": "Liberty City Penetrators card: Lamont Berry (Standard)",
+    "description": "Check the front of the light-coloured refrigerator in the corner. The collectible prompt is over the upper door among the magnets, under the small containers on top.",
+    "evidence": "gta6-card-liberty-city-penetrators-023.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-024",
+    "name": "Liberty City Penetrators card: Rion Yapa (Bright Orange)",
+    "description": "Follow the waterside paving to the metal ladder that drops from the concrete edge. The reference places the pickup beside the ladder landing, not down in the water.",
+    "evidence": "gta6-card-liberty-city-penetrators-024.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-025",
+    "name": "Liberty City Penetrators card: Demario Richardson (Bronze)",
+    "description": "Check the low boxes in front of the metal storage racks. The shelving wraps around the yellow room; the prompt is near the corner, below the larger stacked cartons.",
+    "evidence": "gta6-card-liberty-city-penetrators-025.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-026",
+    "name": "Liberty City Penetrators card: Demario Richardson (Silver)",
+    "description": "On the exterior paving, look below the exposed pipework beside the narrow door. The annotated reference marks the base of the wall, not the top of the adjacent utility fittings.",
+    "evidence": "gta6-card-liberty-city-penetrators-026.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-027",
+    "name": "Liberty City Penetrators card: Alexander Avain (Bright Orange)",
+    "description": "Look against the wall below the barred window on the shadowed walkway. The low pile of objects beside the plain door marks the spot shown in the reference.",
+    "evidence": "gta6-card-liberty-city-penetrators-027.webp"
+  },
+  {
+    "id": "card-liberty-city-penetrators-029",
+    "name": "Liberty City Penetrators card: Rion Yapa (Navy Blue)",
+    "description": "Check beside the blue chair in front of the white double doors. The painted red cross is further left; the pickup is at the other end of the doorway.",
+    "evidence": "gta6-card-liberty-city-penetrators-029.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-014",
+    "name": "Liberty City Swingers card: Lalo Velasco (Gold)",
+    "description": "The card close-up shows Lalo Velasco printed beneath an illustration of players. Use the name and the gold-bordered face to check your collection; this frame does not establish a route to the pickup.",
+    "evidence": "gta6-card-liberty-city-swingers-014.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-021",
+    "name": "Liberty City Swingers card: Mario Rugama (Deep Red)",
+    "description": "Check the box attached to the wall at the foot of the fixed ladder. You are on the paved level with the road and railings in sight; the reference does not require climbing the ladder.",
+    "evidence": "gta6-card-liberty-city-swingers-021.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-022",
+    "name": "Liberty City Swingers card: Christian Freeman (Deep Red)",
+    "description": "Follow the tiled walkway along the glass-panel railing. Check the end of the row of low metal units nearest the bin, beside the bright yellow strip.",
+    "evidence": "gta6-card-liberty-city-swingers-022.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-023",
+    "name": "Liberty City Swingers card: Juan Carlos Garcia (Standard)",
+    "description": "Look beside the black bench against the stone wall with the large circular emblem. The green street sign is on the sidewalk side of the same spot.",
+    "evidence": "gta6-card-liberty-city-swingers-023.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-024",
+    "name": "Liberty City Swingers card: Christian Freeman (Navy Blue)",
+    "description": "Check the foot of the short exterior steps, beside the low ledge under the wall. The planter above the ledge marks the corner; the prompt is below it.",
+    "evidence": "gta6-card-liberty-city-swingers-024.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-025",
+    "name": "Liberty City Swingers card: Lalo Velasco (Silver)",
+    "description": "Look on the raised terrace with the wooden chair and the white door. The prompt is over the short dividing wall between the sitting area and the doorway.",
+    "evidence": "gta6-card-liberty-city-swingers-025.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-026",
+    "name": "Liberty City Swingers card: Duke King (Silver)",
+    "description": "Inside the yellow room, look at the office printer between two desks. The books and binders help distinguish this corner from the nearby seating.",
+    "evidence": "gta6-card-liberty-city-swingers-026.webp"
+  },
+  {
+    "id": "card-liberty-city-swingers-027",
+    "name": "Liberty City Swingers card: Mario Rugama (Navy Blue)",
+    "description": "Check the worktop under the dark window. Look near the water bottle, away from the boxes on the floor and the green stool below the counter.",
+    "evidence": "gta6-card-liberty-city-swingers-027.webp"
+  },
+  {
+    "id": "card-liberty-city-wrath-003",
+    "name": "Liberty City Wrath card: Armando Ibarra Jr.",
+    "description": "Use the room with broad windows facing the water. The spot is on the right end of the long counter next to the laptops and smaller equipment.",
+    "evidence": "gta6-card-liberty-city-wrath-003.webp"
+  },
+  {
+    "id": "card-liberty-city-wrath-005",
+    "name": "Liberty City Wrath card: Thien Trinh (Silver)",
+    "description": "On the wooden porch, check the table behind the square upright. The rail and the light from the yard mark this as the outside sitting area, not the room through the window.",
+    "evidence": "card-liberty-city-wrath-005.webp"
+  },
+  {
+    "id": "card-liberty-city-wrath-017",
+    "name": "Liberty City Wrath card: Bruce Goosen (Standard)",
+    "description": "Look on the shoe rack against the white wall, by the red hat. The blue floor and the row of shoes distinguish it from the other furniture in the room.",
+    "evidence": "gta6-card-liberty-city-wrath-017.webp"
+  },
+  {
+    "id": "card-liberty-city-wrath-022",
+    "name": "Liberty City Wrath card: B'ryan Barnett (Bronze)",
+    "description": "On the roof, find the small table next to the red structure with the plain metal door. The marked spot is by the table legs, clear of the large curved vents behind it.",
+    "evidence": "gta6-card-liberty-city-wrath-022.webp"
+  },
+  {
+    "id": "card-liberty-city-wrath-024",
+    "name": "Liberty City Wrath card: James Bowery (Navy Blue)",
+    "description": "Inside the room with curtained windows, check the long upholstered seat. The card prompt is above the cushions instead of on the floor by the plant.",
+    "evidence": "gta6-card-liberty-city-wrath-024.webp"
+  },
+  {
+    "id": "card-liberty-city-wrath-025",
+    "name": "Liberty City Wrath card: Christian Yee (Silver)",
+    "description": "Use the red steps through the bleachers. Check the seating alongside the steps, below the yellow signs fixed to the upper railing.",
+    "evidence": "gta6-card-liberty-city-wrath-025.webp"
+  },
+  {
+    "id": "card-liberty-city-wrath-028",
+    "name": "Liberty City Wrath card: Tayson Briggs (Standard)",
+    "description": "On the roof terrace, look by the small table and chair behind the turquoise parapet. The lower rooftops are visible over the parapet, with the pickup prompt on the terrace side.",
+    "evidence": "gta6-card-liberty-city-wrath-028.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-022",
+    "name": "Los Santos Corkers card: Samuel Buono (Navy Blue)",
+    "description": "Check the wooden bench on the raised porch. The small garden ornament beside the bench and the railing around the deck distinguish it from the outdoor steps.",
+    "evidence": "gta6-card-los-santos-corkers-022.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-023",
+    "name": "Los Santos Corkers card: Jonah Clemmons (Deep Red)",
+    "description": "Look at the square table with matching green seats on the tiled patio. The card prompt is over the table next to the patterned concrete screen.",
+    "evidence": "gta6-card-los-santos-corkers-023.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-024",
+    "name": "Los Santos Corkers card: Jonah Clemmons (Silver)",
+    "description": "Check the narrow corner just inside the room by the white door. The prompt is between the small pale shelving and the dark appliance, not out in the hall.",
+    "evidence": "gta6-card-los-santos-corkers-024.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-025",
+    "name": "Los Santos Corkers card: Terrence Jackson (Silver)",
+    "description": "Look just inside the corrugated shed, opposite the stacked crates. The green bags on the floor and grey case near the entrance mark the part of the shed shown.",
+    "evidence": "gta6-card-los-santos-corkers-025.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-026",
+    "name": "Los Santos Corkers card: Si-Woo Choo (Standard)",
+    "description": "From outside, follow the low brick frontage to the painted sign panel. The prompt is by the panel at the corner, not above it on the wall.",
+    "evidence": "gta6-card-los-santos-corkers-026.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-027",
+    "name": "Los Santos Corkers card: Samuel Buono (Deep Red)",
+    "description": "On the covered brick walkway, stay on the side with the city view. The pickup spot is by the grating along the paving, before the bin and caution sign.",
+    "evidence": "gta6-card-los-santos-corkers-027.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-029",
+    "name": "Los Santos Corkers card: Terrence Jackson (Deep Red)",
+    "description": "Use the paved poolside strip beside the white loungers. Check the chair nearest the pool steps rather than searching in the water or beyond the fence.",
+    "evidence": "gta6-card-los-santos-corkers-029.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-030",
+    "name": "Los Santos Corkers card: Carlos Larios (Bronze)",
+    "description": "Find the little group of supplies against the dark corrugated wall. Look around the loose blue chair and the cooler on the paving, away from the open edge of the lot.",
+    "evidence": "gta6-card-los-santos-corkers-030.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-031",
+    "name": "Los Santos Corkers card: Jonah Clemmons (Navy Blue)",
+    "description": "On the striped paved strip, check the two folding chairs outside the grey service door. The pickup area is directly beside the chairs at wall level.",
+    "evidence": "gta6-card-los-santos-corkers-031.webp"
+  },
+  {
+    "id": "card-los-santos-corkers-032",
+    "name": "Los Santos Corkers card: Miguel Ayala (Standard)",
+    "description": "Look by the square post of the low stone wall. The picnic tables are behind it and the dark wooden porch is off to one side; stay at the wall rather than entering the porch.",
+    "evidence": "gta6-card-los-santos-corkers-032.webp"
+  },
+  {
+    "id": "card-los-santos-panic-005",
+    "name": "Los Santos Panic card: Jackson Belton",
+    "description": "Use the PANIC header and the name strip at the bottom of the card face to recognise this set entry. The gameplay still shows the card in hand in daylight, not the container it came from.",
+    "evidence": "gta6-card-los-santos-panic-005.webp"
+  },
+  {
+    "id": "card-los-santos-panic-018",
+    "name": "Los Santos Panic card: Nikkander Orlov (Yellow)",
+    "description": "At the small purple-lit house, look along the white porch railing beside the screened door. The pickup area is on the covered front porch, not further into the yard.",
+    "evidence": "gta6-card-los-santos-panic-018.webp"
+  },
+  {
+    "id": "card-los-santos-panic-020",
+    "name": "Los Santos Panic card: Carl Camp (Standard)",
+    "description": "On the exterior metal stair, check the grated landing alongside the wire mesh. The pickup prompt is near the dark bags at the corner, not at street level.",
+    "evidence": "gta6-card-los-santos-panic-020.webp"
+  },
+  {
+    "id": "card-los-santos-panic-021",
+    "name": "Los Santos Panic card: Damarion Carter (Purple)",
+    "description": "In the small porch corner, look on the plastic table between the chairs. The green rail behind the table marks the outside edge of the spot.",
+    "evidence": "gta6-card-los-santos-panic-021.webp"
+  },
+  {
+    "id": "card-los-santos-panic-022",
+    "name": "Los Santos Panic card: Chibuike Bello (Silver)",
+    "description": "Check along the decorated roof rail, beside the folding chair and dark bag. The yellow panels and view over the edge place the spot on the exposed upper deck.",
+    "evidence": "gta6-card-los-santos-panic-022.webp"
+  },
+  {
+    "id": "card-los-santos-panic-024",
+    "name": "Los Santos Panic card: Terrance Ericks (Gold)",
+    "description": "Use the gravel-surfaced rooftop with the pale green trim. The prompt is beside the striped folding chair and cooler, on the inner side of the shallow roof edge.",
+    "evidence": "gta6-card-los-santos-panic-024.webp"
+  },
+  {
+    "id": "card-los-santos-panic-025",
+    "name": "Los Santos Panic card: Jakob Markic (Purple)",
+    "description": "Check the bench on the tiled walkway beside the dark bin. The large blue information panel is on the same walkway but the pickup is at the bench, not at the sign.",
+    "evidence": "gta6-card-los-santos-panic-025.webp"
+  },
+  {
+    "id": "card-los-santos-panic-026",
+    "name": "Los Santos Panic card: Damarion Carter (Yellow)",
+    "description": "Look down the narrow metal walkway overlooking the parking spaces. The prompt is by the equipment inside the rail, above the vehicles rather than between them.",
+    "evidence": "gta6-card-los-santos-panic-026.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-015",
+    "name": "Los Santos Pounders card: Dravy Mease (Silver)",
+    "description": "Check the floor at the outer end of the recessed balcony. The bright white railing in the dark opening distinguishes this spot from the enclosed corridor behind it.",
+    "evidence": "gta6-card-los-santos-pounders-015.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-016",
+    "name": "Los Santos Pounders card: Randolph Topolski (Gold)",
+    "description": "Look at the white folding chair against the concrete wall. The prompt appears at seat level, with the loose papers at the chair rather than on a separate table.",
+    "evidence": "gta6-card-los-santos-pounders-016.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-017",
+    "name": "Los Santos Pounders card: Zander Paton (Standard)",
+    "description": "Check the low concrete wall alongside the steps. The card prompt is on its top edge by the drink containers, directly above the blue-and-white cooler.",
+    "evidence": "gta6-card-los-santos-pounders-017.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-020",
+    "name": "Los Santos Pounders card: Rider Butler (Silver)",
+    "description": "On the pavement, check the foot of the wall-mounted phone between the dark windows and the green door. The pickup spot is on the building side of the coloured kerb.",
+    "evidence": "gta6-card-los-santos-pounders-020.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-021",
+    "name": "Los Santos Pounders card: Benjamin Quintana (Standard)",
+    "description": "On the outside walkway, look just past the brick post at the barred window. The prompt is at that window beside the gate, rather than in the open grass.",
+    "evidence": "gta6-card-los-santos-pounders-021.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-023",
+    "name": "Los Santos Pounders card: Sione Apa (Yellow)",
+    "description": "Find the screened door on the wooden porch. The card prompt is at deck level between that door and the row of old metal containers by the siding.",
+    "evidence": "gta6-card-los-santos-pounders-023.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-024",
+    "name": "Los Santos Pounders card: Maximus Goldbart (Deep Red)",
+    "description": "Look on the patterned square table against the plain wall. The green seats and the parked car alongside the pad distinguish this small outdoor nook.",
+    "evidence": "gta6-card-los-santos-pounders-024.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-025",
+    "name": "Los Santos Pounders card: Tyson Brooks (Standard)",
+    "description": "Inside the kitchen, check the cluttered worktop close to the sink. The white upper cabinets and the window over the other end of the counter mark the correct side.",
+    "evidence": "gta6-card-los-santos-pounders-025.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-026",
+    "name": "Los Santos Pounders card: Rider Butler (Bronze)",
+    "description": "The artwork has a black-and-white player image, a vertical UNBREAKABLE title and a signature. Use those marks to distinguish the Rider Butler card shown here; the close-up does not establish a pickup route.",
+    "evidence": "gta6-card-los-santos-pounders-026.webp"
+  },
+  {
+    "id": "card-right-wing-025",
+    "name": "Right Wing: America's Hero card: The Educated Woman (Blue)",
+    "description": "Check the cramped office desk next to the window. The card prompt is over the keyboard area beside the telephone and trays, not on the filing cabinet below.",
+    "evidence": "gta6-card-right-wing-025.webp"
+  },
+  {
+    "id": "card-right-wing-027",
+    "name": "Right Wing: America's Hero card: Flamer (Blue)",
+    "description": "On the wooden deck, check the inside corner of the rail facing the water. In the night reference the prompt is above the boards with the water immediately beyond the railing.",
+    "evidence": "gta6-card-right-wing-027.webp"
+  },
+  {
+    "id": "card-right-wing-028",
+    "name": "Right Wing: America's Hero card: Right Wing's Truck (Red)",
+    "description": "Check the card face for the red frame and the truck illustration. The reference shows this variant after pickup and does not establish a different route from the other truck cards.",
+    "evidence": "gta6-card-right-wing-028.webp"
+  },
+  {
+    "id": "card-right-wing-029",
+    "name": "Right Wing: America's Hero card: Great Uncle Sam (Red)",
+    "description": "Inside the small bathroom, look down between the toilet and the sink unit. The reference shows the collectible on the tiled floor rather than in either fixture.",
+    "evidence": "gta6-card-right-wing-029.webp"
+  },
+  {
+    "id": "card-right-wing-030",
+    "name": "Right Wing: America's Hero card: President Blunt (White)",
+    "description": "Check the low area below the serving hatch in the vivid green wall. The prompt is at the base of the frontage, near the pipes, not inside the stall.",
+    "evidence": "gta6-card-right-wing-030.webp"
+  },
+  {
+    "id": "card-right-wing-031",
+    "name": "Right Wing: America's Hero card: Right Wing's Truck (White)",
+    "description": "Find the dark sofa in front of the porch lattice. The pickup prompt is on the seating by the crates, not on the steps up to the screened room.",
+    "evidence": "gta6-card-right-wing-031.webp"
+  },
+  {
+    "id": "card-right-wing-032",
+    "name": "Right Wing: America's Hero card: They (Blue)",
+    "description": "Check the front of the magnet-covered refrigerator. The wall clock and noticeboard frame it on either side, with the prompt on the upper part of the fridge.",
+    "evidence": "gta6-card-right-wing-032.webp"
+  },
+  {
+    "id": "card-right-wing-034",
+    "name": "Right Wing: America's Hero card: They (Red)",
+    "description": "Use the small grated exterior landing above the lot. The reference places the spot within the railing beside the bundled material, with the coloured bins visible below.",
+    "evidence": "gta6-card-right-wing-034.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-015",
+    "name": "Vice City Club De Fútbol card: Leon Correo (Gold)",
+    "description": "The inspection frame shows the gold border around a player in a pale blue shirt and a signature panel below. It distinguishes the gold Leon Correo artwork, not the location of the pickup.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-015.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-019",
+    "name": "Vice City Club De Fútbol card: Badge (Bronze)",
+    "description": "Look down by the pale bag at the base of the wall. The gameplay prompt is low against the blue-and-green wall, alongside the end of the wooden seat.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-019.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-020",
+    "name": "Vice City Club De Fútbol card: Oskar Wolff (Dusty Pink)",
+    "description": "Inside the utility room, find the noticeboard just above the water dispenser. The card prompt is beside the papers on the board, near the containers stacked below.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-020.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-022",
+    "name": "Vice City Club De Fútbol card: Emma Croydon (Gold)",
+    "description": "Take the ground-level path through the concrete structure. Check the wall by the red fixture before the open area and distant stairs; the prompt is on the lower level.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-022.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-023",
+    "name": "Vice City Club De Fútbol card: Badge (Gold)",
+    "description": "Look on the lower shelf of the wooden unit beside the television. The prompt sits among the books, below the small round decoration.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-023.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-025",
+    "name": "Vice City Club De Fútbol card: Anne Florence (Dusty Pink)",
+    "description": "Check the covered marina frontage by the AQUAJET sign. The open stair is alongside the landing; the reference faces towards the moorings from underneath the deck.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-025.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-026",
+    "name": "Vice City Club De Fútbol card: Ellie Burke (Dusty Pink)",
+    "description": "On the paved exterior strip, look at the long bench immediately below the barred window. The prompt is along the seat, on the building side of the path.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-026.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-027",
+    "name": "Vice City Club De Fútbol card: Oskar Wolff (Silver)",
+    "description": "Check the planted corner beside the exterior stair. The spot is below the horizontal metal railing and next to the paving, not on the street above the retaining wall.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-027.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-028",
+    "name": "Vice City Club De Fútbol card: Badge (Dusty Pink)",
+    "description": "In the dark room with the framed posters, check the small table between the seating and the dresser. The bottles and lamp distinguish the table from the larger furniture.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-028.webp"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-030",
+    "name": "Vice City Club De Fútbol card: Renata Vasquez (Teal)",
+    "description": "Inside the corrugated enclosure, check the low dark corner beneath the wooden bracing. The prompt is next to the small crossed frame, not outside in the bright yard.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-030.webp"
+  },
+  {
+    "id": "card-vice-city-flamingos-001",
+    "name": "Vice City Flamingos card: Bill Norton (Standard)",
+    "description": "The Bill Norton card shows an infielder in a ready position, with a circular Flamingos mark at the bottom. This is an artwork reference, not a landmark for finding the pickup.",
+    "evidence": "card-vice-city-flamingos-001.webp"
+  },
+  {
+    "id": "card-vice-city-flamingos-004",
+    "name": "Vice City Flamingos card: Julian Cruz (Bronze)",
+    "description": "Inside the wood-panelled room, check the upper shelf above the laundry basket. The prompt is beside the books and hanging clothes, off the narrow passage.",
+    "evidence": "card-vice-city-flamingos-004.webp"
+  }
+]
