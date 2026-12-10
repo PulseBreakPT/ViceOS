@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ev-charger-027",
+    "name": "Electric Vehicle Charger",
+    "note": "The charging bay is set against the side of the turquoise Food Mart near the roll-up door. Look beside the shop instead of between the fuel pumps.",
+    "frame": "gta6-ev-charger-027.webp"
+  },
+  {
+    "id": "ev-charger-038",
+    "name": "Electric Vehicle Charger",
+    "note": "The charging stalls are inside the car park, against a wall with square ventilation openings and yellow bay signs. Look for the wall behind the green spaces.",
+    "frame": "gta6-ev-charger-038.webp"
+  },
+  {
+    "id": "ev-charger-039",
+    "name": "Electric Vehicle Charger",
+    "note": "The large number 2 and the gridded window openings identify this covered parking level. Check the parking deck if the surface road looks empty.",
+    "frame": "gta6-ev-charger-039.webp"
+  },
+  {
+    "id": "ev-charger-041",
+    "name": "Electric Vehicle Charger",
+    "note": "The green parking bays sit inside the garage, between thick concrete columns. Follow the painted bays rather than looking for a standalone forecourt.",
+    "frame": "gta6-ev-charger-041.webp"
+  },
+  {
+    "id": "ev-charger-043",
+    "name": "Electric Vehicle Charger",
+    "note": "In the underground car park, look across the turning lane to the row against the far wall. The charger is not at the entrance ramp.",
+    "frame": "gta6-ev-charger-043.webp"
+  },
+  {
+    "id": "ev-charger-047",
+    "name": "Electric Vehicle Charger",
+    "note": "The covered parking row has a numbered column marked 1 close to the chargers. Use the sign to distinguish this spot from the other garage-level pins.",
+    "frame": "gta6-ev-charger-047.webp"
+  },
+  {
+    "id": "ev-charger-053",
+    "name": "Electric Vehicle Charger",
+    "note": "The chargers stand outside the lit storefront, along the edge with a large $1 panel. That panel is a visual landmark, not a quoted charging price.",
+    "frame": "gta6-ev-charger-053.webp"
+  },
+  {
+    "id": "ev-charger-056",
+    "name": "Electric Vehicle Charger",
+    "note": "A long sequence of charging posts runs into the covered parking area. Look along the length of the row instead of stopping at the first pillar.",
+    "frame": "gta6-ev-charger-056.webp"
+  },
+  {
+    "id": "ev-charger-057",
+    "name": "Electric Vehicle Charger",
+    "note": "Look for three charging posts against the wall with the blue horizontal stripe. The posts are grouped on one side of the covered parking area.",
+    "frame": "gta6-ev-charger-057.webp"
+  },
+  {
+    "id": "ev-charger-060",
+    "name": "Electric Vehicle Charger",
+    "note": "Two charging bays sit in a recess between concrete garage columns. The opening is inside the garage, so check the row of interior stalls first.",
+    "frame": "gta6-ev-charger-060.webp"
+  },
+  {
+    "id": "ev-charger-075",
+    "name": "Electric Vehicle Charger",
+    "note": "The posts face an open paved lot, with low buildings behind a fence in the background. Use the row on the parking side as the landmark.",
+    "frame": "gta6-ev-charger-075.webp"
+  },
+  {
+    "id": "ev-charger-076",
+    "name": "Electric Vehicle Charger",
+    "note": "Two chargers sit side by side beneath the elevated roadway; another kind of fixture stands beside them. Look under the road deck, not on it.",
+    "frame": "gta6-ev-charger-076.webp"
+  },
+  {
+    "id": "ev-charger-077",
+    "name": "Electric Vehicle Charger",
+    "note": "For the north-side power plant marker, look for the open-air charging row beside the fence. The southern lot has its own marked rows.",
+    "frame": "gta6-ev-charger-077.webp"
+  },
+  {
+    "id": "ev-charger-078",
+    "name": "Electric Vehicle Charger",
+    "note": "Look for the row with the large tanks behind it, at the north edge of the power plant’s southern lot. It is separate from the north-side fence marker.",
+    "frame": "gta6-ev-charger-078.webp"
+  },
+  {
+    "id": "ev-charger-079",
+    "name": "Electric Vehicle Charger",
+    "note": "The east end of the power plant’s southern lot has a long line of charging posts bordering the fence. Industrial structures and chimneys rise behind it.",
+    "frame": "gta6-ev-charger-079.webp"
+  },
+  {
+    "id": "ev-charger-080",
+    "name": "Electric Vehicle Charger",
+    "note": "This marker is on the west side of the power plant’s southern lot. The archived view shows an outdoor row of posts with palms and a road behind it.",
+    "frame": "gta6-ev-charger-080.webp"
+  },
+  {
+    "id": "ev-charger-084",
+    "name": "Electric Vehicle Charger",
+    "note": "Look below the arch and balconies for the charging stalls. The frame establishes the entrance-side landmark but does not show who can use the spaces.",
+    "frame": "gta6-ev-charger-084.webp"
+  },
+  {
+    "id": "ev-charger-087",
+    "name": "Electric Vehicle Charger",
+    "note": "The charging point is beside the fuel canopy, not on the fuel island itself. Check for the separate electric charging hardware at the edge of the forecourt.",
+    "frame": "gta6-ev-charger-087.webp"
+  },
+  {
+    "id": "ev-charger-089",
+    "name": "Electric Vehicle Charger",
+    "note": "Look for the outdoor bay alongside a timber rail, with trees beyond it. This is a separate map marker from the ReVolt America row farther north.",
+    "frame": "gta6-ev-charger-089.webp"
+  },
+  {
+    "id": "ev-charger-090",
+    "name": "ReVolt America Electric Charging Station",
+    "note": "At this ReVolt America marker, the outdoor posts follow the curved edge of the paved lot. GTA Town indexes this charging location under Bonanza.",
+    "frame": "gta6-ev-charger-090.webp"
+  },
+  {
+    "id": "ev-charger-101",
+    "name": "EV Charger: Ambrosia #2",
+    "note": "The nighttime reference puts the posts at the corner of a green-trimmed fuel forecourt. Check the edge of the paved lot rather than the centre of the canopy.",
+    "frame": "gta6-ev-charger-101.webp"
+  },
+  {
+    "id": "ev-charger-102",
+    "name": "EV Charger: Millport",
+    "note": "Two charging posts line the grassy verge at this Millport point. They are at the edge of the parking surface, not against a shop wall.",
+    "frame": "gta6-ev-charger-102.webp"
+  },
+  {
+    "id": "ev-charger-114",
+    "name": "EV Charger: Leonard County #3",
+    "note": "The Putt Holes frontage is the identifying cue at this Leonard County marker. Look outside the building rather than inside the attraction.",
+    "frame": "gta6-ev-charger-114.webp"
+  },
+  {
+    "id": "ev-charger-117",
+    "name": "EV Charger: Belville #5",
+    "note": "The Belville shopping sign marks the approach; the vehicle loading area helps distinguish this side of the complex from the customer-facing entrances.",
+    "frame": "gta6-ev-charger-117.webp"
+  }
+]
