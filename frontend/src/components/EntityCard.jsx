@@ -5,7 +5,7 @@ import { Lock, MapPin } from "lucide-react";
 import { cat, entityPath } from "@/lib/categories";
 import { fmtDate } from "@/lib/api";
 import { usePrefs } from "@/lib/store";
-import { Bars, CompareButton, FavButton, Img, Tile } from "@/components/kit";
+import { CompareButton, FavButton, Img, Tile } from "@/components/kit";
 import { CheatCode } from "@/components/CheatCode";
 
 const GRADE = { Platinum: "#dfe7f5", Gold: "#f6c453", Silver: "#c3cbd6", Bronze: "#cf8f63" };
@@ -81,7 +81,6 @@ export const EntityCard = ({ e, layout }) => {
     : e.category === "missions" ? [facets.type, e.subtitle].filter(Boolean).join(" · ")
     : facets.class || facets.type || facets.grade || (L === "cheats" ? e.subtitle : c.one);
   const subtitle = e.category === "characters" || e.category === "news" || e.category === "missions" || e.subtitle === eyebrow ? null : e.subtitle;
-  const hasStats = c.stats?.some(([key]) => e.stats?.[key] != null);
   const actions = <>{compare ? <CompareButton entity={e} /> : <span aria-hidden="true" />}{fav}</>;
 
   return (
@@ -96,7 +95,6 @@ export const EntityCard = ({ e, layout }) => {
         <CheatCode extra={e.extra} platform={prefs.platform} testid={`cheat-code-${e.slug}`} />
       </> : <>
         {e.summary && !compare && <p className="sm soft line-clamp-2 m-0 universal-card__summary">{e.summary}</p>}
-        {hasStats && <div className="universal-card__stats"><Bars stats={e.stats} defs={c.stats} compact /></div>}
         {(e.count != null || e.map || e.record || GRADE[facets.grade] || (e.category === "missions" && facets.protagonist && facets.protagonist !== "Unknown")) && (
           <div className="universal-card__facts">
             {GRADE[facets.grade] && <span className="chip"><i className="dot" style={{ background: GRADE[facets.grade] }} />{facets.grade}</span>}
