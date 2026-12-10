@@ -1,3 +1,4 @@
+import { routeOfficialArt, officialRef } from "@/lib/officialMedia";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronDown, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
@@ -82,7 +83,7 @@ const Features = ({ off }) => (
       ["/locations/region", "Discover", "Leonida", off.home.cards?.leonida],
     ].map(([path, label, title, art]) => (
       <Link key={path} to={path}>
-        <Img src={art || off.home.hero} w={960} alt="" />
+        <Img src={routeOfficialArt({path, section: path === "/media" ? "creators" : path === "/more/characters" ? "story" : "map", entity: path === "/more/characters" ? "characters" : undefined}) || art || off.home.hero} w={960} alt="" />
         <span className="story-tiles__go"><ArrowRight aria-hidden="true" /></span>
         <span className="d4">{label}</span>
         <span className="d2">{title}</span>
@@ -107,7 +108,7 @@ const Synopsis = ({ home }) => (
   <section className="section wrap">
     <Reveal as="article" className="card home-feature" data-testid="home-synopsis">
       <div className="home-feature__art" data-testid="home-synopsis-art">
-        <Img src={home.synopsis_bg} w={1920} alt="Official artwork from the world of Grand Theft Auto VI" />
+        <Img src={officialRef("jason_and_lucia_01_landscape") || home.synopsis_bg} w={1920} alt="Official artwork from the world of Grand Theft Auto VI" />
       </div>
       <div className="home-feature__copy">
         <p className="d4">The story</p>

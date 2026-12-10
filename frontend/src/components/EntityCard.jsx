@@ -1,3 +1,4 @@
+import { entityOfficialImage } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
 import { cheatUnlock } from "@/lib/cheatUnlocks";
 import { Link } from "react-router-dom";
@@ -44,6 +45,7 @@ export function CatalogueCard({ name, image, icon, eyebrow, subtitle, masked = f
 
 export const EntityCard = ({ e, layout }) => {
   const c = cat(e.category);
+  const image = entityOfficialImage(e);
   const L = layout || c.layout;
   const [prefs] = usePrefs();
   const id = `${e.category}-${e.slug}`;
@@ -88,8 +90,8 @@ export const EntityCard = ({ e, layout }) => {
       <article className="card card--hover vehicle-card" data-testid={`card-${id}`}>
         <TierBadge entity={e} className="entity-tier-badge--corner" />
         <div className="card__media vehicle-card__media">
-          {e.image && !e.masked
-            ? <Img key={e.image} src={e.image} w={720} alt={e.name} className="absolute inset-0" />
+          {image && !e.masked
+            ? <Img key={image} src={image} w={720} alt={e.name} className="absolute inset-0" />
             : <Tile icon={c.icon} />}
         </div>
         <div className="vehicle-card__body">
@@ -122,10 +124,11 @@ export const EntityCard = ({ e, layout }) => {
   const actions = <>{compare ? <CompareButton entity={e} /> : <span aria-hidden="true" />}{fav}</>;
 
   return (
-    <CatalogueCard name={e.name} image={e.image} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
+    <CatalogueCard name={e.name} image={image} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
       masked={e.masked} testId={`card-${id}`} link={link} actions={actions} badge={<TierBadge entity={e} className="entity-tier-badge--corner" />}
       className={`catalogue-card--paired ${L === "cheats" ? "universal-card--cheat" : ""}`}>
       {L === "cheats" ? <CheatFields e={e} platform={prefs.platform} /> : <>
+        {e.category === "weapons" && image?.startsWith("viceos-official:") && <p className="xs mute m-0">Official edition imagery</p>}
         {e.summary && !compare && <p className="sm soft line-clamp-2 m-0 universal-card__summary">{e.summary}</p>}
         {(e.count != null || e.map || e.record || GRADE[facets.grade] || (e.category === "missions" && facets.protagonist && facets.protagonist !== "Unknown")) && (
           <div className="universal-card__facts">

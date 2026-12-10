@@ -1,3 +1,4 @@
+import { localMedia } from "./officialMedia";
 import axios from "axios";
 import useSWR from "swr";
 import { collectCatalogue } from "./siteIntelligence.mjs";
@@ -14,6 +15,8 @@ export const useApi = (path, opts) =>
 const RS = "https://www.rockstargames.com";
 export const rs = (src, w = 1280) => {
   if (!src) return null;
+  const local = localMedia(src, w);
+  if (local) return local;
   if (src.startsWith("http")) return src;
   return /\.(svg|mp3|mp4)$/.test(src) ? `${RS}${src}` : `${RS}${src}?akim=1&imdensity=1&imwidth=${w}`;
 };

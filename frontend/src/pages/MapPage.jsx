@@ -1,3 +1,4 @@
+import { routeBannerArt, localMedia } from "@/lib/officialMedia";
 import { AQUATIC_PIN, aliasLayerIndex, displayedPinKind, readMapFocus, readMapLayers, selectMapPinUrl, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -506,6 +507,7 @@ export default function MapPage({ route }) {
         aria-label={`${route.title} of Leonida. Drag to pan, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom.${is3d ? " Hold Shift and drag, or press Q, E, R and F, to rotate and tilt." : ""} Use the search field to find a pin by name.`}
         onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onKeyDown={onKey} onContextMenu={(e) => is3d && e.preventDefault()}
         onDoubleClick={(e) => zoomAt(...local(e), view.current.k * 1.8)} />
+      {routeBannerArt(route) && <div className="map-official-banner" aria-hidden="true" style={{ "--scene": `url("${localMedia(routeBannerArt(route), 1600)}")` }} />}
       {(!geo || !pinData) && <div className="map__loading" data-testid="map-loading"><p className="d4">Loading the map…</p></div>}
 
       <div className="map__tools">

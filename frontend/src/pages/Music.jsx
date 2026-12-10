@@ -1,3 +1,4 @@
+import { PageHead } from "@/components/Page";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { RecordSections } from "@/components/Record";
 import { useState } from "react";
@@ -89,19 +90,14 @@ export default function Music({ route }) {
   const tracks = all ? filtered : filtered.slice(0, 12);
   return (
     <div data-testid="music-page">
-      <header className="hero hero--short">
-        <div className="hero__media"><Img src={off.home.cards.music_hero} w={1920} alt="" eager className="w-full h-full" /></div>
-        <div className="hero__veil" />
-        <div className="wrap w-full pb-[calc(var(--u)*12)] pt-[calc(var(--header-h)+var(--u)*20)]">
-          <p className="d4 rise">Story · Music</p>
-          <h1 className="d1 rise mt-3" style={{ "--i": 1 }} data-testid="page-title">{route.title}</h1>
-          <p className="lead rise mt-[calc(var(--u)*5)] max-w-[28ch]" style={{ "--i": 2 }}>Station previews, the album tracklist and the original score — all from Rockstar's official pages.</p>
-          <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*7)] rise" style={{ "--i": 3 }}>
+      <div className="wrap page-head">
+        <PageHead route={route} lead="Station previews, the album tracklist and the original score — all from Rockstar's official pages.">
+          <div className="flex flex-wrap justify-center gap-3 mt-[calc(var(--u)*7)]">
             <Link to="/music/songs" className="btn" data-testid="music-songs-link">Every song</Link>
             <Link to="/music/artists" className="btn btn--ghost" data-testid="music-artists-link">Every artist</Link>
           </div>
-        </div>
-      </header>
+        </PageHead>
+      </div>
 
       <div className="wrap">
         <section className="section" data-testid="music-radio">

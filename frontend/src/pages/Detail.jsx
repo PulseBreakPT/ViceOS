@@ -1,3 +1,4 @@
+import { entityOfficialGallery, entityOfficialImage, mergeOfficialGallery, routeBannerArt } from "@/lib/officialMedia";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
@@ -77,7 +78,8 @@ export default function Detail({ route, category, slug, dynamic }) {
     `/catalog/${category}/${encodeURIComponent(slug)}?spoilers=${prefs.spoilers}`,
     { keepPreviousData: false },
   );
-  const e = data?.entity?.slug === slug && data.entity.category === category ? data.entity : null;
+  const rawEntity = data?.entity?.slug === slug && data.entity.category === category ? data.entity : null;
+  const e = rawEntity ? {...rawEntity, image: entityOfficialImage(rawEntity)} : null;
   usePage(e ? (dynamic ? e.name : route.title) : null, e?.extra?.theme || route.theme);
   const home = dynamic ? route.path : catalogPath(category);
 
@@ -102,7 +104,7 @@ export default function Detail({ route, category, slug, dynamic }) {
 
   if (category === "characters" && !e.masked) {
     const record = orderCategoryRecord(data.record, category);
-    const images = e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [];
+    const images = mergeOfficialGallery(e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [], entityOfficialGallery(e));
     const sections = (record?.sections || []).filter(s => prefs.spoilers || !s.spoiler).map(s => ({ ...s, blocks: s.blocks.filter(b => b.t === "p") })).filter(s => s.blocks.length);
     const relations = new Map();
     if (prefs.spoilers) {
@@ -143,6 +145,7 @@ export default function Detail({ route, category, slug, dynamic }) {
     );
   }
 
+  const pageBanner = !dynamic ? routeBannerArt(route) : null;
   const size = e.name.length <= 14 ? "d1" : e.name.length <= 30 ? "d2" : "d3";
   const rec = e.masked ? null : orderCategoryRecord(recordForSpoilerPreference(data.record, prefs.spoilers), category);
   const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
@@ -156,7 +159,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   const fields = (e.fields || []).filter(([label]) => !(rec?.liveEditorialFields || []).includes(label));
   const quickFields = vehicle ? fields.filter(([label, value]) => QUICK_FIELD.test(label) && value != null && value !== "") : [];
   const technicalFields = vehicle ? fields.filter((field) => !quickFields.includes(field)) : fields;
-  const gallery = vehicle ? rec?.gallery || [] : [];
+  const gallery = vehicle ? mergeOfficialGallery(rec?.gallery || [], entityOfficialGallery(e)) : [];
   const overviewSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) === 0) : [];
   const mainSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) > 0 && vehicleRank(s.title) < 9) : [];
   const finalSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) >= 9) : [];
@@ -240,6 +243,7 @@ export default function Detail({ route, category, slug, dynamic }) {
     </details>
   ) : null;
   const leadBlock = ["cheats", "radio", "news", "guides", "locations", "outfits"].includes(category);
+  const locationGallery = ["locations", "shops", "clothing", "weapons"].includes(category) && !e.masked ? entityOfficialGallery(e).filter(im => !rec?.gallery?.some(g => rs(typeof g === "string" ? g : g.src, 960) === rs(im.src, 960)) && (category === "weapons" || rs(e.image, 960) !== rs(im.src, 960))) : [];
   const cover = !e.masked && !block && !rec?.gallery?.length && e.image;
   const hasSidebar = Boolean(vehicle || (block && specs) || facets.length || links.length || areas.length || e.masked);
   const lane = vehicle ? (
@@ -293,6 +297,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
       </section>
     )}
+    {locationGallery.length > 0 && <section className="grid gap-3" aria-label="Official subject gallery"><h2 className="h3">Official screenshots</h2><Gallery images={locationGallery} id="location-local-gallery" /><p className="xs mute">{category === "weapons" ? "Official edition imagery depicts the personalized variants; some screenshots show both variants. " : ""}Images © Rockstar Games</p></section>}
     {cover && <div className="card"><div className="card__media aspect-[16/10]"><Img src={e.image} w={1280} alt={e.name} className="absolute inset-0 w-full h-full object-contain" /></div></div>}
     {leadBlock && block}
     {weapon && hasStats && (
@@ -309,8 +314,8 @@ export default function Detail({ route, category, slug, dynamic }) {
 
   return (
     <article data-testid="detail-page">
-      <header className="wrap page-head head"
-        style={!e.masked && e.image ? { "--scene": `url("${rs(e.image, 1280)}")` } : undefined}>
+      <header className={`wrap page-head head${pageBanner ? " official-media-head" : ""}`}
+        style={pageBanner ? { "--scene": `url("${rs(pageBanner, 1600)}")` } : undefined}>
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
         <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
         <div className="flex items-start justify-between gap-3 mt-[calc(var(--u)*3)]"><h1 className={`${size} max-w-[18ch] min-w-0`} data-testid="detail-title">{e.name}</h1><TierBadge entity={e} large /></div>

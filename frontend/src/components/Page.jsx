@@ -1,3 +1,4 @@
+import { routeBannerArt } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Fragment } from "react";
@@ -22,12 +23,13 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
   const garageArt = route.section === "garage" && official?.gallery?.find(
     shot => shot.officialMediaId === "vi_downloads_screenshots_jason_and_lucia_20"
   )?.src;
-  const backdrop = garageArt || official?.home?.cards?.[backdrops[route.section] || "leonida"];
+  const localScene = tail ? null : routeBannerArt(route);
+  const backdrop = tail ? null : localScene || garageArt || official?.home?.cards?.[backdrops[route.section] || "leonida"];
   const text = title || route.title;
   const size = text.length <= 14 ? "d1" : text.length <= 30 ? "d2" : "d3";
   const blurb = lead === false ? null : lead || route.blurb;
   return (
-    <header className="head" style={backdrop ? { "--scene": `url("${rs(backdrop, 1440)}")` } : undefined} data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
+    <header className={`head${backdrop ? " official-media-head" : ""}`} style={backdrop ? { "--scene": `url("${rs(backdrop, 1440)}")` } : undefined} data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
       <Crumbs items={[...crumbsFor(route, Boolean(tail)), ...(tail ? [[tail]] : [])]} />
       <h1 className={`${size} head__title split`} data-testid="page-title">
         {text.split(/\s+/).filter(Boolean).map((word, i) => <Fragment key={i}><span className="w"><span style={{ "--w": i }}>{word}</span></span>{" "}</Fragment>)}{count != null && <span className="count count--lg align-top ml-3" data-testid="page-count">{count.toLocaleString()}</span>}
