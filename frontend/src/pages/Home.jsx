@@ -73,7 +73,7 @@ const Figures = ({ meta }) => (
     {[["vehicles", "Vehicles"], ["weapons", "Weapons"], ["missions", "Missions"], [null, "Map pins"]].map(([k, label], i) => (
       <Reveal key={label} delay={i * 0.06} className="card p-[calc(var(--u)*5)]">
         <Link to={k ? catalogPath(k) : "/map"} className="card__link" aria-label={label} data-testid={`home-figure-${k || "pins"}`} />
-        <span className="d2 grad-text"><CountUp value={k ? meta.counts[k] : meta.pins} /></span>
+        <span className="d2 grad-text">{Number.isFinite(k ? meta.counts[k] : meta.pins) ? <CountUp value={k ? meta.counts[k] : meta.pins} /> : <span aria-label="Count unavailable">–</span>}</span>
         <span className="sm soft mt-2">{label}</span>
       </Reveal>
     ))}

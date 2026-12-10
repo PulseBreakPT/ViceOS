@@ -47,17 +47,27 @@ export const Lightbox = ({ images, index, onIndex, onCloseAutoFocus }) => {
   );
 };
 
-export const Gallery = ({ images, id = "gallery", cols = "grid-cols-2 lg:grid-cols-3", feature = true }) => {
+export const Gallery = ({ images, id = "gallery", cols = "grid-cols-2 lg:grid-cols-3", feature = true, editorial = false }) => {
   const [index, setIndex] = useState(null);
   const imageFocus = useDialogReturnFocus();
   const list = images.map((im) => (typeof im === "string" ? { src: im, alt: "" } : im));
   return (
     <>
-      <div className={`grid gap-[calc(var(--u)*3)] ${cols}`} data-testid={id}>
+      <div className={`grid ${editorial ? "media-editorial-grid" : "gap-[calc(var(--u)*3)]"} ${cols}`} data-testid={id}>
         {list.map((im, i) => (
-          <button key={im.src} type="button" className={`shot ${feature && i % 5 === 0 ? "col-span-2" : ""}`} onClick={(event) => { imageFocus.remember(event.currentTarget); setIndex(i); }} aria-haspopup="dialog"
+          <button key={im.src} type="button" className={editorial ? "media-editorial-card" : `shot ${feature && i % 5 === 0 ? "col-span-2" : ""}`} onClick={(event) => { imageFocus.remember(event.currentTarget); setIndex(i); }} aria-haspopup="dialog"
             aria-label={`Open image ${i + 1}${im.mediaTitle || im.alt ? `: ${im.mediaTitle || im.alt}` : ""}`} data-testid={`${id}-item-${i}`}>
-            <Img src={im.src} w={feature && i % 5 === 0 ? 1280 : 720} alt={im.caption || im.alt} className="w-full h-full object-cover" />
+            {editorial ? (
+              <>
+                <span className="media-editorial-card__image">
+                  <Img src={im.src} w={960} alt={im.caption || im.alt} className="w-full h-full object-cover" />
+                </span>
+                <span className="media-editorial-card__body">
+                  <span className="media-editorial-card__title">{im.mediaTitle || im.alt || `Screenshot ${i + 1}`}</span>
+                  {im.mediaWidth && im.mediaHeight && <span className="media-editorial-card__meta">{im.mediaWidth} × {im.mediaHeight}</span>}
+                </span>
+              </>
+            ) : <Img src={im.src} w={feature && i % 5 === 0 ? 1280 : 720} alt={im.caption || im.alt} className="w-full h-full object-cover" />}
           </button>
         ))}
       </div>
