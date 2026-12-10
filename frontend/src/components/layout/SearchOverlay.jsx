@@ -1,3 +1,4 @@
+import { rankedRouteSearch } from "@/lib/siteIntelligence.mjs";
 import { TierBadge } from "@/components/TierBadge";
 import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -25,10 +26,10 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
     return () => clearTimeout(t);
   }, [q]);
   const active = term.length >= 2;
-  const { data, isLoading } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
-  const results = active && data?.q === term ? data : null;
+  const { data, isLoading,error,mutate } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
+  const results = active && data?.q?.trim().toLowerCase() === term.trim().toLowerCase() ? data : null;
   const needle = term.toLowerCase();
-  const pages = active && m ? m.routes.filter((r) => r.path !== "/" && `${r.title} ${r.blurb || ""}`.toLowerCase().includes(needle)).sort((a, b) => a.title.toLowerCase().indexOf(needle) - b.title.toLowerCase().indexOf(needle)).slice(0, 8) : [];
+  const pages = active && m ? rankedRouteSearch(m.routes,term,8,prefs.spoilers) : [];
   const commands = [
     [`Spoilers: ${prefs.spoilers ? "hide" : "show"}`, "spoilers", () => setPrefs({ spoilers: !prefs.spoilers })],
     [`Motion: turn ${prefs.motion ? "off" : "on"}`, "motion", () => setPrefs({ motion: !prefs.motion })],
@@ -124,7 +125,8 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                 )}
               </div>
             )}
-            {active && !results && isLoading && <p className="soft mt-[calc(var(--u)*10)]" data-testid="search-loading">Searching…</p>}
+            {active && error && <p className="sm soft mt-4" role="alert">Database search unavailable. <button className="chip" onClick={()=>mutate()}>Retry</button></p>}
+            {active && !results && isLoading && !error && <p className="soft mt-[calc(var(--u)*10)]" data-testid="search-loading">Searching…</p>}
             {empty && <p className="lead mt-[calc(var(--u)*10)] [overflow-wrap:anywhere]" data-testid="search-empty">Nothing in the companion matches “{term}”.</p>}
             {results && results.total > 0 && (
               <div className="mt-[calc(var(--u)*8)]" data-testid="search-results">
