@@ -3,28 +3,76 @@
   "title": "Creator Guides",
   "summary": "How to credit the sources behind anything you take from the companion.",
   "status": "live",
-  "updated": null,
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Crediting data",
+      "heading": "Credit is not permission",
+      "status": "official",
       "body": [
-        "Statistics for vehicles, weapons, cheats, trophies, missions and challenges in a video or stream: credit “Source: gtatown.com”.",
-        "Map positions: credit “Open GTA 6 Map (fbritoferreira), CC BY 4.0”."
-      ],
-      "links": []
-    },
-    {
-      "heading": "Official media",
-      "body": [
-        "Screenshots, artwork, trailers and audio previews belong to Rockstar Games. Follow Rockstar's own policy for using its media in videos and streams."
+        "When displaying licensed GTA Town data on a website, link the visible credit to each original record, not just the home page. Its website licence also rules out redistributing a standalone dataset. Check the original terms before using it in a different format: a source label is not a general permission."
       ],
       "links": [
         [
-          "Rockstar Games — Grand Theft Auto VI",
-          "https://www.rockstargames.com/VI"
+          "GTA Town: website data licence",
+          "https://gtatown.com/licence/data"
+        ],
+        [
+          "Data licence and credits",
+          "/licence/data"
+        ]
+      ]
+    },
+    {
+      "heading": "Keep a small source record for every asset",
+      "status": "official",
+      "body": [
+        "For a community map diagram, record the contributor, the specific data licence and your adaptation. For a screenshot or trailer, record its publisher and original page. These are separate rights; one licence does not stand in for the other."
+      ],
+      "links": [
+        [
+          "GTADB data licence",
+          "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA"
+        ],
+        [
+          "Rockstar Support: posting game material",
+          "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+        ],
+        [
+          "Find publisher artwork",
+          "/creators/graphics"
+        ]
+      ]
+    },
+    {
+      "heading": "Start from the publisher’s posting policy",
+      "status": "official",
+      "body": [
+        "Rockstar distinguishes fan gameplay clips from other uses and reserves its ability to remove material. Linking to a native Rockstar release keeps the source with the clip. Review the specific policy before uploading someone else’s media or using it to promote a project."
+      ],
+      "links": [
+        [
+          "Rockstar Support: posting game material",
+          "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+        ],
+        [
+          "Find official video and footage",
+          "/creators/footage"
         ]
       ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "GTA Town: website data licence",
+      "url": "https://gtatown.com/licence/data"
+    },
+    {
+      "name": "GTADB data licence",
+      "url": "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA"
+    },
+    {
+      "name": "Rockstar Support: posting game material",
+      "url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+    }
+  ]
 }

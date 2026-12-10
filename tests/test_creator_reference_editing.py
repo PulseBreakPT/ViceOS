@@ -1,0 +1,36 @@
+from urllib.parse import urlsplit
+import unittest
+
+import sitemap
+
+
+class CreatorReferenceEditingTests(unittest.TestCase):
+    def setUp(self):
+        self.routes = {r["path"]: r for r in sitemap.ROUTES}
+
+    def test_existing_creative_pages_are_not_mislabeled_tools(self):
+        paths = ("/creators/photo-studio", "/creators/footage", "/creators/graphics")
+        for path in paths:
+            route = self.routes[path]
+            self.assertEqual(route["template"], "sheet")
+            p = sitemap.load_page(route)
+            self.assertEqual(p["path"], path)
+            self.assertEqual(len(p["sections"]), 3)
+            external = {s["url"] for s in p["sources"]}
+            for s in p["sections"]:
+                self.assertTrue(s["body"] and external.intersection(url for _, url in s["links"]))
+                for _, url in s["links"]:
+                    self.assertTrue(url.startswith("https://") or urlsplit(url).path in self.routes)
+        photo = sitemap.load_page(self.routes[paths[0]])
+        self.assertIn("not an editor that accepts uploads", str(photo))
+
+    def test_current_display_and_image_licenses_are_kept_separate(self):
+        data = sitemap.load_page(self.routes["/licence/data"])
+        self.assertNotIn("currently exports catalogue data", str(data))
+        self.assertIn("rather than bundled", str(data))
+        self.assertIn("Material Symbols", str(data))
+        self.assertIn("https://www.apache.org/licenses/LICENSE-2.0", str(data))
+        phone = sitemap.load_page(self.routes["/guides/phone-apps"])
+        self.assertEqual(len(phone["sections"]), 4)
+        self.assertEqual([x["heading"].split(":")[0] for x in phone["sections"][:3]],
+                         ["BuckMe", "RydeMe", "WAiNK"])
