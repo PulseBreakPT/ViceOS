@@ -6,9 +6,9 @@ import { PageHead, RouteCard } from "@/components/Page";
 export default function Hub({ route }) {
   usePage(route.title, route.theme);
   const m = useManifest();
-  const sec = m.sectionById[route.section];
-  const own = sec.hub === route.path ? sec.routes.filter((p) => p !== route.path) : route.children || [];
-  const items = [...new Set([...own, ...(route.related || [])])].map((p) => m.byPath[p]).filter(Boolean);
+  const sec = m?.sectionById[route.section];
+  const own = sec?.hub === route.path ? sec.routes.filter((p) => p !== route.path) : route.children || [];
+  const items = [...new Set([...own, ...(route.related || [])])].filter(p=>p!==route.path).map((p) => m?.byPath[p]).filter(Boolean);
   const live = items.filter((r) => r.status !== "sheet");
   const open = items.filter((r) => r.status === "sheet");
   const lead = live.filter((r) => r.count != null).slice(0, 4);
