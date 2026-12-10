@@ -2,7 +2,7 @@
 export const textKey = value => String(value ?? "").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
 const aliases = {cars:"vehicle",car:"vehicle",automobiles:"vehicle",automobile:"vehicle",vehicles:"vehicle",guns:"weapon",gun:"weapon",weapons:"weapon",achievements:"trophy",achievement:"trophy",trophies:"trophy",outfits:"clothing",outfit:"clothing",cash:"money",collectables:"collectible",collectibles:"collectible",collectable:"collectible",options:"settings"};
 const words = s => textKey(s).split(" ").filter(Boolean);
-const expand = s => words(s).map(w=>aliases[w]||w).join(" ");
+const canonical = w => Object.prototype.hasOwnProperty.call(aliases,w)?aliases[w]:w;
 function oneEdit(a,b) {
   if(a===b)return true;
   if(Math.abs(a.length-b.length)>1)return false;
@@ -17,7 +17,7 @@ function oneEdit(a,b) {
 export function fuzzyTitle(query,title) {
   const q=words(query),t=words(title);
   if(!q.length||q.length>8||!t.length)return -1;
-  const eq=(x,y)=>x===y||expand(x)===expand(y);
+  const eq=(x,y)=>canonical(x)===canonical(y);
   if(q.every(x=>t.some(y=>eq(x,y))))return 5;
   if(q.every(x=>t.some(y=>eq(x,y)||(x.length>=4&&y.length>=4&&oneEdit(x,y)))))return 6;
   return -1;
@@ -35,7 +35,7 @@ export function pagePolicy(route,slug) {
   const template=route?.template||"unknown";
   const intent=slug?"dossier":groups[template]||(template.startsWith("game-")?"game":"reference");
   return {intent, density:["editorial","dossier","reference"].includes(intent)?"reading":"adaptive",
-    banner:!slug&&intent!=="map", media: ["catalogue","media","dossier"].includes(intent)?"responsive":"standard"};
+    banner:!slug, media: ["catalogue","media","dossier"].includes(intent)?"responsive":"standard"};
 }
 export function titleSize(title) {
   const s=String(title||"").trim();
