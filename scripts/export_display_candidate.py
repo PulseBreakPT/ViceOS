@@ -94,6 +94,8 @@ def write_base(out):
     apply_racing_notes(pins)
     from kenton_dive_notes import apply_dive_field_notes
     apply_dive_field_notes(pins)
+    from vehicle_request_guides import apply_request_pin_notes
+    apply_request_pin_notes(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -179,6 +181,8 @@ def prepare(out):
     add_racing_editorial(dossiers)
     from kenton_dive_notes import add_dive_dossiers
     add_dive_dossiers(dossiers)
+    from vehicle_request_guides import add_request_dossier_notes
+    add_request_dossier_notes(dossiers)
     write(out, "records", dossiers)
 
 

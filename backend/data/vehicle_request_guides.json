@@ -1,0 +1,582 @@
+{
+  "dossiers": [
+    {
+      "id": "vehicles/granforma-zorrusso",
+      "title": "Randy’s opening assignment",
+      "source": "randy",
+      "seconds": 0,
+      "note": "The Zorrusso is the opening Randy delivery in Clonin’ Keys, Makin’ Gs. The story records that delivery before the standalone Wish List is available, so do not treat the first roster entry as a second Zorrusso you must go out and find.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/pegassi-vitello",
+      "title": "Waning Sands request",
+      "source": "randy",
+      "seconds": 105,
+      "note": "The introductory request pairs this model with a mansion on the southeastern end of Waning Sands. That assignment is separate from the reported raceway sightings. The in-game Reminders entry is the place to check whether the request is already active.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/pegassi-infernus-96",
+      "title": "The Crosstown request",
+      "source": "randy",
+      "seconds": 164,
+      "note": "Randy’s request points to the Infernus in the Crosstown impound parking structure, rather than to an ordinary traffic sighting. The car is shown on an upper level. Check the on-screen model rather than confusing it with the Gold Rope edition.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/buckingham-windsor-drop",
+      "title": "A convertible on the Wish List",
+      "source": "randy",
+      "seconds": 232,
+      "note": "The Bayside showroom west of Dynamix Fitness supplies a documented Randy delivery example for the Windsor Drop. Compare the convertible name on the inspection card: a Jubilee from the same showroom fills a different request.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/pegassi-toros",
+      "title": "A showroom sighting, not a request-only spawn",
+      "source": "randy",
+      "seconds": 281,
+      "note": "PowerPyx shows a Toros in the middle of three Southside display buildings. VGC recorded it in Downtown traffic as well. If you need the model for Randy, treat the showroom as one lead rather than the only place the in-game list can be filled.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/pegassi-tempesta",
+      "title": "Two different Tempesta leads",
+      "source": "randy",
+      "seconds": 328,
+      "note": "Randy’s reported tip is near Lake Tallaloko, while the filmed independent pickup is on Vespucci Island. Do not expect both marks to describe the same driveway, or mistake the separate report for an extra Tempesta objective.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/ascot-paragon",
+      "title": "Mansion request and showroom example",
+      "source": "randy",
+      "seconds": 365,
+      "note": "A Randy tip places a Paragon near a mansion in the Belville area. The clip instead documents a Bayside display car west of Dynamix Fitness. Both refer to the Paragon model; the showroom clip is not a map match for the mansion request.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/buckingham-jubilee",
+      "title": "Check the model inside the Bayside showroom",
+      "source": "randy",
+      "seconds": 463,
+      "note": "The footage distinguishes the Jubilee by the front desk from the Windsor Drop in the same Bayside showroom. They are separate Wish List entries even though the hand-in destination is the same.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/grotti-itali-rsx",
+      "title": "Shops and street sightings are distinct",
+      "source": "randy",
+      "seconds": 519,
+      "note": "The gameplay clip locates Randy’s Itali RSX in the Bayside showroom. The existing map also has a separately reported Nine1Nine street sighting. Confirm which car is present now rather than assuming either point is a guaranteed spawn.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/pfister-growler",
+      "title": "Use the northern showroom as a search lead",
+      "source": "randy",
+      "seconds": 566,
+      "note": "The filmed Growler example is around the north building of the Southside showroom group. It is not the same place as the middle display building used for the Banshee. Confirm the standard Growler label, not a themed Growler variant.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/bravado-gauntlet-hellfire",
+      "title": "Randy’s tip versus a parked example",
+      "source": "randy",
+      "seconds": 602,
+      "note": "The covered Capri hotel parking in the clip is a model sighting. VGC lists a separate Hamlet search for Randy’s prompt. Use the active in-game request to tell which lead you are following; neither establishes that all Hellfire builds are interchangeable.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/piccia-furia",
+      "title": "Furia and Jubilee can share a driveway",
+      "source": "randy",
+      "seconds": 650,
+      "note": "In the Vespucci Island example the Furia and a Jubilee appear at the same property. Check the inspection title before treating either as a completed request. The Peacock Estates prompt is a separate lead.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/benefactor-dubsta",
+      "title": "The Dubsta is outside the showroom in this example",
+      "source": "randy",
+      "seconds": 694,
+      "note": "In the Wish List walkthrough, the Dubsta is parked outside the Bayside dealership. The regular exterior spot in the clip is not the same evidence as the ViceOS request marker elsewhere, and it does not identify a special Dubsta variant.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/bravado-banshee",
+      "title": "Randy’s Banshee and its specific showroom",
+      "source": "randy",
+      "seconds": 733,
+      "note": "The blue Banshee shown inside the middle Southside display building is the example used in the Capital Offense walkthrough. Do not assume a street Banshee or a themed variant fulfils that separate achievement condition.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/gallivanter-baller-st-d",
+      "title": "Look for ST-D on the inspection card",
+      "source": "randy",
+      "seconds": 769,
+      "note": "The filmed Baller ST-D is at a Casanova Island property. A second firsthand guide reports a Peacock Bay port sighting. The badge matters here: the task names ST-D, not every Baller in the catalogue.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/invetero-coquette-d10",
+      "title": "Randy’s named Coquette job",
+      "source": "vgc",
+      "seconds": 0,
+      "note": "The D10 is the Coquette variant named in Randy’s Waxman Island prompt. Treat this as a separate task marker, not a generic pickup for an older Coquette model or evidence that every Coquette counts on the same roster.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/truffade-thrax",
+      "title": "A follow-up assignment for Randy",
+      "source": "delivery",
+      "seconds": 0,
+      "note": "The Mansion Thrax task follows the earlier Wish List work in the published quest sequence. Saving the Thrax as a model sighting is separate from finishing the storyline hand-in that eventually leads to Delivery Day.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/declasse-mamba-gt-64",
+      "title": "Randy’s assignment and Wyman’s restoration are separate",
+      "source": "delivery",
+      "seconds": 0,
+      "note": "Dale Mamba is a Randy follow-up. Wyman’s Ultimate Edition route, by contrast, asks for scans of four donor shells before producing the Endurance restoration. A finished Randy delivery does not replace those four scans.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/canis-crawler-82",
+      "title": "Moses’ Daily Driver introduction",
+      "source": "moses",
+      "seconds": 12,
+      "note": "The white Crawler in the Daily Driver recording is the story introduction in Port Gellhorn. It opens the later optional queue rather than representing one of the six follow-up texts.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/declasse-yosemite-1500",
+      "title": "A moving objective on Bastion Street",
+      "source": "moses",
+      "seconds": 101,
+      "note": "Moses’ first follow-up in the filmed run uses the Yosemite 1500 near Bastion Street, with the truck attached to a tow vehicle. Treat the marker as a search area for this objective, not as a stationary Yosemite spawn.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/karin-futo-85",
+      "title": "Draper Island Docks assignment",
+      "source": "moses",
+      "seconds": 191,
+      "note": "The filmed Futo objective is centred on the lockup along the southern docks. The model inspected in this delivery is the older Futo, not a second colourway or a different generation you need to log.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/annis-hellion-95",
+      "title": "Orchard Avenue assignment",
+      "source": "moses",
+      "seconds": 293,
+      "note": "The recorded Hellion objective appears in a residential driveway at the southern end of Port Gellhorn. That is a request-specific sighting; an ordinary Hellion sighting elsewhere is not proof of Moses’ hand-in.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/bf-bandito-77",
+      "title": "The swamp marker is a search area",
+      "source": "moses",
+      "seconds": 346,
+      "note": "The target Bandito in the gameplay recording moves with other off-road vehicles in Buckskin Swamp. Use the in-game objective and model name rather than expecting the map dot to mark a permanent parking spot.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/declasse-vamos-74",
+      "title": "Rural Grayson request",
+      "source": "moses",
+      "seconds": 428,
+      "note": "Moses’ Vamos objective places the car in a separate shed near a Grayson property. The active objective is more useful than searching general muscle-car traffic, and the filmed hand-in is distinct from registering the car for yourself.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/western-nightblade",
+      "title": "The final recorded Moses request",
+      "source": "moses",
+      "seconds": 520,
+      "note": "The orange Nightblade appears at the Ambrosia clubhouse in the last of the six follow-up chapters. Earlier Moses vehicles are cars or trucks; do not assume completion of those jobs also registers the motorcycle.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/axanthic-transgressor",
+      "title": "From three donor scans to the finished build",
+      "source": "wyman",
+      "seconds": 57,
+      "note": "The restoration begins with three Transgressor scans in Port Gellhorn. Wait for the separate BuckMe rebuild request before looking for the Axanthic at Wyman’s yard; the wrecks on the map are not three finished vehicles.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/survivor-riata",
+      "title": "The three Mariana County donor scans",
+      "source": "wyman",
+      "seconds": 230,
+      "note": "Follow the Riata lead after the preceding build. The recorded donors are at Southwind, Key Lento and by the abandoned station near the Grassrivers deli; the Survivor is the later pickup at the salvage yard.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/endurance-mamba-gt",
+      "title": "Four shells, one rebuilt car",
+      "source": "wyman",
+      "seconds": 358,
+      "note": "Wyman’s Mamba pass includes two garage finds and two in or beside water. The pond by the dirt track and the broken bridge are separate scans; the finished Endurance build is collected at the scrapyard.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/revival-kit-car",
+      "title": "The rebuild behind the five Reynolds scans",
+      "source": "wyman",
+      "seconds": 553,
+      "note": "There are five Reynolds donor scans rather than five finished Revival cars. One donor is at the Wild Hog Point container; the game tool unlock affects that scan, not whether the finished restoration itself exists.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/born-free-deviant",
+      "title": "A final payment rather than a sixth donor hunt",
+      "source": "wyman",
+      "seconds": 760,
+      "note": "In the recorded restoration chain, Wyman offers the Deviant after the Reynolds build. No new donor sweep is required for this step: the phone request and the yard pickup finish the sequence.",
+      "expected": "existing"
+    },
+    {
+      "id": "vehicles/wymans-dominator-buggy-67",
+      "title": "The separate edition vehicle and garage",
+      "source": "edition",
+      "seconds": 0,
+      "note": "Rockstar lists the ’67 Vapid Dominator Buggy and its garage separately from the Classic Car Collection. In the recorded game flow, collecting the Buggy precedes the donor scan commissions; it is not one of their five finished restorations.",
+      "expected": "existing"
+    },
+    {
+      "id": "collectibles/x-wyman-car",
+      "title": "Count the 15 donor scans, not the finished cars",
+      "source": "wyman",
+      "seconds": 0,
+      "note": "The donor map covers three Transgressors, three Riatas, four Mamba GTs and five Reynolds kit-car shells. The later Deviant offer is a payment-and-pickup step, not a sixteenth scan. Look under Exploration for Find Cars for Wyman after the Buggy handover.",
+      "expected": "existing"
+    },
+    {
+      "id": "characters/wyman",
+      "title": "When a restoration is ready",
+      "source": "rare",
+      "seconds": 0,
+      "note": "Each donor scan is separate from the later rebuild payment and pickup. One published playthrough reported an early-build payment failure when starting late, but Rare Thief finished the Transgressor after the credits on PS5. Do not treat the late progression problem as universal or the mission as permanently missable.",
+      "expected": "existing"
+    },
+    {
+      "id": "characters/randy-kozlov",
+      "title": "Two routes through his car requests",
+      "source": "vgc",
+      "seconds": 0,
+      "note": "Randy’s phone Reminders can identify specific vehicles, while other eligible models can be found independently. Those two lists do not guarantee the same location; later named assignments and Delivery Day are tracked separately from the regular list.",
+      "expected": "existing"
+    },
+    {
+      "id": "characters/moses-watkins",
+      "title": "What comes after Daily Driver",
+      "source": "mosesguide",
+      "seconds": 0,
+      "note": "The Crawler begins the story sequence. Moses then sends six separate optional leads and receives them at his Port Gellhorn shop. Check the in-game request menu rather than expecting all six markers at once.",
+      "expected": "existing"
+    },
+    {
+      "id": "shops/pfister-growler-randy-s-request-vehicle-request-021",
+      "title": "Which Southside display point to check",
+      "source": "randy",
+      "seconds": 566,
+      "note": "This existing Growler marker is separate from Randy’s showroom hand-in. Use the original vehicle inspection and the northern Southside display building in the clip to confirm the model before looking elsewhere in the dealership cluster.",
+      "expected": "existing"
+    }
+  ],
+  "pins": [
+    {
+      "id": "vehicle-request-001",
+      "name": "Declasse '74 Vamos (Moses' request)",
+      "kind": "vehicle",
+      "source": "moses",
+      "seconds": 428,
+      "note": "The ’74 Vamos is the Grayson lead in Moses’ follow-up queue. Check for the activated in-game request; this marker is not a general street spawn.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-002",
+      "name": "Pegassi Tempesta (Randy's request)",
+      "kind": "vehicle",
+      "source": "vgc",
+      "seconds": 0,
+      "note": "This is the Lake Tallaloko Tempesta lead described in Randy’s phone request. The Vespucci Island sighting in another walkthrough is a different location for the model.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-003",
+      "name": "Karin '85 Futo (Moses' request)",
+      "kind": "vehicle",
+      "source": "moses",
+      "seconds": 191,
+      "note": "For Moses’ ’85 Futo, use the southern Draper Island Docks request area and confirm the model in the game. This is a lockup objective, not a normal traffic location.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-004",
+      "name": "Canis '82 Crawler (Moses' request)",
+      "kind": "vehicle",
+      "source": "moses",
+      "seconds": 12,
+      "note": "This white ’82 Crawler is the Daily Driver introduction for Moses in Port Gellhorn. The six optional leads follow it; you do not need to count this as an extra follow-up.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-005",
+      "name": "Western Nightblade (Moses' request)",
+      "kind": "vehicle",
+      "source": "moses",
+      "seconds": 520,
+      "note": "The orange Nightblade is the Ambrosia clubhouse target in the last recorded Moses follow-up. Check the game’s current request list if the marker has not appeared.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-006",
+      "name": "Pegassi Vitello (Randy's request)",
+      "kind": "vehicle",
+      "source": "randy",
+      "seconds": 105,
+      "note": "This is the Waning Sands request area for the Vitello. The car appears in the filmed mansion-garage example, not in every nearby parking spot.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-007",
+      "name": "Declasse Yosemite 1500 (Moses' request)",
+      "kind": "vehicle",
+      "source": "moses",
+      "seconds": 101,
+      "note": "The Yosemite 1500 objective is near Bastion Street in Port Gellhorn. The recorded vehicle was being towed, so this is a search location for a moving objective.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-008",
+      "name": "Ascot Paragon (Randy's request)",
+      "kind": "vehicle",
+      "source": "vgc",
+      "seconds": 0,
+      "note": "Randy’s Paragon request points toward a mansion near Belville. A published Bayside showroom pickup is a separate model sighting, not a second request marker here.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-009",
+      "name": "Annis '95 Hellion (Moses' request)",
+      "kind": "vehicle",
+      "source": "moses",
+      "seconds": 293,
+      "note": "The filmed Hellion is in the Orchard Avenue residential search area. This point belongs to Moses’ active request rather than the ordinary Hellion catalogue.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-010",
+      "name": "BF '77 Bandito (Moses' request)",
+      "kind": "vehicle",
+      "source": "moses",
+      "seconds": 346,
+      "note": "Search the in-game Buckskin Swamp request area. The silver Bandito moves in the footage, so it need not sit at the centre of the map marker.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-011",
+      "name": "Pegassi '96 Infernus (Randy's request)",
+      "kind": "vehicle",
+      "source": "randy",
+      "seconds": 164,
+      "note": "The Infernus in the recorded Crosstown assignment is inside the multi-storey parking structure. Use the active in-game objective and the model name to identify it.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-012",
+      "name": "Invetero Coquette D10 (Randy's request)",
+      "kind": "vehicle",
+      "source": "vgc",
+      "seconds": 0,
+      "note": "Use the Waxman Island prompt to identify Randy’s Coquette D10 assignment. This is a separate variant from the older Coquette names in Progress.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-013",
+      "name": "Granforma Zorrusso (Randy's request)",
+      "kind": "vehicle",
+      "source": "randy",
+      "seconds": 0,
+      "note": "This Zorrusso marker belongs to Randy’s introductory story job. The game places the completed story delivery on the roster before you take additional requests.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-014",
+      "name": "Bravado Banshee (Randy's request)",
+      "kind": "vehicle",
+      "source": "randy",
+      "seconds": 733,
+      "note": "The recorded Banshee is the blue car in the middle Southside display building. A normal traffic sighting does not necessarily meet the separate showroom achievement.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-015",
+      "name": "Piccia Furia (Randy's request)",
+      "kind": "vehicle",
+      "source": "vgc",
+      "seconds": 0,
+      "note": "This is the Randy Furia search, not proof of the separate Vespucci Island example. Use the current phone prompt instead of assuming both sources describe the same driveway.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-016",
+      "name": "Bravado Gauntlet Hellfire (Randy's request)",
+      "kind": "vehicle",
+      "source": "vgc",
+      "seconds": 0,
+      "note": "Randy’s Hellfire request and the filmed Capri parking example are different leads. Use the active in-game assignment to confirm this request before treating the marked car as available.",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "vehicle-request-021",
+      "name": "Pfister Growler (Randy's request)",
+      "kind": "shop",
+      "source": "randy",
+      "seconds": 566,
+      "note": "This Growler point is in the dealership group, not Randy’s hand-in. The original clip shows the model around the northern Southside display building.",
+      "prior": "21461ca53e5b1c9c8e44d6385aacecf11a88cabea4ec41bf6d2d55ceb7502336"
+    },
+    {
+      "id": "wyman-car-001",
+      "name": "'67 Transgressor part 1/3",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 57,
+      "note": "This trailer-park Transgressor is one of three Port Gellhorn donors. Use the scan prompt here, not a vehicle-registration prompt.",
+      "prior": "ab545a0d15026f43d4c3f3e8fdcb5be2ad3908416c07ee5cbcb89e42637cb931"
+    },
+    {
+      "id": "wyman-car-002",
+      "name": "'67 Transgressor part 2/3",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 57,
+      "note": "This garage find belongs to the same Transgressor donor group as the trailer-park and southern Port Gellhorn wrecks. Check the donor count after scanning.",
+      "prior": "dcb23bb3114a6ffd157aaa3718294df61aa6a457c02e2bdd47e153a7800ca740"
+    },
+    {
+      "id": "wyman-car-003",
+      "name": "'67 Transgressor part 3/3",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 57,
+      "note": "The southern Transgressor donor completes a separate location from the two northern leads. Finding a donor does not make the restored car appear at this point.",
+      "prior": "8a81beeed3d61ab8367284f155f9a0c65039150d70d52c3ff1ca43dfbf94b5ff"
+    },
+    {
+      "id": "wyman-car-004",
+      "name": "'70 Riata part 1/3",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 230,
+      "note": "At Key Lento, check for the Riata scan under the house. The finished Survivor is a different pickup at Wyman’s yard.",
+      "prior": "7a7f16bc54e0238f1d28c3cd77aa6c2d4fe2e86f032d18889cf2f7cd7ebdd459"
+    },
+    {
+      "id": "wyman-car-005",
+      "name": "'70 Riata part 2/3",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 230,
+      "note": "This Southwind carport is a distinct Riata donor from the Key Lento porch. Use the old vehicle shell as the scan target.",
+      "prior": "c0ed731dd5d548e46056d0a80e250a1d2d8bb2b579f7c9f959c29d3a86441d46"
+    },
+    {
+      "id": "wyman-car-006",
+      "name": "'70 Riata part 3/3",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 230,
+      "note": "The abandoned-station Riata is the Grassrivers-side donor. If it is your last scan, wait for the rebuild message before looking for the Survivor.",
+      "prior": "c1fba859b40f220e0bc88ba7f7635226bc59c5ee8423574eb5ff1fde6a173cb2"
+    },
+    {
+      "id": "wyman-car-007",
+      "name": "'64 Mamba GT part 1/4",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 358,
+      "note": "This farmhouse garage contains a Mamba GT donor. The filmed route also includes two water finds; a garage scan cannot stand in for them.",
+      "prior": "64b99bdf164f78992ed9e47b397ff820d837eac6274966710ccede4e0741aa72"
+    },
+    {
+      "id": "wyman-car-008",
+      "name": "'64 Mamba GT part 2/4",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 358,
+      "note": "The Ambrosia alley garage has its own Mamba GT donor. It is distinct from the Port Gellhorn farmhouse and the separate water search points.",
+      "prior": "a26c415dedb3e55279986e2020a29bf2f01d57ee00a61032cfdfeab2af8e9d58"
+    },
+    {
+      "id": "wyman-car-009",
+      "name": "'64 Mamba GT part 3/4",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 358,
+      "note": "Use the broken-bridge location for the waterborne Mamba donor. The Mud Club pond is a separate scan on the same rebuild list.",
+      "prior": "81f84a873c4610769f7aca92ebab0e7e39d797854e1d5dd463869fafb3cc1e69"
+    },
+    {
+      "id": "wyman-car-010",
+      "name": "'64 Mamba GT part 4/4",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 358,
+      "note": "This Mamba shell is in the pond by the Mud Club track. It is a donor scan, not a drivable Endurance variant hidden in the water.",
+      "prior": "124e92972d7f325989f4d2cd5f13424bdd5eed55c4a44b98422a4999cb1aa0d7"
+    },
+    {
+      "id": "wyman-car-011",
+      "name": "Reynolds Kit Car part 1/5",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 553,
+      "note": "The Salton service-centre garage is the city Reynolds donor. This is not the finished Revival kit car, which is collected at the yard.",
+      "prior": "9a324c4051512bfa0208451173c9b321acbac2ef6874b17fc5c8942c1384ec30"
+    },
+    {
+      "id": "wyman-car-012",
+      "name": "Reynolds Kit Car part 2/5",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 553,
+      "note": "Use the northern Casanova Island donor location. It is distinct from the Watson Bay and Capri stops in the Reynolds group.",
+      "prior": "0371d524805078cd8aea0226e604e219a0f885051562fa2e943b22b703c64f56"
+    },
+    {
+      "id": "wyman-car-013",
+      "name": "Reynolds Kit Car part 3/5",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 553,
+      "note": "The Reynolds donor here is the Wild Hog Point container. The walkthrough uses an in-game tool unlocked later in the story, so the container may be unavailable on the first pass.",
+      "prior": "9044e87f8123f51577dad69f8ab2a2051c78f252cae51fb8a7e7904244fbc65f"
+    },
+    {
+      "id": "wyman-car-014",
+      "name": "Reynolds Kit Car part 4/5",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 553,
+      "note": "The Watson Bay garages near the Pay ’n’ Spray are the landmark for one Reynolds donor. Check your Reynolds count separately from the old Mamba entries.",
+      "prior": "d155f9addce05ca9084726862980264a235b8106c2cc73738d080304c989da8d"
+    },
+    {
+      "id": "wyman-car-015",
+      "name": "Reynolds Kit Car part 5/5",
+      "kind": "x-wyman-car",
+      "source": "wyman",
+      "seconds": 553,
+      "note": "This Capri house garage is the Capri Reynolds donor. Once the five scans are complete, wait for Wyman’s rebuild step instead of revisiting all five locations.",
+      "prior": "e4b3489b83cbe8c67390f768a389bacbddc8d5504ba81bcc075faaa1e5129495"
+    }
+  ]
+}
