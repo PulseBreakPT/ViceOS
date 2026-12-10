@@ -35,12 +35,18 @@ const entityGroups = {
   locations: {vice_city:"vice_city", leonida_keys:"leonida_keys", grassrivers:"grassrivers",
     ambrosia:"ambrosia", port_gellhorn:"port_gellhorn", mount_kalaga_national_park:"mount_kalaga_national_park"},
 };
+const editionGroups = {
+  vehicles: {"grotti-cheetah-95":"ultimate_edition_grotti_cheetah", "vapid-dominator-buggy-67":"ultimate_edition_vapid_buggy", "vapid-stanier-55":"vintage_vice_city_pack_vapid_stanier"},
+  shops: {"rideout-customs-vehicle-mod-shop-001":"ultimate_edition_rideout_customs", "sara-s-unisex-salon-haircut-001":"ultimate_edition_saras_salon", "electric-fang-tattoo-tattoo-001":"ultimate_edition_electric_fang"},
+  clothing: {"stock-305-clothing-001":"ultimate_edition_stock_305"}
+};
 export function entityOfficialGallery(entity) {
   if (!entity || entity.masked) return [];
   const group = entityGroups[entity.category]?.[keyName(entity.slug)] || entityGroups[entity.category]?.[keyName(entity.name)];
-  if (!group) return [];
-  return officialAssets.filter(a => a.pack === "screenshots" && new RegExp("^" + group + "_[0-9]{2}$").test(a.key))
-    .map(a => ({src: officialRef(a.key), alt: entity.name, mediaTitle: a.title, credit: "Image © Rockstar Games"}));
+  const edition = editionGroups[entity.category]?.[entity.slug];
+  if (!group && !edition) return [];
+  return officialAssets.filter(a => group ? a.pack === "screenshots" && new RegExp("^" + group + "_[0-9]{2}$").test(a.key) : new RegExp("^" + edition + "_[0-9]{2}$").test(a.key))
+    .map(a => ({src: officialRef(a.key), alt: edition ? entity.name + " — official edition configuration" : entity.name, mediaTitle: a.title, credit: edition ? "Rockstar Games — pictured edition configuration" : "Image © Rockstar Games"}));
 }
 export function mergeOfficialGallery(existing = [], added = []) {
   const seen = new Set();
@@ -73,8 +79,12 @@ export function routeOfficialArt(route) {
   if (location) return officialRef(location + "_01");
   const key = path === "/editions" ? "ultimate_edition_01"
     : entity === "weapons" || path === "/garage/compare/weapons" ? "ultimate_edition_hawk_and_little_morgan_revolvers_01"
-    : entity === "outfits" || path.startsWith("/appearance/") ? "ultimate_edition_vice_city_style_01"
-    : entity === "characters" ? "jason_and_lucia_01_landscape"
+    : entity === "outfits" ? "ultimate_edition_vice_city_style_01"
+    : entity === "characters" ? "jason_and_lucia_02_landscape"
+    : entity === "wildlife" || path === "/guides/wildlife-fieldwork" ? "jason_and_lucia_16"
+    : path === "/style/stores" ? "ultimate_edition_stock_305_01"
+    : path === "/appearance/hairstyles" || path === "/appearance/makeup" ? "ultimate_edition_saras_salon_01"
+    : path === "/appearance/tattoos" ? "ultimate_edition_electric_fang_01"
     : path === "/music" || path.startsWith("/music/") || entity === "radio" ? "the_album_cover_art_landscape"
     : path === "/robberies" || path.startsWith("/robberies/") || path.startsWith("/money") ? "jason_and_lucia_robbery_landscape"
     : sections[route.section];
