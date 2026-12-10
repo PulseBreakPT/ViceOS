@@ -1,4 +1,5 @@
-import { rankedRelated, safeSummary, titleSize } from "@/lib/sssIntelligence.mjs";
+import { contextualLinks } from "@/lib/navigation2.mjs";
+import { safeSummary, titleSize } from "@/lib/sssIntelligence.mjs";
 import { routeBannerArt } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
@@ -7,7 +8,7 @@ import { Link } from "react-router-dom";
 import { ArrowUpRight, Check, Lock } from "lucide-react";
 import { API, STATIC_MODE, rs } from "@/lib/api";
 import { CATS, SECTION_ICONS, TEMPLATE_ICONS, slugify } from "@/lib/categories";
-import { crumbsFor, routeAt, sectionOf, siblings, tid } from "@/lib/routes";
+import { crumbsFor, sectionOf, tid, useManifest } from "@/lib/routes";
 import { usePrefs, useProgress } from "@/lib/store";
 import { Credit, Crumbs, Status } from "@/components/kit";
 
@@ -50,20 +51,16 @@ export const RouteCard = ({ route: r, small = false, feature = false }) => {
 };
 
 export const SectionStrip = ({ route }) => {
-  const sec = sectionOf(route);
-  const [prefs] = usePrefs();
-  if (!sec) return null;
-  const pool = [...new Map([...siblings(route),...(route.related||[]).map(routeAt).filter(Boolean)].map(r=>[r.path,r])).values()];
-  const ordered = [route,...rankedRelated(route,pool,prefs.spoilers)];
+  const m=useManifest();
+  const [prefs]=usePrefs();
+  const ordered=contextualLinks(route,m,prefs.spoilers,6);
+  if(!ordered.length)return null;
   return (
-    <nav className="wrap section" aria-label={`More in ${sec.label}`} data-testid="section-strip">
-      <p className="d4 mb-[calc(var(--u)*3)]">More in {sec.label}</p>
+    <nav className="wrap section" aria-label="Related pages" data-testid="section-strip">
+      <p className="d4 mb-[calc(var(--u)*3)]">Related pages</p>
       <div className="flex flex-wrap gap-2">
-        {ordered.map((r) => (
-          <Link key={r.path} to={r.path} className={`chip ${r.path === route.path ? "chip--on" : ""}`} aria-current={r.path === route.path ? "page" : undefined} data-testid={`strip-${tid(r.path)}`}>
-            {r.status === "sheet" && <i className="pip" aria-label="Awaiting sources" />}{r.title}
-          </Link>
-        ))}
+        {ordered.map(r=><Link key={r.path} to={r.path} className="chip" data-testid={`strip-${tid(r.path)}`}>{r.title}</Link>)}
+        <Link className="chip" to="/sitemap">All pages</Link>
       </div>
     </nav>
   );

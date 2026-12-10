@@ -1,3 +1,6 @@
+import { useState } from "react";
+import { navigationModel } from "@/lib/navigation2.mjs";
+import { textKey } from "@/lib/sssIntelligence.mjs";
 import { Link } from "react-router-dom";
 import { API, useApi } from "@/lib/api";
 import { tid, useManifest } from "@/lib/routes";
@@ -11,9 +14,39 @@ export default function Coverage({ route }) {
   usePage(route.title, route.theme);
   const m = useManifest();
   const { data: cov } = useApi("/coverage");
+  const [query,setQuery]=useState("");
+  const groups=navigationModel(m,true);
+  const needle=textKey(query);
+  const matches=r=>r&&(!needle||textKey(r.title+" "+r.path).includes(needle));
+  const total=m.routes.filter(matches).length;
+  const pageLink=r=><li key={r.path}><Link to={r.path} className="hit nav2-index-link" data-sitemap-path={r.path} data-testid={`sitemap-link-${tid(r.path)}`}><span className="min-w-0"><span className="block font-medium">{r.title}</span>{r.spoiler&&<small className="nav2-spoiler">Spoilers</small>}</span></Link></li>;
   return (
     <div className="wrap page-head" data-testid="coverage-page">
       <PageHead route={route} count={m.routes.length} />
+      <section className="section" aria-label="All pages" data-testid="navigation-index">
+        <SectionHead title="All pages" count={m.routes.length} />
+        <p className="body soft">Every registered page is listed here, grouped by the same categories as the main menu. Individual entries are accessible from their catalogues. Spoiler pages are marked.</p>
+        <div className="flex flex-wrap items-center gap-3 mb-6">
+          <label className="flex flex-col gap-1 min-w-0"><span className="sm">Find a page</span><input type="search" className="input" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search pages…" data-testid="sitemap-search"/></label>
+          {query&&<button type="button" className="chip" onClick={()=>setQuery("")}>Clear search</button>}
+          <span className="sm soft" aria-live="polite">{total} of {m.routes.length} pages</span>
+        </div>
+        {matches(m.byPath["/"])&&<ul className="list-none p-0 mb-4">{pageLink(m.byPath["/"])}</ul>}
+        {groups.map(g=>{
+          const topics=g.topics.map(t=>({...t,routes:t.routes.filter(matches)})).filter(t=>t.routes.length);
+          const overview=matches(g.overview)?g.overview:null;
+          if(!overview&&!topics.length)return null;
+          return <section key={g.id} className="mt-8" data-testid={`sitemap-section-${g.id}`}>
+            <h2 className="d3 mb-4">{g.label}</h2>
+            {overview&&<ul className="list-none p-0 mb-4">{pageLink(overview)}</ul>}
+            {topics.map(t=><div key={t.id} className="mb-5">
+              <h3 className="h3 mb-2">{t.label}</h3>
+              <ul className="list-none m-0 p-0 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">{t.routes.map(pageLink)}</ul>
+            </div>)}
+          </section>;
+        })}
+        {!total&&<p role="status" className="soft">No matching page. Try a shorter search or clear the filter.</p>}
+      </section>
       {cov ? (
         <>
           <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "14rem" }} data-testid="coverage-stats">
@@ -43,24 +76,7 @@ export default function Coverage({ route }) {
         <p className="xs mute mt-3">Generated from the same route registry that builds the menus and breadcrumbs. API base: {API}</p>
       </section>
 
-      {m.sections.map((s) => (
-        <section key={s.id} className="section" data-testid={`sitemap-section-${s.id}`}>
-          <SectionHead title={s.label} count={s.routes.length} to={s.hub} id={`sitemap-${s.id}`} />
-          <ul className="list-none m-0 p-0 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
-            {s.routes.map((p) => {
-              const r = m.byPath[p];
-              return (
-                <li key={p}>
-                  <Link to={p} className="hit justify-between" data-testid={`sitemap-link-${tid(p)}`}>
-                    <span className="min-w-0"><span className="block truncate font-medium text-white">{r.title}</span><span className="xs mute block truncate">{p}</span></span>
-                    {r.status === "sheet" ? <Status value="unknown" label="Sheet" /> : r.count != null ? <span className="count">{r.count.toLocaleString()}</span> : null}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      ))}
+
     </div>
   );
 }

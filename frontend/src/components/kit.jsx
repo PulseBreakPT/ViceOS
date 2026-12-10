@@ -1,3 +1,4 @@
+import { compactCrumbs } from "@/lib/navigation2.mjs";
 import { officialSrcSet } from "@/lib/officialMedia";
 import { scoreTone } from "@/lib/rankingPalette.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
@@ -139,17 +140,20 @@ export const Pager = ({ page, pages, onPage }) =>
     </nav>
   ) : null;
 
-export const Crumbs = ({ items = [] }) => (
+export const Crumbs = ({ items = [] }) => {
+  const compact=compactCrumbs(items);
+  return (
   <nav aria-label="Breadcrumb" className="crumbs xs mute flex flex-wrap items-center gap-x-2 gap-y-1" data-testid="breadcrumbs">
     <Link to="/" className="hover:text-white" data-testid="crumb-home">Home</Link>
-    {items.map(([label, to], i) => (
+    {compact.map(([label, to], i) => (
       <span key={`${i}-${label}`} className="flex items-center gap-2">
         <span aria-hidden="true">/</span>
-        {to ? <Link to={to} className="hover:text-white" data-testid={`crumb-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{label}</Link> : <span aria-current={i === items.length - 1 ? "page" : undefined}>{label}</span>}
+        {to ? <Link to={to} className="hover:text-white" data-testid={`crumb-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{label}</Link> : <span aria-current={i === compact.length - 1 ? "page" : undefined}>{label}</span>}
       </span>
     ))}
   </nav>
-);
+  );
+};
 
 export const FavButton = ({ entity, className = "", size = "sm" }) => {
   const { has, toggle } = useFavorites();

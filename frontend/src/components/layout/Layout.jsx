@@ -26,10 +26,11 @@ const Fallback = () => (
 
 export const Layout = ({ children }) => {
   const [menu, setMenu] = useState(false);
+  const [menuGroup, setMenuGroup] = useState(null);
   const [search, setSearch] = useState(false);
   const menuFocus = useDialogReturnFocus();
   const searchFocus = useDialogReturnFocus();
-  const openMenu = (event) => { menuFocus.remember(event.currentTarget); setMenu(true); };
+  const openMenu = (event, group = null) => { menuFocus.remember(event.currentTarget); setMenuGroup(group); setMenu(true); };
   const openSearch = (event) => {
     searchFocus.remember(event.currentTarget);
     setSearch(true);
@@ -93,8 +94,8 @@ export const Layout = ({ children }) => {
         <button type="button" ref={top} className="icon-btn to-top" onClick={() => scrollToY(0)} aria-label="Back to top" data-testid="back-to-top">
           <svg viewBox="0 0 44 44" className="to-top__ring" aria-hidden="true"><circle cx="22" cy="22" r="20.5" pathLength="1" /></svg><ArrowUp />
         </button>
-        <Rail />
-        <Menu open={menu} onOpenChange={setMenu} onSearch={searchFromMenu} onCloseAutoFocus={menuFocus.restore} />
+        <Rail onGroup={openMenu} />
+        <Menu requestedGroup={menuGroup} open={menu} onOpenChange={setMenu} onSearch={searchFromMenu} onCloseAutoFocus={menuFocus.restore} />
         <SearchOverlay open={search} onOpenChange={setSearch} onCloseAutoFocus={searchFocus.restore} />
         <AudioBar />
         <InstallPromotion home={ready && pathname === "/"} obscured={menu || search} motionEnabled={prefs.motion} />

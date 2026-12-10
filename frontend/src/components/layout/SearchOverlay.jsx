@@ -1,17 +1,17 @@
+import { NAV_GROUPS, navLocation, quickLinks, recentPages } from "@/lib/navigation2.mjs";
 import { rankedRouteSearch } from "@/lib/siteIntelligence.mjs";
 import { TierBadge } from "@/components/TierBadge";
 import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, CornerDownLeft, FileText, Search, Settings2, X } from "lucide-react";
 import { useApi } from "@/lib/api";
 import { cat, entityPath } from "@/lib/categories";
 import { catalogPath, tid, useManifest } from "@/lib/routes";
-import { useHistory, usePrefs, useStored } from "@/lib/store";
+import { useFavorites, useHistory, usePrefs, useStored } from "@/lib/store";
 import { Credit } from "@/components/kit";
 
 const NONE = [];
-const QUICK = ["/garage/vehicles", "/garage/weapons", "/cheats", "/walkthrough", "/map", "/track", "/play"];
 
 export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   const [q, setQ] = useState("");
@@ -19,7 +19,11 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   const [prefs, setPrefs] = usePrefs();
   const [recent, setRecent] = useStored("vi.recent", NONE);
   const { items: visited } = useHistory();
+  const {favs}=useFavorites();
+  const {pathname}=useLocation();
   const m = useManifest();
+  const quick=quickLinks(m,visited,favs,pathname,prefs.spoilers);
+  const recentVisits=recentPages(m,visited,pathname,prefs.spoilers,6);
   const box = useRef(null);
   useEffect(() => {
     const t = setTimeout(() => setTerm(q.trim().slice(0,120)), 220);
@@ -29,7 +33,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   const { data, isLoading,error,mutate } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
   const results = active && data?.q?.trim().toLowerCase() === term.trim().toLowerCase() && Array.isArray(data.groups) ? data : null;
   const needle = term.toLowerCase();
-  const pages = active && m ? rankedRouteSearch(m.routes,term,8,prefs.spoilers) : [];
+  const pages = active && m ? rankedRouteSearch(m.routes.map(r=>({...r,blurb:(r.blurb||"")+" "+(NAV_GROUPS.find(g=>g.id===navLocation(r)?.group)?.label||"")})),term,8,prefs.spoilers) : [];
   const commands = [
     [`Spoilers: ${prefs.spoilers ? "hide" : "show"}`, "spoilers", () => setPrefs({ spoilers: !prefs.spoilers })],
     [`Motion: turn ${prefs.motion ? "off" : "on"}`, "motion", () => setPrefs({ motion: !prefs.motion })],
@@ -80,18 +84,18 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                     </div>
                   </div>
                 )}
-                {visited.length > 0 && (
+                {recentVisits.length > 0 && (
                   <div data-testid="search-visited">
                     <p className="d4 mb-3">Recently viewed</p>
                     <div className="flex flex-wrap gap-2">
-                      {visited.slice(0, 6).map((v) => <Link key={v.path} to={v.path} className="chip" data-hit onClick={done} data-testid={`search-visited-${tid(v.path)}`}>{v.title}<TierBadge path={v.path} /></Link>)}
+                      {recentVisits.map((v) => <Link key={v.path} to={v.path} className="chip" data-hit onClick={done} data-testid={`search-visited-${tid(v.path)}`}>{v.title}<TierBadge path={v.path} /></Link>)}
                     </div>
                   </div>
                 )}
                 <div>
                   <p className="d4 mb-3">Jump to</p>
                   <div className="flex flex-wrap gap-2">
-                    {QUICK.map((p) => m.byPath[p]).filter(Boolean).map((r) => <Link key={r.path} to={r.path} className="chip" data-hit onClick={done} data-testid={`search-quick-${tid(r.path)}`}>{r.title}</Link>)}
+                    {quick.map((r) => <Link key={r.path} to={r.path} className="chip" data-hit onClick={done} data-testid={`search-quick-${tid(r.path)}`}>{r.title}</Link>)}
                   </div>
                 </div>
                 <p className="xs mute m-0">Type at least two characters. {prefs.spoilers ? "Spoilers are shown." : "Entries flagged as spoilers stay out of results until you switch Spoilers on."}</p>
@@ -107,7 +111,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                       {pages.map((r) => (
                         <Link key={r.path} to={r.path} onClick={done} className="hit" data-hit data-testid={`search-page-${tid(r.path)}`}>
                           <FileText aria-hidden="true" />
-                          <span className="min-w-0"><span className="block truncate font-medium">{r.title}</span><span className="xs mute block truncate">{m.sectionById[r.section]?.label || r.section}{r.status === "sheet" ? " · open sheet" : ""}</span></span>
+                          <span className="min-w-0"><span className="block truncate font-medium">{r.title}</span><span className="xs mute block truncate">{NAV_GROUPS.find(g=>g.id===navLocation(r)?.group)?.label || m.sectionById[r.section]?.label || r.section}{r.status === "sheet" ? " · open sheet" : ""}</span></span>
                         </Link>
                       ))}
                     </div>
