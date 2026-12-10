@@ -21,7 +21,7 @@ export function rankingFor(data, slug) {
     for (const group of data.tiers) {
       if (!TIER_LABEL.test(group.tier)) continue;
       for (const item of group.items || []) {
-        if (item.slug) index.set(item.slug, {tier: group.tier, score: item.score});
+        if (item.slug) index.set(item.slug, {tier: group.tier, score: item.score, ...(item.coverage != null ? {coverage:item.coverage, known:item.known, expected:item.expected, rank:item.rank, globalTotal:item.globalTotal, classRank:item.classRank, classTotal:item.classTotal, strongest:item.strongest, weakest:item.weakest} : {})});
       }
     }
     cache.set(data,index);
