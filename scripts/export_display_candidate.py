@@ -235,6 +235,8 @@ def prepare(out):
     append_civic_articles(dossiers)
     from meteorite_field_editorial import append_meteorite_connections
     append_meteorite_connections(dossiers)
+    from playable_sports_notes import append_sports_notes
+    append_sports_notes(dossiers)
     write(out, "records", dossiers)
 
 
