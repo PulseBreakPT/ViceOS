@@ -1,0 +1,401 @@
+[
+  {
+    "id": "bus-stop-003",
+    "name": "Discovery St - B",
+    "kind": "transport",
+    "note": "The bench sits beside an open grassy verge, with a round stop sign near the curb and no covered shelter in this view.",
+    "frame": "gta6-bus-stop-003.webp"
+  },
+  {
+    "id": "bus-stop-010",
+    "name": "Atlantic Ave - Q",
+    "kind": "transport",
+    "note": "Look for a glass-sided shelter beside a shaded sidewalk. The green bin stands near the end of the shelter, set back from the yellow curb.",
+    "frame": "gta6-bus-stop-010.webp"
+  },
+  {
+    "id": "bus-stop-018",
+    "name": "Catalan Blvd - T",
+    "kind": "transport",
+    "note": "The covered stop is by bright paving and a tall red upright. The round stop sign stands closer to the road than the shelter.",
+    "frame": "gta6-bus-stop-018.webp"
+  },
+  {
+    "id": "bus-stop-023",
+    "name": "Shorebeach Rd - B",
+    "kind": "transport",
+    "note": "The shelter sits outside the pale multi-storey building, with a palm close to it. Check the building-side sidewalk beyond the pale roadway.",
+    "frame": "gta6-bus-stop-023.webp"
+  },
+  {
+    "id": "bus-stop-028",
+    "name": "Atlantic Ave - N",
+    "kind": "transport",
+    "note": "Look for the simple bench on the pavement beside the pale stone frontage. The road markings run past the open stop rather than beneath a shelter.",
+    "frame": "gta6-bus-stop-028.webp"
+  },
+  {
+    "id": "bus-stop-033",
+    "name": "NE 5th Ave - C",
+    "kind": "transport",
+    "note": "The nighttime reference puts the stop beside a short colourful frontage. The wall is lit by several different colours and there is a spiral marking on the paving.",
+    "frame": "gta6-bus-stop-033.webp"
+  },
+  {
+    "id": "bus-stop-038",
+    "name": "Atlantic Ave - M",
+    "kind": "transport",
+    "note": "Look along the painted bus lane for the shelter beside the long tan wall. It sits on the sidewalk below the upper building, not inside the driveway.",
+    "frame": "gta6-bus-stop-038.webp"
+  },
+  {
+    "id": "bus-stop-043",
+    "name": "NW 12th St - A",
+    "kind": "transport",
+    "note": "The reference shows an open paved area next to a palm and a low bench. The tall buildings beyond the side street are an orientation cue.",
+    "frame": "gta6-bus-stop-043.webp"
+  },
+  {
+    "id": "bus-stop-048",
+    "name": "Azelia St - A",
+    "kind": "transport",
+    "note": "The stop lies beside a green cycle lane and large white lane lettering. Look for red flowers over the shelter on the building side.",
+    "frame": "gta6-bus-stop-048.webp"
+  },
+  {
+    "id": "bus-stop-053",
+    "name": "Atlantic Ave - J",
+    "kind": "transport",
+    "note": "The covered bench faces the road from a pink paved sidewalk. A brightly coloured upright sculpture and a green bin distinguish this stop.",
+    "frame": "gta6-bus-stop-053.webp"
+  },
+  {
+    "id": "bus-stop-059",
+    "name": "Thompson Ave - O",
+    "kind": "transport",
+    "note": "The shelter fronts a dark, grid-windowed building. Look along the roadway markings and the row of palms rather than inside the glass entrance.",
+    "frame": "gta6-bus-stop-059.webp"
+  },
+  {
+    "id": "bus-stop-064",
+    "name": "Atlantic Ave - I",
+    "kind": "transport",
+    "note": "Look for the shelter in front of Larry’s, under the pink shop fascia. The brown paving and green bin identify the waiting area by the road.",
+    "frame": "gta6-bus-stop-064.webp"
+  },
+  {
+    "id": "bus-stop-069",
+    "name": "NW 9th Ave - D",
+    "kind": "transport",
+    "note": "The bench stands alongside a long light-coloured wall rather than in a covered bay. The stop post is nearer the kerb, down the open sidewalk.",
+    "frame": "gta6-bus-stop-069.webp"
+  },
+  {
+    "id": "bus-stop-074",
+    "name": "Del Rio Blvd - C",
+    "kind": "transport",
+    "note": "The round stop emblem sticks up beside the roof of the waiting shelter. The blue-trimmed structure across the pavement makes the marker easier to spot.",
+    "frame": "gta6-bus-stop-074.webp"
+  },
+  {
+    "id": "bus-stop-080",
+    "name": "Del Rio Blvd - A",
+    "kind": "transport",
+    "note": "The covered stop runs along the building-side pavement, with palms ahead. Use the round sign by the curb rather than looking under the road.",
+    "frame": "gta6-bus-stop-080.webp"
+  },
+  {
+    "id": "bus-stop-085",
+    "name": "Delphino Cir - C",
+    "kind": "transport",
+    "note": "The stop is beside a broad road with a painted bus-only lane. The rounded frontage and planted verge set the waiting area back from the junction.",
+    "frame": "gta6-bus-stop-085.webp"
+  },
+  {
+    "id": "bus-stop-090",
+    "name": "Northbrook Dr - E",
+    "kind": "transport",
+    "note": "The stop post is beside the plaza and green bin. Look across the open pavement towards the building with staggered balconies.",
+    "frame": "gta6-bus-stop-090.webp"
+  },
+  {
+    "id": "bus-stop-095",
+    "name": "Rialto Cswy - D",
+    "kind": "transport",
+    "note": "In the night view, the enclosed shelter and lit advertisement sit below a mostly dark building. The stop sign is just ahead of the shelter.",
+    "frame": "gta6-bus-stop-095.webp"
+  },
+  {
+    "id": "bus-stop-101",
+    "name": "Thompson Ave - K",
+    "kind": "transport",
+    "note": "The waiting area is on the block with palms and shopfronts. Buses and cars use adjacent lanes here, so match the named pin and street name.",
+    "frame": "gta6-bus-stop-101.webp"
+  },
+  {
+    "id": "bus-stop-106",
+    "name": "North Vice Ave - K",
+    "kind": "transport",
+    "note": "The shelter is directly in front of the blue rental-shop fascia. Look for the pale bench enclosure between the storefront and the parking lane.",
+    "frame": "gta6-bus-stop-106.webp"
+  },
+  {
+    "id": "bus-stop-111",
+    "name": "NW 9th St - B",
+    "kind": "transport",
+    "note": "The roadside stop is just beyond the palm beside a low bench. The open paved waiting area is separate from the vehicles parked farther along the road.",
+    "frame": "gta6-bus-stop-111.webp"
+  },
+  {
+    "id": "bus-stop-116",
+    "name": "NE 1st Ave - D",
+    "kind": "transport",
+    "note": "The broad blue canopy covers the waiting area along the sidewalk. The structure is set in front of a pale high-rise, away from the adjacent junction.",
+    "frame": "gta6-bus-stop-116.webp"
+  },
+  {
+    "id": "bus-stop-121",
+    "name": "Catalan Blvd - K",
+    "kind": "transport",
+    "note": "Look for the small stop post in the row of palms in front of the glass corner building. The bench and planting sit farther back from the curb.",
+    "frame": "gta6-bus-stop-121.webp"
+  },
+  {
+    "id": "bus-stop-128",
+    "name": "NE 1st Ave - A",
+    "kind": "transport",
+    "note": "The stop is next to a telephone unit and a tall blue signboard. The short curbside strip, rather than the building entrance, identifies the waiting area.",
+    "frame": "gta6-bus-stop-128.webp"
+  },
+  {
+    "id": "bus-stop-133",
+    "name": "NW 17th St - D",
+    "kind": "transport",
+    "note": "An elevated span crosses the road beyond the waiting area. The stop post is beside the pavement near the billboard, below the elevated road.",
+    "frame": "gta6-bus-stop-133.webp"
+  },
+  {
+    "id": "bus-stop-139",
+    "name": "NW 17th St - B",
+    "kind": "transport",
+    "note": "Look for the curbside sign along the fenced low-rise frontage. Utility poles and the open road ahead distinguish this from a covered terminal.",
+    "frame": "gta6-bus-stop-139.webp"
+  },
+  {
+    "id": "bus-stop-146",
+    "name": "Thompson Ave - D",
+    "kind": "transport",
+    "note": "The stop runs alongside the storefront painted green at street level with a purple upper band. Follow the edge of the marked road to the shopfront sidewalk.",
+    "frame": "gta6-bus-stop-146.webp"
+  },
+  {
+    "id": "bus-stop-151",
+    "name": "Thompson Ave - C",
+    "kind": "transport",
+    "note": "The stop is by the side of the divided avenue with low shopfronts. The planted centre divider helps distinguish it from the lane in the opposite direction.",
+    "frame": "gta6-bus-stop-151.webp"
+  },
+  {
+    "id": "bus-stop-158",
+    "name": "NW 1st Ave - B",
+    "kind": "transport",
+    "note": "The waiting area is below an elevated crosspiece between city buildings. The bus lanes and covered sidewalk are on the ground level beneath it.",
+    "frame": "gta6-bus-stop-158.webp"
+  },
+  {
+    "id": "bus-stop-165",
+    "name": "NW 1st Ave - A",
+    "kind": "transport",
+    "note": "Look beside the hedge for the round sign and small shelter. The stairs behind the hedge lead away from the curb rather than to the stop.",
+    "frame": "gta6-bus-stop-165.webp"
+  },
+  {
+    "id": "bus-stop-170",
+    "name": "Catalan Blvd - G",
+    "kind": "transport",
+    "note": "The stop sign stands near a red frontage with large lettering. Check the waiting area near the pavement markings at that corner.",
+    "frame": "gta6-bus-stop-170.webp"
+  },
+  {
+    "id": "bus-stop-176",
+    "name": "NE 1st St - B",
+    "kind": "transport",
+    "note": "Look for the bus-only lane painted beside the shelter below the overhead span. A pink advertisement panel marks the sheltered waiting area.",
+    "frame": "gta6-bus-stop-176.webp"
+  },
+  {
+    "id": "bus-stop-181",
+    "name": "Westbrook Dr - G",
+    "kind": "transport",
+    "note": "The round stop post is on the open corner opposite the trees. The broad paved junction is a better cue than the tall buildings behind it.",
+    "frame": "gta6-bus-stop-181.webp"
+  },
+  {
+    "id": "bus-stop-186",
+    "name": "North Vice Ave - A",
+    "kind": "transport",
+    "note": "The shelter with a glass side is below dark angular facades. The stop post is next to the glass panel at the edge of the pavement.",
+    "frame": "gta6-bus-stop-186.webp"
+  },
+  {
+    "id": "bus-stop-195",
+    "name": "South Vice Ave - J",
+    "kind": "transport",
+    "note": "The roadway passes under a building here. This stop is reached at street level in the gap between the long building walls.",
+    "frame": "gta6-bus-stop-195.webp"
+  },
+  {
+    "id": "bus-stop-202",
+    "name": "West Royale St - C",
+    "kind": "transport",
+    "note": "The shelter sits beside a lane with an elevated crossing behind it. Look for the green roof on the pavement, not the bridge above.",
+    "frame": "gta6-bus-stop-202.webp"
+  },
+  {
+    "id": "bus-stop-211",
+    "name": "Catalan Blvd - C",
+    "kind": "transport",
+    "note": "The broad downtown road has a raised planted verge by the building. Look for the shelter along that edge beside the marked bus lane.",
+    "frame": "gta6-bus-stop-211.webp"
+  },
+  {
+    "id": "bus-stop-216",
+    "name": "Westbrook Dr - C",
+    "kind": "transport",
+    "note": "The stop is beside a large grey wall with bright lettering. The open stretch of pavement around the corner is wider than the waiting space beside the wall.",
+    "frame": "gta6-bus-stop-216.webp"
+  },
+  {
+    "id": "bus-stop-221",
+    "name": "South Vice Ave - I",
+    "kind": "transport",
+    "note": "The shelter sits under trees in front of tall apartment blocks. Look around the curve of the road rather than farther along the straight street.",
+    "frame": "gta6-bus-stop-221.webp"
+  },
+  {
+    "id": "bus-stop-226",
+    "name": "SW 3rd St - A",
+    "kind": "transport",
+    "note": "The road has large white letters and tall buildings ahead. The waiting area lies beside a wall on the corner, below the roadside palms.",
+    "frame": "gta6-bus-stop-226.webp"
+  },
+  {
+    "id": "bus-stop-232",
+    "name": "El Joven Blvd - A",
+    "kind": "transport",
+    "note": "The stop is by a grass verge and a simple sign. A small roadside gathering space and a distant rectangular block distinguish this corner.",
+    "frame": "gta6-bus-stop-232.webp"
+  },
+  {
+    "id": "bus-stop-237",
+    "name": "South Vice Ave - E",
+    "kind": "transport",
+    "note": "The stop is across the pavement from a broad glass frontage and low hedge. The round stop post faces the road near the curb.",
+    "frame": "gta6-bus-stop-237.webp"
+  },
+  {
+    "id": "bus-stop-243",
+    "name": "SW 7th St",
+    "kind": "transport",
+    "note": "Look for the waiting area beside white columns and a red awning. It fronts the street rather than the recessed entrance to the building.",
+    "frame": "gta6-bus-stop-243.webp"
+  },
+  {
+    "id": "bus-stop-248",
+    "name": "SW 9th Ave - C",
+    "kind": "transport",
+    "note": "A round stop sign marks an open paved lay-by; the low bench and short dark bollards are a little farther from the road.",
+    "frame": "gta6-bus-stop-248.webp"
+  },
+  {
+    "id": "bus-stop-253",
+    "name": "Gloriana Key Rd - A",
+    "kind": "transport",
+    "note": "The stop is beside the green-painted lane and a shelter across the sidewalk. The round sign stands next to the road, facing the painted lane.",
+    "frame": "gta6-bus-stop-253.webp"
+  },
+  {
+    "id": "bus-stop-258",
+    "name": "SW 5th Ave - A",
+    "kind": "transport",
+    "note": "The covered stop is next to the curb where the view opens towards tall curved buildings. The round post stands just beyond the shelter.",
+    "frame": "gta6-bus-stop-258.webp"
+  },
+  {
+    "id": "bus-stop-263",
+    "name": "I-97 - A",
+    "kind": "transport",
+    "note": "Look for the round sign under the elevated roadway, beside the pillar. The waiting space is at street level along the paved shoulder.",
+    "frame": "gta6-bus-stop-263.webp"
+  },
+  {
+    "id": "bus-stop-268",
+    "name": "Cicada Ave - D",
+    "kind": "transport",
+    "note": "The sidewalk runs along a red-brown storefront with gold lettering. Look for the curbside sign next to the planted edge rather than for a large station.",
+    "frame": "gta6-bus-stop-268.webp"
+  },
+  {
+    "id": "bus-stop-273",
+    "name": "Ocean Sound Rd - A",
+    "kind": "transport",
+    "note": "A green Key Lento Marina sign points from this open roadside area. Use the marina sign as a landmark and match the actual bus stop before boarding.",
+    "frame": "bus-stop-273.webp"
+  },
+  {
+    "id": "bus-stop-278",
+    "name": "Discovery St - A",
+    "kind": "transport",
+    "note": "The Discovery Street A marker has a bench near a low building, looking along the road into the setting sun in this reference.",
+    "frame": "gta6-bus-stop-278.webp"
+  },
+  {
+    "id": "bus-stop-281",
+    "name": "US-628 - A",
+    "kind": "transport",
+    "note": "The night reference shows a covered waiting point with a bright green end panel. It is the lighted shelter on the otherwise dark paved verge.",
+    "frame": "gta6-bus-stop-281.webp"
+  },
+  {
+    "id": "gym-002",
+    "name": "Vice Beach Outdoor Gym",
+    "kind": "leisure",
+    "note": "The outdoor area is visible beyond a low curved wall and tall palm. Look for the open exercise area off the beach promenade rather than for an indoor entrance.",
+    "frame": "gta6-gym-002.webp"
+  },
+  {
+    "id": "gym-004",
+    "name": "Aichi Condominiums Outdoor Gym",
+    "kind": "leisure",
+    "note": "The condominium exercise area is under a light frame beside trimmed landscaping. The high-rise towers and planted border mark the outdoor space.",
+    "frame": "gta6-gym-004.webp"
+  },
+  {
+    "id": "gym-006",
+    "name": "Dynamix Fitness",
+    "kind": "leisure",
+    "note": "The Dynamix reference shows a row of glass doors under a long canopy. The low concrete posts and a palm distinguish the street-side frontage.",
+    "frame": "gta6-gym-006.webp"
+  },
+  {
+    "id": "gym-007",
+    "name": "Venus Fitness",
+    "kind": "leisure",
+    "note": "The captured frontage has tall windows behind a deep upper overhang. Look for the glass doors between the pale columns off the palm-lined pavement.",
+    "frame": "gta6-gym-007.webp"
+  },
+  {
+    "id": "gym-009",
+    "name": "Vice Seven Condominiums Gym",
+    "kind": "leisure",
+    "note": "The venue reference shows an indoor room with a blue exercise ball and floor space in front of the equipment. It marks an interior, not an outdoor gym.",
+    "frame": "gta6-gym-009.webp"
+  },
+  {
+    "id": "gym-010",
+    "name": "Grand Majestic Gym",
+    "kind": "leisure",
+    "note": "The archived view shows an indoor training room with windows at the far end. Exercise equipment lines the right-hand side of the open floor.",
+    "frame": "gta6-gym-010.webp"
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "path": "/guides/public-buses",
+  "title": "Public Buses",
+  "summary": "Find the correct bus stop and read the route before boarding in GTA VI.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Match the full name on the stop",
+      "status": "community",
+      "body": [
+        "The game groups Bus Stops under Transport. A street can have several marked stops. For example, Discovery Street A and B have different waiting areas, and other streets use letters beyond A and B. Use the full stop name and the side of the road, not just the street name.",
+        "Look for the local sign or waiting shelter. The ViceOS map pins identify points on the map, not a live bus service."
+      ],
+      "links": [
+        [
+          "Leonida Notebook: original Xbox map cards",
+          "https://leonidanotebook.com/guides/gta-6-bus-stops-locations/"
+        ],
+        [
+          "GTA6transit: stop signs and route maps",
+          "https://gta6transit.com/how-to-use/"
+        ],
+        [
+          "Discovery Street A",
+          "/map?pin=bus-stop-278"
+        ],
+        [
+          "Discovery Street B",
+          "/map?pin=bus-stop-003"
+        ]
+      ]
+    },
+    {
+      "heading": "Read the route before taking the ride",
+      "status": "community",
+      "body": [
+        "A stop can serve more than one line. The photographed Palmetto Avenue map cards show State Loop on the A card and both State Loop and Keys Loop on the B card. At the stop, check the sign and the direction you want instead of treating its letter as the line name."
+      ],
+      "links": [
+        [
+          "Leonida Notebook: original Xbox map cards",
+          "https://leonidanotebook.com/guides/gta-6-bus-stops-locations/"
+        ],
+        [
+          "GTA6transit: stop signs and route maps",
+          "https://gta6transit.com/how-to-use/"
+        ]
+      ]
+    },
+    {
+      "heading": "Bus fare is not the taxi skip fee",
+      "status": "community",
+      "body": [
+        "A bus walkthrough shows an ordinary in-game fare and a separate Skip Journey option while aboard. Read the amount the game offers and choose a stop on the route; do not assume the flat extra taxi skip fee applies to a bus."
+      ],
+      "links": [
+        [
+          "GTA6.house: bus stop and journey walkthrough",
+          "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
+        ],
+        [
+          "Taxi and RydeMe",
+          "/guides/fast-travel"
+        ],
+        [
+          "View the interactive map",
+          "/map"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Leonida Notebook: original Xbox map cards",
+      "url": "https://leonidanotebook.com/guides/gta-6-bus-stops-locations/"
+    },
+    {
+      "name": "GTA6transit: stop signs and route maps",
+      "url": "https://gta6transit.com/how-to-use/"
+    },
+    {
+      "name": "GTA6.house: bus stop and journey walkthrough",
+      "url": "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
+    }
+  ]
+}

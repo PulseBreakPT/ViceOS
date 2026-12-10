@@ -112,6 +112,8 @@ def write_base(out):
     apply_ev_notes(pins)
     from style_location_notes import apply_style_locations
     apply_style_locations(pins)
+    from bus_gym_field_notes import apply_bus_gym_locations
+    apply_bus_gym_locations(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})

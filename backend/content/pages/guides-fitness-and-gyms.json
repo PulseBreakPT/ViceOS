@@ -1,0 +1,80 @@
+{
+  "path": "/guides/fitness-and-gyms",
+  "title": "Fitness and Gyms",
+  "summary": "Choose a workout for Strength or Cardio, then check whether the game recorded it.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Train the stat you are trying to raise",
+      "status": "community",
+      "body": [
+        "Strength affects the maximum health shown in the character profile. The release-build walkthrough increases it with weights. Cardio affects maximum stamina; the same guide documents treadmills and exercise bikes in gyms, as well as running, cycling and swimming in free roam."
+      ],
+      "links": [
+        [
+          "PowerPyx: training character stats in GTA VI",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "Read the health bar",
+          "/guides/health"
+        ]
+      ]
+    },
+    {
+      "heading": "Confirm the workout before leaving",
+      "status": "community",
+      "body": [
+        "Open the Fitness app or the character profile to check the right player character. Finish the workout so the game retains the training gains; beginning an exercise is not the same as completing it.",
+        "The purple Focus entry is separate. If you are trying to train Focus rather than stamina, check the techniques in the Focus guide instead of judging by a cardio result."
+      ],
+      "links": [
+        [
+          "PowerPyx: training character stats in GTA VI",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "Focus guide",
+          "/guides/focus"
+        ]
+      ]
+    },
+    {
+      "heading": "Choose outdoor or indoor equipment",
+      "status": "community",
+      "body": [
+        "The Vice Beach and Aichi condominium references mark open exercise areas. The Dynamix and Venus references show entrances; check the signage at the doors and whether the game offers a membership before treating an indoor gym as a walk-in.",
+        "The notes on the map describe the location shown, not guaranteed hours or unrestricted access to every workout."
+      ],
+      "links": [
+        [
+          "Open GTA 6 Map: original play references",
+          "https://github.com/fbritoferreira/gta6/tree/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots"
+        ],
+        [
+          "PowerPyx: training character stats in GTA VI",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "Vice Beach outdoor gym",
+          "/map?pin=gym-002"
+        ],
+        [
+          "Dynamix Fitness",
+          "/map?pin=gym-006"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: training character stats in GTA VI",
+      "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+    },
+    {
+      "name": "Open GTA 6 Map: original play references",
+      "url": "https://github.com/fbritoferreira/gta6/tree/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots"
+    }
+  ]
+}
