@@ -29,7 +29,7 @@ export function resolveRoute(index,pathname){
   if(!parent||!(parent.template==="collections"||(parent.detail&&["catalog","sheet"].includes(parent.template))))return {path};
   let slug;
   try {slug=decodeURIComponent(path.slice(cut+1));}catch{return {path};}
-  if(!slug||slug==="."||slug===".."||/[\\/\u0000-\u001f]/.test(slug))return {path};
+  if(!slug||slug==="."||slug===".."||slug.includes("/")||slug.includes("\\")||Array.from(slug).some(c=>c.charCodeAt(0)<32))return {path};
   return {path,parent,slug};
 }
 export function chooseParent(list,facets={}){
@@ -67,7 +67,7 @@ export function searchRelevance(query,title,secondary=""){
 }
 export function rankedRouteSearch(routes,query,limit=8,spoilers=false){
   return routes.filter(r=>r.path!=="/"&&(spoilers||!r.spoiler))
-    .map(r=>({r,score:searchRelevance(query,r.title,r.blurb+" "+r.path)}))
+    .map(r=>({r,score:searchRelevance(query,r.title,(r.blurb||"")+" "+r.path)}))
     .filter(x=>x.score>=0).sort((a,b)=>a.score-b.score||a.r.title.localeCompare(b.r.title)||a.r.path.localeCompare(b.r.path))
     .slice(0,limit).map(x=>x.r);
 }
