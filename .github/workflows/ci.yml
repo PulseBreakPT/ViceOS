@@ -27,6 +27,14 @@ jobs:
         run: |
           python scripts/export_display_candidate.py --out "$RUNNER_TEMP/viceos-display-data"
           python scripts/check_display_candidate.py "$RUNNER_TEMP/viceos-display-data"
+      - name: Audit all named routes, data coverage and banner assignments
+        run: python scripts/audit_sss_quality.py "$RUNNER_TEMP/viceos-display-data" --out "$RUNNER_TEMP/sss-quality.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sss-quality-report
+          path: ${{ runner.temp }}/sss-quality.json
+          if-no-files-found: warn
   frontend:
     runs-on: ubuntu-latest
     timeout-minutes: 25
