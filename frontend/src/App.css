@@ -744,3 +744,36 @@ button.chip--wrapping svg { flex: none; }
 }
 .entity-tier-badge--large { width: clamp(2.8rem, 8vw, 4.5rem); height: clamp(2.8rem, 8vw, 4.5rem); font-size: clamp(1.7rem, 5vw, 2.8rem); }
 .entity-tier-badge--unranked { color: var(--t-200); background: var(--t-650); font-size: .75rem; }
+
+/* Text-first lookup catalogues: one entry per row at every breakpoint. */
+.text-catalogue {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(.5rem, 1vw, .8rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.text-catalogue > li { min-width: 0; }
+.text-catalogue-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.6rem, 2vw, 1rem);
+  padding: clamp(.85rem, 2vw, 1.15rem);
+  min-height: 5rem;
+}
+.text-catalogue-row__text { display: grid; min-width: 0; gap: .3rem; overflow-wrap: anywhere; }
+.text-catalogue-row__text > h3, .text-catalogue-row__text > p { margin: 0; }
+.text-catalogue-row__actions { display: flex; align-items: center; gap: .35rem; }
+.text-catalogue-row__chevron { width: 1rem; height: 1rem; opacity: .7; }
+.text-catalogue-row:focus-within { outline: 2px solid var(--t-accent, currentColor); outline-offset: 2px; }
+.text-catalogue-row__cheat { grid-column: 1 / -1; display: grid; min-width: 0; gap: .75rem; }
+.text-tool-link { color: inherit; text-decoration: none; }
+.text-catalogue-row .vehicle-card__title {
+  min-height: 0;
+  font-size: clamp(1.05rem, 3vw, 1.35rem);
+  line-height: 1.2;
+}
+.text-catalogue-row .vehicle-card__class { font-size: .82rem; }
