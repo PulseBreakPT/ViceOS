@@ -1,3 +1,4 @@
+import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
 import { VehiclePhoto } from "@/components/VehiclePhoto";
 import { ReferenceLink } from "@/components/PublisherSources";
@@ -68,6 +69,7 @@ const splitVehicleRecord = (record, vehicle = false) => {
 
 export default function Detail({ route, category, slug, dynamic }) {
   const c = cat(category);
+  const tierSort = useTierSort(category);
   const [prefs, setPrefs] = usePrefs();
   const { data, error } = useApi(
     `/catalog/${category}/${encodeURIComponent(slug)}?spoilers=${prefs.spoilers}`,
@@ -336,8 +338,9 @@ export default function Detail({ route, category, slug, dynamic }) {
 
       {related.length > 0 && (
         <section className="section">
+          {isEquipment(category) && <div className="wrap mb-3"><TierSort value={tierSort.sort} onChange={tierSort.setSort} id="related-tier-sort" /></div>}
           <Rail title={vehicle ? "Related vehicles" : `More ${c.label.toLowerCase()}`} to={catalogPath(category)} id="detail-related" style={c.layout === "media" ? undefined : { "--col-lg": "31.6%" }}>
-            {related.map((r) => <EntityCard key={r.slug} e={r} />)}
+            {tierSort.items(related).map((r) => <EntityCard key={r.slug} e={r} />)}
           </Rail>
         </section>
       )}

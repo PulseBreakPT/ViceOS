@@ -1,3 +1,4 @@
+import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useMemo, useState } from "react";
@@ -201,10 +202,11 @@ export function Checklist({ route }) {
   const [prefs] = usePrefs();
   const { done } = useProgress();
   const c = CATS[route.entity];
+  const tierSort = useTierSort(route.entity);
   const items = useAll(route.entity, prefs.spoilers);
   const n = (items || []).filter((e) => done[`${route.entity}/${e.slug}`]).length;
   const groups = {};
-  (items || []).forEach((e) => { const g = e.facets[c.dock] || c.label; (groups[g] = groups[g] || []).push(e); });
+  tierSort.items(items || []).forEach((e) => { const g = e.facets[c.dock] || c.label; (groups[g] = groups[g] || []).push(e); });
   return (
     <div className="wrap page-head" data-testid="checklist-page">
       <PageHead route={route} />
@@ -212,6 +214,7 @@ export function Checklist({ route }) {
       {!items ? <Skeleton /> : (
         <>
           <div className="max-w-[40rem] mt-[calc(var(--u)*8)]"><Meter id="checklist-total" label="Owned" n={n} total={items.length} /></div>
+          {isEquipment(route.entity) && <div className="mt-4"><TierSort value={tierSort.sort} onChange={tierSort.setSort} id="checklist-tier-sort" /></div>}
           {Object.entries(groups).map(([g, list]) => (
             <section key={g} className="section" data-testid={`checklist-group-${slugify(g)}`}>
               <SectionHead title={g} count={list.length} />
@@ -231,6 +234,7 @@ export function Collections({ route, slug }) {
   const { done } = useProgress();
   const [prefs] = usePrefs();
   const group = slug ? data?.items.find((g) => g.slug === slug) : null;
+  const tierOrder = useTierSort("vehicles");
   usePage(group ? group.name : slug ? null : route.title, route.theme);
   const list = useAll(group ? "vehicles" : null, prefs.spoilers, group ? `&f=${encodeURIComponent(`class:${group.name}`)}` : "");
   const count = (g) => g.slugs.filter((s) => done[`vehicles/${s}`]).length;
@@ -249,11 +253,12 @@ export function Collections({ route, slug }) {
         <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*7)]">
           <Link to={`/garage/vehicles?f=${encodeURIComponent(`class:${group.name}`)}`} className="btn btn--ghost btn--sm" data-testid="collection-catalog-link">Browse with stats</Link>
           <SpoilerToggle />
+          <TierSort value={tierOrder.sort} onChange={tierOrder.setSort} id="collection-tier-sort" />
         </div>
         <div className="max-w-[40rem] mt-[calc(var(--u)*8)]"><Meter id="collection-total" label="Collected" n={count(group)} total={group.slugs.length} /></div>
         <div className="grid gap-2 md:grid-cols-2 mt-[calc(var(--u)*8)]" data-testid="collection-list">
           {!list && <div className="skeleton h-40" />}
-          {list?.map((e) => <Tick key={e.slug} id={`vehicles/${e.slug}`} name={e.name} sub={[e.subtitle, e.facets.type].filter(Boolean).join(" · ")} to={entityPath(e)} source={e.source} masked={e.masked} />)}
+          {list && tierOrder.items(list).map((e) => <Tick key={e.slug} id={`vehicles/${e.slug}`} name={e.name} sub={[e.subtitle, e.facets.type].filter(Boolean).join(" · ")} to={entityPath(e)} source={e.source} masked={e.masked} />)}
         </div>
       </div>
     );

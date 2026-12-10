@@ -1,3 +1,4 @@
+import { TierSort, useTierSort } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
@@ -112,11 +113,13 @@ const Cheat = ({ x }) => {
 
 const Brand = ({ e, x }) => {
   const kind = e.facets.type === "Weapons" ? "weapons" : "vehicles";
+  const tierSort = useTierSort(kind);
   return (
     <div>
       <h2 className="h2 flex items-center gap-3 mb-[calc(var(--u)*4)]">Line-up <span className="count">{e.count}</span></h2>
+      <div className="mb-3"><TierSort value={tierSort.sort} onChange={tierSort.setSort} id="brand-tier-sort" /></div>
       <div className="grid-auto" style={{ "--min": "14rem" }}>
-        {x.models.map((m) => (
+        {tierSort.items(x.models.map(m => ({...m, category:m.category || kind}))).map((m) => (
           <Link key={m.slug} to={`${catalogPath(m.category)}/${m.slug}`} className="hit" data-testid={`brand-model-${m.slug}`}><span className="truncate">{m.name}</span><TierBadge entity={m} /></Link>
         ))}
       </div>

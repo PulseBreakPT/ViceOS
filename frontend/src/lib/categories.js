@@ -7,7 +7,7 @@ import {
 
 const VEHICLE_STATS = [["speed", "Speed"], ["acceleration", "Acceleration"], ["handling", "Handling"], ["offroad", "Off-road"], ["strength", "Strength"]];
 const WEAPON_STATS = [["damage", "Damage"], ["fire_rate", "Fire rate"], ["accuracy", "Accuracy"], ["range", "Range"]];
-const statSorts = (stats) => stats.map(([k, l]) => [`-stats.${k}`, `Best ${l.toLowerCase()}`]);
+const statSorts = (stats) => [["-tier", "Best tier (S–D)"], ...stats.map(([k, l]) => [`-stats.${k}`, `Best ${l.toLowerCase()}`])];
 
 export const CATS = {
   characters: { label: "Characters", one: "Character", group: "Database", theme: "indigo", icon: Users, layout: "media", blurb: "Meet the people of Leonida through editorial biographies and sourced artwork.", facets: [["role", "Role"], ["region", "Region"]], spoilers: true },

@@ -175,7 +175,14 @@ async def list_entities(category: str, q: str | None = None, f: list[str] = Quer
     if field in ("name", "count", "price") or re.fullmatch(r"stats\.[a-z_]+", field):
         spec = [(field, -1 if sort.startswith("-") else 1), ("name", 1)]
     total = await db.entities.count_documents(query)
-    docs = await db.entities.find(query, HIDE if full else CARD).sort(spec).skip((page - 1) * limit).limit(limit).to_list(limit)
+    if sort == "-tier" and category in ("vehicles", "weapons"):
+        overall = sitemap.tiers(STATE["ents"], category)
+        positions = {e["slug"]: (i, -e["score"]) for i, t in enumerate(overall["tiers"]) for e in t["items"]}
+        docs = await db.entities.find(query, HIDE if full else CARD).to_list(None)
+        docs.sort(key=lambda e: (*positions.get(e["slug"], (len(overall["tiers"]), 0)), e["name"], e["slug"]))
+        docs = docs[(page - 1) * limit:page * limit]
+    else:
+        docs = await db.entities.find(query, HIDE if full else CARD).sort(spec).skip((page - 1) * limit).limit(limit).to_list(limit)
     return {"items": [mask(d, spoilers) for d in docs], "total": total, "page": page, "pages": max(1, -(-total // limit))}
 
 

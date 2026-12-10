@@ -33,3 +33,16 @@ export function rankableEntity(entity, path) {
   const match = typeof path === "string" && path.match(/^\/(?:garage|db)\/(vehicles|weapons)\/([a-z0-9-]+)\/?$/i);
   return match ? {category:match[1],slug:match[2]} : null;
 }
+
+export const BEST_TIER_SORT = "-tier";
+export const BEST_TIER_LABEL = "Best tier (S–D)";
+const TIER_ORDER = ["S","A","B","C","D","F"];
+export function sortByOverallTier(items, rankings) {
+  const lookup = (e) => e.masked || e.spoiler ? null : rankingFor(rankings?.[e.category], e.slug);
+  return [...items].sort((a,b) => {
+    const x=lookup(a), y=lookup(b);
+    const rank = v => v ? TIER_ORDER.indexOf(v.tier) : TIER_ORDER.length;
+    return rank(x)-rank(y) || (y?.score ?? -Infinity)-(x?.score ?? -Infinity)
+      || String(a.name || "").localeCompare(String(b.name || "")) || String(a.slug).localeCompare(String(b.slug));
+  });
+}

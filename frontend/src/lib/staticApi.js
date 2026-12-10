@@ -1,3 +1,4 @@
+import { BEST_TIER_SORT, sortByOverallTier } from "./rankingPalette.mjs";
 import { createGtaTownClient } from "./gtatownLive.mjs";
 import { createDisplayProjection } from "./gtatownDisplay.mjs";
 import { makeLiveEditorial } from "./liveEditorial.mjs";
@@ -134,7 +135,10 @@ async function request(path) {
     const list=rows.filter(e=>(!q||((spoilers||!e.spoiler)&&String(e.search||e.name).toLowerCase().includes(q)))&&(max===null||(!e.spoiler&&e.price>0&&e.price<=max))&&[...filters].every(([k,v])=>v.includes(String(e.facets[k]))));
     const sort=p.get("sort")||"default", field=sort.replace(/^-/,""), direction=sort.startsWith("-")?-1:1;
     const val=e=>field.startsWith("stats.")?e.stats[field.slice(6)]:e[field];
-    list.sort(["name","count","price"].includes(field)||field.startsWith("stats.")?(a,b)=>direction*cmp(val(a),val(b))||cmp(a.name,b.name):rank);
+    if(sort===BEST_TIER_SORT && ["vehicles","weapons"].includes(cat)) {
+      const overall=live ? await live.tiers(cat,"overall") : (await json("tiers/"+cat)).overall.all;
+      list.splice(0,list.length,...sortByOverallTier(list,{[cat]:overall}));
+    } else list.sort(["name","count","price"].includes(field)||field.startsWith("stats.")?(a,b)=>direction*cmp(val(a),val(b))||cmp(a.name,b.name):rank);
     const page=Math.max(1,Number(p.get("page")||1)),limit=Math.max(1,Math.min(100,Number(p.get("limit")||24)));
     return {items:list.slice((page-1)*limit,page*limit).map(e=>mask(e,spoilers,p.get("full")==="true")),total:list.length,page,pages:Math.max(1,Math.ceil(list.length/limit))};
   }
