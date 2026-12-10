@@ -92,6 +92,8 @@ def write_base(out):
     add_playlist_notes(pins)
     from racing_events import apply_racing_notes
     apply_racing_notes(pins)
+    from kenton_dive_notes import apply_dive_field_notes
+    apply_dive_field_notes(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -175,6 +177,8 @@ def prepare(out):
     add_playlist_editorial(dossiers)
     from racing_events import add_racing_editorial
     add_racing_editorial(dossiers)
+    from kenton_dive_notes import add_dive_dossiers
+    add_dive_dossiers(dossiers)
     write(out, "records", dossiers)
 
 
