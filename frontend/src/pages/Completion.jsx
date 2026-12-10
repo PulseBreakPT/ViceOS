@@ -30,7 +30,7 @@ export default function Completion({ route }) {
         <div className="card !flex-row items-center gap-[calc(var(--u)*6)] p-[calc(var(--u)*6)]" data-testid="completion-overall">
           <Gauge pct={comp?.pct || 0} />
           <div>
-            <p className="h3 !text-white m-0" data-testid="completion-tally">{(comp?.got || 0).toLocaleString()} of {(comp?.total || 0).toLocaleString()}</p>
+            <p className="h3 !text-white m-0" data-testid="completion-tally">{comp?`${comp.got.toLocaleString()} of ${comp.total.toLocaleString()}`:"Loading progress…"}</p>
             <p className="xs mute mt-1 mb-3">Stored on this device only.</p>
             {confirm ? (
               <span className="flex flex-wrap gap-2">
