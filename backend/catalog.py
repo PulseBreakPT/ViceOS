@@ -305,6 +305,8 @@ def base_entities(*, include_legacy=True):
     off = load("official.json")
     ents = gt_entities(raw) + official_entities(off)
     m_ents, pins, kinds = map_entities(raw)
+    from stunt_pin_editorial import add_notes
+    add_notes(pins)
     ents += m_ents
     area_counts = Counter(p.get("area") for p in pins)
     official_names = {e["name"] for e in ents if e["category"] == "locations"}

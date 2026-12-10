@@ -1,3 +1,4 @@
+import { validScore, toggleComparison } from "./pageIntelligence.mjs";
 import { useSyncExternalStore, useCallback } from "react";
 
 const listeners = new Set();
@@ -67,8 +68,8 @@ export const useCompare = () => {
   const [list, set] = useStored("vi.compare", NONE);
   const same = (e) => (x) => x.category === e.category && x.slug === e.slug;
   const toggle = (e) =>
-    set((l) => (l.some(same(e)) ? l.filter((x) => !same(e)(x)) : [...l.filter((x) => x.category === e.category), { category: e.category, slug: e.slug, name: e.name }].slice(-3)));
-  return { list, has: (e) => list.some(same(e)), toggle, clear: () => set(NONE) };
+    set(l=>toggleComparison(l,e));
+  return { list, has: (e) => list.some(same(e)), toggle, clear: category => set(l=>category?l.filter(e=>e.category!==category):NONE) };
 };
 
 const PROFILE = { name: "", lead: "both" };
@@ -77,10 +78,10 @@ export const useProfile = () => {
   return [{ ...PROFILE, ...p }, (patch) => set((x) => ({ ...PROFILE, ...x, ...patch }))];
 };
 
-export const best = (list = NONE) => list.reduce((m, h) => Math.max(m, h.score / h.total), 0);
+export const best = (list = NONE) => (Array.isArray(list)?list:NONE).reduce((m,h)=>h&&validScore(h.score,h.total)?Math.max(m,h.score/h.total):m,0);
 export const useScores = () => {
   const [scores, set] = useStored("vi.scores", EMPTY);
-  const add = (game, score, total) => set((s) => ({ ...s, [game]: [{ score, total, at: Date.now() }, ...(s[game] || NONE)].slice(0, 20) }));
+  const add = (game, score, total) => {if(!validScore(score,total))return;set(s=>({...s,[game]:[{score,total,at:Date.now()},...(Array.isArray(s[game])?s[game]:NONE)].slice(0,20)}));};
   const clear = (game) => set((s) => { const n = { ...s }; delete n[game]; return n; });
   return { scores, add, clear };
 };

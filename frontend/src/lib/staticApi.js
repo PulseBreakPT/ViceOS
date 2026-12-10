@@ -161,6 +161,14 @@ async function request(path) {
     return result;
   }
   if(kind==="tiers"){const data=own(await json("tiers/"+cat),p.get("by")||"overall");if(!data)throw fail(404,"Unknown stat");return p.get("group")?own(data.groups,p.get("group"))||{total:0,tiers:[]} :data.all;}
+  if(kind==="progress-index"){
+    const categories=["missions","trophies","challenges","vehicles","outfits"];
+    const [lists,map]=await Promise.all([Promise.all(categories.map(c=>json("catalog/"+c))),json("map/pins")]);
+    const entities=Object.fromEntries(categories.map((c,i)=>[c,lists[i].filter(e=>e.category===c).map(e=>e.slug)]));
+    const kinds=map.kinds.map(k=>({key:k.key,name:k.name,colour:k.colour,group:k.group,ids:[]}));
+    for(const pin of map.pins)if(kinds[pin[1]])kinds[pin[1]].ids.push(pin[0]);
+    return {entities,kinds};
+  }
   if(kind==="quiz")return questions(p);
   if(kind==="play"&&cat==="true-false"){const data=await questions(p);return {statements:data.questions.map(q=>{const truth=Math.random()<.5;const i=truth?q.answer:(q.answer+1)%q.options.length;return {topic:q.topic,statement:q.prompt+" — "+q.options[i],answer:truth,explain:truth?null:q.options[q.answer],source:q.source};})};}
   if(kind==="play"&&cat==="rank"){const stats=[["speed","Speed"],["acceleration","Acceleration"],["handling","Handling"],["offroad","Off-road"],["strength","Strength"]];const [stat,label]=shuffle(stats)[0];const seen=new Set(),items=[];for(const e of shuffle(await json("catalog/vehicles"))){const value=e.stats[stat];if(!e.spoiler&&value!=null&&!seen.has(value)){seen.add(value);items.push({slug:e.slug,category:e.category,name:e.name,subtitle:e.subtitle,facets:e.facets,value,source:e.source});if(items.length===4)break;}}return {stat,label,items};}
