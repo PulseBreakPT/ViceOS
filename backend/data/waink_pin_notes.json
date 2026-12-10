@@ -1,0 +1,524 @@
+[
+  {
+    "id": "waink-curiosity-001",
+    "name": "Wreck of the Meerwunder",
+    "description": "Walk out along the sandy finger pointing into the shallows. The rusted hull sits immediately beside it, with a leaning crane and the tall mast still visible above the water.",
+    "evidence": "gta6-waink-curiosity-001.webp"
+  },
+  {
+    "id": "waink-curiosity-002",
+    "name": "C0-B8 Fairing",
+    "description": "Look down in the shallow scrape in the grassy field, off the pale track. The fairing is the curved metal piece lying partially buried in the dark soil.",
+    "evidence": "gta6-waink-curiosity-002.webp"
+  },
+  {
+    "id": "waink-curiosity-003",
+    "name": "C0-B8 Engine",
+    "description": "Look for the pale cylindrical unit with lettering on its casing. It sits in a narrow gouge in the ground, with the exposed end pointing downhill.",
+    "evidence": "gta6-waink-curiosity-003.webp"
+  },
+  {
+    "id": "waink-curiosity-004",
+    "name": "C0-B8 Debris",
+    "description": "This site has a cluster of twisted pieces in a dark patch of bare ground. Frame the scattered metal itself rather than the grassy field around it.",
+    "evidence": "gta6-waink-curiosity-004.webp"
+  },
+  {
+    "id": "waink-curiosity-005",
+    "name": "Fossilized Prints",
+    "description": "Aim the phone at the sloping rock face and look for the repeated three-toed impressions close together. Their outlines are easier to pick out than individual marks.",
+    "evidence": "gta6-waink-curiosity-005.webp"
+  },
+  {
+    "id": "waink-curiosity-006",
+    "name": "Intriguing Substance",
+    "description": "Look for the illuminated metal landing with handrails inside the dark passage. The Intriguing Substance prompt is visible near the bend where the railing meets the lit stairs.",
+    "evidence": "gta6-waink-curiosity-006.webp"
+  },
+  {
+    "id": "waink-curiosity-007",
+    "name": "Grayson Assembly",
+    "description": "From road level, look over the low sign towards the tall, overgrown tower. The peaked assembly building is visible behind the slope beside it.",
+    "evidence": "gta6-waink-curiosity-007.webp"
+  },
+  {
+    "id": "waink-curiosity-008",
+    "name": "Pet Cemetery",
+    "description": "Check the low clearing at the edge of the woods. The little stones arranged across the grass mark the cemetery; the scan is not on the surrounding tree trunks.",
+    "evidence": "gta6-waink-curiosity-008.webp"
+  },
+  {
+    "id": "waink-curiosity-009",
+    "name": "Fairy Lane",
+    "description": "Follow the clearing between the trees and frame the woven arch of branches. The structure straddles the path, with its low supports on either side.",
+    "evidence": "gta6-waink-curiosity-009.webp"
+  },
+  {
+    "id": "waink-curiosity-010",
+    "name": "Imperial Spanish Ruins",
+    "description": "From the dirt path at the bottom of the grassy slope, look up at the tall surviving masonry wall. The collapsed sections beside it help distinguish the ruin.",
+    "evidence": "gta6-waink-curiosity-010.webp"
+  },
+  {
+    "id": "waink-curiosity-011",
+    "name": "Lovers Lookout",
+    "description": "Walk past the chairs towards the edge of the wooded clearing. Frame the heart-shaped arch with the open view behind it, underneath the hanging string of decorations.",
+    "evidence": "gta6-waink-curiosity-011.webp"
+  },
+  {
+    "id": "waink-curiosity-012",
+    "name": "Spaceship House",
+    "description": "Frame the unusual round cabin perched on the roof, not the carport. The low brick house beneath it is a useful landmark when approaching from the lawn.",
+    "evidence": "gta6-waink-curiosity-012.webp"
+  },
+  {
+    "id": "waink-curiosity-013",
+    "name": "Dino Golf",
+    "description": "Find the tall roadside Dino Golf sign next to the green-roofed structure. Its illuminated OPEN lettering gives away the spot even when the rest of the sign is in shadow.",
+    "evidence": "gta6-waink-curiosity-013.webp"
+  },
+  {
+    "id": "waink-curiosity-014",
+    "name": "Anti Sugar Residence",
+    "description": "Approach from the paved entrance by the short white fence. The house sits behind the yard and its roadside signs, with the tall industrial chimneys beyond.",
+    "evidence": "gta6-waink-curiosity-014.webp"
+  },
+  {
+    "id": "waink-curiosity-015",
+    "name": "Selkie Hole",
+    "description": "Stop at the wooden viewing rail inside the cavern. Look out over the green water towards the shaft of light instead of aiming at the platform or stairs.",
+    "evidence": "gta6-waink-curiosity-015.webp"
+  },
+  {
+    "id": "waink-curiosity-016",
+    "name": "Belville Topiary",
+    "description": "Enter the flower garden and look between the red beds. The clipped green figures, including the tall rounded forms near the pedestal birdbath, distinguish this from a regular hedge.",
+    "evidence": "gta6-waink-curiosity-016.webp"
+  },
+  {
+    "id": "waink-curiosity-017",
+    "name": "Deserted Home",
+    "description": "The abandoned timber house is behind a tired fence, with vines spilling over the roof and an old tyre hanging from the porch. Frame the front from the open yard.",
+    "evidence": "gta6-waink-curiosity-017.webp"
+  },
+  {
+    "id": "waink-curiosity-018",
+    "name": "Camp Moonflower",
+    "description": "Look for the low timber slats set between two uprights on the wooded side of the road. Power lines run along the opposite edge of the opening.",
+    "evidence": "gta6-waink-curiosity-018.webp"
+  },
+  {
+    "id": "waink-curiosity-019",
+    "name": "Hovercraft Crash",
+    "description": "From the grass, frame the broken fuselage at ground level. The row of circular openings and the separated machinery help identify the hovercraft wreck.",
+    "evidence": "gta6-waink-curiosity-019.webp"
+  },
+  {
+    "id": "waink-curiosity-020",
+    "name": "Promotional Sand Vehicles",
+    "description": "On the open beach, look for display boards in front of several car-shaped sand sculptures. The sculpted display, not a parked vehicle by it, is the subject.",
+    "evidence": "gta6-waink-curiosity-020.webp"
+  },
+  {
+    "id": "waink-curiosity-021",
+    "name": "Halloween House",
+    "description": "Look across the lawn towards the bungalow and its taped-off Halloween display. The decorations occupy the front garden beneath the palms rather than the roof.",
+    "evidence": "gta6-waink-curiosity-021.webp"
+  },
+  {
+    "id": "waink-curiosity-022",
+    "name": "Big Entrance",
+    "description": "Look along the wall for a dark plaque reading Big Entrance, with Innis B. Gray above the title. The bronze piece is displayed immediately alongside it.",
+    "evidence": "gta6-waink-curiosity-022.webp"
+  },
+  {
+    "id": "waink-curiosity-023",
+    "name": "Mermaid Display",
+    "description": "Look inside the dark display alcove for the upright lit case. The figure is suspended above the green lighting at the foot of the display.",
+    "evidence": "gta6-waink-curiosity-023.webp"
+  },
+  {
+    "id": "waink-curiosity-024",
+    "name": "Unidentified Animal Pen (UAP)",
+    "description": "The blue flying-saucer roof is above wire pens, not a separate vehicle. Find it against the chain-link perimeter and frame the structure from the outside.",
+    "evidence": "gta6-waink-curiosity-024.webp"
+  },
+  {
+    "id": "waink-curiosity-025",
+    "name": "NoFlusher Homestead",
+    "description": "Look past the short wooden steps towards the paired weathered shacks joined by a raised deck. The little striped front panels distinguish this homestead.",
+    "evidence": "gta6-waink-curiosity-025.webp"
+  },
+  {
+    "id": "waink-curiosity-026",
+    "name": "Wetman Bay Carcass",
+    "description": "Walk down to the wet sand at the water's edge. The exposed ribs are mixed in with a strip of seaweed, just inland of the breaking surf.",
+    "evidence": "gta6-waink-curiosity-026.webp"
+  },
+  {
+    "id": "waink-curiosity-027",
+    "name": "Dead Sharks",
+    "description": "Look on the sandy seabed for several bodies scattered around the central wreckage. The remains are spread out rather than forming one carcass on the shoreline.",
+    "evidence": "gta6-waink-curiosity-027.webp"
+  },
+  {
+    "id": "waink-curiosity-028",
+    "name": "Vibrant Pond",
+    "description": "Face the shallow, plant-filled water by the small stop-shaped sign. The pond is immediately off the grassy track, before the taller reeds on the bank.",
+    "evidence": "waink-curiosity-028.webp"
+  },
+  {
+    "id": "waink-curiosity-029",
+    "name": "Desert Island Piano",
+    "description": "Look on the sandy rise above the waterline for the old piano under the trees. The open lid and visible keyboard distinguish it from the surrounding timber.",
+    "evidence": "waink-curiosity-029.webp"
+  },
+  {
+    "id": "waink-curiosity-030",
+    "name": "Goose Key Carcass",
+    "description": "Look for the curled ribs in the wet hollow near the rock face. The exposed skeleton sits against dark ground rather than on the open beach.",
+    "evidence": "gta6-waink-curiosity-030.webp"
+  },
+  {
+    "id": "waink-curiosity-031",
+    "name": "Christmas House",
+    "description": "The striped house is beyond a driveway lined with holiday figures. In the reference, the snowman is on one side and a boat on a trailer on the other.",
+    "evidence": "waink-curiosity-031.webp"
+  },
+  {
+    "id": "waink-curiosity-032",
+    "name": "Beach Party Site",
+    "description": "Follow the rough plank jetty towards the beach. The shack and shaded clearing at its far end mark the party site, beyond the small craft beside the jetty.",
+    "evidence": "gta6-waink-curiosity-032.webp"
+  },
+  {
+    "id": "waink-curiosity-033",
+    "name": "Fingerpost",
+    "description": "Look among the scrub for the tall pole carrying several crooked arrows in different directions. Frame the signpost itself, which can blend into the trees.",
+    "evidence": "waink-curiosity-033.webp"
+  },
+  {
+    "id": "waink-curiosity-034",
+    "name": "Plunge Masters Deep Sea Chalet",
+    "description": "Check the low turquoise building behind the chain-link gate. The sign mounted above its flat roof gives you a better sight line than the narrow frontage.",
+    "evidence": "waink-curiosity-034.webp"
+  },
+  {
+    "id": "waink-curiosity-035",
+    "name": "Abismo Key Carcass",
+    "description": "Approach the pale sand where a strip of seaweed meets the tide. The remains sit just back from the water near the shade cast by the shore trees.",
+    "evidence": "waink-curiosity-035.webp"
+  },
+  {
+    "id": "waink-landmark-001",
+    "name": "Outlaw's Cabin",
+    "description": "The cabin is a sagging timber shelter on the edge of the woods. Approach on the dirt track and look for the open porch next to the collapsed side.",
+    "evidence": "gta6-waink-landmark-001.webp"
+  },
+  {
+    "id": "waink-landmark-002",
+    "name": "Bonanza Giant",
+    "description": "Look up between the trunks for the tall humanoid figure with an arm stretched above the bushes. Its hanging branches stand out against the sky.",
+    "evidence": "gta6-waink-landmark-002.webp"
+  },
+  {
+    "id": "waink-landmark-003",
+    "name": "Lawton Co. Paper Mill",
+    "description": "In the clearing, look beyond the broken bricks to the tall fragment of mill wall. The low foundation and surviving openings let you frame the ruin from the front.",
+    "evidence": "gta6-waink-landmark-003.webp"
+  },
+  {
+    "id": "waink-landmark-004",
+    "name": "Tallaloko Amphitheater",
+    "description": "Face the stone bell tower across the shallow open seating area. The arched base and the smaller structures to either side are visible from behind the low rail.",
+    "evidence": "gta6-waink-landmark-004.webp"
+  },
+  {
+    "id": "waink-landmark-005",
+    "name": "Kalaga Lookout",
+    "description": "At the top of the hill, frame the rock outcrop with the metal loops and painted stones in front. The distant valley is the backdrop, not the thing to scan.",
+    "evidence": "gta6-waink-landmark-005.webp"
+  },
+  {
+    "id": "waink-landmark-006",
+    "name": "Grayson Cairns",
+    "description": "Look across the exposed flat rock for a series of carefully balanced stone piles. Frame several together; the tallest is surrounded by shorter cairns.",
+    "evidence": "gta6-waink-landmark-006.webp"
+  },
+  {
+    "id": "waink-landmark-007",
+    "name": "St. Lucia Lighthouse",
+    "description": "Stand by the base of the lighthouse and look towards the painted doorway. The external stair curves around the tower to the left of the entrance.",
+    "evidence": "gta6-waink-landmark-007.webp"
+  },
+  {
+    "id": "waink-landmark-008",
+    "name": "Hoffman Observatory",
+    "description": "Follow the reddish access track to the exposed hilltop. The observatory structures cluster near the last bend, above the wooded slopes on either side.",
+    "evidence": "gta6-waink-landmark-008.webp"
+  },
+  {
+    "id": "waink-landmark-009",
+    "name": "Unidentified Building",
+    "description": "Look at the low round doorway built into the earthen bank. Colourful graffiti spreads across the adjoining walls, making it easier to find under the trees.",
+    "evidence": "gta6-waink-landmark-009.webp"
+  },
+  {
+    "id": "waink-landmark-010",
+    "name": "Farmer Scrumpy's Apple Orchard",
+    "description": "Look for the Red Apple Orchard sign at the mouth of the pale gravel road. The orchard runs up the slope beyond it, alongside the overhead power lines.",
+    "evidence": "gta6-waink-landmark-010.webp"
+  },
+  {
+    "id": "waink-landmark-011",
+    "name": "Old Goliath",
+    "description": "From the roadside, frame the large spreading tree with visible hanging roots. The canopy spans the fence line between utility poles and road signs.",
+    "evidence": "gta6-waink-landmark-011.webp"
+  },
+  {
+    "id": "waink-landmark-012",
+    "name": "Howe Dairy Farm's Big Udder",
+    "description": "The white silo with irregular dark patches and a pink top is the target. It stands beside an unpainted silo behind the farm's low fence.",
+    "evidence": "gta6-waink-landmark-012.webp"
+  },
+  {
+    "id": "waink-landmark-013",
+    "name": "Wild Hog Point Radar Base",
+    "description": "Frame the large domed radar installation on its raised lattice platform. The smaller aerial towers around it help pick it out against the skyline.",
+    "evidence": "gta6-waink-landmark-013.webp"
+  },
+  {
+    "id": "waink-landmark-014",
+    "name": "Gellhorn Fun Fair",
+    "description": "At the derelict fairground, look up at the skeletal Ferris wheel. The attached gondolas and vines climbing the supports distinguish the old ride.",
+    "evidence": "waink-landmark-014.webp"
+  },
+  {
+    "id": "waink-landmark-015",
+    "name": "Tucker's Citrus Farms Water Tower",
+    "description": "Look above the farm buildings for the orange sphere with a circular label. Its narrow green support makes it easy to spot from the grounds below.",
+    "evidence": "gta6-waink-landmark-015.webp"
+  },
+  {
+    "id": "waink-landmark-016",
+    "name": "Sky Ride",
+    "description": "Frame the top of the striped tower. The square gondolas are arranged in a ring around its crown, high above the surrounding palms.",
+    "evidence": "gta6-waink-landmark-016.webp"
+  },
+  {
+    "id": "waink-landmark-017",
+    "name": "Fleeca Field",
+    "description": "On the path across the arena lawn, look towards the glass-fronted building behind the Let's Go Manatees display. That's the view shown by the scan capture.",
+    "evidence": "gta6-waink-landmark-017.webp"
+  },
+  {
+    "id": "waink-landmark-018",
+    "name": "Sahara Arena",
+    "description": "Look for the bright Sahara Arena name at the base of the broad glass façade. The entrance faces an open forecourt with a large vertical screen nearby.",
+    "evidence": "gta6-waink-landmark-018.webp"
+  },
+  {
+    "id": "waink-landmark-019",
+    "name": "Dock Ring",
+    "description": "Look up from the waterfront promenade for the Ferris wheel with enclosed pods. The palms at its base and the towers across the water are useful orientation points.",
+    "evidence": "gta6-waink-landmark-019.webp"
+  },
+  {
+    "id": "waink-landmark-020",
+    "name": "IAA's Friends of Freedom",
+    "description": "Stand at the edge of the brick-paved plaza and frame the curved memorial wall. The row of circular seals is a clearer cue than the palm trees behind it.",
+    "evidence": "gta6-waink-landmark-020.webp"
+  },
+  {
+    "id": "waink-landmark-021",
+    "name": "Downtown Periscope",
+    "description": "Look up near the high-rises for the pale column bent over at the top. The round opening at the end of the elbow identifies the oversized periscope.",
+    "evidence": "gta6-waink-landmark-021.webp"
+  },
+  {
+    "id": "waink-landmark-022",
+    "name": "Vice City Sign",
+    "description": "Frame the oversized waterfront letters from the open lawn. The tall supports are visible beneath them, with palms and water immediately behind the sign.",
+    "evidence": "gta6-waink-landmark-022.webp"
+  },
+  {
+    "id": "waink-landmark-023",
+    "name": "Belpoint Lighthouse",
+    "description": "From the gravel approach, look for the slender lighthouse above the low shore buildings. The external framework makes it stand out even against a bright sky.",
+    "evidence": "gta6-waink-landmark-023.webp"
+  },
+  {
+    "id": "waink-landmark-024",
+    "name": "Aqua Stadium",
+    "description": "Look across the road to the long, weathered stadium frontage. The repeated triangular roof sections and diagonal concrete supports make it unmistakable.",
+    "evidence": "gta6-waink-landmark-024.webp"
+  },
+  {
+    "id": "waink-landmark-025",
+    "name": "Courtland Park Stadium",
+    "description": "Face the green stadium frontage over the purple entrance canopy. The oversized Courtland Park lettering and athletic banners identify this side of the complex.",
+    "evidence": "gta6-waink-landmark-025.webp"
+  },
+  {
+    "id": "waink-landmark-027",
+    "name": "Pelican valley Observation Tower",
+    "description": "The tower rises above a loop of paths on the wooded hill. Look for its broad observation deck above the long straight approach into the park.",
+    "evidence": "gta6-waink-landmark-027.webp"
+  },
+  {
+    "id": "waink-landmark-028",
+    "name": "Badger R&D Tower",
+    "description": "Look up from just outside the fence at the tall square concrete shaft. Bolt-on platforms break up the sides, and the equipment is mounted at the top.",
+    "evidence": "waink-landmark-028.webp"
+  },
+  {
+    "id": "waink-landmark-029",
+    "name": "Derelict Spy Vessel",
+    "description": "Check the shallow shore near the bridge for the dark hull run aground, with the cabin still intact. Frame the vessel from the wet sand facing the bay.",
+    "evidence": "gta6-waink-landmark-029.webp"
+  },
+  {
+    "id": "waink-landmark-030",
+    "name": "Riquezas Keys Radome",
+    "description": "The pale sphere is raised on a steel frame above the scrub. Look for it beside the rectangular open platform; the sphere is the subject of the scan.",
+    "evidence": "gta6-waink-landmark-030.webp"
+  },
+  {
+    "id": "waink-landmark-031",
+    "name": "Thicc Herbie",
+    "description": "Look over the roadside guardrail beside the green heritage sign. The subject is the small pale blimp over the bay; zoom in rather than framing the roadside sign.",
+    "evidence": "waink-landmark-031.webp"
+  },
+  {
+    "id": "waink-sculpture-001",
+    "name": "Junkyard T-Rex",
+    "description": "Look across the scrapyard for the long metal tail looping above the discarded cars. The workshop and the heap of scrap sit immediately behind the dinosaur.",
+    "evidence": "gta6-waink-sculpture-001.webp"
+  },
+  {
+    "id": "waink-sculpture-003",
+    "name": "Mother Rushwood",
+    "description": "Look for the tall, rough-hewn figure above the steps. The tree branches and low bases along the approach provide scale for the upright carving.",
+    "evidence": "gta6-waink-sculpture-003.webp"
+  },
+  {
+    "id": "waink-sculpture-004",
+    "name": "Monument of Leonidan Supremacy",
+    "description": "Face the column capped by a raised, curled emblem. The smaller dark sculptures around its foot distinguish the monument from the traffic beside it.",
+    "evidence": "gta6-waink-sculpture-004.webp"
+  },
+  {
+    "id": "waink-sculpture-005",
+    "name": "Thrillbilly Mascot",
+    "description": "Look over the row of tyres towards the figure assembled from patterned stacks. Its raised arms are framed by the clustered barrels behind the low fence.",
+    "evidence": "gta6-waink-sculpture-005.webp"
+  },
+  {
+    "id": "waink-sculpture-006",
+    "name": "Monument of Leonida",
+    "description": "Take the open approach towards the illuminated signs and short stair. The larger figure is mounted on the high pedestal above them, not down at sign height.",
+    "evidence": "gta6-waink-sculpture-006.webp"
+  },
+  {
+    "id": "waink-sculpture-007",
+    "name": "Neptune Rises",
+    "description": "Look under the elevated roadway for the reclining figure shaped directly into the shore. The pale figure spans the spaces between the concrete supports.",
+    "evidence": "gta6-waink-sculpture-007.webp"
+  },
+  {
+    "id": "waink-sculpture-008",
+    "name": "Gimme All Your Oil",
+    "description": "Face the oversized red sculpture on the open plaza. Its slanted pedestal-like grip stands out against the building with the patterned, reflective façade.",
+    "evidence": "gta6-waink-sculpture-008.webp"
+  },
+  {
+    "id": "waink-sculpture-009",
+    "name": "Princess Robot Bubblegum Statue",
+    "description": "Look along the white colonnade by the green-tinted windows. The gold cartoon head with crossed bones above it is the centrepiece of the outdoor display.",
+    "evidence": "gta6-waink-sculpture-009.webp"
+  },
+  {
+    "id": "waink-sculpture-010",
+    "name": "Catalan Blvd Garden",
+    "description": "From the paved waterfront space, look for the oversized blue hand above the low fountain rim. The statuette is framed by palms with the water beyond.",
+    "evidence": "gta6-waink-sculpture-010.webp"
+  },
+  {
+    "id": "waink-sculpture-011",
+    "name": "Vice Museum of Art Sculpture",
+    "description": "Look across the museum lawn towards the stack of bright circular shapes. It's separate from the building frontage and sits in the open between the palms.",
+    "evidence": "gta6-waink-sculpture-011.webp"
+  },
+  {
+    "id": "waink-sculpture-012",
+    "name": "Buckskin Swamp Totem",
+    "description": "On the scrubby bank, look for the narrow upright post beyond the tall grass. Frame the totem between the trees, above the level of the surrounding reeds.",
+    "evidence": "gta6-waink-sculpture-012.webp"
+  },
+  {
+    "id": "waink-sculpture-013",
+    "name": "Blanco Memorial",
+    "description": "The slim, pale monument tapers to a point, with dark linework on its lit face. Step back far enough to see the shaft above the base and fence.",
+    "evidence": "gta6-waink-sculpture-013.webp"
+  },
+  {
+    "id": "waink-sculpture-014",
+    "name": "Flam Gummies",
+    "description": "From the water, look for the row of illuminated figures under the bridge. Their warm lights reflect on the bay beside the purple-lit supports.",
+    "evidence": "gta6-waink-sculpture-014.webp"
+  },
+  {
+    "id": "waink-sculpture-015",
+    "name": "The Grand Turkey of Capri",
+    "description": "Look beyond the lawn towards the raised bird figure on its pedestal. The surrounding path and trees make it easier to find than searching from the road.",
+    "evidence": "gta6-waink-sculpture-015.webp"
+  },
+  {
+    "id": "waink-sculpture-016",
+    "name": "Large Lure",
+    "description": "Look above the low hedge for the giant fishing float with a long, tilted stem. It's tall enough to frame from the path without entering the planting bed.",
+    "evidence": "gta6-waink-sculpture-016.webp"
+  },
+  {
+    "id": "waink-sculpture-017",
+    "name": "Leonida Snow",
+    "description": "Look at the tangle of smooth metallic rods above the pale wall. They intersect at several angles, with the grid of high-rise windows immediately behind.",
+    "evidence": "gta6-waink-sculpture-017.webp"
+  },
+  {
+    "id": "waink-sculpture-018",
+    "name": "Pixel Fountain",
+    "description": "Across the road, look for the turquoise block shapes spread between the palms. The stepped blocks, not the building behind the fountain, are the subject.",
+    "evidence": "gta6-waink-sculpture-018.webp"
+  },
+  {
+    "id": "waink-sculpture-019",
+    "name": "Colossus",
+    "description": "Look for the suspended-looking cluster of copper-coloured facets above the planted island. Frame the cluster from the street with the towers behind it.",
+    "evidence": "gta6-waink-sculpture-019.webp"
+  },
+  {
+    "id": "waink-sculpture-020",
+    "name": "Triangler Sculpture",
+    "description": "From the rocks at the edge of the bay, face the dark angular figure out in the water. Its long upward point is the easiest feature to make out in silhouette.",
+    "evidence": "gta6-waink-sculpture-020.webp"
+  },
+  {
+    "id": "waink-sculpture-021",
+    "name": "Grassrivers Visitor Center Status",
+    "description": "Look across the paved plaza towards the half-circle of low steps. The animal sculpture above the central plaque is the focus, not the visitors' path.",
+    "evidence": "gta6-waink-sculpture-021.webp"
+  },
+  {
+    "id": "waink-sculpture-022",
+    "name": "The Wonder Whale",
+    "description": "The painted whale sits in a small rock-edged bed beside the street. Frame the curling blue and gold flank above the sculpted white waves.",
+    "evidence": "waink-sculpture-022.webp"
+  },
+  {
+    "id": "waink-sculpture-023",
+    "name": "Fatal Incursion Plaque",
+    "description": "Look down at the Fatal Incursion plaque amid the candles and flowers. The lettering is on the low horizontal surface, not on a standing monument.",
+    "evidence": "waink-sculpture-023.webp"
+  }
+]

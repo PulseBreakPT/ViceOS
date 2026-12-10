@@ -5,10 +5,14 @@ import re
 
 DATA = Path(__file__).parent / "data" / "card_pin_notes.json"
 METEORITES = DATA.with_name("meteorite_pin_notes.json")
+WAINK = DATA.with_name("waink_pin_notes.json")
+FLAMINGOS = DATA.with_name("flamingo_pin_notes.json")
 FRAMES = ("https://github.com/fbritoferreira/gta6/blob/"
           "e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots/")
 CARD_ID = re.compile(r"(?:collectible-card|card-[a-z0-9-]+)-[0-9]{3}")
 METEORITE_ID = re.compile(r"meteorite-[0-9]{3}")
+WAINK_ID = re.compile(r"waink-(?:curiosity|landmark|sculpture)-[0-9]{3}")
+FLAMINGO_ID = re.compile(r"(?:cocaine-flamingo|hidden-package)-[0-9]{3}")
 # The community map uses the same bathroom image for these two different
 # pickups. The individually matched PowerPyx close maps and guide replace it.
 POWERPYX_CARD = {
@@ -59,3 +63,14 @@ def add_meteorite_notes(pins, rows=None):
     if rows is None:
         rows = json.loads(METEORITES.read_text(encoding="utf-8"))
     return _add_notes(pins, rows, "meteorite", METEORITE_ID)
+
+def add_waink_notes(pins, rows=None):
+    if rows is None:
+        rows = json.loads(WAINK.read_text(encoding="utf-8"))
+    return _add_notes(pins, rows, "waink", WAINK_ID)
+
+
+def add_flamingo_notes(pins, rows=None):
+    if rows is None:
+        rows = json.loads(FLAMINGOS.read_text(encoding="utf-8"))
+    return _add_notes(pins, rows, "flamingo", FLAMINGO_ID)

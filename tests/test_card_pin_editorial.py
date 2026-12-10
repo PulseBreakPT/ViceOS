@@ -82,3 +82,40 @@ class CardPinEditorialTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             add_meteorite_notes(pins, [self.rows[0]])
         self.assertEqual(pins, expected)
+
+    def test_waink_and_flamingo_notes_preserve_roster_and_identity(self):
+        from card_pin_editorial import FLAMINGOS, WAINK, add_flamingo_notes, add_waink_notes
+
+        _, pins, _, _ = catalog.base_entities(include_legacy=False)
+        old = catalog.load("ogm_locations.json")
+        for path, kind, add, expected in (
+            (WAINK, "waink", add_waink_notes, 87),
+            (FLAMINGOS, "flamingo", add_flamingo_notes, 29),
+        ):
+            before = {p["id"]: p for p in old if p["kind"] == kind}
+            after = {p["id"]: p for p in pins if p["kind"] == kind}
+            rows = {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))}
+            self.assertEqual(len(rows), expected)
+            self.assertEqual(len({r["evidence"] for r in rows.values()}), expected)
+            self.assertEqual(before.keys(), after.keys())
+            for key, pin in after.items():
+                for field in ("name", "x", "y", "kind", "type"):
+                    self.assertEqual(pin[field], before[key][field])
+                self.assertEqual(pin["source"], catalog.SRC_OGM)
+                if key in rows:
+                    self.assertFalse(before[key].get("description"))
+                    self.assertEqual(pin["description"], rows[key]["description"])
+                    self.assertEqual(pin["reference_source"]["url"], FRAMES + rows[key]["evidence"])
+                else:
+                    self.assertEqual(pin["description"], before[key]["description"])
+                    self.assertNotIn("reference_source", pin)
+            check = copy.deepcopy(pins)
+            self.assertEqual(add(check), set(rows))
+            self.assertEqual(check, pins)
+            row = next(iter(rows.values()))
+            check[check.index(after[row["id"]])].pop("reference_source")
+            state = copy.deepcopy(check)
+            for mutation in (dict(row, evidence="../x.webp"), dict(row, name="Wrong site")):
+                with self.assertRaises(ValueError):
+                    add(check, [mutation])
+                self.assertEqual(check, state)
