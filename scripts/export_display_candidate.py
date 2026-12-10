@@ -56,6 +56,8 @@ def write_base(out):
     restore_flight_guides(dossiers, base)
     from leisure_guides import reading_records
     reading_records(dossiers, base)
+    from business_observations import add_business_editorial
+    add_business_editorial(dossiers)
     ents, _, meta, _ = catalog.assemble(base, pins, kinds, official, dossiers)
     if any(gta_town_primary(row) for row in ents):
         raise ValueError("GTA Town catalogue payload in display bootstrap")
