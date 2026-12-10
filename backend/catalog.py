@@ -323,6 +323,8 @@ def base_entities(*, include_legacy=True):
     add_meteorite_notes(pins)
     add_waink_notes(pins)
     add_flamingo_notes(pins)
+    from leisure_pin_editorial import add_leisure_pin_notes
+    add_leisure_pin_notes(pins)
     ents += m_ents
     area_counts = Counter(p.get("area") for p in pins)
     official_names = {e["name"] for e in ents if e["category"] == "locations"}

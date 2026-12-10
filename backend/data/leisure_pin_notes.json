@@ -1,0 +1,698 @@
+{
+  "arcade": [
+    {
+      "id": "arcade-001",
+      "name": "Bang For Your Buck",
+      "description": "Look along the covered wooden deck for the cabinet beside the blue-trimmed window. It stands by the low pale chest and the downpipe on the red wall.",
+      "evidence": "gta6-arcade-001.webp"
+    },
+    {
+      "id": "arcade-002",
+      "name": "Bang For Your Buck",
+      "description": "On the pavement behind the pale delivery truck, look beside the red siding. The cabinet is next to the outdoor bench, left of the door.",
+      "evidence": "gta6-arcade-002.webp"
+    },
+    {
+      "id": "arcade-003",
+      "name": "Bang For Your Buck",
+      "description": "Inside the shop, check the corner between the drinks refrigerators and the dark wood wall. The cabinet sits beside the short stack of silver kegs.",
+      "evidence": "gta6-arcade-003.webp"
+    },
+    {
+      "id": "arcade-007",
+      "name": "Bang For Your Buck",
+      "description": "Look along the slatted display wall behind the patterned red carpet. Bang For Your Buck is the cabinet on the right, next to the teal Street Trash machine.",
+      "evidence": "gta6-arcade-007.webp"
+    },
+    {
+      "id": "arcade-009",
+      "name": "Bang For Your Buck",
+      "description": "Look for the cabinet along the stone shopfront, between the For Rent window and the lit display window with mannequins. You can reach it from the pavement.",
+      "evidence": "gta6-arcade-009.webp"
+    },
+    {
+      "id": "arcade-010",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "Check the arcade-size unit on the left of the two vending machines. It faces the window blinds and stands beside a small green bin and a bench.",
+      "evidence": "gta6-arcade-010.webp"
+    },
+    {
+      "id": "arcade-011",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "Find the display along the curtain wall under the red decorative lights. Street Trash is the teal cabinet to the left of the other machine, behind the clothing rail.",
+      "evidence": "gta6-arcade-011.webp"
+    },
+    {
+      "id": "arcade-012",
+      "name": "Bang For Your Buck",
+      "description": "At the purple partition, use the machine with the amber Bang For Your Buck marquee. The neighbouring unit has a blue-green screen, but the amber one is the target here.",
+      "evidence": "gta6-arcade-012.webp"
+    },
+    {
+      "id": "arcade-013",
+      "name": "Bang For Your Buck",
+      "description": "Find the machines by the mint-green wall beyond the grey door. Select the amber cabinet at the right of that pair, nearest the passage into the dining area.",
+      "evidence": "gta6-arcade-013.webp"
+    },
+    {
+      "id": "arcade-014",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "Find the narrow space between the freezer bank and the upright drinks coolers. The Street Trash screen is recessed beside the cardboard boxes, facing into the corner.",
+      "evidence": "gta6-arcade-014.webp"
+    },
+    {
+      "id": "arcade-015",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "Look along the worn wall for the hanging Cuban flag. The teal cabinet is beside the small wooden table and to the left of the framed picture.",
+      "evidence": "gta6-arcade-015.webp"
+    },
+    {
+      "id": "arcade-016",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "At the shaded kiosk, choose the far-left arcade cabinet in the group of three, immediately to the right of the red vending machine under the awning.",
+      "evidence": "gta6-arcade-016.webp"
+    },
+    {
+      "id": "arcade-019",
+      "name": "Bang For Your Buck",
+      "description": "Look beneath the covered walkway at the corner of the fenced kiosk. Choose the amber cabinet on the right of the pair, nearest the open pavement.",
+      "evidence": "gta6-arcade-019.webp"
+    },
+    {
+      "id": "arcade-021",
+      "name": "Bang For Your Buck",
+      "description": "Look beside the white machines for two arcade cabinets close together. The amber Bang For Your Buck unit is on the left of the brighter teal Street Trash cabinet.",
+      "evidence": "gta6-arcade-021.webp"
+    },
+    {
+      "id": "arcade-024",
+      "name": "Bang For Your Buck",
+      "description": "Check the recess under the outdoor staircase with blue railings. The amber machine is the left unit in the pair, just beyond the green support column.",
+      "evidence": "gta6-arcade-024.webp"
+    },
+    {
+      "id": "arcade-026",
+      "name": "Bang For Your Buck",
+      "description": "Follow the covered passage past the pink door and the wall lamp. The cabinet stands at the far end beside a small bin, before the balcony railing.",
+      "evidence": "gta6-arcade-026.webp"
+    },
+    {
+      "id": "arcade-027",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "In the tiled shop interior, check beside the wall shelving. The large teal screen in the nearby corner shows the Street Trash interaction prompt.",
+      "evidence": "gta6-arcade-027.webp"
+    },
+    {
+      "id": "arcade-028",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "Look behind the bright red rail on the wooden porch. The cabinet sits between the shuttered window and the red door, directly in front of the siding.",
+      "evidence": "gta6-arcade-028.webp"
+    },
+    {
+      "id": "arcade-029",
+      "name": "Bang For Your Buck",
+      "description": "Look on the walkway outside the blue building, between the two low windows with blinds. The cabinet's amber marquee faces the open walkway.",
+      "evidence": "gta6-arcade-029.webp"
+    },
+    {
+      "id": "arcade-030",
+      "name": "Bang For Your Buck",
+      "description": "Check the corner below the cluster of framed pictures. The cabinet sits between the waste bins and a small white table, with a large framed print to its left.",
+      "evidence": "gta6-arcade-030.webp"
+    },
+    {
+      "id": "arcade-031",
+      "name": "Street Trash 3: Dezombifier",
+      "description": "The teal machine stands outside the glass doors, alongside the display windows. Look by the metal bollards rather than inside the shop.",
+      "evidence": "gta6-arcade-031.webp"
+    },
+    {
+      "id": "mini-golf-002",
+      "name": "Frontier Adventure Golf",
+      "description": "Look for the frontier-style saloon façade at the end of the car park. The green cactus figures flank the paved approach and distinguish this mini-golf entrance.",
+      "evidence": "gta6-mini-golf-002.webp"
+    },
+    {
+      "id": "mini-golf-003",
+      "name": "King Gator Adventure Golf",
+      "description": "Look across the car park to the low buildings with red pyramid roofs. The mature branching tree and the landscaped island sit directly in front of the venue.",
+      "evidence": "gta6-mini-golf-003.webp"
+    },
+    {
+      "id": "pool-002",
+      "name": "Opponent Pool - Jacob's Tavern",
+      "description": "Inside the tavern, look past the simple red booth for the table under the long green light. The arcade cabinet is against the wall, not where you start a pool game.",
+      "evidence": "gta6-pool-002.webp"
+    },
+    {
+      "id": "pool-003",
+      "name": "Pool - Sands Of Time",
+      "description": "Look for the blue table by the wide windows, on the red patterned carpet. The table sits inside the glass-fronted room rather than out on the lawn.",
+      "evidence": "gta6-pool-003.webp"
+    },
+    {
+      "id": "pool-004",
+      "name": "Opponent Pool - The Thirsty Wolf",
+      "description": "Follow the string lights through the timber entrance. The table is just inside the room by the neon-lit back wall, beside the low seating.",
+      "evidence": "gta6-pool-004.webp"
+    },
+    {
+      "id": "pool-005",
+      "name": "Opponent Pool - Delights",
+      "description": "In the darker lounge, look for the single yellow pendant light directly above the green felt. The table sits between the seating and the wider walkway.",
+      "evidence": "gta6-pool-005.webp"
+    },
+    {
+      "id": "pool-006",
+      "name": "Opponent Pool - Kowaachobee",
+      "description": "Look in the open-sided wooden pavilion, by the bench and the bar counter. The table is between the small bar stools and the rail overlooking the grass.",
+      "evidence": "gta6-pool-006.webp"
+    },
+    {
+      "id": "pool-007",
+      "name": "Pool - Sumerian Hotel",
+      "description": "The blue-felt table is beside the open-air courtyard and its low border. Look for its white rim near the overhang rather than inside a dark pool hall.",
+      "evidence": "gta6-pool-007.webp"
+    },
+    {
+      "id": "pool-008",
+      "name": "Opponent Pool - Zotico's",
+      "description": "Check under the green neon sign at the edge of the dining area. The blue pool table is on the sheltered floor, beside the open view into the bar.",
+      "evidence": "gta6-pool-008.webp"
+    },
+    {
+      "id": "pool-009",
+      "name": "Pool - Tisha-Wocka Flea Market",
+      "description": "Find the free-standing green table on the worn floor between the stalls. It is in the open bay facing the lit doorway, not behind one of the counters.",
+      "evidence": "gta6-pool-009.webp"
+    },
+    {
+      "id": "pool-010",
+      "name": "Pool - Pegassi Residences",
+      "description": "Check the high-rise room with the tall windows and long floor shadows. The table has red felt and a black dome-shaped light suspended above it.",
+      "evidence": "gta6-pool-010.webp"
+    },
+    {
+      "id": "pool-011",
+      "name": "Pool - Dalton Island",
+      "description": "Look under the broad canopy on the terrace. The blue table sits between the low seating by the wall and the railing overlooking the grounds.",
+      "evidence": "gta6-pool-011.webp"
+    },
+    {
+      "id": "pool-012",
+      "name": "Pool - Grand Majestic",
+      "description": "Check the lobby seating area under the white rectangular light shade. The teal table stands on its own in the open space, with the chairs set back against the wall.",
+      "evidence": "gta6-pool-012.webp"
+    },
+    {
+      "id": "pool-013",
+      "name": "Pool - The White Clam",
+      "description": "Look under the waterfront roof on the other side of the wooden railing. The blue table sits at the front of the deck, apart from the row of dining tables.",
+      "evidence": "gta6-pool-013.webp"
+    },
+    {
+      "id": "pool-014",
+      "name": "Opponent Pool - Skeeter's Bar",
+      "description": "Follow the wooden fence into the covered outdoor passage. The blue table sits under the canopy before the rear doors, across from the yellow wet-floor sign.",
+      "evidence": "gta6-pool-014.webp"
+    },
+    {
+      "id": "pool-015",
+      "name": "Opponent Pool - Rusty Anchor",
+      "description": "Inside the pub, look behind the central seating area for the table near the bright windows. Its green hanging light is visible from the entrance.",
+      "evidence": "gta6-pool-015.webp"
+    },
+    {
+      "id": "pool-016",
+      "name": "Pool - Riquezas Keys",
+      "description": "Look through the open concrete passage towards the bright lattice wall. The pool table is in the rearmost bay, beyond the square pillars and storage door.",
+      "evidence": "gta6-pool-016.webp"
+    },
+    {
+      "id": "pool-017",
+      "name": "Pool - Isla Tropical",
+      "description": "Check the covered space beside the row of dark windows. The blue-felt table is behind the round wooden café tables, underneath the strip lights.",
+      "evidence": "gta6-pool-017.webp"
+    }
+  ],
+  "bookswap": [
+    {
+      "id": "book-swap-001",
+      "name": "Book Swap 7",
+      "description": "The title at this swap is Humanity vs Space. The reading view shows its cream-bordered cover beside the little library's pale shelves and an open patch of lawn.",
+      "evidence": "gta6-book-swap-001.webp"
+    },
+    {
+      "id": "book-swap-002",
+      "name": "Book Swap 6",
+      "description": "Find the mushroom-shaped library on the grass by the driveway. The books are inside the opening under the broad red cap; this pickup is Outback Gas Junkie.",
+      "evidence": "gta6-book-swap-002.webp"
+    },
+    {
+      "id": "book-swap-003",
+      "name": "Book Swap 5",
+      "description": "Check the small red-and-cream box where the pavement meets the front lawn. A lamp sits above the shelf opening, which holds Goodnight, Dollface, Goodnight.",
+      "evidence": "gta6-book-swap-003.webp"
+    },
+    {
+      "id": "book-swap-004",
+      "name": "Book Swap 4",
+      "description": "Look for the upright coffin-shaped bookcase in the Halloween display. The skeleton is above the shelves; this swap holds Thighlander: A Tale of True Scotsmen.",
+      "evidence": "gta6-book-swap-004.webp"
+    },
+    {
+      "id": "book-swap-005",
+      "name": "Book Swap 2",
+      "description": "Look along the pavement for the blue postbox-like library with a yellow roof. Beside the low orange house, its front shelves hold the Watson Bay book.",
+      "evidence": "gta6-book-swap-005.webp"
+    },
+    {
+      "id": "book-swap-006",
+      "name": "Book Swap 3",
+      "description": "Check the open-front box on a post by the white porch steps. The blue roof has flower markings and the shelves hold Killer Prom, not a standard house mailbox.",
+      "evidence": "gta6-book-swap-006.webp"
+    },
+    {
+      "id": "book-swap-007",
+      "name": "Book Swap 1",
+      "description": "Look at the squat roadside sculpture with an inset bookshelf, near the parked cars and fence. The miniature library is where you read Badlands Revenge: Ride Like Hell.",
+      "evidence": "book-swap-007.webp"
+    }
+  ],
+  "magazine": [
+    {
+      "id": "comics-008",
+      "name": "The Johnsons Halloween Special",
+      "description": "At the magazine rack, look for the comic with the small Halloween characters between the fashion covers and the large basketball magazine. The Examine prompt appears at that slot.",
+      "evidence": "gta6-comics-008.webp"
+    },
+    {
+      "id": "magazine-001",
+      "name": "Trigger Happy 1",
+      "description": "Look along the cluttered counter between the white cup and the red box. The Examine prompt is on the narrow strip of counter at the edge, not on the cartons on the floor.",
+      "evidence": "gta6-magazine-001.webp"
+    },
+    {
+      "id": "magazine-002",
+      "name": "11:59 1",
+      "description": "Look up the wooded slope for the wooden watch platform with a ladder. The screenshot approaches from the open dirt track; use the raised platform to distinguish it from the trees.",
+      "evidence": "gta6-magazine-002.webp"
+    },
+    {
+      "id": "magazine-003",
+      "name": "Manly Gaze",
+      "description": "Inside the timber room, check the top of the single upright barrel. It stands beside the stacked crates, where the Examine prompt appears just above the barrel lid.",
+      "evidence": "gta6-magazine-003.webp"
+    },
+    {
+      "id": "magazine-004",
+      "name": "Drive Shaft 1",
+      "description": "Look between the red shelving and the corrugated wall. The Examine prompt sits over a dark publication on the stack of green and grey cartons.",
+      "evidence": "gta6-magazine-004.webp"
+    },
+    {
+      "id": "magazine-005",
+      "name": "Off the Hook 3",
+      "description": "Search the wooden sideboard below the bright window, next to the bottles. The Examine prompt appears on the cabinet top, across from the cluttered bench.",
+      "evidence": "gta6-magazine-005.webp"
+    },
+    {
+      "id": "magazine-006",
+      "name": "Trigger Happy 3",
+      "description": "Check the low table over the patterned red rug in front of the floral sofa. The room also has a round wooden table, but the publication is by the seating area.",
+      "evidence": "gta6-magazine-006.webp"
+    },
+    {
+      "id": "magazine-007",
+      "name": "Endowed 2",
+      "description": "Check the open dark shelves next to the tan lounge chair. The Examine prompt sits low on the bookcase, below the ornaments and small framed pictures.",
+      "evidence": "gta6-magazine-007.webp"
+    },
+    {
+      "id": "magazine-008",
+      "name": "Foiled 2",
+      "description": "Look among the clutter on the floor beside the low shelving, across from the edge of the patterned rug. The interaction marker is low to the ground.",
+      "evidence": "gta6-magazine-008.webp"
+    },
+    {
+      "id": "magazine-009",
+      "name": "Endowed 3",
+      "description": "In the blue-lit lounge, walk around the outside of the sectional couch. The publication is on the broad end cushion facing the open floor, not by the illuminated wall.",
+      "evidence": "gta6-magazine-009.webp"
+    },
+    {
+      "id": "magazine-010",
+      "name": "Body Copy 3",
+      "description": "Look for the Body Copy cover with green lettering and a bodybuilder in glasses. The matching read screen is in a hallway near a dark bench and black-and-white wall prints.",
+      "evidence": "gta6-magazine-010.webp"
+    },
+    {
+      "id": "magazine-011",
+      "name": "¡Bombazo! 3",
+      "description": "Check the red upholstered seating next to the cluttered small table. The pink-and-yellow cover is on the seat, a little away from the cups and plates.",
+      "evidence": "gta6-magazine-011.webp"
+    },
+    {
+      "id": "magazine-012",
+      "name": "Endowed 1",
+      "description": "Look on the long black counter beneath the wraparound windows. The Examine prompt appears between the loose objects on the worktop, in front of the view of the street.",
+      "evidence": "gta6-magazine-012.webp"
+    },
+    {
+      "id": "magazine-013",
+      "name": "Drive Shaft 2",
+      "description": "Check the white worktop near the purple under-cabinet light. The Examine prompt appears beside the tall green bottle, above the drawers by the stool.",
+      "evidence": "gta6-magazine-013.webp"
+    },
+    {
+      "id": "magazine-014",
+      "name": "High Rollerz 3",
+      "description": "Find the room with a keyboard leaning upright and a low table holding two turntables. Check the smaller wooden table at the back, by the striped rug.",
+      "evidence": "gta6-magazine-014.webp"
+    },
+    {
+      "id": "magazine-015",
+      "name": "Drive Shaft 3",
+      "description": "Look on the long worktable with loose papers and dark office chairs. The Examine prompt sits part-way down the tabletop, beyond the chair with the bright blue seat.",
+      "evidence": "gta6-magazine-015.webp"
+    },
+    {
+      "id": "magazine-016",
+      "name": "Pêche 3",
+      "description": "Check the wall rack next to the red clearance-sale poster. The Examine prompt is on the lower shelf, above the orange basin beside the bench.",
+      "evidence": "gta6-magazine-016.webp"
+    },
+    {
+      "id": "magazine-017",
+      "name": "¡Bombazo! 1",
+      "description": "In the small bedroom, look on the bed near the pillows. The square, brightly coloured publication sits out on the plain dark cover where it catches the light.",
+      "evidence": "gta6-magazine-017.webp"
+    },
+    {
+      "id": "magazine-018",
+      "name": "High Rollerz 1",
+      "description": "Check the seating nook on the decking between the planter and the windows. The low coffee table has a brightly patterned top in front of the wicker sofa.",
+      "evidence": "gta6-magazine-018.webp"
+    },
+    {
+      "id": "magazine-019",
+      "name": "Body Copy 2",
+      "description": "Look at the low storage unit on the side of the exercise room. It is tucked beside the green rack of weights, with a large blue stability ball further along the wall.",
+      "evidence": "gta6-magazine-019.webp"
+    },
+    {
+      "id": "magazine-020",
+      "name": "High Rollerz 2",
+      "description": "Head onto the terrace and look underneath the black gazebo roof. The reference places the pickup in that seating area, beyond the glass-railed walkway.",
+      "evidence": "gta6-magazine-020.webp"
+    },
+    {
+      "id": "magazine-021",
+      "name": "11:59 2",
+      "description": "Look along the workbench beneath the wall of hanging tools. The Examine prompt appears on the counter, to the left of the small red case.",
+      "evidence": "gta6-magazine-021.webp"
+    },
+    {
+      "id": "magazine-022",
+      "name": "Pêche 1",
+      "description": "Check the low wooden packing crate beside the clothes rail. The Examine marker is between the loose items on that crate, next to a stack of blue cushions.",
+      "evidence": "gta6-magazine-022.webp"
+    },
+    {
+      "id": "magazine-023",
+      "name": "¡Bombazo! 2",
+      "description": "In the bathroom, the brightly coloured Bombazo cover is resting on the closed toilet lid. It is immediately beside the bath, below the wall-mounted roll.",
+      "evidence": "gta6-magazine-023.webp"
+    },
+    {
+      "id": "magazine-024",
+      "name": "Foiled 1",
+      "description": "Check the boards under the folding chair on the wooden deck. The turquoise Foiled cover is on the floor beside the chair legs and a small round container.",
+      "evidence": "gta6-magazine-024.webp"
+    },
+    {
+      "id": "magazine-028",
+      "name": "Off the Hook 2",
+      "description": "Check the round pale table between the curved-backed chairs. The publication is near the edge of the tabletop, below the small round dish in the middle.",
+      "evidence": "gta6-magazine-028.webp"
+    },
+    {
+      "id": "magazine-029",
+      "name": "Trigger Happy 2",
+      "description": "Look at the low table on the tiled floor by the green sofa. The Examine prompt is on the far corner of the table beside the line of decorative items.",
+      "evidence": "magazine-029.webp"
+    },
+    {
+      "id": "magazine-077",
+      "name": "Foiled #329",
+      "description": "The blue Foiled issue is on the magazine rack near the right edge, beside Superautos. Its turquoise cover stands out from the warmer titles on the shelves below.",
+      "evidence": "gta6-magazine-077.webp"
+    },
+    {
+      "id": "magazine-081",
+      "name": "Ashes of Glory",
+      "description": "Find the pale paperback along the corner of the white folding table. It lies flat between the cardboard box, the paperwork and the blue document folder.",
+      "evidence": "gta6-magazine-081.webp"
+    },
+    {
+      "id": "magazine-105",
+      "name": "Legends of Ratface: Vermin Vigilante",
+      "description": "Inspect the magazine rack by the wall poster and the triangular display stand. The interaction prompt is on the right half of the rack, below the top row of covers.",
+      "evidence": "gta6-magazine-105.webp"
+    },
+    {
+      "id": "magazine-112",
+      "name": "Ashes of Glory",
+      "description": "Check the small square wooden table between the two matching blue waiting-room chairs. The paperback is centred on the table against the plain wall.",
+      "evidence": "gta6-magazine-112.webp"
+    },
+    {
+      "id": "magazine-123",
+      "name": "Are You Manifesting?",
+      "description": "Check the dark café table beside the windows, surrounded by pale wooden chairs. The small booklet lies close to the open corner of the tabletop.",
+      "evidence": "gta6-magazine-123.webp"
+    }
+  ],
+  "mural": [
+    {
+      "id": "mural-001",
+      "name": "1010 Mural: Privatized Pains Socialized Gains",
+      "description": "Use a street-level angle to see the undersides of the building's stacked decks. The artwork reads across several floors, with green, blue and violet accents between the slabs.",
+      "evidence": "gta6-mural-001.webp"
+    },
+    {
+      "id": "mural-002",
+      "name": "1010 Mural: You Signed the Terms & Conditions",
+      "description": "Look down the pavement beside the chain-link fence and aim across the front of the elevated structure. The long painted band spans the upper concrete section.",
+      "evidence": "gta6-mural-002.webp"
+    },
+    {
+      "id": "mural-003",
+      "name": "1010 Mural: Loophole Architecture",
+      "description": "Look down on the circular building from an elevated viewpoint. The rings of colour are on its open top, set back from the plain outer columns at street level.",
+      "evidence": "gta6-mural-003.webp"
+    },
+    {
+      "id": "mural-004",
+      "name": "1010 Mural: Extraction Service",
+      "description": "From the high ledge, look down into the gap between the buildings. The blue and green artwork covers the broad flat surface beyond the low rooftop enclosure.",
+      "evidence": "gta6-mural-004.webp"
+    },
+    {
+      "id": "mural-005",
+      "name": "1010 Mural: Compliance Theater",
+      "description": "Look from high above the street towards the large surface with orange and turquoise bands. The outward view over the railing reveals the whole pattern more clearly than street level.",
+      "evidence": "gta6-mural-005.webp"
+    }
+  ],
+  "streetart": [
+    {
+      "id": "ahol-street-art-024",
+      "name": "Ahol Street Art: Geographies of Trash",
+      "description": "Check the discarded objects set against the clipped hedge beside the curved white planter. The scan prompt places the work by the two low rounded pieces and the upright reddish board.",
+      "evidence": "gta6-ahol-street-art-024.webp"
+    },
+    {
+      "id": "ahol-street-art-025",
+      "name": "Ahol Street Art: Tires 44",
+      "description": "Look by the concrete traffic divider on the gravel lot beneath the raised structure. The short stack of green-painted tyres is at the exposed end of the barrier.",
+      "evidence": "gta6-ahol-street-art-025.webp"
+    },
+    {
+      "id": "ahol-street-art-034",
+      "name": "Ahol Street Art: Chair 98",
+      "description": "Look through the blue-lit passage beside the metal bars and check the seat against the wall. The scan subject is low in the recess, not on the tall gate.",
+      "evidence": "gta6-ahol-street-art-034.webp"
+    },
+    {
+      "id": "ahol-street-art-051",
+      "name": "Ahol Street Art: Armchair 11",
+      "description": "The discarded armchair is against a yellowed wall beside stacked boxes. Its broad turquoise eye design is visible across the front of the upholstery.",
+      "evidence": "gta6-ahol-street-art-051.webp"
+    },
+    {
+      "id": "ahol-street-art-060",
+      "name": "Ahol Street Art: Safety Cone",
+      "description": "Check the fallen cone beside the orange drum and the striped edge of the concrete column. The scan is by the foot of the ramp, outside the metal railing.",
+      "evidence": "gta6-ahol-street-art-060.webp"
+    },
+    {
+      "id": "ahol-street-art-062",
+      "name": "Ahol Street Art: Chair 145",
+      "description": "Check the folded chair leaning against the pale wall at pavement level. Its black-and-white curved design crosses the back and stands out against the plain wall.",
+      "evidence": "gta6-ahol-street-art-062.webp"
+    },
+    {
+      "id": "ahol-street-art-069",
+      "name": "Ahol Street Art: Palette 234",
+      "description": "Look for the painted wooden pallet leaning against a blue freight container. One cone is upright immediately beside it and another is lying farther along the ground.",
+      "evidence": "gta6-ahol-street-art-069.webp"
+    },
+    {
+      "id": "ahol-street-art-070",
+      "name": "Ahol Street Art: TV 170",
+      "description": "Search the gap between the large bins for the old television. Its striped eye motif is on the low rounded front, beneath the scrap boards and beside the wire cage.",
+      "evidence": "gta6-ahol-street-art-070.webp"
+    },
+    {
+      "id": "ahol-street-art-071",
+      "name": "Ahol Street Art: Palette 253",
+      "description": "This pallet sits against a pale wall, not a freight container. The black circles occupy its top half and the clustered striped eyes fill the lower slats.",
+      "evidence": "gta6-ahol-street-art-071.webp"
+    },
+    {
+      "id": "ahol-street-art-072",
+      "name": "Ahol Street Art: Container 23",
+      "description": "Look for the white handled container beside the metal rail and dry foliage. The dark eye motif curves across the low front, below the handle opening.",
+      "evidence": "gta6-ahol-street-art-072.webp"
+    },
+    {
+      "id": "ahol-street-art-080",
+      "name": "Ahol Street Art: Can 211",
+      "description": "Look outside the service door for the small can near the green wheeled bin. Flat wooden slats and wheeled racks flank that stretch of the wall.",
+      "evidence": "gta6-ahol-street-art-080.webp"
+    },
+    {
+      "id": "ahol-street-art-114",
+      "name": "Cone 163",
+      "description": "Look in the grass at the foot of the tall concrete pillar. The orange cone with the dark circular design rests against the base, below the trees and houses.",
+      "evidence": "gta6-ahol-street-art-114.webp"
+    }
+  ],
+  "underwater": [
+    {
+      "id": "underwater-001",
+      "name": "Sailboat Wreck",
+      "description": "Follow the sloping seabed past the first scattered fragments. The long thin spar across the sand, beside the darker hull-shaped debris, identifies the wreck from above.",
+      "evidence": "gta6-underwater-001.webp"
+    },
+    {
+      "id": "underwater-003",
+      "name": "Wrecked Galleon",
+      "description": "Look for the row of upright mast sections rising through the dim water. The crosspiece on the taller mast makes the silhouette easier to recognise than the hull below.",
+      "evidence": "gta6-underwater-003.webp"
+    },
+    {
+      "id": "underwater-004",
+      "name": "Nuestra Señora del Ocio",
+      "description": "Search the shallow sandy patch among the plants. Long, dark straight timbers cross the sand there, with other wreck material clustered on the vegetated edge.",
+      "evidence": "gta6-underwater-004.webp"
+    },
+    {
+      "id": "underwater-005",
+      "name": "Submerged Fishing Boat",
+      "description": "Look for the intact cabin and the upright frame above the tilted hull. The boat sits on its side against the lighter seabed, with the bow still recognisable.",
+      "evidence": "gta6-underwater-005.webp"
+    },
+    {
+      "id": "underwater-006",
+      "name": "Downed Private Jet",
+      "description": "Look down on the wreck for the row of openings along the exposed fuselage. A bright dive light makes that section much easier to distinguish from the encrusted material around it.",
+      "evidence": "gta6-underwater-006.webp"
+    },
+    {
+      "id": "underwater-007",
+      "name": "Bobcat Key Carcass",
+      "description": "Follow the ribs across the pale seabed. The remains fan out in a single curved row, with the darker, rounded end partly obscured by the rock and sediment.",
+      "evidence": "gta6-underwater-007.webp"
+    },
+    {
+      "id": "underwater-008",
+      "name": "Urca de Santa Sierra",
+      "description": "Circle the low wreck from its open flank. A long row of repeated wooden ribs rises from the sandy seabed, with shorter scattered pieces outside the frame.",
+      "evidence": "gta6-underwater-008.webp"
+    },
+    {
+      "id": "underwater-010",
+      "name": "Underwater Hotel",
+      "description": "From directly above, look for the broad rectangular footprint visible through the surface. The outline includes several right-angled rooms rather than a single boat or hull.",
+      "evidence": "gta6-underwater-010.webp"
+    },
+    {
+      "id": "underwater-012",
+      "name": "Kraken Sculpture",
+      "description": "From the side, look for the heavy curved forms looping around the central body. The broad outlines of the submerged sculpture are easier to spot in silhouette.",
+      "evidence": "gta6-underwater-012.webp"
+    },
+    {
+      "id": "underwater-013",
+      "name": "Trolley Car Reefs",
+      "description": "Search for a long, low rectangular wreck with repetitive openings. Glide alongside the remaining trolley car body rather than following the rubble around its ends.",
+      "evidence": "gta6-underwater-013.webp"
+    },
+    {
+      "id": "underwater-014",
+      "name": "Wrecked Sailing Ship",
+      "description": "Find the tall rigging above the darker mass of the ship. Several taut-looking lines run down from the mast, outlining the wreck before the deck is clear.",
+      "evidence": "gta6-underwater-014.webp"
+    },
+    {
+      "id": "underwater-015",
+      "name": "Nuestra Señora Lujuriosa",
+      "description": "Look down rather than across the water. What remains of the wooden wreck is mostly flattened into a series of dark crosspieces on the brighter seabed.",
+      "evidence": "gta6-underwater-015.webp"
+    },
+    {
+      "id": "underwater-016",
+      "name": "Capri Sound Carcass",
+      "description": "Look among the small rocks for two dark bundles of thin, splayed bones. The clearer cluster is beside a light patch of sand rather than against a large rock.",
+      "evidence": "gta6-underwater-016.webp"
+    },
+    {
+      "id": "underwater-017",
+      "name": "Sunken Helicopter",
+      "description": "Look at the low cabin lying on the seabed beside the exposed rotor assembly. The long tail and its small hub distinguish this airframe from the nearby debris.",
+      "evidence": "gta6-underwater-017.webp"
+    },
+    {
+      "id": "underwater-018",
+      "name": "Sunken Fishing Vessel",
+      "description": "Approach along the lighter reef to the dark wreck. Upright supports extend above the broken fishing vessel, while the main hull lies lower against the rock.",
+      "evidence": "gta6-underwater-018.webp"
+    },
+    {
+      "id": "underwater-020",
+      "name": "Sunken Fighter Plane",
+      "description": "Look across the shallow seabed for the upright tail fin and broad horizontal tailplane. Their silhouette reaches towards the lit surface above the rest of the aircraft.",
+      "evidence": "gta6-underwater-020.webp"
+    },
+    {
+      "id": "underwater-022",
+      "name": "Coral Farm",
+      "description": "The farm's markers are the dark circular tops on rows of narrow posts. Look down at the repeated nursery frames rather than searching for a single coral formation.",
+      "evidence": "gta6-underwater-022.webp"
+    },
+    {
+      "id": "underwater-024",
+      "name": "Sunken Yacht",
+      "description": "Check the steeply tilted vessel side where the ribs and long parallel rails are exposed. The dive reference approaches along the dark flank, not from level with the deck.",
+      "evidence": "gta6-underwater-024.webp"
+    },
+    {
+      "id": "underwater-025",
+      "name": "Sunken Passenger Jet",
+      "description": "The tail section rises at an angle above the main debris field. Approach from the open blue water and use the cross-shaped structure as the first point of reference.",
+      "evidence": "gta6-underwater-025.webp"
+    }
+  ]
+}
