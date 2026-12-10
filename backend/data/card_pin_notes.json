@@ -90,6 +90,12 @@
     "evidence": "gta6-card-ed-comics-025.webp"
   },
   {
+    "id": "card-ed-comics-026",
+    "name": "Ed Comics Universe card: Funny Bones (Light Blue)",
+    "description": "In the narrow kitchen, look between the open metal shelf and the cooker. The wooden drawers run under the worktop on that side of the room, past the loose items in the doorway.",
+    "evidence": "gta6-card-ed-comics-026.webp"
+  },
+  {
     "id": "card-ed-comics-027",
     "name": "Ed Comics Universe card: Ratface (Gold)",
     "description": "Climb to the grated platform that overlooks the green helipad. Use the curved guardrail and broad view of the buildings below to confirm that you are on the upper level, not beside the helipad.",
@@ -124,6 +130,12 @@
     "name": "Legends of Ratface card: Ratster",
     "description": "Check the concrete at the foot of the railing by the blue folding chair. The card prompt is on the upper surface beside the chair; the green-lit space beyond the rail is only a landmark.",
     "evidence": "gta6-card-legends-of-ratface-008.webp"
+  },
+  {
+    "id": "card-legends-of-ratface-026",
+    "name": "The Legends of Ratface card: Diddler (Purple)",
+    "description": "Start by the tall roadside billboard with the question about a missing person. The single pole and the stacked balconies behind it identify the right sign from below; the photo does not show the pickup level.",
+    "evidence": "gta6-card-legends-of-ratface-026.webp"
   },
   {
     "id": "card-legends-of-ratface-028",
@@ -390,6 +402,18 @@
     "evidence": "gta6-card-los-santos-panic-005.webp"
   },
   {
+    "id": "card-los-santos-panic-006",
+    "name": "Los Santos Panic card: Oluwa Mohammed",
+    "description": "Check the small desk at the back of the apartment. The pale sofa to the left and the bathroom entrance to the right distinguish this route; the reference begins just short of the desk.",
+    "evidence": "gta6-card-los-santos-panic-006.webp"
+  },
+  {
+    "id": "card-los-santos-panic-017",
+    "name": "Los Santos Panic card: Jakob Markic (Silver)",
+    "description": "The inspection image shows Jakob Markic in front of a crowded background, with light diagonal stripes at the top corner. Use that art and the name strip together to distinguish the silver card.",
+    "evidence": "gta6-card-los-santos-panic-017.webp"
+  },
+  {
     "id": "card-los-santos-panic-018",
     "name": "Los Santos Panic card: Nikkander Orlov (Yellow)",
     "description": "At the small purple-lit house, look along the white porch railing beside the screened door. The pickup area is on the covered front porch, not further into the yard.",
@@ -414,6 +438,12 @@
     "evidence": "gta6-card-los-santos-panic-022.webp"
   },
   {
+    "id": "card-los-santos-panic-023",
+    "name": "Los Santos Panic card: Damarion Carter (Silver)",
+    "description": "At the top of the interior stairs, look where the red-tiled landing meets a low drawer unit. The three dark panels on the upper wall identify the landing, not the corridor at the bottom.",
+    "evidence": "gta6-card-los-santos-panic-023.webp"
+  },
+  {
     "id": "card-los-santos-panic-024",
     "name": "Los Santos Panic card: Terrance Ericks (Gold)",
     "description": "Use the gravel-surfaced rooftop with the pale green trim. The prompt is beside the striped folding chair and cooler, on the inner side of the shallow roof edge.",
@@ -432,6 +462,12 @@
     "evidence": "gta6-card-los-santos-panic-026.webp"
   },
   {
+    "id": "card-los-santos-pounders-008",
+    "name": "Los Santos Pounders card: Sione Apa",
+    "description": "In the back room of the apartment, check the desk behind the tall green-upholstered chair. The sofa on the left and the open doorway on the right frame the approach to the desk.",
+    "evidence": "gta6-card-los-santos-pounders-008.webp"
+  },
+  {
     "id": "card-los-santos-pounders-015",
     "name": "Los Santos Pounders card: Dravy Mease (Silver)",
     "description": "Check the floor at the outer end of the recessed balcony. The bright white railing in the dark opening distinguishes this spot from the enclosed corridor behind it.",
@@ -448,6 +484,12 @@
     "name": "Los Santos Pounders card: Zander Paton (Standard)",
     "description": "Check the low concrete wall alongside the steps. The card prompt is on its top edge by the drink containers, directly above the blue-and-white cooler.",
     "evidence": "gta6-card-los-santos-pounders-017.webp"
+  },
+  {
+    "id": "card-los-santos-pounders-018",
+    "name": "Los Santos Pounders card: Randolph Topolski (Bronze)",
+    "description": "On the narrow exterior landing, check the edge where the metal rail turns at the wall. The prompt is beside the stair structure in the striped shadows, above the paving below.",
+    "evidence": "gta6-card-los-santos-pounders-018.webp"
   },
   {
     "id": "card-los-santos-pounders-020",
@@ -484,6 +526,12 @@
     "name": "Los Santos Pounders card: Rider Butler (Bronze)",
     "description": "The artwork has a black-and-white player image, a vertical UNBREAKABLE title and a signature. Use those marks to distinguish the Rider Butler card shown here; the close-up does not establish a pickup route.",
     "evidence": "gta6-card-los-santos-pounders-026.webp"
+  },
+  {
+    "id": "card-right-wing-005",
+    "name": "Right Wing: America's Hero card: Red White & Boom",
+    "description": "The inspection screen calls this the white Great Uncle Sam & President Blunt card, while the illustrated face reads Red White & Boom. Check both names if you are comparing this pin with the collection.",
+    "evidence": "gta6-card-right-wing-005.webp"
   },
   {
     "id": "card-right-wing-025",
@@ -526,6 +574,12 @@
     "name": "Right Wing: America's Hero card: They (Blue)",
     "description": "Check the front of the magnet-covered refrigerator. The wall clock and noticeboard frame it on either side, with the prompt on the upper part of the fridge.",
     "evidence": "gta6-card-right-wing-032.webp"
+  },
+  {
+    "id": "card-right-wing-033",
+    "name": "Right Wing: America's Hero card: Right Wing's Truck (Blue)",
+    "description": "Under the Ambrosia Raceway bleachers, look inside the enclosed storage area. The dark shelving rises behind the crates and blue containers; check the shelving rather than the open walkway.",
+    "evidence": "gta6-card-right-wing-033.webp"
   },
   {
     "id": "card-right-wing-034",
@@ -588,6 +642,12 @@
     "evidence": "gta6-card-vice-city-club-de-futbol-028.webp"
   },
   {
+    "id": "card-vice-city-club-de-futbol-029",
+    "name": "Vice City Club De Fútbol card: Oskar Wolff (Teal)",
+    "description": "At the lawn beside the house, look for the small practice goal with a yellow-crossbar frame. The red object inside the net makes this corner of the lawn distinctive.",
+    "evidence": "gta6-card-vice-city-club-de-futbol-029.webp"
+  },
+  {
     "id": "card-vice-city-club-de-futbol-030",
     "name": "Vice City Club De Fútbol card: Renata Vasquez (Teal)",
     "description": "Inside the corrugated enclosure, check the low dark corner beneath the wooden bracing. The prompt is next to the small crossed frame, not outside in the bright yard.",
@@ -600,9 +660,513 @@
     "evidence": "card-vice-city-flamingos-001.webp"
   },
   {
+    "id": "card-vice-city-flamingos-002",
+    "name": "Vice City Flamingos card: Angel Cienfuegos",
+    "description": "This Flamingos card has a bright pink face and diagonal stripes behind the player. The visible railing helps place the capture outdoors, but the image is of the card already in hand.",
+    "evidence": "card-vice-city-flamingos-002.webp"
+  },
+  {
     "id": "card-vice-city-flamingos-004",
     "name": "Vice City Flamingos card: Julian Cruz (Bronze)",
     "description": "Inside the wood-panelled room, check the upper shelf above the laundry basket. The prompt is beside the books and hanging clothes, off the narrow passage.",
     "evidence": "card-vice-city-flamingos-004.webp"
+  },
+  {
+    "id": "card-vice-city-flamingos-007",
+    "name": "Vice City Flamingos card: Elias Delgado (Silver)",
+    "description": "At the workstation beside the open doorway, check the crowded wooden table. The circular tray and green containers are on the same tabletop as the card prompt.",
+    "evidence": "gta6-card-vice-city-flamingos-007.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-021",
+    "name": "Vice City Manatees card: John Morgan (Green)",
+    "description": "The inspection image shows John Morgan on a green card with concentric curved stripes. That distinctive border helps identify the green edition; the image does not show the pickup container.",
+    "evidence": "gta6-card-vice-city-manatees-021.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-022",
+    "name": "Vice City Manatees card: Maleek Rivers (Silver)",
+    "description": "Use the exposed platform that looks across the valley. The card prompt is beside the handrail at the end of the narrow deck, with roads and buildings far below.",
+    "evidence": "gta6-card-vice-city-manatees-022.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-023",
+    "name": "Vice City Manatees card: Dominic Brizzolato (Silver)",
+    "description": "In the sports memorabilia room, look at the small dresser under the framed jerseys numbered 96, 89 and 17. The spot is among the folded items on top, not inside a frame.",
+    "evidence": "gta6-card-vice-city-manatees-023.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-024",
+    "name": "Vice City Manatees card: Junior Taufua (Green)",
+    "description": "Inside the storage shed, check one of the lower shelves near the stacked tyres. The prompt appears at the front of the rack, by the boxes and loose equipment.",
+    "evidence": "gta6-card-vice-city-manatees-024.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-025",
+    "name": "Vice City Manatees card: Manniken Stills (Standard)",
+    "description": "Check the noticeboard just above the sink in the wood-panelled room. The spot is among the notices beside the corner cabinet, not at the basin or on the floor.",
+    "evidence": "gta6-card-vice-city-manatees-025.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-026",
+    "name": "Vice City Manatees card: Jacob Schneeman (Standard)",
+    "description": "Head to the parking level with the large painted 6. The pickup spot is by the lower wall and green bench just beyond that marking, not down at the car park entrance.",
+    "evidence": "gta6-card-vice-city-manatees-026.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-028",
+    "name": "Vice City Manatees card: Dominic Brizzolato (Gold)",
+    "description": "Find the curved wall with the coloured climbing holds. The spot is along the face of that wall, near the lone folding chair, rather than at the top of the climbing area.",
+    "evidence": "gta6-card-vice-city-manatees-028.webp"
+  },
+  {
+    "id": "card-vice-city-manatees-029",
+    "name": "Vice City Manatees card: John Morgan (Silver)",
+    "description": "Look on the brick patio beside the round black wall lamp. The pickup prompt is down against the wall, apart from the little table and chairs on the lawn side.",
+    "evidence": "gta6-card-vice-city-manatees-029.webp"
+  },
+  {
+    "id": "collectible-card-003",
+    "name": "Jack of Hearts card: MonaLi$a (Silver)",
+    "description": "On the exposed wreck deck, check the corner formed by the rusted metal screen and the rail. The water is immediately beyond; the pickup is on the deck itself.",
+    "evidence": "gta6-collectible-card-003.webp"
+  },
+  {
+    "id": "collectible-card-004",
+    "name": "Nine1Nine card: Chrissie (Deep Red)",
+    "description": "Inside the cavern, check the red cloth near the edge of the pool. Stay on the dry ground by the opening reflected in the water; no dive is shown for this pickup.",
+    "evidence": "gta6-collectible-card-004.webp"
+  },
+  {
+    "id": "collectible-card-005",
+    "name": "Jack of Hearts card: Pricilla Pace (Bronze)",
+    "description": "At the faded pink house, look by the wooden porch steps with the barrel off to one side. The prompt is on the covered porch rather than on the dirt approach.",
+    "evidence": "gta6-collectible-card-005.webp"
+  },
+  {
+    "id": "collectible-card-006",
+    "name": "Nine1Nine card: Lavinia (Purple)",
+    "description": "Check the lower shelving inside the dark red-sided carriage. The card prompt is at the open side of the shelf, underneath the light-coloured containers on its top.",
+    "evidence": "gta6-collectible-card-006.webp"
+  },
+  {
+    "id": "collectible-card-007",
+    "name": "Jack of Hearts card: Malena (Pink)",
+    "description": "Look along the window ledge inside the lookout room. The daylight view over the hills and the stool below the windows identify the correct ledge.",
+    "evidence": "gta6-collectible-card-007.webp"
+  },
+  {
+    "id": "collectible-card-008",
+    "name": "Nine1Nine card: Braelynn (Purple)",
+    "description": "Inside the wooden room, check the low cluster of belongings by the red chair. The jewellery-box-sized container and loose items on the floor mark the spot, rather than a high shelf.",
+    "evidence": "gta6-collectible-card-008.webp"
+  },
+  {
+    "id": "collectible-card-009",
+    "name": "Nine1Nine card: Serena (Bronze)",
+    "description": "Look by the blue sofa outside, near the edge of the rough ground. The prompt is between the sofa and the small box on the grass, not inside a nearby building.",
+    "evidence": "gta6-collectible-card-009.webp"
+  },
+  {
+    "id": "collectible-card-010",
+    "name": "Nine1Nine card: Lavinia (Pink)",
+    "description": "In the dark room with the tanks, check the upper edge of the equipment beside the small window. The prompt is inside beside the containers, not at the entrance.",
+    "evidence": "gta6-collectible-card-010.webp"
+  },
+  {
+    "id": "collectible-card-011",
+    "name": "Nine1Nine card: Georgia (Deep Red)",
+    "description": "On the timber porch, check beside the two pale chairs next to the window. The striped shadows and the dark green front door separate this spot from the stairs below.",
+    "evidence": "gta6-collectible-card-011.webp"
+  },
+  {
+    "id": "collectible-card-012",
+    "name": "Jack of Hearts card: Lexi Campbell (Bronze)",
+    "description": "In the graffiti-marked room, look at the sleeping area near the open storage unit. The low prompt is by the mattress, not on the painted wall.",
+    "evidence": "gta6-collectible-card-012.webp"
+  },
+  {
+    "id": "collectible-card-013",
+    "name": "Jack of Hearts card: Vanessa (Bronze)",
+    "description": "Look at the low wooden shelf inside the small shed. The single exposed light marks the corner, just above the containers on the floor.",
+    "evidence": "gta6-collectible-card-013.webp"
+  },
+  {
+    "id": "collectible-card-014",
+    "name": "Jack of Hearts card: Zaria RI RI Luckett (Gold)",
+    "description": "On the shaded sand, look by the striped folding chair and blue cooler. The prompt is next to the cooler, on the ground under the trees.",
+    "evidence": "gta6-collectible-card-014.webp"
+  },
+  {
+    "id": "collectible-card-015",
+    "name": "Nine1Nine card: Lavinia (Deep Red)",
+    "description": "In the workroom, check the crowded counter beside the filing drawers. The spot is among the papers and equipment rather than in a drawer.",
+    "evidence": "gta6-collectible-card-015.webp"
+  },
+  {
+    "id": "collectible-card-017",
+    "name": "Nine1Nine card: Chrissie (Purple)",
+    "description": "Look at the dark opening at the foot of the rock face. The reference points towards the base of the left wall, where the stony path dips away.",
+    "evidence": "gta6-collectible-card-017.webp"
+  },
+  {
+    "id": "collectible-card-018",
+    "name": "Jack of Hearts card: Kelly (Deep Red)",
+    "description": "Inside the small bedroom, check the open drawer of the light wooden dresser. The blue-curtained window and laundry basket are alongside it.",
+    "evidence": "gta6-collectible-card-018.webp"
+  },
+  {
+    "id": "collectible-card-019",
+    "name": "Nine1Nine card: Louise (Silver)",
+    "description": "Inside the tiled restroom, check the closed lid by the row of dispensers. The prompt sits above the fixture rather than in the corridor outside.",
+    "evidence": "gta6-collectible-card-019.webp"
+  },
+  {
+    "id": "collectible-card-021",
+    "name": "Nine1Nine card: Chrissie (Pink)",
+    "description": "Go into the sunlit corner room and look at the wooden chair below the windows. The prompt is by the seat, at the end of the enclosed room.",
+    "evidence": "collectible-card-021.webp"
+  },
+  {
+    "id": "collectible-card-022",
+    "name": "Jack of Hearts card: Jada Watts (Bronze)",
+    "description": "In the bedroom, check the little table under the lamp at the side of the bed. The lamp is the landmark; the other items on the mattress are separate.",
+    "evidence": "gta6-collectible-card-022.webp"
+  },
+  {
+    "id": "collectible-card-023",
+    "name": "Delights card: Jason (Standard)",
+    "description": "In the small tiled room, check the wall-mounted basin just inside the dark doorway. The bright rectangular marker in the reference sits at basin height underneath the wall notices.",
+    "evidence": "gta6-collectible-card-023.webp"
+  },
+  {
+    "id": "collectible-card-025",
+    "name": "Jack of Hearts card: Zaria RI RI Luckett (Silver)",
+    "description": "Check inside the weathered freight carriage. Its slatted wall and yellow edge frame the open side facing the tracks; the relevant space is within the carriage.",
+    "evidence": "gta6-collectible-card-025.webp"
+  },
+  {
+    "id": "collectible-card-027",
+    "name": "Nine1Nine card: Meghan (Silver)",
+    "description": "Look for the discarded mattress on the sand against the raised wharf. The pale chair and the loose items nearby distinguish this patch of beach from the walkway overhead.",
+    "evidence": "gta6-collectible-card-027.webp"
+  },
+  {
+    "id": "collectible-card-028",
+    "name": "Jack of Hearts card: Kadisha (Purple)",
+    "description": "The card close-up shows KADISHA printed across the top and a pale purple border around the figure. Use the label and border to check the purple edition; the frame does not show the pickup surface.",
+    "evidence": "collectible-card-028.webp"
+  },
+  {
+    "id": "collectible-card-029",
+    "name": "Jack of Hearts card: Jada Watts (Gold)",
+    "description": "On the radio tower, check the grated top platform inside the red railing. The small corner beside the mounted equipment is the target, not the access road far below.",
+    "evidence": "gta6-collectible-card-029.webp"
+  },
+  {
+    "id": "collectible-card-030",
+    "name": "Jack of Hearts card: Malena (Deep Red)",
+    "description": "Inside the dim room, look at the desk lit by the lamp beside the green wall. The prompt is among the objects on the desktop, behind the dresser line rather than outside the house.",
+    "evidence": "gta6-collectible-card-030.webp"
+  },
+  {
+    "id": "collectible-card-031",
+    "name": "Jack of Hearts card: Kelly (Pink)",
+    "description": "In the cramped staff restroom, look down beside the toilet. The prompt appears near floor height, next to the stall wall, not at the shelving behind the player.",
+    "evidence": "gta6-collectible-card-031.webp"
+  },
+  {
+    "id": "collectible-card-032",
+    "name": "Delights card: Daisy (Standard)",
+    "description": "Check the noticeboard just right of the doorway in the turquoise room. The round wall clock and white equipment beneath it identify the wall shown in the gameplay reference.",
+    "evidence": "gta6-collectible-card-032.webp"
+  },
+  {
+    "id": "collectible-card-033",
+    "name": "Jack of Hearts card: Malena (Purple)",
+    "description": "Look around the upper landing of the spiral stair at the tower. The curved stair supports are visible below this level; the reference faces back towards the enclosure at the top.",
+    "evidence": "gta6-collectible-card-033.webp"
+  },
+  {
+    "id": "collectible-card-034",
+    "name": "Nine1Nine card: Braelynn (Pink)",
+    "description": "Along the wall behind the roadside billboard structure, check the narrow exterior walkway. The card prompt is on the wall side of the rail, overlooking the rough grassy strip.",
+    "evidence": "gta6-collectible-card-034.webp"
+  },
+  {
+    "id": "collectible-card-035",
+    "name": "Delights card: Lucky (Standard)",
+    "description": "Look on the little stand beside the bed, near the lamp. The room has two windows around the bed corner; the marked spot is by the upright furniture, not on the bedding.",
+    "evidence": "gta6-collectible-card-035.webp"
+  },
+  {
+    "id": "collectible-card-036",
+    "name": "Delights card: Amber (Standard)",
+    "description": "On the debris-strewn roof, check the corner beside the vertical slats and the exterior stair. The marked spot is on the ledge surface above the ground.",
+    "evidence": "gta6-collectible-card-036.webp"
+  },
+  {
+    "id": "collectible-card-037",
+    "name": "Nine1Nine card: Jesenia (Bronze)",
+    "description": "On the broad circular tank roof, look for the chair and loose objects towards its centre. The target is on top of the round structure, not down beside the access ladder.",
+    "evidence": "gta6-collectible-card-037.webp"
+  },
+  {
+    "id": "collectible-card-038",
+    "name": "Delights card: Perla (Standard)",
+    "description": "Find the small utility cabin on the raised deck above the tracks. The circled spot is against the outside wall beside the mounted boxes, inside the yellow railing.",
+    "evidence": "gta6-collectible-card-038.webp"
+  },
+  {
+    "id": "collectible-card-039",
+    "name": "Nine1Nine card: Jesenia (Gold)",
+    "description": "Look in the upstairs entertainment room with the big television. The bright window and the screens at the back frame the spot beside the low furniture rather than the exterior balcony.",
+    "evidence": "gta6-collectible-card-039.webp"
+  },
+  {
+    "id": "collectible-card-040",
+    "name": "Jack of Hearts card: Christel (Deep Red)",
+    "description": "On the roof of the orange building, use the group of chairs close to the parapet as a landmark. The pickup area is on the flat surface above the rows of windows.",
+    "evidence": "gta6-collectible-card-040.webp"
+  },
+  {
+    "id": "collectible-card-041",
+    "name": "Nine1Nine card: Georgia (Pink)",
+    "description": "Inside the derelict room, check the mattress below the blue light from the windows. The small bright pickup prompt is at mattress height in the centre of the room.",
+    "evidence": "gta6-collectible-card-041.webp"
+  },
+  {
+    "id": "collectible-card-042",
+    "name": "Jack of Hearts card: Vanessa (Gold)",
+    "description": "In the storage office, look in the open safe below the shelving. The purple container and stacked objects distinguish that shelf, but the card is shown at the safe opening.",
+    "evidence": "gta6-collectible-card-042.webp"
+  },
+  {
+    "id": "collectible-card-043",
+    "name": "Nine1Nine card: Amie (Deep Red)",
+    "description": "Check the upright post on the small timber deck. The image shows the card prompt on the deck next to the post, not out in the vegetation.",
+    "evidence": "gta6-collectible-card-043.webp"
+  },
+  {
+    "id": "collectible-card-044",
+    "name": "Nine1Nine card: Meghan (Gold)",
+    "description": "On the grated catwalk, look beside the yellow box near the rail. The overhead view places the pickup on the metal walkway above the structure below.",
+    "evidence": "collectible-card-044.webp"
+  },
+  {
+    "id": "collectible-card-045",
+    "name": "Nine1Nine card: Meghan (Bronze)",
+    "description": "Inside the dim room with the arched jukebox, check the storage furniture next to it. The jukebox is the landmark, not the object you need to interact with.",
+    "evidence": "gta6-collectible-card-045.webp"
+  },
+  {
+    "id": "collectible-card-046",
+    "name": "Nine1Nine card: Lenora (Pink)",
+    "description": "Inside the apartment, check the small table between the window and the lightweight chair. The writing on the wall identifies the correct room without needing to search every flat.",
+    "evidence": "gta6-collectible-card-046.webp"
+  },
+  {
+    "id": "collectible-card-047",
+    "name": "Jack of Hearts card: Jemila (Deep Red)",
+    "description": "Check the corner of the paved roof beside the small satellite dish. The prompt is at the edge of the ridged structure, above the brick walkway below.",
+    "evidence": "gta6-collectible-card-047.webp"
+  },
+  {
+    "id": "collectible-card-050",
+    "name": "Jack of Hearts card: Zaria RI RI Luckett (Bronze)",
+    "description": "On the billboard structure, look along the platform at the bottom of the printed panel. The screenshot faces down towards the road from the sign’s catwalk, not from its base.",
+    "evidence": "gta6-collectible-card-050.webp"
+  },
+  {
+    "id": "collectible-card-051",
+    "name": "Nine1Nine card: Clarissa (Silver)",
+    "description": "In the garage with the red car, look along the shelving and white cabinets at the back. The open floor and worktop place this in the garage, not inside the house.",
+    "evidence": "gta6-collectible-card-051.webp"
+  },
+  {
+    "id": "collectible-card-052",
+    "name": "Nine1Nine card: Amie (Purple)",
+    "description": "Check the small raised balcony with the white balusters. The striped seat and table are inside the rail beneath the house window, rather than at the foot of the outside steps.",
+    "evidence": "gta6-collectible-card-052.webp"
+  },
+  {
+    "id": "collectible-card-053",
+    "name": "Nine1Nine card: Julia (Gold)",
+    "description": "The gameplay frame pairs the Julia artwork with a prompt beside the low surface on tiled paving. Use the visible card name to separate it from the other Nine1Nine variants.",
+    "evidence": "gta6-collectible-card-053.webp"
+  },
+  {
+    "id": "collectible-card-054",
+    "name": "Jack of Hearts card: Pricilla Pace (Gold)",
+    "description": "At the top of the tower, check the floor next to the striped folding chair. The curved mesh around the platform distinguishes it from the ground-level ladder entrance.",
+    "evidence": "gta6-collectible-card-054.webp"
+  },
+  {
+    "id": "collectible-card-056",
+    "name": "Jack of Hearts card: Christel (Purple)",
+    "description": "Look by the folding chair against the blue wall on the upper outdoor landing. The pavement and vehicles visible well below place the spot above the approach.",
+    "evidence": "gta6-collectible-card-056.webp"
+  },
+  {
+    "id": "collectible-card-057",
+    "name": "Jack of Hearts card: MonaLi$a (Bronze)",
+    "description": "In the roadside restroom, check above the toilet beside the timber partition. The small notice on the wood is just above the prompt, not outside the cubicle.",
+    "evidence": "collectible-card-057.webp"
+  },
+  {
+    "id": "collectible-card-058",
+    "name": "Jack of Hearts card: Christel (Pink)",
+    "description": "Check the closed toilet in the small green-and-white room beside the storage racks. It is to the left of the doorway in the reference, separate from the lit aisle outside.",
+    "evidence": "gta6-collectible-card-058.webp"
+  },
+  {
+    "id": "collectible-card-059",
+    "name": "Delights card: Kandi (Standard)",
+    "description": "In Little Cuba, start at Farmacia Tu Salud. Check the bathroom of the first apartment on the second floor: the card is on the closed lid beside the bath, not on the sink where the other pickup prompt appears.",
+    "evidence": "gta-6-delights-kandi.jpg"
+  },
+  {
+    "id": "collectible-card-060",
+    "name": "Delights card: Crystal (Standard)",
+    "description": "Inside the sparse storage room, look at the small shelf beside the stacked cartons. The annotated reference marks the low frame against the wall, not the open space by the doorway.",
+    "evidence": "gta6-collectible-card-060.webp"
+  },
+  {
+    "id": "collectible-card-061",
+    "name": "Jack of Hearts card: Brianna Blue (Purple)",
+    "description": "In the shop staff room, look at the corkboard beside the narrow food shelves. The prompt is over the pinned papers near the middle of the board.",
+    "evidence": "gta6-collectible-card-061.webp"
+  },
+  {
+    "id": "collectible-card-062",
+    "name": "Nine1Nine card: Clarissa (Bronze)",
+    "description": "On the flat roof, check the group of white loungers. The prompt is beside the nearer lounger and loose items, not by the stairs or the edge of the building.",
+    "evidence": "gta6-collectible-card-062.webp"
+  },
+  {
+    "id": "collectible-card-063",
+    "name": "Delights card: Tracy (Standard)",
+    "description": "In the small indoor room, look among the containers on the floor beside the short stepladder. The circled spot is at the base of the wall, well below the utility panels.",
+    "evidence": "gta6-collectible-card-063.webp"
+  },
+  {
+    "id": "collectible-card-064",
+    "name": "Delights card: Lance (Standard)",
+    "description": "Inside the little beachside booth, check the wooden desk by the wide windows. Start with the side of the booth facing the water rather than the outer walkway.",
+    "evidence": "gta6-collectible-card-064.webp"
+  },
+  {
+    "id": "collectible-card-065",
+    "name": "Delights card: Cyrus (Standard)",
+    "description": "At Park Apartments in Salton, go to the top floor and check the flat just before the end. The card is on the kitchen refrigerator. This is the apartment marker, not the separate airport-area listing.",
+    "evidence": "gta-6-delights-cyrus.jpg"
+  },
+  {
+    "id": "collectible-card-066",
+    "name": "Nine1Nine card: Louise (Bronze)",
+    "description": "Cross the weathered rooftop to the parapet with the openings overlooking the derelict building. Search the roof-side floor and low ledge, not the open storeys below.",
+    "evidence": "gta6-collectible-card-066.webp"
+  },
+  {
+    "id": "collectible-card-067",
+    "name": "Jack of Hearts card: Kadisha (Pink)",
+    "description": "Inside the house, look at the old mattress tilted next to the seat under the window. The prompt is on the sleeping area, away from the closed shutters.",
+    "evidence": "gta6-collectible-card-067.webp"
+  },
+  {
+    "id": "collectible-card-068",
+    "name": "Nine1Nine card: Lenora (Purple)",
+    "description": "On the red-walled upper landing, check the little shelf by the parapet. The spot is on the landing side of the rail, beside the wall rather than down on the pavement.",
+    "evidence": "gta6-collectible-card-068.webp"
+  },
+  {
+    "id": "collectible-card-069",
+    "name": "Jack of Hearts card: Kelly (Purple)",
+    "description": "On the raised load, look by the wooden crate near the other stacked objects. The prompt is on top of the working surface, not down alongside the containers.",
+    "evidence": "gta6-collectible-card-069.webp"
+  },
+  {
+    "id": "collectible-card-070",
+    "name": "Jack of Hearts card: Vanessa (Silver)",
+    "description": "Check the flat roof beside the low raised edge. The vertical ladder and long view over the city help distinguish the upper area from the balconies below.",
+    "evidence": "gta6-collectible-card-070.webp"
+  },
+  {
+    "id": "collectible-card-071",
+    "name": "Nine1Nine card: Clarissa (Gold)",
+    "description": "On the upper platform, look around the red folding chair and wooden crate. The card is shown among the clutter at floor level rather than on the railway visible below.",
+    "evidence": "gta6-collectible-card-071.webp"
+  },
+  {
+    "id": "collectible-card-072",
+    "name": "Jack of Hearts card: Kadisha (Deep Red)",
+    "description": "At the quarry track, look inside the open-sided freight carriage. Its dark opening faces the gravel approach, distinguishing this carriage from the closed cars.",
+    "evidence": "gta6-collectible-card-072.webp"
+  },
+  {
+    "id": "collectible-card-073",
+    "name": "Nine1Nine card: Julia (Silver)",
+    "description": "On the covered upper balcony, check beside the square column just inside the rail. The chairs and tables are on the sunlit deck beyond the prompt.",
+    "evidence": "gta6-collectible-card-073.webp"
+  },
+  {
+    "id": "collectible-card-074",
+    "name": "Delights card: Mario (Standard)",
+    "description": "At the elevated walkway, look by the blue folding chair in front of the metal railing. The canal and distant skyline are below and beyond the deck rather than the pickup location.",
+    "evidence": "gta6-collectible-card-074.webp"
+  },
+  {
+    "id": "collectible-card-075",
+    "name": "Jack of Hearts card: Jemila (Pink)",
+    "description": "On the flat roof, check the folding chairs near the pale parapet. The rounded balconies across the street make it easier to distinguish this roof from the next block.",
+    "evidence": "gta6-collectible-card-075.webp"
+  },
+  {
+    "id": "collectible-card-076",
+    "name": "Delights card: Vicki (Standard)",
+    "description": "Use the edge of the low rooftop beside the small satellite dish. The prompt is on the narrow roof surface between the dish and the drop towards the next building.",
+    "evidence": "gta6-collectible-card-076.webp"
+  },
+  {
+    "id": "collectible-card-077",
+    "name": "Nine1Nine card: Serena (Gold)",
+    "description": "Inside the open garage, look at the shelf left of the wide vehicle entrance. The glossy floor and daylight coming through the opening help identify this room without searching the house upstairs.",
+    "evidence": "gta6-collectible-card-077.webp"
+  },
+  {
+    "id": "collectible-card-078",
+    "name": "Delights card: Chip (Standard)",
+    "description": "Open the narrow room off the tiled hall and check the floor just inside. The circled spot is below the sink-height furniture, not on the hallway side of the doorway.",
+    "evidence": "gta6-collectible-card-078.webp"
+  },
+  {
+    "id": "collectible-card-079",
+    "name": "Jack of Hearts card: Jada Watts (Silver)",
+    "description": "On the low beach beyond the grass, look around the scattered belongings near the small garden figure. The prompt is on the sand, separate from the path through the grass.",
+    "evidence": "gta6-collectible-card-079.webp"
+  },
+  {
+    "id": "collectible-card-081",
+    "name": "Jack of Hearts card: Brianna Blue (Deep Red)",
+    "description": "Inside the dim wooden shed, check the low shelf that runs across the back wall. The prompt is above the floor beside the stacked items, not outside the entrance.",
+    "evidence": "collectible-card-081.webp"
+  },
+  {
+    "id": "collectible-card-083",
+    "name": "Nine1Nine card: Jesenia (Silver)",
+    "description": "The inspection image shows Jesenia's name above a pale monochrome portrait in a blue-grey frame. Compare that artwork with the collection rather than relying on the location of the screenshot.",
+    "evidence": "collectible-card-083.webp"
+  },
+  {
+    "id": "collectible-card-087",
+    "name": "Jack of Hearts card: MonaLi$a (Gold)",
+    "description": "Along the shaded shore, check the ground beside the low beach chair and nearby rocks. The shoreline is open behind the prompt; it is not shown on a pier or in a building.",
+    "evidence": "collectible-card-087.webp"
+  },
+  {
+    "id": "collectible-card-107",
+    "name": "Right Wing: America's Hero card: Right Wing vs Left Wing (Blue)",
+    "description": "Go around to the covered back side of Beachie's Bar. The reference looks over the short railing beneath a corrugated roof; check the barrel tucked against the wall.",
+    "evidence": "collectible-card-107.webp"
   }
 ]

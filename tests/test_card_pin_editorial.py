@@ -3,7 +3,7 @@ import json
 import unittest
 
 import catalog
-from card_pin_editorial import DATA, FRAMES, add_card_notes
+from card_pin_editorial import DATA, FRAMES, METEORITES, POWERPYX_CARD, add_card_notes, add_meteorite_notes
 
 
 class CardPinEditorialTests(unittest.TestCase):
@@ -16,8 +16,8 @@ class CardPinEditorialTests(unittest.TestCase):
         raw = {p["id"]: p for p in catalog.load("ogm_locations.json") if p["kind"] == "card"}
         self.assertEqual(self.pins.keys(), raw.keys())
         notes = {r["id"]: r for r in self.rows}
-        self.assertEqual(len(notes), 101)
-        self.assertEqual(len({r["evidence"] for r in self.rows}), 101)
+        self.assertEqual(len(notes), 195)
+        self.assertEqual(len({r["evidence"] for r in self.rows}), 195)
         for key, pin in self.pins.items():
             for field in ("name", "x", "y", "kind", "type"):
                 self.assertEqual(pin[field], raw[key][field])
@@ -25,7 +25,8 @@ class CardPinEditorialTests(unittest.TestCase):
             if key in notes:
                 self.assertFalse(raw[key].get("description"))
                 self.assertEqual(pin["description"], notes[key]["description"])
-                self.assertEqual(pin["reference_source"]["url"], FRAMES + notes[key]["evidence"])
+                base = "https://www.powerpyx.com/wp-content/uploads/" if key in POWERPYX_CARD else FRAMES
+                self.assertEqual(pin["reference_source"]["url"], base + notes[key]["evidence"])
             else:
                 self.assertEqual(pin["description"], raw[key]["description"])
                 self.assertFalse(pin.get("reference_source"))
@@ -34,7 +35,7 @@ class CardPinEditorialTests(unittest.TestCase):
         pins = copy.deepcopy(list(self.pins.values()))
         next(p for p in pins if p["id"] == self.rows[0]["id"])["description"] = "Already edited."
         before = copy.deepcopy(pins)
-        self.assertEqual(len(add_card_notes(pins)), 101)
+        self.assertEqual(len(add_card_notes(pins)), 195)
         self.assertEqual(pins, before)
 
     def test_no_partial_mutation_when_evidence_or_identity_fails(self):
@@ -48,3 +49,36 @@ class CardPinEditorialTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 add_card_notes(pins, [self.rows[0], bad])
             self.assertEqual(pins, before)
+
+    def test_paired_delights_reject_misattributed_shared_image(self):
+        for key, evidence in POWERPYX_CARD.items():
+            entry = next(row for row in self.rows if row["id"] == key)
+            self.assertEqual(entry["evidence"], evidence)
+            with self.assertRaises(ValueError):
+                add_card_notes(list(self.pins.values()), [dict(entry, evidence=f"gta6-{key}.webp")])
+        self.assertNotEqual(*[self.pins[key]["reference_source"]["url"] for key in POWERPYX_CARD])
+
+    def test_meteorites_preserve_roster_and_ignore_cards(self):
+        _, pins, _, _ = catalog.base_entities(include_legacy=False)
+        old = {p["id"]: p for p in catalog.load("ogm_locations.json") if p["kind"] == "meteorite"}
+        latest = {p["id"]: p for p in pins if p["kind"] == "meteorite"}
+        self.assertEqual(old.keys(), latest.keys())
+        notes = {r["id"]: r for r in json.loads(METEORITES.read_text(encoding="utf-8"))}
+        self.assertEqual(len(notes), 14)
+        expected = copy.deepcopy(pins)
+        self.assertEqual(add_meteorite_notes(pins), set(notes))
+        self.assertEqual(pins, expected)
+        for key, pin in latest.items():
+            for field in ("name", "x", "y", "kind", "type"):
+                self.assertEqual(pin[field], old[key][field])
+            self.assertEqual(pin["source"], catalog.SRC_OGM)
+            if key not in notes:
+                self.assertEqual(pin["description"], old[key]["description"])
+                self.assertNotIn("reference_source", pin)
+            else:
+                self.assertFalse(old[key]["description"])
+                self.assertEqual(pin["description"], notes[key]["description"])
+                self.assertEqual(pin["reference_source"]["url"], FRAMES + notes[key]["evidence"])
+        with self.assertRaises(ValueError):
+            add_meteorite_notes(pins, [self.rows[0]])
+        self.assertEqual(pins, expected)
