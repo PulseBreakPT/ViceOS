@@ -178,6 +178,10 @@ def overlay(records,base,datasets=None):
                 counts["unresolved_rows"]+=1
                 continue
             fields=(GANG_FIELDS if provider=="gta6gang" else ATLAS_FIELDS).get(kind,{})
+            if provider=="atlas" and target==("trophies","positive-mental-attitude"):
+                # The time-limited balcony tutorial is not a trophy prerequisite.
+                # Preserve the attributed Atlas row and other fields, not its older flag.
+                fields={key: label for key, label in fields.items() if key!="missable"}
             items=facts(row,fields)
             if provider=="atlas":
                 items+=facts(row,{"confidence":"Source confidence","last_verified":"Source verification date","last_checked":"Source check date"})
