@@ -98,7 +98,7 @@ const Block = ({ b, id, tick }) => {
   }
   if (b.t === "sub") return <h3 className="d4 mt-2">{b.text}</h3>;
   if (b.t === "facts") return <dl className="grid gap-2 m-0 sm:grid-cols-2">{b.items.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>;
-  if (b.t === "list" || b.t === "steps") return <><Rows items={b.items} ordered={b.t === "steps"} id={tick && (b.t === "steps" || tick === "all") ? tick_id(tick, id, b) : null} /><More n={b.more} /></>;
+  if (b.t === "list" || b.t === "steps") return <><Rows items={b.items} ordered={b.t === "steps"} id={b.track !== false && tick && (b.t === "steps" || tick === "all") ? tick_id(tick, id, b) : null} /><More n={b.more} /></>;
   if (b.t === "table") {
     return (
       <>

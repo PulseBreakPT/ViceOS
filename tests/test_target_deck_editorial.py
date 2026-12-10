@@ -28,6 +28,8 @@ class TestTargetDeckEditorial(unittest.TestCase):
         self.assertEqual(meta["pins"], len(pins))
         for index, row in enumerate(hunting["sections"][-1]["blocks"][0]["items"]):
             story = docs[tuple(row["ref"])]
-            destinations = [tuple(item["ref"]) for item in story["sections"][-1]["blocks"][0]["items"]]
+            navigation = story["sections"][-1]["blocks"][0]
+            self.assertIs(navigation["track"], False)
+            destinations = [tuple(item["ref"]) for item in navigation["items"]]
             self.assertEqual(destinations[0], ("activities", "hunting"))
             self.assertEqual(destinations[1:], [tuple(i["ref"]) for i in hunting["sections"][-1]["blocks"][0]["items"][max(0,index-1):index+2] if i != row])
