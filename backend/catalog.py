@@ -318,6 +318,8 @@ def base_entities(*, include_legacy=True):
     add_bridge_notes(pins)
     from hoop_pin_editorial import add_hoop_notes
     add_hoop_notes(pins)
+    from card_pin_editorial import add_card_notes
+    add_card_notes(pins)
     ents += m_ents
     area_counts = Counter(p.get("area") for p in pins)
     official_names = {e["name"] for e in ents if e["category"] == "locations"}
