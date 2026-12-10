@@ -91,7 +91,7 @@ export const EntityCard = ({ e, layout }) => {
         <TierBadge entity={e} className="entity-tier-badge--corner" />
         <div className="card__media vehicle-card__media">
           {image && !e.masked
-            ? <Img key={image} src={image} w={720} alt={e.name} className="absolute inset-0" />
+            ? <Img key={image} src={image} w={720} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" alt={e.name} className="absolute inset-0" />
             : <Tile icon={c.icon} />}
         </div>
         <div className="vehicle-card__body">
