@@ -1,0 +1,130 @@
+{
+  "path": "/guides/money-and-buckme",
+  "title": "Story Mode Money and BuckMe",
+  "summary": "Make money by chapter, keep cash spendable and decide which Family Savings goals are worth it.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Build working cash before chasing a million",
+      "status": "community",
+      "body": [
+        "In Chapter 1, check the mailbox by Jason’s home after paid jobs rather than assuming every payout reaches your pocket. Once Moses is available, check whether he will take a car before treating it as income. Compare the balance before and after each job; a posted payout, cash collected in the world and money received at a sale are separate events.",
+        "Later chapters broaden the money-making options in Story Mode. Upgrade your plan when you see the relevant jobs in your own log, not just because a map shows a high-value target. Use the existing ViceOS calculator to compare plausible takes, not to predict real time or guaranteed repeats."
+      ],
+      "links": [
+        [
+          "PowerPyx · Played money routes by chapter",
+          "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"
+        ],
+        [
+          "Money Making calculator",
+          "/money"
+        ]
+      ]
+    },
+    {
+      "heading": "Open BuckMe and confirm your first deposit",
+      "status": "community",
+      "body": [
+        "In Chapter 1, follow the bank appointment at Fleeca in Key Lento to unlock the phone app. Pocket cash stays outside BuckMe until you take it to an ATM. Use the app’s ATM Finder to set a destination, deposit there and verify that the Checking balance has changed.",
+        "Once that is done, use Checking for flexible spending and transfers. Family Savings is a different balance; the game does not let you withdraw the principal from it. Keep enough in Checking for the next purchase or story cost before you transfer anything extra."
+      ],
+      "links": [
+        [
+          "PowerPyx · BuckMe setup playthrough",
+          "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/"
+        ],
+        [
+          "PowerPyx · ATM deposit playthrough",
+          "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/"
+        ]
+      ]
+    },
+    {
+      "heading": "Distinguish a delayed payment from missing cash",
+      "status": "official",
+      "body": [
+        "If cash is still in your pocket, check the ATM transaction. If a scheduled payment did not arrive and Checking is full, first confirm the account limit in BuckMe. Rockstar says outstanding payments blocked by that limit are processed when a story-driven account upgrade happens. An upgrade is not the same as repeatedly retrying a deposit."
+      ],
+      "links": [
+        [
+          "Rockstar Support · BuckMe limits and pending payments",
+          "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"
+        ],
+        [
+          "PowerPyx · ATM deposit playthrough",
+          "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/"
+        ]
+      ]
+    },
+    {
+      "heading": "Use the early discounts only if you will use them",
+      "status": "community",
+      "body": [
+        "PowerPyx’s playthrough records a $5,000 Family Savings goal with a $15,000 Checking limit, but no discount. At $10,000 saved, it records a $100,000 cap and 20% off RydeMe journeys; at $100,000 saved, the recorded rewards are a $500,000 cap and 20% off garage purchases.",
+        "These are savings thresholds and benefits, not guaranteed unlock dates. The next step can be gated by story progress. Compare the benefit with your next planned spending: locking money away to get a fare discount makes little sense if you rarely call a ride."
+      ],
+      "links": [
+        [
+          "PowerPyx · Savings goals and rewards observed in-game",
+          "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
+        ]
+      ]
+    },
+    {
+      "heading": "Read Chapter 4 and the final two goals correctly",
+      "status": "community",
+      "body": [
+        "PowerPyx records Premium (also called Black in a phone message) arriving at the start of Chapter 4 even if the player has not deposited $500,000. Its documented benefits are a $2 million Checking cap and a 10% livery discount. Do not confuse that spending cap with your separate Family Savings balance.",
+        "The recorded $1 million goal adds no new discount or higher cap. The final $2 million savings milestone still does not raise the Checking cap; the walkthrough records a $200,000 interest reward. Treat this as a one-off reason to complete the optional chain, not as a recurring return or a way to recover the principal."
+      ],
+      "links": [
+        [
+          "PowerPyx · Savings goals and rewards observed in-game",
+          "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
+        ]
+      ]
+    },
+    {
+      "heading": "Do not budget around a GTA V-style stock market",
+      "status": "community",
+      "body": [
+        "No player-accessible share trading is verified in the Story Mode sources used here. BuckMe is a banking and progression system, not a way to buy shares. If a guide tells you to use BAWSAQ or LCN, check which game it is describing before you spend or lock away cash.",
+        "The practical sequence is to fund the next known cost in Checking, deposit extra pocket cash through an ATM, and contribute surplus to Family Savings only when your goal is clear. Use the balance and perks displayed in your own game if they differ from launch-guide observations."
+      ],
+      "links": [
+        [
+          "PowerPyx · BuckMe setup playthrough",
+          "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/"
+        ],
+        [
+          "PowerPyx · Savings goals and rewards observed in-game",
+          "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Played money routes by chapter",
+      "url": "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"
+    },
+    {
+      "name": "PowerPyx · BuckMe setup playthrough",
+      "url": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/"
+    },
+    {
+      "name": "PowerPyx · ATM deposit playthrough",
+      "url": "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/"
+    },
+    {
+      "name": "PowerPyx · Savings goals and rewards observed in-game",
+      "url": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
+    },
+    {
+      "name": "Rockstar Support · BuckMe limits and pending payments",
+      "url": "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"
+    }
+  ]
+}

@@ -100,6 +100,7 @@ r("/brands", "Manufacturers", "garage", "catalog", "The manufacturers behind Leo
 r("/guides", "Guides", "guides", "catalog", "Short, sourced explainers built from the database.", entity="guides")
 r("/cheats", "Cheats", "guides", "catalog", "Button codes for PS5 and Xbox. Codes not yet published are marked unknown.", entity="cheats")
 r("/money", "Money Making", "guides", "money", "Known takes for every mapped robbery target, and a calculator for your cash goal.")
+sheet("/guides/money-and-buckme", "Story Mode Money and BuckMe", "guides", "guide", "Make money by chapter, keep cash spendable and decide which Family Savings goals are worth it.", related=["/money", "/money/calculator", "/guides/phone-apps"])
 sheet("/guides/fuel-and-charging", "Fuel, Charging and Repairs", "guides", "guide", "Find fuel pumps, electric charging bays and repair services in Leonida.", related=["/guides/beginners-guide", "/map"])
 sheet("/guides/public-buses", "Public Buses", "guides", "guide", "Read the whole bus-stop name and check the line before boarding.", related=["/guides/fast-travel", "/map"])
 sheet("/guides/fitness-and-gyms", "Fitness and Gyms", "guides", "guide", "Train Strength or Cardio and find the right kind of gym.", related=["/guides/health", "/guides/focus"])
