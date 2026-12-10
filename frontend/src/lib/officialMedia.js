@@ -3,7 +3,7 @@ import index from "./officialMedia.generated.json";
 const base = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
 const root = base + "/static/official-gtavi/";
 const marker = "viceos-official:";
-export const officialRef = (key) => index[key] ? marker + key : null;
+export const officialRef = (key) => Object.prototype.hasOwnProperty.call(index, key) ? marker + key : null;
 const aliases = {
   gtavi_official_cover_art_landscape: "official_cover_art_landscape",
 };
@@ -18,7 +18,8 @@ function keyFor(src) {
   return /\.mp4$/i.test(u.pathname) ? key : aliases[key] || key;
 }
 export function localMedia(src, width = 1280) {
-  const item = index[keyFor(src)];
+  const key = keyFor(src);
+  const item = key && Object.prototype.hasOwnProperty.call(index, key) ? index[key] : null;
   if (!item) return null;
   if (item.video && typeof src === "string" && !src.startsWith(marker) && !/\.mp4(?:[?#]|$)/i.test(src)) return null;
   if (item.video) return root + item.video;
