@@ -62,12 +62,33 @@
           "/map"
         ]
       ]
+    },
+    {
+      "heading": "Use a bus for scheduled stops",
+      "status": "community",
+      "body": [
+        "A hired ride uses your destination waypoint. A bus uses the stops on its line, so check the exact signed stop and service first. The bus’s Skip Journey prompt is separate from the taxi and RydeMe option."
+      ],
+      "links": [
+        [
+          "GTA6.house: bus stop and journey walkthrough",
+          "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
+        ],
+        [
+          "Bus signs, routes and fares",
+          "/guides/public-buses"
+        ]
+      ]
     }
   ],
   "sources": [
     {
       "name": "PowerPyx: taxi and RydeMe walkthrough",
       "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+    },
+    {
+      "name": "GTA6.house: bus stop and journey walkthrough",
+      "url": "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
     }
   ]
 }
