@@ -104,9 +104,11 @@
   {
     "number": 16,
     "name": "Freighter Wreck",
-    "pin": null,
+    "pin": "easter-egg-053",
     "map_image": 31,
-    "note": "The Exploration marker is off the eastern shore of the Keys, farther north along the coast than the BURG Facility 5 and submarine pair. Open the in-game chart reference for this wreck; ViceOS has not placed a pin here."
+    "dossier": "secrets/sunken-cargo-ship-easter-egg-053",
+    "local_name": "Sunken Cargo Ship",
+    "note": "The in-game chart calls this Freighter Wreck, off the eastern shore of Key Lento near the sunken helicopter. ViceOS keeps the earlier Sunken Cargo Ship waypoint as an approach reference, not an exact trigger location. The nearby meteorite is a separate pickup."
   },
   {
     "number": 17,

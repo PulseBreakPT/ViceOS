@@ -12,8 +12,8 @@ class UnderwaterDiscoveriesTests(unittest.TestCase):
         _, old, _, _ = catalog.base_entities(include_legacy=False)
         new = deepcopy(old)
         aliases = prepare_dives(new)
-        self.assertEqual(len(aliases), 7)
-        self.assertEqual(len([p for p in new if p["kind"] == "underwater"]) + len(aliases), 32)
+        self.assertEqual(len(aliases), 8)
+        self.assertEqual(len([p for p in new if p["kind"] == "underwater"]) + len(aliases), 33)
         self.assertEqual([p["id"] for p in old], [p["id"] for p in new])
         self.assertEqual([p["id"] for p in new if p.get("discovery")],
                          [p["id"] for p in old if p["id"] in aliases])
@@ -26,7 +26,7 @@ class UnderwaterDiscoveriesTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             prepare_dives(new, broken)
 
-    def test_reference_not_relabelled_as_marker(self):
+    def test_existing_freighter_shared_across_layers(self):
         source = rows()
         dossiers = {r["dossier"]: {"name": r["local_name"], "sections": []}
                     for r in source if "dossier" in r}
@@ -37,5 +37,14 @@ class UnderwaterDiscoveriesTests(unittest.TestCase):
         self.assertEqual(len(rows_in_guide["items"]), 33)
         freighter = rows_in_guide["items"][15]
         self.assertEqual(freighter["title"], "Freighter Wreck")
-        self.assertNotIn("ref", freighter)
-        self.assertIn("has not placed a pin", freighter["text"])
+        key = "secrets/sunken-cargo-ship-easter-egg-053"
+        self.assertEqual(freighter["ref"], key.split("/"))
+        self.assertIn("Approach waypoint", freighter["text"])
+        self.assertEqual(dossiers[key]["sections"][0]["title"], "Underwater discovery")
+        row = source[15]
+        self.assertEqual(row["pin"], "easter-egg-053")
+        self.assertNotIn("meteorite-113", {r["pin"] for r in source})
+        _, pins, _, _ = catalog.base_entities(include_legacy=False)
+        old = next(p for p in pins if p["id"] == row["pin"])
+        self.assertEqual((old["x"], old["y"]), (474.0625, 700.6875))
+        self.assertEqual(prepare_dives(pins)[row["pin"]], {"layer": "underwater", "name": "Freighter Wreck"})
