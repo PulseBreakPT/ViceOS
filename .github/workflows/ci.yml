@@ -57,7 +57,7 @@ jobs:
           yarn test --watchAll=false --passWithNoTests
           node --test test/*.test.mjs
       - name: Prepare responsive official media
-        working-directory: ..
+        working-directory: .
         run: |
           python3 -m venv "$RUNNER_TEMP/viceos-media-venv"
           "$RUNNER_TEMP/viceos-media-venv/bin/python" -m pip install Pillow==11.3.0
