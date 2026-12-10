@@ -183,6 +183,8 @@ def prepare(out):
     add_dive_dossiers(dossiers)
     from vehicle_request_guides import add_request_dossier_notes
     add_request_dossier_notes(dossiers)
+    from hidden_trophy_guides import stage_hidden_guides
+    stage_hidden_guides(dossiers)
     write(out, "records", dossiers)
 
 
