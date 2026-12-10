@@ -7,7 +7,7 @@ from licensed_illustrations import ASSETS, append_licensed_illustrations, review
 class LicensedIllustrationsTest(unittest.TestCase):
     def test_only_exact_original_assets_are_allowed(self):
         rows = reviewed()
-        self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 20)
+        self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 28)
         self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 18)
         altered = deepcopy(rows)
         altered[-1]["asset"] = "hq/unreviewed.svg"
@@ -43,7 +43,7 @@ class LicensedIllustrationsTest(unittest.TestCase):
     def test_exact_wayfinding_and_sources(self):
         rows = reviewed()
         context = [r for r in rows if "wayfinding" in r]
-        self.assertEqual(len(context), 16)
+        self.assertEqual(len(context), 24)
         altered = deepcopy(rows)
         next(r for r in altered if "source_rows" in r)["source_rows"][1] = "L565"
         with self.assertRaises(ValueError):
