@@ -106,6 +106,8 @@ def write_base(out):
     apply_verified_cards(pins)
     from helipad_field_notes import apply_helipad_notes
     apply_helipad_notes(pins)
+    from shop_rail_field_notes import apply_field_panels
+    apply_field_panels(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -205,6 +207,8 @@ def prepare(out):
     append_card_variant_guide(dossiers)
     from helipad_field_notes import append_helipad_guide
     append_helipad_guide(dossiers)
+    from shop_rail_field_notes import append_field_articles
+    append_field_articles(dossiers)
     write(out, "records", dossiers)
 
 
