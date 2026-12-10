@@ -1,4 +1,4 @@
-import { displayedPinKind, readMapLayers, writeMapLayers } from "@/lib/mapLayers.mjs";
+import { aliasLayerIndex, displayedPinKind, readMapLayers, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -59,12 +59,13 @@ export default function MapPage({ route }) {
   const kinds = pinData?.kinds;
   const pins = pinData?.pins;
 
-  const byKind = useMemo(() => {
-    if (!pinData) return null;
-    const g = pinData.kinds.map(() => []);
-    pinData.pins.forEach((p) => g[p[1]].push(p));
-    return g;
-  }, [pinData]);
+  const aliases = pinData?.aliases;
+  const byKind = useMemo(() => pinData ? visiblePinGroups(pinData, on) : null, [pinData, on]);
+  const aliasCounts = useMemo(() => {
+    const counts = {};
+    for (const alias of Object.values(aliases || {})) counts[alias.layer] = (counts[alias.layer] || 0) + 1;
+    return counts;
+  }, [aliases]);
 
   const draw = useCallback(() => {
     raf.current = 0;
@@ -113,7 +114,7 @@ export default function MapPage({ route }) {
           const sx = sxOf(p[2], p[3]);
           const sy = syOf(p[2], p[3]);
           if (sx < -8 || sy < -8 || sx > W + 8 || sy > H + 8 + stem) continue;
-          (L.done[foundKey(kind.key, p[0])] ? found : up).push(sx, sy);
+          (L.done[foundKey(L.kinds[p[1]].key, p[0])] ? found : up).push(sx, sy);
         }
         if (stem && up.length) {
           ctx.beginPath();
@@ -229,14 +230,15 @@ export default function MapPage({ route }) {
 
   const select = useCallback((p, fly) => {
     setSel({ id: p[0], kind: p[1], x: p[2], y: p[3], name: p[4] });
-    setOn((o) => (o && !o[p[1]] ? o.map((v, i) => (i === p[1] ? true : v)) : o));
+    const alternative = aliasLayerIndex(kinds || [], aliases?.[p[0]]);
+    setOn((o) => (o && !o[p[1]] && !o[alternative] ? o.map((v, i) => (i === p[1] ? true : v)) : o));
     setParams((prev) => { const n = new URLSearchParams(prev); n.set("pin", p[0]); n.delete("x"); n.delete("y"); return n; }, { replace: true });
     if (fly) flyTo(p[2], p[3], Math.max(view.current.k, 14));
     if (compactMap()) setPanel(false);
     http.get(`/map/pins/${encodeURIComponent(p[0])}`)
       .then((r) => setSel((s) => (s && s.id === p[0] ? { ...s, ...r.data, kind: p[1] } : s)))
       .catch(() => {});
-  }, [flyTo, setParams]);
+  }, [flyTo, setParams, kinds, aliases]);
 
   const deselect = useCallback(() => {
     setSel(null);
@@ -338,8 +340,8 @@ export default function MapPage({ route }) {
     let bd = 16 * 16;
     L.groups.forEach((list, i) => {
       if (!L.on[i]) return;
-      const key = L.kinds[i].key;
       for (const p of list) {
+        const key = L.kinds[p[1]].key;
         const ax = p[2] * k + x - cx;
         const ay = p[3] * k + y - cy;
         const dx = cx + ax * co - ay * si - px;
@@ -423,10 +425,10 @@ export default function MapPage({ route }) {
     if (n.length < 2 || !pins) return null;
     const out = [];
     for (const p of pins) {
-      if (p[4].toLowerCase().includes(n)) { out.push(p); if (out.length >= 40) break; }
+      if (p[4].toLowerCase().includes(n) || aliases?.[p[0]]?.name.toLowerCase().includes(n)) { out.push(p); if (out.length >= 40) break; }
     }
     return out;
-  }, [query, pins]);
+  }, [query, pins, aliases]);
   const grouped = useMemo(() => (kinds
     ? GROUPS.map((name) => ({ name, items: kinds.map((kd, i) => ({ ...kd, i })).filter((kd) => (GROUPS.includes(kd.group) ? kd.group : "Other") === name) })).filter((g) => g.items.length)
     : []), [kinds]);
@@ -437,9 +439,11 @@ export default function MapPage({ route }) {
       const [, kind, id] = key.split(":");
       const layer = displayedPinKind(kind, id);
       m[layer] = (m[layer] || 0) + 1;
+      const alias = aliases?.[id]?.layer;
+      if (alias && alias !== layer) m[alias] = (m[alias] || 0) + 1;
     }
     return m;
-  }, [done]);
+  }, [done, aliases]);
   const activeCount = on ? on.filter(Boolean).length : 0;
   const setAll = (value, items) => setOn((o) => o.map((v, i) => (!items || items.some((it) => it.i === i) ? value : v)));
   const selKind = sel && kinds ? kinds[sel.kind] : null;
@@ -537,7 +541,7 @@ export default function MapPage({ route }) {
                   <button key={it.key} type="button" className="layer" aria-pressed={on[it.i]} onClick={() => setOn((o) => o.map((v, i) => (i === it.i ? !v : v)))} data-testid={`map-layer-${it.key}`}>
                     <i className="dot" style={{ background: it.colour }} />
                     <span className="flex-1 truncate">{it.name}</span>
-                    <span className="xs mute tabular-nums">{found[it.key] ? `${found[it.key]}/` : ""}{it.count}</span>
+                    <span className="xs mute tabular-nums">{found[it.key] ? `${found[it.key]}/` : ""}{it.count + (aliasCounts[it.key] || 0)}</span>
                     <span className="layer__check">{on[it.i] && <Check />}</span>
                   </button>
                 ))}
@@ -558,6 +562,11 @@ export default function MapPage({ route }) {
             <button type="button" className="icon-btn icon-btn--sm" onClick={deselect} aria-label="Close pin details" data-testid="map-pin-close"><X /></button>
           </div>
           {sel.description && <p className="sm mt-3 mb-0" data-testid="map-pin-description">{sel.description}</p>}
+          {sel.discovery && <div className="mt-4">
+            <h3 className="d4">{sel.discovery.name}</h3>
+            <p className="sm soft mt-2 mb-0" data-testid="map-pin-discovery">{sel.discovery.note}</p>
+            <Credit source={sel.discovery.source} />
+          </div>}
           <div className="flex flex-wrap gap-2 mt-4">
             <button type="button" className="btn btn--ghost btn--sm" aria-pressed={Boolean(done[selKey])} onClick={() => toggle(selKey)} data-testid="map-pin-found-toggle">
               <Check aria-hidden="true" /> {done[selKey] ? "Found" : "Mark as found"}

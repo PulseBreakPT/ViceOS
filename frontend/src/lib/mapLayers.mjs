@@ -26,3 +26,20 @@ export const mapLayerHref = kind => `/map?${writeMapLayers("", [kind], false)}`;
 export const progressPinKind = kind => kind === "parachute" ? "basejump" : kind;
 export const displayedPinKind = (kind, id) =>
   kind === "basejump" && /^parachuting-\d+$/.test(id) ? "parachute" : kind;
+
+// A discovery may also be a Secret. Keep one pin and one saved key.
+export function aliasLayerIndex(kinds, alias) {
+  return alias ? kinds.findIndex(kind => kind.key === alias.layer) : -1;
+}
+
+export function visiblePinGroups({ kinds, pins, aliases }, on) {
+  const groups = kinds.map(() => []);
+  const indices = new Map(kinds.map((kind, i) => [kind.key, i]));
+  for (const pin of pins) {
+    const primary = pin[1];
+    const secondary = indices.get(aliases?.[pin[0]]?.layer);
+    if (on?.[primary]) groups[primary].push(pin);
+    else if (secondary !== undefined && on?.[secondary]) groups[secondary].push(pin);
+  }
+  return groups;
+}

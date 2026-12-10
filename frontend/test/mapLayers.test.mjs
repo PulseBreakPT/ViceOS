@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readMapLayers, writeMapLayers, mapLayerHref, displayedPinKind } from "../src/lib/mapLayers.mjs";
+import { readMapLayers, writeMapLayers, mapLayerHref, displayedPinKind, visiblePinGroups, aliasLayerIndex } from "../src/lib/mapLayers.mjs";
 import { foundKey, completionFromIndex } from "../src/lib/pageIntelligence.mjs";
 
 test("legacy links include gear while new links can filter individually",()=>{
@@ -26,4 +26,18 @@ test("old gear progress remains found, but badges show it under gear only",()=>{
   assert.equal(after.rows.at(-1).n,before.rows.at(-1).n);
   assert.equal(after.rows.at(-1).total,before.rows.at(-1).total);
   assert.deepEqual(after.sets.map(p=>[p.key,p.n,p.total]),[["basejump",1,1],["parachute",1,1]]);
+});
+
+test("dive aliases remain the same marker and saved key in either layer", () => {
+  const sub = ["easter-egg-058", 1, 464.6, 734.4, "Sunken Submarine"];
+  const galleon = ["underwater-003", 0, 100, 200, "Wrecked Galleon"];
+  const data = { kinds: [{ key: "underwater" }, { key: "x-easter-egg" }], pins: [sub, galleon],
+    aliases: { [sub[0]]: { layer: "underwater", name: "Wrecked Submarine" } } };
+  assert.deepEqual(visiblePinGroups(data, [true, false]), [[sub, galleon], []]);
+  assert.deepEqual(visiblePinGroups(data, [false, true]), [[], [sub]]);
+  assert.deepEqual(visiblePinGroups(data, [true, true]), [[galleon], [sub]]);
+  assert.deepEqual(visiblePinGroups(data, [false, false]), [[], []]);
+  assert.equal(aliasLayerIndex(data.kinds, data.aliases[sub[0]]), 0);
+  assert.equal(aliasLayerIndex(data.kinds, data.aliases[galleon[0]]), -1);
+  assert.equal(foundKey(data.kinds[sub[1]].key, sub[0]), "pin:x-easter-egg:easter-egg-058");
 });
