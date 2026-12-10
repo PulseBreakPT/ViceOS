@@ -501,9 +501,7 @@ export default function MapPage({ route }) {
 
   return (
     <div className="map" ref={wrap} data-testid="map-page" data-mode={is3d ? "3d" : "2d"} data-layers={panel && !results ? "open" : "closed"} data-search={results ? "open" : "closed"}>
-      <header className="vice-banner vice-banner--map" data-testid="page-banner">
-        <h1 className="d4 m-0">{route.title} of Leonida</h1>
-      </header>
+      <h1 className="sr-only">{route.title} of Leonida</h1>
       <canvas ref={cv} className="map__canvas" tabIndex={0} role="application" data-testid="map-canvas"
         aria-label={`${route.title} of Leonida. Drag to pan, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom.${is3d ? " Hold Shift and drag, or press Q, E, R and F, to rotate and tilt." : ""} Use the search field to find a pin by name.`}
         onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onKeyDown={onKey} onContextMenu={(e) => is3d && e.preventDefault()}
