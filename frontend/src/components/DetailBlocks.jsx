@@ -1,3 +1,4 @@
+import { mapLayerHref } from "@/lib/mapLayers.mjs";
 import { TierSort, useTierSort } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
@@ -171,7 +172,7 @@ const MapSet = ({ e, x }) => (
     <p className="h2 !text-white m-0">map markers in this layer</p>
     <p className="body soft max-w-[46ch] m-0">The map opens the full layer, which may include multiple sets or alternate locations. Markers are not a count of unique in-game objectives or a 100% requirement.</p>
     <div className="flex flex-wrap gap-3">
-      <Link to={`/map?layers=${x.kind}`} className="btn" data-testid="set-map-link"><MapPin aria-hidden="true" /> View on the map</Link>
+      <Link to={mapLayerHref(x.kind)} className="btn" data-testid="set-map-link"><MapPin aria-hidden="true" /> View on the map</Link>
       <Link to="/track" className="btn btn--ghost" data-testid="set-tracker-link">Open the checklist</Link>
     </div>
   </div>

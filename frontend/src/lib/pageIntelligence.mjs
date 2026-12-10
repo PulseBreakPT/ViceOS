@@ -1,7 +1,8 @@
+import { progressPinKind } from "./mapLayers.mjs";
 // Deterministic page-specific decision rules. All inputs are game-catalogue records.
 export const TRACKED = [["missions","Missions","/walkthrough"],["trophies","Trophies","/track/trophies"],["challenges","Challenges","/challenges"],["vehicles","Vehicle collections","/garage/collections"],["outfits","Wardrobe","/style/wardrobe"]];
 export const PIN_GROUPS = ["Collectibles","Activities","Crime"];
-export const foundKey = (kind,id) => `pin:${kind}:${id}`;
+export const foundKey = (kind,id) => `pin:${progressPinKind(kind)}:${id}`;
 export const isDone = (done,key) => done?.[key] === true;
 export const validBar = v => typeof v==="number"&&Number.isFinite(v)&&v>=0&&v<=10;
 const cmp=(a,b)=>a===b?0:a<b?-1:1;
@@ -9,9 +10,9 @@ const sum=(list,key)=>list.reduce((a,x)=>a+x[key],0);
 
 export function completionFromIndex(index,done){
   if(!index || !index.entities || !Array.isArray(index.kinds))return null;
-  const tally=(ids,prefix)=>{const unique=[...new Set(ids)];return {total:unique.length,n:unique.filter(id=>isDone(done,prefix+id)).length};};
-  const rows=TRACKED.map(([key,label,to])=>({key,label,to,...tally(index.entities[key]||[],key+"/")}));
-  const sets=index.kinds.filter(k=>PIN_GROUPS.includes(k.group)).map(k=>({key:k.key,label:k.name,colour:k.colour,group:k.group,...tally(k.ids||[],`pin:${k.key}:`)}));
+  const tally=(ids,keyFor)=>{const unique=[...new Set(ids)];return {total:unique.length,n:unique.filter(id=>isDone(done,keyFor(id))).length};};
+  const rows=TRACKED.map(([key,label,to])=>({key,label,to,...tally(index.entities[key]||[],id=>key+"/"+id)}));
+  const sets=index.kinds.filter(k=>PIN_GROUPS.includes(k.group)).map(k=>({key:k.key,label:k.name,colour:k.colour,group:k.group,...tally(k.ids||[],id=>foundKey(k.key,id))}));
   const all=[...rows,{key:"pins",label:"Map pins",to:"/map",n:sum(sets,"n"),total:sum(sets,"total")}];
   const got=sum(all,"n"),total=sum(all,"total");
   return {rows:all,sets,got,total,pct:total?got/total*100:0};

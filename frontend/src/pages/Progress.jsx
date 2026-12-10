@@ -1,3 +1,4 @@
+import { mapLayerHref } from "@/lib/mapLayers.mjs";
 import { quickWins, nextMissions, normalizedPace, validProgressCode, comparableProgress, planPins, isDone } from "@/lib/pageIntelligence.mjs";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { ChoicePicker } from "@/components/ChoicePicker";
@@ -58,7 +59,7 @@ export function Dashboard({ route }) {
         <SectionHead title="Closest to done" count={near.length} to="/track" id="dashboard-near" />
         {near.length === 0
           ? <p className="body soft max-w-[52ch] m-0">Nothing started yet. Open a layer on the map, select a pin and choose “Mark as found” — sets you have started show up here.</p>
-          : <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`dashboard-set-${s.key}`} label={s.label} n={s.n} total={s.total} colour={s.colour} to={`/map?layers=${s.key}`} />)}</div>}
+          : <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`dashboard-set-${s.key}`} label={s.label} n={s.n} total={s.total} colour={s.colour} to={mapLayerHref(s.key)} />)}</div>}
       </section>
       <section className="section">
         <SectionHead title="Keep going" />
@@ -122,7 +123,7 @@ export function Planner({ route }) {
       {near.length > 0 && (
         <section className="section" data-testid="planner-near">
           <SectionHead title="Quick wins on the map" count={near.length} />
-          <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`planner-set-${s.key}`} label={`${s.label} · ${s.total - s.n} left`} n={s.n} total={s.total} colour={s.colour} to={s.group==="Collectibles"?`/collectibles/tour?set=${encodeURIComponent(s.key)}`:`/map?layers=${encodeURIComponent(s.key)}`} />)}</div>
+          <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`planner-set-${s.key}`} label={`${s.label} · ${s.total - s.n} left`} n={s.n} total={s.total} colour={s.colour} to={s.group==="Collectibles"?`/collectibles/tour?set=${encodeURIComponent(s.key)}`:mapLayerHref(s.key)} />)}</div>
         </section>
       )}
     </div>
@@ -312,7 +313,7 @@ export function Tour({ route }) {
           options={sets.map((k) => [k.key, `${k.name} (${k.count})`])} testId="tour-set-select" />
         <ChoicePicker showLabel label="Start from" value={from.name} onChange={(v) => patch("from", v)}
           options={geo.districts.map((d) => [d.name, d.name])} testId="tour-from-select" />
-        <Link to={`/map?layers=${set.key}`} className="btn btn--ghost" data-testid="tour-map-link"><MapPin aria-hidden="true" /> Open this layer on the map</Link>
+        <Link to={mapLayerHref(set.key)} className="btn btn--ghost" data-testid="tour-map-link"><MapPin aria-hidden="true" /> Open this layer on the map</Link>
       </div>
       <div className="grid gap-[calc(var(--u)*8)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] mt-[calc(var(--u)*8)] items-start">
         <div className="lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)]">

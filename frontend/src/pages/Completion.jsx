@@ -1,3 +1,4 @@
+import { mapLayerHref } from "@/lib/mapLayers.mjs";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Check, ChevronDown, Eye, EyeOff, Lock, MapPin, RotateCcw } from "lucide-react";
@@ -107,7 +108,7 @@ export default function Completion({ route }) {
         <p className="sm soft max-w-[60ch] -mt-2 mb-[calc(var(--u)*5)]">Open a layer, select a pin and choose “Mark as found”. Tallies update here.</p>
         <div className="grid-auto" style={{ "--min": "17rem" }} data-testid="completion-sets">
           {sets.map((k) => (
-            <Link key={k.key} to={`/map?layers=${k.key}`} className="card card--hover p-[calc(var(--u)*5)] gap-3 no-underline" data-testid={`completion-set-${k.key}`}>
+            <Link key={k.key} to={mapLayerHref(k.key)} className="card card--hover p-[calc(var(--u)*5)] gap-3 no-underline" data-testid={`completion-set-${k.key}`}>
               <span className="flex items-center justify-between gap-3">
                 <span className="flex items-center gap-2 min-w-0"><i className="dot" style={{ background: k.colour }} /><span className="font-medium truncate">{k.label}</span></span>
                 <span className="xs mute tabular-nums flex-none">{k.n} / {k.total}</span>
