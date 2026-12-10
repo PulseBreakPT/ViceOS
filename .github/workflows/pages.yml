@@ -80,6 +80,12 @@ jobs:
             echo "::warning::No yarn.lock committed; dependency resolution is not reproducible."
             yarn install --non-interactive
           fi
+      - name: Prepare responsive official media
+        working-directory: .
+        run: |
+          python3 -m venv "$RUNNER_TEMP/viceos-media-venv"
+          "$RUNNER_TEMP/viceos-media-venv/bin/python" -m pip install Pillow==11.3.0
+          "$RUNNER_TEMP/viceos-media-venv/bin/python" scripts/prepare_official_media.py
       - name: Build frontend
         working-directory: frontend
         run: |
