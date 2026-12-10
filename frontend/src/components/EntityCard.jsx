@@ -128,6 +128,7 @@ export const EntityCard = ({ e, layout }) => {
       masked={e.masked} testId={`card-${id}`} link={link} actions={actions} badge={<TierBadge entity={e} className="entity-tier-badge--corner" />}
       className={`catalogue-card--paired ${L === "cheats" ? "universal-card--cheat" : ""}`}>
       {L === "cheats" ? <CheatFields e={e} platform={prefs.platform} /> : <>
+        {e.category === "weapons" && image?.startsWith("viceos-official:") && <p className="xs mute m-0">Official edition imagery</p>}
         {e.summary && !compare && <p className="sm soft line-clamp-2 m-0 universal-card__summary">{e.summary}</p>}
         {(e.count != null || e.map || e.record || GRADE[facets.grade] || (e.category === "missions" && facets.protagonist && facets.protagonist !== "Unknown")) && (
           <div className="universal-card__facts">
