@@ -73,3 +73,24 @@ class LicensedIllustrationsTest(unittest.TestCase):
             self.assertEqual(r["key"], target)
             self.assertIn("Community", r["caption"])
             self.assertNotIn("wayfinding", r)
+
+    def test_map_plates_are_exact_safe_and_credited_on_their_own_districts(self):
+        rows = [r for r in reviewed() if r["kind"] == "map-plate"]
+        self.assertEqual({r["key"] for r in rows}, {
+            "locations/ambrosia", "locations/port-gellhorn", "locations/watson-bay",
+            "locations/capri", "locations/key-lento", "locations/gloriana-key",
+        })
+        altered = deepcopy(reviewed())
+        next(r for r in altered if r["kind"] == "map-plate")["asset"] = "hq/hospital.svg"
+        with self.assertRaises(ValueError):
+            reviewed(altered)
+        docs = {r["key"]: {"name": r["name"], "sections": []} for r in reviewed()}
+        append_licensed_illustrations(docs)
+        for row in rows:
+            section = docs[row["key"]]["sections"][-1]
+            block = section["blocks"][0]
+            self.assertEqual(section["title"], "District reference map")
+            self.assertEqual(block["map_source"]["url"], "https://map.gtadb.org/")
+            self.assertTrue(block["source"]["url"].endswith(row["source_id"]))
+            self.assertEqual(block["source"]["licence"], "CC BY 4.0")
+            self.assertIn("Resized and re-encoded", block["caption"])
