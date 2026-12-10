@@ -5,7 +5,7 @@ import { VehiclePhoto } from "@/components/VehiclePhoto";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { Eye, MapPin } from "lucide-react";
-import { fmtDate, useApi } from "@/lib/api";
+import { fmtDate, rs, useApi } from "@/lib/api";
 import { cat, mapPath } from "@/lib/categories";
 import { catalogPath, crumbsFor } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
@@ -309,7 +309,8 @@ export default function Detail({ route, category, slug, dynamic }) {
 
   return (
     <article data-testid="detail-page">
-      <header className="wrap page-head head">
+      <header className="wrap page-head head"
+        style={!e.masked && e.image ? { "--scene": `url("${rs(e.image, 1280)}")` } : undefined}>
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
         <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
         <div className="flex items-start justify-between gap-3 mt-[calc(var(--u)*3)]"><h1 className={`${size} max-w-[18ch] min-w-0`} data-testid="detail-title">{e.name}</h1><TierBadge entity={e} large /></div>

@@ -5,7 +5,7 @@ import { useFavorites } from "@/lib/store";
 
 export const Mark = ({ onClick, testid = "header-home-link" }) => (
   <Link to="/" className="mark" aria-label="GTA VI Companion, unofficial — home" onClick={onClick} data-testid={testid}>
-    VI<small>Companion</small>
+    VI<small>ViceOS</small>
   </Link>
 );
 

@@ -1,6 +1,6 @@
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
-import { ArrowRight, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
+import { ArrowRight, ChevronDown, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
 import { fmtDate, rs, useApi } from "@/lib/api";
 import { CATS, SECTION_ICONS } from "@/lib/categories";
 import { catalogPath, tid, useManifest } from "@/lib/routes";
@@ -8,9 +8,6 @@ import { usePage } from "@/lib/page";
 import { StationButton } from "@/lib/audio";
 import { EntityCard } from "@/components/EntityCard";
 import { CountUp, Img, Rail, Reveal, SectionHead } from "@/components/kit";
-
-const HERO_SCREENSHOT = "vi_downloads_screenshots_jason_and_lucia_14";
-const HERO_SIZES = "(min-width: 1440px) 750px, (min-width: 1024px) 52vw, 94vw";
 
 const GROUPS = ["Database", "World", "Story", "Guides", "Media"];
 const TOOLS = [
@@ -23,50 +20,76 @@ const TOOLS = [
   ["/favorites", Heart, "Favorites", "Everything you have saved, in one place, without an account."],
 ];
 
+const posterSet = (path) => [640, 960, 1280, 1600, 1920, 2560]
+  .map(width => `${rs(path, width)} ${width}w`).join(", ");
+
 const Hero = ({ off, meta }) => {
-  const shot = off.gallery?.find((item) => item.officialMediaId === HERO_SCREENSHOT);
   const total = Object.values(meta.counts).reduce((a, b) => a + b, 0);
   const out = new Date(`${off.home.release}T00:00:00Z`) <= new Date();
   return (
-    <section className="home-hero home-hero--cover wrap" data-testid="home-hero">
-      <div className="home-hero__grid">
-        <div className="home-hero__art" data-testid="home-hero-art">
-          {shot ? (
-            <>
-              <img src={rs(shot.src, 1280)}
-                srcSet={[640, 768, 1024, 1440, 1920].map((width) => `${rs(shot.src, width)} ${width}w`).join(", ")}
-                sizes={HERO_SIZES} width={shot.mediaWidth} height={shot.mediaHeight}
-                alt="Lucia Caminos and Jason Duval together under blue and violet lights"
-                loading="eager" fetchPriority="high" decoding="async" />
-              <ReferenceLink href="https://www.rockstargames.com/VI/media/screenshots"
-                title={shot.mediaTitle} target="_blank" rel="noopener noreferrer" data-testid="home-hero-photo-source">
-                Rockstar Games · Jason and Lucia 14
-              </ReferenceLink>
-            </>
-          ) : <Img src={off.home.hero} w={1920} alt="Grand Theft Auto VI artwork" eager />}
-          <div className="home-hero__caption">
-            <h1 className="d1 home-hero__title">Welcome to <span>Vice City, Baby</span></h1>
+    <section className="premiere" data-testid="home-hero">
+      <div className="premiere__stage">
+        <picture data-testid="home-hero-art">
+          <source media="(min-aspect-ratio: 2/1)" sizes="86vw"
+            srcSet={posterSet("/VI/_next/static/media/poster_full.10y8e6nwjx9t5.jpg")} />
+          <source media="(min-aspect-ratio: 6/5)" sizes="86vw"
+            srcSet={posterSet("/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg")} />
+          <img src={rs(off.home.hero, 1024)} sizes="100vw"
+            srcSet={posterSet("/VI/_next/static/media/poster_full.02ig6s_80ei58.jpg")}
+            onError={event => {
+              const img = event.currentTarget;
+              if (!img.srcset) return;
+              img.parentElement.querySelectorAll("source").forEach(source => source.removeAttribute("srcset"));
+              img.removeAttribute("srcset");
+            }}
+            alt="Grand Theft Auto VI cover art with Jason and Lucia" fetchPriority="high" />
+        </picture>
+        <div className="premiere__bar" data-testid="home-hero-copy">
+          <div>
+            <h1>Welcome to Leonida</h1>
+            <p>Unofficial GTA VI companion</p>
+          </div>
+          <Link to="/map" className="btn" data-testid="hero-map-cta">Open Map <ArrowRight className="nudge" /></Link>
+          <div className="premiere__platforms" data-testid="home-release-info">
+            <strong>{off.home.platforms.join("  /  ")}</strong>
+            <p>{out ? "Released" : "Coming"} {fmtDate(off.home.release)}</p>
           </div>
         </div>
-        <div className="home-hero__copy" data-testid="home-hero-copy">
-          <p className="d4">Unofficial companion</p>
-          <p className="home-hero__lead" data-testid="home-hero-lead">Find places on the map, compare vehicles and track collectibles.</p>
-          <p className="home-hero__stats"><strong>{total.toLocaleString()}</strong> entries <span aria-hidden="true">·</span> <strong>{meta.pins.toLocaleString()}</strong> map pins</p>
-          <div className="home-actions">
-            <Link to="/map" className="btn" data-testid="hero-map-cta">Open the map <ArrowRight className="nudge" aria-hidden="true" /></Link>
-            <Link to="/garage/vehicles" className="btn btn--ghost" data-testid="hero-database-cta">Browse the database</Link>
-            <Link to="/gta6-statistics" className="btn btn--ghost" data-testid="hero-statistics-cta">GTA6 statistics</Link>
-          </div>
-          <div className="home-release" data-testid="home-release-info">
-            <span className="chip chip--on">{out ? "Released" : "Coming"} {fmtDate(off.home.release)}</span>
-            {off.home.platforms.map((p) => <span key={p} className="chip">{p}</span>)}
-            <span className="chip">{off.home.rating}</span>
-          </div>
+        <button type="button" className="premiere__next" aria-label="Explore Leonida"
+          onClick={() => document.getElementById("leonida-guide")?.scrollIntoView({ block: "start" })}>
+          <ChevronDown aria-hidden="true" />
+        </button>
+      </div>
+      <div className="wrap premiere__guide" id="leonida-guide">
+        <h2 className="d2">Explore Vice City</h2>
+        <p className="soft" data-testid="home-hero-lead">Find places on the map, compare vehicles and track collectibles.</p>
+        <div className="home-actions">
+          <Link to="/garage/vehicles" className="btn" data-testid="hero-database-cta">Browse the database</Link>
+          <Link to="/gta6-statistics" className="btn" data-testid="hero-statistics-cta">GTA6 statistics</Link>
         </div>
+        <p className="sm mute">{total.toLocaleString()} entries · {meta.pins.toLocaleString()} map pins</p>
+        <ReferenceLink href="https://www.rockstargames.com/VI/" data-testid="home-hero-photo-source">Cover art © Rockstar Games</ReferenceLink>
       </div>
     </section>
   );
 };
+
+const Features = ({ off }) => (
+  <nav className="wrap section story-tiles" aria-label="Explore Grand Theft Auto VI">
+    {[
+      ["/media", "Browse", "Media", off.home.cards?.media],
+      ["/more/characters", "Meet", "Characters", off.videos?.find(v => v.slug === "launch-trailer")?.thumb],
+      ["/locations/region", "Discover", "Leonida", off.home.cards?.leonida],
+    ].map(([path, label, title, art]) => (
+      <Link key={path} to={path}>
+        <Img src={art || off.home.hero} w={960} alt="" />
+        <span className="story-tiles__go"><ArrowRight aria-hidden="true" /></span>
+        <span className="d4">{label}</span>
+        <span className="d2">{title}</span>
+      </Link>
+    ))}
+  </nav>
+);
 
 const Figures = ({ meta }) => (
   <section className="wrap grid grid-cols-2 lg:grid-cols-4 gap-[calc(var(--u)*4)] pt-[calc(var(--u)*6)]" data-testid="home-figures">
@@ -256,7 +279,7 @@ export default function Home() {
   return (
     <div data-testid="home-page">
       <Hero off={off} meta={meta} />
-      <Figures meta={meta} />
+      <Features off={off} />
       <Synopsis home={off.home} />
       {chars && (
         <section className="section">
@@ -274,6 +297,7 @@ export default function Home() {
         </section>
       )}
       <MapPromo home={off.home} meta={meta} />
+      <Figures meta={meta} />
       <Database meta={meta} />
       <Radio stations={off.radio} />
       <Tools />
