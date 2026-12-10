@@ -52,3 +52,14 @@ test("complete catalogue collection includes pages beyond 300 and deduplicates r
   assert.deepEqual(requested,[1,2,3,4,5]);
   await assert.rejects(collectCatalogue(async()=>({pages:1}),"vehicles"));
 });
+
+test("manifest has no orphan parent, child or section references",()=>{
+ const paths=new Set(manifest.routes.map(r=>r.path));
+ const sectionIds=new Set(manifest.sections.map(s=>s.id));
+ for(const route of manifest.routes){
+   if(route.parent)assert.ok(paths.has(route.parent),route.path);
+   if(route.section)assert.ok(sectionIds.has(route.section),route.path);
+   for(const child of route.children||[])assert.ok(paths.has(child),child);
+ }
+ for(const section of manifest.sections)for(const path of section.routes)assert.ok(paths.has(path),path);
+});
