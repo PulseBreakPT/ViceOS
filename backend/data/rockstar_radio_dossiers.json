@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "afrobank-fm",
+    "official_heading": "AFROBANK FM",
+    "count": 31,
+    "story": "The credits pair Burna Boy with the on-air role of Burna. He is also listed as a recording artist on the station: “Giza” features Seyi Vibez. Palmsy is credited to Jay Donaldson.",
+    "examples": [
+      {
+        "song": "Giza",
+        "artist": "Burna Boy ft. Seyi Vibez"
+      },
+      {
+        "song": "Isaka (6am)",
+        "artist": "Ciza, Jazzwrld, Thukuthela"
+      }
+    ]
+  },
+  {
+    "slug": "back-country-radio",
+    "official_heading": "BACK COUNTRY RADIO",
+    "count": 24,
+    "story": "The two voices Rockstar highlights in its preview are Morgan Wallen as MW and Lana Del Rey as Delta Dawne. The credits also name Jeremy Dufrene as Mud Dog Mike. The music credits are a separate list; a hosting credit does not imply a song by that performer is played.",
+    "examples": [
+      {
+        "song": "The Fireman",
+        "artist": "George Strait"
+      },
+      {
+        "song": "Rhinestone Cowboy",
+        "artist": "Glen Campbell"
+      }
+    ]
+  },
+  {
+    "slug": "circoloco-records",
+    "official_heading": "CIRCOLOCO RECORDS RADIO",
+    "count": 27,
+    "story": "Seth Troxler and Antonio Carbonaro are the performers credited behind DJ Seth and DJ Antonio. The song list includes both the vocal ANOTR collaboration “Silver Lines” and Jimi Jules’s “Turbo Rosso”.",
+    "examples": [
+      {
+        "song": "Silver Lines",
+        "artist": "ANOTR ft. Emily Warren"
+      },
+      {
+        "song": "Turbo Rosso",
+        "artist": "Jimi Jules"
+      }
+    ]
+  },
+  {
+    "slug": "cocoteo-fm",
+    "official_heading": "COCOTEO FM",
+    "count": 30,
+    "story": "Bad Bunny is credited both as host El Martillo and for recordings in the station’s song list. RaiNao voices La Gata. The credits put “Otra Noche en Miami” alongside music by artists including CA7RIEL & Paco Amoroso.",
+    "examples": [
+      {
+        "song": "Otra Noche en Miami",
+        "artist": "Bad Bunny"
+      },
+      {
+        "song": "Dumbai",
+        "artist": "CA7RIEL & Paco Amoroso"
+      }
+    ]
+  },
+  {
+    "slug": "dirty-south-classics",
+    "official_heading": "DIRTY SOUTH CLASSICS",
+    "count": 39,
+    "story": "Trick Daddy and Trina are credited as themselves. Dirty South Classics has a separate credits heading for The Tap In; the station song count here comes from the Songs list, not the talk segment.",
+    "examples": [
+      {
+        "song": "No Lie",
+        "artist": "2 Chainz, Drake"
+      },
+      {
+        "song": "Bling Bling",
+        "artist": "B.G. ft. Hot Boys & Big Tymers"
+      }
+    ]
+  },
+  {
+    "slug": "flash-fm",
+    "official_heading": "FLASH FM",
+    "count": 80,
+    "story": "Robyn and Alex Consani are credited as themselves. The programme’s pop span includes Addison Rae and Billie Eilish, beyond the three tracks Rockstar samples on the preview page.",
+    "examples": [
+      {
+        "song": "Fame is a Gun",
+        "artist": "Addison Rae"
+      },
+      {
+        "song": "LUNCH",
+        "artist": "Billie Eilish"
+      }
+    ]
+  },
+  {
+    "slug": "the-chamber",
+    "official_heading": "THE CHAMBER 106.6",
+    "count": 22,
+    "story": "Kerry King and Tom Araya perform DJ Kerry and DJ Tom. Brian Posehn is also listed in the full credits as Big Fan Brian, alongside the two hosts in Rockstar’s shorter preview. The credits name the station The Chamber 106.6.",
+    "examples": [
+      {
+        "song": "I Am the Law",
+        "artist": "Anthrax"
+      },
+      {
+        "song": "The Trooper",
+        "artist": "Iron Maiden"
+      }
+    ]
+  }
+]

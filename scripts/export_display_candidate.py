@@ -82,6 +82,8 @@ def write_base(out):
     aliases = prepare_dives(pins)
     from top_fun_trials import apply_top_fun_pins
     apply_top_fun_pins(pins)
+    from listening_dossiers import add_playlist_notes
+    add_playlist_notes(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -158,6 +160,8 @@ def prepare(out):
     add_dive_sections(dossiers)
     from top_fun_trials import add_top_fun_editorial
     add_top_fun_editorial(dossiers)
+    from listening_dossiers import add_listening_editorial
+    add_listening_editorial(dossiers, read(out, "official")["radio"])
     write(out, "records", dossiers)
 
 
