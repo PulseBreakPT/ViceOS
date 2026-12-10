@@ -315,7 +315,7 @@
 }
 #main :is(.head__title, [data-testid="detail-title"]) {
   overflow-wrap: anywhere;
-  max-inline-size: 100%;
+  max-inline-size: min(100%, 18ch);
 }
 #main .crumbs > span { min-inline-size: 0; max-inline-size: 100%; }
 #main .crumbs > span > :last-child { min-inline-size: 0; overflow-wrap: anywhere; }
