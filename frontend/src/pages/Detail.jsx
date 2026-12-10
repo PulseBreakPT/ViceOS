@@ -315,7 +315,8 @@ export default function Detail({ route, category, slug, dynamic }) {
   return (
     <article data-testid="detail-page">
       <header className={`wrap page-head head${pageBanner ? " official-media-head" : ""}`}
-        style={pageBanner ? { "--scene": `url("${rs(pageBanner, 1600)}")` } : undefined}>
+        data-banner={pageBanner || undefined}
+        style={pageBanner ? { "--scene": `url("${rs(pageBanner, 1600)}")`, "--scene-small": `url("${rs(pageBanner, 960)}")` } : undefined}>
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
         <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
         <div className="flex items-start justify-between gap-3 mt-[calc(var(--u)*3)]"><h1 className={`${size} max-w-[18ch] min-w-0`} data-testid="detail-title">{e.name}</h1><TierBadge entity={e} large /></div>
