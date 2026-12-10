@@ -15,7 +15,7 @@ const read = (key, def) => {
 };
 const write = (key, value) => {
   cache[key] = value;
-  localStorage.setItem(key, JSON.stringify(value));
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* preserve in-memory state when storage is unavailable */ }
   listeners.forEach((l) => l());
 };
 const subscribe = (l) => {
