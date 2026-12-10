@@ -1,0 +1,328 @@
+[
+  {
+    "name": "Emotion 98.3",
+    "slug": "emotion-98-3",
+    "songs": 35,
+    "hosts": [
+      {
+        "performer": "Doug Stanhope",
+        "role": "Doug Van Dyke"
+      }
+    ],
+    "examples": [
+      {
+        "title": "All Out of Love",
+        "credit": "Air Supply"
+      },
+      {
+        "title": "The Way It Is",
+        "credit": "Bruce Hornsby And The Range"
+      }
+    ]
+  },
+  {
+    "name": "Gloriana Blues Radio",
+    "slug": "gloriana-blues-radio",
+    "songs": 23,
+    "hosts": [
+      {
+        "performer": "Buddy Guy",
+        "role": "DJ Buddy"
+      },
+      {
+        "performer": "Keith Richards",
+        "role": "DJ Keith"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Chains and Things",
+        "credit": "B.B. King"
+      },
+      {
+        "title": "Stone Crazy",
+        "credit": "Buddy Guy"
+      }
+    ]
+  },
+  {
+    "name": "Honey FM",
+    "slug": "honey-fm",
+    "songs": 52,
+    "hosts": [
+      {
+        "performer": "Chilli",
+        "role": "Herself"
+      },
+      {
+        "performer": "T-Boz",
+        "role": "Herself"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Whip Appeal",
+        "credit": "Babyface"
+      },
+      {
+        "title": "Hit 'Em up Style (Oops!)",
+        "credit": "Blu Cantrell"
+      }
+    ]
+  },
+  {
+    "name": "Kaleidoscope FM",
+    "slug": "kaleidoscope-fm",
+    "songs": 18,
+    "hosts": [
+      {
+        "performer": "Jeremy Irons",
+        "role": "DJ Dicky"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Say It Right",
+        "credit": "Alim Qasimov, Fargana Qasimova"
+      },
+      {
+        "title": "Al Zman Saib",
+        "credit": "Fadoul"
+      }
+    ]
+  },
+  {
+    "name": "Leonida Jazz Radio",
+    "slug": "leonida-jazz-radio",
+    "songs": 36,
+    "hosts": [
+      {
+        "performer": "Randy Brecker",
+        "role": "DJ Randy"
+      },
+      {
+        "performer": "Stanley Clarke",
+        "role": "DJ Stanley"
+      }
+    ],
+    "examples": [
+      {
+        "title": "WHATUP",
+        "credit": "DOMi & JD BECK"
+      },
+      {
+        "title": "Rye Lane Shuffle",
+        "credit": "Moses Boyd"
+      }
+    ]
+  },
+  {
+    "name": "Radio La Ola",
+    "slug": "radio-la-ola",
+    "songs": 25,
+    "hosts": [
+      {
+        "performer": "Emilio Estefan",
+        "role": "Emilio"
+      },
+      {
+        "performer": "Gloria Estefan",
+        "role": "Gloria"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Descarga Cubana",
+        "credit": "Cachao"
+      },
+      {
+        "title": "Bemba Colorá",
+        "credit": "Celia Cruz"
+      }
+    ]
+  },
+  {
+    "name": "Radio On-U",
+    "slug": "radio-on-u",
+    "songs": 16,
+    "hosts": [
+      {
+        "performer": "Adrian Sherwood",
+        "role": "Himself"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Dub Inspector",
+        "credit": "Adrian Sherwood"
+      },
+      {
+        "title": "Frontline Dub",
+        "credit": "Creation Rebel"
+      }
+    ]
+  },
+  {
+    "name": "Stockyard FM",
+    "slug": "stockyard-fm",
+    "songs": 37,
+    "hosts": [
+      {
+        "performer": "The Dare",
+        "role": "Harrison"
+      },
+      {
+        "performer": "PinkPantheress",
+        "role": "Victoria"
+      }
+    ],
+    "examples": [
+      {
+        "title": "All U Writers",
+        "credit": "!!!"
+      },
+      {
+        "title": "Never Come Back",
+        "credit": "Caribou"
+      }
+    ]
+  },
+  {
+    "name": "Symphony FM",
+    "slug": "symphony-fm",
+    "songs": 16,
+    "hosts": [
+      {
+        "performer": "Yuja Wang",
+        "role": "Yuja"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Symphony No. 7 in A Major, Op. 92: II. Allegretto",
+        "credit": "Composer: Ludwig van Beethoven"
+      },
+      {
+        "title": "Mass in B Minor, BWV 232: Sanctus",
+        "credit": "Composer: Johann Sebastian Bach"
+      }
+    ]
+  },
+  {
+    "name": "The Vault Radio",
+    "slug": "the-vault-radio",
+    "songs": 24,
+    "hosts": [
+      {
+        "performer": "DJ Pretzel",
+        "role": "Himself"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Nothing But You (DJ Tennis Remix)",
+        "credit": "Bob Moses"
+      },
+      {
+        "title": "Trippy Yeah",
+        "credit": "Jimi Jules & Black Coffee"
+      }
+    ]
+  },
+  {
+    "name": "Vice City Rap Radio",
+    "slug": "vice-city-rap-radio",
+    "songs": 25,
+    "hosts": [
+      {
+        "performer": "JT",
+        "role": "DJ JT"
+      },
+      {
+        "performer": "DJ Stevie J",
+        "role": "DJ Stevie"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Players",
+        "credit": "Coi Leray"
+      },
+      {
+        "title": "BILLS PAID",
+        "credit": "DJ Khaled ft. Latto & City Girls"
+      }
+    ]
+  },
+  {
+    "name": "Vice City FM",
+    "slug": "vice-city-fm",
+    "songs": 71,
+    "hosts": [
+      {
+        "performer": "\"Weird Al\" Yankovic",
+        "role": "DJ Al"
+      },
+      {
+        "performer": "Brigitte Nielsen",
+        "role": "Madame Brigitte"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Vanity Kills",
+        "credit": "ABC"
+      },
+      {
+        "title": "Imagination",
+        "credit": "Belouis Some"
+      }
+    ]
+  },
+  {
+    "name": "V-Rock",
+    "slug": "v-rock",
+    "songs": 70,
+    "hosts": [
+      {
+        "performer": "Lindsey Buckingham",
+        "role": "The Buck"
+      },
+      {
+        "performer": "Michael McDonald",
+        "role": "Skipper McD"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Sin City",
+        "credit": "AC/DC"
+      },
+      {
+        "title": "Livin' On The Edge",
+        "credit": "Aerosmith"
+      }
+    ]
+  },
+  {
+    "name": "Worldwide FM",
+    "slug": "worldwide-fm",
+    "songs": 41,
+    "hosts": [
+      {
+        "performer": "Gilles Peterson",
+        "role": "Himself"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Skhaftin' Saka Fonque",
+        "credit": "Atmos Blaq"
+      },
+      {
+        "title": "Hold Tight",
+        "credit": "Change"
+      }
+    ]
+  }
+]

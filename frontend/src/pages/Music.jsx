@@ -126,9 +126,16 @@ export default function Music({ route }) {
         {page?.radio_credits?.sections?.length > 0 && (
           <section className="section" aria-label="More radio from the game credits" data-testid="music-radio-credits">
             <SectionHead title="More radio from the game credits" id="music-radio-credits" />
-            <p className="body soft max-w-[62ch]">The previews above cover selected stations. This guide covers {page.radio_credits.sections.length} more music programmes and stations listed in the game credits, including two poster unlocks. It does not host their recordings.</p>
+            <p className="body soft max-w-[62ch]">The previews above cover selected stations. Browse the rest of the credited stations for hosts and selected tracks. The Sniper of La Perle is an on-demand programme, not another station on the dial.</p>
+            {page.credited_station_links?.length > 0 && (
+              <nav className="flex flex-wrap gap-2 my-4" aria-label="Credited station dossiers">
+                {page.credited_station_links.map(s => (
+                  <Link key={s.slug} className="chip" to={`/more/radio/${s.slug}`}>{s.name}</Link>
+                ))}
+              </nav>
+            )}
             <details className="rec-fold">
-              <summary><span className="font-medium flex-1">Explore credited radio</span><ChevronDown aria-hidden="true" /></summary>
+              <summary><span className="font-medium flex-1">The Sniper of La Perle</span><ChevronDown aria-hidden="true" /></summary>
               <RecordSections rec={page.radio_credits} />
             </details>
           </section>

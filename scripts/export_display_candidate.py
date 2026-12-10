@@ -62,6 +62,8 @@ def write_base(out):
     add_shop_editorial(dossiers)
     from listening_dossiers import add_station_editorial
     add_station_editorial(dossiers, official["radio"])
+    from credited_radio import add_credited_radio
+    add_credited_radio(dossiers, official["radio"])
     ents, _, meta, _ = catalog.assemble(base, pins, kinds, official, dossiers)
     if any(gta_town_primary(row) for row in ents):
         raise ValueError("GTA Town catalogue payload in display bootstrap")
@@ -102,6 +104,9 @@ def write_base(out):
     pages = {}
     for route in manifest["routes"]:
         doc = sitemap.load_page(route)
+        if route["path"] == "/music":
+            from credited_radio import publish_credited_radio_index
+            publish_credited_radio_index(doc)
         doc.pop("record_template", None)
         doc["records"] = [row for row in doc.get("records", []) if not gta_town_primary(row)]
         if route.get("rkey"):

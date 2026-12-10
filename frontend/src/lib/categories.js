@@ -36,7 +36,7 @@ export const CATS = {
   challenges: { label: "Challenges", one: "Challenge", group: "Guides", theme: "green", icon: Target, layout: "rows", dock: "category", spoilers: true, blurb: "Every in-game challenge and what it asks for.", facets: [["category", "Category"], ["difficulty", "Difficulty"]] },
   guides: { label: "Guides", one: "Guide", group: "Guides", theme: "indigo", icon: BookOpen, layout: "rows", blurb: "Short, sourced explainers built from the database.", facets: [] },
 
-  radio: { label: "Radio Stations", one: "Radio station", group: "Media", theme: "plum", icon: Radio, layout: "media", partial: "Rockstar has featured seven stations so far. The rest of the dial is not yet catalogued here.", blurb: "The stations Rockstar has featured, with hosts and preview tracks.", facets: [["genre", "Genre"]] },
+  radio: { label: "Radio Stations", one: "Radio station", group: "Media", theme: "plum", icon: Radio, layout: "media", partial: "Only stations verified in Rockstar’s music credits or official previews are listed.", blurb: "Rockstar-credited stations, hosts and available official previews.", facets: [["genre", "Genre"]] },
   news: { label: "News", one: "News", group: "Media", theme: "indigo", icon: Newspaper, layout: "media", blurb: "Official Rockstar Newswire posts.", facets: [] },
 };
 

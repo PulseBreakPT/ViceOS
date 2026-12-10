@@ -134,7 +134,7 @@ r("/more/characters", "Characters", "story", "catalog", "The people of Leonida, 
 sheet("/story/relationships", "Character Relationships", "story", "story", "Who knows whom, and how.", fields=["Character", "Connected to", "Relationship"], related=["/more/characters"], spoiler=True)
 sheet("/story/endings", "Endings", "story", "story", "How the story can end. Spoilers stay hidden until you ask for them.", fields=["Requirement", "Outcome"], spoiler=True, src="/track/endings")
 sheet("/story/epilogues", "Epilogues", "story", "story", "What opens up after the credits.", fields=["Unlocks", "Requirement"], spoiler=True, src="/guides/after-the-story")
-r("/more/radio", "Radio Stations", "story", "catalog", "The stations Rockstar has featured, with hosts and preview tracks.", entity="radio")
+r("/more/radio", "Radio Stations", "story", "catalog", "Browse stations credited by Rockstar. Play official samples where a preview is available.", entity="radio")
 r("/music", "Soundtracks", "story", "music", "Station previews, the album tracklist and the original score.")
 r("/music/songs", "Songs", "story", "songs", "Every track on the official album and in the radio previews.", mode="songs")
 r("/music/artists", "Artists", "story", "songs", "The artists credited on the album, the score and the radio previews.", mode="artists")
