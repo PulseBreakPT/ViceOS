@@ -1,0 +1,450 @@
+[
+  {
+    "key": "clothing",
+    "slug": "aline-s-thrift-store-clothing-068",
+    "name": "Aline’s Thrift Store",
+    "kicker": null,
+    "summary": "Aline’s is the thrift stop in La Perle. Its documented selection includes worn footwear, not just secondhand tops.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Look beyond the clothing racks",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "GTA Town records weathered versions of Eris shoes at Aline’s alongside clothes, including a Hawaiian shirt. For a worn-in look the thrift counter is a different starting point from a dedicated footwear chain. Look for the La Perle shop rather than treating Aline’s as a chain throughout Vice City."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Aline’s Thrift Store",
+        "url": "https://gtatown.com/style/stores/aline-s-thrift-store"
+      },
+      {
+        "name": "GTA Town: La Perle clothing marker",
+        "url": "https://gtatown.com/locations/clothing-la-perle-oclothing068"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "bargain-world-clothing-070",
+    "name": "Bargain World",
+    "kicker": null,
+    "summary": "Bargain World gives Lucia a budget clothing stop in Port Gellhorn before a trip to Vice City.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "What to buy early",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "GTA Town points to low-cost jeans and track shorts and documents early access for Lucia in Chapter 2. That makes this a practical first shop for ordinary separates. If a guide points you to a Vice City fashion chain instead, Bargain World is the local alternative in Port Gellhorn, not another branch of that chain."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Bargain World",
+        "url": "https://gtatown.com/style/stores/bargain-world"
+      },
+      {
+        "name": "GTA Town: Chapter 2 access and low-cost racks",
+        "url": "https://gtatown.com/guides/best-clothing-stores"
+      },
+      {
+        "name": "Grand Theft Guides: linked footage of Lucia's Bargain World rack",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "de-luge-swimwear-clothing-061",
+    "name": "De’luge Swimwear",
+    "kicker": null,
+    "summary": "De’luge in Vice Beach is a specialist swimwear stop; head there for beach pieces rather than expecting streetwear stock.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Shop for the swimwear pieces",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "GTA Town singles out bikinis among the De’luge selection, and the linked shop footage shows a visit to De’luge specifically, not a generic souvenir store. It is the stronger starting point if swimwear is what you came for; use a different shop for the rest of the outfit if the rack does not cover it."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: De’luge swimwear recommendation",
+        "url": "https://gtatown.com/guides/best-clothing-stores"
+      },
+      {
+        "name": "Grand Theft Guides: linked De’luge footage",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "donnie-s-aviators-clothing-077",
+    "name": "Donnie's Aviators",
+    "kicker": null,
+    "summary": "Donnie's Aviators are a pickup inside his Key Lento trailer, not an item to buy at a clothes shop.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Look by the bathroom mirror",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "During Don Gone in Chapter 1, check the shelf near the round bathroom mirror while Jason is packing the trailer. The Sunglasses interaction is separate from the packing objective: use it before carrying the bag out. This is not the Donnie hat pickup in the Watson Bay pig enclosure, and a later free-roam visit is not a verified substitute."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Magic Game World: trailer pickup walkthrough",
+        "url": "https://www.magicgameworld.com/gta-6-donnies-hat-aviators-pig-pen-trailer/"
+      },
+      {
+        "name": "Informant: Key Lento trailer pin",
+        "url": "https://map.informant.gg/places/donnies-aviators"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "dr-froogal-clothing-069",
+    "name": "Dr Froogal",
+    "kicker": null,
+    "summary": "Dr Froogal is the Vice City thrift shop to compare when you are specifically looking for vintage denim.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "The denim stop, not the cheapest basics",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "GTA Town flags vintage denim jackets here and notes that the shop runs dearer than its low-cost thrift picks. If cost is the main constraint, compare Hamlet or Bargain World first; if a denim outer layer is the point of the stop, check Dr Froogal before buying the first inexpensive top elsewhere."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Dr Froogal",
+        "url": "https://gtatown.com/style/stores/dr-froogal"
+      },
+      {
+        "name": "GTA Town: thrift shop comparison",
+        "url": "https://gtatown.com/guides/best-clothing-stores"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "drip-drops-clothing-012",
+    "name": "Drip Drops",
+    "kicker": null,
+    "summary": "Drip Drops mixes graphic streetwear with pieces you can use separately, including caps and track trousers.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "A cap or track trousers, not just a set",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The shop's documented racks include Drip Drops caps and track trousers. GTA Town's examples show the cap in a Lucia outfit and the track trousers in a Jason outfit. They are useful leads if you are shopping for one piece rather than trying to recreate either full look."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Drip Drops clothing and example outfits",
+        "url": "https://gtatown.com/style/stores/drip-drops"
+      },
+      {
+        "name": "Grand Theft Guides: streetwear store coverage",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "hamlet-thrift-clothing-067",
+    "name": "Hamlet Thrift",
+    "kicker": null,
+    "summary": "Hamlet Thrift is a budget wardrobe stop in Hamlet, with inexpensive tees and jackets listed by community guides.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Try Hamlet for a modest wardrobe refresh",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Start with the T-shirts if you only need one inexpensive change, or browse jackets before leaving town. GTA Town treats Hamlet Thrift as a low-cost option and distinguishes it from the pricier vintage denim at Dr Froogal. The linked shop footage is a Lucia visit; prices or available combinations on another character are not assumed here."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Hamlet Thrift rack",
+        "url": "https://gtatown.com/style/stores/hamlet-thrift"
+      },
+      {
+        "name": "GTA Town: budget shop comparison",
+        "url": "https://gtatown.com/guides/best-clothing-stores"
+      },
+      {
+        "name": "Grand Theft Guides: linked Hamlet shop footage",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "nola-capri-clothing-033",
+    "name": "Nola - Capri",
+    "kicker": null,
+    "summary": "The Capri Nola is a formalwear stop, with a recorded shop visit from Lucia's side of the wardrobe.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "What to check in Capri",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Use the Capri branch for a dressier outfit when you are already in town. GTA Town describes Nola as more evening-oriented than straightforward business tailoring. The linked footage index identifies a Lucia visit specifically at Capri, so check the character's own rack rather than assuming the same item options on both characters."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Nola branches and clothing",
+        "url": "https://gtatown.com/style/stores/nola"
+      },
+      {
+        "name": "GTA Town: Nola in the clothing guide",
+        "url": "https://gtatown.com/guides/best-clothing-stores"
+      },
+      {
+        "name": "Grand Theft Guides: linked Capri shop footage",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "snakeskin-bucket-hat-clothing-079",
+    "name": "Snakeskin Bucket Hat",
+    "kicker": null,
+    "summary": "The Snakeskin Bucket Hat is a free world pickup in the Watson Bay area, separate from Donnie's hat.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Use the hanging skins as the landmark",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Find the wooden shelter with pale python skins hanging overhead. Check the table inside for the hat. The shelter and the pig enclosure are two different pickups, so do not mark your Snakeskin Bucket Hat found just because you collected Donnie's hat nearby."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA After Dark: Watson Bay shelter walkthrough",
+        "url": "https://gtaafterdark.com/guides/clothing-079/"
+      },
+      {
+        "name": "Informant: Snakeskin Bucket Hat pin",
+        "url": "https://map.informant.gg/places/snakeskin-bucket-hat"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "suburban-clothing-010",
+    "name": "Suburban",
+    "kicker": null,
+    "summary": "Suburban is a Downtown Vice City stop for streetwear, rather than a chain to look for around the beach malls.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "A Downtown wardrobe stop",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The Downtown branch is the one to look for if you want Suburban's streetwear. The shop footage includes Jason's stock menu. Check the shoes and accessories alongside the clothing rather than assuming it is only a rack of tees. If you have been browsing the beach chains, use the Downtown marker for this one."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Suburban",
+        "url": "https://gtatown.com/style/stores/suburban"
+      },
+      {
+        "name": "Grand Theft Guides: store footage and catalogues",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "the-wonder-whale-clothing-044",
+    "name": "The Wonder Whale",
+    "kicker": null,
+    "summary": "This Key Lento souvenir shop is worth visiting for wearable Leonida souvenirs, not just generic beach clothes.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "What stands out on the racks",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The documented stock includes a Leonida-map T-shirt dress and a shell-print dress alongside shorts and swimwear. Treat the shop as a Key Lento wardrobe stop in its own right; the similarly named picnic area is a separate map entry, not a second clothing counter."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Wonder Whale rack and Key Lento location",
+        "url": "https://gtatown.com/style/stores/wonder-whale"
+      },
+      {
+        "name": "Grand Theft Guides: linked Wonder Whale shop footage",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  },
+  {
+    "key": "clothing",
+    "slug": "urban-legendz-clothing-011",
+    "name": "Urban Legendz",
+    "kicker": null,
+    "summary": "Urban Legendz is the Vice City clothing stop to check when you want the graphic top to do the work in an outfit.",
+    "status": "community",
+    "checked": "2026-12-10",
+    "source": {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    "metrics": [],
+    "sections": [
+      {
+        "title": "Build around the graphics",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "GTA Town documents graphic T-shirts, cropped tops and sweatshirts as well as track trousers. Start with the top when building an outfit here; the shop is a different proposition from a formalwear stop such as Nola, even when both sit in the clothing filter."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GTA Town: Urban Legendz",
+        "url": "https://gtatown.com/style/stores/urban-legendz"
+      },
+      {
+        "name": "GTA Town: clothing guide, everyday and streetwear",
+        "url": "https://gtatown.com/guides/best-clothing-stores"
+      },
+      {
+        "name": "Grand Theft Guides: streetwear store coverage",
+        "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      }
+    ]
+  }
+]
