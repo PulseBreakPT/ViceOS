@@ -1,0 +1,230 @@
+[
+  {
+    "id": "helipad-003",
+    "name": "Key Lento Fire Station Helipad",
+    "chart": 0,
+    "note": "The Key Lento fire station pad is an open concrete square beside the water. A yellow H sits inside two rings, with trees and the distant skyline behind it."
+  },
+  {
+    "id": "helipad-004",
+    "name": "Tesqueta Police Station Helipad (1)",
+    "chart": 52,
+    "note": "The western of the two southern police-station markers is on the long, flat rooftop with a pale stripe between the rooftop units. It is not the raised white deck at the next marker."
+  },
+  {
+    "id": "helipad-005",
+    "name": "Tesqueta Police Station Helipad (2)",
+    "chart": 52,
+    "note": "The eastern marker in the southern police-station pair is the elevated white platform with a red ring. The reference shows stairs and ventilation fans at the base of the platform."
+  },
+  {
+    "id": "helipad-006",
+    "name": "Vice Beach Police Station Helipad",
+    "chart": 50,
+    "note": "The northern of the two points in the Ocean Beach map reference is on the inland street grid. The Vice Beach police roof is distinct from the beachfront point near the island’s southern end."
+  },
+  {
+    "id": "helipad-007",
+    "name": "Rockridge Hospital Helipad",
+    "chart": 48,
+    "note": "Look east of the large stadium and its parking area. The Rockridge hospital rooftop is marked by a vivid red deck with large white markings."
+  },
+  {
+    "id": "helipad-008",
+    "name": "Port Gellhorn Helipad",
+    "chart": 0,
+    "note": "The marked pad in Port Gellhorn is at ground level. The night reference shows a circular landing mark bordered by red lights; it is separate from the Coast Guard site farther south."
+  },
+  {
+    "id": "helipad-013",
+    "name": "Maroon Key Helipad",
+    "chart": 0,
+    "note": "The Maroon Key reference shows an open, low concrete landing area, not a city rooftop. The capture identifies the setting, not a guaranteed helicopter spawn."
+  },
+  {
+    "id": "helipad-019",
+    "name": "Helipad: Lummox County",
+    "chart": 0,
+    "note": "The first Lummox County marker is the eastern one. The overhead night reference shows a compact circular pad with green lights among trees and nearby structures."
+  },
+  {
+    "id": "helipad-020",
+    "name": "Helipad: Lummox County #2",
+    "chart": 0,
+    "note": "The second Lummox County marker is farther northwest. Its ground-level reference shows a circular landing mark with red perimeter lights near a wooded site."
+  },
+  {
+    "id": "helipad-021",
+    "name": "Helipad: Dalton Island",
+    "chart": 50,
+    "note": "This is the southern, beachfront circle in the Ocean Beach reference. Use the end of Vice Beach on the map rather than either of the pads on Dalton Island proper."
+  },
+  {
+    "id": "helipad-022",
+    "name": "Helipad: Washington Beach",
+    "chart": 51,
+    "note": "The mid-beach circle is on the inland side of the Washington Beach coastal strip, south of the two northern circles. The rooftop reference shows a circular deck with low railings."
+  },
+  {
+    "id": "helipad-023",
+    "name": "Helipad: Washington Beach #2",
+    "chart": 51,
+    "note": "This is the middle point of the three upper mainland circles in the Washington Beach image, just inland of the coast and near the junction south of the narrow peninsula."
+  },
+  {
+    "id": "helipad-024",
+    "name": "Helipad: Washington Beach #3",
+    "chart": 51,
+    "note": "The northernmost circle in the Washington Beach image lies inland of the sand at the tapered end of the peninsula. The next circle is farther southeast along the same coastal strip."
+  },
+  {
+    "id": "helipad-025",
+    "name": "Helipad: Crosstown",
+    "chart": 49,
+    "note": "The western of the two Crosstown circles is in the block immediately north of the large east–west interchange. Check this side of the block separately from the eastern roof."
+  },
+  {
+    "id": "helipad-026",
+    "name": "Helipad: Crosstown #2",
+    "chart": 49,
+    "note": "The eastern Crosstown circle is on the same row as the western one, one block edge closer to the waterfront. The reference marks the two as separate rooftops."
+  },
+  {
+    "id": "helipad-027",
+    "name": "Helipad: Downtown",
+    "chart": 47,
+    "note": "The northernmost Downtown circle is just below the bridge approach, near the upper edge of the reference. It is not part of the three-roof row farther south."
+  },
+  {
+    "id": "helipad-028",
+    "name": "Helipad: Downtown #2",
+    "chart": 47,
+    "note": "The western rooftop in the northern pair sits immediately east of the north–south expressway. The next marked roof is at almost the same latitude, farther into the street grid."
+  },
+  {
+    "id": "helipad-029",
+    "name": "Helipad: Downtown #3",
+    "chart": 47,
+    "note": "The eastern rooftop in the northern pair is beyond the pad by the expressway. It is the only marked companion at that latitude in the Downtown reference."
+  },
+  {
+    "id": "helipad-030",
+    "name": "Helipad: Little Cuba",
+    "chart": 47,
+    "note": "Follow the row of western map points south from the northern pair. This is the intermediate roof before the two aligned Little Cuba markers farther south."
+  },
+  {
+    "id": "helipad-031",
+    "name": "Helipad: Little Cuba #2",
+    "chart": 47,
+    "note": "This circle is the western member of the southern Little Cuba pair, one block in from the curving expressway. The other roof is east and slightly south."
+  },
+  {
+    "id": "helipad-032",
+    "name": "Helipad: Little Cuba #3",
+    "chart": 47,
+    "note": "The eastern roof in the Little Cuba pair is on the same row as the next Downtown waterfront circle. It is farther inland than the three tightly stacked waterfront roofs."
+  },
+  {
+    "id": "helipad-033",
+    "name": "Helipad: Downtown #4",
+    "chart": 47,
+    "note": "This is the uppermost of the three circles on the same north–south line just inland of the Downtown waterfront. Use its position before the road turns toward the inlet."
+  },
+  {
+    "id": "helipad-034",
+    "name": "Helipad: Vice City",
+    "chart": 47,
+    "note": "The middle of the three waterfront circles corresponds to a square platform with metal-grate access in the reference photo. Do not combine it with the rooftops immediately north and south."
+  },
+  {
+    "id": "helipad-035",
+    "name": "Helipad: Vice City #2",
+    "chart": 47,
+    "note": "This is the lowest circle in the tightly stacked waterfront trio, nearest the small inlet to its south. The circle across the water belongs to a different block."
+  },
+  {
+    "id": "helipad-036",
+    "name": "Helipad: Salton",
+    "chart": 47,
+    "note": "The Salton point is the isolated inland circle on the west side of the water crossing, south of the Little Cuba pair. It is not one of the two roofs by the shore farther east."
+  },
+  {
+    "id": "helipad-037",
+    "name": "Helipad: Vice-Dale County",
+    "chart": 47,
+    "note": "The southwestern of the two coastal circles below the crossing is set slightly inland. Its photo shows a round raised deck reached by a metal stair and walkway."
+  },
+  {
+    "id": "helipad-038",
+    "name": "Helipad: Vice-Dale County #2",
+    "chart": 47,
+    "note": "The eastern of the two circles below the crossing is on the promontory nearer the water. The photo shows a raised square deck with a red outline and short stairs."
+  },
+  {
+    "id": "helipad-039",
+    "name": "Helipad: Tequesta",
+    "chart": 52,
+    "note": "This circle sits inland, west of the Tequesta waterfront cluster and south of the east–west road. In the reference it is the leftmost marked roof on that middle row."
+  },
+  {
+    "id": "helipad-040",
+    "name": "Helipad: Vice-Dale County #3",
+    "chart": 52,
+    "note": "The northwestern point of the compact Tequesta waterfront group is set back from the shore. In the reference its nearest marked neighbour is due east, not the roof to its southeast."
+  },
+  {
+    "id": "helipad-041",
+    "name": "Helipad: Vice-Dale County #4",
+    "chart": 52,
+    "note": "The northern of the close pair nearest the waterfront sits in line with a pad farther west. The night reference shows the roof edge ringed with red lights."
+  },
+  {
+    "id": "helipad-042",
+    "name": "Helipad: Vice-Dale County #5",
+    "chart": 52,
+    "note": "The southern of the tightly paired circles beside the Tequesta shoreline is slightly east of the northern one. The inland circle at the same latitude is a separate roof."
+  },
+  {
+    "id": "helipad-043",
+    "name": "Helipad: Tequesta #2",
+    "chart": 52,
+    "note": "The inland circle below the upper waterfront group is on a low, flat roof with a marked edge and a stair rail. A taller dark building rises beside the deck in the photo."
+  },
+  {
+    "id": "helipad-044",
+    "name": "Helipad: Tequesta #3",
+    "chart": 52,
+    "note": "The eastern of the two middle circles is nearer the water. Its photo shows a raised white deck with a red ring, reached from a lower roof by a staircase."
+  },
+  {
+    "id": "helipad-045",
+    "name": "Helipad: Tequesta #4",
+    "chart": 52,
+    "note": "The upper roof in the pair south of the east–west bridge approach has a pale platform, a yellow ring and a dark glass building along its back edge."
+  },
+  {
+    "id": "helipad-046",
+    "name": "Helipad: Tequesta #5",
+    "chart": 52,
+    "note": "The lower roof in the pair south of the bridge approach is near the curving shoreline. The upper roof is just northwest on a different block."
+  },
+  {
+    "id": "helipad-047",
+    "name": "Helipad: Tequesta #6",
+    "chart": 52,
+    "note": "This western Tequesta circle is inland of the two shoreline roofs and north of the police pair. Its reference photo shows a low, dark platform bordered by a white line."
+  },
+  {
+    "id": "helipad-048",
+    "name": "Helipad: Port Vice City",
+    "chart": 46,
+    "note": "The northwestern circle in the Tequesta Retreat inset is on the taller block toward the island interior. The photo shows a round raised platform with a perimeter walkway."
+  },
+  {
+    "id": "helipad-049",
+    "name": "Helipad: Gloriana Key",
+    "chart": 46,
+    "note": "The southeastern circle in the Tequesta Retreat inset is nearer the water. It marks a second round rooftop deck, distinct from the northwestern one on the same island."
+  }
+]
