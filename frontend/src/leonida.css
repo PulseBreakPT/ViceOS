@@ -275,3 +275,31 @@
   .head.official-media-head [data-testid="detail-lead"] { color: CanvasText; text-shadow: none; }
   .head .crumbs a { color: LinkText; text-decoration: underline; }
 }
+
+/* Readability contract: non-banner dossiers have no image veil; decorative
+   overlays stay behind content, and article copy never inherits a dim tint. */
+.head.page-head:not(.official-media-head)::before { content: none; }
+#main { position: relative; z-index: 1; }
+#main .body.soft, #main .prose p, #main [data-testid="detail-lead"] {
+  color: var(--t-100);
+}
+#main .textlink {
+  color: var(--t-100);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-2);
+  text-underline-offset: .2em;
+}
+#main .textlink:hover, #main .textlink:focus-visible { color: var(--cream); }
+#main .sec-head h2 { color: var(--t-100); }
+@supports not ((background-clip: text) or (-webkit-background-clip: text)) {
+  .head__title .w > span, .premiere__guide h2, [data-testid="detail-title"],
+  .head.official-media-head .head__title .w > span,
+  .head.official-media-head [data-testid="detail-title"] {
+    background: none;
+    color: var(--cream);
+  }
+}
+@media (forced-colors: active) {
+  #main .body.soft, #main .prose p, #main [data-testid="detail-lead"], #main .sec-head h2 { color: CanvasText; }
+  #main .textlink { color: LinkText; }
+}
