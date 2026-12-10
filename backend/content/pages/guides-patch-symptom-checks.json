@@ -1,0 +1,137 @@
+{
+  "path": "/guides/patch-symptom-checks",
+  "title": "Diagnose Common GTA VI Patch Symptoms",
+  "summary": "Compare what you see in the game with the exact problem Rockstar cited, without deleting saves.",
+  "status": "official",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Keep the title update separate from the console update",
+      "status": "official",
+      "body": [
+        "For a persistent GTA VI bug, first make sure the game itself has updated. Console system software being current does not establish that the title update has downloaded. Match the bug to the date and wording in Rockstar’s notes.",
+        "Keep a note of your platform and installed game version so you can describe exactly what you retested."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "PlayStation · GTA VI troubleshooting",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check a stale Xbox frame rate after a full restart",
+      "status": "official",
+      "body": [
+        "If the frame rate changes after resuming GTA VI on Xbox Series, distinguish a resumed session from a clean launch. Restart the game rather than testing only through resume, and compare the same scene under the same game settings.",
+        "The November notes describe a resume-specific fix. A slowdown that also happens after a clean launch may be a different issue."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
+      "heading": "Separate written route, turn sound and absent line",
+      "status": "official",
+      "body": [
+        "When GPS seems broken, test one simple route and check the destination, the minimap line and spoken cue independently. Rockstar lists fixes for each failure, and the UI has separate navigation options.",
+        "Write down which part fails; hearing a turn early is not the same as selecting or showing the wrong destination."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Rockstar Support · Settings categories",
+          "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+        ]
+      ]
+    },
+    {
+      "heading": "Test a stuck first-person camera away from the trigger",
+      "status": "official",
+      "body": [
+        "If the camera stays in first person after using the in-game phone, close the phone and test camera switching during quiet free roam. Then compare with the exact phone-linked problem recorded in the November notes.",
+        "If the problem appears without opening the phone, report that distinction instead of assuming it is the fixed symptom."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
+      "heading": "Separate a frozen clock from rapidly changing weather",
+      "status": "official",
+      "body": [
+        "If the time of day looks wrong, compare the in-game clock before and after normal free-roam play. A clock that does not advance is a different symptom from weather changing rapidly while time passes.",
+        "Rockstar cites a chapter-two clock issue and separate weather issues. Record which behaviour you see rather than treating them as one bug."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
+      "heading": "Recognise the specific Joey’s Mod Shop issue",
+      "status": "official",
+      "body": [
+        "If GTA VI leaves you stuck in Joey’s Mod Shop, identify the shop and what you were doing before the issue. Verify the December 8 update and test an ordinary visit before changing other vehicle or camera settings.",
+        "A hang in a different garage is not, on its own, evidence that the Joey’s Mod Shop fix failed."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
+      "heading": "Preserve the scene for a useful bug report",
+      "status": "official",
+      "body": [
+        "If a listed issue still reproduces, keep your latest safe save and capture the sequence that triggers it. A useful report names the exact location or objective, platform, game version and the action immediately before the failure.",
+        "Avoid deleting saves or replaying unrelated chapters merely to reproduce the symptom. Describe whether it also occurs on a clean restart."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "PlayStation · Game launch diagnostics",
+          "https://www.playstation.com/en-gb/support/games/game-launch-issues/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Support · November 30 and December 8 patch notes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "PlayStation · GTA VI troubleshooting",
+      "url": "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+    },
+    {
+      "name": "Rockstar Support · Settings categories",
+      "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+      "name": "PlayStation · Game launch diagnostics",
+      "url": "https://www.playstation.com/en-gb/support/games/game-launch-issues/"
+    }
+  ]
+}

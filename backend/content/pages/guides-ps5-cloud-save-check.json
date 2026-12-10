@@ -1,0 +1,93 @@
+{
+  "path": "/guides/ps5-cloud-save-check",
+  "title": "Check a GTA VI Cloud Save on PS5",
+  "summary": "Verify which GTA VI save is current before changing console or downloading an older copy.",
+  "status": "official",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Treat local slots and cloud sync as two layers",
+      "status": "official",
+      "body": [
+        "Make a manual GTA VI save in a named time window, then close the game. Your slot selection is in the game; PlayStation Plus sync is for the game’s saved data, not a second manual-slot menu.",
+        "Confirm the slot inside the game and confirm cloud sync separately. Neither check replaces the other."
+      ],
+      "links": [
+        [
+          "PlayStation · PS5 save sync and cloud storage",
+          "https://www.playstation.com/en-us/support/subscriptions/ps5-ps-plus-cloud-storage/"
+        ]
+      ]
+    },
+    {
+      "heading": "Verify auto-sync for the actual game",
+      "status": "official",
+      "body": [
+        "If one PS5 has current progress and another does not, check the Saved Data (PS5) sync setting and whether GTA VI is enabled individually. Rest Mode also needs a network connection for automatic sync.",
+        "Wait for the game’s sync status to confirm success before you start on another console."
+      ],
+      "links": [
+        [
+          "PlayStation · PS5 save sync and cloud storage",
+          "https://www.playstation.com/en-us/support/subscriptions/ps5-ps-plus-cloud-storage/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check the sync status before starting over",
+      "status": "official",
+      "body": [
+        "Highlight GTA VI on the PS5 home screen and open its options to check save sync status. Error messages there help distinguish a transfer problem from choosing the wrong file inside the game.",
+        "If sync is still in progress, do not start a replacement save just because the other console looks behind."
+      ],
+      "links": [
+        [
+          "PlayStation · PS5 save sync and cloud storage",
+          "https://www.playstation.com/en-us/support/subscriptions/ps5-ps-plus-cloud-storage/"
+        ]
+      ]
+    },
+    {
+      "heading": "Compare dates before a manual cloud download",
+      "status": "official",
+      "body": [
+        "Before using Upload/Download Saved Data, identify which console has your latest progress. Choose upload from that console when you want to move forward; a manual download is the reverse direction.",
+        "Check the file date and direction prompt before confirming so an older copy does not become the one you play."
+      ],
+      "links": [
+        [
+          "PlayStation · PS5 save sync and cloud storage",
+          "https://www.playstation.com/en-us/support/subscriptions/ps5-ps-plus-cloud-storage/"
+        ]
+      ]
+    },
+    {
+      "heading": "Recognise what a full USB backup does",
+      "status": "official",
+      "body": [
+        "A PS5 system backup on ordinary compatible USB storage is not the same as the USB extended storage used for game installations. Use Sony’s backup instructions if you need to preserve the console, not just check GTA VI sync.",
+        "Restoring a system backup can erase current console data. Do not use it as the first response to a missing individual save slot."
+      ],
+      "links": [
+        [
+          "PlayStation · Console USB backup and restore",
+          "https://www.playstation.com/en-id/support/hardware/back-up-ps5-data-USB/"
+        ],
+        [
+          "PlayStation · PS5 save sync and cloud storage",
+          "https://www.playstation.com/en-us/support/subscriptions/ps5-ps-plus-cloud-storage/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PlayStation · PS5 save sync and cloud storage",
+      "url": "https://www.playstation.com/en-us/support/subscriptions/ps5-ps-plus-cloud-storage/"
+    },
+    {
+      "name": "PlayStation · Console USB backup and restore",
+      "url": "https://www.playstation.com/en-id/support/hardware/back-up-ps5-data-USB/"
+    }
+  ]
+}

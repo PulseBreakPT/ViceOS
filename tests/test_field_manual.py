@@ -1,0 +1,52 @@
+"""Regression tests for the discoverable, sourced Leonida Field Manual."""
+import json
+from pathlib import Path
+import re
+import sys
+import unittest
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "backend"))
+from sitemap import ROUTES, PAGES
+
+PREFIX = "/guides/"
+ALLOWED = {"www.powerpyx.com", "www.playstation.com", "status.playstation.com", "support.rockstargames.com"}
+
+
+def load(path):
+    return json.loads((PAGES / (path.strip("/").replace("/", "-") + ".json")).read_text(encoding="utf-8"))
+
+
+class TestFieldManual(unittest.TestCase):
+    def setUp(self):
+        self.index = load(PREFIX + "field-manual")
+        self.paths = [target for section in self.index["sections"] for _, target in section["links"]]
+        self.pages = [load(path) for path in self.paths]
+
+    def test_native_routes_and_links(self):
+        self.assertEqual(len(set(self.paths)), len(self.paths))
+        self.assertEqual(len(self.paths), 9)
+        for path in [self.index["path"], *self.paths]:
+            matching = [route for route in ROUTES if route["path"] == path]
+            self.assertEqual(len(matching), 1)
+            self.assertEqual(matching[0]["template"], "sheet")
+            self.assertEqual(load(path)["title"], matching[0]["title"])
+        self.assertIn('to="/guides/field-manual"', (ROOT / "frontend/src/pages/Catalog.jsx").read_text())
+
+    def test_distinct_actionable_sourced_tips(self):
+        tips = [section for page in self.pages for section in page["sections"]]
+        self.assertEqual(len(tips), 52)
+        normalized = lambda text: re.sub(r"[^a-z0-9 ]", "", text.casefold())
+        self.assertEqual(len({normalized(tip["heading"]) for tip in tips}), len(tips))
+        self.assertEqual(len({normalized(tip["body"][0]) for tip in tips}), len(tips))
+        for tip in tips:
+            with self.subTest(tip=tip["heading"]):
+                self.assertEqual(len(tip["body"]), 2)
+                self.assertTrue(all(len(paragraph.split()) >= 8 for paragraph in tip["body"]))
+                self.assertTrue(tip["links"])
+                for label, url in tip["links"]:
+                    self.assertTrue(label)
+                    parsed = urlparse(url)
+                    self.assertEqual(parsed.scheme, "https")
+                    self.assertIn(parsed.hostname, ALLOWED)
