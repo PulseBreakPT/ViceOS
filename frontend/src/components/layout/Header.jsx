@@ -35,7 +35,7 @@ export const Header = ({ onMenu, onSearch, pinned }) => {
         </Link>
         <Link to="/account" className="icon-btn !hidden sm:!inline-grid" aria-label="Your dashboard on this device" data-testid="header-account-link"><User /></Link>
         <Link to="/map" className="btn !hidden md:!inline-flex" data-testid="header-map-cta">Open Map</Link>
-        <button type="button" className="burger" onClick={onMenu} aria-label="Open menu" aria-haspopup="dialog" data-testid="header-menu-button"><i /><i /></button>
+        <button type="button" className="burger" onClick={onMenu} aria-label="Browse all categories" aria-haspopup="dialog" data-testid="header-menu-button"><i /><i /></button>
       </div>
     </header>
   );
