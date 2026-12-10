@@ -96,6 +96,8 @@ def write_base(out):
     apply_dive_field_notes(pins)
     from vehicle_request_guides import apply_request_pin_notes
     apply_request_pin_notes(pins)
+    from trophy_field_guides import apply_range_panels
+    apply_range_panels(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -185,6 +187,8 @@ def prepare(out):
     add_request_dossier_notes(dossiers)
     from hidden_trophy_guides import stage_hidden_guides
     stage_hidden_guides(dossiers)
+    from trophy_field_guides import add_trophy_and_range_guides
+    add_trophy_and_range_guides(dossiers)
     write(out, "records", dossiers)
 
 
