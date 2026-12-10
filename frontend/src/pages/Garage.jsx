@@ -1,3 +1,4 @@
+import { ROLE_OPTIONS, PROFILES, validMode } from "@/lib/tierIntelligence.mjs";
 import { scoreTone, rankTone } from "@/lib/rankingPalette.mjs";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { useState } from "react";
@@ -32,9 +33,10 @@ export function Tiers({ route }) {
   const [kind, params, set] = useKind();
   const [open, setOpen] = useState({});
   const group = params.get("group") || "";
-  const by = params.get("by") || "overall";
+  const requestedMode = params.get("by") || "overall";
+  const by = validMode(kind,requestedMode) ? requestedMode : "overall";
   const c = CATS[kind];
-  const { data } = useApi(`/tiers/${kind}?by=${by}${group ? `&group=${encodeURIComponent(group)}` : ""}`);
+  const { data, error } = useApi(`/tiers/${kind}?by=${by}${group ? `&group=${encodeURIComponent(group)}` : ""}`, {keepPreviousData:false});
   return (
     <div className="wrap page-head" data-testid="tiers-page">
       <PageHead route={route} />
@@ -42,12 +44,19 @@ export function Tiers({ route }) {
         <Seg id="tiers-kind" label="What to rank" value={kind} options={KINDS} onChange={(k) => { setOpen({}); set({ kind: k, group: "", by: "" }); }} />
         <GroupSelect kind={kind} value={group} meta={meta} onChange={(g) => set({ group: g })} />
         <ChoicePicker label="Rank by" value={by} onChange={(v) => set({ by: v === "overall" ? "" : v })}
-          testId="tiers-by-select" options={[["overall", "Overall (average of all bars)"], ...c.stats]} />
+          testId="tiers-by-select" options={[["overall", "Overall · balanced performance"], ...ROLE_OPTIONS[kind], ...c.stats]} />
       </div>
       <Notice status="community" className="mt-[calc(var(--u)*6)] max-w-[76rem]">
-        These tiers are computed by the companion from the in-game stat bars: the top 10% score S, the next 20% A, then 30% B, 25% C and the rest D. They are a ranking of numbers, not an editorial verdict. Spoiler-flagged entries are left out.
+        Tier Intelligence v2 uses documented stat bars, weighted performance, balance and evidence coverage. Tied scores share the same tier. Filters preserve the global grade; role rankings are separate from overall card badges. These are companion scores, not independently measured gameplay performance.
       </Notice>
-      {!data ? <div className="skeleton h-[40vh] mt-[calc(var(--u)*8)]" /> : data.total === 0 ? (
+      <details className="card p-4 mt-4">
+        <summary className="cursor-pointer font-semibold">How rankings are calculated</summary>
+        <p className="sm soft mt-3">85% weighted performance + 15% weakest documented attribute, minus up to 0.6 points for missing coverage. Overall requires three known bars and at least 60% of the profile weight; role profiles require at least two known bars and 60%. Single-stat rankings use the selected valid bar only.</p>
+        <p className="sm soft">S: top 10% and 7.0+; A: top 30% and 6.0+; B: top 60% and 5.0+; C: top 85% and 3.5+; D: remaining. Pools with fewer than five scored entries use score floors only. Equal scores share a midrank percentile.</p>
+        {PROFILES[kind][by] && <div className="flex flex-wrap gap-2">{Object.entries(PROFILES[kind][by]).map(([key,weight]) => <span className="chip" key={key}>{c.stats.find(([k])=>k===key)?.[1] || key}: {weight}%</span>)}</div>}
+      </details>
+      {data && <p className="sm soft mt-4">{data.total} ranked · {data.unranked ?? 0} insufficient data · {data.globalTotal ?? data.total} in global ranking</p>}
+      {error ? <Empty title="Ranking unavailable">The current ranking data could not be loaded.</Empty> : !data ? <div className="skeleton h-[40vh] mt-[calc(var(--u)*8)]" /> : data.total === 0 ? (
         <div className="mt-[calc(var(--u)*8)]"><Empty title="Nothing to rank">No entries with stat bars match this filter.</Empty></div>
       ) : (
         <div className="grid gap-[calc(var(--u)*8)] mt-[calc(var(--u)*10)]" data-testid="tiers-list">
@@ -59,8 +68,8 @@ export function Tiers({ route }) {
                 <div>
                   <div className="grid gap-2 md:grid-cols-2 2xl:grid-cols-3">
                     {items.map((e) => (
-                      <Row key={e.slug} id={`tier-item-${e.slug}`} name={e.name} sub={[e.subtitle, e.facets[GROUP[kind][0]]].filter(Boolean).join(" · ")} to={entityPath(e)} source={e.source}>
-                        <span className="rank-score font-semibold tabular-nums flex-none" data-score-tone={scoreTone(e.score)}>{e.score.toFixed(1)}</span>
+                      <Row key={e.slug} id={`tier-item-${e.slug}`} name={e.name} sub={[e.subtitle, e.facets[GROUP[kind][0]], e.classRank != null ? `Class #${e.classRank}/${e.classTotal}` : null].filter(Boolean).join(" · ")} to={entityPath(e)} source={e.source}>
+                        <span className="flex flex-col items-end flex-none"><span className="rank-score font-semibold tabular-nums" data-score-tone={scoreTone(e.score)}>{e.score.toFixed(2)}</span><span className="xs mute" title={`${e.known}/${e.expected} documented bars`}>{e.coverage}% data · #{e.rank}</span></span>
                       </Row>
                     ))}
                   </div>

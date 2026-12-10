@@ -2,6 +2,7 @@
 import json
 import re
 import records
+import tier_intelligence
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -411,21 +412,8 @@ def heists(pins, kinds):
     return sorted(out, key=lambda x: (-x["max"], x["name"]))
 
 
-def tiers(ents, category, by="overall", group=None, group_key="type"):
-    rows = []
-    for e in ents:
-        if e["category"] != category or e["spoiler"] or (group and e["facets"].get(group_key) != group):
-            continue
-        vals = [v for v in e["stats"].values() if v is not None] if by == "overall" else [e["stats"][by]] if e["stats"].get(by) is not None else []
-        if vals:
-            rows.append({"slug": e["slug"], "category": category, "name": e["name"], "subtitle": e["subtitle"], "facets": e["facets"], "score": round(sum(vals) / len(vals), 2), "source": e["source"]})
-    rows.sort(key=lambda x: (-x["score"], x["name"]))
-    cuts, out, start = [("S", 0.1), ("A", 0.3), ("B", 0.6), ("C", 0.85), ("D", 1)], [], 0
-    for tier, share in cuts:
-        end = len(rows) if tier == "D" else max(start, round(len(rows) * share))
-        out.append({"tier": tier, "items": rows[start:end]})
-        start = end
-    return {"total": len(rows), "tiers": out}
+def tiers(ents, category, by="overall", group=None, group_key=None):
+    return tier_intelligence.rank_equipment(ents, category, by, group, group_key)
 
 
 def answers(ents, pins, off, meta, *, include_legacy=True):

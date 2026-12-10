@@ -421,8 +421,7 @@ async def answers():
 
 @api.get("/tiers/{category}")
 async def tiers(category: Literal["vehicles", "weapons"], by: str = "overall", group: str | None = None):
-    stats = [k for k, _ in VEHICLE_STATS] if category == "vehicles" else ["damage", "fire_rate", "accuracy", "range"]
-    if by != "overall" and by not in stats:
+    if by not in sitemap.tier_intelligence.modes(category):
         raise HTTPException(400, "Unknown stat")
     return sitemap.tiers(STATE["ents"], category, by, group, "type" if category == "vehicles" else "class")
 
