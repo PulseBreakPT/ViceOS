@@ -188,7 +188,7 @@ export const RecordSections = ({ rec, startIndex = 0 }) => {
     <div className="grid gap-[calc(var(--u)*3)]" data-testid="record-sections">
       {sections.map((s, n) => (
         <section key={s.title} id={sid(s)} className="card rec-sec" data-testid={`record-section-${slugify(s.title)}`}>
-          <header className="vice-banner vice-banner--section vice-banner--record" data-testid="section-banner"><span className="rec-sec__n">{String(startIndex + n + 1).padStart(2, "0")}</span><h2 className="h2">{s.title}</h2></header>
+          <header className="flex items-baseline gap-3"><span className="rec-sec__n">{String(startIndex + n + 1).padStart(2, "0")}</span><h2 className="h2">{s.title}</h2></header>
           {s.blocks.map((b, i) => <Block key={i} b={{ ...b, key: `${rec.key}/${rec.slug}/${slugify(s.title)}/${i}` }} id={sid(s)} tick={TICK.includes(rec.key) ? "all" : "steps"} />)}
         </section>
       ))}

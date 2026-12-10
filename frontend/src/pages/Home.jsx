@@ -30,7 +30,7 @@ const Hero = ({ off, meta }) => {
   return (
     <section className="home-hero home-hero--cover wrap" data-testid="home-hero">
       <div className="home-hero__grid">
-        <div className="home-hero__art vice-banner vice-banner--photo" data-testid="home-hero-art" data-banner="page">
+        <div className="home-hero__art" data-testid="home-hero-art">
           {shot ? (
             <>
               <img src={rs(shot.src, 1280)}
@@ -102,7 +102,7 @@ const Synopsis = ({ home }) => (
 const Sections = ({ m }) => (
   <section className="section wrap grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]" data-testid="home-sections">
     <div className="home-section-intro lg:sticky lg:top-[calc(var(--header-h)+var(--u)*4)] self-start">
-      <header className="vice-banner vice-banner--section" data-testid="section-banner"><h2 className="d2 m-0">Browse by category</h2></header>
+      <h2 className="d2 mt-3">Browse by category</h2>
       <p className="body soft mt-[calc(var(--u)*5)] max-w-[38ch]">
         {m.routes.length} pages in {m.sections.length} sections. A dot marks a page that still needs sources.
       </p>
@@ -134,10 +134,8 @@ const Sections = ({ m }) => (
 
 const Database = ({ meta }) => (
   <section className="section wrap" data-testid="home-index">
-    <header className="vice-banner vice-banner--section mb-[calc(var(--u)*8)]" data-testid="section-banner">
-      <p className="d4 m-0">The database</p>
-      <h2 className="d2 m-0">{Object.keys(CATS).length} categories, counted</h2>
-    </header>
+    <p className="d4">The database</p>
+    <h2 className="d2 mt-3 mb-[calc(var(--u)*8)]">{Object.keys(CATS).length} categories, counted</h2>
     <div className="grid gap-[calc(var(--u)*9)]">
       {GROUPS.map((g) => (
         <Reveal key={g}>
