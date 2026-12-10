@@ -214,24 +214,19 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; }
     position: relative; isolation: isolate; overflow: hidden;
     display: inline-flex; align-items: center; justify-content: center; gap: .55em; height: var(--btn-h); padding: 0 calc(var(--btn-h) * .5);
     border-radius: 1000px; border: 0; cursor: pointer; white-space: nowrap; text-decoration: none; font-family: var(--font-text);
-    font-size: calc(var(--btn-h) * .36); font-weight: 600; letter-spacing: -.01em; background: var(--accent-1); color: var(--ink);
-    box-shadow: inset 0 1px 0 0 #ffffff8c, inset 0 -3px 6px -3px #0000004d;
+    font-size: calc(var(--btn-h) * .36); font-weight: 500; letter-spacing: -.01em; background-color: var(--vice-button-pink, var(--accent-1)); color: var(--ink);
+    box-shadow: none;
     translate: var(--bx, 0px) var(--by, 0px);
     transition: background-color .25s ease-in-out, color .25s ease-in-out, transform .5s var(--ease), translate .6s var(--ease-out), box-shadow .5s ease-out;
 }
-.btn::after {
-    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transform: translateX(-130%);
-    background: linear-gradient(105deg, transparent 32%, var(--sheen, #ffffff73) 50%, transparent 68%); transition: transform .9s var(--ease);
-}
-.btn:hover::after { transform: translateX(130%); }
-.btn:hover { background: var(--accent-1h); box-shadow: inset 0 1px 0 0 #ffffff8c, 0 0 28px color-mix(in srgb, var(--accent-1) 32%, transparent), 0 0 80px color-mix(in srgb, var(--accent-1) 30%, transparent); }
+.btn:hover { background-color: var(--vice-button-pink-hover, var(--accent-1h)); }
 .btn:active { transform: scale(.96); }
 .btn svg { width: 1.15em; height: 1.15em; flex: none; transition: transform .5s var(--ease); }
 .btn:hover svg.nudge { transform: translateX(.25em); }
-.btn--ghost { --sheen: #ffffff1f; background: var(--t-650); color: var(--t-200); box-shadow: inset 0 1px 0 0 #ffffff0f; }
-.btn--ghost:hover { background: var(--t-550); box-shadow: inset 0 1px 0 0 #ffffff1a; }
-.btn--alt { background: var(--accent-2); }
-.btn--alt:hover { background: var(--accent-2h); box-shadow: 0 0 28px color-mix(in srgb, var(--accent-2) 30%, transparent); }
+.btn--ghost { background-color: var(--t-650); color: var(--t-200); }
+.btn--ghost:hover { background-color: var(--t-550); }
+.btn--alt { background-color: var(--vice-button-peach, var(--accent-2)); }
+.btn--alt:hover { background-color: var(--vice-button-peach-hover, var(--accent-2h)); }
 .btn--white { background: #fff; color: var(--ink); }
 .btn--white:hover { background: var(--t-200); box-shadow: none; }
 .btn--sm { --btn-h: calc(var(--u) * 9); }
