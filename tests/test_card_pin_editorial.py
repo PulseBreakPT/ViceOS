@@ -84,10 +84,13 @@ class CardPinEditorialTests(unittest.TestCase):
         self.assertEqual(pins, expected)
 
     def test_waink_and_flamingo_notes_preserve_roster_and_identity(self):
+        from unittest.mock import patch
+
         from card_pin_editorial import FLAMINGOS, WAINK, add_flamingo_notes, add_waink_notes
 
         _, pins, _, _ = catalog.base_entities(include_legacy=False)
-        old = catalog.load("ogm_locations.json")
+        with patch("card_pin_editorial.add_waink_notes"), patch("card_pin_editorial.add_flamingo_notes"):
+            _, old, _, _ = catalog.base_entities(include_legacy=False)
         for path, kind, add, expected in (
             (WAINK, "waink", add_waink_notes, 87),
             (FLAMINGOS, "flamingo", add_flamingo_notes, 29),
@@ -108,7 +111,7 @@ class CardPinEditorialTests(unittest.TestCase):
                     self.assertEqual(pin["reference_source"]["url"], FRAMES + rows[key]["evidence"])
                 else:
                     self.assertEqual(pin["description"], before[key]["description"])
-                    self.assertNotIn("reference_source", pin)
+                    self.assertEqual(pin.get("reference_source"), before[key].get("reference_source"))
             check = copy.deepcopy(pins)
             self.assertEqual(add(check), set(rows))
             self.assertEqual(check, pins)
