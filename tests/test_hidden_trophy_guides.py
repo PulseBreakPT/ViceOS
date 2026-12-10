@@ -19,6 +19,9 @@ class HiddenTrophyGuideTests(unittest.TestCase):
             self.assertNotIn("name", record)
             self.assertTrue(all(section["spoiler"] is True for section in record["sections"]))
             self.assertTrue(all(b["claim_source"]["url"] for s in record["sections"] for b in s["blocks"]))
+            note_source = record["sections"][0]["blocks"][1]["claim_source"]
+            self.assertTrue(note_source["locus"])
+            self.assertTrue(note_source["url"].startswith("https://www.powerpyx.com/gta-6-"))
         self.assertEqual(existing["trophies/positive-mental-attitude"], {"name": "untouched"})
         snapshot = deepcopy(existing)
         self.assertEqual(stage_hidden_guides(existing), set())

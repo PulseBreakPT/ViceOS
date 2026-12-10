@@ -23,8 +23,8 @@ def review():
     return json.loads(DATA.read_text(encoding="utf-8"))
 
 
-def source(key):
-    return {"name": "PowerPyx · Gameplay guide", "url": SOURCES[key],
+def source(key, locus):
+    return {"locus": locus, "name": "PowerPyx · Gameplay guide", "url": SOURCES[key],
             "checked": "2026-12-10", "status": "reported"}
 
 
@@ -45,7 +45,7 @@ def apply_range_panels(pins, rows=None):
             raise ValueError(f"Unknown, duplicate or unverified range panel: {key}")
         seen.add(key)
         if not pin.get("description") and not pin.get("reference_source"):
-            queued.append((pin, row["body"], source("ranges") if key in CONTEXT else clip(row)))
+            queued.append((pin, row["body"], source("ranges", pin["name"]) if key in CONTEXT else clip(row)))
     if seen != set(index) or len(seen - CONTEXT) != 12:
         raise ValueError("Reviewed range set does not match the live map identities")
     for pin, note, link in queued:
@@ -65,7 +65,7 @@ def add_trophy_and_range_guides(dossiers, rows=None):
                 or row["evidence"] not in SOURCES):
             raise ValueError(f"Unverified or duplicate trophy guide: {key}")
         seen_text.add(text)
-        claim = source(row["evidence"])
+        claim = source(row["evidence"], row["title"])
         staged[key] = {"key": "trophies", "slug": slug, "status": "community",
                        "source": claim, "checked": claim["checked"], "metrics": [],
                        "sections": [{"title": row["title"], "spoiler": row["spoiler"],
@@ -74,7 +74,7 @@ def add_trophy_and_range_guides(dossiers, rows=None):
         raise ValueError("Incomplete reviewed trophy cohort")
     anchor = "Compare courses by venue"
     guide = dossiers[RANGE_GUIDE]
-    ref = source("ranges")
+    ref = source("ranges", "Timed and points-based course roster")
     by_venue = {}
     courses = sorted((r for r in data["ranges"] if r["id"] not in CONTEXT), key=lambda r: r["offset"])
     for row in courses:
