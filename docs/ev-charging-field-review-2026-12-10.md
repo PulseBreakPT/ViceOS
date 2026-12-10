@@ -33,6 +33,6 @@ GTA Town’s [charger index](https://gtatown.com/map/ev-chargers) is a cross-che
 
 ## Existing dossier
 
-[Coil Raiden](https://pulsebreakpt.github.io/ViceOS/#/vehicles/coil-raiden): adds the named on-road gameplay observation, ReVolt stations and an observed occupied bay, from [Electrek’s first-hand report](https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/). The existing design attribution and reported registration price stay attributed; no range, charge-time or spawning guarantee was added.
+[Coil Raiden](https://pulsebreakpt.github.io/ViceOS/#/garage/vehicles/coil-raiden): adds the named on-road gameplay observation, ReVolt stations and an observed occupied bay, from [Electrek’s first-hand report](https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/). The existing design attribution and reported registration price stay attributed; no range, charge-time or spawning guarantee was added.
 
 Candidate and live publication have distinct validation gates. Only original field prose is served; linked gameplay frames are not redistributed.
