@@ -1,8 +1,12 @@
-import { entityOfficialGallery, entityOfficialImage, localMedia, mergeOfficialGallery, officialRef, routeOfficialArt } from "./officialMedia";
+import { entityOfficialGallery, entityOfficialImage, localMedia, mergeOfficialGallery, officialRef, routeOfficialArt, routeBannerArt } from "./officialMedia";
 
 jest.mock("./officialMedia.generated.json", () => {
   const shot = (key, pack = "screenshots") => ({key, pack, title: key, variants: {"480": key + "-480.webp", "960": key + "-960.webp"}});
   return {
+    ultimate_edition_weapon_variants_01: shot("ultimate_edition_weapon_variants_01", "ultimate-edition"),
+    ultimate_edition_safehouse_vehicles_02: shot("ultimate_edition_safehouse_vehicles_02", "ultimate-edition"),
+    jason_and_lucia_20: shot("jason_and_lucia_20"),
+    leonida_map_poster: shot("leonida_map_poster", "artwork-wallpapers"),
     jason_duval_01: shot("jason_duval_01"),
     jason_duval_02: shot("jason_duval_02"),
     vice_city_01: shot("vice_city_01"),
@@ -40,4 +44,17 @@ test("deduplicates equivalent official URLs without losing existing caption", ()
 test("avoids spoiler backdrops and selects the named region", () => {
   expect(routeOfficialArt({path:"/locations/vice-city",section:"map"})).toBe(officialRef("vice_city_01"));
   expect(routeOfficialArt({path:"/locations/vice-city",section:"map",spoiler:true})).toBeNull();
+});
+
+test("registered routes always receive safe artwork and use the original vehicle banner", () => {
+  expect(routeBannerArt({path:"/garage/vehicles",section:"garage",entity:"vehicles"})).toBe(officialRef("jason_and_lucia_20"));
+  expect(routeBannerArt({path:"/map",section:"map"})).toBe(officialRef("leonida_map_poster"));
+  expect(routeBannerArt({path:"/story/endings",section:"story",spoiler:true})).toBe(officialRef("official_cover_art_landscape"));
+  expect(routeBannerArt({path:"/unknown-registered-page",section:"new"})).toBe(officialRef("official_cover_art_landscape"));
+});
+test("verified vehicles and paired weapon variants use only identified images", () => {
+  expect(entityOfficialImage({category:"vehicles",slug:"dinka-enduro-72"})).toBe(officialRef("ultimate_edition_safehouse_vehicles_02"));
+  expect(entityOfficialGallery({category:"weapons",slug:"duval-signature-es9"})[0].alt).toMatch(/variants/);
+  expect(entityOfficialGallery({category:"weapons",slug:"unrelated"})).toEqual([]);
+  expect(entityOfficialGallery({category:"weapons",slug:"duval-signature-es9",masked:true})).toEqual([]);
 });
