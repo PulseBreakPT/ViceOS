@@ -1,6 +1,6 @@
 // SSS v1: shared, deterministic policies. No network, AI guesses or storage writes.
 export const textKey = value => String(value ?? "").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
-const aliases = {cars:"vehicles",car:"vehicle",automobiles:"vehicles",guns:"weapons",gun:"weapon",achievements:"trophies",trophy:"achievement",outfits:"clothing",money:"cash",collectables:"collectibles",settings:"options",map:"locations"};
+const aliases = {cars:"vehicle",car:"vehicle",automobiles:"vehicle",automobile:"vehicle",vehicles:"vehicle",guns:"weapon",gun:"weapon",weapons:"weapon",achievements:"trophy",achievement:"trophy",trophies:"trophy",outfits:"clothing",outfit:"clothing",cash:"money",collectables:"collectible",collectibles:"collectible",collectable:"collectible",options:"settings"};
 const words = s => textKey(s).split(" ").filter(Boolean);
 const expand = s => words(s).map(w=>aliases[w]||w).join(" ");
 function oneEdit(a,b) {
@@ -58,22 +58,27 @@ export function rankedRelated(route,routes,allowSpoilers=false) {
 }
 export function facetOptions(counts={},selected=[]) {
   const chosen=new Set(selected);
-  return Object.entries(counts||{}).filter(([v,n])=>v&&(chosen.has(v)||(Number.isFinite(n)&&n>0)))
+  return Object.entries({...Object.fromEntries(selected.map(v=>[v,0])),...counts}).filter(([v,n])=>v&&(chosen.has(v)||(Number.isFinite(n)&&n>0)))
     .sort((a,b)=>Number(chosen.has(b[0]))-Number(chosen.has(a[0]))||String(a[0]).localeCompare(String(b[0])));
 }
+// Each row is traversed once. With disjunctive facets, counts exclude their
+// own dimension but respect every other active dimension and the search.
 export function contextualFacets(rows,filters,match) {
-  const facets=Object.create(null),keys=new Set();
-  for(const row of rows)for(const key of Object.keys(row.facets||{}))keys.add(key);
-  for(const key of keys){
-    const counts=Object.create(null);
-    const others=[...filters].filter(([k])=>k!==key);
-    for(const row of rows){
-      if(!others.every(([k,values])=>values.includes(String(row.facets?.[k]))))continue;
-      if(match&&!match(row))continue;
-      const val=row.facets?.[key];if(val==null||val==="")continue;
-      counts[String(val)]=(counts[String(val)]||0)+1;
+  const facets=Object.create(null),active=[...filters];
+  for(const row of rows){
+    if(match&&!match(row))continue;
+    let failed=null, multiple=false;
+    for(const [key,values] of active){
+      if(values.includes(String(row.facets?.[key])))continue;
+      if(failed!==null){multiple=true;break;}
+      failed=key;
     }
-    facets[key]=counts;
+    if(multiple)continue;
+    for(const [key,val] of Object.entries(row.facets||{})){
+      if((failed!==null&&failed!==key)||val==null||val==="")continue;
+      const bucket=facets[key] ||= Object.create(null);
+      bucket[String(val)]=(bucket[String(val)]||0)+1;
+    }
   }
   return facets;
 }
