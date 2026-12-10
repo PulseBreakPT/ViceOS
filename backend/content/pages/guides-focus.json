@@ -1,25 +1,84 @@
 {
   "path": "/guides/focus",
   "title": "Focus",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Read the purple-eye stat, distinguish the current meter from training, and adjust Focus input.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Find the purple eye in the character profile",
+      "status": "community",
+      "body": [
+        "Open Jason & Lucia and choose a character. Focus is marked with a purple eye, separate from Strength and Cardio. Check the character you are playing rather than assuming Jason and Lucia always have the same training progress.",
+        "The profile is the place to check the trained level. The purple in-play meter tells you the current capacity available to use."
+      ],
+      "links": [
+        [
+          "PowerPyx: character stats in the release build",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "PowerPyx: trophy playthrough reference",
+          "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+        ],
+        [
+          "HUD and status symbols",
+          "/guides/hud"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Train it through leisure activities",
+      "status": "community",
+      "body": [
+        "The release playthrough reports Focus progress from playing golf or pool and from catching fish. If you are already working through one of those activities, check the Focus entry before and after to see the progress for that character.",
+        "Training can increase how long the ability lasts. It is not the same as refilling a depleted meter."
+      ],
+      "links": [
+        [
+          "PowerPyx: character stats in the release build",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "Browse activities",
+          "/activities"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Change the Focus input if needed",
+      "status": "community",
+      "body": [
+        "The release playthrough shows pressing both sticks for the default Focus input. Rockstar separately documents an accessibility option for changing how Focus is activated. Look at that setting if the combined input is difficult, and follow the prompt shown by your own controller layout."
+      ],
+      "links": [
+        [
+          "PowerPyx: character stats in the release build",
+          "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+        ],
+        [
+          "Rockstar Support: accessibility options",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ],
+        [
+          "See the controls guide",
+          "/guides/controls"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "PowerPyx: character stats in the release build",
+      "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+    },
+    {
+      "name": "PowerPyx: trophy playthrough reference",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+    },
+    {
+      "name": "Rockstar Support: accessibility options",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+    }
+  ]
 }
