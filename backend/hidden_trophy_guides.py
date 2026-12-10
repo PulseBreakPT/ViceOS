@@ -34,8 +34,13 @@ def stage_hidden_guides(dossiers, rows=None):
                 or body in seen_text or evidence not in EVIDENCE):
             raise ValueError(f"Unverified or duplicate trophy note: {slug}")
         seen_text.add(body)
-        claim = {"name": "PowerPyx · Trophy walkthrough", "url": EVIDENCE[evidence],
-                 "checked": PLATFORM["checked"], "status": "reported"}
+        source_url = EVIDENCE[evidence]
+        # The existing ClaimSource renderer supports the written walkthrough.
+        # Its video chapters remain linked from the corresponding sections there.
+        if source_url.startswith("https://www.youtube.com/"):
+            source_url = EVIDENCE["roadmap"]
+        claim = {"name": "PowerPyx · Trophy walkthrough", "url": source_url,
+                 "locus": title, "checked": PLATFORM["checked"], "status": "reported"}
         staged[slug] = {
             "key": "trophies", "slug": slug, "status": "community",
             "source": dict(PLATFORM), "checked": PLATFORM["checked"], "metrics": [],
