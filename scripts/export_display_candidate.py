@@ -88,6 +88,8 @@ def write_base(out):
     apply_top_fun_pins(pins)
     from listening_dossiers import add_playlist_notes
     add_playlist_notes(pins)
+    from racing_events import apply_racing_notes
+    apply_racing_notes(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -169,6 +171,8 @@ def prepare(out):
     add_top_fun_editorial(dossiers)
     from listening_dossiers import add_playlist_editorial
     add_playlist_editorial(dossiers)
+    from racing_events import add_racing_editorial
+    add_racing_editorial(dossiers)
     write(out, "records", dossiers)
 
 
