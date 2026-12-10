@@ -114,6 +114,8 @@ def write_base(out):
     apply_style_locations(pins)
     from bus_gym_field_notes import apply_bus_gym_locations
     apply_bus_gym_locations(pins)
+    from bottle_shore_editorial import apply_bottle_panels
+    apply_bottle_panels(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -219,6 +221,8 @@ def prepare(out):
     append_licensed_illustrations(dossiers)
     from aircraft_interiors_editorial import append_observations
     append_observations(dossiers)
+    from bottle_shore_editorial import append_bottle_series
+    append_bottle_series(dossiers)
     write(out, "records", dossiers)
 
 

@@ -15,7 +15,7 @@ class BusGymFieldTests(unittest.TestCase):
     def test_exact_pins_only_and_idempotent(self):
         out = deepcopy(self.base)
         expected = {r["id"] for r in self.rows}
-        self.assertEqual(len(expected), 57)
+        self.assertEqual(len(expected), 88)
         self.assertEqual(apply_bus_gym_locations(out), expected)
         self.assertFalse(apply_bus_gym_locations(out))
         for before, after in zip(self.base, out, strict=True):

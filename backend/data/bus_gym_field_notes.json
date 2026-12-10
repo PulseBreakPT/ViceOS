@@ -397,5 +397,222 @@
     "kind": "leisure",
     "note": "The archived view shows an indoor training room with windows at the far end. Exercise equipment lines the right-hand side of the open floor.",
     "frame": "gta6-gym-010.webp"
+  },
+  {
+    "id": "bus-stop-007",
+    "name": "Atlantic Ave - R",
+    "kind": "transport",
+    "note": "A simple bench and green bin stand by the red-paved sidewalk. The open grassy space behind the bench distinguishes this stop from the nearby shelters.",
+    "frame": "gta6-bus-stop-007.webp"
+  },
+  {
+    "id": "bus-stop-019",
+    "name": "NE 5th Ave - F",
+    "kind": "transport",
+    "note": "At night, look for the shelter with a lit panel at its left end. The stop post stands apart from the shelter on the same side of the road.",
+    "frame": "gta6-bus-stop-019.webp"
+  },
+  {
+    "id": "bus-stop-026",
+    "name": "Coral Ave - A",
+    "kind": "transport",
+    "note": "The grey shelter is set back beside the street with a separate slim post to its right. The paved waiting area is below the streetlights.",
+    "frame": "gta6-bus-stop-026.webp"
+  },
+  {
+    "id": "bus-stop-034",
+    "name": "Catalan Blvd - R",
+    "kind": "transport",
+    "note": "The round stop emblem is along the pavement beside a blue wall. The green bin stands farther along the sidewalk towards the tall buildings.",
+    "frame": "gta6-bus-stop-034.webp"
+  },
+  {
+    "id": "bus-stop-041",
+    "name": "NE 5th Ave - A",
+    "kind": "transport",
+    "note": "Look along the roadway markings beside a curved pale frontage. The small waiting point is below the awnings and exterior lights rather than inside the building.",
+    "frame": "gta6-bus-stop-041.webp"
+  },
+  {
+    "id": "bus-stop-049",
+    "name": "Rialto Cswy - S",
+    "kind": "transport",
+    "note": "A green cycle lane and broad red pavement run past the shelter beside the water. Use the waiting area on the promenade side of the road.",
+    "frame": "gta6-bus-stop-049.webp"
+  },
+  {
+    "id": "bus-stop-057",
+    "name": "NW 9th Ave - E",
+    "kind": "transport",
+    "note": "The stop post is beside the grass strip separating the sidewalk from the roadway. Look for the round emblem next to the hedge and trees.",
+    "frame": "gta6-bus-stop-057.webp"
+  },
+  {
+    "id": "bus-stop-065",
+    "name": "Rialto Cswy - P",
+    "kind": "transport",
+    "note": "The sign stands by an open plaza corner, near a trimmed strip of grass. The tall buildings beyond the side street are an orientation cue, not the stop itself.",
+    "frame": "gta6-bus-stop-065.webp"
+  },
+  {
+    "id": "bus-stop-072",
+    "name": "Rialto Cswy - N",
+    "kind": "transport",
+    "note": "The stop is along a green-marked lane with red flowers overhead. Look for the bench and trees at the edge of the wide paved waiting area.",
+    "frame": "gta6-bus-stop-072.webp"
+  },
+  {
+    "id": "bus-stop-081",
+    "name": "NW 8th Ave - B",
+    "kind": "transport",
+    "note": "The stop sits outside the rounded corner building beside the pale railing. The round emblem stands on the footpath near the bright windows.",
+    "frame": "gta6-bus-stop-081.webp"
+  },
+  {
+    "id": "bus-stop-088",
+    "name": "Rialto Cswy - E",
+    "kind": "transport",
+    "note": "Look along the pavement for the shelter below a green-trimmed roof. The stop sign is just ahead of it, beside the parking lane.",
+    "frame": "gta6-bus-stop-088.webp"
+  },
+  {
+    "id": "bus-stop-097",
+    "name": "Rialto Cswy - C",
+    "kind": "transport",
+    "note": "The round sign stands by a low sloped-roof building and its bench. Use the building-side sidewalk alongside the painted lane.",
+    "frame": "gta6-bus-stop-097.webp"
+  },
+  {
+    "id": "bus-stop-104",
+    "name": "NW 6th Ave",
+    "kind": "transport",
+    "note": "The covered bench lies beneath the shade of trees. The marker is along the pavement past the utility poles, not beside the far-side traffic.",
+    "frame": "gta6-bus-stop-104.webp"
+  },
+  {
+    "id": "bus-stop-112",
+    "name": "SR-25 - A",
+    "kind": "transport",
+    "note": "The waiting point is set out on a broad, sunny bend. Trees and utility poles mark the low-rise roadside rather than a city stop enclosure.",
+    "frame": "gta6-bus-stop-112.webp"
+  },
+  {
+    "id": "bus-stop-129",
+    "name": "Thompson Ave - G",
+    "kind": "transport",
+    "note": "The painted bus lane passes a pink sidewalk lined with palms. The stop is on the sidewalk side beyond the green edging.",
+    "frame": "gta6-bus-stop-129.webp"
+  },
+  {
+    "id": "bus-stop-147",
+    "name": "NW 4th Ave - G",
+    "kind": "transport",
+    "note": "The stop emblem stands beside an awning with benches underneath. Look for the open waiting strip between the building and the marked roadside shoulder.",
+    "frame": "gta6-bus-stop-147.webp"
+  },
+  {
+    "id": "bus-stop-156",
+    "name": "NW 19th St - C",
+    "kind": "transport",
+    "note": "The stop sits beside an open roadside lane at the building corner. The green planting and palms run along the waiting side of the road.",
+    "frame": "gta6-bus-stop-156.webp"
+  },
+  {
+    "id": "bus-stop-166",
+    "name": "NW 19th St - B",
+    "kind": "transport",
+    "note": "A bench faces the road alongside a long, plain light wall. There is no need to enter that building to reach the waiting side.",
+    "frame": "gta6-bus-stop-166.webp"
+  },
+  {
+    "id": "bus-stop-173",
+    "name": "SR-25 - C",
+    "kind": "transport",
+    "note": "Look for the round stop post beyond the broad pale column. Its green-roofed shelter is at street level below the overhead structure.",
+    "frame": "gta6-bus-stop-173.webp"
+  },
+  {
+    "id": "bus-stop-182",
+    "name": "Shore Dr - A",
+    "kind": "transport",
+    "note": "The painted bus lane is alongside a raised red-paved verge. In the dusk reference, look for the illuminated post beside that edge.",
+    "frame": "gta6-bus-stop-182.webp"
+  },
+  {
+    "id": "bus-stop-189",
+    "name": "NW 16th Ave - C",
+    "kind": "transport",
+    "note": "The round sign is beside a broad open waiting area, with trees beyond the low roadside planting. The stop is reached from the sidewalk.",
+    "frame": "gta6-bus-stop-189.webp"
+  },
+  {
+    "id": "bus-stop-204",
+    "name": "NE Vice Ct",
+    "kind": "transport",
+    "note": "The bus-only lettering runs beneath the elevated roadway. Look for the waiting area and posts near the concrete columns at ground level.",
+    "frame": "gta6-bus-stop-204.webp"
+  },
+  {
+    "id": "bus-stop-214",
+    "name": "Westbrook Dr - D",
+    "kind": "transport",
+    "note": "The sign stands by a hedge on an open pavement, opposite the distant high-rises. Match the sign before looking for a place to wait.",
+    "frame": "gta6-bus-stop-214.webp"
+  },
+  {
+    "id": "bus-stop-222",
+    "name": "Bayside Dr",
+    "kind": "transport",
+    "note": "The round bus stop pole stands in an open stretch of pavement near a railing. It has a low waiting area rather than a large entrance.",
+    "frame": "gta6-bus-stop-222.webp"
+  },
+  {
+    "id": "bus-stop-229",
+    "name": "El Joven Blvd - B",
+    "kind": "transport",
+    "note": "The waiting point looks into an open grass and paved corner. A rectangular light building in the distance helps identify this approach.",
+    "frame": "gta6-bus-stop-229.webp"
+  },
+  {
+    "id": "bus-stop-239",
+    "name": "South Vice Ave - D",
+    "kind": "transport",
+    "note": "The glass shelter is outside the long building, beside a trimmed hedge. Look for the blue post at the curb end of the shelter.",
+    "frame": "gta6-bus-stop-239.webp"
+  },
+  {
+    "id": "bus-stop-246",
+    "name": "SW 5th Ave - B",
+    "kind": "transport",
+    "note": "The waiting area is beside a low bench and round sign in front of a broad dark facade. Stay along the paved frontage rather than the junction.",
+    "frame": "gta6-bus-stop-246.webp"
+  },
+  {
+    "id": "bus-stop-254",
+    "name": "South Vice Ave - A",
+    "kind": "transport",
+    "note": "The shelter sits under the trees with a green roof and a bench. The round stop emblem is closer to the edge of the road.",
+    "frame": "gta6-bus-stop-254.webp"
+  },
+  {
+    "id": "bus-stop-261",
+    "name": "SW 3rd Ave - C",
+    "kind": "transport",
+    "note": "The stop is on the open sidewalk beside a utility pole and a small covered frontage. The bench is set back from the moving lane.",
+    "frame": "gta6-bus-stop-261.webp"
+  },
+  {
+    "id": "bus-stop-269",
+    "name": "SW 10th Ave - A",
+    "kind": "transport",
+    "note": "The waiting area is beside the ornamental building entrance, below the palms. The sign is in the open between the entrance and the road.",
+    "frame": "gta6-bus-stop-269.webp"
+  },
+  {
+    "id": "bus-stop-276",
+    "name": "Sunbelt Hwy - A",
+    "kind": "transport",
+    "note": "The stop uses a slim pole with stacked small signs on an open shoulder. Look for it beside the trees; the captured spot has no large shelter.",
+    "frame": "gta6-bus-stop-276.webp"
   }
 ]
