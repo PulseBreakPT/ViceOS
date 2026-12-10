@@ -11,6 +11,7 @@ import { catalogPath, crumbsFor } from "@/lib/routes";
 import { usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { orderCategoryRecord, isTechnicalSection } from "@/lib/categoryDetail.mjs";
+import { recordForSpoilerPreference } from "@/lib/recordVisibility.mjs";
 import { blockFor } from "@/components/DetailBlocks";
 import { Gallery } from "@/components/Lightbox";
 import { ClaimSource, RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
@@ -143,7 +144,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   }
 
   const size = e.name.length <= 14 ? "d1" : e.name.length <= 30 ? "d2" : "d3";
-  const rec = e.masked ? null : orderCategoryRecord(data.record, category);
+  const rec = e.masked ? null : orderCategoryRecord(recordForSpoilerPreference(data.record, prefs.spoilers), category);
   const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
   const vehicle = e.category === "vehicles" && !e.masked;
   const weapon = e.category === "weapons" && !e.masked;

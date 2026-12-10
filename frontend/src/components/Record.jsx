@@ -1,9 +1,10 @@
+import { visibleRecordSections } from "@/lib/recordVisibility.mjs";
 import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink, publisherSource } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { Check, ChevronDown } from "lucide-react";
 import { entityPath } from "@/lib/routes";
-import { useStored } from "@/lib/store";
+import { usePrefs, useStored } from "@/lib/store";
 import { slugify } from "@/lib/categories";
 import { scrollToY } from "@/lib/fx";
 import { Credit, Status } from "@/components/kit";
@@ -146,17 +147,22 @@ export const RecordMetrics = ({ rec }) =>
     </div>
   ) : null;
 
-export const RecordNav = ({ rec }) =>
-  rec?.sections?.length > 1 ? (
+export const RecordNav = ({ rec }) => {
+  const [prefs] = usePrefs();
+  const sections = visibleRecordSections(rec, prefs.spoilers);
+  return sections.length > 1 ? (
     <nav className="rec-nav no-scrollbar" aria-label="Sections of this record" data-testid="record-nav">
-      {rec.sections.map((s) => <a key={s.title} href={`#${sid(s)}`} onClick={jump(sid(s))} className="chip" data-testid={`record-nav-${slugify(s.title)}`}>{s.title}</a>)}
+      {sections.map((s) => <a key={s.title} href={`#${sid(s)}`} onClick={jump(sid(s))} className="chip" data-testid={`record-nav-${slugify(s.title)}`}>{s.title}</a>)}
     </nav>
   ) : null;
+};
 
-export const RecordSections = ({ rec, startIndex = 0 }) =>
-  rec ? (
+export const RecordSections = ({ rec, startIndex = 0 }) => {
+  const [prefs] = usePrefs();
+  const sections = visibleRecordSections(rec, prefs.spoilers);
+  return sections.length ? (
     <div className="grid gap-[calc(var(--u)*3)]" data-testid="record-sections">
-      {rec.sections.map((s, n) => (
+      {sections.map((s, n) => (
         <section key={s.title} id={sid(s)} className="card rec-sec" data-testid={`record-section-${slugify(s.title)}`}>
           <header className="flex items-baseline gap-3"><span className="rec-sec__n">{String(startIndex + n + 1).padStart(2, "0")}</span><h2 className="h2">{s.title}</h2></header>
           {s.blocks.map((b, i) => <Block key={i} b={{ ...b, key: `${rec.key}/${rec.slug}/${slugify(s.title)}/${i}` }} id={sid(s)} tick={TICK.includes(rec.key) ? "all" : "steps"} />)}
@@ -164,6 +170,7 @@ export const RecordSections = ({ rec, startIndex = 0 }) =>
       ))}
     </div>
   ) : null;
+};
 
 export const RecordSource = ({ rec }) =>
   rec ? (
