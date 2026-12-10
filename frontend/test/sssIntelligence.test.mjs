@@ -1,10 +1,11 @@
+import { currentRouteManifest } from "./currentRouteManifest.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { pagePolicy, titleSize, fuzzyTitle, uniqueEntries, rankedRelated, facetOptions, contextualFacets, safeSummary, imageIdentity } from "../src/lib/sssIntelligence.mjs";
 import { searchRelevance, createRouteIndex, resolveRoute } from "../src/lib/siteIntelligence.mjs";
 const read = file=>readFileSync(new URL(file,import.meta.url),"utf8");
-const manifest=JSON.parse(read("../../backend/generated/route-manifest.json"));
+const manifest=currentRouteManifest();
 const assignments=JSON.parse(read("../src/lib/pageBannerAssignments.json"));
 const app=read("../src/App.js");
 const rows=manifest.routes;
