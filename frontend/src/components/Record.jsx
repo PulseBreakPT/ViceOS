@@ -5,11 +5,12 @@ import { Link } from "react-router-dom";
 import { Check, ChevronDown } from "lucide-react";
 import { entityPath } from "@/lib/routes";
 import { usePrefs, useStored } from "@/lib/store";
-import { slugify } from "@/lib/categories";
+import { mapPath, slugify } from "@/lib/categories";
 import { scrollToY } from "@/lib/fx";
 import { Credit, Status } from "@/components/kit";
 
 const TIER = /^[SABCDF]$/;
+const MAP_PIN = /^[a-z0-9][a-z0-9-]{0,80}$/;
 const sid = (s) => `rec-${slugify(s.title)}`;
 const jump = (id) => (ev) => {
   ev.preventDefault();
@@ -63,7 +64,9 @@ const Rows = ({ items, ordered, id }) => {
       <ol className={`rec-rows ${ordered ? "rec-rows--steps" : ""}`}>
         {items.map((i, n) => {
           const on = Boolean(id && checks[`${id}:${n}`]);
-          const to = i.ref ? entityPath({ category: i.ref[0], slug: i.ref[1] }) : null;
+          const mapPin = typeof i.map_pin === "string" && MAP_PIN.test(i.map_pin) ? i.map_pin : null;
+          const to = i.ref ? entityPath({ category: i.ref[0], slug: i.ref[1] }) : mapPin ? mapPath({ pin: mapPin }) : null;
+          const testid = i.ref ? `record-link-${i.ref[0]}-${i.ref[1]}-${n}` : mapPin ? `record-map-pin-${mapPin}` : null;
           return (
             <li key={`${i.title}-${n}`} className="rec-row" data-done={on || undefined}>
               {id ? (
@@ -72,7 +75,7 @@ const Rows = ({ items, ordered, id }) => {
                 </button>
               ) : ordered && <span className="rec-row__n">{n + 1}</span>}
               <span className="min-w-0 flex-1">
-                {to ? <Link to={to} className="rec-link block font-medium" data-testid={`record-link-${i.ref[0]}-${i.ref[1]}-${n}`}>{i.title}</Link> : <span className="block font-medium text-white">{i.title}</span>}
+                {to ? <Link to={to} className="rec-link block font-medium" data-testid={testid}>{i.title}</Link> : <span className="block font-medium text-white">{i.title}</span>}
                 {i.text && <span className="sm soft block mt-1">{i.text}</span>}
                 <ClaimSource value={i.claim_source} />
               </span>
