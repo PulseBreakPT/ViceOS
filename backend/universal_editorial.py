@@ -95,6 +95,18 @@ def overlay(out, base):
         if add_guide(out, base_ids, "completion-reference-" + slug, name, summary,
                      "100% completion", facts, source(PROGRESS, name)):
             counts["completion_guides"] += 1
+            if slug == "meditations":
+                loc = source("https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+                             "Regular outdoor sites and final meditation")
+                guide = out["guides", "completion-reference-meditations"]
+                guide["sources"].append(loc)
+                guide["sections"].append({"title": "Reach 15 without the summit", "blocks": [
+                    {"t": "p", "text": "The eight regular outdoor sites offer one session per character. After Coffee Break, return as the other character instead of searching for more than eight regular locations. Check your total under Progress → Collections → Exploration → Meditations and stop at 15 if you only need 100%. The final summit is for finishing the full series.",
+                     "claim_source": loc},
+                    {"t": "list", "track": False, "items": [
+                        {"title": "Meditation spots and the alternate tutorial", "ref": ["activities", "meditation"]}
+                    ]}
+                ]})
     for name, unlock, summary in GEAR:
         slug = name.lower().replace(" ", "-")
         if add_guide(out, base_ids, "equipment-reference-" + slug, name, summary,
