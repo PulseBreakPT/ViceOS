@@ -110,7 +110,7 @@ export function InstallPromotion({ home, obscured, motionEnabled }) {
             <motion.div className="pwa-install-card" initial={reduced ? false : { opacity: .4 }} animate={{ opacity: 1 }} transition={transition}>
               <div className="pwa-install-copy">
                 <h2 className="d3">Install ViceOS</h2>
-                <p className="sm soft">Map, guides and checklists on your home screen.</p>
+                <p className="sm soft">Add to your home screen.</p>
               </div>
               <button ref={minimize} type="button" className="icon-btn icon-btn--sm pwa-install-minimize" aria-label="Minimize install banner"
                 aria-expanded={true} title="Minimize" data-testid="pwa-install-minimize"
