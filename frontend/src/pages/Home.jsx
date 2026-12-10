@@ -1,4 +1,4 @@
-import { routeOfficialArt, officialRef } from "@/lib/officialMedia";
+import { routeOfficialArt, routeBannerArt, officialSrcSet, officialRef } from "@/lib/officialMedia";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronDown, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
@@ -25,18 +25,19 @@ const posterSet = (path) => [640, 960, 1280, 1600, 1920, 2560]
   .map(width => `${rs(path, width)} ${width}w`).join(", ");
 
 const Hero = ({ off, meta }) => {
+  const homeArt = routeBannerArt({path: "/"});
   const total = Object.values(meta.counts).reduce((a, b) => a + b, 0);
   const out = new Date(`${off.home.release}T00:00:00Z`) <= new Date();
   return (
     <section className="premiere" data-testid="home-hero">
       <div className="premiere__stage">
         <picture data-testid="home-hero-art">
-          <source media="(min-aspect-ratio: 2/1)" sizes="86vw"
-            srcSet={posterSet("/VI/_next/static/media/poster_full.10y8e6nwjx9t5.jpg")} />
-          <source media="(min-aspect-ratio: 6/5)" sizes="86vw"
-            srcSet={posterSet("/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg")} />
-          <img src={rs(off.home.hero, 1024)} sizes="100vw"
-            srcSet={posterSet("/VI/_next/static/media/poster_full.02ig6s_80ei58.jpg")}
+          {!homeArt && <source media="(min-aspect-ratio: 2/1)" sizes="86vw"
+            srcSet={posterSet("/VI/_next/static/media/poster_full.10y8e6nwjx9t5.jpg")} />}
+          {!homeArt && <source media="(min-aspect-ratio: 6/5)" sizes="86vw"
+            srcSet={posterSet("/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg")} />}
+          <img src={rs(homeArt || off.home.hero, 1024)} sizes="100vw"
+            srcSet={homeArt ? officialSrcSet(homeArt) : posterSet("/VI/_next/static/media/poster_full.02ig6s_80ei58.jpg")}
             onError={event => {
               const img = event.currentTarget;
               if (!img.srcset) return;
