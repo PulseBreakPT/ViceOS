@@ -5,7 +5,7 @@
   "kicker": "Trophy & achievement",
   "summary": "Finish one arcade game rather than just launching it.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
     "name": "PowerPyx: GTA VI trophy roadmap",
     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
@@ -31,16 +31,30 @@
         },
         {
           "t": "list",
+          "track": false,
           "items": [
             {
-              "title": "Video games, pool and mini golf",
-              "ref": [
-                "activities",
-                "arcade"
-              ],
-              "text": "Keep playing an arcade title separate from the other minigames."
+              "title": "Bargain World arcade cabinet",
+              "map_pin": "arcade-009",
+              "text": "The Bang For Your Buck cabinet is on the pavement outside the Port Gellhorn store."
             }
           ]
+        }
+      ]
+    },
+    {
+      "title": "Choose a cabinet route",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If you choose Bang For Your Buck, clear Greenbacks Park, Dough View Trail and Broke Peak Lookout. The recorded trophy run continues past the first Stage Complete screen and earns the trophy after the third ground.",
+          "claim_source": {
+            "name": "Recorded Bang For Your Buck trophy run",
+            "url": "https://www.youtube.com/watch?v=lqxN1wFC2l0",
+            "locus": "Stage results and trophy at end of Broke Peak Lookout",
+            "status": "observed",
+            "checked": "2026-12-10"
+          }
         }
       ]
     }
@@ -52,6 +66,13 @@
       "locus": "Stick Fiddler",
       "status": "reported",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "Recorded Bang For Your Buck trophy run",
+      "url": "https://www.youtube.com/watch?v=lqxN1wFC2l0",
+      "locus": "Stage results and trophy at end of Broke Peak Lookout",
+      "status": "observed",
+      "checked": "2026-12-10"
     }
   ]
 }

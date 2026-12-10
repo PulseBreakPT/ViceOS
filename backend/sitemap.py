@@ -103,6 +103,7 @@ r("/money", "Money Making", "guides", "money", "Known takes for every mapped rob
 sheet("/guides/fuel-and-charging", "Fuel, Charging and Repairs", "guides", "guide", "Find fuel pumps, electric charging bays and repair services in Leonida.", related=["/guides/beginners-guide", "/map"])
 sheet("/guides/public-buses", "Public Buses", "guides", "guide", "Read the whole bus-stop name and check the line before boarding.", related=["/guides/fast-travel", "/map"])
 sheet("/guides/fitness-and-gyms", "Fitness and Gyms", "guides", "guide", "Train Strength or Cardio and find the right kind of gym.", related=["/guides/health", "/guides/focus"])
+sheet("/guides/arcade-games", "Arcade and JoySystem Games", "guides", "guide", "Play the four in-game titles or finish one for Stick Fiddler.", related=["/media/in-game", "/track/trophies", "/map"])
 sheet("/guides/console-setup", "Console Setup", "guides", "guide", "Installation space, platform compatibility and ways to play remotely.", related=["/editions", "/guides/best-settings", "/patches"])
 r("/answers", "Questions & Answers", "guides", "answers", "Quick answers computed from the database, each one linked to its source.")
 r("/editions", "Game Editions", "guides", "editions", "Compare Standard and Ultimate, check the boxed release, and see what the separate Vintage Vice City Pack adds.")

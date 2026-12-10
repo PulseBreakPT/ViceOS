@@ -1,0 +1,96 @@
+{
+  "path": "/guides/arcade-games",
+  "title": "Arcade and JoySystem Games",
+  "summary": "Find the home console and the cabinet, then choose the right route for 100% or Stick Fiddler.",
+  "updated": "2026-12-10",
+  "status": "community",
+  "sections": [
+    {
+      "heading": "Start four games or finish one?",
+      "status": "community",
+      "body": [
+        "For the Video Games line in the completion checklist, start each of the four titles once. Leaving after play begins still counts. For Stick Fiddler, pick one game and finish its levels. Four launches do not earn the trophy, and clearing one game does not complete the four-title checklist."
+      ],
+      "links": [
+        [
+          "PowerPyx: video game locations and completion requirements",
+          "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+        ],
+        [
+          "Stick Fiddler trophy",
+          "/track/trophies/stick-fiddler"
+        ]
+      ]
+    },
+    {
+      "heading": "Use the controller by your TV",
+      "status": "community",
+      "body": [
+        "The JoySystem menu contains Tenebrae Lux, Street Trash 3: Dezombifier and Time Jackers Rewind. Early story play can introduce the first two, so check that you have also started Time Jackers before leaving the console. If the controller is unavailable in Chapter 2, the home setup returns later; the home titles remain available after the story."
+      ],
+      "links": [
+        [
+          "PowerPyx: the three home games",
+          "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+        ],
+        [
+          "Rockstar’s in-game cast and music credits",
+          "/media/in-game"
+        ]
+      ]
+    },
+    {
+      "heading": "Find the cabinet outside Bargain World",
+      "status": "community",
+      "body": [
+        "Bang For Your Buck is the cabinet game, not a fourth JoySystem menu entry. In Port Gellhorn, use the machine on the pavement outside Bargain World, near the shop display. The map link opens that cabinet, not the clothing store or a nearby pool table."
+      ],
+      "links": [
+        [
+          "Open the Bargain World cabinet on the map",
+          "/map?pin=arcade-009"
+        ],
+        [
+          "PowerPyx: cabinet location",
+          "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+        ]
+      ]
+    },
+    {
+      "heading": "Finishing Bang For Your Buck",
+      "status": "community",
+      "body": [
+        "Greenbacks Park is open at the start. Read Total Funds on the arcade’s ground selector: reaching $80,000 opens Dough View Trail and reaching $250,000 opens Broke Peak Lookout. These are arcade score thresholds, not purchases from Jason or Lucia’s wallet.",
+        "If you choose this title for Stick Fiddler, clear all three grounds. Opening a locked ground is not the same as finishing it; check the end-of-stage result after the final run."
+      ],
+      "links": [
+        [
+          "AllThingsHow: photographed stage selector",
+          "https://allthings.how/gta-6-bang-for-your-buck-arcade/"
+        ],
+        [
+          "Recorded run: all three stages and trophy",
+          "https://www.youtube.com/watch?v=lqxN1wFC2l0"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: video game locations",
+      "url": "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+    },
+    {
+      "name": "AllThingsHow: photographed stage selector",
+      "url": "https://allthings.how/gta-6-bang-for-your-buck-arcade/"
+    },
+    {
+      "name": "Recorded three-stage trophy run",
+      "url": "https://www.youtube.com/watch?v=lqxN1wFC2l0"
+    },
+    {
+      "name": "Rockstar Games credits",
+      "url": "https://www.rockstargames.com/VI/credits"
+    }
+  ]
+}
