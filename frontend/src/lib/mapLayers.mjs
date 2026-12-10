@@ -54,3 +54,28 @@ export function resolveMapPinId(id, layers, aliases) {
     !layers.has("x-easter-egg") && aliases?.[AQUATIC_PIN]?.layer === "underwater"
     ? AQUATIC_PIN : id;
 }
+
+// A linked pin takes precedence; invalid or incomplete coordinates must not move the camera.
+export function readMapFocus(params, pinsById, aliases, layers = readMapLayers(params)) {
+  const id = resolveMapPinId(params.get("pin"), layers, aliases);
+  const pin = id && pinsById.get(id);
+  if (pin) return { pin, x: null, y: null };
+  const rawX = params.get("x"), rawY = params.get("y");
+  const x = rawX?.trim() ? Number(rawX) : NaN;
+  const y = rawY?.trim() ? Number(rawY) : NaN;
+  return Number.isFinite(x) && Number.isFinite(y)
+    ? { pin: null, x, y } : { pin: null, x: null, y: null };
+}
+
+export function selectMapPinUrl(params, pin, kinds, aliases) {
+  const next = new URLSearchParams(params);
+  next.set("pin", pin[0]);
+  next.delete("x");
+  next.delete("y");
+  const active = readMapLayers(next);
+  const primary = kinds[pin[1]]?.key;
+  if (!active || !primary || active.has(primary) || active.has(aliases?.[pin[0]]?.layer)) return next;
+  active.add(primary);
+  const keys = kinds.map(k => k.key).filter(key => active.has(key));
+  return writeMapLayers(next, keys, keys.length === kinds.length);
+}
