@@ -95,3 +95,7 @@ ViceOS uses official [Rockstar Games](https://www.rockstargames.com/VI) material
 ## Disclaimer
 
 ViceOS is an independent, unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related trademarks belong to their respective owners. Third-party assets and data retain their respective rights and licence terms.
+
+## Official media pipeline
+
+Original packs are retained under `media/gtavi/`. CI and Pages generate responsive WebP derivatives and the local lookup index before building. To prepare them for local development, from the repository root use `python -m pip install Pillow==11.3.0` and `python scripts/prepare_official_media.py` before `yarn start` or `yarn build`. Do not commit generated derivatives or the generated index. Media outside the verified archive keeps its original source. Edition images depict the published configuration, not unrelated base models. All artwork remains © Rockstar Games.
