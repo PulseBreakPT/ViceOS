@@ -1,3 +1,4 @@
+import { entityOfficialImage } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
 import { cheatUnlock } from "@/lib/cheatUnlocks";
 import { Link } from "react-router-dom";
@@ -44,6 +45,7 @@ export function CatalogueCard({ name, image, icon, eyebrow, subtitle, masked = f
 
 export const EntityCard = ({ e, layout }) => {
   const c = cat(e.category);
+  const image = entityOfficialImage(e);
   const L = layout || c.layout;
   const [prefs] = usePrefs();
   const id = `${e.category}-${e.slug}`;
@@ -122,7 +124,7 @@ export const EntityCard = ({ e, layout }) => {
   const actions = <>{compare ? <CompareButton entity={e} /> : <span aria-hidden="true" />}{fav}</>;
 
   return (
-    <CatalogueCard name={e.name} image={e.image} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
+    <CatalogueCard name={e.name} image={image} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
       masked={e.masked} testId={`card-${id}`} link={link} actions={actions} badge={<TierBadge entity={e} className="entity-tier-badge--corner" />}
       className={`catalogue-card--paired ${L === "cheats" ? "universal-card--cheat" : ""}`}>
       {L === "cheats" ? <CheatFields e={e} platform={prefs.platform} /> : <>
