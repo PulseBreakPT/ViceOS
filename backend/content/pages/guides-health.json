@@ -61,6 +61,32 @@
           "/guides/beginners-guide"
         ]
       ]
+    },
+    {
+      "heading": "Find the right medical building",
+      "status": "community",
+      "body": [
+        "The building markers help with navigation; they do not prove that the location restores health or offers a playable service. Use the recovery options above when you need to refill the bar.",
+        "Dalton Island Medical Center is the low building with the covered drop-off. In Key Lento, follow the sign above the columns for the Medical Offices, or the Hamilton H emblem for the private clinic. These are separate Key Lento locations; choose the pin for the exterior you are trying to find."
+      ],
+      "links": [
+        [
+          "Dalton Island Medical Center",
+          "/map?pin=hospital-006"
+        ],
+        [
+          "Key Lento Medical Offices",
+          "/map?pin=hospital-007"
+        ],
+        [
+          "Hamilton Private Health Clinic",
+          "/map?pin=hospital-008"
+        ],
+        [
+          "Hospital locations walkthrough (Dalton Island at 01:12)",
+          "https://www.youtube.com/watch?v=2S2WAl1h_hQ&t=72s"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -71,6 +97,10 @@
     {
       "name": "PowerPyx: character stats in the release build",
       "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+    },
+    {
+      "name": "Hospital locations walkthrough · Dalton Island and Hamilton exteriors",
+      "url": "https://www.youtube.com/watch?v=2S2WAl1h_hQ&t=72s"
     }
   ]
 }
