@@ -36,7 +36,7 @@ export function Tiers({ route }) {
   const requestedMode = params.get("by") || "overall";
   const by = validMode(kind,requestedMode) ? requestedMode : "overall";
   const c = CATS[kind];
-  const { data } = useApi(`/tiers/${kind}?by=${by}${group ? `&group=${encodeURIComponent(group)}` : ""}`);
+  const { data, error } = useApi(`/tiers/${kind}?by=${by}${group ? `&group=${encodeURIComponent(group)}` : ""}`, {keepPreviousData:false});
   return (
     <div className="wrap page-head" data-testid="tiers-page">
       <PageHead route={route} />
@@ -56,7 +56,7 @@ export function Tiers({ route }) {
         {PROFILES[kind][by] && <div className="flex flex-wrap gap-2">{Object.entries(PROFILES[kind][by]).map(([key,weight]) => <span className="chip" key={key}>{c.stats.find(([k])=>k===key)?.[1] || key}: {weight}%</span>)}</div>}
       </details>
       {data && <p className="sm soft mt-4">{data.total} ranked · {data.unranked ?? 0} insufficient data · {data.globalTotal ?? data.total} in global ranking</p>}
-      {!data ? <div className="skeleton h-[40vh] mt-[calc(var(--u)*8)]" /> : data.total === 0 ? (
+      {error ? <Empty title="Ranking unavailable">The current ranking data could not be loaded.</Empty> : !data ? <div className="skeleton h-[40vh] mt-[calc(var(--u)*8)]" /> : data.total === 0 ? (
         <div className="mt-[calc(var(--u)*8)]"><Empty title="Nothing to rank">No entries with stat bars match this filter.</Empty></div>
       ) : (
         <div className="grid gap-[calc(var(--u)*8)] mt-[calc(var(--u)*10)]" data-testid="tiers-list">
