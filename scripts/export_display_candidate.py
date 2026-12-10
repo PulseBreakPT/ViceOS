@@ -209,6 +209,8 @@ def prepare(out):
     append_helipad_guide(dossiers)
     from shop_rail_field_notes import append_field_articles
     append_field_articles(dossiers)
+    from licensed_illustrations import append_licensed_illustrations
+    append_licensed_illustrations(dossiers)
     write(out, "records", dossiers)
 
 
