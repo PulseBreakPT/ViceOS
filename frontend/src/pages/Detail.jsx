@@ -158,7 +158,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   const fields = (e.fields || []).filter(([label]) => !(rec?.liveEditorialFields || []).includes(label));
   const quickFields = vehicle ? fields.filter(([label, value]) => QUICK_FIELD.test(label) && value != null && value !== "") : [];
   const technicalFields = vehicle ? fields.filter((field) => !quickFields.includes(field)) : fields;
-  const gallery = vehicle ? rec?.gallery || [] : [];
+  const gallery = vehicle ? mergeOfficialGallery(rec?.gallery || [], entityOfficialGallery(e)) : [];
   const overviewSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) === 0) : [];
   const mainSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) > 0 && vehicleRank(s.title) < 9) : [];
   const finalSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) >= 9) : [];
@@ -242,7 +242,7 @@ export default function Detail({ route, category, slug, dynamic }) {
     </details>
   ) : null;
   const leadBlock = ["cheats", "radio", "news", "guides", "locations", "outfits"].includes(category);
-  const locationGallery = category === "locations" && !e.masked ? entityOfficialGallery(e).filter(im => !rec?.gallery?.some(g => rs(typeof g === "string" ? g : g.src, 960) === rs(im.src, 960)) && rs(e.image, 960) !== rs(im.src, 960)) : [];
+  const locationGallery = ["locations", "shops", "clothing"].includes(category) && !e.masked ? entityOfficialGallery(e).filter(im => !rec?.gallery?.some(g => rs(typeof g === "string" ? g : g.src, 960) === rs(im.src, 960)) && rs(e.image, 960) !== rs(im.src, 960)) : [];
   const cover = !e.masked && !block && !rec?.gallery?.length && e.image;
   const hasSidebar = Boolean(vehicle || (block && specs) || facets.length || links.length || areas.length || e.masked);
   const lane = vehicle ? (
@@ -296,7 +296,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
       </section>
     )}
-    {locationGallery.length > 0 && <section className="grid gap-3" aria-label="Official location gallery"><h2 className="h3">Official screenshots</h2><Gallery images={locationGallery} id="location-local-gallery" /><p className="xs mute">Images © Rockstar Games</p></section>}
+    {locationGallery.length > 0 && <section className="grid gap-3" aria-label="Official subject gallery"><h2 className="h3">Official screenshots</h2><Gallery images={locationGallery} id="location-local-gallery" /><p className="xs mute">Images © Rockstar Games</p></section>}
     {cover && <div className="card"><div className="card__media aspect-[16/10]"><Img src={e.image} w={1280} alt={e.name} className="absolute inset-0 w-full h-full object-contain" /></div></div>}
     {leadBlock && block}
     {weapon && hasStats && (
