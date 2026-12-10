@@ -1,14 +1,14 @@
 from copy import deepcopy
 import unittest
 
-from licensed_illustrations import append_licensed_illustrations, reviewed
+from licensed_illustrations import ASSETS, append_licensed_illustrations, reviewed
 
 
 class LicensedIllustrationsTest(unittest.TestCase):
     def test_only_exact_original_assets_are_allowed(self):
         rows = reviewed()
-        self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 9)
-        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 13)
+        self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 20)
+        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 14)
         altered = deepcopy(rows)
         altered[-1]["asset"] = "hq/unreviewed.svg"
         with self.assertRaises(ValueError):
@@ -25,10 +25,25 @@ class LicensedIllustrationsTest(unittest.TestCase):
             self.assertEqual(d[key]["sections"][-1]["blocks"][0]["t"],"licensed-illustration")
 
 
+    def test_new_stay_locators_are_unique_and_the_police_glyph_is_adapted(self):
+        rows = reviewed()
+        assets = {r["asset"] for r in rows}
+        self.assertEqual(len(assets), len(rows))
+        for name in ("ocean-view-hotel", "hotel-dixon", "starlet-motel", "easy-inn-motel", "x-hotel"):
+            row = next(r for r in rows if r["asset"] == f"gtadb/{name}.svg")
+            self.assertEqual(len(set(row["source_rows"])), 4)
+            self.assertEqual(row["source_rows"][0], row["source_id"])
+            self.assertIn("not routes or entrances", row["caption"])
+        police = next(r for r in rows if r["asset"] == "hq/police-station.svg")
+        self.assertEqual(police["key"], "landmarks/police-station-l1954")
+        self.assertNotIn("wayfinding", police)
+        self.assertIn("ViceOS changed the presentation", (ASSETS / police["asset"]).read_text())
+        self.assertIn("not a Rockstar map marker", police["caption"])
+
     def test_exact_wayfinding_and_sources(self):
         rows = reviewed()
         context = [r for r in rows if "wayfinding" in r]
-        self.assertEqual(len(context), 5)
+        self.assertEqual(len(context), 16)
         altered = deepcopy(rows)
         next(r for r in altered if "source_rows" in r)["source_rows"][1] = "L565"
         with self.assertRaises(ValueError):

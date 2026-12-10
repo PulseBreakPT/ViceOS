@@ -35,6 +35,18 @@ PLACEMENTS = {
     "collectibles/x-wyman-car": ("hq/wyman-car.svg", "wyman-car"),
     "shops/primo-electronics-phone-store-004": ("hq/phone-store.svg", "phone-store"),
     "collectibles/meteorite": ("hq/meteorite.svg", "meteorite"),
+    "landmarks/ocean-view-hotel-l36": ("gtadb/ocean-view-hotel.svg", "L36"),
+    "landmarks/hotel-dixon-l32": ("gtadb/hotel-dixon.svg", "L32"),
+    "landmarks/dominion-hotel-l25": ("gtadb/dominion-hotel.svg", "L25"),
+    "landmarks/paramour-hotel-l35": ("gtadb/paramour-hotel.svg", "L35"),
+    "landmarks/hotel-neptune-l41": ("gtadb/hotel-neptune.svg", "L41"),
+    "landmarks/seashell-hotel-l45": ("gtadb/seashell-hotel.svg", "L45"),
+    "landmarks/cortez-hotel-l47": ("gtadb/cortez-hotel.svg", "L47"),
+    "landmarks/atlantis-hotel-l49": ("gtadb/atlantis-hotel.svg", "L49"),
+    "landmarks/starlet-motel-l304": ("gtadb/starlet-motel.svg", "L304"),
+    "landmarks/easy-inn-motel-l309": ("gtadb/easy-inn-motel.svg", "L309"),
+    "landmarks/x-hotel-l565": ("gtadb/x-hotel.svg", "L565"),
+    "landmarks/police-station-l1954": ("hq/police-station.svg", "police-station"),
 }
 
 
@@ -45,6 +57,17 @@ WAYFINDING_ROWS = {
     "landmarks/clarissa-hotel-l569": ('L569', 'L224', 'L2266', 'L222'),
     "landmarks/ambrosia-raceway-park-l590": ('L590', 'L3784', 'L1199', 'L932'),
     "landmarks/shoreline-market-l671": ('L671', 'L567', 'L440', 'L710'),
+    "landmarks/ocean-view-hotel-l36": ('L36', 'L35', 'L611', 'L4845'),
+    "landmarks/hotel-dixon-l32": ('L32', 'L29', 'L35', 'L611'),
+    "landmarks/dominion-hotel-l25": ('L25', 'L24', 'L27', 'L74'),
+    "landmarks/paramour-hotel-l35": ('L35', 'L36', 'L32', 'L611'),
+    "landmarks/hotel-neptune-l41": ('L41', 'L40', 'L43', 'L71'),
+    "landmarks/seashell-hotel-l45": ('L45', 'L43', 'L4728', 'L49'),
+    "landmarks/cortez-hotel-l47": ('L47', 'L46', 'L49', 'L5944'),
+    "landmarks/atlantis-hotel-l49": ('L49', 'L47', 'L51', 'L5935'),
+    "landmarks/starlet-motel-l304": ('L304', 'L308', 'L4079', 'L305'),
+    "landmarks/easy-inn-motel-l309": ('L309', 'L310', 'L316', 'L413'),
+    "landmarks/x-hotel-l565": ('L565', 'L2445', 'L2446', 'L2424'),
 }
 RACEWAY_VIDEO = "https://www.youtube.com/watch?v=4udwRnNKGk8"
 

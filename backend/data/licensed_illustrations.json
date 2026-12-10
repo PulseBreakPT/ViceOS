@@ -269,5 +269,235 @@
     "alt": "Community map pin with a bright flare symbol for meteorites",
     "caption": "Meteorite map symbol by GTA 6 HQ. Community artwork, not the in-game pickup icon.",
     "sha256": "2c5a6286f1b2b8c3039ac0dafae69b4e941a0bb74f1ef059cda7d392c87e3cea"
+  },
+  {
+    "key": "landmarks/ocean-view-hotel-l36",
+    "name": "Ocean View Hotel",
+    "asset": "gtadb/ocean-view-hotel.svg",
+    "kind": "locator",
+    "source_id": "L36",
+    "alt": "Ocean View Hotel highlighted among Paramour Hotel, Kington Hotel, Seven Seas Seafood.",
+    "caption": "Ocean View Hotel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "cf2e7acfcf1c1d1281fe9ea5abf6110d32d93d8d3c63fe770e7fb368914c41c6",
+    "source_rows": [
+      "L36",
+      "L35",
+      "L611",
+      "L4845"
+    ],
+    "wayfinding": {
+      "title": "Two hotels on Shore Drive",
+      "note": "The Ocean View marker is on the waterfront strip just south of the Paramour. Kington Hotel is inland to the west, while Seven Seas Seafood is farther south along the same strip. These four landmarks distinguish the hotel from its neighbours, not the Vintage Pack pickup position."
+    }
+  },
+  {
+    "key": "landmarks/hotel-dixon-l32",
+    "name": "Hotel Dixon",
+    "asset": "gtadb/hotel-dixon.svg",
+    "kind": "locator",
+    "source_id": "L32",
+    "alt": "Hotel Dixon highlighted among Cirque de Cuisine, Paramour Hotel, Kington Hotel.",
+    "caption": "Hotel Dixon and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "fd4b48811ae380e89a0a701b82549a49ef43f2fed13b8b759a66adadb9a3b1f2",
+    "source_rows": [
+      "L32",
+      "L29",
+      "L35",
+      "L611"
+    ],
+    "wayfinding": {
+      "title": "Find the Dixon north of the Paramour",
+      "note": "Hotel Dixon lies between Cirque de Cuisine to the north and the Paramour to the south. Kington is farther inland from the water-facing strip. If a location reference points you south past the Paramour, you have moved beyond the Dixon."
+    }
+  },
+  {
+    "key": "landmarks/dominion-hotel-l25",
+    "name": "Dominion Hotel",
+    "asset": "gtadb/dominion-hotel.svg",
+    "kind": "locator",
+    "source_id": "L25",
+    "alt": "Dominion Hotel highlighted among Ocean Bay Apartments, The Alvaro, Charleston Hotel.",
+    "caption": "Dominion Hotel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "f18f78cff4cf6206be59c70103a4d5713a43d7ff8169ff4b602ac791730c1c28",
+    "source_rows": [
+      "L25",
+      "L24",
+      "L27",
+      "L74"
+    ],
+    "wayfinding": {
+      "title": "Separate the Dominion from nearby hotels",
+      "note": "On this part of Shore Drive, Ocean Bay Apartments is northeast of the Dominion and The Alvaro is southwest along the waterfront strip. Charleston Hotel lies farther west, so its pin is not interchangeable with Dominion’s."
+    }
+  },
+  {
+    "key": "landmarks/paramour-hotel-l35",
+    "name": "Paramour Hotel",
+    "asset": "gtadb/paramour-hotel.svg",
+    "kind": "locator",
+    "source_id": "L35",
+    "alt": "Paramour Hotel highlighted among Ocean View Hotel, Hotel Dixon, Kington Hotel.",
+    "caption": "Paramour Hotel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "ac15c6f8acbb80fc8ba10b1db865f722e9b1323a9d60f4c3912482180b02977e",
+    "source_rows": [
+      "L35",
+      "L36",
+      "L32",
+      "L611"
+    ],
+    "wayfinding": {
+      "title": "The hotel between Dixon and Ocean View",
+      "note": "The Paramour is the middle stop among these three Shore Drive hotels: Dixon is to the north and Ocean View lies immediately south. Kington sits off that line to the west; use it to tell the inland and waterfront references apart."
+    }
+  },
+  {
+    "key": "landmarks/hotel-neptune-l41",
+    "name": "Hotel Neptune",
+    "asset": "gtadb/hotel-neptune.svg",
+    "kind": "locator",
+    "source_id": "L41",
+    "alt": "Hotel Neptune highlighted among Boardwalk, The Banana Hole, Wheeler Apartments.",
+    "caption": "Hotel Neptune and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "c7edf75a9bb33275793a186320c4a4369457cb641a72f13e143bd938efd8c42e",
+    "source_rows": [
+      "L41",
+      "L40",
+      "L43",
+      "L71"
+    ],
+    "wayfinding": {
+      "title": "The shoreline side of Wheeler Apartments",
+      "note": "Use Boardwalk as the next reference north of Hotel Neptune and The Banana Hole as the next one south. Wheeler Apartments is set farther inland than these Shore Drive pins. Neptune refers to the hotel marker, not to the waterfront path."
+    }
+  },
+  {
+    "key": "landmarks/seashell-hotel-l45",
+    "name": "Seashell Hotel",
+    "asset": "gtadb/seashell-hotel.svg",
+    "kind": "locator",
+    "source_id": "L45",
+    "alt": "Seashell Hotel highlighted among The Banana Hole, Bohemia Hotel, Atlantis Hotel.",
+    "caption": "Seashell Hotel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "ede17a0de02173947cf867708d099c92ca15bf9b65319812dc5a764c9bce2072",
+    "source_rows": [
+      "L45",
+      "L43",
+      "L4728",
+      "L49"
+    ],
+    "wayfinding": {
+      "title": "Seashell, Bohemia and Atlantis",
+      "note": "Seashell is the Shore Drive pin south of The Banana Hole and north of Atlantis. Bohemia Hotel is almost level with Seashell but farther inland to the west, so it makes a useful cue for choosing the right hotel on the map."
+    }
+  },
+  {
+    "key": "landmarks/cortez-hotel-l47",
+    "name": "Cortez Hotel",
+    "asset": "gtadb/cortez-hotel.svg",
+    "kind": "locator",
+    "source_id": "L47",
+    "alt": "Cortez Hotel highlighted among Sunlite Motel, Atlantis Hotel, The Rusty Needle.",
+    "caption": "Cortez Hotel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "8fb168b10f52ca92441344770957f6da9ba6c77834a8d864a5b4607e208e5a4b",
+    "source_rows": [
+      "L47",
+      "L46",
+      "L49",
+      "L5944"
+    ],
+    "wayfinding": {
+      "title": "Cortez is on the hotel strip",
+      "note": "The Cortez sits northwest of the Sunlite Motel marker and north of Atlantis. The Rusty Needle is inland on the other side of the close hotel grouping. Use those differences to read the marker rather than inferring a route between buildings."
+    }
+  },
+  {
+    "key": "landmarks/atlantis-hotel-l49",
+    "name": "Atlantis Hotel",
+    "asset": "gtadb/atlantis-hotel.svg",
+    "kind": "locator",
+    "source_id": "L49",
+    "alt": "Atlantis Hotel highlighted among Cortez Hotel, Cordelia, Cabana Beach Store.",
+    "caption": "Atlantis Hotel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "1ba4cb334f5ca853d06ab5b9a0d6d88ebd102ade58ad5d042353c81f6d627947",
+    "source_rows": [
+      "L49",
+      "L47",
+      "L51",
+      "L5935"
+    ],
+    "wayfinding": {
+      "title": "Read the southern end of the promenade",
+      "note": "From north to south, the three marked names are Cortez Hotel, Atlantis and Cordelia. The Cabana Beach Store is inland and northwest of Atlantis. This guide separates the hotel labels without claiming an open entrance or room."
+    }
+  },
+  {
+    "key": "landmarks/starlet-motel-l304",
+    "name": "Starlet Motel",
+    "asset": "gtadb/starlet-motel.svg",
+    "kind": "locator",
+    "source_id": "L304",
+    "alt": "Starlet Motel highlighted among Alpha Gas Station, Mitchel Auto Center, Radio Mast.",
+    "caption": "Starlet Motel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "f75058aaa84492385607ea7a74474c864ab2827a404fd1a9a6b8d3cee8601ea0",
+    "source_rows": [
+      "L304",
+      "L308",
+      "L4079",
+      "L305"
+    ],
+    "wayfinding": {
+      "title": "The motel on Historic Route 628",
+      "note": "The Starlet Motel reference is on Historic Route 628, southwest of the mapped Alpha Gas Station and southeast of Mitchel Auto Center. The radio mast lies farther southeast. This is a locator for the motel during the story, not a promise that its room remains available after you leave."
+    }
+  },
+  {
+    "key": "landmarks/easy-inn-motel-l309",
+    "name": "Easy Inn Motel",
+    "asset": "gtadb/easy-inn-motel.svg",
+    "kind": "locator",
+    "source_id": "L309",
+    "alt": "Easy Inn Motel highlighted among Hank’s Waffles, Car Wash, Qwick-Fix Autocare.",
+    "caption": "Easy Inn Motel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "9954a192e641157b8b042e1e4452b4d18bce65cdc2cc5dc022bc2ec2d004e716",
+    "source_rows": [
+      "L309",
+      "L310",
+      "L316",
+      "L413"
+    ],
+    "wayfinding": {
+      "title": "Easy Inn is not the Starlet",
+      "note": "Easy Inn is mapped by I-404 and SR-32, not at the Starlet Motel on Historic Route 628. The motel is southeast of Hank’s Waffles and east of the nearest marked car wash; Qwick-Fix Autocare is off to its southwest."
+    }
+  },
+  {
+    "key": "landmarks/x-hotel-l565",
+    "name": "X Hotel",
+    "asset": "gtadb/x-hotel.svg",
+    "kind": "locator",
+    "source_id": "L565",
+    "alt": "X Hotel highlighted among X Hotel Parking Lot, Covered Parking Lot, Gas Station.",
+    "caption": "X Hotel and three nearby map landmarks. Schematic positions, not routes or entrances.",
+    "sha256": "c4c9221a8464790e6031ddce45aeb4e01815699c323be19bc17080be54c5dc2e",
+    "source_rows": [
+      "L565",
+      "L2445",
+      "L2446",
+      "L2424"
+    ],
+    "wayfinding": {
+      "title": "Separate the hotel from its parking pin",
+      "note": "The X Hotel parking marker is just northeast of the hotel building marker. The covered parking lot is a separate point still farther east, and the gas station is southeast of the hotel. These references do not establish routes or what is accessible inside the hotel."
+    }
+  },
+  {
+    "key": "landmarks/police-station-l1954",
+    "name": "Police station",
+    "asset": "hq/police-station.svg",
+    "kind": "icon",
+    "source_id": "police-station",
+    "alt": "Shield-and-star reference symbol for the Tequesta police station.",
+    "caption": "Police station reference symbol in the ViceOS style. Google Material Symbols identified through GTA 6 HQ; not a Rockstar map marker.",
+    "sha256": "50d38726db6c799c64d22902a9d0c883bd37cf2de866b3aa5f28c30c4ad6e054"
   }
 ]
