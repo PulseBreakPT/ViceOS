@@ -3,7 +3,7 @@ import { lazy } from "react";
 import "@/App.css";
 import { BrowserRouter, HashRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AudioProvider } from "@/lib/audio";
-import { catalogPath, resolve, useManifest } from "@/lib/routes";
+import { catalogPath, resolve, useManifestState } from "@/lib/routes";
 import { Layout } from "@/components/layout/Layout";
 import { SectionStrip } from "@/components/Page";
 import Home from "@/pages/Home";
@@ -77,7 +77,7 @@ const LEGACY = { "/completion": "/track", "/compare": "/garage/compare", "/quiz"
 
 function Resolver() {
   const { pathname, search } = useLocation();
-  useManifest();
+  const {isValidating}=useManifestState();
   const { path, route, parent, slug } = resolve(pathname);
   if (route) {
     const Page = TEMPLATES[route.template] || NotFound;
@@ -93,9 +93,10 @@ function Resolver() {
   if (parent?.template === "collections") return <><Collections key={path} route={parent} slug={slug} /><SectionStrip route={parent} /></>;
   if (parent?.template === "sheet") return <><SheetRecord key={path} route={parent} slug={slug} /><SectionStrip route={parent} /></>;
   if (parent) return <><Detail key={path} route={parent} category={parent.entity} slug={slug} dynamic /><SectionStrip route={parent} /></>;
-  if (LEGACY[path]) return <Navigate to={LEGACY[path]} replace />;
+  if (LEGACY[path]) return <Navigate to={`${LEGACY[path]}${search}`} replace />;
   const old = path.match(/^\/db\/([a-z]+)(?:\/(.+))?$/);
   if (old && !catalogPath(old[1]).startsWith("/db/")) return <Navigate to={`${catalogPath(old[1])}${old[2] ? `/${old[2]}` : ""}${search}`} replace />;
+  if(isValidating)return <div className="wrap page-head"><div className="skeleton h-64" aria-label="Checking route" /></div>;
   return <NotFound />;
 }
 
