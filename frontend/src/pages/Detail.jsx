@@ -1,3 +1,4 @@
+import { safeSummary, titleSize, uniqueEntries } from "@/lib/sssIntelligence.mjs";
 import { entityOfficialGallery, entityOfficialImage, mergeOfficialGallery, routeBannerArt } from "@/lib/officialMedia";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
@@ -146,9 +147,9 @@ export default function Detail({ route, category, slug, dynamic }) {
   }
 
   const pageBanner = !dynamic ? routeBannerArt(route) : null;
-  const size = e.name.length <= 14 ? "d1" : e.name.length <= 30 ? "d2" : "d3";
+  const size = titleSize(e.name);
   const rec = e.masked ? null : orderCategoryRecord(recordForSpoilerPreference(data.record, prefs.spoilers), category);
-  const lead = e.masked || e.category === "news" ? null : rec?.summary?.trim() || e.summary;
+  const lead = e.masked || e.category === "news" ? null : safeSummary(rec?.summary || e.summary);
   const vehicle = e.category === "vehicles" && !e.masked;
   const weapon = e.category === "weapons" && !e.masked;
   const editorialEquipment = vehicle || weapon;
@@ -168,7 +169,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   const block = blockFor(e);
   const hasStats = c.stats && Object.keys(e.stats || {}).length > 0;
   const facets = Object.entries(e.facets || {}).filter(([k, v]) => v && c.facets.some(([key]) => key === k));
-  const related = (data.related || []).filter((r) => !r.masked).slice(0, 8);
+  const related = uniqueEntries(data.related).filter(r=>!r.masked&&(prefs.spoilers||!r.spoiler)&&!(r.category===e.category&&r.slug===e.slug)).slice(0,8);
   const links = data.links || [];
   const areas = data.areas || [];
 
