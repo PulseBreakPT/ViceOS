@@ -1,5 +1,191 @@
 [
   {
+    "id": "under-the-bridge-001",
+    "name": "Under the Bridge: Macalister River North",
+    "description": "Macalister North is where the broad divided highway crosses the river above the winding southern roads. Look for the ramp bends around the blue channel, not the little bridge in the valley.",
+    "evidence": "gta-6-bridge-198-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-002",
+    "name": "Under the Bridge: Interstate 297 Overpass",
+    "description": "The Interstate 297 target sits where the north–south local road crosses the big divided road before it sweeps down toward the coast. It is beside the long access loop leading to the sandy shoreline.",
+    "evidence": "gta-6-bridge-199-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-003",
+    "name": "Under the Bridge: West Moreau Overpass",
+    "description": "The overpass marker is at the straight line through the cleared hillside, crossing a local road that bends toward the creek below. It is east of West Moreau Railroad North, farther from the lake.",
+    "evidence": "gta-6-bridge-191-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-004",
+    "name": "Under the Bridge: Macalister River Central",
+    "description": "The central Macalister marker is the east–west span at the bend just below an island-like patch of water. Its approaches wind through open land, unlike the big northern highway crossing.",
+    "evidence": "gta-6-bridge-197-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-005",
+    "name": "Under the Bridge: West Moreau Railroad North",
+    "description": "The northern railroad runs across the small river corridor just off the lake edge. The marker sits by the rural road curve where the track leaves the water and heads east into open hills.",
+    "evidence": "gta-6-bridge-190-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-006",
+    "name": "Under the Bridge: Macalister Gold Mine",
+    "description": "At the Macalister Gold Mine, the broad diagonal highway crosses just above the large excavation area and its looping access roads. The site has ponds running along the south side of the crossing.",
+    "evidence": "gta-6-bridge-192-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-007",
+    "name": "North Kalaga Bridge",
+    "description": "Use the diagonal link over the narrow northbound river at the fork west of the winding roads. The main interchange sits to the west; Macalister River Central crosses farther inland on the east–west road.",
+    "evidence": "gta-6-bridge-196-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-008",
+    "name": "Under the Bridge: East Lummox County Overpass",
+    "description": "At East Lummox, the broad highway curves near the coast and passes the minor connector above the port. The bay is to the west, and the long beach lies on the outer side of the road.",
+    "evidence": "gta-6-bridge-200-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-009",
+    "name": "Under the Bridge: West Moreau Railroad South",
+    "description": "The southern West Moreau railroad marker sits on the thin line that crosses the local connector above the larger divided road. It is beside the rectangular grids, not the railway farther north near the lake.",
+    "evidence": "gta-6-bridge-189-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-010",
+    "name": "Under the Bridge: West Kalaga Overpass North",
+    "description": "The North marker is on the broad carriageway beside the rectangular extension of the road grid. The West Moreau rail crossing is just north of it across the same local alignment.",
+    "evidence": "gta-6-bridge-188-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-011",
+    "name": "Under the Bridge: West Kalaga Overpass South",
+    "description": "The southern overpass sits on the slope-side highway at the first road junction to the west of the longer interchange. The land below has sharp bends and the little creek runs along the north side.",
+    "evidence": "gta-6-bridge-187-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-012",
+    "name": "Under the Bridge: Kalaga River South",
+    "description": "This is the short river crossing just east of the reservoir approaches, where the local road spans a thin winding channel. The diagonal reservoir bridge is on a wider stretch of water to the southwest.",
+    "evidence": "gta-6-bridge-195-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-013",
+    "name": "Under the Bridge: Tallaloko River",
+    "description": "The Tallaloko local crossing spans the narrow stream just south of the big north–south highway junction. The large lake on the west side and the port on the east make the road pair easy to separate.",
+    "evidence": "gta-6-bridge-201-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-014",
+    "name": "Under the Bridge: Kalaga Reservoir",
+    "description": "The marker is on the diagonal road across the reservoir's narrow neck. It connects the two shore road networks before the big junction and the separate South Kalaga overpass farther east.",
+    "evidence": "gta-6-bridge-193-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-015",
+    "name": "Under the Bridge: Millport Overpass",
+    "description": "At Millport, use the curving highway crossing over the south edge of the stream beside the port. The narrow local road at Tallaloko River crosses the same corridor farther west.",
+    "evidence": "gta-6-bridge-202-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-016",
+    "name": "Under the Bridge: South Kalaga Overpass",
+    "description": "South Kalaga's overpass is on the next road junction east of the reservoir, over land rather than the reservoir itself. The blue basin is visible to the west of the compact triangular intersection.",
+    "evidence": "gta-6-bridge-194-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-017",
+    "name": "Under the Bridge: North Leonard County Overpass",
+    "description": "Look south of the rectangular roadside complex where its access road meets the divided highway. This overpass sits on the highway crossing, while the nearby railway target is farther around the bend to the west.",
+    "evidence": "gta-6-bridge-129-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-018",
+    "name": "Under the Bridge: North Leonard County Railway",
+    "description": "The slender rail alignment cuts diagonally across just west of the North Leonard highway access. Use the crossing beside the curved on-ramp and marsh edge rather than the road overpass next to the complex.",
+    "evidence": "gta-6-bridge-130-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-019",
+    "name": "Under the Bridge: West Kalaga Overpass West",
+    "description": "The western marker sits on a narrow connector at the junction beside the looping mountain road. It is inland from the curving highway section, where West Kalaga South and North are tracked separately.",
+    "evidence": "gta-6-bridge-186-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-020",
+    "name": "Under the Bridge: North Kelly County Overpass West",
+    "description": "The western overpass is where the minor road passes the wide curved motorway beneath the winding hillside roads. It does not share the landscape of the eastern North Kelly marker by the river mouth.",
+    "evidence": "gta-6-bridge-185-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-021",
+    "name": "Under the Bridge: Richard Barebone Overpass East",
+    "description": "The East marker sits on the carriageway closest to the wooded coastal side of Pitcher Road. It is the second span across the same diagonal local road, a short distance from Richard Barebone West.",
+    "evidence": "gta-6-bridge-128-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-022",
+    "name": "Under the Bridge: Richard Barebone Overpass West",
+    "description": "At Pitcher Road, the diagonal local connection cuts across two carriageways. The West marker is on the side facing the looping western access road and above the small roadside pond.",
+    "evidence": "gta-6-bridge-127-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-023",
+    "name": "Under the Bridge: North Leonard County Overpass North",
+    "description": "Where the broad highway crosses the winding Kalaga River corridor, look at the deck after the ramp split. The target is on the upper divided road, separate from the local Kalaga River bridge below.",
+    "evidence": "gta-6-bridge-140-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-024",
+    "name": "Under the Bridge: Kalaga River",
+    "description": "Just south of the big highway, the diagonal local road crosses the narrow river. The sheds and branching access roads on the east bank help distinguish this from the nearby motorway marker.",
+    "evidence": "gta-6-bridge-141-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-025",
+    "name": "Under the Bridge: Draper Island East",
+    "description": "The major road crosses the broad blue inlet east of the island, reaching the coastal bends and interchange on the other side. The thin railroad to the south is tracked separately.",
+    "evidence": "gta-6-bridge-165-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-026",
+    "name": "Under the Bridge: Kalaga River Railroad",
+    "description": "The railroad crosses the narrow reach between the winding upstream river and its open mouth. The rails run almost east–west above the wide diagonal road bridge.",
+    "evidence": "gta-6-bridge-142-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-027",
+    "name": "Under the Bridge: Kalaga River Mouth",
+    "description": "The mouth target is the diagonal road over the widening river, east of the main north–south interchange. The parallel railroad is upstream on the narrower channel.",
+    "evidence": "gta-6-bridge-143-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-028",
+    "name": "Under the Bridge: North Kelly County Overpass East",
+    "description": "At the east side of the North Kelly routes, a local access road crosses beside the north–south highway. The opening to the river mouth is farther east; the stunt here is the land crossing just before that water.",
+    "evidence": "gta-6-bridge-144-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-029",
+    "name": "Under the Bridge: Saputka River Railroad East",
+    "description": "The railroad runs southeast toward the big oval complex and crosses the river on its north side. The road bridge follows the same river farther upstream; this marker is the rail span close to the track venue.",
+    "evidence": "gta-6-bridge-147-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-030",
+    "name": "Under the Bridge: Waning Sands Railroad",
+    "description": "Follow the thin rail line beside the divided coast road to the east–west crossing into the sandy headland. This rail marker is just west of the Waning Sands highway overpass.",
+    "evidence": "gta-6-bridge-126-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-031",
+    "name": "Under the Bridge: Providence Canyon Railroad",
+    "description": "Where a thin railroad cuts across an isolated road junction in the green canyon, look for the marked rail span just below the higher road. No major open-water crossing is indicated in this section.",
+    "evidence": "gta-6-bridge-164-close.jpg"
+  },
+  {
     "id": "under-the-bridge-032",
     "name": "Under the Bridge: Waning Sands Overpass",
     "description": "The overpass is west of the Leith crossing near the spaghetti-like bends in the open land. Its marker is over the parallel north–south routes, not over the broad water toward the beach.",
@@ -10,6 +196,90 @@
     "name": "Under the Bridge: Leith River North",
     "description": "The northern crossing reaches the green beach strip immediately below the sand peninsula's tip. The target lies where the road breaks from the mainland's parallel corridor across the river.",
     "evidence": "gta-6-bridge-124-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-034",
+    "name": "Under the Bridge: Saputka River Railroad North",
+    "description": "This rail marker spans the small water break beside the north bank's parallel street pattern. It is east of the mid-island bridge on the same thin line, just before the rails reach the mainland side.",
+    "evidence": "gta-6-bridge-169-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-035",
+    "name": "Draper Island Bridge",
+    "description": "Draper Island Bridge is the skinny span between the green islands in the middle of the water. Rail markers continue along the same line across adjacent gaps, so match the exact island name.",
+    "evidence": "gta-6-bridge-170-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-036",
+    "name": "Under the Bridge: North Frogswater Railroad",
+    "description": "The rail line passes above a narrow local road south of the river bend. Look for its diagonal crossing between the layered interchange ramps and the sandy inside bank of the river.",
+    "evidence": "gta-6-bridge-146-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-037",
+    "name": "Under the Bridge: Saputka River West",
+    "description": "The straight north–south road bridge at the river fork is Saputka West. The thin diagonal railroad crosses farther toward the islands, while the larger road to the east bends alongside the hills.",
+    "evidence": "gta-6-bridge-167-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-038",
+    "name": "Under the Bridge: Saputka River",
+    "description": "The diagonal main road takes the center crossing over the river east of the large north–south approach. The shoreline turns into patchy marsh here before reaching the western railroad markers.",
+    "evidence": "gta-6-bridge-166-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-039",
+    "name": "Under the Bridge: Saputka River Railroad West",
+    "description": "At the western branch of the mouth, the marker sits on the diagonal rail line threading between pieces of marsh. It is left of the straight road crossing and closer to the open water.",
+    "evidence": "gta-6-bridge-168-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-040",
+    "name": "Under the Bridge: Saputka River Mouth",
+    "description": "The highway crosses the Saputka directly above the large looping race venue near the coast. Its mouth marker is where the river enters open water, separate from the railroad crossing upstream.",
+    "evidence": "gta-6-bridge-145-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-041",
+    "name": "Under the Bridge: Tybee Channel North",
+    "description": "At the lake end of Tybee Channel, the divided road crosses the water at the head of the big loop ramp. Railroad North is on the thinner line just up-channel, not at this highway bridge.",
+    "evidence": "gta-6-bridge-131-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-042",
+    "name": "Under the Bridge: Tybee Channel Railroad North",
+    "description": "The rail marker is beside where the north end of the Tybee Channel reaches the lake. Find its thin crossing between the looping interchange and the waterway, rather than the much wider adjacent highway span.",
+    "evidence": "gta-6-bridge-132-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-043",
+    "name": "Under the Bridge: Draper Island South",
+    "description": "South of Draper, the wider coastal approach crosses open water beside the industrial shoreline. The diagonal railway to the southwest is the Gowing route, not this road bridge.",
+    "evidence": "gta-6-bridge-171-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-044",
+    "name": "Under the Bridge: Saputka River Railroad",
+    "description": "At the Saputka bend, the railway crosses where the river turns from the wooded hills into the valley. The road bridge at Saputka River East is visible farther along the water, not at the diagonal track.",
+    "evidence": "gta-6-bridge-162-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-045",
+    "name": "Under the Bridge: Saputka River East",
+    "description": "The East target is the local road spanning the meandering river by the fork. The channel runs past a dense loop of small roads to the east; the rail marker sits farther upstream.",
+    "evidence": "gta-6-bridge-163-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-046",
+    "name": "Gowing Railroad Bridge",
+    "description": "The railroad bridge runs diagonally across the bay with small structures shown along the span. Gowing is the offshore marker between the last little island and the closer mainland shore.",
+    "evidence": "gta-6-bridge-172-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-047",
+    "name": "Under the Bridge: Kelly River North",
+    "description": "The river runs north–south here between two clusters of branching roads. Apply the marker at the small east–west link just before the large three-way junction on the east bank.",
+    "evidence": "gta-6-bridge-161-close.jpg"
   },
   {
     "id": "under-the-bridge-048",
@@ -36,10 +306,46 @@
     "evidence": "gta-6-bridge-121-close.jpg"
   },
   {
+    "id": "under-the-bridge-052",
+    "name": "Graffiti Bridge",
+    "description": "The narrow diagonal span at the blue river bend is Graffiti Bridge. The long local road sweeps down beside it rather than crossing exactly where the compact road connection does.",
+    "evidence": "gta-6-bridge-160-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-053",
+    "name": "Under the Bridge: Allied Crystal Pipeline",
+    "description": "From the town blocks, look across the long north–south industrial channel to the compound by the basin. The pipeline crossing is above the road and rail lines nearer the tank farm.",
+    "evidence": "gta-6-bridge-148-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-054",
+    "name": "Under the Bridge: Belville Canal North",
+    "description": "The northern Belville crossing is on the road across the canal just below the small industrial compound and basin. The tracks over the same straight canal are marked a little farther south.",
+    "evidence": "gta-6-bridge-133-close.jpg"
+  },
+  {
     "id": "under-the-bridge-055",
     "name": "Under the Bridge: West Mall Drive",
     "description": "West Mall Drive is beside the northern tip of the tight triangle of roads by the canal. The mall buildings are to the east, with the long straight corridor on the opposite bank.",
     "evidence": "gta-6-bridge-119-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-056",
+    "name": "Under the Bridge: Belville Canal Railroad",
+    "description": "Opposite the round tank outlines, find the slender crossing on the straight Belville Canal. The Belville Canal North road span sits above it, closer to the basin and industrial complex.",
+    "evidence": "gta-6-bridge-134-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-057",
+    "name": "Under the Bridge: Ambrosia East Railroad North",
+    "description": "At Ambrosia's east edge, the railroad crosses the channel near the route into the compound with circular tanks. Allied Crystal Pipeline is just farther upstream by the industrial basin.",
+    "evidence": "gta-6-bridge-149-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-058",
+    "name": "Under the Bridge: Kelly River South",
+    "description": "Kelly River South is the small north–south crossing between the western river bend and the highway below. The road leaves the crossing toward the parallel ramps; the North marker is on a different reach.",
+    "evidence": "gta-6-bridge-159-close.jpg"
   },
   {
     "id": "under-the-bridge-059",
@@ -52,6 +358,12 @@
     "name": "Evergreen Mall Bridge",
     "description": "West of the long narrow pond and its row of houses, a curving access road crosses the channel. The next crossing north is the railway rather than the mall road.",
     "evidence": "gta-6-bridge-117-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-061",
+    "name": "Under the Bridge: North Gellhorn Overpass",
+    "description": "Find the diagonal road passing the broad highway just south of the small square compound. The marker is at the ramp intersection on land, not along the Kelly River, which runs farther north.",
+    "evidence": "gta-6-bridge-158-close.jpg"
   },
   {
     "id": "under-the-bridge-062",
@@ -84,6 +396,30 @@
     "evidence": "gta-6-bridge-103-close.jpg"
   },
   {
+    "id": "under-the-bridge-067",
+    "name": "Under the Bridge: Kelly River Railroad West",
+    "description": "The railroad target is on the thinner north–south line across the Kelly River by the western end of the large industrial block. The broad road to its east and the canal crossing are separate entries.",
+    "evidence": "gta-6-bridge-150-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-068",
+    "name": "Under the Bridge: Leonida Canal North",
+    "description": "At the top of the Leonida Canal cluster, a short span passes the blue channel coming from the industrial side. Use the crossing just north of the large east–west highway rather than the canal bridge on that highway.",
+    "evidence": "gta-6-bridge-152-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-069",
+    "name": "Under the Bridge: Kelly River Railroad East",
+    "description": "The eastern railroad crossing is immediately west of the big north–south corridor and the divided interchange below. It lies downstream from Kelly River Railroad West, before the river meets the straight canal.",
+    "evidence": "gta-6-bridge-151-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-070",
+    "name": "Under the Bridge: Belville Canal South",
+    "description": "At the town's western edge, the east–west road crosses before it fans into the built-up streets. Belville Canal South is this channel crossing beside the northward bend, not the parallel rail marker up the canal.",
+    "evidence": "gta-6-bridge-135-close.jpg"
+  },
+  {
     "id": "under-the-bridge-071",
     "name": "Delamore Bridge",
     "description": "Delamore is the little branch off the curving causeway between the green island and the beach side. The wide bay span west of that junction is flagged Atlantic Causeway.",
@@ -108,16 +444,52 @@
     "evidence": "gta-6-bridge-99-close.jpg"
   },
   {
+    "id": "under-the-bridge-075",
+    "name": "Under the Bridge: Leonida Canal",
+    "description": "The main Leonida Canal marker sits on the east–west carriageway crossing the straight north–south cut beside the interchange. North and South sit on separate bridges along the same corridor.",
+    "evidence": "gta-6-bridge-153-close.jpg"
+  },
+  {
     "id": "under-the-bridge-076",
     "name": "Under the Bridge: Belville East Overpass",
     "description": "The eastern Belville overpass sits on the broad diagonal carriageway above the cluster of loop ramps, beside the west bank. The low rail crossing inland is a separate marker.",
     "evidence": "gta-6-bridge-112-close.jpg"
   },
   {
+    "id": "under-the-bridge-077",
+    "name": "Under the Bridge: Ambrosia East Railroad South",
+    "description": "Follow the Ambrosia rail alignment to its crossing of the long east–west route west of the built-up canal bend. It is beside the industrial compounds, not across the water where Route 62 is marked.",
+    "evidence": "gta-6-bridge-137-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-078",
+    "name": "Under the Bridge: County Route 62",
+    "description": "County Route 62 sits just south of the other roadside crossing at the bend in the canal. The road lines converge by the edge of town; the large industrial block lies to the southwest.",
+    "evidence": "gta-6-bridge-136-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-079",
+    "name": "Under the Bridge: Raceway Overpass East",
+    "description": "The east raceway overpass is on the local road inland of the grounds, where it bends around the green plots toward the main north–south road. It is not inside the racecourse.",
+    "evidence": "gta-6-bridge-173-close.jpg"
+  },
+  {
     "id": "under-the-bridge-080",
     "name": "Under the Bridge: Atlantic Avenue",
     "description": "Atlantic Avenue sits on the southeast side of the winding island road, at the narrow gap near the beach strip. The big Atlantic Causeway crosses the bay to the west and is a different target.",
     "evidence": "gta-6-bridge-98-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-081",
+    "name": "Under the Bridge: Gellhorn International Raceway",
+    "description": "Find the marked crossing on the eastern track approach beside the long paddock complex. It sits just south of the fork toward the town and north of the separate paddock bridge.",
+    "evidence": "gta-6-bridge-174-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-082",
+    "name": "Raceway Paddock Bridge",
+    "description": "The paddock bridge is the short crossing above the curving track route at the southeast edge of the long main complex. The raceway's named approach to the north is a different target.",
+    "evidence": "gta-6-bridge-175-close.jpg"
   },
   {
     "id": "under-the-bridge-083",
@@ -156,6 +528,18 @@
     "evidence": "gta-6-bridge-110-close.jpg"
   },
   {
+    "id": "under-the-bridge-089",
+    "name": "Under the Bridge: South Leonard County Railroad North",
+    "description": "At the northern end of a long straight waterway, the eastern rail line crosses the little access road by the rectangular industrial lots. The southern crossing is farther down that rail line, by the canal's bend.",
+    "evidence": "gta-6-bridge-138-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-090",
+    "name": "Under the Bridge: Leonida Canal South",
+    "description": "The South marker lies below the interchange on the straight waterway, beside the deep rectangular industrial lot. It is a local crossing on the way toward the diagonal railroad bridge.",
+    "evidence": "gta-6-bridge-154-close.jpg"
+  },
+  {
     "id": "under-the-bridge-091",
     "name": "S-17 Canal Drawbridge North",
     "description": "Look at the upper end of the drawbridge cluster, where the diagonal expressway ramps meet the canal corridor. The central crossing is farther down where the roads run closely alongside one another.",
@@ -172,6 +556,18 @@
     "name": "Under the Bridge: Belville Canal East",
     "description": "Belville Canal East is on the short span crossing the curving water before it reaches the divided highway. Use the bend by the edge of the green neighbourhood as the landmark, not the highway deck.",
     "evidence": "gta-6-bridge-109-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-094",
+    "name": "Under the Bridge: Raceway Overpass North",
+    "description": "At the north side of the raceway, the parking-side road crosses the divided highway before the inbound road bends down the east side. Central and South are farther along the same corridor.",
+    "evidence": "gta-6-bridge-184-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-095",
+    "name": "Under the Bridge: Raceway Parking",
+    "description": "Between the long rows of parking and the north–south road is a slim crossing along the edge of the circuit. Look below the Paddock Bridge and above the waterfront Rally X section.",
+    "evidence": "gta-6-bridge-176-close.jpg"
   },
   {
     "id": "under-the-bridge-096",
@@ -192,10 +588,22 @@
     "evidence": "gta-6-bridge-96-close.jpg"
   },
   {
+    "id": "under-the-bridge-099",
+    "name": "Under the Bridge: South Leonard County Railroad South",
+    "description": "The southern South Leonard marker is near the curving rail approach beside a fork in the service roads. The larger rectangular lots visible in the north card sit upstream on the same straight canal corridor.",
+    "evidence": "gta-6-bridge-139-close.jpg"
+  },
+  {
     "id": "under-the-bridge-100",
     "name": "Under the Bridge: Oleander Boulevard",
     "description": "Oleander Boulevard is the short east-side crossing beside the curved shore of the small developed peninsula. It is farther inland from the north–south beach strip and separate from the Vineyard markers.",
     "evidence": "gta-6-bridge-91-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-101",
+    "name": "Under the Bridge: Gellhorn Rally X",
+    "description": "The Rally X marker sits just in from the sandy shore, where the west side of the circuit bends around the small cluster of buildings. Raceway Stands is farther south along the track's edge.",
+    "evidence": "gta-6-bridge-177-close.jpg"
   },
   {
     "id": "under-the-bridge-102",
@@ -210,16 +618,52 @@
     "evidence": "gta-6-bridge-107-close.jpg"
   },
   {
+    "id": "under-the-bridge-104",
+    "name": "Under the Bridge: Buckskin Swamp Channels",
+    "description": "At the marsh edge, the local east–west road crosses a skinny channel just before the water branches. The main interchange and industrial yards are inland to the west, away from this short crossing.",
+    "evidence": "gta-6-bridge-157-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-105",
+    "name": "Under the Bridge: Leonida Canal Railroad",
+    "description": "The diagonal rail line spans the canal south of the rectangular industrial blocks. Look just above the curved approach road; Leonida Canal South is farther north near the service-road network.",
+    "evidence": "gta-6-bridge-61-close.jpg"
+  },
+  {
     "id": "under-the-bridge-106",
     "name": "Washington Beach Footbridge",
     "description": "The footbridge marker is over the narrow north–south water beside the beachside blocks. Pick that slim crossing above the broad roads at the mouth, not the westbound Washington Beach causeway.",
     "evidence": "gta-6-bridge-92-close.jpg"
   },
   {
+    "id": "under-the-bridge-107",
+    "name": "Under the Bridge: Raceway Stands",
+    "description": "Look below the Rally X bends, on the western side of the track complex near the extended east–west service road. The Xero Billboard marker is farther east on the same track-side corridor.",
+    "evidence": "gta-6-bridge-178-close.jpg"
+  },
+  {
     "id": "under-the-bridge-108",
     "name": "S-17 Canal Drawbridge South",
     "description": "The southern drawbridge is the short cross-link at the downstream end of the three. It is next to the corner of the built-up grid across from the broad landscaped plots.",
     "evidence": "gta-6-bridge-108-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-109",
+    "name": "Under the Bridge: Xero Billboard",
+    "description": "At the interior end of the short service road, the target sits where it meets the raceway's loop road. Chepalle Billboard is at the larger parallel carriageway to the east.",
+    "evidence": "gta-6-bridge-179-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-110",
+    "name": "Under the Bridge: Raceway Overpass Central",
+    "description": "The central raceway crossing is on the transverse route through the middle of the long highway straight. It divides the northern venue access from the southern raceway overpass.",
+    "evidence": "gta-6-bridge-183-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-111",
+    "name": "Under the Bridge: Chepalle Billboard",
+    "description": "This billboard crossing sits above the straight north–south highway, east of the big circuit loop. It is on the short transverse link rather than the Xero marker inside the track grounds.",
+    "evidence": "gta-6-bridge-180-close.jpg"
   },
   {
     "id": "under-the-bridge-112",
@@ -246,6 +690,12 @@
     "evidence": "gta-6-bridge-62-close.jpg"
   },
   {
+    "id": "under-the-bridge-116",
+    "name": "Under the Bridge: Raceway Overpass South",
+    "description": "The southern raceway overpass is at the main divided road next to the curves at the track's bottom end. East of the highway, the road passes the little network of paths around the ponds.",
+    "evidence": "gta-6-bridge-182-close.jpg"
+  },
+  {
     "id": "under-the-bridge-117",
     "name": "Under the Bridge: Leonida Power and Light",
     "description": "The road by the power facility crosses at the elbow of two channels. The pair of parallel routes to the south are separate; use the link nearest the green industrial compound.",
@@ -270,10 +720,28 @@
     "evidence": "gta-6-bridge-64-close.jpg"
   },
   {
+    "id": "under-the-bridge-121",
+    "name": "Under the Bridge: Balsero Overpass North",
+    "description": "Balsero North crosses the north–south roadway beside the two blue basins, above the row of flea-market challenges. The in-game card confirms North; the PowerPyx article's list calls this same capture South.",
+    "evidence": "gta-6-bridge-54-close.jpg"
+  },
+  {
     "id": "under-the-bridge-122",
     "name": "S-17 Canal Swing Bridge",
     "description": "The swing-bridge marker sits above the point where the diagonal canal meets the wider east–west water. Find the crossing between Omega Parkway to the south and the power facility approach to the north.",
     "evidence": "gta-6-bridge-57-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-123",
+    "name": "Under the Bridge: Buckskin Swamp Southeast",
+    "description": "The southeastern Buckskin crossing is on a slanted secondary road over the narrowing river beside the main highway. It sits before the big east-side interchange, not on the broad highway deck itself.",
+    "evidence": "gta-6-bridge-155-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-124",
+    "name": "Under the Bridge: Buckskin Swamp Southwest",
+    "description": "The southwestern marker lies at the river's elbow where the highway meets the marsh edge from the west. Its span is above the southbound meander; Southeast is the smaller angled crossing farther east.",
+    "evidence": "gta-6-bridge-156-close.jpg"
   },
   {
     "id": "under-the-bridge-125",
@@ -294,6 +762,12 @@
     "evidence": "gta-6-bridge-52-close.jpg"
   },
   {
+    "id": "under-the-bridge-128",
+    "name": "Under the Bridge: Tish-Wocka Flea Market West",
+    "description": "At the market-side interchange, look for the westernmost of the three closely spaced market markers where the east–west road meets a straight ramp. The in-game map card spells the name Tisha-Wocka Flea Market West.",
+    "evidence": "gta-6-bridge-51-close.jpg"
+  },
+  {
     "id": "under-the-bridge-129",
     "name": "Under the Bridge: Balsero Overpass Central",
     "description": "Central is in the thicker set of side-by-side ramps at the Balsero interchange. It is east of the crossing beside the river and just before the eastern street grid on the through road.",
@@ -306,10 +780,22 @@
     "evidence": "gta-6-bridge-49-close.jpg"
   },
   {
+    "id": "under-the-bridge-131",
+    "name": "Under the Bridge: Capri Bay Railroad",
+    "description": "Follow the thin railway south from the sand spit over Capri Bay. The target sits out over blue water before the track reaches the industrial shoreline, apart from the paved county crossings.",
+    "evidence": "gta-6-bridge-39-close.jpg"
+  },
+  {
     "id": "under-the-bridge-132",
     "name": "Under the Bridge: Leonida Auto World",
     "description": "This one is over the diagonal canal on the southeast side of the big Auto World complex. It is not the higher straight highway crossing to the northeast, which is marked Omega Parkway.",
     "evidence": "gta-6-bridge-55-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-133",
+    "name": "Under the Bridge: South Kelly County Overpass",
+    "description": "The broad diagonal highway passes under the local road that threads out of the grid of parallel streets. The marker is just inland from the river-side strip and before the far-side junction.",
+    "evidence": "gta-6-bridge-181-close.jpg"
   },
   {
     "id": "under-the-bridge-134",
@@ -340,6 +826,18 @@
     "name": "Under the Bridge: Muspachee River East",
     "description": "This road crosses the river near where the straight channel opens into a broader bend. The same access road keeps going south toward the motorway, where Cargo Road is a different target.",
     "evidence": "gta-6-bridge-42-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-139",
+    "name": "Emerald Bridge",
+    "description": "The straight diagonal link crosses the narrow green-edged river with the curved industrial shore to its west. The mark is halfway across that water gap, before the road meets the northern ramps.",
+    "evidence": "gta-6-bridge-38-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-140",
+    "name": "Under the Bridge: Muspachee River West",
+    "description": "Just north of the industrial blocks, the highway crosses the winding Muspachee at the broad diagonal bend. This is the western river span, not the east-side road crossing closer to the airport area.",
+    "evidence": "gta-6-bridge-41-close.jpg"
   },
   {
     "id": "under-the-bridge-141",
@@ -388,6 +886,12 @@
     "name": "Under the Bridge: Vice River South",
     "description": "The river has an angled little street bridge beyond the broad northern highway crossing. Follow the blocks on either bank to find that lower urban crossing, not the bridge by the port.",
     "evidence": "gta-6-bridge-66-close.jpg"
+  },
+  {
+    "id": "under-the-bridge-149",
+    "name": "Under the Bridge: Terrapin Road",
+    "description": "The diagonal section of Terrapin Road crosses where two blue channels meet near the centre of the swamp. The east–west road on the south bank turns toward the crossing at a small junction.",
+    "evidence": "gta-6-bridge-37-close.jpg"
   },
   {
     "id": "under-the-bridge-150",

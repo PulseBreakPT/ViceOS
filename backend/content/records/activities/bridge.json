@@ -57,6 +57,33 @@
           }
         }
       ]
+    },
+    {
+      "title": "Similar names, separate challenges",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The three Raceway Overpass markers are separate. North is by the parking-side approach, Central is the crossing farther down the same divided highway, and South is alongside the southern bends. Compare the selected marker with your in-game card instead of counting the whole interchange as one pass.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI stunt guide",
+            "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/",
+            "locus": "Named map cards: Raceway Overpass North, Central and South; Tisha-Wocka Flea Market West; Balsero Overpass North",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "At Balsero, PowerPyx’s list calls one entry South but its screenshot visibly says Balsero Overpass North. Another map pin abbreviates Tisha-Wocka to Tish-Wocka. Neither spelling difference adds a challenge: the map pin notes show both in-game card references.",
+          "claim_source": {
+            "name": "PowerPyx: GTA VI stunt guide",
+            "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/",
+            "locus": "Named map cards: Raceway Overpass North, Central and South; Tisha-Wocka Flea Market West; Balsero Overpass North",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
     }
   ],
   "sources": [

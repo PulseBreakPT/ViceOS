@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-hog-endocrine-glands",
+  "name": "Hog Endocrine Glands",
+  "kicker": "Bret’s Target Decks · 2 of 15",
+  "summary": "Despite the name of the deck, the boar is only one part of it.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 2",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#hog-endocrine-glands",
+    "locus": "Target Deck 2: Hog Endocrine Glands",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 2",
+    "order": 102,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Match three distinct requests",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Despite the name of the deck, the boar is only one part of it. Add a Leonida Wild White Tom and an Eastern Spotted Skunk; the ordinary turkey or a different skunk will not substitute for the named targets.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 2",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#hog-endocrine-glands",
+            "locus": "Target Deck 2: Hog Endocrine Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Use the collection prompt",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This boar is too large to load by hand. The game offers a photograph prompt so Bret can collect it. The White Tom and skunk use the ordinary delivery flow, so a photo of the boar does not clear the whole deck.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 2",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#hog-endocrine-glands",
+            "locus": "Target Deck 2: Hog Endocrine Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Adrenal Glands and Venison",
+              "text": "Previous deck · 1",
+              "ref": [
+                "activities",
+                "bret-target-deck-adrenal-glands-venison"
+              ]
+            },
+            {
+              "title": "Cane Toad Venom Glands",
+              "text": "Next deck · 3",
+              "ref": [
+                "activities",
+                "bret-target-deck-cane-toad-venom"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 2",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#hog-endocrine-glands",
+      "locus": "Target Deck 2: Hog Endocrine Glands",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}

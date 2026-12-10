@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-iguana-glands-turtle-meat",
+  "name": "Iguana Glands and Turtle Meat",
+  "kicker": "Bret’s Target Decks · 11 of 15",
+  "summary": "Super Red Iguana and Softshell Turtle belong to the water part of the card.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 11",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#iguana-glands-turtle-meat",
+    "locus": "Target Deck 11: Iguana Glands and Turtle Meat",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 11",
+    "order": 111,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Separate the shore search from the herd search",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Super Red Iguana and Softshell Turtle belong to the water part of the card. The red iguana can be easy to miss among the green and blue ones, so confirm the exact colour variant in the game.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 11",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#iguana-glands-turtle-meat",
+            "locus": "Target Deck 11: Iguana Glands and Turtle Meat",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Confirm the buck's coat",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Piebald Whitetail Buck is the third slot. Look among whitetail groups for the uneven white patches and confirm the label; the doe and regular buck from the first Target Deck do not satisfy this request.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 11",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#iguana-glands-turtle-meat",
+            "locus": "Target Deck 11: Iguana Glands and Turtle Meat",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Musk Glands and Gator Skin",
+              "text": "Previous deck · 10",
+              "ref": [
+                "activities",
+                "bret-target-deck-musk-glands-gator-skin"
+              ]
+            },
+            {
+              "title": "Rare Pelts and Rarer Glands",
+              "text": "Next deck · 12",
+              "ref": [
+                "activities",
+                "bret-target-deck-rare-pelts-rarer-glands"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 11",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#iguana-glands-turtle-meat",
+      "locus": "Target Deck 11: Iguana Glands and Turtle Meat",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}

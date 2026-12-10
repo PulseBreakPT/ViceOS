@@ -5,7 +5,7 @@
   "kicker": "Wildlife",
   "summary": "Bret’s requests and the wildlife study checklist are separate. One can advance without the other.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
     "name": "PowerPyx: Unlocking and following Bret’s Target Decks",
     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -46,6 +46,185 @@
           }
         }
       ]
+    },
+    {
+      "title": "How Bret collects a target",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Wild Boar in the second deck uses a photo prompt so Bret can collect it instead of Jason loading it into a vehicle.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 2",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#hog-endocrine-glands",
+            "locus": "Target Deck 2: Hog Endocrine Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "The American Crocodile in the sixth deck also uses a photo-assisted collection. Don't infer the delivery method from the name of a deck.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 6",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#crocodile-meat-cottonmouth-glands",
+            "locus": "Target Deck 6: Crocodile Meat and Cottonmouth Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "The unique coyote in Snapmatic Coyote must still be brought back to Bret’s shop, rather than left behind after taking a photo.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 14",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-coyote",
+            "locus": "Target Deck 14: Snapmatic Coyote",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "The completion checklist tracks 15 Target Decks. The separate messages about rare animals are not extra decks, and a wildlife study does not submit a target.",
+          "claim_source": {
+            "name": "PowerPyx · 100% completion checklist",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+            "locus": "Missions: complete 15 Target Decks",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bret’s 15 Target Decks",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Adrenal Glands and Venison",
+              "text": "Deck 1 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-adrenal-glands-venison"
+              ]
+            },
+            {
+              "title": "Hog Endocrine Glands",
+              "text": "Deck 2 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-hog-endocrine-glands"
+              ]
+            },
+            {
+              "title": "Cane Toad Venom Glands",
+              "text": "Deck 3 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-cane-toad-venom"
+              ]
+            },
+            {
+              "title": "Rattlesnake Venom and an Armadillo Shell",
+              "text": "Deck 4 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-rattlesnake-venom-armadillo-shell"
+              ]
+            },
+            {
+              "title": "Black Fur and Predator Glands",
+              "text": "Deck 5 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-black-fur-predator-glands"
+              ]
+            },
+            {
+              "title": "Crocodile Meat and Cottonmouth Glands",
+              "text": "Deck 6 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-crocodile-meat-cottonmouth-glands"
+              ]
+            },
+            {
+              "title": "White Fur and Feathers",
+              "text": "Deck 7 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-white-fur-feathers"
+              ]
+            },
+            {
+              "title": "Boar Meat and Bear Meat",
+              "text": "Deck 8 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-boar-meat-bear-meat"
+              ]
+            },
+            {
+              "title": "Turtle Shells and Iguana Genes",
+              "text": "Deck 9 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-turtle-iguana"
+              ]
+            },
+            {
+              "title": "Musk Glands and Gator Skin",
+              "text": "Deck 10 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-musk-glands-gator-skin"
+              ]
+            },
+            {
+              "title": "Iguana Glands and Turtle Meat",
+              "text": "Deck 11 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-iguana-glands-turtle-meat"
+              ]
+            },
+            {
+              "title": "Rare Pelts and Rarer Glands",
+              "text": "Deck 12 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-rare-pelts-rarer-glands"
+              ]
+            },
+            {
+              "title": "Snapmatic Panther",
+              "text": "Deck 13 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-panther"
+              ]
+            },
+            {
+              "title": "Snapmatic Coyote",
+              "text": "Deck 14 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-coyote"
+              ]
+            },
+            {
+              "title": "Snapmatic White Fox",
+              "text": "Deck 15 of 15",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-white-fox"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -61,6 +240,34 @@
       "url": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "locus": "Registering wildlife in the Hunting tab",
       "checked": "2026-12-09",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx · Target Deck 2",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#hog-endocrine-glands",
+      "locus": "Target Deck 2: Hog Endocrine Glands",
+      "checked": "2026-12-10",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx · Target Deck 6",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#crocodile-meat-cottonmouth-glands",
+      "locus": "Target Deck 6: Crocodile Meat and Cottonmouth Glands",
+      "checked": "2026-12-10",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx · Target Deck 14",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-coyote",
+      "locus": "Target Deck 14: Snapmatic Coyote",
+      "checked": "2026-12-10",
+      "status": "reported"
+    },
+    {
+      "name": "PowerPyx · 100% completion checklist",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "locus": "Missions: complete 15 Target Decks",
+      "checked": "2026-12-10",
       "status": "reported"
     }
   ]

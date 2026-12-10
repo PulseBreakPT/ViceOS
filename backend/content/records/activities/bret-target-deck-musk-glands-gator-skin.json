@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-musk-glands-gator-skin",
+  "name": "Musk Glands and Gator Skin",
+  "kicker": "Bret’s Target Decks · 10 of 15",
+  "summary": "Round-Tailed Muskrat was observed on shore.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 10",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#musk-glands-gator-skin",
+    "locus": "Target Deck 10: Musk Glands and Gator Skin",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 10",
+    "order": 110,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Start on the bank, then check the groups",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Round-Tailed Muskrat was observed on shore. Scan groups of Mottled Ducks on the water for the Mosaic variant; the ordinary duck does not count in the second slot.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 10",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#musk-glands-gator-skin",
+            "locus": "Target Deck 10: Musk Glands and Gator Skin",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Look for the pale alligator in the water",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Albino American Alligator can remain in the water rather than on the bank. Check the right name before treating an ordinary gator as the target; this is also separate from the Albino Spectacled Caiman in a later deck.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 10",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#musk-glands-gator-skin",
+            "locus": "Target Deck 10: Musk Glands and Gator Skin",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Turtle Shells and Iguana Genes",
+              "text": "Previous deck · 9",
+              "ref": [
+                "activities",
+                "bret-target-deck-turtle-iguana"
+              ]
+            },
+            {
+              "title": "Iguana Glands and Turtle Meat",
+              "text": "Next deck · 11",
+              "ref": [
+                "activities",
+                "bret-target-deck-iguana-glands-turtle-meat"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 10",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#musk-glands-gator-skin",
+      "locus": "Target Deck 10: Musk Glands and Gator Skin",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}

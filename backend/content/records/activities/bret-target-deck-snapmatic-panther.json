@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-snapmatic-panther",
+  "name": "Snapmatic Panther",
+  "kicker": "Bret’s Target Decks · 13 of 15",
+  "summary": "The first single-target deck takes Jason to Belpoint Island, west of Capri.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 13",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-panther",
+    "locus": "Target Deck 13: Snapmatic Panther",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 13",
+    "order": 113,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Cross the water to Belpoint Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The first single-target deck takes Jason to Belpoint Island, west of Capri. The walkthrough searched along the main island road; the search is not for the regular Leonida Black Panther from deck 5.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 13",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-panther",
+            "locus": "Target Deck 13: Snapmatic Panther",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Finish the pickup rather than the study",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This unique panther uses Bret's photo-assisted pickup. A binoculars study or a photo of a different panther does not clear the card; use the collection prompt for this specific target.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 13",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-panther",
+            "locus": "Target Deck 13: Snapmatic Panther",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Rare Pelts and Rarer Glands",
+              "text": "Previous deck · 12",
+              "ref": [
+                "activities",
+                "bret-target-deck-rare-pelts-rarer-glands"
+              ]
+            },
+            {
+              "title": "Snapmatic Coyote",
+              "text": "Next deck · 14",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-coyote"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 13",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-panther",
+      "locus": "Target Deck 13: Snapmatic Panther",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}

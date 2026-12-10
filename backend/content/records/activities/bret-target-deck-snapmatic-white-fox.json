@@ -1,0 +1,98 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-snapmatic-white-fox",
+  "name": "Snapmatic White Fox",
+  "kicker": "Bret’s Target Decks · 15 of 15",
+  "summary": "The Unique White Fox is the final single-target request.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 15",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-white-fox",
+    "locus": "Target Deck 15: Snapmatic White Fox",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 15",
+    "order": 115,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Search between two obvious landmarks",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Unique White Fox is the final single-target request. Look in the field between the highway and Emerald Springs amusement park; the little ponds are useful search landmarks away from the park entrance.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 15",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-white-fox",
+            "locus": "Target Deck 15: Snapmatic White Fox",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The series reward is a particular truck",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bring the fox back to Bret. The walkthrough records Bret's Rebel as a reward for completing this last deck. Do not confuse this named truck with simply finding a regular Rebel elsewhere in Leonida.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 15",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-white-fox",
+            "locus": "Target Deck 15: Snapmatic White Fox",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Snapmatic Coyote",
+              "text": "Previous deck · 14",
+              "ref": [
+                "activities",
+                "bret-target-deck-snapmatic-coyote"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 15",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#snapmatic-white-fox",
+      "locus": "Target Deck 15: Snapmatic White Fox",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}

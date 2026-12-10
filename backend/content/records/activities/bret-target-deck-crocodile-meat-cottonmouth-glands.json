@@ -1,0 +1,106 @@
+{
+  "key": "activities",
+  "slug": "bret-target-deck-crocodile-meat-cottonmouth-glands",
+  "name": "Crocodile Meat and Cottonmouth Glands",
+  "kicker": "Bret’s Target Decks · 6 of 15",
+  "summary": "The American Crocodile, Leonida Cottonmouth Snake and Marsh Rabbit are separate requirements.",
+  "status": "community",
+  "checked": "2026-12-10",
+  "source": {
+    "name": "PowerPyx · Target Deck 6",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#crocodile-meat-cottonmouth-glands",
+    "locus": "Target Deck 6: Crocodile Meat and Cottonmouth Glands",
+    "checked": "2026-12-10",
+    "status": "reported"
+  },
+  "entity": {
+    "subtitle": "Bret’s Target Deck 6",
+    "order": 106,
+    "facets": {
+      "group": "Hunting contracts"
+    },
+    "tags": [
+      "Target Deck",
+      "Hunting",
+      "Bret Vogel"
+    ]
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "A mixed delivery from the marsh",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The American Crocodile, Leonida Cottonmouth Snake and Marsh Rabbit are separate requirements. The crocodile is another animal Bret can collect via the in-game photo prompt, rather than a delivery to put in the trunk.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 6",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#crocodile-meat-cottonmouth-glands",
+            "locus": "Target Deck 6: Crocodile Meat and Cottonmouth Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Follow the rabbit into cover",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "After searching the banks, check nearby brush and use the game's Focus trail to confirm a Marsh Rabbit. The crocodile sighting does not reveal the rabbit's position; look around the water rather than at exactly the same spot.",
+          "claim_source": {
+            "name": "PowerPyx · Target Deck 6",
+            "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#crocodile-meat-cottonmouth-glands",
+            "locus": "Target Deck 6: Crocodile Meat and Cottonmouth Glands",
+            "checked": "2026-12-10",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue the series",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "All Target Decks",
+              "text": "Hunting guide and ordered index",
+              "ref": [
+                "activities",
+                "hunting"
+              ]
+            },
+            {
+              "title": "Black Fur and Predator Glands",
+              "text": "Previous deck · 5",
+              "ref": [
+                "activities",
+                "bret-target-deck-black-fur-predator-glands"
+              ]
+            },
+            {
+              "title": "White Fur and Feathers",
+              "text": "Next deck · 7",
+              "ref": [
+                "activities",
+                "bret-target-deck-white-fur-feathers"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Target Deck 6",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/#crocodile-meat-cottonmouth-glands",
+      "locus": "Target Deck 6: Crocodile Meat and Cottonmouth Glands",
+      "checked": "2026-12-10",
+      "status": "reported"
+    }
+  ]
+}
