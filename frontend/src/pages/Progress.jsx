@@ -1,3 +1,4 @@
+import { quickWins, nextMissions, normalizedPace, validProgressCode, comparableProgress, planPins, isDone } from "@/lib/pageIntelligence.mjs";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { ReferenceLink } from "@/components/PublisherSources";
@@ -34,7 +35,7 @@ const Overall = ({ comp }) => (
     </div>
   </div>
 );
-const closest = (sets) => sets.filter((s) => s.n > 0 && s.n < s.total).sort((a, b) => b.n / b.total - a.n / a.total).slice(0, 6);
+const closest = quickWins;
 
 export function Dashboard({ route }) {
   usePage(route.title, route.theme);
@@ -77,11 +78,12 @@ export function Planner({ route }) {
   const comp = useCompletion();
   const [prefs] = usePrefs();
   const { done } = useProgress();
-  const [pace, setPace] = useStored("vi.pace", 15);
+  const [savedPace, setPace] = useStored("vi.pace", 15);
+  const pace=normalizedPace(savedPace);
   const missions = useAll("missions", prefs.spoilers);
   if (!comp) return <div className="wrap page-head"><Skeleton /></div>;
   const left = comp.total - comp.got;
-  const next = (missions || []).filter((e) => e.facets.type !== "Side mission" && !done[`missions/${e.slug}`]).slice(0, 6);
+  const next = nextMissions(missions || [],done);
   const near = closest(comp.sets);
   return (
     <div className="wrap page-head" data-testid="planner-page">
@@ -120,7 +122,7 @@ export function Planner({ route }) {
       {near.length > 0 && (
         <section className="section" data-testid="planner-near">
           <SectionHead title="Quick wins on the map" count={near.length} />
-          <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`planner-set-${s.key}`} label={`${s.label} · ${s.total - s.n} left`} n={s.n} total={s.total} colour={s.colour} to={`/collectibles/tour?set=${s.key}`} />)}</div>
+          <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`planner-set-${s.key}`} label={`${s.label} · ${s.total - s.n} left`} n={s.n} total={s.total} colour={s.colour} to={s.group==="Collectibles"?`/collectibles/tour?set=${encodeURIComponent(s.key)}`:`/map?layers=${encodeURIComponent(s.key)}`} />)}</div>
         </section>
       )}
     </div>
@@ -130,8 +132,8 @@ export function Planner({ route }) {
 const encode = (obj) => btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
 const decode = (code) => {
   try {
-    const obj = JSON.parse(decodeURIComponent(escape(atob(code.trim()))));
-    return obj?.v === 1 && Array.isArray(obj.r) ? obj : null;
+    if(typeof code!=="string"||code.length>16000)return null;
+    return validProgressCode(JSON.parse(decodeURIComponent(escape(atob(code.trim())))));
   } catch {
     return null;
   }
@@ -148,7 +150,7 @@ export function ProgressCompare({ route }) {
   const copy = async () => {
     try { await navigator.clipboard.writeText(code); toast("Progress code copied"); } catch { toast("Select the code and copy it manually"); }
   };
-  const pct = (rows) => { const t = rows.reduce((a, r) => a + r[2], 0); return t ? (rows.reduce((a, r) => a + r[1], 0) / t) * 100 : 0; };
+  const comparable=friend?comparableProgress(comp.rows,friend.r):null;
   return (
     <div className="wrap page-head" data-testid="progress-compare-page">
       <PageHead route={route} />
@@ -171,12 +173,14 @@ export function ProgressCompare({ route }) {
         <section className="section" data-testid="compare-result">
           <SectionHead title={`You and ${friend.n}`} />
           <div className="grid-auto mb-[calc(var(--u)*4)]" style={{ "--min": "14rem" }}>
-            <Stat id="compare-you" label={profile.name || "You"} value={`${comp.pct.toFixed(1)}%`} />
-            <Stat id="compare-them" label={friend.n} value={`${pct(friend.r).toFixed(1)}%`} />
+            <Stat id="compare-you" label={profile.name || "You"} value={comparable.own==null?"—":`${comparable.own.toFixed(1)}%`} sub="Matching category totals" />
+            <Stat id="compare-them" label={friend.n} value={comparable.theirs==null?"—":`${comparable.theirs.toFixed(1)}%`} sub="Matching category totals" />
           </div>
+          <p className="xs mute mb-4">Only categories with matching totals are compared. Matching totals do not guarantee identical catalogue versions.</p>
           <div className="grid gap-[calc(var(--u)*3)]">
             {comp.rows.map((r) => {
-              const f = friend.r.find((x) => x[0] === r.key) || [r.key, 0, r.total];
+              const f = friend.r.find((x) => x[0] === r.key);
+              if(!f||f[2]!==r.total)return <div key={r.key} className="card p-[calc(var(--u)*5)]"><span className="font-medium">{r.label}</span><p className="xs mute m-0">Different catalogue totals or missing category; excluded from comparison.</p></div>;
               return (
                 <div key={r.key} className="card p-[calc(var(--u)*5)] gap-3" data-testid={`compare-row-${r.key}`}>
                   <div className="flex items-center justify-between gap-3"><span className="font-medium">{r.label}</span><span className="chip">{r.n === f[1] ? "Level" : r.n > f[1] ? "You lead" : `${friend.n} leads`}</span></div>
@@ -293,28 +297,13 @@ export function Tour({ route }) {
 
   const order = useMemo(() => {
     if (!set || !from) return null;
-    const pool = data.pins.filter((p) => p[1] === set.i && !done[foundKey(set.key, p[0])]);
-    const out = [];
-    let cx = from.x;
-    let cy = from.y;
-    while (pool.length) {
-      let bi = 0;
-      let bd = Infinity;
-      for (let i = 0; i < pool.length; i += 1) {
-        const d = (pool[i][2] - cx) ** 2 + (pool[i][3] - cy) ** 2;
-        if (d < bd) { bd = d; bi = i; }
-      }
-      const [p] = pool.splice(bi, 1);
-      out.push(p);
-      cx = p[2];
-      cy = p[3];
-    }
-    return out;
+    const pool = data.pins.filter((p) => p[1] === set.i && !isDone(done,foundKey(set.key, p[0])));
+    return planPins([from.x,from.y],pool);
   }, [data, set, from, done]);
   const line = useMemo(() => (order && from ? [[from.x, from.y], ...order.map((p) => [p[2], p[3]])] : null), [order, from]);
   const points = useMemo(() => (order && from ? [...order.map((p) => ({ x: p[2], y: p[3], r: 2.2, colour: set.colour })), { x: from.x, y: from.y, r: 5, colour: "#fff9cb", ring: true }] : null), [order, from, set]);
 
-  if (!data || !geo || !set) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
+  if (!data || !geo || !set || !from) return <div className="wrap page-head"><PageHead route={route} /><Skeleton /></div>;
   return (
     <div className="wrap page-head" data-testid="tour-page">
       <PageHead route={route} />
@@ -328,7 +317,7 @@ export function Tour({ route }) {
       <div className="grid gap-[calc(var(--u)*8)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] mt-[calc(var(--u)*8)] items-start">
         <div className="lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)]">
           <MiniMap points={points} line={line} label={`Route through ${order.length} ${set.name}`} />
-          <p className="xs mute mt-3 mb-0">The route always goes to the nearest pin you have not found. It is a straight-line estimate, not a road route. <ReferenceLink className="credit" href={geo.credit_url} target="_blank" rel="noopener noreferrer">Open GTA 6 Map · CC BY 4.0</ReferenceLink></p>
+          <p className="xs mute mt-3 mb-0">The route combines nearest uncollected points with bounded route optimisation. It uses straight-line map distances, not roads or travel times. <ReferenceLink className="credit" href={geo.credit_url} target="_blank" rel="noopener noreferrer">Open GTA 6 Map · CC BY 4.0</ReferenceLink></p>
         </div>
         <div data-testid="tour-stops">
           <Meter id="tour-progress" label={`${set.name} found`} n={set.count - order.length} total={set.count} colour={set.colour} />
