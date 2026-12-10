@@ -32,6 +32,28 @@
       ]
     },
     {
+      "heading": "Pick the right shelter on North Vice Avenue",
+      "status": "community",
+      "body": [
+        "North Vice Avenue has several separately marked waiting points. At F, the lit shelter sits by a painted wall and a clipped hedge. At G, the shelter sits against a dark flower mural. At I, the post is in front of a pale building with a long upper row of windows. Those features help you pick the right pin before you check the bus sign.",
+        "These are landmarks visible in the reference captures, not service directions. Read the sign for the line and destination, even if you recognise the shelter."
+      ],
+      "links": [
+        [
+          "North Vice Avenue F",
+          "/map?pin=bus-stop-144"
+        ],
+        [
+          "North Vice Avenue G",
+          "/map?pin=bus-stop-131"
+        ],
+        [
+          "North Vice Avenue I",
+          "/map?pin=bus-stop-119"
+        ]
+      ]
+    },
+    {
       "heading": "Read the route before taking the ride",
       "status": "community",
       "body": [
@@ -82,6 +104,18 @@
     {
       "name": "GTA6.house: bus stop and journey walkthrough",
       "url": "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
+    },
+    {
+      "name": "Open GTA 6 Map: North Vice Avenue F",
+      "url": "https://github.com/fbritoferreira/gta6/blob/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots/gta6-bus-stop-144.webp"
+    },
+    {
+      "name": "Open GTA 6 Map: North Vice Avenue G",
+      "url": "https://github.com/fbritoferreira/gta6/blob/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots/gta6-bus-stop-131.webp"
+    },
+    {
+      "name": "Open GTA 6 Map: North Vice Avenue I",
+      "url": "https://github.com/fbritoferreira/gta6/blob/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots/gta6-bus-stop-119.webp"
     }
   ]
 }
