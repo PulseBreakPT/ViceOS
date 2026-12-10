@@ -98,6 +98,7 @@ export function routeBannerArt(route) {
   return officialRef(assignments[route.path]);
 }
 export function officialSrcSet(src) {
-  const item = index[keyFor(src)];
+  const key = keyFor(src);
+  const item = key && Object.prototype.hasOwnProperty.call(index,key) ? index[key] : null;
   return item?.variants ? Object.entries(item.variants).map(([width, file]) => root + file + " " + width + "w").join(", ") : "";
 }
