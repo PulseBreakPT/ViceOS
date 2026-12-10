@@ -64,6 +64,7 @@
       "blocks": [
         {
           "t": "list",
+          "track": false,
           "items": [
             {
               "title": "All Target Decks",
