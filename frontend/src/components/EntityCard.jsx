@@ -27,7 +27,7 @@ export function CatalogueCard({ name, image, icon, eyebrow, subtitle, masked = f
     <article className={`card card--hover vehicle-card universal-card ${className}`} data-testid={testId}>
       {badge}
       <div className="card__media vehicle-card__media">
-        {image && !masked ? <Img key={image} src={image} w={720} alt={name} className="absolute inset-0" /> : <Tile icon={icon} />}
+        {image && !masked ? <Img key={image} src={image} w={720} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" alt={name} className="absolute inset-0" /> : <Tile icon={icon} />}
       </div>
       <div className="vehicle-card__body">
         <h3 className="vehicle-card__title">{name}</h3>
