@@ -1,3 +1,5 @@
+import { validTake, midTake, runsForGoal } from "@/lib/pageIntelligence.mjs";
+import { ChoicePicker } from "@/components/ChoicePicker";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Copy, MapPin, Minus, Plus, Search } from "lucide-react";
@@ -11,7 +13,8 @@ import { PageHead, Stat } from "@/components/Page";
 
 const NONE = [];
 const take = (t) => (t.min === t.max ? money(t.min) : `${money(t.min)} – ${money(t.max)}`);
-const avg = (t) => (t.min + t.max) / 2;
+const avg = midTake;
+const rankTargets=(items,mode="typical")=>[...items].filter(validTake).sort((a,b)=>(mode==="conservative"?b.min-a.min:mode==="optimistic"?b.max-a.max:avg(b)-avg(a))||b.min-a.min||String(a.name).localeCompare(String(b.name)));
 const useHeists = () => {
   const { data } = useApi("/heists");
   return data;
@@ -46,7 +49,7 @@ export function Targets({ route }) {
   const [kind, setKind] = useState("All");
   const [shown, setShown] = useState(18);
   if (!data) return <Loading route={route} />;
-  const list = data.items.filter((t) => kind === "All" || t.kind === kind);
+  const list = rankTargets(data.items.filter((t) => kind === "All" || t.kind === kind),"optimistic");
   return (
     <div className="wrap page-head" data-testid="targets-page">
       <PageHead route={route} count={data.items.length} />
@@ -66,11 +69,14 @@ export function Targets({ route }) {
 export function Money({ route }) {
   usePage(route.title, route.theme);
   const data = useHeists();
-  const [goal, setGoal] = useStored("vi.goal", 1000000);
+  const [savedGoal, setGoal] = useStored("vi.goal", 1000000);
+  const goal=Number.isFinite(savedGoal)&&savedGoal>=0?savedGoal:1000000;
+  const [mode,setMode]=useState("typical");
   if (!data) return <Loading route={route} />;
-  const items = data.items;
+  const items = data.items.filter(validTake);
   const calc = route.mode === "calculator";
-  const top = [...items].sort((a, b) => avg(b) - avg(a)).slice(0, calc ? 24 : 8);
+  const top = rankTargets(items,mode).slice(0,calc?24:8);
+  const highest=rankTargets(items,"optimistic")[0];
   const byKind = {};
   items.forEach((t) => { const k = (byKind[t.kind] = byKind[t.kind] || { n: 0, min: 0, max: 0 }); k.n += 1; k.min += t.min; k.max += t.max; });
   const all = { min: items.reduce((a, t) => a + t.min, 0), max: items.reduce((a, t) => a + t.max, 0) };
@@ -79,7 +85,7 @@ export function Money({ route }) {
       <PageHead route={route} />
       <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "15rem" }}>
         <Stat id="money-targets" label="Targets with a known take" value={items.length} to="/robberies/heists" sub="See every target" />
-        <Stat id="money-best" label="Highest single take" value={money(items[0].max)} sub={items[0].name} />
+        <Stat id="money-best" label="Highest single take" value={highest?money(highest.max):"—"} sub={highest?.name} />
         <Stat id="money-all" label="Every target once" value={`${money(all.min)}+`} sub={`Up to ${money(all.max)}`} />
       </div>
       <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[76rem]">Take values come from community map pins. Whether a target can be hit again, and how long it takes to reset, is not in the database — so the calculator counts runs, not hours.</Notice>
@@ -91,13 +97,13 @@ export function Money({ route }) {
             <input type="number" min="0" step="50000" className="input" value={goal} onChange={(e) => setGoal(Math.max(0, Number(e.target.value) || 0))} data-testid="money-goal-input" />
           </label>
           <div className="flex flex-wrap gap-2">{[250000, 1000000, 5000000].map((g) => <button key={g} type="button" className="chip" aria-pressed={goal === g} onClick={() => setGoal(g)} data-testid={`money-goal-${g}`}>{money(g)}</button>)}</div>
-          <p className="sm soft m-0">Runs needed use each target's mid-point take.</p>
+          <ChoicePicker label="Estimate" value={mode} onChange={setMode} options={[["conservative","Lower payout"],["typical","Midpoint payout"],["optimistic","Upper payout"]]} testId="money-estimate-mode" /><p className="sm soft m-0">Compare the documented payout range. Repeatability is not confirmed, and the midpoint is not a measured average.</p>
         </div>
         <div className="grid gap-2" data-testid="money-runs">
           {top.map((t) => (
             <div key={t.id} className="tick">
               <span className="min-w-0 flex-1"><Link to={`/map?pin=${encodeURIComponent(t.id)}`} className="tick__name block truncate" data-testid={`money-target-${t.id}`}>{t.name}</Link><span className="xs mute block truncate">{t.kind} · {take(t)}{t.security ? ` · ${t.security} security` : ""}</span></span>
-              <span className="chip chip--on flex-none tabular-nums" data-testid={`money-runs-${t.id}`}>{Math.ceil(goal / avg(t)).toLocaleString()} {Math.ceil(goal / avg(t)) === 1 ? "run" : "runs"}</span>
+              <span className="chip chip--on flex-none tabular-nums" data-testid={`money-runs-${t.id}`}>{runsForGoal(goal,t)?.[mode]==null?"Unknown":`${runsForGoal(goal,t)[mode].toLocaleString()} runs`}</span>
             </div>
           ))}
         </div>
@@ -126,7 +132,7 @@ export function HeistPlanner({ route }) {
   const [q, setQ] = useState("");
   const [shown, setShown] = useState(12);
   if (!data) return <Loading route={route} />;
-  const picked = plan.map((id) => data.items.find((t) => t.id === id)).filter(Boolean);
+  const picked = [...new Set(Array.isArray(plan)?plan:[])].map((id) => data.items.find((t) => t.id === id)).filter(validTake);
   const needle = q.trim().toLowerCase();
   const list = data.items.filter((t) => (kind === "All" || t.kind === kind) && (!needle || `${t.name} ${t.area || ""}`.toLowerCase().includes(needle)));
   const toggle = (id) => setPlan((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
