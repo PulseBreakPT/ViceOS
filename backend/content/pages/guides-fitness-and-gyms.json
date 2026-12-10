@@ -65,6 +65,32 @@
           "/map?pin=gym-006"
         ]
       ]
+    },
+    {
+      "heading": "Two entrances display the Zenith name",
+      "status": "community",
+      "body": [
+        "Downtown Zenith is a standalone gym: the sign is over the glass entrance behind a row of columns, and the recorded membership offer is $750. Use the Downtown marker if that is the club you are looking for.",
+        "Y Hotel Fitness Club is a different venue in Vice Beach, despite the Zenith branding at its desk. Go upstairs from the hotel lobby to the second-floor fitness desk, not the reception at street level. The release-build guide records the hotel gym membership at $1,200."
+      ],
+      "links": [
+        [
+          "Downtown Zenith",
+          "/map?pin=gym-008"
+        ],
+        [
+          "Y Hotel Fitness Club",
+          "/map?pin=gym-005"
+        ],
+        [
+          "PowerPyx: gym locations and membership prices",
+          "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
+        ],
+        [
+          "HarryNinetyFour: two gym entrances",
+          "https://www.youtube.com/watch?v=EGKRyhN9z18&t=173s"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -75,6 +101,14 @@
     {
       "name": "Open GTA 6 Map: original play references",
       "url": "https://github.com/fbritoferreira/gta6/tree/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots"
+    },
+    {
+      "name": "PowerPyx: gym locations and membership prices",
+      "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
+    },
+    {
+      "name": "HarryNinetyFour: gym entrances in gameplay",
+      "url": "https://www.youtube.com/watch?v=EGKRyhN9z18&t=173s"
     }
   ]
 }
