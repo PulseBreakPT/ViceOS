@@ -29,7 +29,7 @@ def add_playlist_notes(pins):
                                      "url": f"{STILLS}{captures[p['id']]}.jpg"}
 
 
-def add_listening_editorial(dossiers, station_catalogue):
+def add_station_editorial(dossiers, station_catalogue):
     rows = load("rockstar_radio_dossiers")
     credits = {"name": "Rockstar Games · GTA VI station credits", "url": CREDITS}
     sources = {s["slug"]: s for s in station_catalogue}
@@ -38,7 +38,7 @@ def add_listening_editorial(dossiers, station_catalogue):
     for row in rows:
         slug = row["slug"]
         station = sources[slug]
-        key = f"radio/{slug}"
+        key = ("radio", slug)
         if key in dossiers or not isinstance(row["count"], int) or row["count"] < len(row["examples"]):
             raise ValueError(f"Unexpected radio dossier identity or count: {key}")
         preview = {"name": "Rockstar Games · Station preview", "url": station["source"]}
@@ -57,6 +57,9 @@ def add_listening_editorial(dossiers, station_catalogue):
                                 ]},
                             ]},
                         ]}
+
+
+def add_playlist_editorial(dossiers):
     guide = dossiers["collectibles/playlist"]
     poster_names = ["Drip Drops", "TWA Ponya Tattoo", "Aunt Zola’s Soul Food", "Jack of Hearts", "The Vault nightclub"]
     posters = [r for r in load("playlist_observations") if r["confirmed_capture"]]

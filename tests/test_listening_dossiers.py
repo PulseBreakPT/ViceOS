@@ -4,7 +4,7 @@ from copy import deepcopy
 import unittest
 
 import catalog
-from listening_dossiers import CREDITS, add_listening_editorial, add_playlist_notes, load
+from listening_dossiers import CREDITS, add_station_editorial, add_playlist_editorial, add_playlist_notes, load
 
 
 class ListeningDossierTests(unittest.TestCase):
@@ -24,12 +24,13 @@ class ListeningDossierTests(unittest.TestCase):
     def test_station_dossiers_are_native_and_sniper_has_four_scans(self):
         off = catalog.load("official.json")
         rec = {"collectibles/playlist":{"sections":[]}, "guides/completion-reference-playlists":{"sections":[]}}
-        add_listening_editorial(rec, off["radio"])
+        add_station_editorial(rec, off["radio"])
+        add_playlist_editorial(rec)
         self.assertEqual(len(rec), 9)
         self.assertEqual(sum(r["count"] for r in load("rockstar_radio_dossiers")), 253)
         self.assertEqual(len(rec["collectibles/playlist"]["sections"][-1]["blocks"][-1]["items"]),5)
         for s in off["radio"]:
-            row=rec["radio/"+s["slug"]]
+            row=rec["radio",s["slug"]]
             self.assertEqual(row["name"],s["name"])
             self.assertEqual(row["source"]["url"],CREDITS)
             self.assertEqual(row["status"],"official")
