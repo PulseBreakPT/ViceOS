@@ -1,0 +1,219 @@
+[
+  {
+    "id": "hidden-package-001",
+    "name": "Los Santos Panic card: Marquise Bernard",
+    "display": "Los Santos Panic card: Marquise Bernard",
+    "note": "Find Kenton’s storefront barrel, not a dive chest. The documented Marquise Bernard card is outside the shop and can be approached without entering the water.",
+    "evidence": "spot-card-los-santos-panic-1"
+  },
+  {
+    "id": "hidden-package-006",
+    "name": "Nine1Nine card: Lenora (Deep Red)",
+    "display": "Nine1Nine card: Lenora (Deep Red)",
+    "note": "The yellow sofa outside Saint Malo I Condominiums is the visual cue for this Lenora card. Some guides shorten the variant’s name to Red; the couch is the better identifier.",
+    "evidence": "spot-card-nine1nine-dancers-14"
+  },
+  {
+    "id": "hidden-package-007",
+    "name": "Vice City Club De Fútbol card",
+    "display": "Vice City Club De Fútbol card: Badge (Silver)",
+    "note": "Look in the upper level of the Mount Kalaga hut, up the ladder. The nearby source identifies this as the Silver Badge for Vice City Club De Fútbol, not a baseball-player card.",
+    "evidence": "spot-card-vice-city-club-de-futbol-4"
+  },
+  {
+    "id": "hidden-package-013",
+    "name": "The Legends of Ratface card: Wokester (Blue)",
+    "display": "The Legends of Ratface card: Wokester (Blue)",
+    "note": "The Blue Wokester card is at a bench outside the north-east side of The Wonder Whale. Check the outdoor seating near the shop rather than looking for it among the shop stock.",
+    "evidence": "spot-card-the-legends-of-ratface-4"
+  },
+  {
+    "id": "collectible-card-001",
+    "name": "Delights card: Nevaeh (Standard)",
+    "display": "Delights card: Nevaeh (Standard)",
+    "note": "South of Bonanza, the building at the cliff edge is the reference. The card is inside that structure; the Delights Standard card is not found at the Delights club itself.",
+    "evidence": "spot-card-delights-dancers-5"
+  },
+  {
+    "id": "collectible-card-002",
+    "name": "Jack of Hearts card: Brianna Blue (Pink)",
+    "display": "Jack of Hearts card: Brianna Blue (Pink)",
+    "note": "North of Moreau, find Outlaw’s Hut and check the upper room near the wooden chair. Enter through the basement and climb the ladder. The original gameplay photo shows the card beside the chair on the floor.",
+    "evidence": "spot-card-jack-of-hearts-dancers-19"
+  },
+  {
+    "id": "collectible-card-016",
+    "name": "Nine1Nine card: Braelynn (Deep Red)",
+    "display": "Nine1Nine card: Braelynn (Deep Red)",
+    "note": "This Braelynn variant is in the west-peak part of the Hoffman Observatory. The recorded approach reaches the open window from the damaged car and scaffold rather than the main door.",
+    "evidence": "spot-card-nine1nine-dancers-6"
+  },
+  {
+    "id": "collectible-card-020",
+    "name": "Jack of Hearts card: Lexi Campbell (Gold)",
+    "display": "Jack of Hearts card: Lexi Campbell (Gold)",
+    "note": "The Gold Lexi Campbell card is inside the safe in the drive-in theatre’s storage building, north of the Port Gellhorn Pay ’n’ Spray. It is not the Silver card on a shop desk.",
+    "evidence": "spot-card-jack-of-hearts-dancers-6"
+  },
+  {
+    "id": "collectible-card-024",
+    "name": "Delights card: Harley (Standard)",
+    "display": "Delights card: Harley (Standard)",
+    "note": "At Delights, look at the seat of the small booth along the east wall. Access to the club changes with the story; check again when it reopens instead of treating a closed entrance as a failed pickup.",
+    "evidence": "spot-card-delights-dancers-2"
+  },
+  {
+    "id": "collectible-card-048",
+    "name": "Jack of Hearts card: Jemila (Purple)",
+    "display": "Jack of Hearts card: Jemila (Purple)",
+    "note": "Use Fairbanks Pharmacy’s outside stairs to reach the upstairs back room. This is the Purple Jemila card, not a collectible on the ground-floor shop shelves.",
+    "evidence": "spot-card-jack-of-hearts-dancers-22"
+  },
+  {
+    "id": "collectible-card-049",
+    "name": "Jack of Hearts card: Lexi Campbell (Silver)",
+    "display": "Jack of Hearts card: Lexi Campbell (Silver)",
+    "note": "Inside the abandoned Cougar’s Cave Adult Store, look for the office desk beyond the counter. This is the Silver Lexi Campbell card; the Gold variant is at the drive-in.",
+    "evidence": "spot-card-jack-of-hearts-dancers-28"
+  },
+  {
+    "id": "collectible-card-055",
+    "name": "Nine1Nine card: Louise (Gold)",
+    "display": "Nine1Nine card: Louise (Gold)",
+    "note": "The Gold Louise card is on the roof of Merlin’s Palace Casino. Search the rooftop rather than the casino floor, and check the Gold variant in the Nine1Nine set after picking it up.",
+    "evidence": "spot-card-nine1nine-dancers-18"
+  },
+  {
+    "id": "collectible-card-082",
+    "name": "Nine1Nine card: Amie (Pink)",
+    "display": "Nine1Nine card: Amie (Pink)",
+    "note": "The Pink card is in the men’s restroom at The Rusty Anchor. The photographed spot is on top of the toilet in the stall; the in-game card artwork spells the name Aimie.",
+    "evidence": "spot-card-nine1nine-dancers-3"
+  },
+  {
+    "id": "collectible-card-084",
+    "name": "Nine1Nine card: Georgia (Purple)",
+    "display": "Nine1Nine card: Georgia (Purple)",
+    "note": "Behind Steven Strachan Construction, look inside the rear storeroom. The screenshot identifies the pickup by a green container next to stacked boxes; this is the Purple Georgia card.",
+    "evidence": "spot-card-nine1nine-dancers-2"
+  },
+  {
+    "id": "collectible-card-086",
+    "name": "Jack of Hearts card: Pricilla Pace (Silver)",
+    "display": "Jack of Hearts card: Pricilla Pace (Silver)",
+    "note": "At the Beach Party Site, check the wooden stand in the island settlement. This is the Silver Pricilla Pace card; use the island location rather than searching by surname alone.",
+    "evidence": "spot-card-jack-of-hearts-dancers-11"
+  },
+  {
+    "id": "card-los-santos-corkers-008",
+    "name": "Los Santos Corkers card: Xavier Gomez",
+    "display": "Los Santos Corkers card: Xavier Gomez",
+    "note": "The guide puts Xavier Gomez in a car-wash office north-east of Boone Speedway. Treat the native marker as the nearby search area, and use the office rather than the race entrance.",
+    "evidence": "spot-card-los-santos-corkers-6"
+  },
+  {
+    "id": "card-vice-city-flamingos-011",
+    "name": "Vice City Flamingos card: Ulysses Whitlock (Bronze)",
+    "display": "Vice City Flamingos card: Ulysses Whitlock (Bronze)",
+    "note": "The documented Bronze Ulysses Whitlock pickup is in the small building behind the seafood businesses. The gap between Nola’s and Oscar’s is a better entrance cue than either shop counter.",
+    "evidence": "spot-card-vice-city-flamingos-23"
+  },
+  {
+    "id": "card-liberty-city-penetrators-013",
+    "name": "Liberty City Penetrators card: Noah Marcus",
+    "display": "Liberty City Penetrators card: Noah Marcus",
+    "note": "The Noah Marcus card in this tent is the Silver variant. Check the table inside and compare the edition in the collection; his Bronze and Gold cards are elsewhere.",
+    "evidence": "spot-card-liberty-city-penetrators-24"
+  },
+  {
+    "id": "card-liberty-city-swingers-017",
+    "name": "Liberty City Swingers card: Christian Freeman",
+    "display": "Liberty City Swingers card: Christian Freeman",
+    "note": "At the old Flea Market drive-in sign by I-404, check the higher walkway beside a chair. The guide distinguishes this platform from the first ladder landing and identifies the Silver edition.",
+    "evidence": "spot-card-liberty-city-swingers-7"
+  },
+  {
+    "id": "card-los-santos-corkers-028",
+    "name": "Los Santos Corkers card: Anthony Herndon (Silver)",
+    "display": "Los Santos Corkers card: Anthony Herndon (Silver)",
+    "note": "For the Anthony Herndon pickup marked here, look on the desk in the room behind Lost & Found. The linked route specifies collection slot 23, which distinguishes it from his other editions.",
+    "evidence": "spot-card-los-santos-corkers-13"
+  },
+  {
+    "id": "card-los-santos-panic-019",
+    "name": "Los Santos Panic card: Jakob Markic (Yellow)",
+    "display": "Los Santos Panic card: Jakob Markic (Yellow)",
+    "note": "Check the ground at the foot of the basketball hoop on the front lawn. The source identifies this Jakob Markic pickup as slot 11; it is not inside the house.",
+    "evidence": "spot-card-los-santos-panic-23"
+  },
+  {
+    "id": "card-liberty-city-penetrators-028",
+    "name": "Liberty City Penetrators card: Asher Rodriguez (Standard)",
+    "display": "Liberty City Penetrators card: Asher Rodriguez (Standard)",
+    "note": "The Asher Rodriguez pickup is on the Fleeca building’s parking deck. Check the deck level rather than the street-level bank entrance.",
+    "evidence": "spot-card-liberty-city-penetrators-12"
+  },
+  {
+    "id": "card-vice-city-manatees-027",
+    "name": "Vice City Manatees card: John Morgan (Dusty Pink)",
+    "display": "Vice City Manatees card: John Morgan (Dusty Pink)",
+    "note": "The framed jersey in the mansion garage is the reference for this John Morgan pickup. Another John Morgan edition is documented at the same place; confirm the Pink variant in the set.",
+    "evidence": "spot-card-vice-city-manatees-16"
+  },
+  {
+    "id": "card-los-santos-pounders-022",
+    "name": "Los Santos Pounders card: Rider Butler (Gold)",
+    "display": "Los Santos Pounders card: Rider Butler (Gold)",
+    "note": "For Rider Butler, check the bench next to the swimming pool. The linked reference identifies slot 18 for this pickup, so use the slot rather than the player name alone.",
+    "evidence": "spot-card-los-santos-pounders-17"
+  },
+  {
+    "id": "card-liberty-city-wrath-026",
+    "name": "Liberty City Wrath card: B'ryan Barnett (Silver)",
+    "display": "Liberty City Wrath card: B'ryan Barnett (Silver)",
+    "note": "Check the food truck for the Silver B’ryan Barnett card. Find the pickup at the truck itself rather than searching the neighbouring buildings.",
+    "evidence": "spot-card-liberty-city-wrath-19"
+  },
+  {
+    "id": "card-liberty-city-wrath-027",
+    "name": "Liberty City Wrath card: Christian Yee (Navy Blue)",
+    "display": "Liberty City Wrath card: Christian Yee (Navy Blue)",
+    "note": "In the alley, go up the first stairs and look beneath the second staircase. The linked guide calls this Christian Yee card Blue; the native marker labels the same pickup Navy Blue.",
+    "evidence": "spot-card-liberty-city-wrath-12"
+  },
+  {
+    "id": "card-legends-of-ratface-027",
+    "name": "The Legends of Ratface card: Diddler (Maroon)",
+    "display": "The Legends of Ratface card: Diddler (Maroon)",
+    "note": "This Maroon Diddler card is on the wall of the cornfield watchtower north of Nehrling River. Check the tower, not the surrounding crop rows.",
+    "evidence": "spot-card-the-legends-of-ratface-13"
+  },
+  {
+    "id": "card-ed-comics-032",
+    "name": "Ed Comics Universe card: Rightwing (Gold)",
+    "display": "Ed Comics Universe card: Rightwing (Gold)",
+    "note": "In Park Apartments, check the table inside the flat shown in the location reference. Rightwing and Right Wing are the same Gold card at this point, not separate editions.",
+    "evidence": "spot-card-ed-comics-universe-19"
+  },
+  {
+    "id": "card-legends-of-ratface-037",
+    "name": "The Legends of Ratface card: iFred (Blue)",
+    "display": "The Legends of Ratface card: iFred (Blue)",
+    "note": "Go to the small building beside the Vice Dock Ferris wheel. The Blue iFred pickup is on its roof; the ladder shown in the reference is at the back.",
+    "evidence": "spot-card-the-legends-of-ratface-22"
+  },
+  {
+    "id": "collectible-card-110",
+    "name": "Football card",
+    "display": "Los Santos Pounders card: Granian Beach",
+    "note": "The photographed room at this marker matches Granian Beach of the Los Santos Pounders. Look on the bedside unit in the house north of Watson Bay; the legacy label ‘Football card’ does not identify this pickup.",
+    "evidence": "spot-card-los-santos-pounders-6"
+  },
+  {
+    "id": "card-vice-city-club-de-futbol-001",
+    "name": "Vice City Club De Fútbol card: The Whizz-Kid",
+    "display": "Delights card: Amber",
+    "note": "The photographed pickup at the callbox on the south edge of Draper Island is documented as Amber from the Delights set, not The Whizz-Kid. Look at the wall box beside the building rather than using the legacy team label.",
+    "evidence": "spot-card-delights-dancers-3"
+  }
+]
