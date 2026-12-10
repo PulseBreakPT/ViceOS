@@ -5,7 +5,6 @@ import { INSTALL_PREF, installController, promotionMode } from "@/lib/installPro
 import { useStored } from "@/lib/store";
 import "./InstallPromotion.css";
 
-const appIcon = `${process.env.PUBLIC_URL || ""}/static/pwa/icon-192.png`;
 const VISITED_KEY = "vi.install-engaged.v1";
 const getEngagement = () => {
   try { return window.localStorage.getItem(VISITED_KEY) === "yes"; }
@@ -94,27 +93,26 @@ export function InstallPromotion({ home, obscured, motionEnabled }) {
   return (
     <AnimatePresence initial={false}>
       {visible && (
-        <motion.aside className="pwa-install" aria-label="Install ViceOS" layout={!reduced}
+        <motion.aside className="card pwa-install" aria-label="Install ViceOS" layout={!reduced}
           initial={reduced ? false : { opacity: 0, y: 7 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: reduced ? 0 : 7 }} transition={transition}
           data-promo-state={mode} data-testid="pwa-install-promotion">
           {collapsed ? (
-            <motion.button ref={expand} type="button" className="pwa-install-pill"
+            <motion.button ref={expand} type="button" className="btn btn--ghost btn--sm pwa-install-pill"
               aria-label="Expand ViceOS install banner" aria-expanded={false} data-testid="pwa-install-expand"
               initial={reduced ? false : { opacity: .3 }} animate={{ opacity: 1 }} transition={transition}
               onClick={()=>{ nextFocus.current = "minimize"; setPref("expanded"); }}>
-              <img src={appIcon} width="30" height="30" alt="" />
+              <Download size={16} aria-hidden="true" />
               <span>Install ViceOS</span><Plus size={16} aria-hidden="true" />
             </motion.button>
           ) : (
             <motion.div className="pwa-install-card" initial={reduced ? false : { opacity: .4 }} animate={{ opacity: 1 }} transition={transition}>
-              <img className="pwa-install-icon" src={appIcon} width="47" height="47" alt="" />
               <div className="pwa-install-copy">
-                <h2>Install ViceOS</h2>
-                <p>Open the map and guides from your home screen.</p>
+                <h2 className="d3">Install ViceOS</h2>
+                <p className="sm soft">Map, guides and checklists on your home screen.</p>
               </div>
-              <button ref={minimize} type="button" className="pwa-install-minimize" aria-label="Minimize install banner"
+              <button ref={minimize} type="button" className="icon-btn icon-btn--sm pwa-install-minimize" aria-label="Minimize install banner"
                 aria-expanded={true} title="Minimize" data-testid="pwa-install-minimize"
                 onClick={()=>{ nextFocus.current = "expand"; setShowSteps(false); setPref("minimized"); }}>
                 <Minus size={20} aria-hidden="true" />
@@ -126,7 +124,7 @@ export function InstallPromotion({ home, obscured, motionEnabled }) {
                   {native || prompting ? <Download size={16} aria-hidden="true" /> : <Share size={16} aria-hidden="true" />}
                   {prompting ? "Opening…" : native ? "Install" : showSteps ? "Hide steps" : "How to install"}
                 </button>
-                <button type="button" className="pwa-install-dismiss" data-testid="pwa-install-dismiss" onClick={()=>setPref("dismissed")}>Not now</button>
+                <button type="button" className="btn btn--ghost btn--sm pwa-install-dismiss" data-testid="pwa-install-dismiss" onClick={()=>setPref("dismissed")}>Not now</button>
               </div>
             </motion.div>
           )}
