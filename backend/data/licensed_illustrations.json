@@ -699,5 +699,65 @@
       "title": "Do not confuse the two bridges",
       "note": "Bocamar Bridge is northeast of the Bocamar Bay marker. The Gowing Railroad Bridge is further southwest, while Mason’s Shrimp Shack is southeast of the Bocamar crossing. The graphic does not establish a driving route or direction of travel."
     }
+  },
+  {
+    "key": "locations/watson-bay",
+    "name": "Watson Bay",
+    "asset": "gtatown/watson-bay.webp",
+    "kind": "map-plate",
+    "source_id": "plate-watson-bay-map",
+    "alt": "Community map of Watson Bay, Mariana County, showing a waterside town surrounded by creeks.",
+    "caption": "Community reference map for Watson Bay. The pin is a district reference, not a waypoint, confirmed boundary or screenshot. Resized and re-encoded by ViceOS.",
+    "sha256": "4c5c88370146984ad4851e7a54635695369c27bc28b062ea33c379d3113a1152"
+  },
+  {
+    "key": "locations/gloriana-key",
+    "name": "Gloriana Key",
+    "asset": "gtatown/gloriana-key.webp",
+    "kind": "map-plate",
+    "source_id": "plate-gloriana-key-map",
+    "alt": "Community map of Gloriana Key, Vice-Dale County, showing the developed island, shoreline and road links.",
+    "caption": "Community reference map for Gloriana Key. The pin is a district reference, not a waypoint, confirmed boundary or screenshot. Resized and re-encoded by ViceOS.",
+    "sha256": "9d6c7a1938ab48cf0183dc5acd53849aba8b20b5d5a5c853c45b99516a941b72"
+  },
+  {
+    "key": "locations/key-lento",
+    "name": "Key Lento",
+    "asset": "gtatown/key-lento.webp",
+    "kind": "map-plate",
+    "source_id": "plate-key-lento-map",
+    "alt": "Community map of Key Lento, Mariana County, showing the long narrow island and its main road.",
+    "caption": "Community reference map for Key Lento. The pin is a district reference, not a waypoint, confirmed boundary or screenshot. Resized and re-encoded by ViceOS.",
+    "sha256": "12c3f387874121d2defa59258f0ba7d10795134c0944fefdf429bd6086e56b7d"
+  },
+  {
+    "key": "locations/capri",
+    "name": "Capri",
+    "asset": "gtatown/capri.webp",
+    "kind": "map-plate",
+    "source_id": "plate-capri-map",
+    "alt": "Community map of Capri, Mariana County, showing the road network between the surrounding waterways.",
+    "caption": "Community reference map for Capri. The pin is a district reference, not a waypoint, confirmed boundary or screenshot. Resized and re-encoded by ViceOS.",
+    "sha256": "744a5a3fc212cb1ca1b598dd05c2e07af0e67edb979a8e286e4c63cdaf404023"
+  },
+  {
+    "key": "locations/port-gellhorn",
+    "name": "Port Gellhorn",
+    "asset": "gtatown/port-gellhorn.webp",
+    "kind": "map-plate",
+    "source_id": "plate-region-port-gellhorn-map",
+    "alt": "Community map of Port Gellhorn, Kelly County, showing the built-up area between the bay and inland roads.",
+    "caption": "Community reference map for Port Gellhorn. The pin is a district reference, not a waypoint, confirmed boundary or screenshot. Resized and re-encoded by ViceOS.",
+    "sha256": "f01d38ff395c9bb0646c5531686b2a8eb501b166d6d8008064cf6787a9522cda"
+  },
+  {
+    "key": "locations/ambrosia",
+    "name": "Ambrosia",
+    "asset": "gtatown/ambrosia.webp",
+    "kind": "map-plate",
+    "source_id": "plate-region-ambrosia-map",
+    "alt": "Community map of Ambrosia, Kelly County, showing the central map pin beside the lake and surrounding roads.",
+    "caption": "Community reference map for Ambrosia. The pin is a district reference, not a waypoint, confirmed boundary or screenshot. Resized and re-encoded by ViceOS.",
+    "sha256": "04d3422dee8d1a1936c09ffdbc12a6b84d37e7c6576fedc9caf3403c0b6a5d14"
   }
 ]

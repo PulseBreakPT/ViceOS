@@ -101,17 +101,20 @@ const Block = ({ b, id, tick }) => {
     return b.claim_source ? <div>{paragraph}<ClaimSource value={b.claim_source} /></div> : paragraph;
   }
   if (b.t === "licensed-illustration") {
-    const asset = /^(?:gtadb|hq)\/[a-z0-9][a-z0-9-]+\.svg$/.test(b.asset) ? b.asset : null;
+    const plate = b.kind === "map-plate";
+    const path = plate ? /^gtatown\/[a-z0-9][a-z0-9-]+\.webp$/ : /^(?:gtadb|hq)\/[a-z0-9][a-z0-9-]+\.svg$/;
+    const asset = path.test(b.asset) ? b.asset : null;
     if (!asset || !b.source || !b.alt) return null;
     return (
       <figure className="grid gap-3 m-0" data-testid="record-licensed-illustration">
         <img src={`${process.env.PUBLIC_URL || ""}/static/illustrations/${asset}`} alt={b.alt}
-          loading="lazy" decoding="async" width={b.kind === "icon" ? 64 : 720} height={b.kind === "icon" ? 72 : 360}
-          className={b.kind === "icon" ? "w-16 h-auto max-w-full" : "block max-w-full h-auto rounded-xl"} />
+          loading="lazy" decoding="async" width={b.kind === "icon" ? 64 : plate ? 1400 : 720} height={b.kind === "icon" ? 72 : plate ? 375 : 360}
+          className={b.kind === "icon" ? "w-16 h-auto max-w-full" : plate ? "block w-full max-w-[48rem] h-auto rounded-xl" : "block max-w-full h-auto rounded-xl"} />
         <figcaption className="grid gap-1">
           <span className="sm soft">{b.caption}</span>
           <div className="flex flex-wrap gap-2 items-baseline">
             <Credit source={b.source} />
+            {plate && b.map_source && <Credit source={b.map_source} />}
             <ReferenceLink className="credit" href={b.source.licence_url} target="_blank" rel="noopener noreferrer">{b.source.licence}</ReferenceLink>
           </div>
         </figcaption>

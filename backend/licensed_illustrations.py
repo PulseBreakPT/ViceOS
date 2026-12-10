@@ -11,6 +11,8 @@ GTADB = "https://github.com/rolux/gtadb.org/blob/12a297d7fabe492437eb124c4fb9388
 BY = "https://creativecommons.org/licenses/by/4.0/"
 APACHE = "https://www.apache.org/licenses/LICENSE-2.0"
 PATTERN = re.compile(r"(gtadb|hq)/([a-z0-9][a-z0-9-]+)\.svg")
+PLATE_PATTERN = re.compile(r"gtatown/[a-z0-9][a-z0-9-]+\.webp")
+MAP_TILES = "https://map.gtadb.org/"
 PLACEMENTS = {
     "landmarks/vice-regal-l1": ("gtadb/vice-regal-hotel.svg", "L1"),
     "landmarks/albany-hotel-l13": ("gtadb/albany-hotel.svg", "L13"),
@@ -58,6 +60,12 @@ PLACEMENTS = {
     "landmarks/cipher-mall-l677": ("gtadb/cipher-mall.svg", "L677"),
     "landmarks/crossroad-park-minimall-l615": ("gtadb/crossroad-park-minimall.svg", "L615"),
     "landmarks/bocamar-bridge-l317": ("gtadb/bocamar-bridge.svg", "L317"),
+    "locations/watson-bay": ("gtatown/watson-bay.webp", "plate-watson-bay-map"),
+    "locations/gloriana-key": ("gtatown/gloriana-key.webp", "plate-gloriana-key-map"),
+    "locations/key-lento": ("gtatown/key-lento.webp", "plate-key-lento-map"),
+    "locations/capri": ("gtatown/capri.webp", "plate-capri-map"),
+    "locations/port-gellhorn": ("gtatown/port-gellhorn.webp", "plate-region-port-gellhorn-map"),
+    "locations/ambrosia": ("gtatown/ambrosia.webp", "plate-region-ambrosia-map"),
 }
 
 
@@ -98,7 +106,9 @@ def reviewed(rows=None):
     for r in rows:
         key, path = r["key"], r["asset"]
         m = PATTERN.fullmatch(path)
-        if not m or PLACEMENTS[key] != (path, r["source_id"]) or r["kind"] != ("locator" if m[1]=="gtadb" else "icon"):
+        plate = PLATE_PATTERN.fullmatch(path)
+        expected_kind = "map-plate" if plate else ("locator" if m and m[1] == "gtadb" else "icon")
+        if not (m or plate) or PLACEMENTS[key] != (path, r["source_id"]) or r["kind"] != expected_kind:
             raise ValueError(f"Unverified illustration mapping: {key}")
         if not r["alt"] or not r["caption"]:
             raise ValueError(f"Missing illustration descriptions: {key}")
@@ -111,8 +121,14 @@ def reviewed(rows=None):
                     or context.get("gameplay") != (RACEWAY_VIDEO if r["source_id"] == "L590" else None)):
                 raise ValueError(f"Unverified wayfinding: {key}")
         content = (ASSETS / path).read_bytes()
-        if sha256(content).hexdigest() != r["sha256"] or len(content) > 16000:
+        if sha256(content).hexdigest() != r["sha256"] or len(content) > (100_000 if plate else 16_000):
             raise ValueError(f"Unreviewed illustration bytes: {key}")
+        if plate:
+            if (len(content) < 30 or content[:4] != b"RIFF" or content[8:16] != b"WEBPVP8X"
+                    or int.from_bytes(content[4:8], "little") + 8 != len(content)
+                    or tuple(int.from_bytes(content[i:i + 3], "little") + 1 for i in (24, 27)) != (1400, 375)):
+                raise ValueError(f"Unverified district map plate format: {key}")
+            continue
         svg = ElementTree.fromstring(content)
         if svg.tag != "{http://www.w3.org/2000/svg}svg":
             raise ValueError("Illustration must be SVG")
@@ -125,6 +141,9 @@ def reviewed(rows=None):
 
 
 def media_credit(row):
+    if row["kind"] == "map-plate":
+        return {"name": "Credit: GTA Town, via gtatown.com", "url": "https://gtatown.com/creators/graphics/" + row["source_id"],
+                "licence": "CC BY 4.0", "licence_url": BY}
     if row["kind"] == "locator":
         return {"name": "GTADB and contributors · adapted landmark data", "url": GTADB + "/map/data/6/landmarks.json",
                 "licence": "CC BY 4.0", "licence_url": BY}
@@ -139,9 +158,13 @@ def append_licensed_illustrations(dossiers, rows=None):
         d = dossiers.get(key)
         if not d or d["name"] != r["name"] or d.get("spoiler"):
             raise ValueError(f"Unverified or spoiler-covered illustration destination: {key}")
-        section = {"title": "Landmark locator" if r["kind"]=="locator" else "Map reference illustration",
+        kind = r["kind"]
+        title = {"map-plate": "District reference map", "locator": "Landmark locator", "icon": "Map reference illustration"}[kind]
+        section = {"title": title,
                    "spoiler": False, "blocks": [{"t":"licensed-illustration", **{k:r[k] for k in ("asset","kind","alt","caption")},
-                                                  "source":media_credit(r)}]}
+                                                  "source":media_credit(r),
+                                                  **({"map_source": {"name": "Map tiles: GTADB and contributors", "url": MAP_TILES}}
+                                                     if kind == "map-plate" else {})}]}
         sections, sources = [section], list(d.get("sources", []))
         context = r.get("wayfinding")
         if context:
