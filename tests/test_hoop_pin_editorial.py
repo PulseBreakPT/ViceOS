@@ -49,3 +49,18 @@ class HoopPinEditorialTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 add_hoop_notes(pins, [self.rows[0], bad])
             self.assertEqual(pins, before)
+
+    def test_only_original_challenge_prose_reaches_display_only(self):
+        import records
+        from hoop_pin_editorial import restore_hoop_challenge_prose
+
+        dossiers = {}
+        authored = records.load([])
+        restore_hoop_challenge_prose(dossiers, authored)
+        self.assertEqual(len(dossiers), 2)
+        for key, entry in dossiers.items():
+            self.assertNotIn("summary", entry)
+            self.assertNotIn("entity", entry)
+            self.assertNotIn("gtatown.com", json.dumps(entry))
+            self.assertEqual(len(entry["sections"]), 1)
+            self.assertEqual(entry["sections"], authored[key]["sections"][-1:])

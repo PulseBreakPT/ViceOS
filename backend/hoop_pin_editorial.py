@@ -49,3 +49,35 @@ def add_hoop_notes(pins, rows=None):
         if not pin.get("description") and not pin.get("reference_source"):
             pin.update(description=note, reference_source=source)
     return seen
+
+
+def restore_hoop_challenge_prose(dossiers, authored_records):
+    """Attach independent sections to records whose identities load live.
+
+    Do not copy the legacy catalogue entry, requirement text, reward or
+    summary into the public Pages bundle. The live entity still provides its
+    own metadata and on-page attribution to the licensed provider.
+    """
+    guide = "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+    framing = {
+        "basketball-rookie": (
+            "Basketball Rookie", "Three baskets at one stop",
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-basketball-hoop-83-86a.jpg",
+        ),
+        "basketball-pro": ("Basketball Pro", "When the checklist says you are done", guide),
+    }
+    for slug, (name, title, source_url) in framing.items():
+        key = ("challenges", slug)
+        original = authored_records.get(key, {})
+        sections = [section for section in original.get("sections", []) if section["title"] == title]
+        if len(sections) != 1 or len(sections[0]["blocks"]) != 1:
+            raise ValueError(f"Missing reviewed challenge section: {slug}")
+        block = sections[0]["blocks"][0]
+        if block["t"] != "p" or block.get("claim_source", {}).get("url") != source_url:
+            raise ValueError(f"Unverified challenge source: {slug}")
+        source = block["claim_source"]
+        dossiers.setdefault(key, {
+            "key": key[0], "slug": slug, "name": name, "status": "community",
+            "checked": source["checked"], "source": source, "sections": sections,
+            "sources": [source], "metrics": [],
+        })
