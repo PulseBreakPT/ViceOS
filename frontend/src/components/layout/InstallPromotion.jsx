@@ -122,7 +122,7 @@ export function InstallPromotion({ home, obscured, motionEnabled }) {
                 <button className="btn btn--sm pwa-install-primary" type="button" disabled={prompting} onClick={()=>void askInstall()}
                   aria-expanded={manual && !native ? showSteps : undefined} aria-controls={manual && !native ? "pwa-home-steps" : undefined} data-testid="pwa-install-cta">
                   {native || prompting ? <Download size={16} aria-hidden="true" /> : <Share size={16} aria-hidden="true" />}
-                  {prompting ? "Opening…" : native ? "Install" : showSteps ? "Hide steps" : "How to install"}
+                  {prompting ? "Opening…" : native ? "Install" : showSteps ? "Hide steps" : "Install help"}
                 </button>
                 <button type="button" className="btn btn--ghost btn--sm pwa-install-dismiss" data-testid="pwa-install-dismiss" onClick={()=>setPref("dismissed")}>Not now</button>
               </div>
