@@ -47,6 +47,8 @@ def write_base(out):
     dossiers = {key: value for key, value in records.load(base).items() if not gta_town_primary(value)}
     from fish_editorial import restore_display_dossiers
     restore_display_dossiers(dossiers, base)
+    from clothing_display import restore as restore_clothing
+    restore_clothing(dossiers, base)
     ents, _, meta, _ = catalog.assemble(base, pins, kinds, official, dossiers)
     if any(gta_town_primary(row) for row in ents):
         raise ValueError("GTA Town catalogue payload in display bootstrap")

@@ -171,6 +171,10 @@ def map_entities(raw):
         area = loc.get("area")
         if loc["kind"] == "shop" and typ not in ("ATM", "EV charger"):
             cat = "clothing" if typ in ("Clothes shop", "Shoe shop") else "shops"
+            # Retain catalogue identity and map coordinates for existing world pickups.
+            if cat == "clothing" and loc["id"] in {"clothing-077", "clothing-079"}:
+                typ = "Outfit pickup"
+                area = area or ("Key Lento" if loc["id"] == "clothing-077" else "Watson Bay")
             ents.append(E(cat, slug, name, subtitle=typ, summary=desc or None, facets={"type": typ, "area": area}, fields=fields(("Type", typ), ("Area", area)), **common))
         elif loc["kind"] == "food":
             typ2 = "Café and takeout" if typ.lower().startswith("caf") else typ
