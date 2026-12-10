@@ -118,6 +118,8 @@ def write_base(out):
     apply_bottle_panels(pins)
     from standout_sighting_editorial import apply_sighting_panels
     apply_sighting_panels(pins)
+    from civic_field_editorial import apply_civic_panels
+    apply_civic_panels(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -227,6 +229,8 @@ def prepare(out):
     append_bottle_series(dossiers)
     from standout_sighting_editorial import append_sighting_articles
     append_sighting_articles(dossiers)
+    from civic_field_editorial import append_civic_articles
+    append_civic_articles(dossiers)
     write(out, "records", dossiers)
 
 

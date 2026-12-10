@@ -1,0 +1,156 @@
+[
+  {
+    "id": "fire-station-003",
+    "name": "Vice Dade Fire Rescue Station",
+    "kind": "civic",
+    "frame": "fire-station-003.webp",
+    "note": "The archived street view shows lime paint and large Vice-Dale Fire Rescue lettering against a low brick frontage. It is an identification cue, not a guaranteed vehicle spawn."
+  },
+  {
+    "id": "fire-station-006",
+    "name": "Key Lento Fire Dept",
+    "kind": "civic",
+    "frame": "fire-station-006.webp",
+    "note": "Look for the circular fire department badge high on the plain brick wall. The archived view shows it above the paved forecourt, beside a red engine."
+  },
+  {
+    "id": "fire-station-007",
+    "name": "Vice-Dale County Fire Rescue Station 35",
+    "kind": "civic",
+    "frame": "fire-station-007.webp",
+    "note": "The station faces a broad paved forecourt between rows of palms. Look for the tan rectangular frontage and its low garage bays from the opposite side of the road."
+  },
+  {
+    "id": "fire-station-015",
+    "name": "Watson Bay Fire Station",
+    "kind": "civic",
+    "frame": "gta6-fire-station-015.webp",
+    "note": "Two white gridded doors mark the Watson Bay Volunteer Fire Rescue frontage. At night, red lamps illuminate the doors; the station lettering runs directly above them."
+  },
+  {
+    "id": "fire-station-016",
+    "name": "Kelly County Fire Rescue Station No. 65",
+    "kind": "civic",
+    "frame": "gta6-fire-station-016.webp",
+    "note": "The pale building has a square tower beside two red arched bay doors. The archive view looks across a divided road towards the bays, not towards a side entrance."
+  },
+  {
+    "id": "fire-station-017",
+    "name": "Belville Fire Department",
+    "kind": "civic",
+    "frame": "gta6-fire-station-017.webp",
+    "note": "The lettering sits above pale garage doors on the front of the Belville station. A bright central floodlight illuminates the driveway in the night reference."
+  },
+  {
+    "id": "hospital-006",
+    "name": "Dalton Island Medical Center",
+    "kind": "civic",
+    "frame": "gta6-hospital-006.webp",
+    "note": "The medical centre is recognisable by the broad, illuminated canopy over the low entrance. The covered drop-off in the dusk reference is separate from the open bays at the nearby fire station."
+  },
+  {
+    "id": "hospital-007",
+    "name": "Key Lento Medical Offices",
+    "kind": "civic",
+    "frame": "gta6-hospital-007.webp",
+    "note": "Read the Key Lento Medical Offices sign above the row of light-coloured columns. The marked frontage faces a paved parking area and is not the Hamilton clinic."
+  },
+  {
+    "id": "hospital-008",
+    "name": "Hamilton Private Health Clinic",
+    "kind": "civic",
+    "frame": "gta6-hospital-008.webp",
+    "note": "The cream wall facing the car park carries the Hamilton name and round H emblem above a white band. The Key Lento Medical Offices have a separate sign and location."
+  },
+  {
+    "id": "police-station-008",
+    "name": "Hamlet Police Station",
+    "kind": "civic",
+    "frame": "police-station-008.webp",
+    "note": "The low stone sign reads Hamlet Police Department. Use the sign beside the hedge as the landmark, rather than looking for a station name on the road."
+  },
+  {
+    "id": "police-station-013",
+    "name": "Police Station",
+    "kind": "civic",
+    "frame": "police-station-013.webp",
+    "note": "The night reference shows a low building with a long sloping canopy and flags on the forecourt. The illuminated upper sign reads Mariana County Sheriff's Office."
+  },
+  {
+    "id": "police-station-016",
+    "name": "Leonard County Sheriff's Office",
+    "kind": "civic",
+    "frame": "gta6-police-station-016.webp",
+    "note": "The circular Leonard County Sheriff's Office seal is on a freestanding stone sign in front of the building. In the reference, the dark upper floors extend above the entrance plaza."
+  },
+  {
+    "id": "landmark-049",
+    "name": "Wavy Art Piece",
+    "kind": "building",
+    "frame": "gta6-landmark-049.webp",
+    "note": "The wavy structure is identifiable at night by the pale ribbon-like curves, with upright supports beneath the higher section. Use its silhouette rather than the nearby lights."
+  },
+  {
+    "id": "landmark-052",
+    "name": "Capri Concert Hall",
+    "kind": "building",
+    "frame": "gta6-landmark-052.webp",
+    "note": "The entrance is under an illuminated marquee with Concert Hall lettering. The underside is lined with rows of small bulbs; the bright fascia faces the street."
+  },
+  {
+    "id": "landmark-060",
+    "name": "Vice-Dale County Courthouse",
+    "kind": "building",
+    "frame": "gta6-landmark-060.webp",
+    "note": "The courthouse has a broad masonry base and a narrower tower rising above it in steps. The archived angle looks up at the symmetrical frontage from street level."
+  },
+  {
+    "id": "city-town-013",
+    "name": "Millport",
+    "kind": "building",
+    "frame": "gta6-city-town-013.webp",
+    "note": "The photographed welcome sign reads Town of Millport. It has orange lettering and decorative corners, beside the verge where the road enters town."
+  },
+  {
+    "id": "city-town-014",
+    "name": "Draper Island",
+    "kind": "building",
+    "frame": "gta6-city-town-014.webp",
+    "note": "The road sign in the archived frame reads Draper Island, next right, beneath a northbound Route 9 shield. Read the direction on the sign before choosing an exit."
+  },
+  {
+    "id": "street-food-152",
+    "name": "A-Roamer Wild Coffee",
+    "kind": "food",
+    "frame": "gta6-street-food-152.webp",
+    "note": "The archive shows a small dark service trailer beside a wooded turnout, with its serving side facing the open dirt. It is a roadside coffee spot, not a stand inside a shop."
+  },
+  {
+    "id": "street-food-159",
+    "name": "Ice Cream, Coffee & Soda Stand",
+    "kind": "food",
+    "frame": "gta6-street-food-159.webp",
+    "note": "The stand is on a brick-paved area beside railings and flowerbeds. The reference shows this position near the concert hall, but does not establish a menu or opening hours."
+  },
+  {
+    "id": "bus-stop-284",
+    "name": "US-35",
+    "kind": "transport",
+    "frame": "gta6-bus-stop-284.webp",
+    "note": "The reference shows a narrow stop post beside painted road markings at night. Look for the open verge rather than a sheltered bench at this US-35 pin."
+  },
+  {
+    "id": "bus-stop-285",
+    "name": "US-628 - C",
+    "kind": "transport",
+    "frame": "gta6-bus-stop-285.webp",
+    "note": "The waiting point is by a hard-paved corner with a rounded kerb and several short dark bollards. It is distinct from the covered shelter shown at another US-628 stop."
+  },
+  {
+    "id": "bus-stop-287",
+    "name": "US-628 - B",
+    "kind": "transport",
+    "frame": "gta6-bus-stop-287.webp",
+    "note": "A green shelter is visible behind a tall post in the night reference. The shelter sits back from the kerb on a light patch of paving, rather than beside the open corner."
+  }
+]
