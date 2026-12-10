@@ -3,8 +3,8 @@
   "slug": "coil-raiden",
   "name": "Coil Raiden",
   "status": "community",
-  "checked": "2026-12-09",
-  "summary": "Coil Raiden is catalogued by Leonida Bay in its sedans & station wagons group. Its reported visual reference is Tesla Model S.",
+  "checked": "2026-12-10",
+  "summary": "The Coil Raiden is an electric sedan seen in Vice City traffic. Its shape recalls the Tesla Model S, and it belongs to a Leonida with a visible public charging network.",
   "source": {
     "name": "Leonida Bay (CC BY 4.0)",
     "url": "https://leonidabay.com/en/vehicles/raiden",
@@ -18,7 +18,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Coil Raiden is catalogued by Leonida Bay in its sedans & station wagons group. Its reported visual reference is Tesla Model S.",
+          "text": "Leonida Bay groups the Coil Raiden with sedans and station wagons and compares its styling to the Tesla Model S.",
           "claim_source": {
             "name": "Leonida Bay (CC BY 4.0)",
             "url": "https://leonidabay.com/en/vehicles/raiden",
@@ -47,6 +47,35 @@
             "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
             "dataset": "https://leonidabay.com/datos/vehiculos.json",
             "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Electric driving in Leonida",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Electrek’s release-week playthrough, Fred Lambert identifies the Coil Raiden by name among Vice City’s electric cars. The same report describes ReVolt America charging posts and a larger charging hub at a power plant. It also shows why the map pin is only a starting point: an ordinary petrol car can occupy a charging bay.",
+          "claim_source": {
+            "name": "Electrek · Fred Lambert’s first-hand gameplay",
+            "url": "https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/",
+            "locus": "From the Keys to Vice City",
+            "checked": "2026-12-10",
+            "status": "observed",
+            "scope": "Named model and charging-network observations in released GTA VI; not a controlled range, price, or spawn test."
+          }
+        },
+        {
+          "t": "p",
+          "text": "Check the parking level and the side of the lot before driving past a charger pin. The report does not measure the Raiden’s usable range or charge time, and it does not make the reported Decor District spawn guaranteed.",
+          "claim_source": {
+            "name": "Electrek · Fred Lambert’s first-hand gameplay",
+            "url": "https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/",
+            "locus": "From the Keys to Vice City",
+            "checked": "2026-12-10",
+            "status": "observed",
+            "scope": "Named model and charging-network observations in released GTA VI; not a controlled range, price, or spawn test."
           }
         }
       ]
@@ -146,6 +175,10 @@
     {
       "name": "Upstream identity reference indexed by GTA6Gang: Dexerto GTA 6 wiki",
       "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/coil-raiden/"
+    },
+    {
+      "name": "Electrek: first-hand GTA VI electric vehicle observations",
+      "url": "https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/"
     }
   ],
   "credits": [
