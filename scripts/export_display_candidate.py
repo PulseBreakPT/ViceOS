@@ -148,6 +148,8 @@ def prepare(out):
     from vehicle_observations import add_vehicle_profiles
     dossiers = read(out, "records")
     add_vehicle_profiles(dossiers)
+    from field_observations import add_field_editorial
+    add_field_editorial(dossiers)
     write(out, "records", dossiers)
 
 

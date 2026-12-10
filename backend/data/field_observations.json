@@ -1,0 +1,370 @@
+[
+  {
+    "id": "safehouse-001",
+    "name": "Jason's House",
+    "key": "properties/jason-s-house-safehouse-001",
+    "evidence": "safehouse-001.jpg",
+    "map": false,
+    "description": "The Keys house is raised on timber posts. From the road, look for the open space underneath and the staircase climbing along the front to a deck with wooden rails and a satellite dish."
+  },
+  {
+    "id": "safehouse-002",
+    "name": "Bayside Apartments, 201",
+    "key": "properties/bayside-apartments-201-safehouse-002",
+    "evidence": "safehouse-002.jpg",
+    "map": false,
+    "description": "Look for the salmon-coloured corner building with stacked balconies and concrete railings. It has a low wall at street level, which distinguishes it from the glass towers behind it. The exterior does not identify apartment 201 itself."
+  },
+  {
+    "id": "safehouse-003",
+    "name": "Starlet Motel",
+    "key": "properties/starlet-motel-safehouse-003",
+    "evidence": "safehouse-003.jpg",
+    "map": false,
+    "description": "The tall roadside sign is easier to pick out at night than the low motel buildings. It says Starlet Motel in script and block lettering; the smaller red MOTEL sign marks the entrance closer to the road."
+  },
+  {
+    "id": "safehouse-005",
+    "name": "Y Hotel, Room 701",
+    "key": "properties/y-hotel-room-701-safehouse-005",
+    "evidence": "gta6-safehouse-005.webp",
+    "map": false,
+    "description": "At the room itself, look for the number 701 running vertically in gold beside a round wall lamp. That door marker identifies the suite more precisely than the hotel name alone."
+  },
+  {
+    "id": "garage-002",
+    "name": "Mitchel Auto Center",
+    "key": "properties/mitchel-auto-center-garage-002",
+    "evidence": "gta6-garage-002.webp",
+    "map": false,
+    "description": "The reference shows a low concrete workshop with graffiti across the bay door, a shallow awning over the entrance to its left and a rough, unpaved apron. The garage marker is on the bay, not on the adjacent doorway."
+  },
+  {
+    "id": "garage-003",
+    "name": "7th Avenue Garage",
+    "key": "properties/7th-avenue-garage-garage-003",
+    "evidence": "gta6-garage-003.webp",
+    "map": false,
+    "description": "The listing photo shows a low pale building with a recessed blue-grey door under a flat overhang. The dark bins and broad paved yard in front are more distinctive than the plain fascia."
+  },
+  {
+    "id": "garage-004",
+    "name": "Vela Rota Drive Garage",
+    "key": "properties/vela-rota-drive-garage-garage-004",
+    "evidence": "gta6-garage-004.webp",
+    "map": false,
+    "description": "A chain-link fence separates the parking apron from the lit roller shutter. In the photo the sale sign sits just left of that shutter; the yellow car in the foreground is not evidence that a vehicle is included."
+  },
+  {
+    "id": "garage-005",
+    "name": "Persistence Road Garage",
+    "key": "properties/persistence-road-garage-garage-005",
+    "evidence": "gta6-garage-005.webp",
+    "map": false,
+    "description": "Look for an isolated metal-sided shed with a shallow gable and one broad tan roller door. The stack of boards to its left marks the bay pictured in the listing."
+  },
+  {
+    "id": "garage-006",
+    "name": "Wyatt Motors",
+    "key": "properties/wyatt-motors-garage-006",
+    "evidence": "gta6-garage-006.webp",
+    "map": false,
+    "description": "This yard has a red roller door set into cream corrugated siding, with a red awning over the structure to its right. The photograph shows the approach to the garage rather than its interior."
+  },
+  {
+    "id": "garage-007",
+    "name": "Bonita Court Garage",
+    "key": "properties/bonita-court-garage-garage-007",
+    "evidence": "gta6-garage-007.webp",
+    "map": false,
+    "description": "The listing singles out a grey shutter beside a white pedestrian door: a sale sign stands between them, and yellow diagonal lines mark the asphalt in front of the bay."
+  },
+  {
+    "id": "garage-008",
+    "name": "Atlantic Court Garage",
+    "key": "properties/atlantic-court-garage-garage-008",
+    "evidence": "gta6-garage-008.webp",
+    "map": false,
+    "description": "The photo shows a flush beige roller door in a weathered concrete wall. A utility pole on the left and a smaller wall fixture on the right frame the bay; there is no separate detached shed to look for."
+  },
+  {
+    "id": "garage-009",
+    "name": "Store n’ Bolt",
+    "key": "properties/store-n-bolt-garage-009",
+    "evidence": "gta6-garage-009.webp",
+    "map": false,
+    "description": "Look for a white shutter flanked by narrower dark shutters on a vertically ridged facade. The rectangular Store n’ Bolt sign is above the white door, identifying the unit in the listing."
+  },
+  {
+    "id": "garage-010",
+    "name": "Port Gellhorn Station Garage",
+    "key": "properties/port-gellhorn-station-garage-garage-010",
+    "evidence": "gta6-garage-010.webp",
+    "map": false,
+    "description": "The garage is a small freestanding shed in the yard. In the capture its marker sits on the central dark door; the larger pale outbuildings and industrial fixtures are behind or beside it, not the entrance."
+  },
+  {
+    "id": "hunting-001",
+    "name": "Pelican Valley Hunting Spot",
+    "key": "animals/pelican-valley-hunting-spot-hunting-001",
+    "evidence": "hunting-001.webp",
+    "map": false,
+    "description": "The in-game highlight covers the inland water and its banks west of the road that skirts the area. Read it as a stretch of habitat to check rather than a marker on the lagoon where an animal is guaranteed to stand."
+  },
+  {
+    "id": "hunting-002",
+    "name": "Grassrivers Hunting Spot",
+    "key": "animals/grassrivers-hunting-spot-hunting-002",
+    "evidence": "hunting-002.webp",
+    "map": false,
+    "description": "The in-game marker sits on a pale search patch near the eastern side of the Grassrivers map view. The highlighted area is much smaller than the Grassrivers as a whole; the pin does not identify an exact animal position."
+  },
+  {
+    "id": "hunting-003",
+    "name": "Big Pine Hunting Spot",
+    "key": "animals/big-pine-hunting-spot-hunting-003",
+    "evidence": "hunting-003.webp",
+    "map": false,
+    "description": "The map shows the search patch on the north side of the Grassrivers label and south of North Mariana County. The shaded patch is the useful landmark; the surrounding road network is much larger than the bear search area."
+  },
+  {
+    "id": "hunting-004",
+    "name": "Bobcat Key Hunting Spot",
+    "key": "animals/bobcat-key-hunting-spot-hunting-004",
+    "evidence": "hunting-004.webp",
+    "map": false,
+    "description": "The game map shades a strip down the western side of Bobcat Key, between the inland road and the shoreline. The hunting marker points into that coastal strip, not at every part of the key."
+  },
+  {
+    "id": "hunting-005",
+    "name": "Gellhorn Hunting Spot",
+    "key": "animals/gellhorn-hunting-spot-hunting-005",
+    "evidence": "gta6-hunting-005.webp",
+    "map": false,
+    "description": "The map shows a pale patch along the western road in South Kelly County, north of the large east–west link. The highlighted patch gives a search boundary; the animals named in the magazine are not marked individually."
+  },
+  {
+    "id": "hunting-006",
+    "name": "Grayson Hunting Spot",
+    "key": "animals/grayson-hunting-spot-hunting-006",
+    "evidence": "gta6-hunting-006.webp",
+    "map": false,
+    "description": "The capture puts the shaded part of the hunting ground along the Grayson shoreline on the North West Lummox side. A road borders the marked area; the marker covers more than one spot along that edge."
+  },
+  {
+    "id": "hunting-007",
+    "name": "Moreau Hunting Spot",
+    "key": "animals/moreau-hunting-spot-hunting-007",
+    "evidence": "gta6-hunting-007.webp",
+    "map": false,
+    "description": "On the in-game map, the Moreau search area is an irregular patch beside the western shoreline. The pin sits inside it, with a shoreline-side road bending around the bottom of the highlighted area."
+  },
+  {
+    "id": "safehouse-006",
+    "name": "Pegassi Residences",
+    "key": "properties/pegassi-residences-safehouse-006",
+    "evidence": "gta6-safehouse-006.webp",
+    "map": false,
+    "description": "The skyline view shows a cluster of rounded residential towers with continuous horizontal balcony bands. The tall, broad tower and its shorter neighbour are a better exterior landmark than any single window or floor."
+  },
+  {
+    "id": "hunting-009",
+    "name": "Unique Rabbit (soot-spotted cottontail)",
+    "key": "animals/unique-rabbit-soot-spotted-cottontail-hunting-009",
+    "evidence": "gta6-hunting-009.webp",
+    "map": true,
+    "description": "The binocular overlay identifies the Soot-Spotted Cottontail Rabbit. In this sighting it sits upright on open pale ground, making the dark markings on the back of its body easier to see than they would be in long grass."
+  },
+  {
+    "id": "garage-015",
+    "name": "Scuttlebutt Drive Garage",
+    "key": "properties/scuttlebutt-drive-garage-garage-015",
+    "evidence": "gta6-garage-015.webp",
+    "map": false,
+    "description": "The night capture marks a single bay on a low building across the road. Look for the wall light above the bay and the bright square garage marker directly beneath it, rather than the nearby unlit verge."
+  },
+  {
+    "id": "hunting-011",
+    "name": "Mutant American Crocodile",
+    "key": "animals/mutant-american-crocodile-hunting-011",
+    "evidence": "gta6-hunting-011.webp",
+    "map": false,
+    "description": "The binocular capture places the crocodile at the water's edge with its body stretched along a narrow bare bank below a wall of tall reeds. Check that margin as well as the centre of the cooling basin."
+  },
+  {
+    "id": "hunting-012",
+    "name": "Unique Bear (tranquilized)",
+    "key": "animals/unique-bear-tranquilized-hunting-012",
+    "evidence": "gta6-hunting-012.webp",
+    "map": false,
+    "description": "In the binocular capture, the bear stands in long grass against dark trees. The in-game label reads Unique Black Bear; the still does not establish whether the animal is sedated or how it got there."
+  },
+  {
+    "id": "hunting-016",
+    "name": "Albino Alligator",
+    "key": "animals/albino-alligator-hunting-016",
+    "evidence": "gta6-hunting-016.webp",
+    "map": false,
+    "description": "In this sighting the pale animal is out of the pond, lying on the open muddy margin with the shallows in the foreground. Scan the bare bank as well as the water rather than treating this point as a swimming-only encounter."
+  },
+  {
+    "id": "hunting-013",
+    "name": "Unique Crocodile",
+    "key": "animals/unique-crocodile-hunting-013",
+    "evidence": "gta6-hunting-013.webp",
+    "map": false,
+    "description": "The referenced sighting shows a dark-backed crocodile across a tangle of grass and low scrub, with the player close enough to make out its ridged tail. The frame does not verify the sale value or an achievement award."
+  },
+  {
+    "id": "garage-016",
+    "name": "Del Rio Boulevard Garage (Vanessa's)",
+    "key": "properties/del-rio-boulevard-garage-vanessa-s-garage-016",
+    "evidence": "gta6-garage-016.webp",
+    "map": false,
+    "description": "The garage shown is a square concrete structure with a wide roll-up door directly on the paved apron. A separate chain-link gate sits to its right; the gate is a landmark, not the garage door."
+  },
+  {
+    "id": "garage-019",
+    "name": "Caledonia Boulevard Garage (GTA+)",
+    "key": "properties/caledonia-boulevard-garage-gta-garage-019",
+    "evidence": "gta6-garage-019.webp",
+    "map": false,
+    "description": "The capture shows a low, light-coloured garage with a single green bay and a small wall light, set below trees. The vehicle in front is pictured outside; the image itself does not establish membership eligibility."
+  },
+  {
+    "id": "hunting-017",
+    "name": "Mutated American Crocodiles",
+    "key": "animals/mutated-american-crocodiles-hunting-017",
+    "evidence": "gta6-hunting-017.webp",
+    "map": false,
+    "description": "One of the referenced crocodiles is visible in extremely shallow brown water, its back and tail clear above the surface. The image documents that individual; it does not establish how many spawn together."
+  },
+  {
+    "id": "hunting-023",
+    "name": "Albino American Alligator",
+    "key": "animals/albino-american-alligator-hunting-023",
+    "evidence": "gta6-hunting-023.webp",
+    "map": false,
+    "description": "The pale alligator is visible in shallow water from an elevated angle. Its broad snout and long light tail can both be seen in the frame; neither the body colour nor this still alone establishes carcass quality."
+  },
+  {
+    "id": "hunting-026",
+    "name": "North American White River Otter",
+    "key": "animals/north-american-white-river-otter-hunting-026",
+    "evidence": "gta6-hunting-026.webp",
+    "map": false,
+    "description": "The capture shows a pale, long-bodied otter on a dark bare bank. The long tail is almost fully visible against the ground, giving a second visual cue besides its white coat when checking the sighting."
+  },
+  {
+    "id": "hunting-027",
+    "name": "Albino Alligator",
+    "key": "animals/albino-alligator-hunting-027",
+    "evidence": "gta6-hunting-027.webp",
+    "map": false,
+    "description": "The pale shape in this sighting is swimming near a narrow waterside sign across the channel. The body is largely submerged, so follow the wake and pale outline rather than expecting to see the whole animal from the opposite bank."
+  },
+  {
+    "id": "hunting-030",
+    "name": "Blue Peacocks",
+    "key": "animals/blue-peacocks-hunting-030",
+    "evidence": "gta6-hunting-030.webp",
+    "map": false,
+    "description": "One peacock is clearly visible at the edge where short grass meets a paved pedestrian path, with its long tail folded behind it. The photo documents a bird at that edge, not the maximum number present."
+  },
+  {
+    "id": "hunting-033",
+    "name": "Burmese Python (car trunk)",
+    "key": "animals/burmese-python-car-trunk-hunting-033",
+    "evidence": "gta6-hunting-033.webp",
+    "map": false,
+    "description": "The python is curled on the asphalt alongside a vehicle and loops across a painted white line. The frame makes the road-level encounter clear but does not show the snake emerging from the trunk."
+  },
+  {
+    "id": "hunting-035",
+    "name": "White-tailed Buck",
+    "key": "animals/white-tailed-buck-hunting-035",
+    "evidence": "gta6-hunting-035.webp",
+    "map": false,
+    "description": "The sighting is in dense brush beside a wire fence. The buck is above the player on the far rise; make a visual check along the fence rather than looking only along the open ground behind the marker."
+  },
+  {
+    "id": "hunting-037",
+    "name": "Whitetail Doe",
+    "key": "animals/whitetail-doe-hunting-037",
+    "evidence": "gta6-hunting-037.webp",
+    "map": false,
+    "description": "The binocular view shows a light doe partly screened by reeds in a grassy clearing. Her body can blend into the vegetation; the exposed head and ears are the first features visible in this frame."
+  },
+  {
+    "id": "hunting-039",
+    "name": "Blue Axanthic Iguana",
+    "key": "animals/blue-axanthic-iguana-hunting-039",
+    "evidence": "gta6-hunting-039.webp",
+    "map": false,
+    "description": "The pickup prompt in the capture names the Blue Axanthic Iguana. Tall grass obscures it almost completely from this angle, so the prompt is stronger identification here than trying to judge the colour from the screenshot."
+  },
+  {
+    "id": "hunting-040",
+    "name": "Albino American Alligator",
+    "key": "animals/albino-american-alligator-hunting-040",
+    "evidence": "gta6-hunting-040.webp",
+    "map": false,
+    "description": "The frame shows a pale alligator alongside the player in open shallow water. The tail and body remain visible below the surface; the capture does not establish a guaranteed spawn at this point."
+  },
+  {
+    "id": "hunting-046",
+    "name": "Albino American Alligator",
+    "key": "animals/albino-american-alligator-hunting-046",
+    "evidence": "gta6-hunting-046.webp",
+    "map": false,
+    "description": "The binocular label identifies an Albino American Alligator on a scrubby bank, not out in an open channel. The pale body contrasts with the dark blue-green background even though vegetation covers part of it."
+  },
+  {
+    "id": "hunting-045",
+    "name": "Mosaic Mottled Duck",
+    "key": "animals/mosaic-mottled-duck-hunting-045",
+    "evidence": "gta6-hunting-045.webp",
+    "map": false,
+    "description": "The recorded sighting is at a shallow pool with a broad, exposed bank. The player is already holding the bird, so the image places the encounter at the pool but cannot show its approach or flight path."
+  },
+  {
+    "id": "hunting-049",
+    "name": "Blue Axanthic Iguana",
+    "key": "animals/blue-axanthic-iguana-hunting-049",
+    "evidence": "gta6-hunting-049.webp",
+    "map": false,
+    "description": "The frame shows a player holding the bright blue iguana in dense ground cover. A low wooden structure is visible beyond the brush; use it as a landmark, not as evidence that the animal appears there every time."
+  },
+  {
+    "id": "hunting-056",
+    "name": "Mosaic Mottled Duck",
+    "key": "animals/mosaic-mottled-duck-hunting-056",
+    "evidence": "gta6-hunting-056.webp",
+    "map": true,
+    "description": "The pickup prompt identifies a Mosaic Mottled Duck in shallow water broken up by grass clumps. The bird is low against the reeds, so use the named prompt to confirm it rather than judging by a distant outline."
+  },
+  {
+    "id": "hunting-057",
+    "name": "Piebald Whitetail Buck",
+    "key": "animals/piebald-whitetail-buck-hunting-057",
+    "evidence": "gta6-hunting-057.webp",
+    "map": false,
+    "description": "The binocular overlay names the Piebald Whitetail Buck at a clearing’s edge. In the fading light, the contrasting pale and dark patches on its flank remain more useful for identification than the animal's outline alone."
+  },
+  {
+    "id": "hunting-059",
+    "name": "Northern Albino Raccoon",
+    "key": "animals/northern-albino-raccoon-hunting-059",
+    "evidence": "gta6-hunting-059.webp",
+    "map": false,
+    "description": "The study overlay identifies the Northern Albino Raccoon in a low-light encounter. The animal is hard to distinguish from the background in this capture, so the name in the overlay is better evidence than the apparent shade of its coat."
+  },
+  {
+    "id": "hunting-060",
+    "name": "Albino American Alligator",
+    "key": "animals/albino-american-alligator-hunting-060",
+    "evidence": "gta6-hunting-060.webp",
+    "map": false,
+    "description": "The binocular label identifies an Albino American Alligator at a dark pond. Most of the animal is below the waterline in this capture; the label is more reliable than trying to identify it by colour through the reflections."
+  }
+]
