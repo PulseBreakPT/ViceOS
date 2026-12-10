@@ -129,9 +129,9 @@ export function Budget({ route }) {
   const [kind, params, set] = useKind("weapons");
   const c = CATS[kind];
   const budget = Math.max(0, Number(params.get("budget")) || 5000);
-  const stat = c.stats.some(([k]) => k === params.get("by")) ? params.get("by") : c.stats[0][0];
+  const stat = params.get("by") === "tier" ? "tier" : c.stats.some(([k]) => k === params.get("by")) ? params.get("by") : c.stats[0][0];
   const { data: priced } = useApi(`/catalog/${kind}?max_price=1000000000&limit=1`);
-  const { data } = useApi(`/catalog/${kind}?max_price=${budget}&sort=-stats.${stat}&limit=12`);
+  const { data } = useApi(`/catalog/${kind}?max_price=${budget}&sort=${stat === "tier" ? "-tier" : `-stats.${stat}`}&limit=12`);
   const fresh = data?.items.every((e) => e.category === kind) ? data : null;
   return (
     <div className="wrap page-head" data-testid="budget-page">
@@ -142,7 +142,7 @@ export function Budget({ route }) {
           <input type="number" min="0" step="500" className="input" value={budget} onChange={(e) => set({ budget: e.target.value })} data-testid="budget-input" />
         </label>
         <ChoicePicker showLabel label="Best for" value={stat} onChange={(v) => set({ by: v })}
-          options={c.stats} testId="budget-stat-select" />
+          options={[["tier", "Best tier (S–D)"], ...c.stats]} testId="budget-stat-select" />
       </div>
       <div className="flex flex-wrap gap-2 mt-[calc(var(--u)*4)]" role="group" aria-label="Budget presets">
         {PRESETS.map((p) => <button key={p} type="button" className="chip" aria-pressed={budget === p} onClick={() => set({ budget: String(p) })} data-testid={`budget-preset-${p}`}>{money(p)}</button>)}
