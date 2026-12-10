@@ -98,6 +98,8 @@ def write_base(out):
     apply_request_pin_notes(pins)
     from trophy_field_guides import apply_range_panels
     apply_range_panels(pins)
+    from fishing_evidence import apply_fishing_evidence
+    apply_fishing_evidence(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -189,6 +191,8 @@ def prepare(out):
     stage_hidden_guides(dossiers)
     from trophy_field_guides import add_trophy_and_range_guides
     add_trophy_and_range_guides(dossiers)
+    from fishing_evidence import append_fishing_evidence
+    append_fishing_evidence(dossiers)
     write(out, "records", dossiers)
 
 
