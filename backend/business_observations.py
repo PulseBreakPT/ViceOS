@@ -7,7 +7,7 @@ import re
 from card_pin_editorial import _add_notes, _evidence
 
 DATA = Path(__file__).parent / "data" / "business_observations.json"
-PIN = re.compile(r"(?:bar|cafe-takeout)-[0-9]{3}")
+PIN = re.compile(r"(?:bar|cafe-takeout|street-food)-[0-9]{3}")
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 TITLE = "Recognising the venue"
 

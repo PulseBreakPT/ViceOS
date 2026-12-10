@@ -887,5 +887,929 @@
     "slug": "spin-itch-tequesta-cafe-takeout-043",
     "evidence": "gta6-cafe-takeout-043.webp",
     "description": "The Tequesta Spin-Itch! branch opens behind bright green frontage under a broad arcade. Its small circular mark is high above the dark doors, opposite the terrace chairs and low shade trees."
+  },
+  {
+    "id": "cafe-takeout-044",
+    "name": "Los Bollos - Tequesta",
+    "slug": "los-bollos-tequesta-cafe-takeout-044",
+    "evidence": "gta6-cafe-takeout-044.webp",
+    "description": "Los Bollos sits in the middle bay of Tequesta's cream-coloured arcade. Its red lettering crowns the arch, with a salon on one side and a pizza storefront on the other."
+  },
+  {
+    "id": "cafe-takeout-045",
+    "name": "Gator Shack",
+    "slug": "gator-shack-cafe-takeout-045",
+    "evidence": "gta6-cafe-takeout-045.webp",
+    "description": "Two alligator figures sit on the roof of the Gator Shack. The yellow sign looks out over picnic benches, and the adjoining pink storefront makes the dark timber hut easy to pick out."
+  },
+  {
+    "id": "cafe-takeout-046",
+    "name": "Robinsons Bakery",
+    "slug": "robinsons-bakery-cafe-takeout-046",
+    "evidence": "gta6-cafe-takeout-046.webp",
+    "description": "The bakery's front window is marked with a large R and the Robinsons name. The recessed entry is left of the glass, below three black panels advertising the shop's Decor District roots."
+  },
+  {
+    "id": "cafe-takeout-047",
+    "name": "Sipster",
+    "slug": "sipster-cafe-takeout-047",
+    "evidence": "gta6-cafe-takeout-047.webp",
+    "description": "Sipster's name is picked out in thin white letters over a patchwork of purple, orange and turquoise. Below the mural, the benches flank a dark entrance framed by broad square windows."
+  },
+  {
+    "id": "cafe-takeout-048",
+    "name": "Mezzasega Espresso - Decor District",
+    "slug": "mezzasega-espresso-decor-district-cafe-takeout-048",
+    "evidence": "gta6-cafe-takeout-048.webp",
+    "description": "In the Decor District, look for the small oval Mezzasega sign above a black awning. The glass doors are set between red display panels, rather than beneath the striped canopy seen at the Ocean Beach branch."
+  },
+  {
+    "id": "cafe-takeout-049",
+    "name": "Pith Heads",
+    "slug": "pith-heads-cafe-takeout-049",
+    "evidence": "gta6-cafe-takeout-049.webp",
+    "description": "Pith Heads faces a small patio with turquoise tables and umbrellas. Fruit graphics flank its illuminated windows and doors, tucked behind a hedge beneath the two bright wall lamps."
+  },
+  {
+    "id": "cafe-takeout-050",
+    "name": "Fresco",
+    "slug": "fresco-cafe-takeout-050",
+    "evidence": "gta6-cafe-takeout-050.webp",
+    "description": "Fresco's door is beyond the gap between two raised timber planters. The black canopy and patterned green wall identify the terrace even when the small white sign is hard to see."
+  },
+  {
+    "id": "cafe-takeout-053",
+    "name": "Taco Jonudo",
+    "slug": "taco-jonudo-cafe-takeout-053",
+    "evidence": "gta6-cafe-takeout-053.webp",
+    "description": "The round Taco Jonudo sign is high above the dark red awning. At pavement level, the pink vertical TACOS light identifies this entrance beside the pizza counter, not the green-lit frontage next door."
+  },
+  {
+    "id": "cafe-takeout-054",
+    "name": "Homeslice - Ocean Beach",
+    "slug": "homeslice-ocean-beach-cafe-takeout-054",
+    "evidence": "gta6-cafe-takeout-054.webp",
+    "description": "This Homeslice has a rust-red canopy on brackets over a pale exterior. Its doors are flanked by matching Pizza Streets window graphics; it is not the night-lit branch beside Taco Jonudo."
+  },
+  {
+    "id": "cafe-takeout-056",
+    "name": "Milk King - Ocean Beach",
+    "slug": "milk-king-ocean-beach-cafe-takeout-056",
+    "evidence": "gta6-cafe-takeout-056.webp",
+    "description": "Look for the wide pale fascia and large Milk King logo above the outdoor seats. The neon cone by the counter and the parasols distinguish this frontage from the sheltered Ocean Beach branches."
+  },
+  {
+    "id": "cafe-takeout-057",
+    "name": "Craw Mama!",
+    "slug": "craw-mama-cafe-takeout-057",
+    "evidence": "gta6-cafe-takeout-057.webp",
+    "description": "A cartoon crayfish occupies the blue wall below the red Craw Mama sign. The entrance to the Seafood Shack is beside that mural, behind the railing under the smaller white sign."
+  },
+  {
+    "id": "cafe-takeout-058",
+    "name": "Chido! - Ocean Beach",
+    "slug": "chido-ocean-beach-cafe-takeout-058",
+    "evidence": "gta6-cafe-takeout-058.webp",
+    "description": "The Ocean Beach taqueria carries red Chido! lettering on a plain light wall. A red canopy spans the doorway, and the tables sit directly along the pavement rather than behind a raised deck."
+  },
+  {
+    "id": "cafe-takeout-061",
+    "name": "Alderney Joe's - Bayside",
+    "slug": "alderney-joe-s-bayside-cafe-takeout-061",
+    "evidence": "gta6-cafe-takeout-061.webp",
+    "description": "The Bayside deli is up the short central steps, with railings across the paved frontage. Dark green awnings repeat across the building, but the red script sign is above the illuminated middle doorway."
+  },
+  {
+    "id": "cafe-takeout-064",
+    "name": "Yuma Taco",
+    "slug": "yuma-taco-cafe-takeout-064",
+    "evidence": "gta6-cafe-takeout-064.webp",
+    "description": "Yellow Yuma Taco letters run across a salmon-coloured panel framed in turquoise tile. The glass frontage is set under a green canopy at the back of the paved forecourt."
+  },
+  {
+    "id": "cafe-takeout-065",
+    "name": "Brewtiful Coffee Co. - Downtown",
+    "slug": "brewtiful-coffee-co-downtown-cafe-takeout-065",
+    "evidence": "gta6-cafe-takeout-065.webp",
+    "description": "The Downtown coffee shop has a blue BREWTIFUL panel above its glass double doors. Matching blue drink posters occupy the two windows inside the cream frame and terracotta-tiled walls."
+  },
+  {
+    "id": "cafe-takeout-066",
+    "name": "Torreri Bread - Downtown",
+    "slug": "torreri-bread-downtown-cafe-takeout-066",
+    "evidence": "gta6-cafe-takeout-066.webp",
+    "description": "The Downtown Torreri with the green awning carries a gold bread emblem between the two parts of its name. The same mark repeats on the lower glass beside the entrance."
+  },
+  {
+    "id": "cafe-takeout-067",
+    "name": "Milk King - Downtown",
+    "slug": "milk-king-downtown-cafe-takeout-067",
+    "evidence": "gta6-cafe-takeout-067.webp",
+    "description": "A turquoise Milk King sign tops this Downtown storefront in a terracotta-tiled recess. Low steps lead to the front, with small tables and green chairs set on either side of the glass doors."
+  },
+  {
+    "id": "cafe-takeout-068",
+    "name": "Fate's Brew",
+    "slug": "fate-s-brew-cafe-takeout-068",
+    "evidence": "gta6-cafe-takeout-068.webp",
+    "description": "Fate's Brew is tucked under the colonnade, in a narrow white doorway under a black coffee-house sign. The broad stairs lie just left of the entrance, beyond the nearest column."
+  },
+  {
+    "id": "cafe-takeout-069",
+    "name": "Milk King - Ocean Beach",
+    "slug": "milk-king-ocean-beach-cafe-takeout-069",
+    "evidence": "gta6-cafe-takeout-069.webp",
+    "description": "This Ocean Beach Milk King is inset between square stone pillars. Its low sign over the glass is easy to miss from the street; a roofed public telephone stands just outside on the right."
+  },
+  {
+    "id": "cafe-takeout-071",
+    "name": "The Sweetie Pie Cafe",
+    "slug": "the-sweetie-pie-cafe-cafe-takeout-071",
+    "evidence": "gta6-cafe-takeout-071.webp",
+    "description": "The Sweetie Pie Cafe occupies a low timber-fronted building with its name on a long brown sign. The second sign projects above the right-hand door, and strings of bunting run over the benches."
+  },
+  {
+    "id": "cafe-takeout-072",
+    "name": "Lola's Cantina",
+    "slug": "lola-s-cantina-cafe-takeout-072",
+    "evidence": "gta6-cafe-takeout-072.webp",
+    "description": "Lola's Cantina has a compact frontage with dark railings above the pavement. A row of white triangular flags runs over the door and two narrow display windows, one carrying the shop's name."
+  },
+  {
+    "id": "cafe-takeout-073",
+    "name": "Tasty Temaki - Waning Sands",
+    "slug": "tasty-temaki-waning-sands-cafe-takeout-073",
+    "evidence": "gta6-cafe-takeout-073.webp",
+    "description": "The Waning Sands Tasty Temaki has a white shopfront with the orange spiral logo high above the doors. A red neighbouring unit borders the glazed entrance on the right."
+  },
+  {
+    "id": "cafe-takeout-075",
+    "name": "Health, Self & Happiness",
+    "slug": "health-self-happiness-cafe-takeout-075",
+    "evidence": "gta6-cafe-takeout-075.webp",
+    "description": "Broad brick piers frame the Health, Self & Happiness storefront. Its script sign sits above the shaded glass doors, opposite an umbrella and planters in the paved forecourt."
+  },
+  {
+    "id": "cafe-takeout-078",
+    "name": "Asian Fusion",
+    "slug": "asian-fusion-cafe-takeout-078",
+    "evidence": "gta6-cafe-takeout-078.webp",
+    "description": "The yellow Asian Fusion sign is fixed to a low grey metal canopy in a brick strip mall. Approach from the parking bays rather than looking for a freestanding building."
+  },
+  {
+    "id": "cafe-takeout-080",
+    "name": "Black Bear Cafe",
+    "slug": "black-bear-cafe-cafe-takeout-080",
+    "evidence": "gta6-cafe-takeout-080.webp",
+    "description": "The Black Bear Cafe's name is on a small cream sign above an opening in the green timber facade. Metal tables flank the door, all set back under the building's deep covered porch."
+  },
+  {
+    "id": "cafe-takeout-081",
+    "name": "Alderney Joe's - Waning Sands",
+    "slug": "alderney-joe-s-waning-sands-cafe-takeout-081",
+    "evidence": "gta6-cafe-takeout-081.webp",
+    "description": "The Waning Sands Alderney Joe's announces itself with a red window decal rather than a large overhead sign. A vending machine stands against the wall to the right of the silver-framed doors."
+  },
+  {
+    "id": "cafe-takeout-082",
+    "name": "Milk King - Waning Sands",
+    "slug": "milk-king-waning-sands-cafe-takeout-082",
+    "evidence": "gta6-cafe-takeout-082.webp",
+    "description": "The Waning Sands Milk King uses blue window and door frames beneath a deep white recess. The bright pink and red graphics sit inside, past the tiled approach."
+  },
+  {
+    "id": "cafe-takeout-083",
+    "name": "Mezzasega Espresso - Waning Sands",
+    "slug": "mezzasega-espresso-waning-sands-cafe-takeout-083",
+    "evidence": "gta6-cafe-takeout-083.webp",
+    "description": "At the Waning Sands Mezzasega, the coffee shop's name appears both overhead and on the glass. The off-white metal frame fronts the arcade beside a red bin and two wall-mounted alarm boxes."
+  },
+  {
+    "id": "cafe-takeout-084",
+    "name": "Chido! - Stockyard",
+    "slug": "chido-stockyard-cafe-takeout-084",
+    "evidence": "gta6-cafe-takeout-084.webp",
+    "description": "The Stockyard Chido! is set behind a timber-deck patio, unlike the open pavement frontage at Ocean Beach. The mural, red awning and string lights sit above the rail and picnic tables."
+  },
+  {
+    "id": "cafe-takeout-085",
+    "name": "Mamma Cita's Cafe - Ocean Beach",
+    "slug": "mamma-cita-s-cafe-ocean-beach-cafe-takeout-085",
+    "evidence": "gta6-cafe-takeout-085.webp",
+    "description": "The Ocean Beach Mamma Cita's occupies the middle unit between Bella Donna and Slab. Its green-and-red lettering and two pale chairs distinguish the small cafe from the neighbouring shops."
+  },
+  {
+    "id": "cafe-takeout-086",
+    "name": "Marzoli Italian Cafe",
+    "slug": "marzoli-italian-cafe-cafe-takeout-086",
+    "evidence": "gta6-cafe-takeout-086.webp",
+    "description": "Marzoli sits under a prominent arched opening with a circular monogram at its centre. Dark awnings and a broad recess divide the shopfront from the pale building on its left."
+  },
+  {
+    "id": "cafe-takeout-087",
+    "name": "Mezzasega Espresso - Ocean Beach",
+    "slug": "mezzasega-espresso-ocean-beach-cafe-takeout-087",
+    "evidence": "gta6-cafe-takeout-087.webp",
+    "description": "The Ocean Beach branch uses a scalloped pink awning and red lower window panels, each with a Mezzasega logo. The main sign is tucked just above the canopy on the pale wall."
+  },
+  {
+    "id": "cafe-takeout-088",
+    "name": "Torreri Bread - Ocean Beach",
+    "slug": "torreri-bread-ocean-beach-cafe-takeout-088",
+    "evidence": "gta6-cafe-takeout-088.webp",
+    "description": "At Ocean Beach the Torreri loaf emblem hangs over a black metal canopy, not the green fabric canopy used on one Downtown branch. Small round tables sit beside the white-framed entrance."
+  },
+  {
+    "id": "cafe-takeout-089",
+    "name": "Cafe Orquídea",
+    "slug": "cafe-orqu-dea-cafe-takeout-089",
+    "evidence": "gta6-cafe-takeout-089.webp",
+    "description": "Cafe Orquídea is marked by red script above a yellow awning. Steps rise from the pavement to a bright glass corner, with a darker adjoining facade immediately to the right."
+  },
+  {
+    "id": "cafe-takeout-090",
+    "name": "Homeslice - Ocean Beach",
+    "slug": "homeslice-ocean-beach-cafe-takeout-090",
+    "evidence": "gta6-cafe-takeout-090.webp",
+    "description": "This Ocean Beach Homeslice stands directly beside Taco Jonudo. Its orange sign and red-and-white checkerboard trim mark the pizza counter under the street-level lights."
+  },
+  {
+    "id": "cafe-takeout-091",
+    "name": "Milk King - Ocean Beach",
+    "slug": "milk-king-ocean-beach-cafe-takeout-091",
+    "evidence": "gta6-cafe-takeout-091.webp",
+    "description": "Look for the Milk King counter under the covered arcade, beside a red shopfront with checkerboard trim. Its coloured script and crown sign is small above the broad glass entry."
+  },
+  {
+    "id": "cafe-takeout-092",
+    "name": "Tasty Temaki - Ocean Beach",
+    "slug": "tasty-temaki-ocean-beach-cafe-takeout-092",
+    "evidence": "gta6-cafe-takeout-092.webp",
+    "description": "The Ocean Beach Tasty Temaki sits beneath a cream fascia between pink arcade columns. The lit orange spiral is above the doors; hanging globe lamps are visible in the space behind them."
+  },
+  {
+    "id": "cafe-takeout-093",
+    "name": "Alderney Joe's - Downtown",
+    "slug": "alderney-joe-s-downtown-cafe-takeout-093",
+    "evidence": "gta6-cafe-takeout-093.webp",
+    "description": "The Downtown deli's dark green sign reads Alderney Joe's in red above Deli & Sandwiches. It is set back in a cream frame amid terracotta tiles, next to a separate window full of posters."
+  },
+  {
+    "id": "cafe-takeout-094",
+    "name": "Spin-Itch! - Downtown",
+    "slug": "spin-itch-downtown-cafe-takeout-094",
+    "evidence": "gta6-cafe-takeout-094.webp",
+    "description": "The Downtown Spin-Itch! advertises itself as a vegan deli, with an avocado emblem on its black fascia. The glass double doors face the tiled arcade."
+  },
+  {
+    "id": "cafe-takeout-096",
+    "name": "Lovemunch",
+    "slug": "lovemunch-cafe-takeout-096",
+    "evidence": "gta6-cafe-takeout-096.webp",
+    "description": "Lovemunch has a deep green sign and oversized pink flowers across its front windows. Look behind the palm on the terracotta arcade, where the seating is tight against the glass."
+  },
+  {
+    "id": "cafe-takeout-097",
+    "name": "Grubbies",
+    "slug": "grubbies-cafe-takeout-097",
+    "evidence": "gta6-cafe-takeout-097.webp",
+    "description": "Grubbies is tucked between round columns behind a white arched frame. Dark menu panels flank the doorway and a small metal chair sits outside the narrow storefront."
+  },
+  {
+    "id": "cafe-takeout-098",
+    "name": "Mamma Cita's Cafe - Downtown",
+    "slug": "mamma-cita-s-cafe-downtown-cafe-takeout-098",
+    "evidence": "gta6-cafe-takeout-098.webp",
+    "description": "This Downtown Mamma Cita's has an oval green logo and a red awning beneath a dark upper panel. The pavement entrance is immediately left of the adjoining storefront's round sign."
+  },
+  {
+    "id": "cafe-takeout-100",
+    "name": "Gino's Nitrogen Ice Cream",
+    "slug": "gino-s-nitrogen-ice-cream-cafe-takeout-100",
+    "evidence": "gta6-cafe-takeout-100.webp",
+    "description": "Two neon ice-cream emblems mark Gino's in the covered walkway. One sits beside the name over the door and the other fills the right-hand window opposite the warm wall lights."
+  },
+  {
+    "id": "cafe-takeout-101",
+    "name": "Mezzasega Espresso - Tequesta",
+    "slug": "mezzasega-espresso-tequesta-cafe-takeout-101",
+    "evidence": "gta6-cafe-takeout-101.webp",
+    "description": "The Tequesta Mezzasega is at the far end of a deep square-pillared recess. Its fascia reads Espresso and Cortado around the oval logo, and red branded panels flank the doorway."
+  },
+  {
+    "id": "cafe-takeout-102",
+    "name": "Milk King - Peacock Bay",
+    "slug": "milk-king-peacock-bay-cafe-takeout-102",
+    "evidence": "gta6-cafe-takeout-102.webp",
+    "description": "The Peacock Bay Milk King has a pink and turquoise seating area around a pale stone counter. The logo is inside on the back wall; the glass display case faces the tiled aisle."
+  },
+  {
+    "id": "cafe-takeout-103",
+    "name": "Cone Castle",
+    "slug": "cone-castle-cafe-takeout-103",
+    "evidence": "gta6-cafe-takeout-103.webp",
+    "description": "Cone Castle is built like a striped miniature fort, with a pointed tower and crenellations over the front. Red-and-yellow umbrellas cover the picnic tables just outside."
+  },
+  {
+    "id": "cafe-takeout-104",
+    "name": "Sugar Shack",
+    "slug": "sugar-shack-cafe-takeout-104",
+    "evidence": "gta6-cafe-takeout-104.webp",
+    "description": "Sugar Shack is a timber booth with a bright pink script logo on the counter. Its serving hatch is below a lime-green shutter, with bunting strung alongside the stall."
+  },
+  {
+    "id": "cafe-takeout-105",
+    "name": "Restaurant Santiago",
+    "slug": "restaurant-santiago-cafe-takeout-105",
+    "evidence": "gta6-cafe-takeout-105.webp",
+    "description": "Restaurant Santiago serves through a wide open window below the sign rather than a glass shopfront. The green-trimmed counter and tall stools wrap around beside the corrugated unit."
+  },
+  {
+    "id": "cafe-takeout-110",
+    "name": "Janet's Bakery",
+    "slug": "janet-s-bakery-cafe-takeout-110",
+    "evidence": "gta6-cafe-takeout-110.webp",
+    "description": "The Janet's Bakery logo is on the face of a timber counter, picked out by a string of lights. Behind it, the espresso machine and display of baked goods share a compact wood-lined stall."
+  },
+  {
+    "id": "cafe-takeout-111",
+    "name": "Coffee Break Cafe and Deli",
+    "slug": "coffee-break-cafe-and-deli-cafe-takeout-111",
+    "evidence": "gta6-cafe-takeout-111.webp",
+    "description": "The Coffee Break service counter is dark timber, with a lit pastry case on its right. The Cafe & Deli lettering above the counter is easier to spot than the lettering on the menu boards."
+  },
+  {
+    "id": "cafe-takeout-114",
+    "name": "Dave’s Pit Stop: Cafe and Restaurant",
+    "slug": "dave-s-pit-stop-cafe-and-restaurant-cafe-takeout-114",
+    "evidence": "gta6-cafe-takeout-114.webp",
+    "description": "Dave's narrow yellow-fronted building has its sign over the recessed corner door. The bright side windows face a covered walk with picnic benches at the far end."
+  },
+  {
+    "id": "cafe-takeout-115",
+    "name": "Torreri Bread - Downtown",
+    "slug": "torreri-bread-downtown-cafe-takeout-115",
+    "evidence": "gta6-cafe-takeout-115.webp",
+    "description": "This Downtown Torreri is marked by a dark green fascia above a white window frame, not a projecting green canopy. The bread emblem repeats on the right window beside the outdoor table."
+  },
+  {
+    "id": "street-food-001",
+    "name": "Chihuahua Hotdogs - Southside",
+    "slug": "chihuahua-hotdogs-southside-street-food-001",
+    "evidence": "gta6-street-food-001.webp",
+    "description": "The Southside hotdog cart is under a red-and-yellow umbrella beside a park path. It is tucked against the tall iron fence, with the paved walkway opening back toward the grass."
+  },
+  {
+    "id": "street-food-002",
+    "name": "Chihuahua Hotdogs - Grassrivers",
+    "slug": "chihuahua-hotdogs-grassrivers-street-food-002",
+    "evidence": "gta6-street-food-002.webp",
+    "description": "The Grassrivers Chihuahua cart is on a paved bank right at the water's edge. Its umbrella stands beside a short metal railing, with reeds across the water instead of buildings behind it."
+  },
+  {
+    "id": "street-food-004",
+    "name": "Marshland Burger Shack",
+    "slug": "marshland-burger-shack-street-food-004",
+    "evidence": "gta6-street-food-004.webp",
+    "description": "The Marshland Burger Shack is a green trailer with a cartoon alligator covering its side. Find the hatch under the big yellow sign beside the Gator Show entrance and picnic seating."
+  },
+  {
+    "id": "street-food-006",
+    "name": "LaDonna's Soul Food",
+    "slug": "ladonna-s-soul-food-street-food-006",
+    "evidence": "gta6-street-food-006.webp",
+    "description": "LaDonna's serves from a red trailer with the name in large cream script beside the hatch. Look for its illustrated portrait and chalkboard on the gravel pitch near the timber shelter."
+  },
+  {
+    "id": "street-food-008",
+    "name": "Kiosk",
+    "slug": "kiosk-street-food-008",
+    "evidence": "gta6-street-food-008.webp",
+    "description": "This kiosk has a blue boarded base and a pink-and-green roof on thick square posts. The open service ledge looks onto the paved area rather than through a shop doorway."
+  },
+  {
+    "id": "street-food-009",
+    "name": "Chihuahua Hotdogs - Key Lento",
+    "slug": "chihuahua-hotdogs-key-lento-street-food-009",
+    "evidence": "gta6-street-food-009.webp",
+    "description": "The Key Lento cart is beside a timber porch and ramp. The red-and-yellow umbrella is the clearest marker, with a colourful freestanding sign on the rough verge nearby."
+  },
+  {
+    "id": "street-food-012",
+    "name": "Elena's Fruit Market",
+    "slug": "elena-s-fruit-market-street-food-012",
+    "evidence": "gta6-street-food-012.webp",
+    "description": "Elena's Fruit Market has a deep, open bay under a raised rectangular sign. Crates sit below the roofline, and a row of yellow drums separates the market frontage from the road."
+  },
+  {
+    "id": "street-food-013",
+    "name": "Flea Market BBQ Stand",
+    "slug": "flea-market-bbq-stand-street-food-013",
+    "evidence": "gta6-street-food-013.webp",
+    "description": "The flea-market barbecue stand is a row of folding tables beneath a broad pale awning. It sits against the dark corrugated wall, with a blue-canopied vendor immediately beside it."
+  },
+  {
+    "id": "street-food-014",
+    "name": "J'American Roots",
+    "slug": "j-american-roots-street-food-014",
+    "evidence": "gta6-street-food-014.webp",
+    "description": "J'American Roots occupies a brightly painted trailer sheltered beneath a fabric canopy. Find its red lower panel and green-and-yellow side beside the picnic bench, near the market barrier."
+  },
+  {
+    "id": "street-food-015",
+    "name": "Tisha-Wocka Soul Food",
+    "slug": "tisha-wocka-soul-food-street-food-015",
+    "evidence": "gta6-street-food-015.webp",
+    "description": "The Tisha-Wocka trailer is backed by a painted side panel and a long white shelter. Its serving window faces dark picnic tables under the same roof rather than the open parking area."
+  },
+  {
+    "id": "street-food-026",
+    "name": "Watering Hole Coffee",
+    "slug": "watering-hole-coffee-street-food-026",
+    "evidence": "gta6-street-food-026.webp",
+    "description": "The Watering Hole is an orange coffee trailer on a broad asphalt pull-in. Its large square hatch faces a small seating area, with palms and a grassy ridge behind the pitch."
+  },
+  {
+    "id": "street-food-028",
+    "name": "Volcano Coffee Co. - Salton",
+    "slug": "volcano-coffee-co-salton-street-food-028",
+    "evidence": "gta6-street-food-028.webp",
+    "description": "The Salton Volcano counter sits in the middle of a bright indoor concourse. Its square timber canopy contrasts with the white slanted supports and glass walls around it."
+  },
+  {
+    "id": "street-food-036",
+    "name": "Lucky Longhorn",
+    "slug": "lucky-longhorn-street-food-036",
+    "evidence": "gta6-street-food-036.webp",
+    "description": "The Lucky Longhorn is the yellow-and-orange trailer with a painted animal on the rear panel. It is parked along the grassy edge of the lot rather than in the shop row beyond it."
+  },
+  {
+    "id": "street-food-037",
+    "name": "Wine Stall",
+    "slug": "wine-stall-street-food-037",
+    "evidence": "gta6-street-food-037.webp",
+    "description": "The wine stall occupies a fabric-roofed bay with bottles lined along its open counter. A rack and tall containers mark its right edge in the row of neighbouring market stands."
+  },
+  {
+    "id": "street-food-038",
+    "name": "Juice Stall",
+    "slug": "juice-stall-street-food-038",
+    "evidence": "gta6-street-food-038.webp",
+    "description": "The juice counter is inside the market bay marked 11. Its timber serving table faces the aisle, with a freestanding dark board next to the mouth of the stall."
+  },
+  {
+    "id": "street-food-040",
+    "name": "Street Food Vendor",
+    "slug": "street-food-vendor-street-food-040",
+    "evidence": "gta6-street-food-040.webp",
+    "description": "This waterfront stall sits on open sand between the umbrellas and a brightly coloured raised tower. The counter has a pale tiered roof, with boards and flotation rings beside its base."
+  },
+  {
+    "id": "street-food-041",
+    "name": "La Sombrilla - Washington Beach",
+    "slug": "la-sombrilla-washington-beach-street-food-041",
+    "evidence": "gta6-street-food-041.webp",
+    "description": "At Washington Beach, La Sombrilla's red boarded counter sits under a layered pale roof. Rows of blue umbrellas and loungers flank the stand along the open beach."
+  },
+  {
+    "id": "street-food-042",
+    "name": "Basic Beach - Washington Beach",
+    "slug": "basic-beach-washington-beach-street-food-042",
+    "evidence": "gta6-street-food-042.webp",
+    "description": "The Washington Beach Basic Beach shack has a teal sign on a pale timber base. Its tiered roof and compact four-post frame sit among the umbrellas on the sand."
+  },
+  {
+    "id": "street-food-044",
+    "name": "Crust Fund - Stockyard",
+    "slug": "crust-fund-stockyard-street-food-044",
+    "evidence": "gta6-street-food-044.webp",
+    "description": "Crust Fund's yellow trailer has a lit Pizza by the Slice sign over the hatch. At the Stockyard stop, a yellow umbrella shelters the small waiting area beside the trailer."
+  },
+  {
+    "id": "street-food-046",
+    "name": "Juice Hut - Ocean Beach",
+    "slug": "juice-hut-ocean-beach-street-food-046",
+    "evidence": "gta6-street-food-046.webp",
+    "description": "This Ocean Beach Juice Hut uses white boarding below its yellow-lettered sign. A tall block stands inland, and a brightly painted raised beach tower is visible beyond the umbrellas."
+  },
+  {
+    "id": "street-food-049",
+    "name": "Refreshments Stand",
+    "slug": "refreshments-stand-street-food-049",
+    "evidence": "gta6-street-food-049.webp",
+    "description": "Look for a small pale Refreshments counter with lime-green trim outlining its triangular roof. It stands on open sand, with the high-rise blocks set well inland behind the stall."
+  },
+  {
+    "id": "street-food-050",
+    "name": "Juice Hut - Ocean Beach",
+    "slug": "juice-hut-ocean-beach-street-food-050",
+    "evidence": "gta6-street-food-050.webp",
+    "description": "This Juice Hut has an olive-yellow base under its white fascia. It fronts a busier stretch of the sand, beside the vehicles visible just inland of the counter."
+  },
+  {
+    "id": "street-food-052",
+    "name": "Ice City Creamery",
+    "slug": "ice-city-creamery-street-food-052",
+    "evidence": "gta6-street-food-052.webp",
+    "description": "The Ice City sign is on the light blue boards below a pink fascia and pale green roof. At this beach stop, the kiosk stands next to a rectangular utility enclosure."
+  },
+  {
+    "id": "street-food-053",
+    "name": "La Sombrilla - Ocean Beach",
+    "slug": "la-sombrilla-ocean-beach-street-food-053",
+    "evidence": "gta6-street-food-053.webp",
+    "description": "The Ocean Beach La Sombrilla stand has a red counter with the name spanning its front in white. Its broad tiered roof sits near a raised beach tower rather than within the town arcade."
+  },
+  {
+    "id": "street-food-054",
+    "name": "Basic Beach - Ocean Beach",
+    "slug": "basic-beach-ocean-beach-street-food-054",
+    "evidence": "gta6-street-food-054.webp",
+    "description": "This Basic Beach kiosk faces the umbrellas and cabanas along the water. Its dark teal boarding and deep overhang distinguish it from the pale counter elsewhere in the beach strip."
+  },
+  {
+    "id": "street-food-055",
+    "name": "Chihuahua Hotdogs - Waxman Island",
+    "slug": "chihuahua-hotdogs-waxman-island-street-food-055",
+    "evidence": "gta6-street-food-055.webp",
+    "description": "The Waxman Island hotdog cart sits underneath a much larger pavilion roof. Its red-and-yellow umbrella stands under the shelter, beside the tables and a blue bin."
+  },
+  {
+    "id": "street-food-058",
+    "name": "Slushsquatch",
+    "slug": "slushsquatch-street-food-058",
+    "evidence": "gta6-street-food-058.webp",
+    "description": "The Slushsquatch kiosk is freestanding in a covered shopping arcade, in front of Peacock. The red-and-white stripes round its fascia make it stand out from the dark shopfront behind."
+  },
+  {
+    "id": "street-food-061",
+    "name": "Brodies Snack Bar - Downtown",
+    "slug": "brodies-snack-bar-downtown-street-food-061",
+    "evidence": "gta6-street-food-061.webp",
+    "description": "Brodies operates from a compact island kiosk in the covered Downtown arcade. The stand has a projecting square canopy and is surrounded by terracotta paving and shop windows."
+  },
+  {
+    "id": "street-food-062",
+    "name": "Cup & Squeeze",
+    "slug": "cup-squeeze-street-food-062",
+    "evidence": "gta6-street-food-062.webp",
+    "description": "Cup & Squeeze is a compact counter in the middle of a tiled passage, not a unit with a doorway. Its green-and-white sign faces along the arcade between contrasting storefront awnings."
+  },
+  {
+    "id": "street-food-064",
+    "name": "Claws N' All",
+    "slug": "claws-n-all-street-food-064",
+    "evidence": "gta6-street-food-064.webp",
+    "description": "Claws N' All is a dark twin-axle trailer with a shellfish sign and a window under a red strip. The counter faces the paved courtyard between tables and yellow parasols."
+  },
+  {
+    "id": "street-food-066",
+    "name": "Blazed Burgers",
+    "slug": "blazed-burgers-street-food-066",
+    "evidence": "gta6-street-food-066.webp",
+    "description": "Blazed Burgers is marked by a pink trailer with a yellow flame border and a hedge-backed sign. The serving hatch faces the cobbled stretch alongside the open waterfront."
+  },
+  {
+    "id": "street-food-072",
+    "name": "Señorite Co.",
+    "slug": "se-orite-co-street-food-072",
+    "evidence": "gta6-street-food-072.webp",
+    "description": "Señorite Co.'s pale trailer has a brightly lit service window and hand-painted taco graphics. The dark pavement beside the counter makes the small menu board easier to spot than the trailer title."
+  },
+  {
+    "id": "street-food-073",
+    "name": "Slushsquatch",
+    "slug": "slushsquatch-street-food-073",
+    "evidence": "gta6-street-food-073.webp",
+    "description": "This Slushsquatch is out in the open on a paved approach with palms, rather than in the covered shopping arcade. The striped canopy sits over the drink dispensers in its glass bay."
+  },
+  {
+    "id": "street-food-076",
+    "name": "Home Grown Produce",
+    "slug": "home-grown-produce-street-food-076",
+    "evidence": "gta6-street-food-076.webp",
+    "description": "Home Grown Produce uses a tall sign above an open roadside shelter. The stand is set on a wide dirt turnout where the paved road bends away, with produce crates under the canopy."
+  },
+  {
+    "id": "street-food-078",
+    "name": "Orange Juice Stall",
+    "slug": "orange-juice-stall-street-food-078",
+    "evidence": "gta6-street-food-078.webp",
+    "description": "The orange-juice table is under an orange umbrella beside the meeting of two paved paths. It is a small counter under trees, not a trailer or a signed shopfront."
+  },
+  {
+    "id": "street-food-082",
+    "name": "Tamarro - Washington Beach",
+    "slug": "tamarro-washington-beach-street-food-082",
+    "evidence": "gta6-street-food-082.webp",
+    "description": "The Washington Beach Tamarro counter is clad in ochre timber with its name in large white script. Its tiered canopy shades the hatch where the beach umbrellas begin."
+  },
+  {
+    "id": "street-food-084",
+    "name": "Déjà Brew Coffee",
+    "slug": "d-j-brew-coffee-street-food-084",
+    "evidence": "gta6-street-food-084.webp",
+    "description": "Déjà Brew has its name printed beside a giant coffee-cup graphic on the trailer. The service window is on the left, with tall residential blocks directly behind the grassy pitch."
+  },
+  {
+    "id": "street-food-098",
+    "name": "Refreshments Stand",
+    "slug": "refreshments-stand-street-food-098",
+    "evidence": "gta6-street-food-098.webp",
+    "description": "The refreshments booth is painted pale violet under a yellow-green roof. The name spans the front just below the eaves, over an open ledge looking out across the beach umbrellas."
+  },
+  {
+    "id": "street-food-100",
+    "name": "Produce Stall",
+    "slug": "produce-stall-street-food-100",
+    "evidence": "gta6-street-food-100.webp",
+    "description": "Instead of a shop building, this produce point is a low timber counter beneath an open white frame. Find it beside the paved roadside pull-in near the line of utility poles."
+  },
+  {
+    "id": "street-food-102",
+    "name": "Dicken Buns",
+    "slug": "dicken-buns-street-food-102",
+    "evidence": "gta6-street-food-102.webp",
+    "description": "Dicken Buns occupies a small pale pink booth beside the roadside market. Its serving hatch looks onto shaded tables, with a large fruit sign further along the dirt pull-off."
+  },
+  {
+    "id": "street-food-103",
+    "name": "Wine Stand",
+    "slug": "wine-stand-street-food-103",
+    "evidence": "gta6-street-food-103.webp",
+    "description": "The wine counter shares an open roadside shelter with produce crates. Look for the large white sign with green WINE lettering rising above the modest timber roof."
+  },
+  {
+    "id": "street-food-105",
+    "name": "Po' Co Po'Boys",
+    "slug": "po-co-po-boys-street-food-105",
+    "evidence": "gta6-street-food-105.webp",
+    "description": "Po' Co's twin-axle trailer uses a purple-to-yellow paint scheme with its sandwich name on the side. The hatch is set to the left of the large logo, by the table and umbrella."
+  },
+  {
+    "id": "street-food-106",
+    "name": "Chihuahua Hotdogs - Emerald Springs",
+    "slug": "chihuahua-hotdogs-emerald-springs-street-food-106",
+    "evidence": "gta6-street-food-106.webp",
+    "description": "The Emerald Springs hotdog cart is where concrete meets timber decking, beside the green railing. Picnic seating under matching red-and-yellow umbrellas runs back along the deck."
+  },
+  {
+    "id": "street-food-107",
+    "name": "Cody's Famous Fresh Road Grill - Gellhorn",
+    "slug": "cody-s-famous-fresh-road-grill-gellhorn-street-food-107",
+    "evidence": "gta6-street-food-107.webp",
+    "description": "The Gellhorn road grill serves from a white trailer whose large red BURGERS fascia faces the gravel. The smaller circular Cody's label sits beside the hatch above the twin wheels."
+  },
+  {
+    "id": "street-food-108",
+    "name": "Boiled Peanuts Stand",
+    "slug": "boiled-peanuts-stand-street-food-108",
+    "evidence": "gta6-street-food-108.webp",
+    "description": "This boiled-peanut stop is a pale trailer with BOILED P-NUTS above the service hatch in red. It stands on a dirt pull-off with scrub behind and the road off to the right."
+  },
+  {
+    "id": "street-food-112",
+    "name": "Buck's Burgers",
+    "slug": "buck-s-burgers-street-food-112",
+    "evidence": "gta6-street-food-112.webp",
+    "description": "Buck's serves over a dark, timber-clad trailer counter with red branding along the bottom. The gameplay interaction at the hatch displays a cheeseburger, a hot dog and a strawberry shake."
+  },
+  {
+    "id": "street-food-113",
+    "name": "Boiled Peanuts Stand",
+    "slug": "boiled-peanuts-stand-street-food-113",
+    "evidence": "gta6-street-food-113.webp",
+    "description": "The peanut counter here is a table under the yellow canopy, not a trailer. In the captured interaction it offers boiled peanuts and two sodas; the pot is beside the stacked boxes."
+  },
+  {
+    "id": "street-food-114",
+    "name": "Skully's Pizza",
+    "slug": "skully-s-pizza-street-food-114",
+    "evidence": "gta6-street-food-114.webp",
+    "description": "Skully's is the red twin-axle trailer with a large illustrated pizza on its side. The rectangular hatch is cut into the left half, near the gravel seating area and menu board."
+  },
+  {
+    "id": "street-food-115",
+    "name": "Juice Stall",
+    "slug": "juice-stall-street-food-115",
+    "evidence": "gta6-street-food-115.webp",
+    "description": "A giant orange mounted above the tiny green stall marks this juice stop. Look beneath the fruit rather than under the broad produce shelter beside it."
+  },
+  {
+    "id": "street-food-116",
+    "name": "Produce Stall",
+    "slug": "produce-stall-street-food-116",
+    "evidence": "gta6-street-food-116.webp",
+    "description": "The produce stall uses a long dark canopy beneath a prominent green fruit sign. Small boards for jellies and preserves face the dirt shoulder, beside crates under the roof."
+  },
+  {
+    "id": "street-food-118",
+    "name": "Refreshments Stall",
+    "slug": "refreshments-stall-street-food-118",
+    "evidence": "gta6-street-food-118.webp",
+    "description": "The word Refreshments sits above a red-and-white striped valance on this compact timber booth. It is tucked along the paved tree-lined row between two other sheltered bays."
+  },
+  {
+    "id": "street-food-120",
+    "name": "The Toss Spot - Decor District",
+    "slug": "the-toss-spot-decor-district-street-food-120",
+    "evidence": "gta6-street-food-120.webp",
+    "description": "The Decor District Toss Spot serves out of a dark trailer with a small sign fitted above the roofline. Plants collect beneath its serving hatch against the wall of the recessed court."
+  },
+  {
+    "id": "street-food-123",
+    "name": "Bakery Stall",
+    "slug": "bakery-stall-street-food-123",
+    "evidence": "gta6-street-food-123.webp",
+    "description": "The bakery's timber counter is set inside the lit market bay marked 01. A small display rack and a dark freestanding sign are at its open edge facing the aisle."
+  },
+  {
+    "id": "street-food-125",
+    "name": "Juice Hut - Washington Beach",
+    "slug": "juice-hut-washington-beach-street-food-125",
+    "evidence": "gta6-street-food-125.webp",
+    "description": "The Washington Beach Juice Hut is the yellow-boarded kiosk beneath a white fascia with a yellow oval logo. Its service opening faces a clear stretch of sand beside the loungers."
+  },
+  {
+    "id": "street-food-126",
+    "name": "Sugar Hook'd",
+    "slug": "sugar-hook-d-street-food-126",
+    "evidence": "gta6-street-food-126.webp",
+    "description": "Sugar Hook'd is a green trailer with a bright sign spanning its roof and small graphics arranged around the hatch. The service opening faces directly onto the roadside."
+  },
+  {
+    "id": "street-food-128",
+    "name": "Ocean Beach Refreshments",
+    "slug": "ocean-beach-refreshments-street-food-128",
+    "evidence": "gta6-street-food-128.webp",
+    "description": "The ocean-facing kiosk uses teal boards interrupted by a white Ocean Beach sign. Its low rectangular roof is a useful landmark where the line of umbrellas gives way to an open strip of sand."
+  },
+  {
+    "id": "street-food-129",
+    "name": "Plantfaced Vegan Burgers",
+    "slug": "plantfaced-vegan-burgers-street-food-129",
+    "evidence": "gta6-street-food-129.webp",
+    "description": "Plantfaced's small green trailer stands beneath large trees at a fork in the paved park paths. Its Vegan Burgers sign sits above the hatch rather than on a separate booth."
+  },
+  {
+    "id": "street-food-131",
+    "name": "Boiled Peanuts Stand",
+    "slug": "boiled-peanuts-stand-street-food-131",
+    "evidence": "gta6-street-food-131.webp",
+    "description": "This boiled-peanut stop is a small table against a corrugated wall under a wide yellow awning. The green storage tub and stacked boxes are on the paved approach through the market."
+  },
+  {
+    "id": "street-food-132",
+    "name": "Antonio Produce",
+    "slug": "antonio-produce-street-food-132",
+    "evidence": "gta6-street-food-132.webp",
+    "description": "Antonio Produce has a broad open shutter below the name on an orange-toned fascia. Green crates lead into the covered shop bay, where the shelves wrap around three sides."
+  },
+  {
+    "id": "street-food-133",
+    "name": "Chicha's Cuban Cafe",
+    "slug": "chicha-s-cuban-cafe-street-food-133",
+    "evidence": "gta6-street-food-133.webp",
+    "description": "Chicha's serves out of the pale trailer parked against the flea-market sheds. Its hatch faces the sunny paved space, and the script name is on the narrow panel immediately to the right."
+  },
+  {
+    "id": "street-food-134",
+    "name": "Flea Market Fruit Stalls",
+    "slug": "flea-market-fruit-stalls-street-food-134",
+    "evidence": "gta6-street-food-134.webp",
+    "description": "The fruit stalls form an open-sided run of timber counters beneath overlapping market canopies. Crates are stored below the tables, facing the aisle between the corrugated units."
+  },
+  {
+    "id": "street-food-135",
+    "name": "Big City Coconuts - Waxman Island",
+    "slug": "big-city-coconuts-waxman-island-street-food-135",
+    "evidence": "gta6-street-food-135.webp",
+    "description": "The Waxman Island coconut counter sits on pale paving with a stone wall and dense plants behind it. The flat overhanging canopy is held up by slender dark posts."
+  },
+  {
+    "id": "street-food-136",
+    "name": "Aficiona Dough",
+    "slug": "aficiona-dough-street-food-136",
+    "evidence": "gta6-street-food-136.webp",
+    "description": "Aficiona Dough's yellow trailer has a WE KNOW PIZZA sign above its service hatch. The large cream-and-red badge is on the right, with a hedge and high-rises behind the pitch."
+  },
+  {
+    "id": "street-food-137",
+    "name": "Lizzy's Glizzies",
+    "slug": "lizzy-s-glizzies-street-food-137",
+    "evidence": "gta6-street-food-137.webp",
+    "description": "Lizzy's red-and-yellow trailer is below the Ferris wheel, beside the waterfront paving. Its serving side carries the hotdog lettering and faces the row of parasols."
+  },
+  {
+    "id": "street-food-139",
+    "name": "Big City Coconuts",
+    "slug": "big-city-coconuts-street-food-139",
+    "evidence": "gta6-street-food-139.webp",
+    "description": "This Big City Coconuts stand is a slim black-framed kiosk in a paved waterfront court. Its flat canopy and low front sign sit opposite a second stall, with palms beyond them."
+  },
+  {
+    "id": "street-food-140",
+    "name": "Bembe's Kitchen",
+    "slug": "bembe-s-kitchen-street-food-140",
+    "evidence": "gta6-street-food-140.webp",
+    "description": "Bembe's trailer fronts a broad tiled court bordered by hedges. The blue artwork and bright food illustrations are to the right of the hatch, beside the outdoor tables."
+  },
+  {
+    "id": "street-food-143",
+    "name": "Brodies Snack Bar - Catalan Key",
+    "slug": "brodies-snack-bar-catalan-key-street-food-143",
+    "evidence": "gta6-street-food-143.webp",
+    "description": "The Catalan Key Brodies counter is an outdoor kiosk on paved ground beside a pale wall. Its small red sign faces the open approach below a deep flat canopy."
+  },
+  {
+    "id": "street-food-144",
+    "name": "Snappy's Meat Shack",
+    "slug": "snappy-s-meat-shack-street-food-144",
+    "evidence": "gta6-street-food-144.webp",
+    "description": "Snappy's Meat Shack is the lime-green trailer with its name on a large board above the roof. The hatch is beside the illustrated panel, in a shaded pull-off bordered by trees."
+  },
+  {
+    "id": "street-food-145",
+    "name": "Tropical Juice Stand",
+    "slug": "tropical-juice-stand-street-food-145",
+    "evidence": "gta6-street-food-145.webp",
+    "description": "The tropical juice table sits under an ochre canopy with a freestanding juice sign. It occupies the open edge of the roadside market, before the row of neighbouring produce tables."
+  },
+  {
+    "id": "street-food-146",
+    "name": "Produce Stall",
+    "slug": "produce-stall-street-food-146",
+    "evidence": "gta6-street-food-146.webp",
+    "description": "The Hamlet produce stall is a bare timber counter under a green canopy beside the chain-link fence. Crates and a green basin are set on the table facing the open aisle."
+  },
+  {
+    "id": "street-food-147",
+    "name": "Boiled Peanuts Stand",
+    "slug": "boiled-peanuts-stand-street-food-147",
+    "evidence": "gta6-street-food-147.webp",
+    "description": "The Hamlet peanut stand has a wooden serving table under a blue fabric canopy. Bright yellow boxes face the aisle, with the adjoining canopy to the right and a van behind."
+  },
+  {
+    "id": "street-food-148",
+    "name": "Chumbox Seafood",
+    "slug": "chumbox-seafood-street-food-148",
+    "evidence": "gta6-street-food-148.webp",
+    "description": "Chumbox's white-and-teal seafood trailer stands by the water. Three white chairs line the side beneath the cartoon fish and red name, beside the blue-and-red bin."
+  },
+  {
+    "id": "street-food-149",
+    "name": "Déjà Brew Coffee",
+    "slug": "d-j-brew-coffee-street-food-149",
+    "evidence": "gta6-street-food-149.webp",
+    "description": "The Key Lento Déjà Brew stands beside a paved roadside shoulder. Its dark side carries the cup illustration beside the hatch, distinct from the pitch enclosed by high-rises."
+  },
+  {
+    "id": "street-food-150",
+    "name": "Under the Bun",
+    "slug": "under-the-bun-street-food-150",
+    "evidence": "gta6-street-food-150.webp",
+    "description": "Under the Bun is the blue-grey trailer with a timber awning above its service and side doors. Its lettering is arranged as several small notices and logos across the lower panels."
+  },
+  {
+    "id": "street-food-151",
+    "name": "Alleyway Coffee",
+    "slug": "alleyway-coffee-street-food-151",
+    "evidence": "gta6-street-food-151.webp",
+    "description": "Alleyway Coffee occupies a dark timber booth on brick paving. The name is printed low on the counter; a red canopy edge distinguishes it from the green-trimmed booth next door."
+  },
+  {
+    "id": "street-food-153",
+    "name": "Soy Boy Gelato",
+    "slug": "soy-boy-gelato-street-food-153",
+    "evidence": "gta6-street-food-153.webp",
+    "description": "Soy Boy Gelato uses a pale pink trailer with purple line drawings. Its circular logo dominates the side panel beside the glass serving window, above the two wheels."
+  },
+  {
+    "id": "street-food-156",
+    "name": "Blazed Burgers",
+    "slug": "blazed-burgers-street-food-156",
+    "evidence": "gta6-street-food-156.webp",
+    "description": "This Blazed Burgers counter is built into an outdoor wall, not into the pink waterfront trailer. Red lettering on the fascia marks the opening above a planted low barrier."
+  },
+  {
+    "id": "street-food-157",
+    "name": "Slam Coffee Co",
+    "slug": "slam-coffee-co-street-food-157",
+    "evidence": "gta6-street-food-157.webp",
+    "description": "Slam Coffee is built around a dark serving booth with a bright COFFEE sign above it. A multicoloured mural runs up the wall to its right, behind the courtyard seating."
+  },
+  {
+    "id": "street-food-160",
+    "name": "La Parrilla Cubana",
+    "slug": "la-parrilla-cubana-street-food-160",
+    "evidence": "gta6-street-food-160.webp",
+    "description": "La Parrilla Cubana is the yellow roadside trailer with palm illustrations and large lettering. The hatch is on the verge side, facing a concrete apron beside the grass."
+  },
+  {
+    "id": "street-food-164",
+    "name": "The Salty Nut Shack",
+    "slug": "the-salty-nut-shack-street-food-164",
+    "evidence": "gta6-street-food-164.webp",
+    "description": "The cream trailer has The Salty Nut Shack across the side and a separate roasted-and-boiled nuts sign on the roof. Its open hatch faces the gravel edge beneath the trees."
   }
 ]
