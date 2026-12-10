@@ -80,8 +80,7 @@ export const Layout = ({ children }) => {
         <Header onMenu={openMenu} onSearch={openSearch} pinned={bare} />
         <main id="main" tabIndex={-1} ref={main} className="relative z-[1]">
           <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
-            <motion.div key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1, transition: { duration: prefs.motion ? 0.5 : 0, ease: "easeOut" } }}
-              exit={{ opacity: 0, transition: { duration: prefs.motion ? 0.16 : 0, ease: "easeIn" } }}>
+            <motion.div key={pathname} initial={false} animate={{ opacity: 1 }} exit={{ opacity: 1 }}>
               <RouteRecovery key={pathname}><Suspense fallback={<Fallback />}>{ready ? children(location) : error ? <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} title="Navigation unavailable" /></div> : <Fallback />}</Suspense></RouteRecovery>
             </motion.div>
           </AnimatePresence>
