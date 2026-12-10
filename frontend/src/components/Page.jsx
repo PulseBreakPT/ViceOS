@@ -1,3 +1,4 @@
+import { routeOfficialArt } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Fragment } from "react";
@@ -22,7 +23,7 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
   const garageArt = route.section === "garage" && official?.gallery?.find(
     shot => shot.officialMediaId === "vi_downloads_screenshots_jason_and_lucia_20"
   )?.src;
-  const backdrop = garageArt || official?.home?.cards?.[backdrops[route.section] || "leonida"];
+  const backdrop = routeOfficialArt(route) || garageArt || official?.home?.cards?.[backdrops[route.section] || "leonida"];
   const text = title || route.title;
   const size = text.length <= 14 ? "d1" : text.length <= 30 ? "d2" : "d3";
   const blurb = lead === false ? null : lead || route.blurb;
