@@ -5,7 +5,7 @@
  "kicker": null,
  "summary": "To complete Basketball Pro in GTA 6, score a shot at every hoop in Leonida (100).",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-10",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/challenges/basketball-pro",
@@ -100,6 +100,22 @@
      ]
     }
    ]
+  },
+  {
+   "title": "When the checklist says you are done",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Basketball Pro and the completion checklist stop at different totals. If the story checklist has already credited its 90 hoops, keep going for Pro. The full regional breakdown should add up to 100: 49 in Vice-Dale, 18 in Mariana, 14 each in Leonard and Kelly, and 5 in Lummox. Match the geography and court ends rather than a guide’s number when filling the last gaps.",
+     "claim_source": {
+      "name": "PowerPyx · In-game basketball tracker",
+      "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+      "locus": "100 total and regional target counts",
+      "status": "reported",
+      "checked": "2026-12-10"
+     }
+    }
+   ]
   }
  ],
  "sources": [
@@ -130,6 +146,13 @@
   {
    "name": "Bloxodes: GTA 6 challenges",
    "url": "https://bloxodes.com/wiki/gta-6/challenges"
+  },
+  {
+   "name": "PowerPyx · In-game basketball tracker",
+   "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+   "locus": "100 total and regional target counts",
+   "status": "reported",
+   "checked": "2026-12-10"
   }
  ]
 }
