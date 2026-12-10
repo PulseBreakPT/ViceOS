@@ -27,6 +27,13 @@ def add_leisure_pin_notes(pins, groups=None):
         _add_notes(staged, groups[kind], kind, re.compile(pattern))
         for kind, pattern in KINDS.items()
     ))
+    alternate = [pin for pin in staged if pin["id"] == "book-swap-010"]
+    if alternate:
+        pin, = alternate
+        if pin["name"] != "Book: Killer Prom" or pin["kind"] != "bookswap":
+            raise ValueError("Unexpected Killer Prom alternate reference")
+        pin["description"] = ("Alternate reference for the same Killer Prom swap in the roadside turtle-shaped "
+                              "library on Dolphin Drive, Key Lento. It is not a second reading objective.")
     for pin, draft in zip(selected, staged):
         if pin != draft:
             pin.update(draft)

@@ -148,6 +148,10 @@ class CardPinEditorialTests(unittest.TestCase):
                 self.assertEqual(new, {**old, "description":r["description"], "reference_source":{
                     "name":"Open GTA 6 Map · Gameplay reference", "url":FRAMES+r["evidence"],
                 }})
+            elif old["id"] == "book-swap-010":
+                self.assertEqual({k:v for k,v in new.items() if k != "description"},
+                                 {k:v for k,v in old.items() if k != "description"})
+                self.assertIn("not a second reading objective", new["description"])
             else:
                 self.assertEqual(new, old)
         staged = copy.deepcopy(after)
@@ -159,6 +163,28 @@ class CardPinEditorialTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             add_leisure_pin_notes(same, broken)
         self.assertEqual(same, before)
+
+    def test_book_swap_titles_match_the_correct_native_location(self):
+        from leisure_guides import SWAP_STOPS, reading_records
+        base, pins, _, _ = catalog.base_entities(include_legacy=False)
+        index = {x["id"]: x for x in pins}
+        self.assertEqual(len(SWAP_STOPS), 7)
+        self.assertEqual(len({r[1] for r in SWAP_STOPS}), 7)
+        self.assertEqual({r[0] for r in SWAP_STOPS}, {f"book-swap-{i:03d}" for i in range(1,8)})
+        for key, title, area, _ in SWAP_STOPS:
+            self.assertIn(title, index[key]["description"])
+            self.assertTrue(index[key]["kind"] == "bookswap")
+            if key not in {"book-swap-003","book-swap-005"}:
+                self.assertEqual(index[key]["area"], area)
+        self.assertEqual(index["book-swap-008"]["kind"], "magazine")
+        self.assertEqual(index["book-swap-009"]["kind"], "magazine")
+        dossiers = {}
+        reading_records(dossiers, base)
+        collection = dossiers[("collectibles","bookswap")]
+        linked = next(s for s in collection["sections"] if s["title"] == "The seven Little Libraries")["blocks"][1]
+        self.assertEqual([(i["map_pin"],i["title"]) for i in linked["items"]],
+                         [(pin,title) for pin,title,_,_ in SWAP_STOPS])
+        self.assertFalse(linked["track"])
 
     def test_leisure_guides_only_attach_to_existing_identities(self):
         from leisure_guides import CREDITS, expand_arcade, reading_records
