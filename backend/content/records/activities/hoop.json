@@ -5,7 +5,7 @@
   "kicker": "Sports",
   "summary": "The checklist asks for 90 successful hoops out of 100 locations.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": {
     "name": "PowerPyx: Basketball Hoops completion",
     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
@@ -30,6 +30,22 @@
           }
         }
       ]
+    },
+    {
+      "title": "Find what the map has not counted",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Open Progress → Activities → Sports → Basketball and press R3 on Basketball to see the breakdown by region. For the individual targets, switch to Map → Exploration (the magnifying glass) → Basketball Hoops. The game does not give the hoops individual names like its stunts, so use visible landmarks to tell baskets apart. The numbers in a walkthrough may not match the ViceOS map.",
+          "claim_source": {
+            "name": "PowerPyx · In-game basketball tracker",
+            "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+            "locus": "Regional counter and Exploration layer",
+            "status": "reported",
+            "checked": "2026-12-10"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -39,6 +55,13 @@
       "locus": "Basketball Hoops completion",
       "checked": "2026-12-09",
       "status": "reported"
+    },
+    {
+      "name": "PowerPyx · In-game basketball tracker",
+      "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+      "locus": "Regional counter and Exploration layer",
+      "status": "reported",
+      "checked": "2026-12-10"
     }
   ]
 }

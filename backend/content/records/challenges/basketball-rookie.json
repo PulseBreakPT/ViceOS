@@ -5,7 +5,7 @@
  "kicker": null,
  "summary": "To complete Basketball Rookie in GTA 6, score at 3 different hoops in one in-game day.",
  "status": "community",
- "checked": "2026-12-08",
+ "checked": "2026-12-10",
  "source": {
   "name": "GTA Town",
   "url": "https://gtatown.com/challenges/basketball-rookie",
@@ -101,6 +101,22 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Three baskets at one stop",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The paired outdoor courts in Port Gellhorn have four baskets on the same fenced site. Start at the court beside the blue building, score at each end, then move to the adjoining court for a third new target. This keeps all three attempts in one visit; repeating a basket does not replace one of the three distinct hoops.",
+     "claim_source": {
+      "name": "PowerPyx · Port Gellhorn courts",
+      "url": "https://www.powerpyx.com/wp-content/uploads/gta-6-basketball-hoop-83-86a.jpg",
+      "locus": "Four distinct positions at one venue",
+      "status": "reported",
+      "checked": "2026-12-10"
+     }
+    }
+   ]
   }
  ],
  "sources": [
@@ -131,6 +147,13 @@
   {
    "name": "Bloxodes: GTA 6 challenges",
    "url": "https://bloxodes.com/wiki/gta-6/challenges"
+  },
+  {
+   "name": "PowerPyx · Port Gellhorn courts",
+   "url": "https://www.powerpyx.com/wp-content/uploads/gta-6-basketball-hoop-83-86a.jpg",
+   "locus": "Four distinct positions at one venue",
+   "status": "reported",
+   "checked": "2026-12-10"
   }
  ]
 }

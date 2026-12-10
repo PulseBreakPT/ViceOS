@@ -44,7 +44,10 @@ def read(directory, key):
 
 def write_base(out):
     base, pins, kinds, official = catalog.base_entities(include_legacy=False)
-    dossiers = {key: value for key, value in records.load(base).items() if not gta_town_primary(value)}
+    authored = records.load(base)
+    dossiers = {key: value for key, value in authored.items() if not gta_town_primary(value)}
+    from hoop_pin_editorial import restore_hoop_challenge_prose
+    restore_hoop_challenge_prose(dossiers, authored)
     from fish_editorial import restore_display_dossiers
     restore_display_dossiers(dossiers, base)
     from clothing_display import restore as restore_clothing
