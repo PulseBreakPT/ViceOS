@@ -48,6 +48,8 @@ def write_base(out):
     dossiers = {key: value for key, value in authored.items() if not gta_town_primary(value)}
     from hoop_pin_editorial import restore_hoop_challenge_prose
     restore_hoop_challenge_prose(dossiers, authored)
+    from challenge_field_guides import stage_challenge_guides
+    stage_challenge_guides(dossiers)
     from fish_editorial import restore_display_dossiers
     restore_display_dossiers(dossiers, base)
     from clothing_display import restore as restore_clothing

@@ -1,0 +1,346 @@
+[
+  {
+    "slug": "waink-locations",
+    "name": "WAiNK Locations",
+    "locus": "Exploration 1",
+    "title": "Pick four scannable subjects",
+    "text": "Use the WAiNK collection to pick a short cluster of landmarks, curiosities or sculptures. Check the registered scans after each stop; visiting a named landmark without scanning it is not the same action.",
+    "evidence": "waink"
+  },
+  {
+    "slug": "skyscrapers",
+    "name": "Skyscrapers",
+    "locus": "Exploration 2",
+    "title": "Reach the top, not just the roof",
+    "text": "On the Tequesta building east of Grand Majestic Gym and the Downtown building east of Mamma Cita’s, the top of the rooftop tower is the target. At the Bayside site near Jack of Hearts, the walkthrough registers the air-conditioning units above the roof. There is no shared timer across the five buildings.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "collectible-cards",
+    "name": "Collectible Cards",
+    "locus": "Exploration 3",
+    "title": "Check counties before finishing sets",
+    "text": "Track pickups by county, not by set. A nearly completed set in Vice-Dale does not substitute for the three pickups in a county you have not searched. Prioritize a county that has none before returning to the denser city card map.",
+    "evidence": "cards"
+  },
+  {
+    "slug": "encyclopedia",
+    "name": "Encyclopedia",
+    "locus": "Exploration 4",
+    "title": "Use three progress lists together",
+    "text": "Read the registered totals for Vehicles, Weapons and Animals together. If one catalogue is filling slowly, work on unfamiliar entries in another: the game does not require the same number from each of the three.",
+    "evidence": "completion"
+  },
+  {
+    "slug": "underwater-treasures",
+    "name": "Underwater Treasures",
+    "locus": "Exploration 7",
+    "title": "A cleared dive is not a collected treasure",
+    "text": "Kenton’s chests help build the total, but a dive that merely registers for Underwater Discoveries is not enough. At other wrecks, look for loose doubloons and check the collection counter after recovering them.",
+    "evidence": "kenton"
+  },
+  {
+    "slug": "black-hole-wrecks",
+    "name": "Black Hole Wrecks",
+    "locus": "Exploration 8",
+    "title": "Distinguish deep wrecks from the full atlas",
+    "text": "Prioritize the wrecks at the bottom of the deep holes rather than treating every underwater point as part of this challenge. Carry in-game scuba gear; the larger Underwater Discoveries objective also counts places that do not belong to this subset.",
+    "evidence": "underwater"
+  },
+  {
+    "slug": "road-trip",
+    "name": "Road Trip",
+    "locus": "Exploration 9",
+    "title": "Watch for region entry",
+    "text": "The game can register a town when the vehicle crosses its region boundary. In PowerPyx’s Capri run, the highway east of town counted without a trip downtown. Use the in-vehicle Services interaction if you need to refuel and check the in-game day before continuing.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "helipad-flyovers",
+    "name": "Helipad Flyovers",
+    "locus": "Exploration 10",
+    "title": "Read the challenge counter, not the map total",
+    "text": "In the game, registration depends on passing close to pad level, not just crossing its map icon. Group the adjacent rooftop pads by district. The walkthrough found more possible pads than the stated target, so use the challenge counter and do not assume every pin is required.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "gym-member",
+    "name": "Gym Member",
+    "locus": "Fitness 1",
+    "title": "Join before you start a workout",
+    "text": "A session on home equipment is not gym membership. In the game’s map, open Activities, Fitness, then Gyms; use the membership interaction at a venue such as Grand Majestic Gym. The fee is paid on joining, not on every return.",
+    "evidence": "gym"
+  },
+  {
+    "slug": "foot-travel",
+    "name": "Foot Travel",
+    "locus": "Fitness 2",
+    "title": "Finish the distance after the timed run",
+    "text": "A successful Waning Sands Run covers only part of the day’s walking and running goal. Continue on foot in the same game day and check Foot Travel separately before ending the session.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "pro-cyclist",
+    "name": "Pro Cyclist",
+    "locus": "Fitness 3",
+    "title": "Keep the bicycle after Southwind",
+    "text": "Use a pedal bicycle rather than a powered bike. If combining this challenge with Southwind Cycle, keep riding after the bar finish: a successful timed route alone does not reach the daily distance.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "pro-swimmer",
+    "name": "Pro Swimmer",
+    "locus": "Fitness 4",
+    "title": "Treat Tequesta as the opening leg",
+    "text": "A successful Tequesta Swim covers only part of the daily swim distance. Keep swimming after reaching Starfish Island and judge the remaining distance by Pro Swimmer, not by the timed route’s completion banner.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "balanced-workout",
+    "name": "Balanced Workout",
+    "locus": "Fitness 5",
+    "title": "Check equipment across two gyms",
+    "text": "Doing every exercise at one gym can leave this objective incomplete. The walkthrough found the tire station at Pegassi Residences and the EZ Bar at Ajax Gym. If you cannot access one of those stations yet, leave this challenge for later. Both visits need to fit in the same game day.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "strength-regime",
+    "name": "Strength Regime",
+    "locus": "Fitness 6",
+    "title": "Train both characters in the same window",
+    "text": "Check that Jason and Lucia both reach the strength threshold before treating the first day as complete. A shared gym hangout can register a workout for both; track the two strength levels rather than assuming one character’s streak transfers.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "cardio-regime",
+    "name": "Cardio Regime",
+    "locus": "Fitness 7",
+    "title": "Track cardio independently from strength",
+    "text": "Use cardio equipment, such as a treadmill or an exercise bicycle, during a shared gym visit. A strength-only session does not address the cardio target. Check both character levels before advancing the in-game day.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "waning-sands-run",
+    "name": "Waning Sands Run",
+    "locus": "Fitness 8",
+    "title": "The bridge is the finish reference",
+    "text": "Start at the Tip pier gate, not elsewhere on Ocean Beach. The demonstrated run registers close to the middle of the bridge into Waning Sands. It is a timed, damage-free in-game route, unlike general Foot Travel.",
+    "evidence": "run"
+  },
+  {
+    "slug": "tequesta-swim",
+    "name": "Tequesta Swim",
+    "locus": "Fitness 9",
+    "title": "Use the channel east of Waxman Island",
+    "text": "A straight line can put dry land between the endpoints. The recorded swim goes east of Waxman Island and under the bridge before crossing into Starfish Island. The time limit is real elapsed time within the game, not a calendar day.",
+    "evidence": "swim"
+  },
+  {
+    "slug": "southwind-cycle",
+    "name": "Southwind Cycle",
+    "locus": "Fitness 10",
+    "title": "Start at the guest house, finish at the bar",
+    "text": "Use the marked entrance of Williams Guest House as the start and Chicky’s Tiki Bar as the destination, not the region names alone. The recording uses a road bicycle; an unbroken ride matters here, unlike the cumulative distance in Pro Cyclist.",
+    "evidence": "cycle"
+  },
+  {
+    "slug": "vehicle-modder",
+    "name": "Vehicle Modder",
+    "locus": "Shopping 1",
+    "title": "Count modifications rather than the bill",
+    "text": "Pick a shop that serves your vehicle’s class. Use separate low-cost visual changes if you want to avoid spending on an upgrade package; the completion counter measures modifications, not a minimum invoice.",
+    "evidence": "mods"
+  },
+  {
+    "slug": "grocery-shopper",
+    "name": "Grocery Shopper",
+    "locus": "Shopping 2",
+    "title": "Plan the basket in one game day",
+    "text": "The shopping total here combines eligible convenience and liquor store spending within a single in-game day. The walkthrough found multipacks more useful than repeatedly buying the cheapest individual items, and inventory space can limit purchases.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "well-armed",
+    "name": "Well Armed",
+    "locus": "Shopping 3",
+    "title": "Check the two in-game inventory groups",
+    "text": "Use Ammu-Nation’s separate Sidearms and Longarms tabs and check what you already bought in each. The two purchase counters are separate; six purchases from one tab will leave the other short.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "well-groomed",
+    "name": "Well Groomed",
+    "locus": "Shopping 4",
+    "title": "Returning for a restyle can count",
+    "text": "A salon charges again when it applies a hairstyle. If the total is short, use a second paid style instead of looking for a new chain. This is not how permanent clothing purchases work.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "stylishly-armed",
+    "name": "Stylishly Armed",
+    "locus": "Shopping 5",
+    "title": "Use the cosmetic menu, not ammo",
+    "text": "In Ammu-Nation’s game menu, open the purchased item, then Modify and Cosmetics. Spread palettes or wraps across different entries in both inventory groups rather than adding several colours to the same entry.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "well-dressed",
+    "name": "Well Dressed",
+    "locus": "Shopping 6",
+    "title": "Shop by inventory rather than branch count",
+    "text": "Ferruccio Tucci is a formalwear option when small casual items barely move the budget. Branches of a clothing brand can carry the same stock, so check the unowned items before travelling to another outlet of that brand.",
+    "evidence": "clothing"
+  },
+  {
+    "slug": "custom-ride",
+    "name": "Custom Ride",
+    "locus": "Shopping 7",
+    "title": "Keep one invoice on one visit",
+    "text": "A Pro Build full kit can do the work in one visit if it is available for that car. Do not spread the required spend across several visits, even if you bring the same vehicle back each time.",
+    "evidence": "mods"
+  },
+  {
+    "slug": "heavily-armed",
+    "name": "Heavily Armed",
+    "locus": "Shopping 8",
+    "title": "Spread spending across visits",
+    "text": "This in-game store-spending goal accumulates; it is not a single receipt. If you also want Stylishly Armed, check the separate cosmetic purchase tally rather than treating the two challenges as interchangeable.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "serious-modder",
+    "name": "Serious Modder",
+    "locus": "Shopping 9",
+    "title": "Budget over the course of the game",
+    "text": "Unlike Custom Ride, purchases across vehicles and trips can contribute. Check progress after upgrading an eligible high-end car; there is no need to reopen the same shop repeatedly on one vehicle.",
+    "evidence": "mods"
+  },
+  {
+    "slug": "nest-egg",
+    "name": "Nest Egg",
+    "locus": "Shopping 10",
+    "title": "Read the current checking balance",
+    "text": "Total earnings and cash on hand are not the amount held in BuckMe checking. Plan this goal before an expensive shopping run. The available account tier must have room for the full target at the same time.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "golf-rookie",
+    "name": "Golf Rookie",
+    "locus": "Sports 2",
+    "title": "Choose an eligible miniature course",
+    "text": "Use the 18-hole round at King Gator or Frontier Adventure Golf, not Dino Golf or the full-size courses. Rehearse the awkward holes first; then use the challenge’s in-game timer and scorecard for the attempt.",
+    "evidence": "golf"
+  },
+  {
+    "slug": "basketball-streak",
+    "name": "Basketball Streak",
+    "locus": "Sports 3",
+    "title": "Stay on one marked court",
+    "text": "Unlike Basketball Rookie, this is a streak at one hoop, not a route between hoops. Court markings give you a repeatable release position; return there after a rebound instead of improvising the next shot.",
+    "evidence": "basket"
+  },
+  {
+    "slug": "pool-streak",
+    "name": "Pool Streak",
+    "locus": "Sports 4",
+    "title": "Plan three tables before the first win",
+    "text": "Pick three venues you can reach on the same game day. A win at one table is not another venue’s win; keep the run continuous between tables and avoid reloading after it starts. An available partner can avoid waiting for a particular opponent.",
+    "evidence": "pool"
+  },
+  {
+    "slug": "basketball-tour",
+    "name": "Basketball Tour",
+    "locus": "Sports 5",
+    "title": "Leave the city to finish the county spread",
+    "text": "A large city cluster can satisfy the short hoop challenge and still leave a rural county missing. Pick one scorable hoop in each of the five counties and check the Tour separately from the map-wide Basketball Pro total.",
+    "evidence": "hoops"
+  },
+  {
+    "slug": "golf-pro",
+    "name": "Golf Pro",
+    "locus": "Sports 6",
+    "title": "Use both courses on the same game day",
+    "text": "Take one complete 18-hole round at King Gator and one at Frontier, each at par or better. If you also need Golf Rookie, make the timed round your first stop and finish the other before the game day changes.",
+    "evidence": "golf"
+  },
+  {
+    "slug": "triple-bank",
+    "name": "Triple Bank",
+    "locus": "Sports 7",
+    "title": "The cue ball is what must touch the rails",
+    "text": "Use a table position with a ball close to a pocket. Plan the cue ball’s three rail contacts before its collision; a target ball that happens to bounce three times is not the shot the challenge checks.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "8-ball-break",
+    "name": "8-Ball Break",
+    "locus": "Sports 9",
+    "title": "Restart a fresh rack after a miss",
+    "text": "This objective triggers on the opening break, not on a normal final pot. If the break does not sink the 8-ball, start a new rack before retrying instead of finishing the table and expecting credit.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "double-hole-in-one",
+    "name": "Double Hole in One",
+    "locus": "Sports 10",
+    "title": "Practice two adjacent holes on one course",
+    "text": "Use King Gator or Frontier and choose a pair of neighbouring holes whose starting shots you can repeat. Two aces separated by a missed hole or split across rounds do not make a consecutive pair.",
+    "evidence": "golf"
+  },
+  {
+    "slug": "big-fish",
+    "name": "Big Fish",
+    "locus": "Survival 2",
+    "title": "Combine with a late Cal request",
+    "text": "Cal’s later requests give you a reason to target heavier fish instead of repeatedly recasting for light species. Use the weight on the landed catch: a study added to the animal log does not count as a catch.",
+    "evidence": "cal"
+  },
+  {
+    "slug": "catch-of-the-day",
+    "name": "Catch of the Day",
+    "locus": "Survival 4",
+    "title": "Check the lure inventory before the timed day",
+    "text": "Do not begin with only your starting lures. Progress Cal’s fishing requests, check the tackle seller for the available fresh- and saltwater options, then plan the water changes before starting. Check the in-game tally instead of inferring a total from the number of menu items.",
+    "evidence": "cal"
+  },
+  {
+    "slug": "angler",
+    "name": "Angler",
+    "locus": "Survival 6",
+    "title": "A mixed catch is more useful than a hotspot record",
+    "text": "The time window counts distinct species you land rather than total fish. A small freshwater spot makes it easier to bring fish in quickly; if the same kind keeps biting, change the lure or the cast instead of repeating it.",
+    "evidence": "fish"
+  },
+  {
+    "slug": "pro-angler",
+    "name": "Pro Angler",
+    "locus": "Survival 9",
+    "title": "Separate studied fish from actual catches",
+    "text": "Swimming up to a fish can fill its entry under Animals, but Pro Angler requires landing it. Before calling the list complete, confirm that you have actually reeled in each of the registered species and have progressed far enough to buy the necessary lures.",
+    "evidence": "fish"
+  },
+  {
+    "slug": "vehicle-discovery",
+    "name": "Vehicle Discovery",
+    "locus": "Vehicle 1",
+    "title": "Discover models, not six copies of one vehicle",
+    "text": "Use the in-game scan or drive a model you have not logged. Switching between parked copies of an already registered model is not a new discovery. Compare the Vehicles section of the Progress menu if the tally stalls.",
+    "evidence": "challenge"
+  },
+  {
+    "slug": "winning-streak",
+    "name": "Winning Streak",
+    "locus": "Vehicle 3",
+    "title": "Pick one eligible class per win",
+    "text": "Choose a muscle car, sports car and supercar for separate wins. The class list matters more than the order; this is not the same uninterrupted run required by Rally Winner.",
+    "evidence": "races"
+  },
+  {
+    "slug": "rally-winner",
+    "name": "Rally Winner",
+    "locus": "Vehicle 9",
+    "title": "Reserve time to travel between venues",
+    "text": "Choose an event before starting at all three venues: Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway. The run is one win per venue during a single game day, with no reset after the first win. Use the harder course first if you need warm-up attempts.",
+    "evidence": "races"
+  }
+]
