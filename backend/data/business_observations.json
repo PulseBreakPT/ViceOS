@@ -1,0 +1,891 @@
+[
+  {
+    "id": "bar-006",
+    "name": "Peacock Bay South Tower Rooftop Bar",
+    "slug": "peacock-bay-south-tower-rooftop-bar-bar-006",
+    "evidence": "gta6-bar-006.webp",
+    "description": "The South Tower bar occupies an outdoor terrace rather than a street-level storefront. Orange awnings shade the long bench tables, and white stools line the counter beneath the plants."
+  },
+  {
+    "id": "bar-008",
+    "name": "Paradise RV Park Bar",
+    "slug": "paradise-rv-park-bar-bar-008",
+    "evidence": "gta6-bar-008.webp",
+    "description": "Look under the freestanding timber shelter in the caravan park. The counter has a lattice-backed bottle shelf, and the trailers are visible straight through its open sides."
+  },
+  {
+    "id": "bar-010",
+    "name": "Maximo Grill",
+    "slug": "maximo-grill-bar-010",
+    "evidence": "gta6-bar-010.webp",
+    "description": "Read the red Maximo Grill lettering on the pale two-storey corner building. The restaurant entrance is under the broad dark awning, below the two narrow upper windows."
+  },
+  {
+    "id": "bar-011",
+    "name": "Nate's Bar",
+    "slug": "nate-s-bar-bar-011",
+    "evidence": "gta6-bar-011.webp",
+    "description": "Nate’s has a shallow metal roof over an open-sided counter. Cross the brick waterfront patio toward the green sign, past picnic benches and red-and-white parasols."
+  },
+  {
+    "id": "bar-012",
+    "name": "Skeeter's",
+    "slug": "skeeter-s-bar-012",
+    "evidence": "gta6-bar-012.webp",
+    "description": "From the road in Hamlet, the first clue is the small freestanding sign beside the grassy corner. The bar is set back across the gravel parking area, not on the road frontage."
+  },
+  {
+    "id": "bar-013",
+    "name": "Manatee's Rest",
+    "slug": "manatee-s-rest-bar-013",
+    "evidence": "gta6-bar-013.webp",
+    "description": "Manatee’s Rest opens toward the water between two roofed seating areas. Look for the pale sandy path, palm trunks and dark rail with the marina just beyond, rather than a shop door."
+  },
+  {
+    "id": "bar-014",
+    "name": "The Cheeky Mutineer",
+    "slug": "the-cheeky-mutineer-bar-014",
+    "evidence": "gta6-bar-014.webp",
+    "description": "At night, the large Cheeky Mutineer sign is visible over the main seating terrace. The separate table umbrellas and a string of lights define the open courtyard in front of it."
+  },
+  {
+    "id": "bar-015",
+    "name": "The Wonder Whale Picnic Area",
+    "slug": "the-wonder-whale-picnic-area-bar-015",
+    "evidence": "gta6-bar-015.webp",
+    "description": "Look for the hand-lettered Wonder Whale sign over a gap in the tall timber fence. A pink flamingo ornament sits at the opening; the picnic seating is beyond it, not out on the street."
+  },
+  {
+    "id": "bar-016",
+    "name": "Crastenburg Hotel Poolside Bar",
+    "slug": "crastenburg-hotel-poolside-bar-bar-016",
+    "evidence": "gta6-bar-016.webp",
+    "description": "The hotel bar is the low thatched pavilion at the far side of the pool. The curved purple pool edge and the open counter frontage distinguish it from the taller hotel building."
+  },
+  {
+    "id": "bar-017",
+    "name": "La Medusa",
+    "slug": "la-medusa-bar-017",
+    "evidence": "gta6-bar-017.webp",
+    "description": "La Medusa is the low timber building with a long metal roof and several vents on top. Approach the terrace from the open paved area and use the porch rail to pick it out."
+  },
+  {
+    "id": "bar-018",
+    "name": "Chicky's Tiki Bar",
+    "slug": "chicky-s-tiki-bar-bar-018",
+    "evidence": "gta6-bar-018.webp",
+    "description": "The large hipped thatch roof stretches across most of Chicky’s frontage. The little triangular gable centred above the walkway marks the entrance between large potted plants."
+  },
+  {
+    "id": "bar-019",
+    "name": "The Hog House Bar",
+    "slug": "the-hog-house-bar-bar-019",
+    "evidence": "gta6-bar-019.webp",
+    "description": "Look for the red tower and Hog House lettering between the two low roofs. The counter and its open dining terrace are along the road-facing side beneath the deep thatch."
+  },
+  {
+    "id": "bar-021",
+    "name": "Zotico's",
+    "slug": "zotico-s-bar-021",
+    "evidence": "gta6-bar-021.webp",
+    "description": "Zotico’s is set around a wooden deck with lightweight folding chairs and small round tables. Follow the violet outline at the far wall to the serving counter; a separate cyan strip marks the side passage."
+  },
+  {
+    "id": "bar-022",
+    "name": "Mariposa Bar",
+    "slug": "mariposa-bar-bar-022",
+    "evidence": "gta6-bar-022.webp",
+    "description": "The weathered Mariposa Bar sign is mounted directly above a bright yellow pavement awning. The open counter sits under the canopy, with tall round tables next to the pavement and potted greenery at the end."
+  },
+  {
+    "id": "bar-023",
+    "name": "La Vaca Sabrosa",
+    "slug": "la-vaca-sabrosa-bar-023",
+    "evidence": "gta6-bar-023.webp",
+    "description": "La Vaca Sabrosa is along the pavement behind a deep red awning. Look above it for the yellow lettering; the entrance is near the right end, rather than in the shop window immediately beside it."
+  },
+  {
+    "id": "bar-024",
+    "name": "Riverbank Waterside Bar",
+    "slug": "riverbank-waterside-bar-bar-024",
+    "evidence": "gta6-bar-024.webp",
+    "description": "The Riverbank counter is behind a row of wooden posts and broad lowered canvas screens. Red life rings on the waterfront rail give this bar a more useful visual marker than the small signs inside."
+  },
+  {
+    "id": "bar-025",
+    "name": "Trouble & Strife",
+    "slug": "trouble-strife-bar-025",
+    "evidence": "gta6-bar-025.webp",
+    "description": "Trouble & Strife’s courtyard is paved in large black-and-white squares. Walk between the dark parasols toward the patterned opening at the back; the serving area is not in the plain door at the left."
+  },
+  {
+    "id": "bar-026",
+    "name": "El Rincon Notorio Restaurant",
+    "slug": "el-rincon-notorio-restaurant-bar-026",
+    "evidence": "gta6-bar-026.webp",
+    "description": "El Rincon Notorio occupies a street corner with a mural down the side. The red corner face carries the restaurant name below the beer and wine signs; the pavement tables continue around the bend."
+  },
+  {
+    "id": "bar-031",
+    "name": "Bodega De Mora",
+    "slug": "bodega-de-mora-bar-031",
+    "evidence": "gta6-bar-031.webp",
+    "description": "At Bodega De Mora, the counter is beneath a timber roof and open to the yard. Behind it a pale wall bears the bodega’s lettering and a painted cactus, both visible from the shaded side of the counter."
+  },
+  {
+    "id": "bar-032",
+    "name": "Bonds Bistro",
+    "slug": "bonds-bistro-bar-032",
+    "evidence": "gta6-bar-032.webp",
+    "description": "Bonds Bistro uses deep red throughout the ceiling and the long counter front. Look for the wall of dark square tiles behind the taps and the paired white doors inset into it."
+  },
+  {
+    "id": "bar-034",
+    "name": "Albany Hotel Poolside Bar",
+    "slug": "albany-hotel-poolside-bar-bar-034",
+    "evidence": "gta6-bar-034.webp",
+    "description": "At Albany’s poolside bar, timber tables and yellow bench seating sit beneath warm clusters of bulbs. The broad leaves and teal floor around the covered counter are clearer identifiers after dark than lettering on the hotel."
+  },
+  {
+    "id": "bar-035",
+    "name": "High Tide Hotel Rooftop Bar",
+    "slug": "high-tide-hotel-rooftop-bar-bar-035",
+    "evidence": "gta6-bar-035.webp",
+    "description": "The High Tide rooftop bar is a long, narrow terrace between the building and a metal rail. Its projecting blue canopy covers the counter, with an uninterrupted row of pale stools along the front."
+  },
+  {
+    "id": "bar-036",
+    "name": "Zaffre Poolside Bar",
+    "slug": "zaffre-poolside-bar-bar-036",
+    "evidence": "gta6-bar-036.webp",
+    "description": "At Zaffre, pink lighting picks out the smaller arch beside the bar. The serving counter is inside the large middle arch under the stone balustrade; blue lighting along its face remains visible from the pool area."
+  },
+  {
+    "id": "bar-037",
+    "name": "La Villette Rooftop Bar",
+    "slug": "la-villette-rooftop-bar-bar-037",
+    "evidence": "gta6-bar-037.webp",
+    "description": "The La Villette bar borders the pool on the shaded side of the roof terrace. Look under the projecting horizontal canopy for a long timber counter and pale stools; the palm-lined sun deck lies immediately beyond."
+  },
+  {
+    "id": "bar-038",
+    "name": "Albany Hotel Outdoor Bar",
+    "slug": "albany-hotel-outdoor-bar-bar-038",
+    "evidence": "gta6-bar-038.webp",
+    "description": "The open-air Albany terrace sits below a white overhang, with broad square parasols packed against its glass edge. The counter is along the far wall, reached by following the terrace beside the stairs."
+  },
+  {
+    "id": "bar-039",
+    "name": "High Tide Hotel Poolside Bar",
+    "slug": "high-tide-hotel-poolside-bar-bar-039",
+    "evidence": "gta6-bar-039.webp",
+    "description": "The High Tide’s poolside counter is set into a building recess at courtyard level. Planters and a group of blue stools separate it from the dining tables; it is not the blue-canopied rooftop counter."
+  },
+  {
+    "id": "bar-040",
+    "name": "Courtyard Bar",
+    "slug": "courtyard-bar-bar-040",
+    "evidence": "gta6-bar-040.webp",
+    "description": "In this courtyard the thatched hut backs onto an oversize purple-and-pink flower mural. The turquoise benches and picnic tables sit in front of it; the mural is the easiest landmark when approaching through the outdoor seating."
+  },
+  {
+    "id": "bar-041",
+    "name": "Tamarro Bar",
+    "slug": "tamarro-bar-bar-041",
+    "evidence": "gta6-bar-041.webp",
+    "description": "Tamarro’s name is lit in script between long golden light strips above the opening. At night, low square lanterns mark the route across the lawn to the counter window."
+  },
+  {
+    "id": "bar-042",
+    "name": "Lot6",
+    "slug": "lot6-bar-042",
+    "evidence": "gta6-bar-042.webp",
+    "description": "LOT6 is the bright, rectangular glass-fronted counter at the far end of the paved yard. Low amber lanterns line the approach and the suspended string lights point toward it in the dark."
+  },
+  {
+    "id": "bar-044",
+    "name": "Hotel Sapphire Lounge Bar",
+    "slug": "hotel-sapphire-lounge-bar-bar-044",
+    "evidence": "gta6-bar-044.webp",
+    "description": "The Sapphire lounge has a long, rounded green counter and a single broad illuminated fitting suspended directly above it. This is the enclosed hotel lounge, not the small roofed pavilion by the pool."
+  },
+  {
+    "id": "bar-045",
+    "name": "Hotel Sapphire Poolside Bar",
+    "slug": "hotel-sapphire-poolside-bar-bar-045",
+    "evidence": "gta6-bar-045.webp",
+    "description": "The Sapphire poolside bar is a compact, freestanding pavilion with a low metal roof. Find it at the edge of the tiled hotel terrace, behind the scattered two-seat tables and near a folded green parasol."
+  },
+  {
+    "id": "bar-046",
+    "name": "Y Hotel Outdoor Bar",
+    "slug": "y-hotel-outdoor-bar-bar-046",
+    "evidence": "gta6-bar-046.webp",
+    "description": "The Y Hotel outdoor counter has a ribbed wood front, large square timber columns and foliage visible through the back screen. Those open sides separate it from the pendant-lit indoor counter."
+  },
+  {
+    "id": "bar-047",
+    "name": "Y Hotel Indoor Bar",
+    "slug": "y-hotel-indoor-bar-bar-047",
+    "evidence": "gta6-bar-047.webp",
+    "description": "Inside the Y Hotel, the green bar sits under hanging globe bulbs against a tiled wall. A pink neon message behind the bottles marks the indoor room, which has no rooftop parapet or garden opening."
+  },
+  {
+    "id": "bar-049",
+    "name": "Hotel Valetta Poolside Bar",
+    "slug": "hotel-valetta-poolside-bar-bar-049",
+    "evidence": "gta6-bar-049.webp",
+    "description": "Hotel Valetta’s counter sits under a deep slab roof against a stone wall, with a small violet sign behind the bottles. The mismatched patio chairs on the paving are visible well before the counter."
+  },
+  {
+    "id": "bar-052",
+    "name": "Calique Rooftop Bar",
+    "slug": "calique-rooftop-bar-bar-052",
+    "evidence": "gta6-bar-052.webp",
+    "description": "Look past the louvred timber screen at Calique for a dark counter and square white stools. Circular openings behind the bar frame the skyline, distinguishing this rooftop room from a ground-level shop."
+  },
+  {
+    "id": "bar-053",
+    "name": "The Banana Hole Main Bar",
+    "slug": "the-banana-hole-main-bar-bar-053",
+    "evidence": "gta6-bar-053.webp",
+    "description": "The Banana Hole’s main frontage sits under the white outdoor stair and upper terrace. The row of red parasols above the street-level counters identifies the whole building from the junction."
+  },
+  {
+    "id": "bar-054",
+    "name": "Ocean Bay Apartments Rooftop Bar",
+    "slug": "ocean-bay-apartments-rooftop-bar-bar-054",
+    "evidence": "gta6-bar-054.webp",
+    "description": "The Ocean Bay Apartments rooftop counter is set into a wide opening between brick-faced columns. Round stools with white stems line it on the terrace side, and the shelf behind the counter is in deep shade."
+  },
+  {
+    "id": "bar-056",
+    "name": "The Shores Poolside Bar",
+    "slug": "the-shores-poolside-bar-bar-056",
+    "evidence": "gta6-bar-056.webp",
+    "description": "At The Shores, use the rectangular pool as the landmark. The loungers and white parasols follow one long edge, while the bar-side recess is behind the columns at the narrow end."
+  },
+  {
+    "id": "bar-061",
+    "name": "The Emerald Rooftop Bar",
+    "slug": "the-emerald-rooftop-bar-bar-061",
+    "evidence": "gta6-bar-061.webp",
+    "description": "The Emerald rooftop deck is planked with timber around a rectangular pool with a green border. The straight wooden canopy posts sit on the deck itself, above the surrounding streets and rooftops."
+  },
+  {
+    "id": "bar-064",
+    "name": "Beach Rose Apartments Poolside Bar",
+    "slug": "beach-rose-apartments-poolside-bar-bar-064",
+    "evidence": "gta6-bar-064.webp",
+    "description": "At Beach Rose, follow the curving pale footpath alongside the night-lit pool. Low planting and short illuminated posts divide the path from the blue water, useful landmarks when looking for the poolside stop after dark."
+  },
+  {
+    "id": "bar-065",
+    "name": "Dunk's Bar",
+    "slug": "dunk-s-bar-bar-065",
+    "evidence": "gta6-bar-065.webp",
+    "description": "Dunk’s is signposted in bright pink and white above the outdoor counter. Look for the pool of amber light under the dark roof and the round illuminated badge on the wall to its right."
+  },
+  {
+    "id": "bar-067",
+    "name": "Jagua Club Lounge",
+    "slug": "jagua-club-lounge-bar-067",
+    "evidence": "gta6-bar-067.webp",
+    "description": "Follow the green-lit wall to the Jagua Club Lounge doorway. From the otherwise dark passage, a square frame of foliage and violet light marks the lounge entrance more clearly than the adjacent club logo."
+  },
+  {
+    "id": "bar-068",
+    "name": "Wildland Zoo Beach Bar",
+    "slug": "wildland-zoo-beach-bar-bar-068",
+    "evidence": "gta6-bar-068.webp",
+    "description": "The zoo beach bar is sheltered by a long thatched roof behind the sand-coloured seating area. Tall folded umbrellas stand out against the low pavilion when approaching between the tables."
+  },
+  {
+    "id": "bar-071",
+    "name": "The Savannah Restaurant & Bar",
+    "slug": "the-savannah-restaurant-bar-bar-071",
+    "evidence": "gta6-bar-071.webp",
+    "description": "The Savannah has a wide thatched roof with a large white restaurant sign framed by zebra stripes. The open veranda runs behind the wooden balustrade and looks directly onto the roadside forecourt."
+  },
+  {
+    "id": "bar-072",
+    "name": "Harrison Harbor Rooftop Bar",
+    "slug": "harrison-harbor-rooftop-bar-bar-072",
+    "evidence": "gta6-bar-072.webp",
+    "description": "The Harrison Harbor rooftop counter is housed in a pale kiosk behind glass rails. Look from the terrace walkway for the white front, low equipment frame and skyline behind it, not a storefront at street level."
+  },
+  {
+    "id": "bar-074",
+    "name": "Básica Living Bar",
+    "slug": "b-sica-living-bar-bar-074",
+    "evidence": "gta6-bar-074.webp",
+    "description": "Bosca Living’s bar is a compact counter against a muted green wall. The long rectangular lamp hangs immediately above it, with what looks like a plain corridor entrance to the left."
+  },
+  {
+    "id": "bar-075",
+    "name": "Acai Dreams Balcony VIP Bar",
+    "slug": "acai-dreams-balcony-vip-bar-bar-075",
+    "evidence": "gta6-bar-075.webp",
+    "description": "The Açaí Dreams balcony bar is on the recessed terrace immediately under a projecting upper deck. Glass rails and dark full-height doors frame the seating; the overhead slab tells it apart from the exposed rooftop bar."
+  },
+  {
+    "id": "bar-077",
+    "name": "Acai Dreams Indoor Bar",
+    "slug": "acai-dreams-indoor-bar-bar-077",
+    "evidence": "gta6-bar-077.webp",
+    "description": "The indoor Açaí Dreams counter is dark with a line of low pendant lights suspended from angular wooden frames. The bottle wall fills the recess behind it, with no glass balcony rail or outdoor roof view."
+  },
+  {
+    "id": "bar-078",
+    "name": "Barra Rosa Drinks Stand",
+    "slug": "barra-rosa-drinks-stand-bar-078",
+    "evidence": "gta6-bar-078.webp",
+    "description": "Barra Rosa is a little wheeled stand rather than a fixed counter. Look for the dark cart with the name in script, beside a sandwich board and pots against a white terrace wall."
+  },
+  {
+    "id": "bar-079",
+    "name": "Acai Dreams Rooftop Bar",
+    "slug": "acai-dreams-rooftop-bar-bar-079",
+    "evidence": "gta6-bar-079.webp",
+    "description": "The Açaí Dreams rooftop counter stands under a square canopy along the outside edge of the curving terrace. The glass rail and open water view remain visible beyond it, unlike the enclosed indoor counter."
+  },
+  {
+    "id": "bar-080",
+    "name": "Romeo Cole Beachside Bar",
+    "slug": "romeo-cole-beachside-bar-bar-080",
+    "evidence": "gta6-bar-080.webp",
+    "description": "The Romeo Cole beachside counter is fronted in warm wood and screened by a row of white columns. The light wicker chairs and small tables face it across a pale terrace, below the hotel wall."
+  },
+  {
+    "id": "bar-081",
+    "name": "Flavors Bar",
+    "slug": "flavors-bar-bar-081",
+    "evidence": "gta6-bar-081.webp",
+    "description": "The Flavors bar is along a narrow passage lit in purple at night. The illuminated restaurant lettering marks the wall near the entrance, then timber screening largely hides the seating farther along."
+  },
+  {
+    "id": "bar-082",
+    "name": "Spicy Mermaid Outdoor Bar",
+    "slug": "spicy-mermaid-outdoor-bar-bar-082",
+    "evidence": "gta6-bar-082.webp",
+    "description": "Spicy Mermaid’s name appears in small bright lettering on the long green canopy beneath the hotel windows. A tall hedge hides much of the counter from outside, so use the gaps beside the terrace planters."
+  },
+  {
+    "id": "bar-083",
+    "name": "Lucciano's",
+    "slug": "lucciano-s-bar-083",
+    "evidence": "gta6-bar-083.webp",
+    "description": "The Lucciano’s interior is a timber-floored dining room, with closely spaced amber columns and framed pictures around the wall. The row of overhead bulbs leads to the darker rear service area."
+  },
+  {
+    "id": "bar-084",
+    "name": "La Terraza Bar",
+    "slug": "la-terraza-bar-bar-084",
+    "evidence": "gta6-bar-084.webp",
+    "description": "La Terraza’s sign glows on a wooden wall under a freestanding metal canopy. After dark, blue spotlights outline the frame while warm strips run behind the facing counter."
+  },
+  {
+    "id": "bar-085",
+    "name": "Rico Huxley Hotels Rooftop Bar",
+    "slug": "rico-huxley-hotels-rooftop-bar-bar-085",
+    "evidence": "gta6-bar-085.webp",
+    "description": "Rico Huxley’s rooftop terrace is framed by a broad white opening with circular ceiling lights. The seating and small counter are behind the parapet at the skyline end, not at the water’s edge downstairs."
+  },
+  {
+    "id": "bar-086",
+    "name": "El Jardin",
+    "slug": "el-jardin-bar-086",
+    "evidence": "gta6-bar-086.webp",
+    "description": "El Jardin’s serving area is edged in magenta light beneath an exposed canopy frame. The bright name sign above the counter is visible past the dark parasols on the seating deck."
+  },
+  {
+    "id": "bar-087",
+    "name": "Rico Huxley Hotels Poolside Bar",
+    "slug": "rico-huxley-hotels-poolside-bar-bar-087",
+    "evidence": "gta6-bar-087.webp",
+    "description": "The Rico Huxley poolside stop faces a wide, angular pool. The shaded structure has square posts and open bays along the opposite pool edge; the city towers in view do not make this the rooftop counter."
+  },
+  {
+    "id": "bar-088",
+    "name": "Vice Seven Condominiums Bar",
+    "slug": "vice-seven-condominiums-bar-bar-088",
+    "evidence": "gta6-bar-088.webp",
+    "description": "Vice Seven’s counter runs the length of a narrow room with red pendant domes hanging above it. The shelving glows red on one side, while daylight and the low seating come from the window wall opposite."
+  },
+  {
+    "id": "bar-090",
+    "name": "Tides Bar",
+    "slug": "tides-bar-bar-090",
+    "evidence": "gta6-bar-090.webp",
+    "description": "Tides Bar’s blue sign is above the far serving opening. The pool in front has a bright underwater light and narrow metal ladder, which mark the route around its edge to the counter."
+  },
+  {
+    "id": "bar-091",
+    "name": "Vesper Rooftop Bar",
+    "slug": "vesper-rooftop-bar-bar-091",
+    "evidence": "gta6-bar-091.webp",
+    "description": "Vesper’s rectangular timber counter stands in the open on the roof beside the pool. Its pale slatted canopy and short row of stools face the water, with tall office buildings directly beyond the parapet."
+  },
+  {
+    "id": "bar-092",
+    "name": "Akio Hotel Poolside Bar",
+    "slug": "akio-hotel-poolside-bar-bar-092",
+    "evidence": "gta6-bar-092.webp",
+    "description": "The Akio counter occupies the dark recess under the wide shade canopy. Look for the illuminated AKIO lettering on the wall just left of the bottles, rather than for a freestanding kiosk."
+  },
+  {
+    "id": "bar-093",
+    "name": "Full Plate Brasserie Bar",
+    "slug": "full-plate-brasserie-bar-bar-093",
+    "evidence": "gta6-bar-093.webp",
+    "description": "The Full Plate brasserie bar sits beneath a broad pale awning next to dense planting. A low timber counter is set back from the terrace’s paving, with water visible through the rail to one side."
+  },
+  {
+    "id": "bar-094",
+    "name": "Grand Majestic Lobby Bar",
+    "slug": "grand-majestic-lobby-bar-bar-094",
+    "evidence": "gta6-bar-094.webp",
+    "description": "Grand Majestic’s lobby counter has a bright stone front under a dark wall of bottles. Burgundy chairs face the low counter, which is framed by tall panels rather than open poolside columns."
+  },
+  {
+    "id": "bar-095",
+    "name": "Tequesta East Bar",
+    "slug": "tequesta-east-bar-bar-095",
+    "evidence": "gta6-bar-095.webp",
+    "description": "The Tequesta East bar is a small, free-standing timber kiosk between the buildings. A flat canopy projects over the pavement and chalkboards stand by the counter, next to the hedge."
+  },
+  {
+    "id": "bar-096",
+    "name": "Beach Club Cafe",
+    "slug": "beach-club-cafe-bar-096",
+    "evidence": "gta6-bar-096.webp",
+    "description": "At Beach Club Cafe, the short counter sits in the middle of a glass-fronted room rather than along the wall. Tall stools face it, with daylight from the waterside exit visible on both sides."
+  },
+  {
+    "id": "bar-097",
+    "name": "Vice Rowing Club Bar",
+    "slug": "vice-rowing-club-bar-bar-097",
+    "evidence": "gta6-bar-097.webp",
+    "description": "The Vice Rowing Club’s yellow building is marked above a pair of tall grey roller doors. Use the railing and banner on the upper deck as the bar landmark; the roller shutters are not the customer entrance."
+  },
+  {
+    "id": "bar-098",
+    "name": "Mojito Mae's",
+    "slug": "mojito-mae-s-bar-098",
+    "evidence": "gta6-bar-098.webp",
+    "description": "Mojito Mae’s carved sign hangs from an upper wooden balcony next to a blue-and-white surfboard. From the pavement, look above the plain vertical boards rather than for a shop window at ground level."
+  },
+  {
+    "id": "bar-099",
+    "name": "Tipsy Palms Beach Bar",
+    "slug": "tipsy-palms-beach-bar-bar-099",
+    "evidence": "gta6-bar-099.webp",
+    "description": "Tipsy Palms is a freestanding shelter on a short paved walk through the grass. The roof sign faces the approach, with an open counter visible between the posts and palms behind it."
+  },
+  {
+    "id": "bar-100",
+    "name": "Brandy Carmine Hotel Bar",
+    "slug": "brandy-carmine-hotel-bar-bar-100",
+    "evidence": "gta6-bar-100.webp",
+    "description": "Across the Brandy Carmine pool, the bar is in the white, square-framed pavilion between the hotel wings. Its blue canopy and adjacent green parasols separate it from the walls of rooms behind."
+  },
+  {
+    "id": "bar-101",
+    "name": "Crystal Beach Club Outdoor Bar",
+    "slug": "crystal-beach-club-outdoor-bar-bar-101",
+    "evidence": "gta6-bar-101.webp",
+    "description": "The Crystal courtyard is signed across a broad pale wall behind two blue outdoor chairs. The bar is under the orange shade sails to the left of the sign, rather than across the strip of lawn."
+  },
+  {
+    "id": "bar-102",
+    "name": "The Atoll",
+    "slug": "the-atoll-bar-102",
+    "evidence": "gta6-bar-102.webp",
+    "description": "The Atoll’s name is set into the raised rectangular panel over the pale facade. At the front, wide light planters and a low wall define the terrace below the dark horizontal windows."
+  },
+  {
+    "id": "bar-103",
+    "name": "Fin & Farm Bar",
+    "slug": "fin-farm-bar-bar-103",
+    "evidence": "gta6-bar-103.webp",
+    "description": "Fin & Farm’s entrance is at the head of a short set of terracotta steps under a rounded black canopy. The big circular window in the upper gable makes the building easy to pick out from the road."
+  },
+  {
+    "id": "bar-106",
+    "name": "Voodoo Tiki",
+    "slug": "voodoo-tiki-bar-106",
+    "evidence": "gta6-bar-106.webp",
+    "description": "Voodoo Tiki’s counter sits between painted tiki faces under a row of little yellow lanterns. The pink-and-green name is just above the bottle racks, facing the open seating deck."
+  },
+  {
+    "id": "bar-107",
+    "name": "Ambrosia Raceway Park Bar",
+    "slug": "ambrosia-raceway-park-bar-bar-107",
+    "evidence": "gta6-bar-107.webp",
+    "description": "At Ambrosia Raceway Park, look below the grandstand walkway for the separate BAR lettering. Two pale yellow triangular shades cover the outdoor rail and table space in front of it."
+  },
+  {
+    "id": "bar-111",
+    "name": "Golden Sands Poolside Bar",
+    "slug": "golden-sands-poolside-bar-bar-111",
+    "evidence": "gta6-bar-111.webp",
+    "description": "The Golden Sands poolside bar is behind the heavy white columns at the edge of the deck. A big portable fan and low timber lounge seats face the counter window; the swimming pool lies to the side."
+  },
+  {
+    "id": "bar-112",
+    "name": "Paradise Wines Vineyard Bar",
+    "slug": "paradise-wines-vineyard-bar-bar-112",
+    "evidence": "gta6-bar-112.webp",
+    "description": "Paradise Wines sits below the vineyard rows at a bend in the hillside road. Look from the main parking area for the central shingled tower and connected long-roofed buildings; the photo does not show bar service."
+  },
+  {
+    "id": "bar-113",
+    "name": "Thrillbilly Mud Club Drinks Tent",
+    "slug": "thrillbilly-mud-club-drinks-tent-bar-113",
+    "evidence": "gta6-bar-113.webp",
+    "description": "The Thrillbilly drinks tent is the small green canopy beside the vertical BEER flag. Bottles sit on portable folding tables over stacked cases, unlike the long fixed counter in the larger shelter."
+  },
+  {
+    "id": "bar-114",
+    "name": "Thrillbilly Mud Club Bar",
+    "slug": "thrillbilly-mud-club-bar-bar-114",
+    "evidence": "gta6-bar-114.webp",
+    "description": "The main Thrillbilly bar is under a wider roof with rectangular gaps along its rim. Long serving tables and coolers stretch in front of the earth bank; it is separate from the little flag-marked drinks tent."
+  },
+  {
+    "id": "bar-116",
+    "name": "The Steel Drop",
+    "slug": "the-steel-drop-bar-116",
+    "evidence": "gta6-bar-116.webp",
+    "description": "The Steel Drop fronts a rough parking area with motorcycles in the reference. From there, steps and a low fence lead to the raised patio, where the light strings run toward the red timber building."
+  },
+  {
+    "id": "bar-117",
+    "name": "Anakala Sam's",
+    "slug": "anakala-sam-s-bar-117",
+    "evidence": "gta6-bar-117.webp",
+    "description": "Anakala Sam’s covered terrace projects toward the water above a low stone bank. The open seating is behind a red-and-blue rail, with a large sign fixed to the wood-sided building to the right."
+  },
+  {
+    "id": "bar-118",
+    "name": "La Cabine",
+    "slug": "la-cabine-bar-118",
+    "evidence": "gta6-bar-118.webp",
+    "description": "La Cabine’s counter stretches under a slatted terrace ceiling. The bold black-and-white key pattern is built into the counter front, making it visible even where the glass and bottles blend into the shadows."
+  },
+  {
+    "id": "bar-119",
+    "name": "La Villette Poolside Bar",
+    "slug": "la-villette-poolside-bar-bar-119",
+    "evidence": "gta6-bar-119.webp",
+    "description": "La Villette’s poolside counter is long and grey beneath the solid overhang. Pale stools and a full strip of window shelving run beside the tiled terrace, unlike the wood counter shaded by a canopy on the roof."
+  },
+  {
+    "id": "bar-120",
+    "name": "High Tide Hotel Restaurant",
+    "slug": "high-tide-hotel-restaurant-bar-120",
+    "evidence": "gta6-bar-120.webp",
+    "description": "The High Tide restaurant uses small round timber tables behind a row of square columns. Hanging plants and a teal floor stripe mark the dining deck, separate from the hotel’s pair of bars."
+  },
+  {
+    "id": "bar-121",
+    "name": "Hamilton Hotel Rooftop Bar",
+    "slug": "hamilton-hotel-rooftop-bar-bar-121",
+    "evidence": "gta6-bar-121.webp",
+    "description": "The Hamilton rooftop bar is a dark wooden kiosk framed by white posts. Look for its striped shade roof and tan stools set on the decking, with palm fronds visible past the opening."
+  },
+  {
+    "id": "bar-122",
+    "name": "Calique Rooftop Pool Bar",
+    "slug": "calique-rooftop-pool-bar-bar-122",
+    "evidence": "gta6-bar-122.webp",
+    "description": "Calique’s pool-level rooftop counter is low and white next to a large cylindrical structure. It faces the open skyline rather than the round wall openings behind the darker rooftop bar."
+  },
+  {
+    "id": "bar-123",
+    "name": "Cirque de Cuisine",
+    "slug": "cirque-de-cuisine-bar-123",
+    "evidence": "gta6-bar-123.webp",
+    "description": "Cirque de Cuisine wraps a round counter in a pink awning, with matching fabric suspended across the courtyard overhead. A short stair climbs from the patterned seating area to the curved platform."
+  },
+  {
+    "id": "bar-124",
+    "name": "Pink Deck Bar",
+    "slug": "pink-deck-bar-bar-124",
+    "evidence": "gta6-bar-124.webp",
+    "description": "Inside Pink Deck Bar, the easiest cue in the dim room is the amber-lit strip along the counter down the steps. Tall stools sit on the lower tiled floor, beneath the separate glows from the bottle wall and lamp clusters."
+  },
+  {
+    "id": "bar-125",
+    "name": "Poppin' Caps",
+    "slug": "poppin-caps-bar-125",
+    "evidence": "gta6-bar-125.webp",
+    "description": "Poppin’ Caps has a rectangular hatch in a square pale kiosk. A circular motif is fixed high on the side by the window, and the spare round tables sit directly on the terrace outside it."
+  },
+  {
+    "id": "bar-126",
+    "name": "The Sumerian Poolside Bar",
+    "slug": "the-sumerian-poolside-bar-bar-126",
+    "evidence": "gta6-bar-126.webp",
+    "description": "The Sumerian’s bar is recessed behind a wide round column by the deck. Three pale stools face the long deep-brown counter, with geometric shelving and bottle silhouettes against the rear wall."
+  },
+  {
+    "id": "bar-127",
+    "name": "Romeo Cole Cocktail Hut",
+    "slug": "romeo-cole-cocktail-hut-bar-127",
+    "evidence": "gta6-bar-127.webp",
+    "description": "The Romeo Cole cocktail hut is a small timber serving window with a large star between ROMEO and COLE. The horizontal slats directly behind the bartender are a useful check against the longer restaurant counter."
+  },
+  {
+    "id": "bar-128",
+    "name": "Romeo Cole Restaurant Bar",
+    "slug": "romeo-cole-restaurant-bar-bar-128",
+    "evidence": "gta6-bar-128.webp",
+    "description": "The Romeo Cole restaurant counter has a layered stone-look front with white rounded stools, rather than the hut’s branded timber front. A tree trunk at the terrace edge interrupts the view from the walkway."
+  },
+  {
+    "id": "bar-129",
+    "name": "Janus Bar",
+    "slug": "janus-bar-bar-129",
+    "evidence": "gta6-bar-129.webp",
+    "description": "At Janus, follow the sign on the tall wall beside the circular overhang. The umbrella silhouettes above the smaller building and the low white seating walls help locate the terrace in the dim approach."
+  },
+  {
+    "id": "bar-130",
+    "name": "Barra Rosa Pool Bar",
+    "slug": "barra-rosa-pool-bar-bar-130",
+    "evidence": "gta6-bar-130.webp",
+    "description": "Barra Rosa’s pool bar has a long rounded timber counter beneath a line of white round lanterns. Its arched wall recesses are part of the building, distinguishing this location from the nearby movable drinks cart."
+  },
+  {
+    "id": "bar-131",
+    "name": "Acai Dreams Rooftop Pool Bar",
+    "slug": "acai-dreams-rooftop-pool-bar-bar-131",
+    "evidence": "gta6-bar-131.webp",
+    "description": "The Açaí Dreams pool bar is behind the rooftop rectangle of water, beneath a broad dark overhang. The big script sign against planted greenery is visible across the deck between the sculptural curved shades."
+  },
+  {
+    "id": "bar-132",
+    "name": "Acai Dreams VIP Bar",
+    "slug": "acai-dreams-vip-bar-bar-132",
+    "evidence": "gta6-bar-132.webp",
+    "description": "The Açaí Dreams VIP interior has a curved standalone counter against a saturated green wall. Pendant globes and the high pale ceiling distinguish it from the long dark pendant bar and the glass-railed balcony."
+  },
+  {
+    "id": "bar-134",
+    "name": "Monezza Heights Deck Bar",
+    "slug": "monezza-heights-deck-bar-bar-134",
+    "evidence": "gta6-bar-134.webp",
+    "description": "Monezza Heights’ deck bar is tucked beneath a concrete ceiling, beyond the upright potted plants. The lounge screen and curved pale counter sit inside the shade while the brighter garden is visible through the bay at the rear."
+  },
+  {
+    "id": "bar-135",
+    "name": "Peacock Bay North Rooftop Bar",
+    "slug": "peacock-bay-north-rooftop-bar-bar-135",
+    "evidence": "gta6-bar-135.webp",
+    "description": "The Peacock Bay North rooftop counter sits on pale boards beside a sheltered pool. A screen of vertical timber slats opens to the city; the serving area is not the orange-awning terrace at the South Tower."
+  },
+  {
+    "id": "bar-136",
+    "name": "The Rusty Anchor Outdoor Bar",
+    "slug": "the-rusty-anchor-outdoor-bar-bar-136",
+    "evidence": "gta6-bar-136.webp",
+    "description": "The Rusty Anchor outdoor counter glows along its timber face at night. The varnished planked deck and low canopy lights sit just beyond the door to the inside room."
+  },
+  {
+    "id": "bar-137",
+    "name": "Tiki Touchdown",
+    "slug": "tiki-touchdown-bar-137",
+    "evidence": "gta6-bar-137.webp",
+    "description": "Tiki Touchdown has a low thatched counter pavilion beside the water. In the dusk reference, orange parasols on the open deck are visible beyond the roof toward the shoreline."
+  },
+  {
+    "id": "cafe-takeout-001",
+    "name": "Blend Coffee House",
+    "slug": "blend-coffee-house-cafe-takeout-001",
+    "evidence": "gta6-cafe-takeout-001.webp",
+    "description": "Blend Coffee House presents its pastries on a pale island immediately inside the room. One wall is lined in dark tiles and the round pendant lights drop in a row over the island."
+  },
+  {
+    "id": "cafe-takeout-002",
+    "name": "Los Bollos - Peacock Bay",
+    "slug": "los-bollos-peacock-bay-cafe-takeout-002",
+    "evidence": "gta6-cafe-takeout-002.webp",
+    "description": "At Peacock Bay’s Los Bollos, red letters on a pale wall face away from the patterned tiles. The two matching red dome lamps above the timber counter make the little shop easy to recognise from inside."
+  },
+  {
+    "id": "cafe-takeout-003",
+    "name": "Reggie's Family Soul Food",
+    "slug": "reggie-s-family-soul-food-cafe-takeout-003",
+    "evidence": "gta6-cafe-takeout-003.webp",
+    "description": "Reggie’s is at the corner of the single-storey sandstone-coloured block. Look past the rental notices for the black restaurant sign above the recessed corner door, next to the crossing."
+  },
+  {
+    "id": "cafe-takeout-004",
+    "name": "The Cherry Popper",
+    "slug": "the-cherry-popper-cafe-takeout-004",
+    "evidence": "gta6-cafe-takeout-004.webp",
+    "description": "The Watson Bay Cherry Popper building has a white dome with a red cherry on top. The round counter frontage and scalloped red-and-white band below the dome identify this stand even from the parking bays."
+  },
+  {
+    "id": "cafe-takeout-006",
+    "name": "Carla's Pantry",
+    "slug": "carla-s-pantry-cafe-takeout-006",
+    "evidence": "gta6-cafe-takeout-006.webp",
+    "description": "Carla’s Pantry is marked on the upper timber balcony, above a different business’s picture-framing sign. Look up to the covered porch and pale rail before choosing which storefront to approach."
+  },
+  {
+    "id": "cafe-takeout-007",
+    "name": "Valentín's Cuban Cuisine",
+    "slug": "valent-n-s-cuban-cuisine-cafe-takeout-007",
+    "evidence": "gta6-cafe-takeout-007.webp",
+    "description": "Valentin’s Cuban Cuisine is the middle shop in a three-bay arcade. Its name is above the deeply shaded centre opening, between the separate signs for the adjacent tenants."
+  },
+  {
+    "id": "cafe-takeout-009",
+    "name": "Grassrivers Cafe & Deli",
+    "slug": "grassrivers-cafe-deli-cafe-takeout-009",
+    "evidence": "gta6-cafe-takeout-009.webp",
+    "description": "Grassrivers Cafe & Deli is in the blue-green two-storey block set back from the road. Look between the side staircase and the tall roadside sign for the little ground-floor porch."
+  },
+  {
+    "id": "cafe-takeout-011",
+    "name": "Shrimp & Save",
+    "slug": "shrimp-save-cafe-takeout-011",
+    "evidence": "gta6-cafe-takeout-011.webp",
+    "description": "The Shrimp & Save entrance is beneath a cluster of red gables and its oversized illuminated sign. The large shrimp figures in front of the lettering make it visible well after dark."
+  },
+  {
+    "id": "cafe-takeout-013",
+    "name": "The Chomp Stop",
+    "slug": "the-chomp-stop-cafe-takeout-013",
+    "evidence": "gta6-cafe-takeout-013.webp",
+    "description": "The Chomp Stop is set in a dark freestanding timber bay. At night, look for the small pool of light around the counter and the green pavement board, not the unlit wall behind it."
+  },
+  {
+    "id": "cafe-takeout-014",
+    "name": "Kowaachobee Cafe & Bar",
+    "slug": "kowaachobee-cafe-bar-cafe-takeout-014",
+    "evidence": "gta6-cafe-takeout-014.webp",
+    "description": "Kowaachobee Cafe & Bar is in a rustic low building with the full name on its central pointed gable. The outdoor benches and freestanding menu boards run along the dirt approach beneath the trees."
+  },
+  {
+    "id": "cafe-takeout-015",
+    "name": "Galina Ballet Opera House Deli",
+    "slug": "galina-ballet-opera-house-deli-cafe-takeout-015",
+    "evidence": "gta6-cafe-takeout-015.webp",
+    "description": "The Galina Ballet Opera House deli is a compact counter on the bright blue-speckled lobby floor. Look for the long board high on the white wall and the tall indoor tree in the deep planter beside it."
+  },
+  {
+    "id": "cafe-takeout-016",
+    "name": "Pizza Pete",
+    "slug": "pizza-pete-cafe-takeout-016",
+    "evidence": "gta6-cafe-takeout-016.webp",
+    "description": "Only part of Pizza Pete’s lettering is visible above the entrance in this reference. The dark glazed door sits beneath a shallow metal shade, half screened from the approaching pavement by a large shrub."
+  },
+  {
+    "id": "cafe-takeout-018",
+    "name": "Bump & Grind Coffee",
+    "slug": "bump-grind-coffee-cafe-takeout-018",
+    "evidence": "gta6-cafe-takeout-018.webp",
+    "description": "Bump & Grind has a yellow band over the doors and a round mark on its front glass. At night, the lit stone panels frame the entrance; the black security grille is on the adjacent bay."
+  },
+  {
+    "id": "cafe-takeout-019",
+    "name": "La Madre Cafeteria",
+    "slug": "la-madre-cafeteria-cafe-takeout-019",
+    "evidence": "gta6-cafe-takeout-019.webp",
+    "description": "La Madre Cafeteria is easiest to spot at night by the yellow glow on its large CAFETERIA letters above a red awning. The lighted single door separates the two barred windows."
+  },
+  {
+    "id": "cafe-takeout-020",
+    "name": "Aletha's Panaderia Y Cafeteria",
+    "slug": "aletha-s-panaderia-y-cafeteria-cafe-takeout-020",
+    "evidence": "gta6-cafe-takeout-020.webp",
+    "description": "Aletha’s opens to the pavement as one wide serving bay beneath a weathered banner. The bright tiled area and small metal tables stand out at night beside the green bin."
+  },
+  {
+    "id": "cafe-takeout-021",
+    "name": "Cuban Food Counter",
+    "slug": "cuban-food-counter-cafe-takeout-021",
+    "evidence": "gta6-cafe-takeout-021.webp",
+    "description": "The Cuban Food Counter sits at the corner of a paved indoor passage beside a sign for Pizza Cubana. A small glass case and standing customers identify the counter rather than the longer shuttered frontage."
+  },
+  {
+    "id": "cafe-takeout-023",
+    "name": "VIVI's Vegan Deli & Bakery",
+    "slug": "vivi-s-vegan-deli-bakery-cafe-takeout-023",
+    "evidence": "gta6-cafe-takeout-023.webp",
+    "description": "Vivi’s has dark glass doors with the shop name repeated on both panes. The pink heading is above the opening between brick pillars, with flowers beside the little white terrace table."
+  },
+  {
+    "id": "cafe-takeout-024",
+    "name": "Volcano Coffee Co. - Capri",
+    "slug": "volcano-coffee-co-capri-cafe-takeout-024",
+    "evidence": "gta6-cafe-takeout-024.webp",
+    "description": "The Capri Volcano Coffee Co. is in a pale stone street wall. Its name and small emblem sit above the central black doorway, with a pair of narrow fenced seating areas and dark awnings beside it."
+  },
+  {
+    "id": "cafe-takeout-025",
+    "name": "Mezzasega Espresso - Capri",
+    "slug": "mezzasega-espresso-capri-cafe-takeout-025",
+    "evidence": "gta6-cafe-takeout-025.webp",
+    "description": "At Capri, Mezzasega’s red awning gives the clearest clue along the pale shop wall. The outside tables are hidden in part by low planting and the matching red parasol."
+  },
+  {
+    "id": "cafe-takeout-027",
+    "name": "Brewtiful Coffee Co. - Capri",
+    "slug": "brewtiful-coffee-co-capri-cafe-takeout-027",
+    "evidence": "gta6-cafe-takeout-027.webp",
+    "description": "Brewtiful in Capri sits up a shallow flight of broad steps. The black lettering and striped black-and-white awning stretch across the building, directly above the large glass shopfront."
+  },
+  {
+    "id": "cafe-takeout-028",
+    "name": "Aleja's Cafe",
+    "slug": "aleja-s-cafe-cafe-takeout-028",
+    "evidence": "gta6-cafe-takeout-028.webp",
+    "description": "Aleja’s has a pale turquoise shopfront partly screened by a palm and a little square awning on the pavement. The rectangular sign sits over a separate green shade and the serving window."
+  },
+  {
+    "id": "cafe-takeout-030",
+    "name": "Rosita's Cuban Cafe",
+    "slug": "rosita-s-cuban-cafe-cafe-takeout-030",
+    "evidence": "gta6-cafe-takeout-030.webp",
+    "description": "Rosita’s name faces the car park from a yellow upper balcony. The serving door and windows are tucked under the balcony’s dark shadow, beside the neighbouring storefront rather than a separate building."
+  },
+  {
+    "id": "cafe-takeout-031",
+    "name": "Safia Restaurant",
+    "slug": "safia-restaurant-cafe-takeout-031",
+    "evidence": "gta6-cafe-takeout-031.webp",
+    "description": "Safia Restaurant shares a terracotta-roofed row with a barber. The dark lettering on the roof fascia and the small pavement table group mark the restaurant beside the striped barber entrance."
+  },
+  {
+    "id": "cafe-takeout-038",
+    "name": "Volcano Coffee Co. - Downtown",
+    "slug": "volcano-coffee-co-downtown-cafe-takeout-038",
+    "evidence": "gta6-cafe-takeout-038.webp",
+    "description": "The Downtown Volcano branch is set into a tall glass building between two painted round columns. Look for the gold emblem over the black double doors between raised planters, rather than Capri’s smaller stone frontage."
+  },
+  {
+    "id": "cafe-takeout-041",
+    "name": "Mamma Cita's Cafe - Tequesta",
+    "slug": "mamma-cita-s-cafe-tequesta-cafe-takeout-041",
+    "evidence": "gta6-cafe-takeout-041.webp",
+    "description": "Mamma Cita’s sits in the middle bay of a peach-coloured colonnade. The small green sign above the recessed serving opening faces the plaza, partly screened by trees and planters."
+  },
+  {
+    "id": "cafe-takeout-042",
+    "name": "Tasty Temaki - Tequesta",
+    "slug": "tasty-temaki-tequesta-cafe-takeout-042",
+    "evidence": "gta6-cafe-takeout-042.webp",
+    "description": "At Tasty Temaki, two salmon-coloured awnings sit under the lettering on a pale green wall. The low tables and narrow door sit inside the covered walk, next to a different purple awning."
+  },
+  {
+    "id": "cafe-takeout-043",
+    "name": "Spin-Itch! - Tequesta",
+    "slug": "spin-itch-tequesta-cafe-takeout-043",
+    "evidence": "gta6-cafe-takeout-043.webp",
+    "description": "The Tequesta Spin-Itch! branch opens behind bright green frontage under a broad arcade. Its small circular mark is high above the dark doors, opposite the terrace chairs and low shade trees."
+  }
+]
