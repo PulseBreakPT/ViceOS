@@ -1,3 +1,4 @@
+import { entityOfficialGallery, entityOfficialImage, mergeOfficialGallery } from "@/lib/officialMedia";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
@@ -77,7 +78,8 @@ export default function Detail({ route, category, slug, dynamic }) {
     `/catalog/${category}/${encodeURIComponent(slug)}?spoilers=${prefs.spoilers}`,
     { keepPreviousData: false },
   );
-  const e = data?.entity?.slug === slug && data.entity.category === category ? data.entity : null;
+  const rawEntity = data?.entity?.slug === slug && data.entity.category === category ? data.entity : null;
+  const e = rawEntity ? {...rawEntity, image: entityOfficialImage(rawEntity)} : null;
   usePage(e ? (dynamic ? e.name : route.title) : null, e?.extra?.theme || route.theme);
   const home = dynamic ? route.path : catalogPath(category);
 
@@ -102,7 +104,7 @@ export default function Detail({ route, category, slug, dynamic }) {
 
   if (category === "characters" && !e.masked) {
     const record = orderCategoryRecord(data.record, category);
-    const images = e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [];
+    const images = mergeOfficialGallery(e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [], entityOfficialGallery(e));
     const sections = (record?.sections || []).filter(s => prefs.spoilers || !s.spoiler).map(s => ({ ...s, blocks: s.blocks.filter(b => b.t === "p") })).filter(s => s.blocks.length);
     const relations = new Map();
     if (prefs.spoilers) {
@@ -293,6 +295,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
       </section>
     )}
+    {category === "locations" && !e.masked && entityOfficialGallery(e).length > 0 && <section className="grid gap-3" aria-label="Official location gallery"><h2 className="h3">Official screenshots</h2><Gallery images={mergeOfficialGallery([], entityOfficialGallery(e)).filter(im => !rec?.gallery?.some(g => rs(g.src, 960) === rs(im.src, 960)))} id="location-local-gallery" /><p className="xs mute">Images © Rockstar Games</p></section>}
     {cover && <div className="card"><div className="card__media aspect-[16/10]"><Img src={e.image} w={1280} alt={e.name} className="absolute inset-0 w-full h-full object-contain" /></div></div>}
     {leadBlock && block}
     {weapon && hasStats && (
