@@ -1,25 +1,76 @@
 {
   "path": "/guides/saving",
   "title": "Saving",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Make a free-roam save, understand why the option can be disabled, and keep a fallback before loading an older file.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Make a manual save in free roam",
+      "status": "community",
+      "body": [
+        "Outside an active mission, press Options on PS5 or Menu on Xbox to pause. Open Game, select Save Game and choose a slot. To return to a manual file, use Load Game from the same Game menu.",
+        "The launch playthroughs show 15 manual slots. Keep at least one separate from your rotating recent saves so an older checkpoint stays easy to find."
+      ],
+      "links": [
+        [
+          "PowerPyx · free-roam saves and autosave",
+          "https://www.powerpyx.com/gta-6-how-to-save"
+        ],
+        [
+          "PC Gamer · manual saves",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-save-game/"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "If Save Game is greyed out",
+      "status": "community",
+      "body": [
+        "PowerPyx observed that the option is usually disabled while a mission is active. Finish the current mission and return to normal free roam before trying again. PC Gamer also found that using cheats can disable saving for that session."
+      ],
+      "links": [
+        [
+          "PowerPyx · free-roam saves and autosave",
+          "https://www.powerpyx.com/gta-6-how-to-save"
+        ],
+        [
+          "Cheat conditions",
+          "/cheats"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Do not rely on the sole autosave",
+      "status": "community",
+      "body": [
+        "The launch build keeps one autosave. Loading an older manual file can replace it. Before going back, make a manual save of your current progress in a different slot while the option is available.",
+        "Rockstar listed an autosave fix in its November 23 launch notes. If saving still behaves unexpectedly, check the installed game update separately from checking which slot you selected."
+      ],
+      "links": [
+        [
+          "PowerPyx · free-roam saves and autosave",
+          "https://www.powerpyx.com/gta-6-how-to-save"
+        ],
+        [
+          "Rockstar Support · November 23 launch fixes",
+          "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "PowerPyx · free-roam saves and autosave",
+      "url": "https://www.powerpyx.com/gta-6-how-to-save"
+    },
+    {
+      "name": "PC Gamer · manual saves",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-save-game/"
+    },
+    {
+      "name": "Rockstar Support · November 23 launch fixes",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    }
+  ]
 }

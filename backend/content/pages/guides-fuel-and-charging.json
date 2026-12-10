@@ -1,0 +1,85 @@
+{
+  "path": "/guides/fuel-and-charging",
+  "title": "Fuel, Charging and Repairs",
+  "summary": "Choose the right stop for your vehicle, recognise the two service prompts and check the price before paying.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Petrol: stop close enough to open Services",
+      "status": "community",
+      "body": [
+        "In the game, look for a pump icon and pull into a bay beside the pump. If Services does not appear, move closer to the pump rather than to the convenience-store doors. The menu shows the price next to Refuel.",
+        "Select Refuel and follow the hold prompt shown on screen. When the character puts the nozzle back, the interaction returns you to the vehicle."
+      ],
+      "links": [
+        [
+          "PC Gamer · first-hand fuel, charging and repair",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/"
+        ]
+      ]
+    },
+    {
+      "heading": "Electric: use a marked charging bay",
+      "status": "community",
+      "body": [
+        "Pull up beside a charging post and wait for Charge Vehicle. A release-day playtest showed the station display filling the battery to 100 percent after confirming the service. Check the amount shown in your game instead of budgeting around a screenshot from a different vehicle.",
+        "If a pin looks empty from the street, check the parking level and the side of the building. A normal car can be parked in a marked charger bay. At the power plant, the north fence row and the three southern-lot points are separate map references."
+      ],
+      "links": [
+        [
+          "Covered car park example",
+          "/map?pin=ev-charger-044"
+        ],
+        [
+          "Power plant north row",
+          "/map?pin=ev-charger-077"
+        ],
+        [
+          "All Things How · in-game charging prompt",
+          "https://allthings.how/gta-6-gas-station-locations/"
+        ],
+        [
+          "Electrek · electric traffic and charger observations",
+          "https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/"
+        ]
+      ]
+    },
+    {
+      "heading": "Repair is a different service",
+      "status": "community",
+      "body": [
+        "At a petrol pump, select Repair in Services rather than Refuel when the car is damaged. PC Gamer observed that the repair charge depended on the damage; it is not the price of filling the tank.",
+        "The ViceOS map marks charging locations, not live bay availability or a definitive count for every game version."
+      ],
+      "links": [
+        [
+          "PC Gamer · first-hand fuel, charging and repair",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/"
+        ],
+        [
+          "Coil Raiden dossier",
+          "/garage/vehicles/coil-raiden"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PC Gamer · first-hand fuel, charging and repair",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/"
+    },
+    {
+      "name": "All Things How · in-game charging prompt",
+      "url": "https://allthings.how/gta-6-gas-station-locations/"
+    },
+    {
+      "name": "Electrek · electric traffic and charger observations",
+      "url": "https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/"
+    },
+    {
+      "name": "Open GTA 6 Map · charging reference frames",
+      "url": "https://github.com/fbritoferreira/gta6/tree/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots"
+    }
+  ]
+}
