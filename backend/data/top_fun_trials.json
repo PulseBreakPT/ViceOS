@@ -1,0 +1,366 @@
+[
+  {
+    "venue": "Hamlet",
+    "courses": [
+      {
+        "id": "drone-race-040",
+        "name": "Deep Roots",
+        "map_name": "Top Fun Drones - Deep Roots",
+        "par": "1:31",
+        "video_seconds": 6
+      },
+      {
+        "id": "drone-race-041",
+        "name": "Power Station South",
+        "map_name": "Top Fun Drones - Power Station South",
+        "par": "1:26",
+        "video_seconds": 104
+      },
+      {
+        "id": "drone-race-042",
+        "name": "Power Station North",
+        "map_name": "Top Fun Drones - Power Station North",
+        "par": "2:04",
+        "video_seconds": 196
+      }
+    ]
+  },
+  {
+    "venue": "Watson Bay",
+    "courses": [
+      {
+        "id": "drone-race-039",
+        "name": "Leonida RC Raceway",
+        "map_name": "Top Fun Drones - Leonida RC Raceway",
+        "par": "1:27",
+        "video_seconds": 356
+      },
+      {
+        "id": "drone-race-038",
+        "name": "Watson Bay",
+        "map_name": "Top Fun Drones - Watson Bay",
+        "par": "1:34",
+        "video_seconds": 444
+      },
+      {
+        "id": "drone-race-037",
+        "name": "Marshland Animal Park",
+        "map_name": "Top Fun Drones - Marshland Animal Park",
+        "par": "1:17",
+        "video_seconds": 544
+      }
+    ]
+  },
+  {
+    "venue": "Capri",
+    "courses": [
+      {
+        "id": "drone-race-030",
+        "name": "Capri Train Station",
+        "map_name": "Top Fun Drones - Capri Train Station",
+        "par": "1:50",
+        "video_seconds": 636
+      },
+      {
+        "id": "drone-race-029",
+        "name": "Ravella Drive",
+        "map_name": "Top Fun Drones - Ravella Drive",
+        "par": "1:51",
+        "video_seconds": 745
+      },
+      {
+        "id": "drone-race-028",
+        "name": "Capri Lake",
+        "map_name": "Top Fun Drones - Capri Lake",
+        "par": "2:01",
+        "video_seconds": 860
+      }
+    ]
+  },
+  {
+    "venue": "Buckskin Swamp",
+    "courses": [
+      {
+        "id": "drone-race-024",
+        "name": "Kowaachobee Village",
+        "map_name": "Top Fun Drones - Kowaachobee Village",
+        "par": "1:24",
+        "video_seconds": 1013
+      },
+      {
+        "id": "drone-race-023",
+        "name": "Swampy Sal’s Safari Park",
+        "map_name": "Top Fun Drones - Swampy Sal's Safari Park",
+        "par": "1:40",
+        "video_seconds": 1102
+      },
+      {
+        "id": "drone-race-022",
+        "name": "Camp Moonflower",
+        "map_name": "Top Fun Drones - Camp Moonflower",
+        "par": "1:48",
+        "video_seconds": 1209
+      }
+    ]
+  },
+  {
+    "venue": "Balsero",
+    "courses": [
+      {
+        "id": "drone-race-027",
+        "name": "Navitrak",
+        "map_name": "Top Fun Drones - Navitrak",
+        "par": "1:29",
+        "video_seconds": 1344
+      },
+      {
+        "id": "drone-race-026",
+        "name": "Apollo Aggregates",
+        "map_name": "Top Fun Drones - Apollo Aggregates",
+        "par": "1:27",
+        "video_seconds": 1436
+      },
+      {
+        "id": "drone-race-025",
+        "name": "Tisha-Wocka Flea Market",
+        "map_name": "Top Fun Drones - Tisha-Wocka Flea Market",
+        "par": "1:08",
+        "video_seconds": 1530
+      }
+    ]
+  },
+  {
+    "venue": "Downtown",
+    "courses": [
+      {
+        "id": "drone-race-033",
+        "name": "Future Leonida Art Museum",
+        "map_name": "Top Fun Drones - Future Leonida Art Museum",
+        "par": "1:47",
+        "video_seconds": 1638
+      },
+      {
+        "id": "drone-race-032",
+        "name": "Shoreline Market",
+        "map_name": "Top Fun Drones - Shoreline Market",
+        "par": "2:01",
+        "video_seconds": 1745
+      },
+      {
+        "id": "drone-race-031",
+        "name": "Wildland Zoo",
+        "map_name": "Top Fun Drones - Wildland Zoo",
+        "par": "1:30",
+        "video_seconds": 1874
+      }
+    ]
+  },
+  {
+    "venue": "Dalton Island",
+    "courses": [
+      {
+        "id": "drone-race-036",
+        "name": "Avarice Petroleum",
+        "map_name": "Top Fun Drones - Avarice Petroleum",
+        "par": "1:53",
+        "video_seconds": 1986
+      },
+      {
+        "id": "drone-race-035",
+        "name": "The Jamaica",
+        "map_name": "Top Fun Drones - The Jamaica",
+        "par": "1:16",
+        "video_seconds": 2099
+      },
+      {
+        "id": "drone-race-034",
+        "name": "Ivory Towers",
+        "map_name": "Top Fun Drones - Ivory Tower",
+        "par": "1:42",
+        "video_seconds": 2184
+      }
+    ]
+  },
+  {
+    "venue": "Vice Beach",
+    "courses": [
+      {
+        "id": "drone-race-021",
+        "name": "Leaf Links",
+        "map_name": "Top Fun Drones - Leaf Links",
+        "par": "1:30",
+        "video_seconds": 2324
+      },
+      {
+        "id": "drone-race-020",
+        "name": "Vice Regal Hotel",
+        "map_name": "Top Fun Drones - Vice Regal Hotel",
+        "par": "1:41",
+        "video_seconds": 2420
+      },
+      {
+        "id": "drone-race-019",
+        "name": "St. Vitus Medical Center",
+        "map_name": "Top Fun Drones - St. Vitus Medical Center",
+        "par": "2:00",
+        "video_seconds": 2528
+      }
+    ]
+  },
+  {
+    "venue": "Waning Sands",
+    "courses": [
+      {
+        "id": "drone-race-015",
+        "name": "Hot Skidz",
+        "map_name": "Top Fun Drones - Hot Skidz",
+        "par": "1:39",
+        "video_seconds": 2668
+      },
+      {
+        "id": "drone-race-014",
+        "name": "Thundergolf",
+        "map_name": "Top Fun Drones - Thundergolf",
+        "par": "1:57",
+        "video_seconds": 2774
+      },
+      {
+        "id": "drone-race-013",
+        "name": "Evergreen Mall",
+        "map_name": "Top Fun Drones - Evergreen Mall",
+        "par": "1:52",
+        "video_seconds": 2894
+      }
+    ]
+  },
+  {
+    "venue": "Ambrosia",
+    "courses": [
+      {
+        "id": "drone-race-018",
+        "name": "Captain O’Malley Marina",
+        "map_name": "Top Fun Drones - Captain O'Malley Marina",
+        "par": "2:03",
+        "video_seconds": 3037
+      },
+      {
+        "id": "drone-race-017",
+        "name": "Allied Crystal",
+        "map_name": "Top Fun Drones - Allied Crystal",
+        "par": "2:02",
+        "video_seconds": 3166
+      },
+      {
+        "id": "drone-race-016",
+        "name": "Waste Transfer Services",
+        "map_name": "Top Fun Drones - Waste Transfer Services",
+        "par": "1:55",
+        "video_seconds": 3296
+      }
+    ]
+  },
+  {
+    "venue": "Port Gellhorn",
+    "courses": [
+      {
+        "id": "drone-race-012",
+        "name": "Manifest Canyon",
+        "map_name": "Top Fun Drones - Manifest Canyon",
+        "par": "1:28",
+        "video_seconds": 3448
+      },
+      {
+        "id": "drone-race-011",
+        "name": "Red Apple Orchard",
+        "map_name": "Top Fun Drones - Red Apple Orchard",
+        "par": "1:12",
+        "video_seconds": 3544
+      },
+      {
+        "id": "drone-race-010",
+        "name": "Port Gellhorn",
+        "map_name": "Top Fun Drones - Port Gellhorn",
+        "par": "1:39",
+        "video_seconds": 3624
+      }
+    ]
+  },
+  {
+    "venue": "Draper Island",
+    "courses": [
+      {
+        "id": "drone-race-009",
+        "name": "Draper Island Terminal",
+        "map_name": "Top Fun Drones - Draper Island Terminal",
+        "par": "1:49",
+        "video_seconds": 3753
+      },
+      {
+        "id": "drone-race-008",
+        "name": "Draper Refinery East",
+        "map_name": "Top Fun Drones - Draper Refinery East",
+        "par": "1:44",
+        "video_seconds": 3868
+      },
+      {
+        "id": "drone-race-007",
+        "name": "Draper Refinery West",
+        "map_name": "Top Fun Drones - Draper Refinery West",
+        "par": "1:51",
+        "video_seconds": 3979
+      }
+    ]
+  },
+  {
+    "venue": "Moreau Sawmill",
+    "courses": [
+      {
+        "id": "drone-race-001",
+        "name": "Abandoned Mining Pit",
+        "map_name": "Top Fun Drones - Abandoned Mining Pit",
+        "par": "1:03",
+        "video_seconds": 4111
+      },
+      {
+        "id": "drone-race-002",
+        "name": "Adler Creek",
+        "map_name": "Top Fun Drones - Adler Creek",
+        "par": "1:21",
+        "video_seconds": 4175
+      },
+      {
+        "id": "drone-race-003",
+        "name": "Macalister Gold Mine",
+        "map_name": "Top Fun Drones - MacAlister Gold Mine",
+        "par": "0:59",
+        "video_seconds": 4265
+      }
+    ]
+  },
+  {
+    "venue": "Millport",
+    "courses": [
+      {
+        "id": "drone-race-006",
+        "name": "Millport",
+        "map_name": "Top Fun Drones - Millport",
+        "par": "1:31",
+        "video_seconds": 4342
+      },
+      {
+        "id": "drone-race-005",
+        "name": "Rushwood Logging",
+        "map_name": "Top Fun Drones - Rushwood Logging",
+        "par": "2:08",
+        "video_seconds": 4436
+      },
+      {
+        "id": "drone-race-004",
+        "name": "Tallaloko Lakeside Resort",
+        "map_name": "Top Fun Drones - Tallaloko Lakeside Resort",
+        "par": "2:05",
+        "video_seconds": 4567
+      }
+    ]
+  }
+]

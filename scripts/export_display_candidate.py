@@ -80,6 +80,8 @@ def write_base(out):
     idx = {item["key"]: i for i, item in enumerate(meta["kinds"])}
     from underwater_discoveries import prepare_dives
     aliases = prepare_dives(pins)
+    from top_fun_trials import apply_top_fun_pins
+    apply_top_fun_pins(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -154,6 +156,8 @@ def prepare(out):
     add_field_editorial(dossiers)
     from underwater_discoveries import add_dive_sections
     add_dive_sections(dossiers)
+    from top_fun_trials import add_top_fun_editorial
+    add_top_fun_editorial(dossiers)
     write(out, "records", dossiers)
 
 
