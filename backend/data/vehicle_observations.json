@@ -1,0 +1,807 @@
+[
+  {
+    "id": "standout-vehicle-001",
+    "name": "Declasse Martha's Vamos",
+    "slug": "marthas-vamos",
+    "evidence": "gta6-standout-vehicle-001.webp",
+    "description": "Martha’s Vamos wears faded green paint under a dark, weathered bonnet. The thin bright trim around the side glass and plain black steel wheels are more reliable identifiers than the paint, which can read almost grey in shade."
+  },
+  {
+    "id": "standout-vehicle-002",
+    "name": "Del Perro Midsummer Erode",
+    "slug": "midsummer-erode",
+    "evidence": "gta6-standout-vehicle-002.webp",
+    "description": "The bright green Midsummer Erode is a mountain bike, not a road racer: look for the sloping frame, telescopic front fork and knobbly tyres. The green rims and handlebar grips carry the colour beyond the frame itself."
+  },
+  {
+    "id": "standout-vehicle-003",
+    "name": "Vapid Grady's Slamvan",
+    "slug": "gradys-slamvan",
+    "evidence": "gta6-standout-vehicle-003.webp",
+    "description": "Look for GRADY’S STORE on the driver’s door. Scruffy blue-grey paint, domed hubcaps and the separate, low pickup bed distinguish this Slamvan from glossy customs; the door lettering is the clearest clue in a dark shed."
+  },
+  {
+    "id": "standout-vehicle-006",
+    "name": "Canis Nancy's Crawler",
+    "slug": "nancys-crawler",
+    "evidence": "gta6-standout-vehicle-006.webp",
+    "description": "Nancy’s Crawler pairs a cream nose with orange sides. The rectangular rack of spotlights over the cab and the exposed roll bars behind it make the short-backed pickup recognisable beyond its two-tone paint."
+  },
+  {
+    "id": "standout-vehicle-007",
+    "name": "Maibatsu MyWays Manchez",
+    "slug": "myways-manchez",
+    "evidence": "gta6-standout-vehicle-007.webp",
+    "description": "The MyWays Manchez keeps its dark bodywork close to the frame, leaving the bright fork legs and angular silver side brace exposed. In the outdoor reference, the bike is propped on its stand on a metal grate beside a railing."
+  },
+  {
+    "id": "standout-vehicle-008",
+    "name": "Annis '95 Hellion",
+    "slug": "annis-hellion-95",
+    "evidence": "gta6-standout-vehicle-008.webp",
+    "description": "The ’95 Hellion is shown on a grass verge just off an asphalt road. Look for its straight-sided roof, rectangular amber corner lamps and black grille guard; the brush ahead of the front bumper partly hides the ground clearance."
+  },
+  {
+    "id": "standout-vehicle-009",
+    "name": "Buckingham Volatus",
+    "slug": "buckingham-volatus",
+    "evidence": "gta6-standout-vehicle-009.webp",
+    "description": "The Volatus in flight has an angular dark canopy and a sharply tapered cabin, with bright accents cutting into the black bodywork. The near side shows a series of small windows behind the wide cockpit glazing."
+  },
+  {
+    "id": "standout-vehicle-010",
+    "name": "Albany Verdant Buccaneer",
+    "slug": "verdant-buccaneer",
+    "evidence": "gta6-standout-vehicle-010.webp",
+    "description": "The Verdant Buccaneer puts its most conspicuous modification above eye level from the front: bright intake hardware sticks through the green bonnet. The thin gold flank motif and low dark-red wheels continue around the boxy coupe body."
+  },
+  {
+    "id": "standout-vehicle-011",
+    "name": "Vapid Finns Reclaimer",
+    "slug": "finns-reclaimer",
+    "evidence": "gta6-standout-vehicle-011.webp",
+    "description": "At the marked stop, the reference shows Finns Reclaimer beside a lit diner sign after dark. The raised rear boom behind the cab is a better search clue than the body colour, which changes considerably under the orange road lights."
+  },
+  {
+    "id": "standout-vehicle-012",
+    "name": "Bravado Third Eye Youga",
+    "slug": "third-eye-youga",
+    "evidence": "gta6-standout-vehicle-012.webp",
+    "description": "The purple Third Eye Youga carries a three-eyed motif on the door and broader green-and-gold artwork behind it. The plain wheels and paired round headlights make a sharp contrast with the graphics; read the door rather than judging by colour alone."
+  },
+  {
+    "id": "standout-vehicle-014",
+    "name": "Declasse Flower Powered Rancher",
+    "slug": "flower-powered-rancher",
+    "evidence": "gta6-standout-vehicle-014.webp",
+    "description": "The reference puts the Flower Powered Rancher inside a red timber barn with white cross-braced sliding doors. Look through the full opening rather than for a Rancher outside: the parked vehicle is far enough in to be lost in shadow."
+  },
+  {
+    "id": "standout-vehicle-015",
+    "name": "Declasse Truther Burrito",
+    "slug": "truther-burrito",
+    "evidence": "gta6-standout-vehicle-015.webp",
+    "description": "The Truther Burrito uses the side of the van as a billboard, with stacked blocks of text above bright yellow wheels. The reference shows this side-on beside a closed grey roller door, so the flank is easier to identify than the nose."
+  },
+  {
+    "id": "standout-vehicle-016",
+    "name": "Dinka Verus",
+    "slug": "dinka-verus",
+    "evidence": "standout-vehicle-016.webp",
+    "description": "The Verus uses open handlebars and a saddle rather than a cab. A wide tubular rack surrounds the nose of the blue quad seen here, with a second flat carrying rack behind the saddle; none of those additions is evidence of a separate model name."
+  },
+  {
+    "id": "standout-vehicle-017",
+    "name": "Albany Driveshaft Devanity",
+    "slug": "driveshaft-devanity",
+    "evidence": "gta6-standout-vehicle-017.webp",
+    "description": "The in-game inspection labels the Driveshaft Devanity inside a freestanding dark timber garage. A lamp directly above the opening picks out the doorway, while the car sits farther back beneath a row of overhead fixtures."
+  },
+  {
+    "id": "standout-vehicle-018",
+    "name": "Declasse Red Apple Orchard Rancher",
+    "slug": "red-apple-orchard-rancher",
+    "evidence": "gta6-standout-vehicle-018.webp",
+    "description": "The useful landmark for the Red Apple Orchard Rancher is the giant apple above the orchard entrance. The reference shows the pickup near the sign at dusk, when the roadside silhouette is easier to spot than paint or trim on the vehicle."
+  },
+  {
+    "id": "standout-vehicle-019",
+    "name": "BF Sludge Wraith Injection",
+    "slug": "sludge-wraith-injection",
+    "evidence": "gta6-standout-vehicle-019.webp",
+    "description": "The Sludge Wraith Injection rides on four oversized tyres around a small orange buggy body. Its exposed rear, thin front bumper and red roof-mounted light bar separate it visually from an enclosed off-road truck."
+  },
+  {
+    "id": "standout-vehicle-020",
+    "name": "Vapid Beer Monster Marshall",
+    "slug": "beer-monster-marshall",
+    "evidence": "gta6-standout-vehicle-020.webp",
+    "description": "A giant drink cup on the bed is the easiest way to pick out Beer Monster Marshall. The red, white and blue pickup body sits high on four exposed monster tyres, leaving a clear gap between the body and running gear."
+  },
+  {
+    "id": "standout-vehicle-022",
+    "name": "Pegassi Gold Rope Infernus",
+    "slug": "gold-rope-infernus",
+    "evidence": "gta6-standout-vehicle-022.webp",
+    "description": "The Gold Rope Infernus carries looping gold graphics over dark bodywork. They run across the bonnet and both front corners, matched by narrow gold accents on the wheels, so the pattern survives a head-on view of the low supercar."
+  },
+  {
+    "id": "standout-vehicle-024",
+    "name": "Bravado Circles of Hell Youga",
+    "slug": "circles-of-hell-youga",
+    "evidence": "gta6-standout-vehicle-024.webp",
+    "description": "The Circles of Hell Youga has a painted flame field running from the nose onto the front doors, blending into pink and purple along the side. The square lamps and broad chrome grille still carry the familiar blunt van shape."
+  },
+  {
+    "id": "standout-vehicle-025",
+    "name": "Vapid Smuggler Caracara",
+    "slug": "smuggler-caracara",
+    "evidence": "gta6-standout-vehicle-025.webp",
+    "description": "Orange is only the first clue to the Smuggler Caracara. Confirm it by the four round spotlights above the windscreen, the dark front side trim and the bold VAPID lettering that spans the black grille."
+  },
+  {
+    "id": "standout-vehicle-026",
+    "name": "Bravado Copperheads Gauntlet",
+    "slug": "copperheads-gauntlet",
+    "evidence": "gta6-standout-vehicle-026.webp",
+    "description": "The Copperheads Gauntlet in the garage reference wears two ochre stripes over a blue centre section. Look low for the yellow lamps at the bumper; the stripes continue down toward the nose even when the windscreen is in shade."
+  },
+  {
+    "id": "standout-vehicle-027",
+    "name": "Bravado Devil's Rope Gauntlet",
+    "slug": "devils-rope-gauntlet",
+    "evidence": "gta6-standout-vehicle-027.webp",
+    "description": "Devil’s Rope Gauntlet trades simple stripes for a dense web of pale, red and green lines across black bodywork. The mesh-like livery wraps over the doors and wheel arches, easy to see from an angle even when the dark wheels blend in."
+  },
+  {
+    "id": "standout-vehicle-028",
+    "name": "Classique Emancipator Stallion",
+    "slug": "emancipator-stallion",
+    "evidence": "gta6-standout-vehicle-028.webp",
+    "description": "The Emancipator Stallion is shown nose-out inside a wooden garage. Two rectangular grille openings sit beneath a long, flat bonnet; checking those shapes and the red roof saves relying on paint distorted by indoor light."
+  },
+  {
+    "id": "standout-vehicle-029",
+    "name": "Vapid Firebug Dominator",
+    "slug": "firebug-dominator",
+    "evidence": "gta6-standout-vehicle-029.webp",
+    "description": "On Firebug Dominator, red bodywork frames a black bonnet with a bright three-slot intake rising through it. The nose also carries an extra row of lamps, an identification clue when the top of the intake is out of sight."
+  },
+  {
+    "id": "standout-vehicle-030",
+    "name": "LCC Monarch Avarus",
+    "slug": "monarch-avarus",
+    "evidence": "gta6-standout-vehicle-030.webp",
+    "description": "The Monarch Avarus carries purple accents down the tall fork and around the front rim, below a small headlamp and high handlebars. The low seat and long forward reach of the wheel give it the profile of a chopper."
+  },
+  {
+    "id": "standout-vehicle-032",
+    "name": "Sirius Holdout Sungrazer",
+    "slug": "holdout-sungrazer",
+    "evidence": "standout-vehicle-032.webp",
+    "description": "The Holdout Sungrazer faces the driveway in the reference, beneath a white gable with an open garage door. Its short red bonnet, long chrome bumper and paired lamps are visible before the rest of the car clears the shadow."
+  },
+  {
+    "id": "standout-vehicle-033",
+    "name": "Western Searing Zombie Bobber",
+    "slug": "searing-zombie-bobber",
+    "evidence": "gta6-standout-vehicle-033.webp",
+    "description": "Warm copper-orange fork legs pick the Searing Zombie Bobber out against a dark frame. In the reference, the bike is on the concrete indoors beside drums and loose car seats; its low saddle is much clearer than the tank finish."
+  },
+  {
+    "id": "standout-vehicle-035",
+    "name": "Declasse Fruit Outlet Walton",
+    "slug": "fruit-outlet-walton",
+    "evidence": "gta6-standout-vehicle-035.webp",
+    "description": "Fruit Outlet Walton is recognisable from farther away than the pickup beneath it: a giant orange sits above the load bed. The boxy cab and painted produce graphics continue the fruit-stand theme down the doors."
+  },
+  {
+    "id": "standout-vehicle-036",
+    "name": "Vapid Truth & Justice Caracara",
+    "slug": "truth-justice-caracara",
+    "evidence": "gta6-standout-vehicle-036.webp",
+    "description": "The Truth & Justice Caracara is shown beside a chain-link fence in the reference. Its dark finish, broad bright VAPID grille and matching white roof-lamp cluster distinguish it from the orange Smuggler build at the same front angle."
+  },
+  {
+    "id": "standout-vehicle-037",
+    "name": "Walter Ghost Cruiser",
+    "slug": "ghost-cruiser",
+    "evidence": "standout-vehicle-037.webp",
+    "description": "The Ghost Cruiser is a white bicycle down to its mudguards, chain cover and saddle, set off by the dark tyres. The tall swept-back handlebars and curved frame make it an easy outline to identify beside the pole."
+  },
+  {
+    "id": "standout-vehicle-038",
+    "name": "Ocelot Bloodless Jugular",
+    "slug": "bloodless-jugular",
+    "evidence": "gta6-standout-vehicle-038.webp",
+    "description": "The Bloodless Jugular is shown in a white-walled garage behind an open door. Its pale paint contrasts with the dark mesh grille and slim lamps, details that remain visible even where the white front bumper merges with the walls."
+  },
+  {
+    "id": "standout-vehicle-039",
+    "name": "Vapid Brimstone Golfer",
+    "slug": "brimstone-golfer",
+    "evidence": "standout-vehicle-039.webp",
+    "description": "The Brimstone Golfer uses a hot-rod nose with a tall, bright-edged grille. Blue flames lick back over the dark front bodywork, repeated by the blue wheels; the exposed cockpit hardly reads as a modern golf cart."
+  },
+  {
+    "id": "standout-vehicle-040",
+    "name": "Buckingham Bourbon Windsor",
+    "slug": "bourbon-windsor",
+    "evidence": "standout-vehicle-040.webp",
+    "description": "The Bourbon Windsor leans on warm metallic colours: orange bodywork, gold-faced wheels and a dark roof. A very upright front and squared-off lamps distinguish the coupe from lower orange sports cars."
+  },
+  {
+    "id": "standout-vehicle-041",
+    "name": "Pegassi Charred Toros",
+    "slug": "charred-toros",
+    "evidence": "standout-vehicle-041.webp",
+    "description": "Charred Toros is shown behind a patterned concrete wall. The yellow-green front half stands out against the dark rear in this reference; check the sharply angled lamps and deep side crease where the wall hides the wheels."
+  },
+  {
+    "id": "standout-vehicle-042",
+    "name": "Pegassi Valiant Tempesta",
+    "slug": "valiant-tempesta",
+    "evidence": "gta6-standout-vehicle-042.webp",
+    "description": "The Valiant Tempesta is shown parked on a paved public square. Look for its very low black wedge and the paired angular headlight housings rather than a conspicuous paint scheme; from the steps it can look like an ordinary dark coupe."
+  },
+  {
+    "id": "standout-vehicle-043",
+    "name": "Airgator Naughty Boy Airboat",
+    "slug": "naughty-boy-airboat",
+    "evidence": "gta6-standout-vehicle-043.webp",
+    "description": "Pink framework surrounds the Naughty Boy Airboat’s rear fan, with two pink seats ahead of it. Its broad, nearly flat bow rides on the water with no car front end to confuse it with the land-based customs."
+  },
+  {
+    "id": "standout-vehicle-044",
+    "name": "Progen Royal Ruby Emerus",
+    "slug": "royal-ruby-emerus",
+    "evidence": "standout-vehicle-044.webp",
+    "description": "A large fixed rear wing and gold-toned wheel spokes bracket the Royal Ruby Emerus’ red-and-black patterned body. The angular dark graphics start low on the nose and continue into the door recesses."
+  },
+  {
+    "id": "standout-vehicle-045",
+    "name": "Declasse Pink Gin Tulip",
+    "slug": "pink-gin-tulip",
+    "evidence": "standout-vehicle-045.webp",
+    "description": "The Pink Gin Tulip is unmistakable in daylight: metallic pink runs across the long bonnet and squared rear quarter, with bright side trim and oversized chrome wheels below. The upright saloon silhouette matters as much as the colour."
+  },
+  {
+    "id": "standout-vehicle-047",
+    "name": "Bravado Elven Queen Youga",
+    "slug": "elven-queen-youga",
+    "evidence": "gta6-standout-vehicle-047.webp",
+    "description": "Most of the Elven Queen Youga wears dark green, but the rear side panel carries an illustrated figure against a lighter patch. Look at that panel behind the sliding door; the boxy grille and pale five-spoke wheels also show up on less distinctive vans."
+  },
+  {
+    "id": "standout-vehicle-048",
+    "name": "Canis Gunrunner Kamacho",
+    "slug": "gunrunner-kamacho",
+    "evidence": "standout-vehicle-048.webp",
+    "description": "The Gunrunner Kamacho’s camouflage is broken up by the black arches and an open bed under a triangular roll bar. The reference shows the pickup broadside at a chain-link fence, with raised ride height and deep-tread tyres clearly visible."
+  },
+  {
+    "id": "standout-vehicle-050",
+    "name": "Benefactor Nightlight Schafer",
+    "slug": "nightlight-schafter",
+    "evidence": "standout-vehicle-050.webp",
+    "description": "Two broad black stripes split the Nightlight Schafter’s orange bonnet and run up the roof. The contrasting stripe treatment and the high rear wing are easier to check in this night reference than the exact colour of the wheels."
+  },
+  {
+    "id": "standout-vehicle-051",
+    "name": "Progen Purple Drank Emerus",
+    "slug": "purple-drank-emerus",
+    "evidence": "standout-vehicle-051.webp",
+    "description": "The Purple Drank Emerus is shown on gravel by stacked containers. Its violet body, dark side intake and tall rear wing are easy to pick out in profile; the red-and-black Royal Ruby is a different Emerus build."
+  },
+  {
+    "id": "standout-vehicle-054",
+    "name": "Dundreary Cherry Bomb Chino",
+    "slug": "cherry-bomb-chino",
+    "evidence": "gta6-standout-vehicle-054.webp",
+    "description": "Cherry Bomb Chino is an open red lowrider with pale upholstery and an exposed intake above the bonnet. The long chrome bumper and close-set paired headlights are the other details to check when the red paint is in shade."
+  },
+  {
+    "id": "standout-vehicle-055",
+    "name": "Declasse Ghosts Exposed Parkland",
+    "slug": "ghosts-exposed-parkland",
+    "evidence": "standout-vehicle-055.webp",
+    "description": "The turquoise Ghosts Exposed Parkland makes its name legible as large lettering along the wagon’s doors. Dark blotches break up the body colour, while the roof rack and long rear windows make the station-wagon silhouette unmistakable."
+  },
+  {
+    "id": "standout-vehicle-056",
+    "name": "Vapid Red Hot Hustler",
+    "slug": "red-hot-hustler",
+    "evidence": "gta6-standout-vehicle-056.webp",
+    "description": "The Red Hot Hustler is shown beside a neatly trimmed hedge in a marked bay. Its separate front fenders, short upright cab and flames over dark paint are clearer side-on than from the car park entrance."
+  },
+  {
+    "id": "standout-vehicle-059",
+    "name": "Declasse Bugstars Burrito",
+    "slug": "bugstars-burrito",
+    "evidence": "gta6-standout-vehicle-059.webp",
+    "description": "The blue Bugstars Burrito is shown next to a Leonida Pest Control sign. Look for the round Bugstars logo on the orange-trimmed van itself: it carries different branding from the business sign behind it."
+  },
+  {
+    "id": "standout-vehicle-060",
+    "name": "Vapid Cultivator Sandking",
+    "slug": "cultivator-sandking",
+    "evidence": "gta6-standout-vehicle-060.webp",
+    "description": "The Cultivator Sandking puts a mottled purple finish above deep-tread tyres. A narrow light bar over the windscreen and the bright squared grille help identify the build from the front, where little of the pattern is visible at distance."
+  },
+  {
+    "id": "standout-vehicle-061",
+    "name": "Declasse Beach Candy Bobcat",
+    "slug": "beach-candy-bobcat",
+    "evidence": "gta6-standout-vehicle-061.webp",
+    "description": "Look above the Beach Candy Bobcat’s bed for the large pink ride-on float. Pink wheels, and turquoise and pink blocks of colour across the pickup, separate it from street trucks even if another vehicle hides the nose."
+  },
+  {
+    "id": "standout-vehicle-062",
+    "name": "Imponte Bloodbath Phoenix",
+    "slug": "bloodbath-phoenix",
+    "evidence": "standout-vehicle-062.webp",
+    "description": "The Bloodbath Phoenix has a black upper body and a bright stripe and PHOENIX lettering low on the doors. Red rims and a red-trimmed lower edge continue the same treatment; it is shown indoors beside a Grand Prix poster."
+  },
+  {
+    "id": "standout-vehicle-064",
+    "name": "Maibatsu Tropical Manchez",
+    "slug": "tropical-manchez",
+    "evidence": "gta6-standout-vehicle-064.webp",
+    "description": "The Tropical Manchez uses a bright mint-green frame beneath pink panels and saddle trim. That exposed contrasting frame is the giveaway, rather than a different shape of headlight, when checking the bike inside the workshop."
+  },
+  {
+    "id": "standout-vehicle-065",
+    "name": "Declasse Caliente Picador",
+    "slug": "caliente-picador",
+    "evidence": "gta6-standout-vehicle-065.webp",
+    "description": "The Caliente Picador combines a blue car body and little pickup bed with red wheels and a yellow stripe. The exposed intake poking through the bonnet makes the front decisive, even before the bed comes into view."
+  },
+  {
+    "id": "standout-vehicle-066",
+    "name": "Lapwing Stolen Valor 300-H",
+    "slug": "stolen-valor-300-h",
+    "evidence": "gta6-standout-vehicle-066.webp",
+    "description": "The Stolen Valor 300-H is a dark propeller aircraft with a tooth motif painted along the cowling. The reference shows it on grass next to a low building, where the nose graphic and wide wing are easier to recognise than the registration."
+  },
+  {
+    "id": "standout-vehicle-067",
+    "name": "Brute Cherry Popper Boxville",
+    "slug": "cherry-popper-boxville",
+    "evidence": "gta6-standout-vehicle-067.webp",
+    "description": "The Cherry Popper Boxville is shown as a small red ice-cream van with broad side lettering and a giant cone overhead. At night, use the rooftop cone and the blocky delivery-van shape together to distinguish it from illuminated signs nearby."
+  },
+  {
+    "id": "standout-vehicle-068",
+    "name": "Granforma Tsunami Zorrusso",
+    "slug": "tsunami-zorrusso",
+    "evidence": "gta6-standout-vehicle-068.webp",
+    "description": "Turquoise underglow and a low carbon-dark side recess help pick the Tsunami Zorrusso out of the dark showroom. The body looks blue in the overhead spots; the glow comes from below the sill, not from the car’s main paintwork."
+  },
+  {
+    "id": "standout-vehicle-070",
+    "name": "Western Magma Cliffhanger",
+    "slug": "magma-cliffhanger",
+    "evidence": "gta6-standout-vehicle-070.webp",
+    "description": "The Magma Cliffhanger is shown beside the outer wall of a timber shack, not inside it. In this view the slim motorcycle and contrasting reddish panels sit in the sun at the edge of the covered porch."
+  },
+  {
+    "id": "standout-vehicle-072",
+    "name": "Sirius '61 Sungrazer",
+    "slug": "sirius-sungrazer-61",
+    "evidence": "gta6-standout-vehicle-072.webp",
+    "description": "The ’61 Sungrazer is pictured low in an open garage, with a bright wide grille and two circular headlights in a row at each front corner. The roof contrasts with the red body; the overhead bulb casts a gold patch onto the bonnet."
+  },
+  {
+    "id": "standout-vehicle-073",
+    "name": "Declasse Mountain Yosemite",
+    "slug": "mountain-yosemite",
+    "evidence": "gta6-standout-vehicle-073.webp",
+    "description": "The Mountain Yosemite is shown at the edge of trees near a wooden post. The light-coloured pickup has a wide, straight grille and tall, narrow glasshouse; in the shaded reference it is easier to distinguish by the nose than by the paint."
+  },
+  {
+    "id": "standout-vehicle-074",
+    "name": "Tuff Immortal BMX",
+    "slug": "immortal-bmx",
+    "evidence": "gta6-standout-vehicle-074.webp",
+    "description": "The Immortal BMX has bright pink high-rise handlebars over a short, light-coloured frame. Its narrow black tyres and small saddle make a much less bulky outline than the mountain bikes in the Pedal Power catalogue."
+  },
+  {
+    "id": "standout-vehicle-075",
+    "name": "LCC Midnight Sun Avarus",
+    "slug": "midnight-sun-avarus",
+    "evidence": "gta6-standout-vehicle-075.webp",
+    "description": "The Midnight Sun Avarus is shown inside a timber garage, beside a broad metal door. Most of the bike is black, so look low for the broad rear tyre and copper-toned detailing under its unusually low saddle."
+  },
+  {
+    "id": "standout-vehicle-076",
+    "name": "Albany Teniente Manana",
+    "slug": "teniente-manana",
+    "evidence": "gta6-standout-vehicle-076.webp",
+    "description": "The Teniente Manana is an open lowrider with a long, pale body and bright trim. Gold details carry through the wheels, the lower bumper and the long side moulding, where they are easier to see than the pattern on the bonnet."
+  },
+  {
+    "id": "standout-vehicle-077",
+    "name": "BF Blood Moon Bandito",
+    "slug": "blood-moon-bandito",
+    "evidence": "gta6-standout-vehicle-077.webp",
+    "description": "The Blood Moon Bandito uses a red-orange buggy body and an exposed roll cage. Its four knobbly tyres sit well outboard of the bonnet and the small upright windscreen; red wheel centres emphasise the unusually wide stance."
+  },
+  {
+    "id": "standout-vehicle-078",
+    "name": "Seashark Westbound Azure",
+    "slug": "westbound-azure",
+    "evidence": "gta6-standout-vehicle-078.webp",
+    "description": "Looking down on the Westbound Azure, the clearest clues are green inserts around the black saddle and purple along the edge of the hull. The reference shows the craft from above, and does not document a separate racing setup."
+  },
+  {
+    "id": "standout-vehicle-079",
+    "name": "Airgator Dr Sheehan's Airboat",
+    "slug": "dr-sheehans-airboat",
+    "evidence": "gta6-standout-vehicle-079.webp",
+    "description": "Dr Sheehan’s Airboat has a rusty-coloured rear fan cage behind pale green seating and a low, light-coloured hull. That subdued palette is an easier way to distinguish it from the pink Naughty Boy Airboat than the fan layout alone."
+  },
+  {
+    "id": "standout-vehicle-081",
+    "name": "Lure Predator Rainbow Ripple L20S",
+    "slug": "rainbow-ripple-l20s",
+    "evidence": "gta6-standout-vehicle-081.webp",
+    "description": "The Rainbow Ripple L20S is shown just off a rocky shore, with white water cutting in front of the hull. Look beyond the crest for the low green side and raised central console rather than a cabin or windshield on the bow."
+  },
+  {
+    "id": "standout-vehicle-082",
+    "name": "Bravado Tropic Dawn Youga",
+    "slug": "tropic-dawn-youga",
+    "evidence": "standout-vehicle-082.webp",
+    "description": "The Tropic Dawn Youga carries a sunset full of palm silhouettes down a dark blue-green van. The orange highlights continue onto the bonnet; the painted skyline is a better check than the van’s common square lamps or steel wheels."
+  },
+  {
+    "id": "standout-vehicle-083",
+    "name": "Nagasaki Rudolph Tao",
+    "slug": "rudolph-tao",
+    "evidence": "standout-vehicle-083.webp",
+    "description": "The Rudolph Tao sits on a trailer in a yard with Santa and snowmen in the reference. The green hull has gold festive lettering and a red ball at the bow, details that distinguish the craft from the garden decorations around it."
+  },
+  {
+    "id": "standout-vehicle-084",
+    "name": "Vapid Shrimp and Save Shifter",
+    "slug": "shrimp-and-save-shifter",
+    "evidence": "gta6-standout-vehicle-084.webp",
+    "description": "The Shrimp and Save Shifter is a pink advertising van with a cartoon shrimp and a large slogan on the side. White wheels and a black roof rack bracket the pink panels, so the build is recognisable even from above."
+  },
+  {
+    "id": "standout-vehicle-093",
+    "name": "Squalo \"Street Art\"",
+    "slug": "street-art-squalo",
+    "evidence": "gta6-standout-vehicle-093.webp",
+    "description": "The Street Art Squalo stands out on its trailer for the painted lettering wrapped around the cabin sides, including SHITZU by the rear. A tall curved support painted turquoise rises over the cockpit, above the much lower red and green hull."
+  },
+  {
+    "id": "standout-vehicle-094",
+    "name": "Maibatsu Pharaoh Sanchez",
+    "slug": "pharaoh-sanchez",
+    "evidence": "standout-vehicle-094.webp",
+    "description": "The Pharaoh Sanchez has yellow front forks and a red-and-white body. The inspection shows it in the sandy yard beside a raised wooden porch, where the bodywork is easier to recognise from the side than through the staircase."
+  },
+  {
+    "id": "standout-vehicle-097",
+    "name": "Bravado Swamp Blaster",
+    "slug": "bravado-swamp-blaster",
+    "evidence": "standout-vehicle-097.webp",
+    "description": "The Swamp Blaster is unusually tall even for an off-roader. The reference shows red railings around an open platform, huge lugged tyres and exposed cross-bracing well below the seats, all readily visible without relying on paint alone."
+  },
+  {
+    "id": "standout-vehicle-135",
+    "name": "Pfister Comet ('88)",
+    "slug": "pfister-comet-88",
+    "evidence": "gta6-standout-vehicle-135.webp",
+    "description": "Look for raised circular headlamps at the ends of the ’88 Comet’s low curved nose. The dark colour makes the shape of the front wings a better clue in this reference than the door or roof, which sit in the shade."
+  },
+  {
+    "id": "standout-vehicle-300",
+    "name": "Buckingham Diamond Jubilee",
+    "slug": "diamond-jubilee",
+    "evidence": "gta6-standout-vehicle-300.webp",
+    "description": "The Diamond Jubilee is shown in a white indoor bay. Its white body, tall rectangular mesh grille, stacked lamps and fine radial spokes distinguish the SUV from the lower two-door Windsor, even when both use bright front trim."
+  },
+  {
+    "id": "vehicle-spawn-008",
+    "name": "Vapid Marshall",
+    "slug": "vapid-marshall",
+    "evidence": "vehicle-spawn-008.webp",
+    "description": "In the nighttime reference, the Marshall is the raised red truck behind an ordinary white pickup and a boat trailer. Its monster tyres and daylight-sized gap beneath the bed are the quick way to pick it out in the dark."
+  },
+  {
+    "id": "vehicle-spawn-015",
+    "name": "Buzzard (helicopter)",
+    "slug": "bottcher-buzzard",
+    "evidence": "gta6-vehicle-spawn-015.webp",
+    "description": "The Buzzard in this reference is on skids on a concrete landing area. The rounded glass at the nose and the narrow tail boom distinguish the shape; the pale finish and yellow striping belong to the aircraft shown."
+  },
+  {
+    "id": "vehicle-spawn-046",
+    "name": "Seaplane (Dodo)",
+    "slug": "mammoth-dodo",
+    "evidence": "gta6-vehicle-spawn-046.webp",
+    "description": "The Dodo is shown from the side with floats beneath the cabin. The red-and-white floats are the part picked out most brightly in the night shot, which is an easier way to recognise the seaplane than judging the cabin colour."
+  },
+  {
+    "id": "vehicle-spawn-050",
+    "name": "Declasse Vamos (1974)",
+    "slug": "declasse-vamos-74",
+    "evidence": "gta6-vehicle-spawn-050.webp",
+    "description": "The ’74 Vamos seen here has a tall polished intake projecting through the bonnet and bright trim outlining its cabin. That exposed intake is part of the pictured build, not evidence that every ’74 Vamos carries the same modification."
+  },
+  {
+    "id": "vehicle-spawn-059",
+    "name": "HVY Wastelander",
+    "slug": "hvy-wastelander",
+    "evidence": "gta6-vehicle-spawn-059.webp",
+    "description": "WASTE CARTER lettering on an open-sided load platform helps pick the HVY Wastelander out in this reference. The steering cab is protected by tubing and sits much higher than the road cars alongside it."
+  },
+  {
+    "id": "vehicle-spawn-066",
+    "name": "Vapid Sandking XT",
+    "slug": "vapid-sandking-xt",
+    "evidence": "gta6-vehicle-spawn-066.webp",
+    "description": "This Sandking XT is shown broadside on bare dirt. The crew cab has two full doors on the near side and the tall wheel arches clear chunky tyres; the flag in the bed is a detail of this particular configuration."
+  },
+  {
+    "id": "vehicle-spawn-072",
+    "name": "Pegassi Toros",
+    "slug": "pegassi-toros",
+    "evidence": "gta6-vehicle-spawn-072.webp",
+    "description": "The Toros at this stop is shown in gold, but check the steeply sloping rear side glass and creased lower doors to confirm the SUV silhouette. The metallic finish and matching wheels describe this particular example, not the catalogue model as a whole."
+  },
+  {
+    "id": "vehicle-spawn-073",
+    "name": "Buckingham Maverick",
+    "slug": "buckingham-maverick",
+    "evidence": "gta6-vehicle-spawn-073.webp",
+    "description": "The pictured Maverick is a white helicopter with diagonal red striping and cabin glazing in a row behind the cockpit. Look below the fuselage for the long skids; the painted registration only identifies the aircraft in this reference."
+  },
+  {
+    "id": "vehicle-spawn-075",
+    "name": "Albany '77 Manana",
+    "slug": "albany-manana-77",
+    "evidence": "gta6-vehicle-spawn-075.webp",
+    "description": "The ’77 Manana in this reference is a low blue coupe with bright gold-coloured wheels. Looking from above makes the long flat bonnet, sharply cut rear deck and light pinstripe along the side easier to see than the grille."
+  },
+  {
+    "id": "vehicle-spawn-078",
+    "name": "Dundreary Chino (1965)",
+    "slug": "dundreary-chino-65",
+    "evidence": "gta6-vehicle-spawn-078.webp",
+    "description": "This ’65 Chino has closed bodywork, gold-toned grille and bumper trim, and contrasting dark panels. Its long frame is visible from the front quarter, where the gold wheel nearest the camera and paired round lights give the clearest clues."
+  },
+  {
+    "id": "vehicle-spawn-086",
+    "name": "Albany Devanity (1959)",
+    "slug": "albany-devanity-59",
+    "evidence": "gta6-vehicle-spawn-086.webp",
+    "description": "The ’59 Devanity seen beside a wire fence has dramatic fins above the rear wheel line and a wide chrome front. The light blue finish is weathered in places, but the substantial wraparound glass and long, low body are still easy to recognise."
+  },
+  {
+    "id": "vehicle-spawn-111",
+    "name": "Grotti Itali RSX",
+    "slug": "grotti-itali-rsx",
+    "evidence": "gta6-vehicle-spawn-111.webp",
+    "description": "In the crowded garage reference, the Itali RSX is the low purple car on the right, not the red car nearest the entrance. Its narrow lamps and sweeping roof line contrast with the upright white SUV parked behind it."
+  },
+  {
+    "id": "vehicle-spawn-112",
+    "name": "Benefactor Dubsta",
+    "slug": "benefactor-dubsta",
+    "evidence": "gta6-vehicle-spawn-112.webp",
+    "description": "The Dubsta is the tall, white squared-off vehicle at the back of the garage. Its upright side glazing and two-box body distinguish it from the much lower sports car in front; the white paint is specific to this observation."
+  },
+  {
+    "id": "vehicle-spawn-113",
+    "name": "Vapid Riata",
+    "slug": "vapid-riata",
+    "evidence": "gta6-vehicle-spawn-113.webp",
+    "description": "The Riata appears on the grass with a short, upright cabin, roof lamps and a broad dark bonnet. Yellow graphics wrap the body low down, but the squared nose and spare clearance around the tyres are easier to see at a distance."
+  },
+  {
+    "id": "vehicle-spawn-120",
+    "name": "Benefactor Spritz",
+    "slug": "benefactor-spritz",
+    "evidence": "gta6-vehicle-spawn-120.webp",
+    "description": "The Spritz is the small red hatchback parked ahead of the tall work vans. Its very short rear overhang and shallow side windows give it a much smaller outline than the other vehicles in the reference."
+  },
+  {
+    "id": "vehicle-spawn-126",
+    "name": "Stallion (1968)",
+    "slug": "classique-stallion-68",
+    "evidence": "gta6-vehicle-spawn-126.webp",
+    "description": "The ’68 Stallion is shown head-on indoors. Two deep upright grilles flank a narrow body-coloured centre, surrounded by chrome; check those shapes before depending on the red paint under the garage lighting."
+  },
+  {
+    "id": "vehicle-spawn-131",
+    "name": "Dinka Blista ('85)",
+    "slug": "dinka-blista-85",
+    "evidence": "gta6-vehicle-spawn-131.webp",
+    "description": "The inspection confirms ’85 Blista beside an external stair and a wire fence. The example is a short-backed hatchback in dark paint, so the sharply cut rear and square side windows are clearer identifiers than the paint in the purplish light."
+  },
+  {
+    "id": "vehicle-spawn-142",
+    "name": "Declasse Bobcat 500 (1955)",
+    "slug": "declasse-bobcat-500-55",
+    "evidence": "gta6-vehicle-spawn-142.webp",
+    "description": "The ’55 Bobcat 500’s curved separate rear fenders and simple open bed stand out in the side view beside a corrugated wall. Follow the line of the rear fender rather than the pale finish, which merges with the wall in full sun."
+  },
+  {
+    "id": "vehicle-spawn-147",
+    "name": "Buckingham SuperVolito (helicopter)",
+    "slug": "buckingham-supervolito",
+    "evidence": "gta6-vehicle-spawn-147.webp",
+    "description": "The SuperVolito in the landing-pad reference has a dark red body offset by a thick yellow stripe. The distinctive swept cockpit glazing and long closed passenger cabin remain visible from a lower angle than the tail lettering."
+  },
+  {
+    "id": "vehicle-spawn-150",
+    "name": "Nagasaki Tao (boat)",
+    "slug": "nagasaki-tao",
+    "evidence": "gta6-vehicle-spawn-150.webp",
+    "description": "At this angle the Tao’s low white hull sits well below the tall black arch that spans its seating area. The bow is open and the cockpit windscreen is split; unlike the festive Rudolph Tao, this boat has no decoration over the bow."
+  },
+  {
+    "id": "vehicle-spawn-155",
+    "name": "Pegassi Vitello",
+    "slug": "pegassi-vitello",
+    "evidence": "gta6-vehicle-spawn-155.webp",
+    "description": "The inspection confirms Vitello on the car outside the wooden garage doors. Here it is red with a pale stripe crossing the nose, so read the displayed name rather than identifying every Pegassi with the same body colour as this build."
+  },
+  {
+    "id": "vehicle-spawn-159",
+    "name": "Annis Elegy '90",
+    "slug": "annis-elegy-90",
+    "evidence": "gta6-vehicle-spawn-159.webp",
+    "description": "The ’90 Elegy is shown at the edge of a residential road. Its low silver body sits below the nearby pickup, with a broad black opening in the front bumper and a straight line along the upper edge of the side glass."
+  },
+  {
+    "id": "vehicle-spawn-162",
+    "name": "Annis Elegy '90 (wreck)",
+    "slug": "annis-elegy-90",
+    "evidence": "gta6-vehicle-spawn-162.webp",
+    "description": "The Elegy marked as a wreck is on a low trailer with its near-side doors removed. The inspection identifies the model, but the scene is a damaged example rather than a clean reference for a road-going Elegy."
+  },
+  {
+    "id": "vehicle-spawn-170",
+    "name": "HVY TH42 Telehandler",
+    "slug": "th42-telehandler",
+    "evidence": "gta6-vehicle-spawn-170.webp",
+    "description": "The TH42 Telehandler has an offset cab behind a long boom and forks ahead of the front axle. Look for the TH42 marking on the orange side panel; although the fork tips reach the ground in the reference, the boom is the distinctive piece."
+  },
+  {
+    "id": "vehicle-spawn-181",
+    "name": "PFISTER GROWLER",
+    "slug": "pfister-growler",
+    "evidence": "gta6-vehicle-spawn-181.webp",
+    "description": "The in-game inspection names the Growler near the showroom. Two low coupes are parked together; use the inspection rather than the silver paint to select the right one, then check the rounded front lamps and sloping roof."
+  },
+  {
+    "id": "vehicle-spawn-182",
+    "name": "Albany Primo (wreck)",
+    "slug": "albany-primo",
+    "evidence": "gta6-vehicle-spawn-182.webp",
+    "description": "This Primo is a wreck in the reference, not a pristine car. The exposed engine bay and missing bonnet are easy to see, and the inspection panel is a better way to confirm the model than relying on incomplete trim."
+  },
+  {
+    "id": "vehicle-spawn-198",
+    "name": "HVY Wastelander",
+    "slug": "hvy-wastelander",
+    "evidence": "gta6-vehicle-spawn-198.webp",
+    "description": "At this second Wastelander stop, look for a rusty, mesh-fronted cab with a row of lamps on top. The tall platform frame continues behind the cab and the tyres sit well below the cargo floor."
+  },
+  {
+    "id": "vehicle-spawn-204",
+    "name": "Piccia Furia",
+    "slug": "piccia-furia",
+    "evidence": "gta6-vehicle-spawn-204.webp",
+    "description": "This Furia appears nose-out at the foot of a broad set of steps. A deep split intake close to the paving and the uninterrupted curve over the front wheel are the clearest checks in a glare-heavy reference."
+  },
+  {
+    "id": "vehicle-spawn-221",
+    "name": "Declasse '20 Impaler (pink)",
+    "slug": "declasse-impaler-20",
+    "evidence": "gta6-vehicle-spawn-221.webp",
+    "description": "The ’20 Impaler here is a pink four-door with matching wheels and a darker bonnet. The paint distinguishes this photographed build, while the sharply cut front lamps and full-length rear door are the cues that carry over to other finishes."
+  },
+  {
+    "id": "vehicle-spawn-238",
+    "name": "Vapid Sandking XT",
+    "slug": "vapid-sandking-xt",
+    "evidence": "gta6-vehicle-spawn-238.webp",
+    "description": "The other Sandking XT reference shows a turquoise truck beneath a raised building with a long railed balcony. The body just clears the parking level below it; the tall, open wheel arches remain visible even in the shade."
+  },
+  {
+    "id": "vehicle-spawn-245",
+    "name": "Maibatsu Sanchez",
+    "slug": "maibatsu-sanchez",
+    "evidence": "gta6-vehicle-spawn-245.webp",
+    "description": "The Sanchez is shown standing beside timber steps on a slope. Its narrow dirt-bike body, high rear mudguard and tall front fork make it distinct from a low road motorcycle when the bike is partly against the grass."
+  },
+  {
+    "id": "vehicle-spawn-247",
+    "name": "Pfister Astron",
+    "slug": "pfister-astron",
+    "evidence": "gta6-vehicle-spawn-247.webp",
+    "description": "The dark Astron in this reference faces the garage entrance. The broad low intakes beneath the slim headlights, plus the taller bonnet and cabin behind them, are better cues than its paint in the shadow of the roller door."
+  },
+  {
+    "id": "vehicle-spawn-256",
+    "name": "Western Cliffhanger '72",
+    "slug": "western-cliffhanger-72",
+    "evidence": "gta6-vehicle-spawn-256.webp",
+    "description": "The ’72 Cliffhanger is shown on bare ground beside a fence. Its narrow, upright bars and large front tyre make the motorcycle’s profile stand out, while the dark, compact saddle sits far lower than the headlamp."
+  },
+  {
+    "id": "vehicle-spawn-356",
+    "name": "Invetero Coquette '64",
+    "slug": "invetero-coquette-64",
+    "evidence": "gta6-vehicle-spawn-356.webp",
+    "description": "A dark hardtop Coquette is shown in this garage, with a thin chrome bumper curving around the very low nose. The bright centre stripe and roof are features of the example pictured, not proof that every ’64 Coquette comes with a fixed roof."
+  },
+  {
+    "id": "vehicle-spawn-357",
+    "name": "Invetero Coquette '64",
+    "slug": "invetero-coquette-64",
+    "evidence": "gta6-vehicle-spawn-357.webp",
+    "description": "The second ’64 Coquette reference shows an open cabin in blue. Its body runs to a pointed tail behind the rear wheel, which remains a useful clue in the purple lighting even though the paint and seating differ from the hardtop example."
+  },
+  {
+    "id": "vehicle-spawn-358",
+    "name": "JoBuilt Phantom Custom '81",
+    "slug": "jobuilt-phantom-custom-81",
+    "evidence": "gta6-vehicle-spawn-358.webp",
+    "description": "The ’81 Phantom Custom is the long-nose tractor with an upright grille and a tall squared cab. The inspection shot shows pink and blue paint under strong night lighting; do not mistake the separate paint treatment for another chassis designation."
+  },
+  {
+    "id": "vehicle-spawn-362",
+    "name": "Schyster PMP 700",
+    "slug": "schyster-pmp-700",
+    "evidence": "gta6-vehicle-spawn-362.webp",
+    "description": "The PMP 700 in this scene is a dark red four-door with vivid magenta light under its sills. The underglow identifies the showcased configuration, while the car itself is the long saloon with a square nose and bright rectangular lamps."
+  },
+  {
+    "id": "vehicle-spawn-368",
+    "name": "HVY Wastelander",
+    "slug": "hvy-wastelander",
+    "evidence": "gta6-vehicle-spawn-368.webp",
+    "description": "The Wastelander is partly hidden by long reeds in this reference. The cab guard and the tall upright side of its cargo frame rise above the grass, making them more useful search cues than the paint, which reads almost black backlit."
+  },
+  {
+    "id": "vehicle-spawn-371",
+    "name": "Western Cliffhanger '72",
+    "slug": "western-cliffhanger-72",
+    "evidence": "gta6-vehicle-spawn-371.webp",
+    "description": "The Cliffhanger at this stop is pictured beside a small timber hut after dark. The chrome outlines of the frame and the high front wheel are clearer than the dark tank; look below the landing rather than for a bike inside the structure."
+  },
+  {
+    "id": "vehicle-spawn-374",
+    "name": "Pegassi Toros",
+    "slug": "pegassi-toros",
+    "evidence": "gta6-vehicle-spawn-374.webp",
+    "description": "The inspection at this parking bay confirms a Toros shown in dark paint. From the broadside view the rear glass slopes toward a compact tail, while the relatively tall doors and wheel arches separate it from Pegassi’s sports coupes."
+  },
+  {
+    "id": "vehicle-spawn-375",
+    "name": "Albany DeVanity '59",
+    "slug": "albany-devanity-59",
+    "evidence": "gta6-vehicle-spawn-375.webp",
+    "description": "The Devanity shown at night has bright side trim across a long rear quarter and a very low roof. Its yellow-cream finish is particular to this sighting; the swept chrome and large tail fins are the stronger match to the ’59 car."
+  },
+  {
+    "id": "vehicle-spawn-376",
+    "name": "Lapwing Mammatus",
+    "slug": "lapwing-mammatus",
+    "evidence": "gta6-vehicle-spawn-376.webp",
+    "description": "The Mammatus reference shows a light strut-braced aircraft sitting ahead of a low hangar. Check for the high straight wing and a three-wheel ground stance, not the colour scheme, which is not the same across all examples."
+  },
+  {
+    "id": "vehicle-spawn-416",
+    "name": "Albany Buccaneer '65",
+    "slug": "albany-buccaneer-65",
+    "evidence": "gta6-vehicle-spawn-416.webp",
+    "description": "The inspection identifies the ’65 Buccaneer in a dark, low garage beside a grey-green building. Look into the full width of the doorway; the red nose is only just visible behind the people standing outside."
+  }
+]
