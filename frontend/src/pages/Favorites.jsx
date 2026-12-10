@@ -1,3 +1,4 @@
+import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -15,6 +16,8 @@ export default function Favorites({ route }) {
   const { done } = useProgress();
   const { list: compare } = useCompare();
   const [confirm, setConfirm] = useState(false);
+  const vehicleSort = useTierSort("vehicles");
+  const weaponSort = useTierSort("weapons");
   const items = Object.values(favs).sort((a, b) => b.at - a.at);
   const groups = {};
   items.forEach((f) => { (groups[f.category] = groups[f.category] || []).push(f); });
@@ -49,11 +52,13 @@ export default function Favorites({ route }) {
               {Object.entries(groups).map(([key, list]) => {
                 const c = cat(key);
                 const Icon = c.icon;
+                const order = key === "vehicles" ? vehicleSort : weaponSort;
                 return (
                   <section key={key} data-testid={`favorites-group-${key}`}>
                     <h2 className="h2 flex items-center gap-3 mb-[calc(var(--u)*4)]">{c.label}<span className="count">{list.length}</span></h2>
+                    {isEquipment(key) && <div className="mb-3"><TierSort value={order.sort} onChange={order.setSort} id={`favorites-tier-sort-${key}`} /></div>}
                     <div className="grid-auto" style={{ "--min": "19rem" }}>
-                      {list.map((f) => (
+                      {(isEquipment(key) ? order.items(list) : list).map((f) => (
                         <article key={f.slug} className="card card--hover !flex-row items-center gap-[calc(var(--u)*4)] p-[calc(var(--u)*3)]" data-testid={`favorite-${key}-${f.slug}`}>
                           <span className="relative w-[calc(var(--u)*18)] h-[calc(var(--u)*18)] flex-none rounded-[calc(var(--radius)*.7)] overflow-hidden">
                             {f.image ? <Img src={f.image} w={240} alt="" className="w-full h-full object-cover" /> : <span className="tile"><Icon /></span>}
