@@ -118,5 +118,146 @@
     "alt": "Yellow loot box marker",
     "caption": "Yellow loot box marker. Community artwork, not an official GTA VI on-screen icon.",
     "sha256": "ff83c1dddd8ef0a94735082da807babd612a048925ac54eb0fc70da9f979cfb6"
+  },
+  {
+    "key": "landmarks/tennis-stadium-l127",
+    "name": "Tennis Stadium",
+    "asset": "gtadb/catalan-tennis.svg",
+    "kind": "locator",
+    "source_id": "L127",
+    "alt": "Relative locations of Courtland Park Tennis Complex, Tennis Court, Vice City Oceanarium, Bridge. No roads or distances.",
+    "caption": "The highlighted location and three nearby references. This schematic does not show roads, access or travel distances.",
+    "sha256": "025c5718801972f6fab6d7f8f9f11c501ffd9768fba431137ea204521ea114fe",
+    "source_rows": [
+      "L127",
+      "L2763",
+      "L2216",
+      "L652"
+    ],
+    "wayfinding": {
+      "title": "The stadium and the courts",
+      "note": "Courtland Park Tennis Complex is the main stadium marker on Catalan Key, not one of the individually marked courts. The separate court drawn here is southwest of the stadium; the Oceanarium is on the other side, to the northeast. Use the stadium marker for the complex as a whole, not as evidence that a tennis match can be started."
+    }
+  },
+  {
+    "key": "landmarks/akio-hotel-l387",
+    "name": "Akio Hotel",
+    "asset": "gtadb/akio-hotel.svg",
+    "kind": "locator",
+    "source_id": "L387",
+    "alt": "Relative locations of Akio Hotel, Tequesta Retreat Park, Tequesta Retreat Bridge, Three Delegates Hotel. No roads or distances.",
+    "caption": "The highlighted location and three nearby references. This schematic does not show roads, access or travel distances.",
+    "sha256": "f1fe67ce70b0a5ad7c2fb8f8b39c29d14bbca5e34f1105d0850f935a3d0717a5",
+    "source_rows": [
+      "L387",
+      "L630",
+      "L540",
+      "L1121"
+    ],
+    "wayfinding": {
+      "title": "On the Tequesta Retreat side",
+      "note": "Tequesta Retreat Park is south of the Akio and the named bridge is northwest of it. The Three Delegates Hotel is farther west, so a hotel label on that side is not the Akio. The diagram marks the building’s location rather than which entrance is open."
+    }
+  },
+  {
+    "key": "landmarks/clarissa-hotel-l569",
+    "name": "Clarissa Hotel",
+    "asset": "gtadb/clarissa-hotel.svg",
+    "kind": "locator",
+    "source_id": "L569",
+    "alt": "Relative locations of Clarissa Hotel, ShoreFront, Eclipse House, Piker Financial Center. No roads or distances.",
+    "caption": "The highlighted location and three nearby references. This schematic does not show roads, access or travel distances.",
+    "sha256": "42c7cdc86b9e6ea21be0c65e928874ba763182db8f3a54a7faa22f38ec1ed316",
+    "source_rows": [
+      "L569",
+      "L224",
+      "L2266",
+      "L222"
+    ],
+    "wayfinding": {
+      "title": "Identify the right downtown hotel",
+      "note": "The Clarissa’s marker is east of both ShoreFront and the Piker Financial Center. Eclipse House provides a separate reference to the southwest. Use these nearby building names to check the Downtown location rather than following the name of its real-world counterpart."
+    }
+  },
+  {
+    "key": "landmarks/ambrosia-raceway-park-l590",
+    "name": "Ambrosia Raceway Park",
+    "asset": "gtadb/ambrosia-raceway.svg",
+    "kind": "locator",
+    "source_id": "L590",
+    "alt": "Relative locations of Ambrosia Raceway Park, Adams-Olsen Medical Center, Big Day Motel, Allied Crystal Stadium. No roads or distances.",
+    "caption": "The highlighted location and three nearby references. This schematic does not show roads, access or travel distances.",
+    "sha256": "8b6707618ad9789253acdc51e31d8b12d4178b49e650c864ed4d78981bb7cf85",
+    "source_rows": [
+      "L590",
+      "L3784",
+      "L1199",
+      "L932"
+    ],
+    "wayfinding": {
+      "title": "The raceway and the stadium are different venues",
+      "note": "The raceway marker sits northwest of Big Day Motel and west of Allied Crystal Stadium. Those are two separate venues on the Ambrosia map. Use the raceway marker to orient yourself; the schematic does not draw the starting grid or the track.",
+      "gameplay": "https://www.youtube.com/watch?v=4udwRnNKGk8"
+    }
+  },
+  {
+    "key": "landmarks/shoreline-market-l671",
+    "name": "Shoreline Market",
+    "asset": "gtadb/shoreline-market.svg",
+    "kind": "locator",
+    "source_id": "L671",
+    "alt": "Relative locations of Shoreline Market, Vice City Marina, V-Rock Café, Break Inn. No roads or distances.",
+    "caption": "The highlighted location and three nearby references. This schematic does not show roads, access or travel distances.",
+    "sha256": "0af74cd45a33ce442bf652c5c700266c2137a58ded3ebf64b966a688bfcc8df6",
+    "source_rows": [
+      "L671",
+      "L567",
+      "L440",
+      "L710"
+    ],
+    "wayfinding": {
+      "title": "Market or marina?",
+      "note": "Shoreline Market is west of the marina marker. V-Rock Café is farther southeast and Break Inn is northwest; those are separate destinations, not other names for the market. Use the main market marker for orientation rather than treating every adjoining waterfront point as a shop."
+    }
+  },
+  {
+    "key": "landmarks/fire-station-l2785",
+    "name": "Fire Station",
+    "asset": "hq/fire-station.svg",
+    "kind": "icon",
+    "source_id": "fire-station",
+    "alt": "Fire station map symbol",
+    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "sha256": "d2d72a97d49786ea01548fe922cd1b6198d88bdb537c69b45c3bbd8d37f4d7cb"
+  },
+  {
+    "key": "landmarks/vice-city-hospital-l2760",
+    "name": "Vice City Hospital",
+    "asset": "hq/hospital.svg",
+    "kind": "icon",
+    "source_id": "hospital",
+    "alt": "Hospital map symbol",
+    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "sha256": "e8dcacbd0f9d90fde96f960ad49124e75561168451fef2f40f64d28f8c36b4f1"
+  },
+  {
+    "key": "collectibles/x-wyman-car",
+    "name": "Wyman Car",
+    "asset": "hq/wyman-car.svg",
+    "kind": "icon",
+    "source_id": "wyman-car",
+    "alt": "Car repair map symbol for Wyman search points",
+    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "sha256": "53a9e7db13996b18af1526469c2cc4a82120e48e85bc6b80b3f8838ed9725488"
+  },
+  {
+    "key": "shops/primo-electronics-phone-store-004",
+    "name": "Primo Electronics",
+    "asset": "hq/phone-store.svg",
+    "kind": "icon",
+    "source_id": "phone-store",
+    "alt": "Smartphone map symbol for an electronics shop",
+    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "sha256": "c9aaf412370983bac60f8916c95a84f2b7e9f8f7ee82cd59207ec0d9b93f56d3"
   }
 ]

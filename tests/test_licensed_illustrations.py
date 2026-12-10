@@ -7,8 +7,8 @@ from licensed_illustrations import append_licensed_illustrations, reviewed
 class LicensedIllustrationsTest(unittest.TestCase):
     def test_only_exact_original_assets_are_allowed(self):
         rows = reviewed()
-        self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 4)
-        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 8)
+        self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 9)
+        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 12)
         altered = deepcopy(rows)
         altered[-1]["asset"] = "hq/unreviewed.svg"
         with self.assertRaises(ValueError):
@@ -22,4 +22,25 @@ class LicensedIllustrationsTest(unittest.TestCase):
         self.assertFalse(append_licensed_illustrations(d))
         for key in copy:
             self.assertEqual(d[key]["gallery"],copy[key]["gallery"])
-            self.assertEqual(d[key]["sections"][0]["blocks"][0]["t"],"licensed-illustration")
+            self.assertEqual(d[key]["sections"][-1]["blocks"][0]["t"],"licensed-illustration")
+
+
+    def test_exact_wayfinding_and_sources(self):
+        rows = reviewed()
+        context = [r for r in rows if "wayfinding" in r]
+        self.assertEqual(len(context), 5)
+        altered = deepcopy(rows)
+        next(r for r in altered if "source_rows" in r)["source_rows"][1] = "L565"
+        with self.assertRaises(ValueError):
+            reviewed(altered)
+        docs = {r["key"]: {"name": r["name"], "sections": [], "sources": [{"url": "https://example.test/first"}]} for r in rows}
+        append_licensed_illustrations(docs)
+        for row in context:
+            doc = docs[row["key"]]
+            self.assertEqual(doc["sources"][0]["url"], "https://example.test/first")
+            block = doc["sections"][0]["blocks"][0]
+            self.assertIn(row["source_id"], block["claim_source"]["locus"])
+            self.assertFalse(doc["sections"][0]["spoiler"])
+            self.assertEqual(doc["sections"][1]["blocks"][0]["t"], "licensed-illustration")
+        raceway = docs["landmarks/ambrosia-raceway-park-l590"]
+        self.assertEqual(raceway["sections"][0]["blocks"][1]["claim_source"]["status"], "observed")
