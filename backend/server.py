@@ -23,6 +23,7 @@ from starlette.middleware.cors import CORSMiddleware
 import catalog
 import records
 import sitemap
+from site_intelligence import search_relevance
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / ".env")
@@ -220,24 +221,24 @@ async def get_entity(category: str, slug: str, spoilers: bool = False):
 
 
 @api.get("/search")
-async def search(q: str = Query(min_length=2, max_length=60), spoilers: bool = False, per: int = Query(6, ge=1, le=20)):
-    needle = q.strip().lower()
-    query = {"search": {"$regex": re.escape(needle)}, **LIVE}
-    if not spoilers:
-        query["spoiler"] = {"$ne": True}
-    docs = await db.entities.find(query, CARD).limit(600).to_list(600)
+async def search(q: str = Query(min_length=2, max_length=120), spoilers: bool = False, per: int = Query(6, ge=1, le=20)):
+    matches = []
+    for row in STATE["ents"]:
+        if row.get("spoiler") and not spoilers:
+            continue
+        rank = search_relevance(q, row.get("name"), row.get("search"))
+        if rank >= 0:
+            matches.append((rank, row))
+    matches.sort(key=lambda hit: (hit[0], hit[1]["name"], hit[1]["slug"]))
+    matches = matches[:600]
     groups = {}
-    for d in docs:
-        name = d["name"].lower()
-        d["_rank"] = 0 if name.startswith(needle) else 1 if needle in name else 2
-        groups.setdefault(d["category"], []).append(d)
-    out = []
-    for cat, items in groups.items():
-        items.sort(key=lambda x: (x["_rank"], x["name"]))
-        best = items[0]["_rank"]
-        out.append({"category": cat, "total": len(items), "best": best, "items": [{k: v for k, v in i.items() if k != "_rank"} for i in items[:per]]})
+    for rank, row in matches:
+        item = {k: v for k, v in row.items() if k not in CARD and k != "masked_name"}
+        groups.setdefault(row["category"], []).append((rank, item))
+    out = [{"category": cat, "total": len(items), "best": items[0][0],
+            "items": [item for _, item in items[:per]]} for cat, items in groups.items()]
     out.sort(key=lambda g: (g["best"], -g["total"]))
-    return {"q": q, "total": len(docs), "groups": out}
+    return {"q": q, "total": len(matches), "groups": out}
 
 
 @api.get("/progress-index")

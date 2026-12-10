@@ -1,3 +1,4 @@
+import { DataUnavailable } from "@/components/RouteRecovery";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
 import { VehiclePhoto } from "@/components/VehiclePhoto";
@@ -71,7 +72,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   const c = cat(category);
   const tierSort = useTierSort(category);
   const [prefs, setPrefs] = usePrefs();
-  const { data, error } = useApi(
+  const { data, error, mutate } = useApi(
     `/catalog/${category}/${encodeURIComponent(slug)}?spoilers=${prefs.spoilers}`,
     { keepPreviousData: false },
   );
@@ -79,6 +80,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   usePage(e ? (dynamic ? e.name : route.title) : null, e?.extra?.theme || route.theme);
   const home = dynamic ? route.path : catalogPath(category);
 
+  if (!e && error && error.response?.status !== 404) return <div className="wrap page-head pb-24"><DataUnavailable retry={()=>mutate()} /></div>;
   if (!e && error) {
     return (
       <div className="wrap page-head pb-24" data-testid="detail-not-found">

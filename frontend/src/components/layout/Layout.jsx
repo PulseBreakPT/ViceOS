@@ -12,7 +12,8 @@ import { Menu } from "@/components/layout/Menu";
 import { SearchOverlay } from "@/components/layout/SearchOverlay";
 import { Footer } from "@/components/layout/Footer";
 import { Rail } from "@/components/layout/Rail";
-import { useManifest } from "@/lib/routes";
+import { useManifestState } from "@/lib/routes";
+import { RouteRecovery, DataUnavailable } from "@/components/RouteRecovery";
 
 const Fallback = () => (
   <div className="wrap page-head pb-[calc(var(--u)*30)]" data-testid="page-loading">
@@ -40,7 +41,8 @@ export const Layout = ({ children }) => {
   const { pathname } = location;
   const [prefs] = usePrefs();
   const bare = pathname === "/map" || pathname === "/3d";
-  const ready = Boolean(useManifest());
+  const {manifest,error,mutate}=useManifestState();
+  const ready=Boolean(manifest);
   const main = useRef(null);
   const bar = useRef(null);
   const top = useRef(null);
@@ -73,13 +75,13 @@ export const Layout = ({ children }) => {
       <div className="page">
         <div className="ambient" aria-hidden="true"><i /><i /><i /><b /><em /><em /></div>
         <div className="progress" aria-hidden="true"><i ref={bar} data-testid="scroll-progress" /></div>
-        <a href="#main" className="btn btn--sm skip" data-testid="skip-to-content">Skip to content</a>
+        <a href="#main" onClick={e=>{e.preventDefault();main.current?.focus();}} className="btn btn--sm skip" data-testid="skip-to-content">Skip to content</a>
         <Header onMenu={openMenu} onSearch={openSearch} pinned={bare} />
         <main id="main" tabIndex={-1} ref={main} className="relative z-[1]">
           <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
             <motion.div key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1, transition: { duration: prefs.motion ? 0.5 : 0, ease: "easeOut" } }}
               exit={{ opacity: 0, transition: { duration: prefs.motion ? 0.16 : 0, ease: "easeIn" } }}>
-              <Suspense fallback={<Fallback />}>{ready ? children(location) : <Fallback />}</Suspense>
+              <RouteRecovery key={pathname}><Suspense fallback={<Fallback />}>{ready ? children(location) : error ? <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} title="Navigation unavailable" /></div> : <Fallback />}</Suspense></RouteRecovery>
             </motion.div>
           </AnimatePresence>
         </main>

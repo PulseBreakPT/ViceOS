@@ -1,3 +1,4 @@
+import { rankedRouteSearch } from "@/lib/siteIntelligence.mjs";
 import { TierBadge } from "@/components/TierBadge";
 import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -25,10 +26,10 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
     return () => clearTimeout(t);
   }, [q]);
   const active = term.length >= 2;
-  const { data, isLoading } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
-  const results = active && data?.q === term ? data : null;
+  const { data, isLoading,error,mutate } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
+  const results = active && data?.q?.trim().toLowerCase() === term.trim().toLowerCase() ? data : null;
   const needle = term.toLowerCase();
-  const pages = active && m ? m.routes.filter((r) => r.path !== "/" && `${r.title} ${r.blurb || ""}`.toLowerCase().includes(needle)).sort((a, b) => a.title.toLowerCase().indexOf(needle) - b.title.toLowerCase().indexOf(needle)).slice(0, 8) : [];
+  const pages = active && m ? rankedRouteSearch(m.routes,term,8,prefs.spoilers) : [];
   const commands = [
     [`Spoilers: ${prefs.spoilers ? "hide" : "show"}`, "spoilers", () => setPrefs({ spoilers: !prefs.spoilers })],
     [`Motion: turn ${prefs.motion ? "off" : "on"}`, "motion", () => setPrefs({ motion: !prefs.motion })],
@@ -62,7 +63,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
             <label className="relative block">
               <span className="sr-only">Search the whole companion</span>
               <Search className="absolute left-[1.3em] top-1/2 -translate-y-1/2 w-[1.3em] h-[1.3em] text-[var(--accent-1)]" aria-hidden="true" />
-              <input autoFocus type="search" className="search__input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Pages, vehicles, weapons, missions, places…" data-testid="search-input" />
+              <input autoFocus type="search" className="search__input" value={q} maxLength={120} onChange={(e) => setQ(e.target.value)} placeholder="Pages, vehicles, weapons, missions, places…" data-testid="search-input" />
             </label>
             <p className="xs mute mt-3 mb-0 flex flex-wrap items-center gap-x-4 gap-y-1">
               <span>↑ ↓ to move</span><span className="inline-flex items-center gap-1"><CornerDownLeft className="w-3 h-3" aria-hidden="true" /> to open</span><span>Esc to close</span><span>/ or Ctrl K to search from any page</span>
@@ -124,7 +125,8 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                 )}
               </div>
             )}
-            {active && !results && isLoading && <p className="soft mt-[calc(var(--u)*10)]" data-testid="search-loading">Searching…</p>}
+            {active && error && <p className="sm soft mt-4" role="alert">Database search unavailable. <button className="chip" onClick={()=>mutate()}>Retry</button></p>}
+            {active && !results && isLoading && !error && <p className="soft mt-[calc(var(--u)*10)]" data-testid="search-loading">Searching…</p>}
             {empty && <p className="lead mt-[calc(var(--u)*10)] [overflow-wrap:anywhere]" data-testid="search-empty">Nothing in the companion matches “{term}”.</p>}
             {results && results.total > 0 && (
               <div className="mt-[calc(var(--u)*8)]" data-testid="search-results">
