@@ -183,7 +183,7 @@ export const blockFor = (e) => {
   if (e.masked) return null;
   if (e.category === "characters") return <Character x={x} />;
   if (e.category === "locations" && x.images) return <Region x={x} />;
-  if (e.category === "radio") return <Radio x={x} />;
+  if (e.category === "radio" && !x.creditsOnly) return <Radio x={x} />;
   if (e.category === "news") return <News e={e} x={x} />;
   if (e.category === "outfits" && x.images?.length) return <Gallery images={x.images.map((src) => ({ src, alt: e.name }))} id="detail-gallery" />;
   if (e.category === "cheats") return <Cheat x={x} />;
