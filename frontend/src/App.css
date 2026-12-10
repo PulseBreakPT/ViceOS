@@ -806,3 +806,66 @@ button.chip--wrapping svg { flex: none; }
     .home-actions { justify-content: center; }
     .home-actions > .btn { flex: 0 1 auto; }
 }
+
+
+/* Shared editorial banners. The nearly transparent centre keeps artwork legible;
+   the edge tint is drawn from the surrounding route surface, not pure black. */
+.vice-banner {
+    --banner-edge: var(--t-900);
+    --banner-vignette: radial-gradient(ellipse at 50% 46%, transparent 52%, color-mix(in srgb, var(--banner-edge) 14%, transparent) 80%, color-mix(in srgb, var(--banner-edge) 44%, transparent) 100%);
+    --banner-colour: color-mix(in srgb, var(--accent-2) 12%, var(--t-850));
+    position: relative; isolation: isolate; min-width: 0;
+    border-radius: var(--radius-lg);
+}
+.vice-banner:not(.vice-banner--photo) {
+    background: var(--banner-vignette),
+      radial-gradient(ellipse 52% 120% at 19% 108%, color-mix(in srgb, var(--accent-2) 16%, transparent), transparent 80%),
+      radial-gradient(ellipse 52% 132% at 83% -14%, color-mix(in srgb, var(--accent-1) 13%, transparent), transparent 78%),
+      var(--banner-colour);
+    border: 1px solid color-mix(in srgb, var(--accent-2) 15%, var(--t-750));
+}
+.vice-banner--page {
+    display: grid; justify-items: center; align-content: center;
+    gap: clamp(.55rem, 1.2vw, 1.1rem); text-align: center;
+    min-height: clamp(8.5rem, 18vw, 15rem);
+    padding: clamp(1.15rem, 3.6vw, 3.4rem) clamp(.9rem, 4vw, 3.5rem);
+    margin-block-start: clamp(.9rem, 2.2vw, 1.75rem);
+}
+.vice-banner--page > :is(h1, .head__title) { margin: 0 auto; max-width: 20ch; overflow-wrap: anywhere; }
+.vice-banner--page .lead { max-width: 52ch; margin: 0 auto; }
+.vice-banner__detail-title { display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: .55rem .8rem; min-width: 0; max-width: 100%; }
+.vice-banner__detail-title h1 { overflow-wrap: anywhere; max-width: 22ch; }
+.vice-banner--section {
+    display: grid; grid-auto-flow: row; justify-items: center; align-content: center;
+    gap: clamp(.3rem, .7vw, .65rem); text-align: center;
+    padding: clamp(.65rem, 1.55vw, 1.12rem) clamp(.75rem, 2.2vw, 1.8rem);
+}
+.vice-banner--section > h2 { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.vice-banner--record { grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; justify-items: start; text-align: left; }
+.vice-banner--record > h2 { text-align: center; justify-self: center; }
+.vice-banner--record::after { content: ""; width: 1.35rem; }
+.home-hero--cover .vice-banner--photo::after {
+    inset: 0;
+    background: var(--banner-vignette), linear-gradient(180deg, transparent 47%, color-mix(in srgb, var(--banner-edge) 30%, transparent) 69%, color-mix(in srgb, var(--banner-edge) 89%, transparent) 100%);
+}
+.vice-banner--music { margin: var(--head-top) var(--pad) 0; min-height: clamp(14rem, 32vw, 31rem); align-items: center; text-align: center; }
+.vice-banner--music .hero__veil {
+    background: var(--banner-vignette), linear-gradient(180deg, color-mix(in srgb, var(--banner-edge) 54%, transparent), color-mix(in srgb, var(--banner-edge) 77%, transparent));
+}
+.vice-banner--music .wrap { padding-block: clamp(1.5rem, 4vw, 4rem); }
+.vice-banner--music .lead { margin-inline: auto; }
+.vice-banner--map {
+    position: absolute; z-index: 4; left: var(--gutter); right: var(--gutter);
+    top: calc(var(--header-h) + var(--u)); height: 2rem;
+    display: grid; place-items: center; text-align: center; pointer-events: none;
+    overflow: hidden;
+}
+.map .map__tools { margin-top: 2.45rem; }
+.map .map__panel { margin-top: 2.45rem; }
+@media (max-width: 767px) {
+    .map .map__zoom { margin-top: 2.45rem; }
+    .vice-banner--music { --banner-edge: var(--t-900); }
+}
+@media (forced-colors: active) {
+    .vice-banner:not(.vice-banner--photo) { color: CanvasText; background: Canvas; border-color: CanvasText; }
+}

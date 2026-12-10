@@ -19,10 +19,12 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
   return (
     <header className="head" data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
       <Crumbs items={[...crumbsFor(route, Boolean(tail)), ...(tail ? [[tail]] : [])]} />
-      <h1 className={`${size} head__title split`} data-testid="page-title">
-        {text.split(/\s+/).filter(Boolean).map((word, i) => <Fragment key={i}><span className="w"><span style={{ "--w": i }}>{word}</span></span>{" "}</Fragment>)}{count != null && <span className="count count--lg align-top ml-3" data-testid="page-count">{count.toLocaleString()}</span>}
-      </h1>
-      {blurb && <p className="lead head__lead" data-testid="page-lead">{blurb}</p>}
+      <div className="vice-banner vice-banner--page" data-testid="page-banner">
+        <h1 className={`${size} head__title split`} data-testid="page-title">
+          {text.split(/\s+/).filter(Boolean).map((word, i) => <Fragment key={i}><span className="w"><span style={{ "--w": i }}>{word}</span></span>{" "}</Fragment>)}{count != null && <span className="count count--lg align-top ml-3" data-testid="page-count">{count.toLocaleString()}</span>}
+        </h1>
+        {blurb && <p className="lead head__lead" data-testid="page-lead">{blurb}</p>}
+      </div>
       {children}
     </header>
   );
@@ -50,7 +52,7 @@ export const SectionStrip = ({ route }) => {
   if (!sec) return null;
   return (
     <nav className="wrap section" aria-label={`More in ${sec.label}`} data-testid="section-strip">
-      <p className="d4 mb-[calc(var(--u)*3)]">More in {sec.label}</p>
+      <div className="vice-banner vice-banner--section mb-[calc(var(--u)*3)]" data-testid="section-banner"><h2 className="d4 m-0">More in {sec.label}</h2></div>
       <div className="flex flex-wrap gap-2">
         {siblings(route).map((r) => (
           <Link key={r.path} to={r.path} className={`chip ${r.path === route.path ? "chip--on" : ""}`} aria-current={r.path === route.path ? "page" : undefined} data-testid={`strip-${tid(r.path)}`}>

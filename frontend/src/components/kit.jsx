@@ -75,7 +75,7 @@ export const CountUp = ({ value }) => {
 };
 
 export const SectionHead = ({ title, count, to, id, children }) => (
-  <div className="sec-head">
+  <div className="sec-head vice-banner vice-banner--section" data-testid="section-banner">
     <h2 className="h2 flex items-center gap-3">{title}{count != null && <span className="count">{count}</span>}</h2>
     <i className="sec-head__rule" aria-hidden="true" />
     <div className="flex items-center gap-2 flex-none">
