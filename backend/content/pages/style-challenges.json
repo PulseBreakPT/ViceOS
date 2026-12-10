@@ -1,25 +1,75 @@
 {
   "path": "/style/challenges",
   "title": "Style Challenges",
-  "summary": "Themed outfit challenges.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Separate fan outfit prompts from GTA VI’s own shopping objectives.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "A fan theme is not game progress",
+      "status": "community",
+      "body": [
+        "GTA Town runs its own daily outfit showcase. It is a community activity, not a Rockstar goal or a ViceOS competition. Check GTA Town directly for the current theme and rules; no entry or vote is submitted from this page."
+      ],
+      "links": [
+        [
+          "GTA Town: its own daily style challenge",
+          "https://gtatown.com/style/challenges"
+        ],
+        [
+          "See how to save a look in GTA VI",
+          "/style/create"
+        ]
+      ]
     },
     {
-      "heading": "How to take part",
-      "status": "unknown",
-      "body": []
+      "heading": "Use an outfit prompt as inspiration",
+      "status": "community",
+      "body": [
+        "For a free-roam look, try three pieces you already own: one jacket or shirt, contrasting bottoms and a pair of shoes that fits the silhouette. Save the finished combination separately if you want to keep it. A prompt here never unlocks an item."
+      ],
+      "links": [
+        [
+          "All Things How: captured wardrobe and trunk prompts",
+          "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+        ],
+        [
+          "Open in-game Photo Studio guide",
+          "/creators/photo-studio"
+        ]
+      ]
     },
     {
-      "heading": "Rules",
-      "status": "unknown",
-      "body": []
+      "heading": "Find the ones that count in GTA VI",
+      "status": "community",
+      "body": [
+        "For game progress, check the Shopping category in Challenges. Well Dressed tracks clothing spending; Well Groomed is a separate hairstyle-spending goal. Saving or photographing an outfit does not replace the required purchases.",
+        "Use the game’s current goal card for totals. The shopping checklist and your personal wardrobe serve different purposes."
+      ],
+      "links": [
+        [
+          "PowerPyx: released-game shopping objectives",
+          "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+        ],
+        [
+          "Browse game challenges",
+          "/challenges"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "GTA Town: its own daily style challenge",
+      "url": "https://gtatown.com/style/challenges"
+    },
+    {
+      "name": "PowerPyx: released-game shopping objectives",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+    },
+    {
+      "name": "All Things How: captured wardrobe and trunk prompts",
+      "url": "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+    }
+  ]
 }

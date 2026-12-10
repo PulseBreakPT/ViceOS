@@ -1,9 +1,62 @@
 {
   "path": "/style/stores",
   "title": "Clothing Stores",
-  "summary": "Every clothes and shoe store on the map.",
-  "status": "live",
-  "updated": null,
-  "sections": [],
-  "sources": []
+  "summary": "Use the store category and brand to choose where to shop in Leonida.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Shop by category before travelling",
+      "status": "community",
+      "body": [
+        "In the game, filter the Style map by the type of shop you need. The walkthrough separates casual clothing, sportswear, formal clothing, souvenirs and swimwear, and thrift. Footwear has its own shop list.",
+        "For formal wear, the walkthrough found matching stock at Ferruccio Tucci branches. Check the brand first rather than assuming a second branch has a different range."
+      ],
+      "links": [
+        [
+          "PowerPyx: observed clothing-store categories and branches",
+          "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+        ],
+        [
+          "Browse clothing and accessories",
+          "/style/clothes"
+        ]
+      ]
+    },
+    {
+      "heading": "A pin is a storefront reference",
+      "status": "community",
+      "body": [
+        "The map can point you to the right part of an arcade without proving every stall stocks the same items. New location notes identify the entrance first. For spending objectives such as Well Dressed, check what the in-game counter records instead of tallying store visits."
+      ],
+      "links": [
+        [
+          "PowerPyx: observed clothing-store categories and branches",
+          "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+        ],
+        [
+          "PowerPyx: released-game shopping objectives",
+          "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+        ],
+        [
+          "Vice City: Dollar Domain storefront",
+          "/map?pin=clothing-048"
+        ],
+        [
+          "Game and community style challenges",
+          "/style/challenges"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: observed clothing-store categories and branches",
+      "url": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/"
+    },
+    {
+      "name": "PowerPyx: released-game shopping objectives",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+    }
+  ]
 }

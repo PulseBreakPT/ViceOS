@@ -1,0 +1,135 @@
+[
+  {
+    "id": "clothing-047",
+    "name": "Souvenir Shop",
+    "kind": "shop",
+    "note": "The souvenir entrance is beneath two yellow and red T-shirt signs. Look past the tiled corner to the open display rather than for a freestanding shop sign.",
+    "frame": "gta6-clothing-047.webp"
+  },
+  {
+    "id": "clothing-048",
+    "name": "Dollar Domain",
+    "kind": "shop",
+    "note": "Dollar Domain is under the broad yellow discount sign. The recessed counter and a rack of colourful pouches mark the right entrance at the edge of the arcade.",
+    "frame": "gta6-clothing-048.webp"
+  },
+  {
+    "id": "clothing-051",
+    "name": "Sea Swell Gifts",
+    "kind": "shop",
+    "note": "At the end of the covered arcade, look for the orange canopy beside a round dark column. Bright upright cases stand next to the storefront opening.",
+    "frame": "gta6-clothing-051.webp"
+  },
+  {
+    "id": "clothing-052",
+    "name": "Starboard Souvenirs",
+    "kind": "shop",
+    "note": "Under the orange canopy, look for the stall immediately beside a pair of white screen panels. The low display table faces diagonally into the arcade.",
+    "frame": "gta6-clothing-052.webp"
+  },
+  {
+    "id": "clothing-053",
+    "name": "Vice Style",
+    "kind": "shop",
+    "note": "The orange awning sits over an open stall with a mannequin near the left post. Clothing racks line the back, beyond the low display table.",
+    "frame": "gta6-clothing-053.webp"
+  },
+  {
+    "id": "clothing-054",
+    "name": "Sunshine Sally’s",
+    "kind": "shop",
+    "note": "The dark blue awning and the mannequin at the right edge distinguish this arcade frontage. The nearby orange-awning stalls are separate map references.",
+    "frame": "gta6-clothing-054.webp"
+  },
+  {
+    "id": "clothing-055",
+    "name": "Dock Ring Souvenirs",
+    "kind": "shop",
+    "note": "Follow the orange awning to the frontage with a pale shutter and a small display rack at the right edge. The exterior approach stays under the covered arcade.",
+    "frame": "gta6-clothing-055.webp"
+  },
+  {
+    "id": "clothing-056",
+    "name": "Coquina Box",
+    "kind": "shop",
+    "note": "Look for the low table directly in the middle of the opening under the orange canopy. White shutters flank the recess, which faces the tiled arcade.",
+    "frame": "gta6-clothing-056.webp"
+  },
+  {
+    "id": "clothing-057",
+    "name": "Knick Knack Paddle Shack",
+    "kind": "shop",
+    "note": "The faded blue canopy is above an open stall divided by dark display racks. The pale screen and mannequin are on the right, facing the walkway.",
+    "frame": "gta6-clothing-057.webp"
+  },
+  {
+    "id": "clothing-058",
+    "name": "Island Gifts",
+    "kind": "shop",
+    "note": "The stall is under an orange awning, with a white folding screen at the left. A rack wraps the column near the bright end of the arcade.",
+    "frame": "gta6-clothing-058.webp"
+  },
+  {
+    "id": "clothing-pickups-005",
+    "name": "SCUBA Gear",
+    "kind": "x-clothing-pickups",
+    "note": "The scuba equipment is beside stacked wooden pallets on the dock. Check the waterside of the pile rather than the open walkway behind it.",
+    "frame": "gta6-clothing-pickups-005.webp"
+  },
+  {
+    "id": "clothing-pickups-020",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "In the nighttime reference, the gear leans against a long low box at the edge of the dock. It is just beyond the dark upright support.",
+    "frame": "gta6-clothing-pickups-020.webp"
+  },
+  {
+    "id": "clothing-pickups-021",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "Look on the ground around a white chest below a dark post. Two yellow tanks stand at the left, while more equipment is set against the front.",
+    "frame": "gta6-clothing-pickups-021.webp"
+  },
+  {
+    "id": "clothing-pickups-022",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "The yellow tank stands on top of a white dock box rather than on the boards beside it. Additional gear is visible by the curved rail to the left.",
+    "frame": "gta6-clothing-pickups-022.webp"
+  },
+  {
+    "id": "clothing-pickups-023",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "The kit is near the short white dock chest, with round fenders on either side. The distant city lights are across the water behind the chest.",
+    "frame": "gta6-clothing-pickups-023.webp"
+  },
+  {
+    "id": "clothing-pickups-024",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "Two white boxes sit beside the moored yacht. The tanks and equipment are in the gap between the boxes, not up on the yacht’s deck.",
+    "frame": "gta6-clothing-pickups-024.webp"
+  },
+  {
+    "id": "clothing-pickups-026",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "Find the equipment and a blue container between two square columns on the waterfront. The boardwalk and rail are behind the pickup.",
+    "frame": "gta6-clothing-pickups-026.webp"
+  },
+  {
+    "id": "clothing-pickups-027",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "In the marina, the tanks are against the white dock boxes beside the green bin. Look on the pavement, not inside the boats.",
+    "frame": "gta6-clothing-pickups-027.webp"
+  },
+  {
+    "id": "clothing-pickups-028",
+    "name": "Scuba Gear (dock)",
+    "kind": "x-clothing-pickups",
+    "note": "The tanks and fins are at ground level beside a pale exterior wall. Green-framed glazed doors identify the entrance just to the right of them.",
+    "frame": "gta6-clothing-pickups-028.webp"
+  }
+]

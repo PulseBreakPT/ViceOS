@@ -1,9 +1,53 @@
 {
   "path": "/style/wardrobe",
   "title": "Wardrobe",
-  "summary": "Tick the looks and clothing pickups Jason and Lucia own.",
-  "status": "live",
-  "updated": null,
-  "sections": [],
-  "sources": []
+  "summary": "Track owned clothing and outfits in this browser without modifying your GTA VI save.",
+  "status": "community",
+  "updated": "2026-12-10",
+  "sections": [
+    {
+      "heading": "Track what you own, not what you are wearing",
+      "status": "community",
+      "body": [
+        "Mark a look in ViceOS only after you confirm it in the game. This checklist stores its marks in this browser. It does not read your console inventory or add an outfit to your game."
+      ],
+      "links": [
+        [
+          "VGC: safehouse wardrobe and clothing pickups",
+          "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
+        ],
+        [
+          "See official and world outfits",
+          "/style/outfits"
+        ]
+      ]
+    },
+    {
+      "heading": "There are three separate states",
+      "status": "community",
+      "body": [
+        "An item can be owned in the game without being worn. A look can be saved at the game’s wardrobe without being in your car. Use the car icon if you are checking whether a saved look is packed, and use the website tick only for your own collection tracking."
+      ],
+      "links": [
+        [
+          "All Things How: captured wardrobe and trunk prompts",
+          "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+        ],
+        [
+          "How to save and pack a look",
+          "/style/create"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "VGC: safehouse wardrobe and clothing pickups",
+      "url": "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
+    },
+    {
+      "name": "All Things How: captured wardrobe and trunk prompts",
+      "url": "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+    }
+  ]
 }

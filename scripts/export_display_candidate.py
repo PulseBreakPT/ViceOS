@@ -110,6 +110,8 @@ def write_base(out):
     apply_field_panels(pins)
     from ev_field_notes import apply_ev_notes
     apply_ev_notes(pins)
+    from style_location_notes import apply_style_locations
+    apply_style_locations(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
