@@ -25,7 +25,27 @@ PLACEMENTS = {
     "collectibles/streetart": ("hq/ahol-street-art.svg", "ahol-street-art"),
     "collectibles/x-scoop-container": ("hq/scoop-container.svg", "scoop-container"),
     "collectibles/x-yellow-loot-box": ("hq/yellow-loot-box.svg", "yellow-loot-box"),
+    "landmarks/tennis-stadium-l127": ("gtadb/catalan-tennis.svg", "L127"),
+    "landmarks/akio-hotel-l387": ("gtadb/akio-hotel.svg", "L387"),
+    "landmarks/clarissa-hotel-l569": ("gtadb/clarissa-hotel.svg", "L569"),
+    "landmarks/ambrosia-raceway-park-l590": ("gtadb/ambrosia-raceway.svg", "L590"),
+    "landmarks/shoreline-market-l671": ("gtadb/shoreline-market.svg", "L671"),
+    "landmarks/fire-station-l2785": ("hq/fire-station.svg", "fire-station"),
+    "landmarks/vice-city-hospital-l2760": ("hq/hospital.svg", "hospital"),
+    "collectibles/x-wyman-car": ("hq/wyman-car.svg", "wyman-car"),
+    "shops/primo-electronics-phone-store-004": ("hq/phone-store.svg", "phone-store"),
 }
+
+
+# Only these manually reviewed contexts may add original text alongside a locator.
+WAYFINDING_ROWS = {
+    "landmarks/tennis-stadium-l127": ('L127', 'L2763', 'L2216', 'L652'),
+    "landmarks/akio-hotel-l387": ('L387', 'L630', 'L540', 'L1121'),
+    "landmarks/clarissa-hotel-l569": ('L569', 'L224', 'L2266', 'L222'),
+    "landmarks/ambrosia-raceway-park-l590": ('L590', 'L3784', 'L1199', 'L932'),
+    "landmarks/shoreline-market-l671": ('L671', 'L567', 'L440', 'L710'),
+}
+RACEWAY_VIDEO = "https://www.youtube.com/watch?v=4udwRnNKGk8"
 
 
 def reviewed(rows=None):
@@ -39,6 +59,14 @@ def reviewed(rows=None):
             raise ValueError(f"Unverified illustration mapping: {key}")
         if not r["alt"] or not r["caption"]:
             raise ValueError(f"Missing illustration descriptions: {key}")
+        expected_rows = WAYFINDING_ROWS.get(key, ())
+        context = r.get("wayfinding")
+        if tuple(r.get("source_rows", ())) != expected_rows or bool(context) != bool(expected_rows):
+            raise ValueError(f"Unverified locator context: {key}")
+        if context:
+            if (not context["title"] or not 110 <= len(context["note"]) <= 370
+                    or context.get("gameplay") != (RACEWAY_VIDEO if r["source_id"] == "L590" else None)):
+                raise ValueError(f"Unverified wayfinding: {key}")
         content = (ASSETS / path).read_bytes()
         if sha256(content).hexdigest() != r["sha256"] or len(content) > 16000:
             raise ValueError(f"Unreviewed illustration bytes: {key}")
@@ -71,11 +99,29 @@ def append_licensed_illustrations(dossiers, rows=None):
         section = {"title": "Landmark locator" if r["kind"]=="locator" else "Map reference illustration",
                    "spoiler": False, "blocks": [{"t":"licensed-illustration", **{k:r[k] for k in ("asset","kind","alt","caption")},
                                                   "source":media_credit(r)}]}
-        old = [s for s in d["sections"] if s["title"] == section["title"]]
+        sections, sources = [section], list(d.get("sources", []))
+        context = r.get("wayfinding")
+        if context:
+            credit = media_credit(r)
+            source = {"name": credit["name"], "url": credit["url"],
+                      "locus": ", ".join(r["source_rows"]), "checked": "2026-12-10", "status": "reported"}
+            blocks = [{"t": "p", "text": context["note"], "claim_source": source}]
+            if "gameplay" in context:
+                # The event name is a played example, not inferred from the map.
+                blocks.append({"t": "p", "text": "Look for Ambrosia Raceway in the race menu: the recorded demolition events use this venue, not the stadium.",
+                               "claim_source": {"name": "Paragleiber · Ambrosia demolition race gameplay",
+                                                "url": context["gameplay"], "locus": "Race entry and course",
+                                                "checked": "2026-12-10", "status": "observed"}})
+            known = {value["url"] for value in sources}
+            sources.extend({"name": b["claim_source"]["name"], "url": b["claim_source"]["url"]}
+                           for b in blocks if b["claim_source"]["url"] not in known)
+            sections.insert(0, {"title": context["title"], "spoiler": False, "blocks": blocks})
+        titles = {s["title"] for s in sections}
+        old = [s for s in d["sections"] if s["title"] in titles]
         if old:
-            if old == [section]:
+            if old == sections:
                 continue
-            raise ValueError(f"Preserve an existing illustration section: {key}")
-        pending.append((key, {**d, "sections": [*d["sections"], section]}))
+            raise ValueError(f"Preserve an existing illustration or wayfinding section: {key}")
+        pending.append((key, {**d, "sections": [*d["sections"], *sections], **({"sources": sources} if context else {})}))
     dossiers.update(pending)
     return {k for k, _ in pending}
