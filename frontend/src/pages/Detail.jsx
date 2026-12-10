@@ -124,15 +124,15 @@ export default function Detail({ route, category, slug, dynamic }) {
     return (
       <article className="character-editorial wrap page-head" data-testid="detail-page">
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
-        <header className="character-editorial__header">
+        <header className="character-editorial__header vice-banner vice-banner--page" data-testid="page-banner">
           <p className="d4">{e.facets.role || "Character"}{e.facets.region ? " · " + e.facets.region : ""}</p>
           <h1 className="d1" data-testid="detail-title">{e.name}</h1>
           {e.status === "official" && e.subtitle && <p className="lead">{e.subtitle}</p>}
-          <div className="flex flex-wrap gap-3"><FavButton entity={e} size="md" /><ShareButton /></div>
+          <div className="flex flex-wrap justify-center gap-3"><FavButton entity={e} size="md" /><ShareButton /></div>
         </header>
         {images.length > 0 ? <Gallery images={images.slice(0, 1)} id="character-editorial-cover" cols="grid-cols-1" feature={false} /> : <div className="card p-6 text-center" data-testid="character-portrait-missing"><p className="d4">No verified portrait</p></div>}
         <div className="character-editorial__body">
-          {sections.map(s => <section key={s.title}><h2 className="h2">{s.title}</h2>{s.blocks.map((b,i) => <div key={i}><p>{b.text}</p><ClaimSource value={b.claim_source} /></div>)}</section>)}
+          {sections.map(s => <section key={s.title}><header className="vice-banner vice-banner--section" data-testid="section-banner"><h2 className="h2 m-0">{s.title}</h2></header>{s.blocks.map((b,i) => <div key={i}><p>{b.text}</p><ClaimSource value={b.claim_source} /></div>)}</section>)}
           {!sections.length && <section><h2 className="h2">Biography</h2><p>{e.summary || "No verified biography."}</p></section>}
           {relations.size > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{Array.from(relations.values(), r => <div key={r.slug}><Link to={`${catalogPath("characters")}/${r.slug}`} className="chip">{r.name}</Link>{r.source && <div><ClaimSource value={r.source} /></div>}</div>)}</div></section>}
           {e.extra?.quotes?.[0] && <blockquote className="quote grad-text">“{e.extra.quotes[0]}”</blockquote>}
@@ -311,9 +311,11 @@ export default function Detail({ route, category, slug, dynamic }) {
     <article data-testid="detail-page">
       <header className="wrap page-head head">
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
-        <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
-        <div className="flex items-start justify-between gap-3 mt-[calc(var(--u)*3)]"><h1 className={`${size} max-w-[18ch] min-w-0`} data-testid="detail-title">{e.name}</h1><TierBadge entity={e} large /></div>
-        {!vehicle && lead && <p className="lead mt-[calc(var(--u)*6)] max-w-[30ch]" data-testid="detail-lead">{lead}</p>}
+        <div className="vice-banner vice-banner--page" data-testid="page-banner">
+          <p className="d4 m-0" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
+          <div className="vice-banner__detail-title"><h1 className={`${size} min-w-0 m-0`} data-testid="detail-title">{e.name}</h1><TierBadge entity={e} large /></div>
+          {!vehicle && lead && <p className="lead m-0" data-testid="detail-lead">{lead}</p>}
+        </div>
         <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
           {!e.masked && <FavButton entity={e} size="md" />}
           <ShareButton />
