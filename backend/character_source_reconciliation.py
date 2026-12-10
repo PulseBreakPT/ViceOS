@@ -8,7 +8,7 @@ from data_intelligence import DataError, identifier, read_document, text
 
 @lru_cache(maxsize=1)
 def review():
-    path = Path(__file__).parent / "data" / "gta6hq_character_review.json"
+    path = Path(__file__).parent / "data" / "character_source_review.json"
     doc, digest = read_document(path)
     if doc.get("schema_version") != 1 or doc.get("source_id") != "gta6-hq-repo":
         raise DataError("Invalid GTA6 HQ review schema")

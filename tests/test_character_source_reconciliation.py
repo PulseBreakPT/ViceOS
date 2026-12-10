@@ -3,10 +3,10 @@
 import unittest
 
 from catalog import build
-from gta6hq_reconciliation import audit, review
+from character_source_reconciliation import audit, review
 
 
-class GTA6HQReconciliationTests(unittest.TestCase):
+class CharacterSourceReconciliationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         entities, _, _, _ = build()
