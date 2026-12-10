@@ -1,0 +1,440 @@
+[
+  {
+    "id": "race-045",
+    "name": "Hit 'N' Run VC - Shoreline",
+    "short": "Shoreline",
+    "group": "Salton",
+    "kind": "unique",
+    "video": 33
+  },
+  {
+    "id": "race-044",
+    "name": "Hit 'N' Run VC - Freeway Run",
+    "short": "Freeway Run",
+    "group": "Salton",
+    "kind": "unique",
+    "video": 162
+  },
+  {
+    "id": "race-043",
+    "name": "Hit 'N' Run VC - Airport Run",
+    "short": "Airport Run",
+    "group": "Salton",
+    "kind": "unique",
+    "video": 318
+  },
+  {
+    "id": "race-039",
+    "name": "Hit 'N' Run VC - Little Cuba Run",
+    "short": "Little Cuba Run",
+    "group": "La Perle",
+    "kind": "unique",
+    "video": 534
+  },
+  {
+    "id": "race-040",
+    "name": "Hit 'N' Run VC - Mural Tour",
+    "short": "Mural Tour",
+    "group": "La Perle",
+    "kind": "unique",
+    "video": 699
+  },
+  {
+    "id": "race-047",
+    "name": "Hit 'N' Run VC - Port Cruise",
+    "short": "Port Cruise",
+    "group": "Gloriana Key",
+    "kind": "unique",
+    "video": 917
+  },
+  {
+    "id": "race-046",
+    "name": "Hit 'N' Run VC - The Tunnel",
+    "short": "The Tunnel",
+    "group": "Gloriana Key",
+    "kind": "unique",
+    "video": 1145
+  },
+  {
+    "id": "race-042",
+    "name": "Hit 'N' Run VC - Rialto Run",
+    "short": "Rialto Run",
+    "group": "Ocean Beach",
+    "kind": "unique",
+    "video": 1364
+  },
+  {
+    "id": "race-041",
+    "name": "Hit 'N' Run VC - Beach Blast",
+    "short": "Beach Blast",
+    "group": "Ocean Beach",
+    "kind": "unique",
+    "video": 1555
+  },
+  {
+    "id": "race-048",
+    "name": "Animal Crackers - Wetlands Circuit",
+    "short": "Wetlands Circuit",
+    "group": "Big Pine",
+    "kind": "unique",
+    "video": 1786
+  },
+  {
+    "id": "race-049",
+    "name": "Animal Crackers - Landfill",
+    "short": "Landfill",
+    "group": "Big Pine",
+    "kind": "unique",
+    "video": 2041
+  },
+  {
+    "id": "race-004",
+    "name": "Animal Crackers - Red Canyon Run",
+    "short": "Red Canyon Run",
+    "group": "Grayson",
+    "kind": "unique",
+    "video": 2306
+  },
+  {
+    "id": "race-005",
+    "name": "Animal Crackers - Farm Tour",
+    "short": "Farm Tour",
+    "group": "Grayson",
+    "kind": "unique",
+    "video": 2531
+  },
+  {
+    "id": "race-003",
+    "name": "Animal Crackers - Strip Mine",
+    "short": "Strip Mine",
+    "group": "Redshaw’s",
+    "kind": "unique",
+    "video": 2821
+  },
+  {
+    "id": "race-002",
+    "name": "Animal Crackers - Mountainside",
+    "short": "Mountainside",
+    "group": "Redshaw’s",
+    "kind": "unique",
+    "video": 3015
+  },
+  {
+    "id": "race-007",
+    "name": "Animal Crackers - Golf Tour",
+    "short": "Golf Tour",
+    "group": "Ranchers",
+    "kind": "unique",
+    "video": 3225
+  },
+  {
+    "id": "race-006",
+    "name": "Animal Crackers - Log Jam",
+    "short": "Log Jam",
+    "group": "Ranchers",
+    "kind": "unique",
+    "video": 3469
+  },
+  {
+    "id": "race-030",
+    "name": "Gellhorn Raceway - Basic Loop",
+    "short": "Basic Loop",
+    "group": "Keep it PG",
+    "kind": "unique",
+    "video": 3743
+  },
+  {
+    "id": "race-029",
+    "name": "Gellhorn Raceway - Short Loop",
+    "short": "Short Loop",
+    "group": "Keep it PG",
+    "kind": "unique",
+    "video": 3927
+  },
+  {
+    "id": "race-028",
+    "name": "Gellhorn Raceway - Intermediate Loop CCW",
+    "short": "Intermediate Loop CCW",
+    "group": "Keep it PG",
+    "kind": "unique",
+    "video": 4083
+  },
+  {
+    "id": "race-027",
+    "name": "Gellhorn Raceway - Long Loop",
+    "short": "Long Loop",
+    "group": "Keep it PG",
+    "kind": "unique",
+    "video": 4390
+  },
+  {
+    "id": "race-055",
+    "name": "Gellhorn Raceway - Rallycross Loop",
+    "short": "Rallycross Loop",
+    "group": "Keep it PG",
+    "kind": "unique",
+    "video": 4687
+  },
+  {
+    "id": "race-034",
+    "name": "Gellhorn Raceway - Short Loop CCW",
+    "short": "Short Loop CCW",
+    "group": "Superbikes",
+    "kind": "unique",
+    "video": 4915
+  },
+  {
+    "id": "race-033",
+    "name": "Gellhorn Raceway - Long Loop CCW",
+    "short": "Long Loop CCW",
+    "group": "Superbikes",
+    "kind": "unique",
+    "video": 5065
+  },
+  {
+    "id": "race-032",
+    "name": "Gellhorn Raceway - Full Loop CCW",
+    "short": "Full Loop CCW",
+    "group": "Superbikes",
+    "kind": "unique",
+    "video": 5346
+  },
+  {
+    "id": "race-038",
+    "name": "Gellhorn Raceway - Basic Loop CCW",
+    "short": "Basic Loop CCW",
+    "group": "Supercars",
+    "kind": "unique",
+    "video": 5834
+  },
+  {
+    "id": "race-037",
+    "name": "Gellhorn Raceway - Intermediate Loop",
+    "short": "Intermediate Loop",
+    "group": "Supercars",
+    "kind": "unique",
+    "video": 6009
+  },
+  {
+    "id": "race-035",
+    "name": "Gellhorn Raceway - Full Loop",
+    "short": "Full Loop",
+    "group": "Supercars",
+    "kind": "unique",
+    "video": 6295
+  },
+  {
+    "id": "race-016",
+    "name": "Ambrosia Raceway - Oval",
+    "short": "Oval",
+    "group": "Ambrosia demolition series",
+    "kind": "unique",
+    "video": 6758
+  },
+  {
+    "id": "race-017",
+    "name": "Ambrosia Raceway - Figure 8",
+    "short": "Figure 8",
+    "group": "Ambrosia demolition series",
+    "kind": "unique",
+    "video": 6935
+  },
+  {
+    "id": "race-023",
+    "name": "Thrillbilly Mud Club - Trash Dash",
+    "short": "Trash Dash",
+    "group": "Mud Club dirt track",
+    "kind": "unique",
+    "video": 7238
+  },
+  {
+    "id": "race-022",
+    "name": "Thrillbilly Mud Club - Sludge Rush",
+    "short": "Sludge Rush",
+    "group": "Mud Club dirt track",
+    "kind": "unique",
+    "video": 7411
+  },
+  {
+    "id": "race-021",
+    "name": "Thrillbilly Mud Club - Dirt Slam",
+    "short": "Dirt Slam",
+    "group": "Mud Club dirt track",
+    "kind": "unique",
+    "video": 7568
+  },
+  {
+    "id": "race-020",
+    "name": "Thrillbilly Mud Club - Muck Scramble",
+    "short": "Muck Scramble",
+    "group": "Mud Club dirt track",
+    "kind": "unique",
+    "video": 7761
+  },
+  {
+    "id": "race-019",
+    "name": "Thrillbilly Mud Club - Hog Hustle",
+    "short": "Hog Hustle",
+    "group": "Mud Club dirt track",
+    "kind": "unique",
+    "video": 7907
+  },
+  {
+    "id": "race-018",
+    "name": "Thrillbilly Mud Club - Big Mud",
+    "short": "Big Mud",
+    "group": "Mud Club dirt track",
+    "kind": "unique",
+    "video": 8097
+  },
+  {
+    "id": "race-011",
+    "name": "Thrillbilly Mud Club - Skid Loop",
+    "short": "Skid Loop",
+    "group": "Mud Club oval",
+    "kind": "unique",
+    "video": 8302
+  },
+  {
+    "id": "race-012",
+    "name": "Thrillbilly Mud Club - Figure 8 Blitz",
+    "short": "Figure 8 Blitz",
+    "group": "Mud Club oval",
+    "kind": "unique",
+    "video": 8392
+  },
+  {
+    "id": "race-052",
+    "name": "Boone Speedway - Oval",
+    "short": "Oval",
+    "group": "Boone elimination series",
+    "kind": "unique",
+    "video": 8524
+  },
+  {
+    "id": "race-053",
+    "name": "Boone Speedway - Figure 8",
+    "short": "Figure 8",
+    "group": "Boone elimination series",
+    "kind": "unique",
+    "video": 8643
+  },
+  {
+    "id": "race-024",
+    "name": "Ambrosia Raceway - Raceway Trial",
+    "short": "Raceway Trial",
+    "kind": "medal",
+    "video": 0,
+    "note": "Finish an Ambrosia lap in under 15 seconds. This is the timed track trial, not either of the two demolition races."
+  },
+  {
+    "id": "race-050",
+    "name": "Hamlet - BMX Stunt Run",
+    "short": "BMX Stunt Run",
+    "kind": "medal",
+    "video": 68,
+    "note": "Score 3,000 air-time points before the timer expires. The pink rings extend the attempt; the ramps in the starting area give opportunities to build your score."
+  },
+  {
+    "id": "race-051",
+    "name": "Boone Speedway - Speedway Trial",
+    "short": "Speedway Trial",
+    "kind": "medal",
+    "video": 204,
+    "note": "Race the track against the gold timer. The reference run uses a buggy from the parking area and enters its second lap at speed. Do not select the Elimination Oval or Figure 8."
+  },
+  {
+    "id": "race-036",
+    "name": "Gellhorn Raceway - Raceway Trial",
+    "short": "Raceway Trial",
+    "kind": "medal",
+    "video": 270,
+    "note": "Aim for a full Gellhorn lap within 3:15. Choose Raceway Trial, not one of the opposite-direction Unique Race layouts."
+  },
+  {
+    "id": "race-026",
+    "name": "Gellhorn Raceway - Dragway Trial",
+    "short": "Dragway Trial",
+    "kind": "medal",
+    "video": 501,
+    "note": "The gold target is a 12-second drag run. Select Dragway Trial rather than the multi-corner Raceway Trial at the same complex."
+  },
+  {
+    "id": "race-001",
+    "name": "Mount Kalaga - Cycling Trial",
+    "short": "Cycling Trial",
+    "kind": "medal",
+    "video": 551,
+    "note": "This is the downhill cycling medal trial. Bicycles are shown by the start, and the pause menu offers Restart Trial after a failed attempt."
+  },
+  {
+    "id": "race-014",
+    "name": "Thrillbilly Mud Club - Air Time Stunt Run",
+    "short": "Air Time Stunt Run",
+    "kind": "medal",
+    "video": 650,
+    "note": "Score 1,600 stunt points within 30 seconds. The recording uses the large central ramp for repeated airborne stunts."
+  },
+  {
+    "id": "race-010",
+    "name": "Thrillbilly Mud Club - Drag Trial",
+    "short": "Drag Trial",
+    "kind": "medal",
+    "video": 698,
+    "note": "This is a straight dirt drag against the timer. The recorded gold run uses the in-game boost after the start countdown; it is not the Mud Club’s hill climb."
+  },
+  {
+    "id": "race-015",
+    "name": "Thrillbilly Mud Club - Hill Climb Trial",
+    "short": "Hill Climb Trial",
+    "kind": "medal",
+    "video": 742,
+    "note": "Reach the hilltop checkpoint within 20 seconds. The target is the summit finish, not a lap of the dirt track below."
+  },
+  {
+    "id": "race-025",
+    "name": "Thrillbilly Mud Club - Dirt Track Trial",
+    "short": "Dirt Track Trial",
+    "kind": "medal",
+    "video": 798,
+    "note": "Complete the Dirt Track Trial within 2:45. This is the timed medal course, separate from the Mud Club’s named competitive dirt races."
+  },
+  {
+    "id": "race-009",
+    "name": "Thrillbilly Mud Club - Oval Trial",
+    "short": "Oval Trial",
+    "kind": "medal",
+    "video": 979,
+    "note": "The medal target is a 20-second lap of the oval. Select Oval Trial, not the nearby Skid Loop or Figure 8 Blitz."
+  },
+  {
+    "id": "race-013",
+    "name": "Thrillbilly Mud Club - Swamp Run Trial",
+    "short": "Swamp Run Trial",
+    "kind": "medal",
+    "video": 1018,
+    "note": "Finish first on foot to earn gold in this event. Unlike the other Mud Club time trials, the result is position, not an elapsed-time threshold."
+  },
+  {
+    "id": "race-008",
+    "name": "Waning Sands - Motocross Stunt Run",
+    "short": "Motocross Stunt Run",
+    "kind": "medal",
+    "video": 1070,
+    "note": "Reach 3,000 stunt points before the timer expires. The pink rings extend the attempt; jumps and the marked stunt features contribute to the score."
+  },
+  {
+    "id": "race-031",
+    "name": "Gellhorn Raceway - Introduction",
+    "short": "Introduction",
+    "kind": "context",
+    "note": "Play the Introduction to open the Keep it PG series at Gellhorn. The Introduction is a prerequisite, not one of the 40 wins tracked as distinct Unique Races."
+  },
+  {
+    "id": "race-056",
+    "name": "Top Fun Drones - Waning Sands",
+    "short": "Waning Sands Top Fun",
+    "kind": "context",
+    "note": "This marker points to the Top Fun stand. Its Hot Skidz, Thundergolf and Evergreen Mall time trials belong to the separate drone counter, not to Unique Race wins or Race Challenge medals."
+  }
+]
