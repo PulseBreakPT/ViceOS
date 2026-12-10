@@ -1,8 +1,8 @@
+import { currentRouteManifest } from "./currentRouteManifest.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
-import {readFileSync} from "node:fs";
 import {validManifest,createRouteIndex,resolveRoute,chooseParent,routeCrumbs,positiveInt,canonicalFilters,searchRelevance,rankedRouteSearch,collectCatalogue} from "../src/lib/siteIntelligence.mjs";
-const manifest=JSON.parse(readFileSync(new URL("../../backend/generated/route-manifest.json",import.meta.url),"utf8"));
+const manifest=currentRouteManifest();
 test("every registered route resolves to its exact template, with trailing slash compatibility",()=>{
   assert.equal(validManifest(manifest),true);
   const index=createRouteIndex(manifest);
