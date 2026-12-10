@@ -70,7 +70,7 @@
       "heading": "Illustrations and map icons",
       "status": "official",
       "body": [
-        "The four ViceOS landmark diagrams are new illustrations derived from credited GTADB map data. The selected GTA 6 HQ map icons are separately attributed Material Symbols distributed under Apache 2.0. These permissions apply to the identified items, not the other files in the GTA 6 HQ media index."
+        "ViceOS landmark diagrams are derived from credited GTADB map data. The selected map icons use Google Material Symbols distributed under Apache 2.0. This licence applies to those icons."
       ],
       "links": [
         [
@@ -78,8 +78,8 @@
           "https://github.com/rolux/gtadb.org/blob/main/LICENSE-DATA"
         ],
         [
-          "GTA 6 HQ: asset rights index",
-          "https://github.com/xpbeats00-sudo/gta6-hq/blob/main/data/media.json"
+          "Google Material Symbols",
+          "https://github.com/google/material-design-icons/tree/master/symbols"
         ],
         [
           "Apache 2.0 licence",

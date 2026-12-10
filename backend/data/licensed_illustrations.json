@@ -227,7 +227,7 @@
     "kind": "icon",
     "source_id": "fire-station",
     "alt": "Fire station map symbol",
-    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "caption": "Community map reference symbol.",
     "sha256": "d2d72a97d49786ea01548fe922cd1b6198d88bdb537c69b45c3bbd8d37f4d7cb"
   },
   {
@@ -237,7 +237,7 @@
     "kind": "icon",
     "source_id": "hospital",
     "alt": "Hospital map symbol",
-    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "caption": "Community map reference symbol.",
     "sha256": "e8dcacbd0f9d90fde96f960ad49124e75561168451fef2f40f64d28f8c36b4f1"
   },
   {
@@ -247,7 +247,7 @@
     "kind": "icon",
     "source_id": "wyman-car",
     "alt": "Car repair map symbol for Wyman search points",
-    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "caption": "Community map reference symbol.",
     "sha256": "53a9e7db13996b18af1526469c2cc4a82120e48e85bc6b80b3f8838ed9725488"
   },
   {
@@ -257,7 +257,7 @@
     "kind": "icon",
     "source_id": "phone-store",
     "alt": "Smartphone map symbol for an electronics shop",
-    "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
+    "caption": "Community map reference symbol.",
     "sha256": "c9aaf412370983bac60f8916c95a84f2b7e9f8f7ee82cd59207ec0d9b93f56d3"
   },
   {
@@ -267,7 +267,7 @@
     "kind": "icon",
     "source_id": "meteorite",
     "alt": "Community map pin with a bright flare symbol for meteorites",
-    "caption": "Meteorite map symbol by GTA 6 HQ. Community artwork, not the in-game pickup icon.",
+    "caption": "Community map reference symbol for the meteorite.",
     "sha256": "2c5a6286f1b2b8c3039ac0dafae69b4e941a0bb74f1ef059cda7d392c87e3cea"
   },
   {
@@ -497,7 +497,7 @@
     "kind": "icon",
     "source_id": "police-station",
     "alt": "Shield-and-star reference symbol for the Tequesta police station.",
-    "caption": "Police station reference symbol in the ViceOS style. Google Material Symbols identified through GTA 6 HQ; not a Rockstar map marker.",
+    "caption": "Police station reference symbol in the ViceOS style. Adapted from Google Material Symbols, not a Rockstar map marker.",
     "sha256": "50d38726db6c799c64d22902a9d0c883bd37cf2de866b3aa5f28c30c4ad6e054"
   }
 ]
