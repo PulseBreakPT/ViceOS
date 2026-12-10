@@ -97,6 +97,24 @@ const Block = ({ b, id, tick }) => {
     const paragraph = <p className="body soft max-w-[62ch] m-0">{b.text}</p>;
     return b.claim_source ? <div>{paragraph}<ClaimSource value={b.claim_source} /></div> : paragraph;
   }
+  if (b.t === "licensed-illustration") {
+    const asset = /^(?:gtadb|hq)\/[a-z0-9][a-z0-9-]+\.svg$/.test(b.asset) ? b.asset : null;
+    if (!asset || !b.source || !b.alt) return null;
+    return (
+      <figure className="grid gap-3 m-0" data-testid="record-licensed-illustration">
+        <img src={`${process.env.PUBLIC_URL || ""}/illustrations/${asset}`} alt={b.alt}
+          loading="lazy" decoding="async" width={b.kind === "icon" ? 64 : 720} height={b.kind === "icon" ? 72 : 360}
+          className={b.kind === "icon" ? "w-16 h-auto max-w-full" : "block max-w-full h-auto rounded-xl"} />
+        <figcaption className="grid gap-1">
+          <span className="sm soft">{b.caption}</span>
+          <div className="flex flex-wrap gap-2 items-baseline">
+            <Credit source={b.source} />
+            <ReferenceLink className="credit" href={b.source.licence_url} target="_blank" rel="noopener noreferrer">{b.source.licence}</ReferenceLink>
+          </div>
+        </figcaption>
+      </figure>
+    );
+  }
   if (b.t === "sub") return <h3 className="d4 mt-2">{b.text}</h3>;
   if (b.t === "facts") return <dl className="grid gap-2 m-0 sm:grid-cols-2">{b.items.map(([k, v]) => <div key={k} className="field sm"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>;
   if (b.t === "list" || b.t === "steps") return <><Rows items={b.items} ordered={b.t === "steps"} id={b.track !== false && tick && (b.t === "steps" || tick === "all") ? tick_id(tick, id, b) : null} /><More n={b.more} /></>;

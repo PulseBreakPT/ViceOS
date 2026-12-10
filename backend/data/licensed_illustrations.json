@@ -1,0 +1,122 @@
+[
+  {
+    "key": "landmarks/vice-regal-l1",
+    "name": "Vice Regal",
+    "asset": "gtadb/vice-regal-hotel.svg",
+    "kind": "locator",
+    "source_id": "L1",
+    "alt": "Relative positions of four Vice Beach landmarks with Vice Regal Hotel highlighted",
+    "caption": "Vice Regal Hotel highlighted among four Vice Beach landmarks. Positions are schematic and do not show walking or driving routes.",
+    "sha256": "c94624c58b1ea20152c676abc13392b6c0b1777e8df282b4b980a2142aca0084"
+  },
+  {
+    "key": "landmarks/albany-hotel-l13",
+    "name": "Albany Hotel",
+    "asset": "gtadb/albany-hotel.svg",
+    "kind": "locator",
+    "source_id": "L13",
+    "alt": "Relative positions of four Vice Beach landmarks with Albany Hotel highlighted",
+    "caption": "Albany Hotel highlighted among four Vice Beach landmarks. Positions are schematic and do not show walking or driving routes.",
+    "sha256": "164ec74b0badace8e7a347300146a9f86c1d8d94a67f7e814e4a4dd6cacfda79"
+  },
+  {
+    "key": "landmarks/y-vice-city-l16",
+    "name": "Y Vice City",
+    "asset": "gtadb/y-vice-city.svg",
+    "kind": "locator",
+    "source_id": "L16",
+    "alt": "Relative positions of four Vice Beach landmarks with Y Vice City highlighted",
+    "caption": "Y Vice City highlighted among four Vice Beach landmarks. Positions are schematic and do not show walking or driving routes.",
+    "sha256": "a0ad8e05ddfb998ff3b8a03ff0f9936d79190289662782b4e85590a9e8db25dd"
+  },
+  {
+    "key": "landmarks/the-atoll-l20",
+    "name": "The Atoll",
+    "asset": "gtadb/the-atoll.svg",
+    "kind": "locator",
+    "source_id": "L20",
+    "alt": "Relative positions of four Vice Beach landmarks with The Atoll highlighted",
+    "caption": "The Atoll highlighted among four Vice Beach landmarks. Positions are schematic and do not show walking or driving routes.",
+    "sha256": "a636dba5ab3efb50bf2be7017b4dd24971c99ac45f40beac9a2567a105d3f8d5"
+  },
+  {
+    "key": "activities/x-car-meet",
+    "name": "Car Meet",
+    "asset": "hq/car-meet.svg",
+    "kind": "icon",
+    "source_id": "car-meet",
+    "alt": "Car meet marker",
+    "caption": "Car meet marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "4df0b35c1bd6c43352d102d7f69ac1a3c1471e9190147927045ddc49740c9157"
+  },
+  {
+    "key": "activities/parachute",
+    "name": "Parachute pickups",
+    "asset": "hq/parachute.svg",
+    "kind": "icon",
+    "source_id": "parachute",
+    "alt": "Parachute marker",
+    "caption": "Parachute marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "823e47ddbcc56e5f400dd8dc87395bc86894e25e75031ec9b2f44ee8002e9be3"
+  },
+  {
+    "key": "activities/meditation",
+    "name": "Meditation spots",
+    "asset": "hq/meditation.svg",
+    "kind": "icon",
+    "source_id": "meditation",
+    "alt": "Meditation marker",
+    "caption": "Meditation marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "9a40181da4d9546e1c90a4e5a72e0f106c734fb9e56ac80b67305cc0d3802c99"
+  },
+  {
+    "key": "collectibles/bottle",
+    "name": "Messages in a bottle",
+    "asset": "hq/message-bottle.svg",
+    "kind": "icon",
+    "source_id": "message-bottle",
+    "alt": "Message in a bottle marker",
+    "caption": "Message in a bottle marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "bc851d15df1ff53cd81d160702f984667eb89664b2ca6c8cb8111e4838ccabbf"
+  },
+  {
+    "key": "collectibles/x-luxury-watch",
+    "name": "Luxury Watch",
+    "asset": "hq/luxury-watch.svg",
+    "kind": "icon",
+    "source_id": "luxury-watch",
+    "alt": "Luxury watch marker",
+    "caption": "Luxury watch marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "05debda6646c90317d11bfb5ae1f994361c528a852e50b5591ae7ede47f870db"
+  },
+  {
+    "key": "collectibles/streetart",
+    "name": "Ahol Street Art",
+    "asset": "hq/ahol-street-art.svg",
+    "kind": "icon",
+    "source_id": "ahol-street-art",
+    "alt": "Street art marker",
+    "caption": "Street art marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "c36cf6ff0ea975c88b1e473aea7267e321f93999d21d1683d9d26077f19a35bd"
+  },
+  {
+    "key": "collectibles/x-scoop-container",
+    "name": "Scoop Container",
+    "asset": "hq/scoop-container.svg",
+    "kind": "icon",
+    "source_id": "scoop-container",
+    "alt": "Scoop container marker",
+    "caption": "Scoop container marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "87145366ddb97fdd65a87b99f079043dd4019d83c8c32ec8c817881edcbf4fee"
+  },
+  {
+    "key": "collectibles/x-yellow-loot-box",
+    "name": "Yellow Loot Box",
+    "asset": "hq/yellow-loot-box.svg",
+    "kind": "icon",
+    "source_id": "yellow-loot-box",
+    "alt": "Yellow loot box marker",
+    "caption": "Yellow loot box marker. Community artwork, not an official GTA VI on-screen icon.",
+    "sha256": "ff83c1dddd8ef0a94735082da807babd612a048925ac54eb0fc70da9f979cfb6"
+  }
+]
