@@ -49,7 +49,7 @@ export function equipmentComparison(entries,defs){
   const best=Object.fromEntries(keys.map(k=>[k,common.includes(k)?Math.max(...visible.map(e=>e.stats[k])):null]));
   const results=Object.fromEntries(visible.map(e=>{
     const known=keys.filter(k=>validBar(e.stats?.[k]));
-    const wins=common.filter(k=>e.stats[k]===best[k]&&visible.some(other=>other.stats[k]<best[k])).length;
+    const wins=common.filter(k=>e.stats[k]===best[k]&&visible.filter(other=>other.stats[k]===best[k]).length===1).length;
     const ties=common.filter(k=>e.stats[k]===best[k]&&visible.filter(other=>other.stats[k]===best[k]).length>1).length;
     const dominates=visible.filter(other=>other!==e&&common.length===keys.length&&common.every(k=>e.stats[k]>=other.stats[k])&&common.some(k=>e.stats[k]>other.stats[k])).length;
     return [e.slug,{known:known.length,wins,ties,dominates}];
