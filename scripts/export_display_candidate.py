@@ -213,6 +213,8 @@ def prepare(out):
     append_field_articles(dossiers)
     from licensed_illustrations import append_licensed_illustrations
     append_licensed_illustrations(dossiers)
+    from aircraft_interiors_editorial import append_observations
+    append_observations(dossiers)
     write(out, "records", dossiers)
 
 

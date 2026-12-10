@@ -1,25 +1,80 @@
 {
   "path": "/guides/enterable-buildings",
   "title": "Enterable Buildings",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Find real walk-in locations in Leonida without assuming every map marker has an interior.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "A storefront and a usable interior are different",
+      "status": "community",
+      "body": [
+        "A shop sign or a marked building proves where to look, not that every door will open. Check the listing for an observed entrance, and treat a venue with only a map pin as a location lead, not a confirmed walk-in.",
+        "GTA Town describes a mapped subset of enterable locations. Do not read those counts as a total for the whole game or assume that a door is open in every story state."
+      ],
+      "links": [
+        [
+          "GTA Town: mapped interior types",
+          "https://gtatown.com/guides/which-buildings-can-you-enter"
+        ],
+        [
+          "Browse shops",
+          "/shops"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Try a salon or a public shop first",
+      "status": "community",
+      "body": [
+        "GTA 6 Up Close documents walk-ins at Barnacle Beauties and Pearl House Hair Salon in its PS5 recording. It also lists Bargain World and Kingpin Bowling as visited interiors. These are specific examples rather than proof that every salon, shop or leisure venue can be entered."
+      ],
+      "links": [
+        [
+          "GTA 6 Up Close: named PS5 walk-ins",
+          "https://gta6.stunnastudiosja.com/finder/wd-map-interiors-entered"
+        ],
+        [
+          "Barnacle Beauties",
+          "/shops/barnacle-beauties-haircut-004"
+        ],
+        [
+          "Pearl House Hair Salon",
+          "/shops/pearl-house-hair-salon-haircut-017"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Check what you can actually do inside",
+      "status": "community",
+      "body": [
+        "A separate restaurant recording shows the character walking in from the street, then finding Order and Greet options beside a staff member. A working interaction tells you more than the open doorway: it confirms a service in that specific interior.",
+        "Look for the venue’s own prompts after you enter. Do not infer the same menu or prices from a different branch."
+      ],
+      "links": [
+        [
+          "GTA 6 DB: a filmed counter interaction",
+          "https://gta6db.io/can-you/go-inside-buildings"
+        ],
+        [
+          "Browse public activities",
+          "/activities"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "GTA 6 Up Close: named PS5 walk-ins",
+      "url": "https://gta6.stunnastudiosja.com/finder/wd-map-interiors-entered"
+    },
+    {
+      "name": "GTA 6 DB: a filmed counter interaction",
+      "url": "https://gta6db.io/can-you/go-inside-buildings"
+    },
+    {
+      "name": "GTA Town: mapped interior types",
+      "url": "https://gtatown.com/guides/which-buildings-can-you-enter"
+    }
+  ]
 }

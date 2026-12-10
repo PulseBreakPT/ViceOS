@@ -1,25 +1,88 @@
 {
   "path": "/guides/aircraft",
   "title": "Aircraft",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Find two aircraft seen at Southwind and check the flight layout for your controller.",
+  "status": "community",
+  "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Choose between the hangar and the dock",
+      "status": "community",
+      "body": [
+        "From the waterfront parking lot at Southwind, face the water. In its release playthrough, PC Gamer found the Mammoth Dodo by the hangar to the right and a Buckingham Maverick at the dock ahead. Use the roofed hangar and the open dock to tell the two places apart.",
+        "Those are observed locations in the game, not a guarantee that either aircraft will be present on every visit."
+      ],
+      "links": [
+        [
+          "PC Gamer: original Southwind playthrough",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+        ],
+        [
+          "Mammoth Dodo",
+          "/garage/vehicles/mammoth-dodo"
+        ],
+        [
+          "Buckingham Maverick",
+          "/garage/vehicles/buckingham-maverick"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Check the game’s Aircraft layout",
+      "status": "community",
+      "body": [
+        "Open Pause > Settings > Control Scheme and select Aircraft. Rockstar also lists Parachute under its own layout, so do not assume the same actions or controls apply after leaving an aircraft.",
+        "In the default plane layout shown in released gameplay, R2 or RT increases throttle and L2 or LT reduces speed. Use the left stick for pitch and roll. The landing-gear control only matters on aircraft with retractable gear. If your settings differ, follow your on-screen layout."
+      ],
+      "links": [
+        [
+          "Rockstar Support: aircraft and parachute layouts",
+          "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+        ],
+        [
+          "GTA Playbook: filmed civilian flight controls",
+          "https://gtaplaybook.com/gta6/guides/flying-a-plane/"
+        ],
+        [
+          "Controller layouts",
+          "/guides/controls"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Plan the landing for the aircraft you have",
+      "status": "community",
+      "body": [
+        "The Dodo has floats and can use water as well as solid ground in the game. Aim for a clear stretch of water and set up a shallow, low-speed approach early. A conventional wheeled aircraft needs a different landing surface. A helicopter uses its own pitch and lift, so the fixed-wing takeoff sequence does not apply."
+      ],
+      "links": [
+        [
+          "PC Gamer: original Southwind playthrough",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+        ],
+        [
+          "GTA Playbook: filmed civilian flight controls",
+          "https://gtaplaybook.com/gta6/guides/flying-a-plane/"
+        ],
+        [
+          "Save before a practice flight",
+          "/guides/saving"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "PC Gamer: original Southwind playthrough",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+    },
+    {
+      "name": "Rockstar Support: aircraft and parachute layouts",
+      "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+      "name": "GTA Playbook: filmed civilian flight controls",
+      "url": "https://gtaplaybook.com/gta6/guides/flying-a-plane/"
+    }
+  ]
 }

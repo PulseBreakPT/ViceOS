@@ -1,0 +1,54 @@
+[
+  {
+    "key": "vehicles/mammoth-dodo",
+    "name": "Mammoth Dodo",
+    "title": "A waterfront sighting at Southwind",
+    "text": "In PC Gamer’s release playthrough, Mammoth Dodos were parked around the small Southwind hangar and also seen tied to the dock. From the parking lot facing the water, the hangar is to the right. This is a separate observed location from the Capri area reported in the catalogue.",
+    "evidence": {
+      "name": "PC Gamer: original Southwind playthrough",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+      "locus": "Southwind: Where to find your first airplane",
+      "checked": "2026-12-10",
+      "status": "observed"
+    }
+  },
+  {
+    "key": "vehicles/buckingham-maverick",
+    "name": "Buckingham Maverick",
+    "title": "The open dock at Southwind",
+    "text": "PC Gamer’s playthrough found a Buckingham Maverick on the dock straight ahead from the Southwind waterfront parking lot. The observation identifies a different spot from the nearby Dodo hangar; it does not guarantee a repeat spawn.",
+    "evidence": {
+      "name": "PC Gamer: original Southwind playthrough",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+      "locus": "Southwind: Where to find your first helicopter",
+      "checked": "2026-12-10",
+      "status": "observed"
+    }
+  },
+  {
+    "key": "shops/barnacle-beauties-haircut-004",
+    "name": "Barnacle Beauties",
+    "title": "The entrance leads into a salon",
+    "text": "In its release-week PS5 recording, GTA 6 Up Close identifies a successful walk-in at Barnacle Beauties at 0:27. That verifies an interior visit, not just the blue-roofed storefront marker. Check the shop’s on-screen prompts for services when you visit.",
+    "evidence": {
+      "name": "GTA 6 Up Close: named PS5 walk-ins",
+      "url": "https://gta6.stunnastudiosja.com/finder/wd-map-interiors-entered",
+      "locus": "Original PS5 playthrough, Barnacle Beauties at 0:27",
+      "checked": "2026-12-10",
+      "status": "observed"
+    }
+  },
+  {
+    "key": "shops/pearl-house-hair-salon-haircut-017",
+    "name": "Pearl House Hair Salon",
+    "title": "An observed Port Gellhorn walk-in",
+    "text": "GTA 6 Up Close records entering Pearl House Hair Salon at 38:30 in its PS5 footage. Use the projecting salon sign and the script on the window to identify the right door. The observed entry does not establish a universal opening schedule or a fixed service list.",
+    "evidence": {
+      "name": "GTA 6 Up Close: named PS5 walk-ins",
+      "url": "https://gta6.stunnastudiosja.com/finder/wd-map-interiors-entered",
+      "locus": "Original PS5 playthrough, Pearl House at 38:30",
+      "checked": "2026-12-10",
+      "status": "observed"
+    }
+  }
+]
