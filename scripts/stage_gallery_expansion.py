@@ -1,6 +1,7 @@
 """Install individually matched first-party GTA VI screenshots; no mirrored assets."""
 import json,re,sys
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1] / "backend"))
 CREDIT='Image © Rockstar Games'
 GALLERY='https://www.rockstargames.com/VI/media/screenshots'
 EDITION='https://www.rockstargames.com/VI/add-ons/ultimate-edition'
@@ -59,6 +60,8 @@ def apply(stage):
         idx=next((x for x in search if x['category']==kind and x['slug']==slug),None)
         if idx is None: search.append({k:v for k,v in row.items() if k not in ('fields','extra')})
         else: idx.update(record=True,image=row['image'],image_caption=CREDIT)
+    from leisure_guides import expand_arcade
+    expand_arcade(records["activities/arcade"])
     for kind,items in table.items():
         m['counts'][kind]=len(items)
         for route in routes['routes']:

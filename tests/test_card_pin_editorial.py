@@ -122,3 +122,62 @@ class CardPinEditorialTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     add(check, [mutation])
                 self.assertEqual(check, state)
+
+    def test_leisure_pin_notes_are_distinct_and_keep_the_existing_roster(self):
+        from unittest.mock import patch
+
+        from leisure_pin_editorial import DATA as leisure_data, add_leisure_pin_notes
+
+        with patch("leisure_pin_editorial.add_leisure_pin_notes"):
+            _, before, _, _ = catalog.base_entities(include_legacy=False)
+        _, after, _, _ = catalog.base_entities(include_legacy=False)
+        groups = json.loads(leisure_data.read_text(encoding="utf-8"))
+        self.assertEqual({k:len(v) for k,v in groups.items()}, {
+            "magazine":32, "arcade":39, "bookswap":7, "underwater":19,
+            "streetart":12, "mural":5,
+        })
+        rows = {r["id"]:r for group in groups.values() for r in group}
+        self.assertEqual(len(rows), 114)
+        self.assertEqual(len({r["evidence"] for r in rows.values()}), len(rows))
+        self.assertEqual(len({r["description"] for r in rows.values()}), len(rows))
+        self.assertEqual(len(before), len(after))
+        for old, new in zip(before, after):
+            if old["id"] in rows:
+                self.assertFalse(old.get("description"))
+                r = rows[old["id"]]
+                self.assertEqual(new, {**old, "description":r["description"], "reference_source":{
+                    "name":"Open GTA 6 Map · Gameplay reference", "url":FRAMES+r["evidence"],
+                }})
+            else:
+                self.assertEqual(new, old)
+        staged = copy.deepcopy(after)
+        self.assertEqual(add_leisure_pin_notes(staged), set(rows))
+        self.assertEqual(staged, after)
+        broken = copy.deepcopy(groups)
+        broken["mural"][0]["evidence"] = "../wrong.webp"
+        same = copy.deepcopy(before)
+        with self.assertRaises(ValueError):
+            add_leisure_pin_notes(same, broken)
+        self.assertEqual(same, before)
+
+    def test_leisure_guides_only_attach_to_existing_identities(self):
+        from leisure_guides import CREDITS, expand_arcade, reading_records
+
+        base, _, _, _ = catalog.base_entities(include_legacy=False)
+        dossiers = {}
+        reading_records(dossiers, base)
+        self.assertEqual(set(dossiers), {("collectibles","magazine"), ("collectibles","bookswap")})
+        self.assertTrue(all(r["source"]["url"].startswith("https://www.powerpyx.com/") for r in dossiers.values()))
+        self.assertTrue(any("RX Men" in b.get("text","") for s in dossiers["collectibles","magazine"]["sections"] for b in s["blocks"]))
+        with self.assertRaises(ValueError):
+            reading_records({}, [])
+        existing = {"key":"activities","slug":"arcade","gallery":[{"src":"preserved"}],
+                    "sections":[{"title":"Overview","blocks":[]}],"sources":[]}
+        expand_arcade(existing)
+        self.assertEqual(len(existing["sections"]), 6)
+        self.assertEqual(existing["sections"][0]["title"], "Overview")
+        self.assertEqual(existing["gallery"], [{"src":"preserved"}])
+        self.assertIn(CREDITS, {s["url"] for s in existing["sources"]})
+        previous = copy.deepcopy(existing)
+        expand_arcade(existing)
+        self.assertEqual(existing, previous)
