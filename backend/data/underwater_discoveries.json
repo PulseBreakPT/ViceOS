@@ -1,0 +1,226 @@
+[
+  {
+    "number": 1,
+    "name": "BURG Facility 1",
+    "pin": "easter-egg-022",
+    "map_image": 1,
+    "dossier": "secrets/underwater-facility-1-easter-egg-022",
+    "local_name": "Underwater Facility 1",
+    "note": "Look on the open-water side of the westernmost runway in the Keys. Unlike the nearby coastal wrecks, this site is offshore to the west of the runway rather than out along the chain of smaller islands."
+  },
+  {
+    "number": 2,
+    "name": "Wrecked Galleon",
+    "pin": "underwater-003",
+    "map_image": 3
+  },
+  {
+    "number": 3,
+    "name": "Downed Private Jet",
+    "pin": "underwater-006",
+    "map_image": 5
+  },
+  {
+    "number": 4,
+    "name": "Coral Farm",
+    "pin": "underwater-022",
+    "map_image": 7
+  },
+  {
+    "number": 5,
+    "name": "Nuestra Señora De Las Ética Laxa",
+    "pin": "underwater-023",
+    "map_image": 9,
+    "note": "The chart places the wreck south of the Keys, beyond the bend in the mapped shoreline boundary. Start at the named Exploration marker rather than the nearby de la Noche icon; the two discoveries are separate."
+  },
+  {
+    "number": 6,
+    "name": "Nuestra Señora De La Noche",
+    "pin": "underwater-011",
+    "map_image": 11,
+    "note": "The close map places this wreck east of a long narrow shoal. Check the named icon on that side of the shoal rather than diving on the sandbar itself or following the separate Ética Laxa entry."
+  },
+  {
+    "number": 7,
+    "name": "Sunken Fishing Vessel",
+    "pin": "underwater-018",
+    "map_image": 13
+  },
+  {
+    "number": 8,
+    "name": "Nuestra Señora Lujuriosa",
+    "pin": "underwater-015",
+    "map_image": 15
+  },
+  {
+    "number": 9,
+    "name": "Urca De Cinco Torres",
+    "pin": "underwater-002",
+    "map_image": 17,
+    "note": "Look east of the short chain of shallow islands south of the Keys. The wreck marker lies beyond the island tips; a second Exploration icon farther southwest is not part of this discovery."
+  },
+  {
+    "number": 10,
+    "name": "Wrecked Submarine",
+    "pin": "easter-egg-058",
+    "map_image": 19,
+    "dossier": "secrets/sunken-submarine-easter-egg-058",
+    "local_name": "Sunken Submarine",
+    "note": "The in-game Exploration map calls this Wrecked Submarine. It is the southern of two closely spaced dive markers east of Key Lento; the other is BURG Facility 5. Treat the meteorite pickup as a separate task."
+  },
+  {
+    "number": 11,
+    "name": "Urca De Santa Sierra",
+    "pin": "underwater-008",
+    "map_image": 21
+  },
+  {
+    "number": 12,
+    "name": "BURG Facility 5",
+    "pin": "easter-egg-021",
+    "map_image": 23,
+    "dossier": "secrets/underwater-facility-5-easter-egg-021",
+    "local_name": "Underwater Facility 5",
+    "note": "Look east of the Keys for the BURG site just north of the Wrecked Submarine marker. Select the numbered BURG icon first: a dive at the submarine registers a different discovery."
+  },
+  {
+    "number": 13,
+    "name": "Sunken Passenger Jet",
+    "pin": "underwater-025",
+    "map_image": 25
+  },
+  {
+    "number": 14,
+    "name": "Old Shipwreck",
+    "pin": "underwater-021",
+    "map_image": 27
+  },
+  {
+    "number": 15,
+    "name": "Submerged Fishing Boat",
+    "pin": "underwater-005",
+    "map_image": 29
+  },
+  {
+    "number": 16,
+    "name": "Freighter Wreck",
+    "pin": null,
+    "map_image": 31,
+    "note": "The Exploration marker is off the eastern shore of the Keys, farther north along the coast than the BURG Facility 5 and submarine pair. Open the in-game chart reference for this wreck; ViceOS has not placed a pin here."
+  },
+  {
+    "number": 17,
+    "name": "Sunken Helicopter",
+    "pin": "underwater-017",
+    "map_image": 33
+  },
+  {
+    "number": 18,
+    "name": "Wrecked Sailing Ship",
+    "pin": "underwater-014",
+    "map_image": 35
+  },
+  {
+    "number": 19,
+    "name": "Sunken Yacht",
+    "pin": "underwater-024",
+    "map_image": 37
+  },
+  {
+    "number": 20,
+    "name": "Sailboat Wreck",
+    "pin": "underwater-001",
+    "map_image": 39
+  },
+  {
+    "number": 21,
+    "name": "Sunken Fighter Plane",
+    "pin": "underwater-020",
+    "map_image": 41
+  },
+  {
+    "number": 22,
+    "name": "Nuestra Señora Del Ocio",
+    "pin": "underwater-004",
+    "map_image": 43
+  },
+  {
+    "number": 23,
+    "name": "Underwater Hotel",
+    "pin": "underwater-010",
+    "map_image": 45
+  },
+  {
+    "number": 24,
+    "name": "Trolley Car Reefs",
+    "pin": "underwater-013",
+    "map_image": 47
+  },
+  {
+    "number": 25,
+    "name": "BURG Facility 4",
+    "pin": "easter-egg-023",
+    "map_image": 49,
+    "dossier": "secrets/underwater-facility-4-easter-egg-023",
+    "local_name": "Underwater Facility 4",
+    "note": "The site lies west of the Mariana coast and north of the runway island. Use the numbered Exploration marker to distinguish this site from BURG Facility 1, which is farther south, west of the runway."
+  },
+  {
+    "number": 26,
+    "name": "Leonida Bay Carcass",
+    "pin": "underwater-009",
+    "map_image": 51,
+    "note": "Select Leonida Bay Carcass from the in-game Exploration map. Its marker is out in the bay, away from the coastal road; do not use the separately named Bobcat Key or Capri Sound carcass as a substitute."
+  },
+  {
+    "number": 27,
+    "name": "Bobcat Key Carcass",
+    "pin": "underwater-007",
+    "map_image": 53
+  },
+  {
+    "number": 28,
+    "name": "Aquatic Bones",
+    "pin": "easter-egg-113",
+    "map_image": 55,
+    "dossier": "secrets/leviathan-bones-easter-egg-113",
+    "local_name": "Leviathan Bones",
+    "note": "The in-game marker uses the name Aquatic Bones and sits offshore from the western Mariana coast. This is the submerged skeletal site, not the graffiti that refers to it and not one of the separately named carcasses."
+  },
+  {
+    "number": 29,
+    "name": "Capri Sound Carcass",
+    "pin": "underwater-016",
+    "map_image": 57
+  },
+  {
+    "number": 30,
+    "name": "BURG Facility 3",
+    "pin": "easter-egg-024",
+    "map_image": 59,
+    "dossier": "secrets/underwater-facility-3-easter-egg-024",
+    "local_name": "Underwater Facility 3",
+    "note": "The facility marker is west of the Kelly County coastline, beyond the near-shore islands. Use the numbered Exploration icon rather than a marker for gear or other pickups in the same area."
+  },
+  {
+    "number": 31,
+    "name": "Selfie Circle",
+    "pin": "underwater-019",
+    "map_image": 61
+  },
+  {
+    "number": 32,
+    "name": "Kraken Sculpture",
+    "pin": "underwater-012",
+    "map_image": 63
+  },
+  {
+    "number": 33,
+    "name": "BURG Facility 2",
+    "pin": "easter-egg-015",
+    "map_image": 65,
+    "dossier": "secrets/underwater-facility-2-sea-base-easter-egg-015",
+    "local_name": "Underwater Facility 2 (sea base)",
+    "note": "Look east of Leonard County, beyond the coastal barrier islands in open water. The game's chart labels this BURG Facility 2; nearby onshore roads are orientation only, not the dive location."
+  }
+]

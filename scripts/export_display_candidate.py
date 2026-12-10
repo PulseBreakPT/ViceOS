@@ -78,7 +78,9 @@ def write_base(out):
     write(out, "answers", {"items": sitemap.answers(ents, pins, official, meta, include_legacy=False)})
     write(out, "map/geometry", catalog.load("map_geometry.json"))
     idx = {item["key"]: i for i, item in enumerate(meta["kinds"])}
-    write(out, "map/pins", {"kinds": meta["kinds"], "pins": [
+    from underwater_discoveries import prepare_dives
+    aliases = prepare_dives(pins)
+    write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
     write(out, "map/details", {p["id"]: p for p in pins})
@@ -150,6 +152,8 @@ def prepare(out):
     add_vehicle_profiles(dossiers)
     from field_observations import add_field_editorial
     add_field_editorial(dossiers)
+    from underwater_discoveries import add_dive_sections
+    add_dive_sections(dossiers)
     write(out, "records", dossiers)
 
 
