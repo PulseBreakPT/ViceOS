@@ -361,3 +361,9 @@
   .nav2-recent { margin-top:0; }
   .nav2-footer { padding-top:.5rem; }
 }
+
+/* A permanent, readable route index link is reachable from every menu level. */
+.nav2-all-pages { color:var(--t-100);font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em; }
+.nav2-spoiler,.nav2-topic-count { color:var(--t-200);font-family:var(--font-text);font-size:.8rem;font-weight:500; }
+.nav2-index-link { min-height:44px;overflow-wrap:anywhere; }
+@media (max-width:380px) { .nav2-bar .mark { font-size:1.55rem; } .nav2-bar > div { gap:.3rem; } .nav2-all-pages { font-size:.8rem; } }
