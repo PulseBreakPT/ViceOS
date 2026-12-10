@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { Download, Minus, Plus, Share } from "lucide-react";
+import { Download, Minus, Share } from "lucide-react";
 import { INSTALL_PREF, installController, promotionMode } from "@/lib/installPrompt.mjs";
 import { useStored } from "@/lib/store";
 import "./InstallPromotion.css";
@@ -99,33 +99,26 @@ export function InstallPromotion({ home, obscured, motionEnabled }) {
           exit={{ opacity: 0, y: reduced ? 0 : 7 }} transition={transition}
           data-promo-state={mode} data-testid="pwa-install-promotion">
           {collapsed ? (
-            <motion.button ref={expand} type="button" className="btn btn--ghost btn--sm pwa-install-pill"
-              aria-label="Expand ViceOS install banner" aria-expanded={false} data-testid="pwa-install-expand"
+            <motion.button ref={expand} type="button" className="icon-btn icon-btn--sm pwa-install-pill"
+              aria-label="Expand ViceOS install banner" title="Install ViceOS" aria-expanded={false} data-testid="pwa-install-expand"
               initial={reduced ? false : { opacity: .3 }} animate={{ opacity: 1 }} transition={transition}
               onClick={()=>{ nextFocus.current = "minimize"; setPref("expanded"); }}>
-              <Download size={16} aria-hidden="true" />
-              <span>Install ViceOS</span><Plus size={16} aria-hidden="true" />
+              <Download aria-hidden="true" />
             </motion.button>
           ) : (
-            <motion.div className="pwa-install-card" initial={reduced ? false : { opacity: .4 }} animate={{ opacity: 1 }} transition={transition}>
-              <div className="pwa-install-copy">
-                <h2 className="d3">Install ViceOS</h2>
-                <p className="sm soft">Your map, one tap away.</p>
-              </div>
+            <motion.div className="pwa-install-card" data-install-steps={showSteps ? "open" : undefined}
+              initial={reduced ? false : { opacity: .4 }} animate={{ opacity: 1 }} transition={transition}>
+              <button className="btn btn--sm pwa-install-primary" type="button" disabled={prompting} onClick={()=>void askInstall()}
+                aria-expanded={manual && !native ? showSteps : undefined} aria-controls={manual && !native ? "pwa-home-steps" : undefined} data-testid="pwa-install-cta">
+                {native || prompting ? <Download size={16} aria-hidden="true" /> : <Share size={16} aria-hidden="true" />}
+                {prompting ? "Opening…" : showSteps ? "Hide steps" : "Install ViceOS"}
+              </button>
               <button ref={minimize} type="button" className="icon-btn icon-btn--sm pwa-install-minimize" aria-label="Minimize install banner"
                 aria-expanded={true} title="Minimize" data-testid="pwa-install-minimize"
                 onClick={()=>{ nextFocus.current = "expand"; setShowSteps(false); setPref("minimized"); }}>
                 <Minus size={20} aria-hidden="true" />
               </button>
               {manual && !native && <div id="pwa-home-steps" hidden={!showSteps}>{showSteps && <AppleInstallSteps />}</div>}
-              <div className="pwa-install-actions">
-                <button className="btn btn--sm pwa-install-primary" type="button" disabled={prompting} onClick={()=>void askInstall()}
-                  aria-expanded={manual && !native ? showSteps : undefined} aria-controls={manual && !native ? "pwa-home-steps" : undefined} data-testid="pwa-install-cta">
-                  {native || prompting ? <Download size={16} aria-hidden="true" /> : <Share size={16} aria-hidden="true" />}
-                  {prompting ? "Opening…" : native ? "Install" : showSteps ? "Hide steps" : "Install help"}
-                </button>
-                <button type="button" className="btn btn--ghost btn--sm pwa-install-dismiss" data-testid="pwa-install-dismiss" onClick={()=>setPref("dismissed")}>Not now</button>
-              </div>
             </motion.div>
           )}
         </motion.aside>
