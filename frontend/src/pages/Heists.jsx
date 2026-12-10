@@ -83,6 +83,7 @@ export function Money({ route }) {
   return (
     <div className="wrap page-head" data-testid="money-page">
       <PageHead route={route} />
+      {!calc && <Link to="/guides/money-and-buckme" className="btn btn--ghost mt-4" data-testid="money-buckme-guide">Story Mode Money and BuckMe</Link>}
       <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "15rem" }}>
         <Stat id="money-targets" label="Targets with a known take" value={items.length} to="/robberies/heists" sub="See every target" />
         <Stat id="money-best" label="Highest single take" value={highest?money(highest.max):"—"} sub={highest?.name} />
