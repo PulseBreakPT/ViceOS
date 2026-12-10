@@ -43,3 +43,14 @@ export function visiblePinGroups({ kinds, pins, aliases }, on) {
   }
   return groups;
 }
+
+export const AQUATIC_PIN = "easter-egg-051";
+export const LEGACY_LEVIATHAN_PIN = "easter-egg-113";
+
+// Dive-only bookmarks from the earlier map should open the corrected point.
+// Secrets bookmarks continue to open the existing southern viewpoint.
+export function resolveMapPinId(id, layers, aliases) {
+  return id === LEGACY_LEVIATHAN_PIN && layers?.has("underwater") &&
+    !layers.has("x-easter-egg") && aliases?.[AQUATIC_PIN]?.layer === "underwater"
+    ? AQUATIC_PIN : id;
+}

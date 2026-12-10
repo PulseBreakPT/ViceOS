@@ -183,11 +183,11 @@
   {
     "number": 28,
     "name": "Aquatic Bones",
-    "pin": "easter-egg-113",
+    "pin": "easter-egg-051",
     "map_image": 55,
-    "dossier": "secrets/leviathan-bones-easter-egg-113",
-    "local_name": "Leviathan Bones",
-    "note": "The in-game marker uses the name Aquatic Bones and sits offshore from the western Mariana coast. This is the submerged skeletal site, not the graffiti that refers to it and not one of the separately named carcasses."
+    "dossier": "secrets/giant-skeleton-underwater-easter-egg-051",
+    "local_name": "Giant Skeleton (underwater)",
+    "note": "For Aquatic Bones, use the northern skeleton marker offshore west-southwest of Bobcat Key's hooked beach. The in-game Exploration map marks the discovery near this point, not at the southern Leviathan Bones viewpoint. Bobcat Key Carcass is a different discovery closer to shore."
   },
   {
     "number": 29,
