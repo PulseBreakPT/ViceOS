@@ -1,7 +1,6 @@
 // Release gate: inspect every named route of the built site at two viewport
 // sizes. It does not redistribute data, perform mutations or click game actions.
-import { createServer } from "node:http";
-import { createReadStream, existsSync, statSync } from "node:fs";
+import { existsSync, statSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve, extname, sep, dirname } from "node:path";
 import { createRequire } from "node:module";
@@ -19,19 +18,34 @@ const manifest=JSON.parse(await readFile(resolve(build,"data/routes.json"),"utf8
 }));
 const routes=manifest.routes;
 if(!Array.isArray(routes)||!routes.length||new Set(routes.map(r=>r.path)).size!==routes.length)throw Error("Invalid release route manifest");
-const types={".html":"text/html; charset=utf-8",".js":"text/javascript",".css":"text/css",".json":"application/json",".webp":"image/webp",".jpg":"image/jpeg",".png":"image/png",".svg":"image/svg+xml",".woff2":"font/woff2",".mp4":"video/mp4",".ico":"image/x-icon"};
-const server=createServer((req,res)=>{
-  let url;
-  try{url=decodeURIComponent(new URL(req.url,"http://localhost").pathname);}catch{res.writeHead(400).end();return;}
-  if(!url.startsWith("/ViceOS/")){res.writeHead(404).end();return;}
-  const path=resolve(build,"."+url.slice("/ViceOS".length));
-  const file=path===build?resolve(build,"index.html"):path;
-  if((file!==build&&!file.startsWith(build+sep))||!existsSync(file)||!statSync(file).isFile()){res.writeHead(404).end();return;}
-  res.writeHead(200,{"content-type":types[extname(file)]||"application/octet-stream"});
-  createReadStream(file).pipe(res);
+// Serve exactly the built files in an isolated browser context with the real
+// Pages origin, so production CORS is checked without touching the live site.
+const base="https://pulsebreakpt.github.io/ViceOS/";
+const routeFiles=async context=>context.route(base+"**",async route=>{
+  let path;
+  try {path=decodeURIComponent(new URL(route.request().url()).pathname.slice("/ViceOS/".length));}
+  catch {await route.fulfill({status:400,body:"Invalid path"});return;}
+  const file=resolve(build,path||"index.html");
+  if(!file.startsWith(build+sep)||!existsSync(file)||!statSync(file).isFile()){
+    await route.fulfill({status:404,body:"Not found in candidate"});return;
+  }
+  await route.fulfill({path:file});
 });
-await new Promise(r=>server.listen(0,"127.0.0.1",r));
-const base="http://127.0.0.1:"+server.address().port+"/ViceOS/";
+// Test real local, unmasked slug pages as well as all named routes. Do not
+// persist provider records or enumerate private/hidden content in reports.
+const slugSamples=[];
+const sampled=new Set();
+for(const route of routes){
+  if(route.template!=="catalog"||!route.detail||!route.entity||sampled.has(route.entity)||route.preset?.length)continue;
+  const file=resolve(build,"data/catalog",route.entity+".json");
+  if(!file.startsWith(build+sep)||!existsSync(file))continue;
+  const rows=JSON.parse(await readFile(file,"utf8"));
+  const entry=Array.isArray(rows)&&rows.find(e=>e.category===route.entity&&!e.spoiler&&/^[a-z0-9][a-z0-9-]*$/.test(e.slug));
+  if(!entry)continue;
+  sampled.add(route.entity);
+  slugSamples.push({path:route.path+"/"+entry.slug,template:"detail",sample:true});
+}
+const targets=[...routes,...slugSamples];
 const results=[];
 const started=performance.now();
 let browser;
@@ -39,14 +53,15 @@ try{
   browser=await chromium.launch({headless:true,args:["--disable-dev-shm-usage"]});
   // One persistent context per viewport preserves the normal SPA's in-memory cache.
   await Promise.all([{name:"mobile",width:390,height:844},{name:"desktop",width:1440,height:900}].map(async viewport=>{
-    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height}});
+    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block"});
+    await routeFiles(context);
     const page=await context.newPage();
     let errors=[];
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
     const blockers='[data-testid="data-unavailable"],[data-testid="not-found-page"],[data-testid="detail-not-found"],[data-testid="record-not-found"]';
-    for(const route of routes){
+    for(const route of targets){
       const start=performance.now(), path=route.path;
-      const item={path,viewport:viewport.name,passed:false,issues:[]};
+      const item={path,viewport:viewport.name,sample:Boolean(route.sample),passed:false,issues:[]};
       errors=[];
       try{
         if(!page.url().startsWith(base))await page.goto(base+"#"+path,{waitUntil:"domcontentloaded",timeout:20000});
@@ -97,11 +112,10 @@ try{
   }));
 }finally{
   await browser?.close();
-  await new Promise(r=>server.close(r));
   const failed=results.filter(x=>!x.passed);
-  const complete=results.length===routes.length*2;
+  const complete=results.length===targets.length*2;
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length,registeredRoutes:routes.length,expectedChecks:routes.length*2,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
-  console.log("Release routes:",results.length,"/",routes.length*2,"checks;",failed.length,"failed");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*2,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  console.log("Release routes:",results.length,"/",targets.length*2,"checks;",failed.length,"failed");
   if(!complete||failed.length)process.exitCode=1;
 }
