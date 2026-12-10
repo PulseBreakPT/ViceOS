@@ -23,7 +23,7 @@ from starlette.middleware.cors import CORSMiddleware
 import catalog
 import records
 import sitemap
-from site_intelligence import search_relevance
+from site_intelligence import contextual_facets, search_relevance
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / ".env")
@@ -158,19 +158,28 @@ async def official():
 @api.get("/catalog/{category}")
 async def list_entities(category: str, q: str | None = None, f: list[str] = Query(default=[]), sort: str = "default",
                         page: int = Query(1, ge=1), limit: int = Query(24, ge=1, le=100), spoilers: bool = False, full: bool = False,
-                        max_price: float | None = Query(None, ge=0)):
+                        max_price: float | None = Query(None, ge=0), facets: bool = False):
     query = {"category": category, **LIVE}
     if max_price is not None:
         query["price"] = {"$gt": 0, "$lte": max_price}
         query["spoiler"] = {"$ne": True}
-    if q:
-        query["search"] = {"$regex": re.escape(q.strip().lower())}
+    term = (q or "").strip()[:120]
+    candidates = []
+    if term or facets:
+        candidates = [row for row in STATE["ents"] if row.get("category") == category
+                      and (spoilers or not row.get("spoiler"))
+                      and (max_price is None or (not row.get("spoiler") and isinstance(row.get("price"), (int, float)) and 0 < row["price"] <= max_price))
+                      and (not term or search_relevance(term, row.get("name"), row.get("search")) >= 0)]
+    if term:
+        query["slug"] = {"$in": [row["slug"] for row in candidates]}
         if not spoilers:
             query["spoiler"] = {"$ne": True}
+    selected = {}
     for item in f:
         key, _, value = item.partition(":")
-        if re.fullmatch(r"[a-z_]+", key):
+        if re.fullmatch(r"[a-z_]+", key) and value:
             query.setdefault(f"facets.{key}", {"$in": []})["$in"].append(value)
+            selected.setdefault(key, []).append(value)
     field = sort.lstrip("-")
     spec = [("pin", 1), ("order", 1), ("name", 1)]
     if field in ("name", "count", "price") or re.fullmatch(r"stats\.[a-z_]+", field):
@@ -184,7 +193,10 @@ async def list_entities(category: str, q: str | None = None, f: list[str] = Quer
         docs = docs[(page - 1) * limit:page * limit]
     else:
         docs = await db.entities.find(query, HIDE if full else CARD).sort(spec).skip((page - 1) * limit).limit(limit).to_list(limit)
-    return {"items": [mask(d, spoilers) for d in docs], "total": total, "page": page, "pages": max(1, -(-total // limit))}
+    result = {"items": [mask(d, spoilers) for d in docs], "total": total, "page": page, "pages": max(1, -(-total // limit))}
+    if facets:
+        result["facets"] = contextual_facets(candidates, selected)
+    return result
 
 
 @api.get("/catalog/{category}/{slug}")
@@ -195,7 +207,7 @@ async def get_entity(category: str, slug: str, spoilers: bool = False):
     related = []
     key = next((k for k in ("class", "type", "chapter", "category", "grade", "region", "genre", "group", "source") if k in doc["facets"]), None)
     if key:
-        related = await db.entities.find({"category": category, f"facets.{key}": doc["facets"][key], "slug": {"$ne": slug}, **LIVE}, CARD).sort([("order", 1), ("name", 1)]).limit(8).to_list(8)
+        related = await db.entities.find({"category": category, f"facets.{key}": doc["facets"][key], "slug": {"$ne": slug}, **LIVE, **({} if spoilers else {"spoiler": {"$ne": True}})}, CARD).sort([("order", 1), ("name", 1)]).limit(8).to_list(8)
     links, areas = [], []
     if not (doc.get("spoiler") and not spoilers):
         f, want = doc["facets"], []
@@ -208,7 +220,7 @@ async def get_entity(category: str, slug: str, spoilers: bool = False):
         if f.get("area"):
             want.append(("District", "locations", catalog.slugify(f["area"])))
         for label, cat, s in want:
-            hit = await db.entities.find_one({"category": cat, "slug": s, **LIVE}, {"_id": 0, "category": 1, "slug": 1, "name": 1, "facets": 1})
+            hit = await db.entities.find_one({"category": cat, "slug": s, **LIVE, **({} if spoilers else {"spoiler": {"$ne": True}})}, {"_id": 0, "category": 1, "slug": 1, "name": 1, "facets": 1})
             if hit:
                 links.append({"label": label, **hit})
         if category == "locations":
