@@ -1,0 +1,15 @@
+# Meteorite field guide and source reconciliation
+
+The public site previously exposed the existing Meteorites set and its 327 map markers, but no original item guide. The old GTA Town-sourced 315/327 grouping was already excluded from the Pages profile; the existing dossier is now independently authored and published under the same entity and URL. No raw third-party data or gameplay images were republished.
+
+| Existing URL | Public before | Editorial addition | Evidence |
+| --- | --- | --- | --- |
+| [Meteorites](https://pulsebreakpt.github.io/ViceOS/#/collectibles/meteorite) | Layer link and count, no dossier | How to recognise pickups, two filmed routes, buyers, and distinction from 100% | [Bell pickup](https://www.youtube.com/watch?v=bgX_osam5iU&t=258s) · [Cave footage](https://www.youtube.com/watch?v=7o-uNJXB25c&t=70s) · [Kenton’s text](https://www.youtube.com/watch?v=svqOeluRX9E&t=165s) · [documented pawn menu](https://gta6ops.com/collectibles/meteorites/) · [completion checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/) |
+| [Kenton Rees](https://pulsebreakpt.github.io/ViceOS/#/more/characters/kenton-rees) | Character biography and cast credit | Distinguish the optional buying offer from the shipwreck-set hand-in | [PS5 text at 02:45](https://www.youtube.com/watch?v=svqOeluRX9E&t=165s) |
+| [Underwater discoveries](https://pulsebreakpt.github.io/ViceOS/#/collectibles/underwater) | Discovery and treasure route notes | Separate a cave pickup prompt from a WAiNK scan and quest progress | [Cave footage](https://www.youtube.com/watch?v=7o-uNJXB25c&t=70s) |
+| [Lake Tallaloko bell marker](https://pulsebreakpt.github.io/ViceOS/#/map?pin=meteorite-019&layers=meteorite) | Brief bell clue | Identify the chamber and frame the known limit of the filmed approach | [Bell pickup](https://www.youtube.com/watch?v=bgX_osam5iU&t=258s) |
+| [Selkie Hole marker](https://pulsebreakpt.github.io/ViceOS/#/map?pin=meteorite-021&layers=meteorite) | Unverified entrance/exit placements | Two documented pickups and no claim of an exhaustive cave count | [Cave footage](https://www.youtube.com/watch?v=7o-uNJXB25c&t=70s) |
+
+Marker inventory, map geometry and progress identifiers are preserved. The 14 earlier annotations are unchanged. The two blank notes, 126 and 131, were independently screened using the pinned same-ID Open GTA 6 Map frames. Both lacked an identifiable approach or pickup, so neither got a guessed note. The archive map, GTABase and other maps count different numbers of places; 327 is a ViceOS layer count and not an in-game total.
+
+The Meteorite dossier uses the exact [GTA 6 HQ flare SVG](https://github.com/xpbeats00-sudo/gta6-hq/blob/e5a5b74b8bbc15e7b5412a3f18a7385231c4f7d8/images/map-icons/meteorite.svg), from Google Material Symbols, marked Apache 2.0 in the [per-file registry](https://github.com/xpbeats00-sudo/gta6-hq/blob/e5a5b74b8bbc15e7b5412a3f18a7385231c4f7d8/data/media.json). This icon is community artwork and does not depict the in-game pickup.

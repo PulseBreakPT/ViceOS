@@ -259,5 +259,15 @@
     "alt": "Smartphone map symbol for an electronics shop",
     "caption": "Community map symbol by GTA 6 HQ, not an official GTA VI on-screen icon.",
     "sha256": "c9aaf412370983bac60f8916c95a84f2b7e9f8f7ee82cd59207ec0d9b93f56d3"
+  },
+  {
+    "key": "collectibles/meteorite",
+    "name": "Meteorites",
+    "asset": "hq/meteorite.svg",
+    "kind": "icon",
+    "source_id": "meteorite",
+    "alt": "Community map pin with a bright flare symbol for meteorites",
+    "caption": "Meteorite map symbol by GTA 6 HQ. Community artwork, not the in-game pickup icon.",
+    "sha256": "2c5a6286f1b2b8c3039ac0dafae69b4e941a0bb74f1ef059cda7d392c87e3cea"
   }
 ]

@@ -8,7 +8,7 @@ class LicensedIllustrationsTest(unittest.TestCase):
     def test_only_exact_original_assets_are_allowed(self):
         rows = reviewed()
         self.assertEqual(len([r for r in rows if r["kind"] == "locator"]), 9)
-        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 12)
+        self.assertEqual(len([r for r in rows if r["kind"] == "icon"]), 13)
         altered = deepcopy(rows)
         altered[-1]["asset"] = "hq/unreviewed.svg"
         with self.assertRaises(ValueError):

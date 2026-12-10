@@ -120,6 +120,8 @@ def write_base(out):
     apply_sighting_panels(pins)
     from civic_field_editorial import apply_civic_panels
     apply_civic_panels(pins)
+    from meteorite_field_editorial import apply_meteorite_field_panels
+    apply_meteorite_field_panels(pins)
     write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
@@ -231,6 +233,8 @@ def prepare(out):
     append_sighting_articles(dossiers)
     from civic_field_editorial import append_civic_articles
     append_civic_articles(dossiers)
+    from meteorite_field_editorial import append_meteorite_connections
+    append_meteorite_connections(dossiers)
     write(out, "records", dossiers)
 
 
