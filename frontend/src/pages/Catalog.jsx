@@ -160,7 +160,7 @@ export default function Catalog({ route }) {
                 </button>
               );
             })}
-            <button type="button" className="chip" style={{ background: "transparent" }} onClick={clear} data-testid="catalog-clear-filters">Clear all</button>
+            <button type="button" className="chip" style={{ backgroundColor: "transparent" }} onClick={clear} data-testid="catalog-clear-filters">Clear all</button>
           </div>
         )}
         {vehicles && dockNav}

@@ -196,7 +196,7 @@ export const PlatformToggle = () => {
   return (
     <div className="inline-flex gap-1 p-1 rounded-full bg-[var(--t-700)]" role="group" aria-label="Controller glyphs">
       {[["ps5", "PS5"], ["xbox", "Xbox"]].map(([k, label]) => (
-        <button key={k} type="button" className="chip" style={{ background: prefs.platform === k ? "#fff" : "transparent" }} aria-pressed={prefs.platform === k}
+        <button key={k} type="button" className="chip" style={{ backgroundColor: prefs.platform === k ? "#fff" : "transparent" }} aria-pressed={prefs.platform === k}
           onClick={() => setPrefs({ platform: k })} data-testid={`platform-${k}`}>{label}</button>
       ))}
     </div>

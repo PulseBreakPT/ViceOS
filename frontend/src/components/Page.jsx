@@ -118,7 +118,7 @@ export const Stat = ({ label, value, sub, to, id }) => {
 export const Seg = ({ value, onChange, options, label, id }) => (
   <div className="inline-flex flex-wrap gap-1 p-1 rounded-[calc(var(--u)*5)] bg-[var(--t-700)]" role="group" aria-label={label}>
     {options.map(([k, text]) => (
-      <button key={k} type="button" className="chip" style={{ background: value === k ? "#fff" : "transparent" }} aria-pressed={value === k} onClick={() => onChange(k)} data-testid={`${id}-${slugify(k)}`}>{text}</button>
+      <button key={k} type="button" className="chip" style={{ backgroundColor: value === k ? "#fff" : "transparent" }} aria-pressed={value === k} onClick={() => onChange(k)} data-testid={`${id}-${slugify(k)}`}>{text}</button>
     ))}
   </div>
 );

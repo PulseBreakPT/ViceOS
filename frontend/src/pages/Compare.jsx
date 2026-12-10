@@ -50,7 +50,7 @@ export default function Compare({ route }) {
       <div className="flex flex-wrap items-start gap-3 mt-[calc(var(--u)*10)]">
         <div className="inline-flex gap-1 p-1 rounded-full bg-[var(--t-700)]" role="group" aria-label="What to compare">
           {KINDS.map(([k, to]) => (
-            <Link key={k} to={to} className="chip" style={{ background: category === k ? "#fff" : "transparent", color: category === k ? "var(--ink)" : undefined }}
+            <Link key={k} to={to} className="chip" style={{ backgroundColor: category === k ? "#fff" : "transparent", color: category === k ? "var(--ink)" : undefined }}
               aria-current={category === k ? "page" : undefined} data-testid={`compare-kind-${k}`}>{cat(k).label}</Link>
           ))}
         </div>

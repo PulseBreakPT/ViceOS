@@ -76,7 +76,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                     <p className="d4 mb-3">Recent searches</p>
                     <div className="flex flex-wrap gap-2">
                       {recent.map((r) => <button key={r} type="button" className="chip chip--wrapping" onClick={() => setQ(r)} data-testid={`search-recent-${r.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`}>{r}</button>)}
-                      <button type="button" className="chip" style={{ background: "transparent" }} onClick={() => setRecent(NONE)} data-testid="search-recent-clear">Clear</button>
+                      <button type="button" className="chip" style={{ backgroundColor: "transparent" }} onClick={() => setRecent(NONE)} data-testid="search-recent-clear">Clear</button>
                     </div>
                   </div>
                 )}

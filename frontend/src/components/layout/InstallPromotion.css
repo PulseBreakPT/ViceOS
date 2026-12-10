@@ -31,3 +31,18 @@
 .pwa-install-steps { padding-left: 1.2rem; margin: 0; font-size: var(--fs-sm); line-height: 1.6; }
 .pwa-install-menu .pwa-install-steps { margin-top: .55rem; }
 .pwa-install-card [hidden], .pwa-install-menu [hidden] { display: none; }
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .card.pwa-install {
+    background-color: color-mix(in srgb, var(--t-750) 79%, transparent);
+    -webkit-backdrop-filter: blur(14px) saturate(120%);
+    backdrop-filter: blur(14px) saturate(120%);
+  }
+  @media (forced-colors: active) {
+    .card.pwa-install {
+      background-color: Canvas;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+}

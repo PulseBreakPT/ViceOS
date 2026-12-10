@@ -777,3 +777,14 @@ button.chip--wrapping svg { flex: none; }
   line-height: 1.2;
 }
 .text-catalogue-row .vehicle-card__class { font-size: .82rem; }
+
+/* Shared button sheen: tint the surface without replacing its state color. */
+:root {
+    --button-sheen: linear-gradient(155deg, #fff2, #fff0 58%, #08071914 100%);
+}
+:root body :is(button, a.btn, a.chip, a.icon-btn, [role="button"], [role="tab"], [role="menuitem"], input[type="button"], input[type="submit"], input[type="reset"]):not(:where(.maplibregl-ctrl *, .rec-tick[aria-checked="true"])) {
+    background-image: var(--button-sheen);
+}
+@media (forced-colors: active) {
+    :root { --button-sheen: none; }
+}
