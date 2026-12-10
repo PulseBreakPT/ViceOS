@@ -10,8 +10,8 @@ class HiddenTrophyGuideTests(unittest.TestCase):
         existing = {"trophies/positive-mental-attitude": {"name": "untouched"}}
         keys = stage_hidden_guides(existing)
         self.assertEqual(keys, {"trophies/" + slug for slug in SLUGS})
-        self.assertEqual(len(keys), 28)
-        self.assertNotIn("trophies/hidden-20", keys)
+        self.assertEqual(len(keys), 29)
+        self.assertNotIn("trophies/hidden-29", keys)
         for key in keys:
             record = existing[key]
             self.assertNotIn("entity", record)
@@ -26,7 +26,7 @@ class HiddenTrophyGuideTests(unittest.TestCase):
 
     def test_no_partial_cohorts_duplicate_routes_or_conflicting_overlays(self):
         rows = json.loads(DATA.read_text(encoding="utf-8"))
-        for candidate in (rows[:-1], rows + rows[:1], rows + [{**rows[0], "slug": "hidden-20"}]):
+        for candidate in (rows[:-1], rows + rows[:1], rows + [{**rows[0], "slug": "hidden-29"}]):
             staged = {}
             with self.assertRaises(ValueError):
                 stage_hidden_guides(staged, candidate)

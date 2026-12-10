@@ -18,7 +18,7 @@ EVIDENCE = {
     "return": "https://www.youtube.com/watch?v=N5chdGZVzGQ",
     "bike": "https://www.youtube.com/watch?v=KMbw-uobKrk",
 }
-SLUGS = {"just-like-paradise"} | {f"hidden-{n}" for n in range(1, 29) if n != 20}
+SLUGS = {"just-like-paradise"} | {f"hidden-{n}" for n in range(1, 29)}
 
 
 def stage_hidden_guides(dossiers, rows=None):
