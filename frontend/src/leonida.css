@@ -303,3 +303,28 @@
   #main .body.soft, #main .prose p, #main [data-testid="detail-lead"], #main .sec-head h2 { color: CanvasText; }
   #main .textlink { color: LinkText; }
 }
+
+/* SSS responsive reading rules: retain existing template layouts and cards. */
+#main > [data-resolved-path] { min-inline-size: 0; }
+#main[data-content-density="reading"] :is(.body, .prose p, [data-testid="detail-lead"]) {
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+#main[data-content-density="reading"] :is(.prose p, [data-testid="detail-lead"]) {
+  max-inline-size: min(100%, 70ch);
+}
+#main :is(.head__title, [data-testid="detail-title"]) {
+  overflow-wrap: anywhere;
+  max-inline-size: 100%;
+}
+#main .crumbs > span { min-inline-size: 0; max-inline-size: 100%; }
+#main .crumbs > span > :last-child { min-inline-size: 0; overflow-wrap: anywhere; }
+#main :is(.head__lead, [data-testid="page-lead"]) { max-inline-size: min(100%, 49ch); }
+@media (max-width: 480px) {
+  #main [data-testid="catalog-page"] label:has([data-testid="catalog-search-input"]) {
+    min-inline-size: min(13rem, 100%);
+    max-inline-size: 100%;
+  }
+  #main [data-testid="catalog-page"] :is(.input, .choice-picker__trigger) { max-inline-size: 100%; }
+  #main .head__title .count { margin-inline-start: .35em; }
+}
