@@ -1,3 +1,4 @@
+import { usePrefs } from "@/lib/store";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { usesTextHub } from "@/lib/cataloguePresentation.mjs";
@@ -9,9 +10,10 @@ import { PageHead, RouteCard } from "@/components/Page";
 export default function Hub({ route }) {
   usePage(route.title, route.theme);
   const m = useManifest();
+  const [prefs]=usePrefs();
   const sec = m?.sectionById[route.section];
   const own = sec?.hub === route.path ? sec.routes.filter((p) => p !== route.path) : route.children || [];
-  const items = [...new Set([...own, ...(route.related || [])])].filter(p=>p!==route.path).map((p) => m?.byPath[p]).filter(Boolean);
+  const items = [...new Set([...own, ...(route.related || [])])].filter(p=>p!==route.path).map((p) => m?.byPath[p]).filter(r=>r&&(prefs.spoilers||!r.spoiler));
   const live = items.filter((r) => r.status !== "sheet");
   const open = items.filter((r) => r.status === "sheet");
   const lead = live.filter((r) => r.count != null).slice(0, 4);
