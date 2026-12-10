@@ -63,7 +63,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
             <label className="relative block">
               <span className="sr-only">Search the whole companion</span>
               <Search className="absolute left-[1.3em] top-1/2 -translate-y-1/2 w-[1.3em] h-[1.3em] text-[var(--accent-1)]" aria-hidden="true" />
-              <input autoFocus type="search" className="search__input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Pages, vehicles, weapons, missions, places…" data-testid="search-input" />
+              <input autoFocus type="search" className="search__input" value={q} maxLength={120} onChange={(e) => setQ(e.target.value)} placeholder="Pages, vehicles, weapons, missions, places…" data-testid="search-input" />
             </label>
             <p className="xs mute mt-3 mb-0 flex flex-wrap items-center gap-x-4 gap-y-1">
               <span>↑ ↓ to move</span><span className="inline-flex items-center gap-1"><CornerDownLeft className="w-3 h-3" aria-hidden="true" /> to open</span><span>Esc to close</span><span>/ or Ctrl K to search from any page</span>
