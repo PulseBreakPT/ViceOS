@@ -1,3 +1,4 @@
+import assignments from "./pageBannerAssignments.json";
 import index from "./officialMedia.generated.json";
 
 const base = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
@@ -84,52 +85,16 @@ export function entityOfficialImage(entity) {
   // Preserve the approved image; only fill genuine gaps with exact named subjects.
   return entity.image || entityOfficialGallery(entity)[0]?.src || null;
 }
-const sections = {
-  map:"vice_city_01", progress:"jason_and_lucia_16", style:"ultimate_edition_vice_city_style_01",
-  garage:"ultimate_edition_grotti_cheetah_01", guides:"jason_and_lucia_robbery_landscape",
-  story:"jason_and_lucia_01_landscape", news:"official_cover_art_landscape",
-  tools:"jason_and_lucia_02_landscape", play:"vice_city_02", creators:"official_cover_art_landscape",
-  account:"leonida_keys_01", site:"official_cover_art_landscape"
-};
+// Every registered page has its own editorially selected image, including spoiler-safe pages.
 export function routeOfficialArt(route) {
   if (!route || route.spoiler) return null;
-  const path = route.path || "";
-  const entity = route.entity;
-  const location = Object.keys(entityGroups.locations).find(k => path.split("/").some(part => keyName(part) === k));
-  if (location) return officialRef(location + "_01");
-  const key = path === "/garage/vehicles" ? "jason_and_lucia_20"
-    : path === "/map" || path === "/3d" || path === "/creators/map-tools" ? "leonida_map_poster"
-    : path === "/editions" ? "ultimate_edition_01"
-    : entity === "weapons" || path === "/garage/compare/weapons" ? "ultimate_edition_hawk_and_little_morgan_revolvers_01"
-    : entity === "outfits" ? "ultimate_edition_vice_city_style_01"
-    : entity === "characters" ? "jason_and_lucia_02_landscape"
-    : entity === "animals" || entity === "wildlife" || path === "/guides/wildlife-fieldwork" ? "jason_and_lucia_16"
-    : path === "/properties" ? "ultimate_edition_safehouse_vehicles_01"
-    : path === "/shops" || path === "/garage/builds" ? "ultimate_edition_rideout_customs_01"
-    : path === "/locations/businesses" ? "jason_duval_06"
-    : path === "/activities" ? "cal_hampton_01"
-    : path === "/guides/fitness-and-gyms" || path === "/guides/health" ? "lucia_caminos_01"
-    : path === "/guides/aircraft" ? "vice_city_09"
-    : path === "/play/rank-it" || path.includes("race-") ? "ultimate_edition_grotti_cheetah_02"
-    : path === "/play/who-knows-whom" ? "real_dimez_landscape"
-    : path === "/play/photo-place-match" || path === "/play/where-in-leonida" ? "grassrivers_01"
-    : path === "/style/clothes" || path === "/style/accessories" ? "vintage_vice_city_pack_exclusive_looks_01"
-    : path === "/style/brands" ? "ultimate_edition_stock_305_02"
-    : path === "/online" ? "official_cover_art_landscape"
-    : path === "/media/wallpapers" ? "jason_and_lucia_beach_landscape"
-    : path === "/creators" ? "jason_lucia_rooftop_landscape"
-    : path === "/media" ? "jason_lucia_lock_and_load_landscape"
-    : path === "/style/stores" ? "ultimate_edition_stock_305_01"
-    : path === "/appearance/hairstyles" || path === "/appearance/makeup" ? "ultimate_edition_saras_salon_01"
-    : path === "/appearance/tattoos" ? "ultimate_edition_electric_fang_01"
-    : path === "/music" || path.startsWith("/music/") || entity === "radio" ? "the_album_cover_art_landscape"
-    : path === "/robberies" || path.startsWith("/robberies/") || path.startsWith("/money") ? "jason_and_lucia_robbery_landscape"
-    : sections[route.section];
-  return officialRef(key) || officialRef(sections[route.section]) || officialRef("official_cover_art_landscape");
+  return routeBannerArt(route);
 }
-// All named pages have a safe contextual banner. A spoiler page uses its section artwork only.
 export function routeBannerArt(route) {
-  if (!route) return null;
-  if (route.spoiler) return officialRef(sections[route.section]) || officialRef("official_cover_art_landscape");
-  return routeOfficialArt(route);
+  if (!route || !Object.prototype.hasOwnProperty.call(assignments, route.path)) return null;
+  return officialRef(assignments[route.path]);
+}
+export function officialSrcSet(src) {
+  const item = index[keyFor(src)];
+  return item?.variants ? Object.entries(item.variants).map(([width, file]) => root + file + " " + width + "w").join(", ") : "";
 }
