@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {completionFromIndex,quickWins,nextMissions,normalizedPace,validProgressCode,comparableProgress,equipmentComparison,cleanQuestions,rankRound,validScore,runsForGoal,planPins,routeDistance} from "../src/lib/pageIntelligence.mjs";
+import {completionFromIndex,quickWins,nextMissions,normalizedPace,validProgressCode,comparableProgress,equipmentComparison,cleanQuestions,rankRound,validScore,runsForGoal,planPins,routeDistance,toggleComparison} from "../src/lib/pageIntelligence.mjs";
 test("progress counts actual IDs exactly once and ignores obsolete and false marks",()=>{
  const index={entities:{missions:["a","a","b"],vehicles:["car"]},kinds:[{key:"cards",name:"Cards",group:"Collectibles",ids:["p","q"]}]};
  const result=completionFromIndex(index,{"missions/a":true,"missions/obsolete":true,"missions/b":false,"vehicles/car":true,"pin:cards:p":true,"pin:cards:stale":true});
@@ -49,4 +49,15 @@ test("route optimisation is deterministic, preserves stops and never lengthens n
  assert.ok(routeDistance(start,route)<=routeDistance(start,nearest)+1e-8);
  assert.deepEqual(planPins(start,[...pins].reverse()),route);
  assert.deepEqual(planPins(start,[]),[]);
+});
+
+test("comparison selections are independent by category and limited to three each",()=>{
+ let rows=[];
+ const e=(category,slug)=>({category,slug,name:slug});
+ for(const slug of ["a","b","c","d"])rows=toggleComparison(rows,e("vehicles",slug));
+ rows=toggleComparison(rows,e("weapons","w"));
+ assert.deepEqual(rows.filter(x=>x.category==="vehicles").map(x=>x.slug),["b","c","d"]);
+ assert.equal(rows.filter(x=>x.category==="weapons").length,1);
+ rows=toggleComparison(rows,e("vehicles","c"));
+ assert.deepEqual(rows.map(x=>x.slug),["b","d","w"]);
 });
