@@ -288,6 +288,7 @@ export default function Home() {
   return (
     <div data-testid="home-page">
       <Hero off={off} meta={meta} />
+      <Sections m={m} />
       <Features off={off} />
       <Synopsis home={off.home} />
       {chars && (
@@ -297,7 +298,6 @@ export default function Home() {
           </Rail>
         </section>
       )}
-      <Sections m={m} />
       {regions && (
         <section className="section">
           <Rail title="Only in Leonida" count={regions.total} to="/locations/region" id="home-places" style={{ "--col-lg": "31.6%" }}>
