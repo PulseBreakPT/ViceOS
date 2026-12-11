@@ -1,0 +1,235 @@
+/* ViceOS Adaptive Density Engine. Compact is the default; Comfortable retains
+   the existing spacing. These rules never hide editorial content or sources.
+   All typography/spacing use the existing palette and display fonts. */
+html[data-ui-density="compact"] {
+  --header-h: clamp(60px, 7vw, 78px);
+  --gutter: clamp(12px, 3vw, 24px);
+  --pad: max(var(--gutter), calc((100% - var(--maxw)) / 2));
+  --head-top: calc(var(--header-h) + 10px);
+  --space-section: clamp(26px, 4vw, 52px);
+  --space-block: clamp(12px, 1.8vw, 25px);
+  --gap: clamp(8px, 1.2vw, 14px);
+}
+@media (min-width:1024px) {
+  html[data-ui-density="compact"] { --gutter: 64px; --header-h: 76px; }
+}
+html[data-ui-density="compact"] #main {
+  --u: clamp(3px, .7vw, 3.6px);
+  --dense-inset: clamp(10px,1.3vw,18px);
+  --dense-card-min: 146px;
+}
+@media (min-width:600px) {
+  html[data-ui-density="compact"] #main { --dense-card-min: 170px; }
+}
+@media (min-width:1000px) {
+  html[data-ui-density="compact"] #main { --dense-card-min: 195px; }
+}
+@media (min-width:1600px) {
+  html[data-ui-density="compact"] #main { --dense-card-min: 210px; }
+}
+
+/* Header, typography and visual hierarchy. The image layer and its
+   per-image contrast profile remain unchanged. Height grows with text. */
+html[data-ui-density="compact"] #main .head.official-media-head {
+  min-height: 0;
+  padding: clamp(14px,2.1vw,28px) 0 clamp(14px,1.8vw,24px);
+  justify-content: flex-start;
+}
+html[data-ui-density="compact"] #main .head.page-head {
+  padding-top: var(--head-top);
+  padding-bottom: 12px;
+}
+html[data-ui-density="compact"] #main .head.official-media-head::before {
+  bottom: -2.5rem;
+  mask-image: linear-gradient(#000 0%, #000 calc(100% - 2.5rem),transparent 100%);
+}
+html[data-ui-density="compact"] #main :is(.head__title,[data-testid="detail-title"]) {
+  font-size: clamp(32px,5.6vw,76px);
+  line-height: 1.04;
+  max-inline-size: min(100%, 28ch);
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+html[data-ui-density="compact"] #main .head__title { margin-top: 8px; }
+html[data-ui-density="compact"] #main .head__lead {
+  margin-top: 8px; max-inline-size: min(100%, 65ch);
+  font-size: clamp(15px,1.25vw,19px); line-height: 1.48;
+}
+html[data-ui-density="compact"] #main .head .crumbs { gap: .25rem .5rem; font-size: .875rem; }
+html[data-ui-density="compact"] #main .head > .flex { margin-top: 10px; }
+html[data-ui-density="compact"] #main .d4[data-testid="detail-eyebrow"] { margin-top: 10px; }
+html[data-ui-density="compact"] #main [data-testid="detail-lead"] { margin-top: 10px; max-inline-size: min(100%,70ch); font-size:clamp(15px,1.4vw,19px);line-height:1.55; }
+html[data-ui-density="compact"] #main :is(.sec-head,.rec-nav,.rec-metrics) { margin-top: 0; }
+html[data-ui-density="compact"] #main .sec-head {
+  display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center;
+  gap:8px; margin-bottom:12px;
+}
+html[data-ui-density="compact"] #main .sec-head > h2 { justify-content:flex-start; text-align:left; font-size:clamp(18px,2vw,26px); line-height:1.2; margin:0; }
+html[data-ui-density="compact"] #main .sec-head > div { flex-wrap:wrap; }
+html[data-ui-density="compact"] #main .sec-head > div:empty { display:none; }
+html[data-ui-density="compact"] #main .section { padding-top:var(--space-section); }
+
+/* Compact cards: same artwork, source labels, ranks and actions. No
+   reserved blank rows for absent titles/subtitles or uniform row heights. */
+html[data-ui-density="compact"] #main .vehicle-grid {
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--dense-card-min)),1fr));
+  grid-auto-rows:auto;
+  align-items:stretch;
+  gap:var(--gap);
+}
+@media (max-width:359px) {
+  html[data-ui-density="compact"] #main .vehicle-grid { grid-template-columns:minmax(0,1fr); }
+}
+html[data-ui-density="compact"] #main :is(.card__body,.vehicle-card__body) { padding:var(--dense-inset); gap:5px; }
+html[data-ui-density="compact"] #main .vehicle-card__media { aspect-ratio:16/10; }
+html[data-ui-density="compact"] #main .vehicle-card__title {
+  min-height:0; font-size:clamp(15px,8cqi,23px); line-height:1.17;
+  overflow-wrap:anywhere; margin:0;
+}
+html[data-ui-density="compact"] #main :is(.vehicle-card__class,.vehicle-card__brand) { min-height:0; line-height:1.35; }
+html[data-ui-density="compact"] #main .vehicle-card__actions { min-height:0; padding-top:4px; gap:4px; flex-wrap:wrap; }
+html[data-ui-density="compact"] #main .universal-card__summary { font-size:clamp(13px,5.8cqi,15px); line-height:1.4; }
+html[data-ui-density="compact"] #main .universal-card__facts { gap:4px; }
+html[data-ui-density="compact"] #main .universal-card__facts .chip { font-size:12px; }
+html[data-ui-density="compact"] #main .route-card { gap:10px; padding:var(--dense-inset); }
+html[data-ui-density="compact"] #main .route-card--feature { grid-column:auto; }
+html[data-ui-density="compact"] #main .route-card__icon { width:32px;height:32px; }
+html[data-ui-density="compact"] #main .route-card .d2 { font-size:clamp(22px,3vw,36px); }
+html[data-ui-density="compact"] #main .route-card .d3 { font-size:clamp(18px,2vw,26px); }
+html[data-ui-density="compact"] #main .text-catalogue-row { padding:10px 12px; gap:8px; }
+html[data-ui-density="compact"] #main :is(.hit,.field,.tick,.rec-row) { padding:8px 10px; gap:8px; min-width:0; }
+html[data-ui-density="compact"] #main .field { flex-wrap:wrap; overflow-wrap:anywhere; }
+html[data-ui-density="compact"] #main .field :is(dt,dd) { min-width:0; max-width:100%; overflow-wrap:anywhere; }
+html[data-ui-density="compact"] #main .hit { min-height:44px; }
+html[data-ui-density="compact"] #main :is(.rec-tick,.tick__btn,.check__box) { min-width:28px; min-height:28px; }
+
+/* Catalogue controls stay together. The same cards render in both views,
+   preserving every existing action and rank. The URL carries the view. */
+html[data-ui-density="compact"] #main .density-toolbar { gap:8px; margin-top:12px; }
+html[data-ui-density="compact"] #main .density-toolbar > label { min-width:0; }
+html[data-ui-density="compact"] #main .density-toolbar :is(.btn,.select,.input) { --btn-h:44px; min-height:44px; }
+html[data-ui-density="compact"] #main .density-toolbar .btn { padding-inline:12px; }
+html[data-ui-density="compact"] #main .density-result-count { margin-block:8px; }
+html[data-ui-density="compact"] #main .density-toolbar .choice-picker { min-width:0; }
+html[data-ui-density="compact"] #main .density-toolbar .choice-picker__trigger { max-width:100%; }
+@media (max-width:599px) {
+  html[data-ui-density="compact"] #main .density-toolbar > label { flex:1 1 100%;max-width:none; }
+}
+@media (min-width:900px) and (min-height:640px) {
+  html[data-ui-density="compact"] #main .density-toolbar {
+    position:sticky; top:var(--header-h); z-index:25;
+    background:var(--t-900); padding-block:6px; border-bottom:1px solid var(--t-650);
+  }
+}
+#main [data-catalogue-view="list"] {
+  display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:8px;
+}
+#main [data-catalogue-view="list"] .vehicle-card {
+  display:grid;grid-template-columns:minmax(92px,28%) minmax(0,1fr);align-items:start;
+}
+#main [data-catalogue-view="list"] .vehicle-card__media { aspect-ratio:4/3;min-width:0; }
+#main [data-catalogue-view="list"] .vehicle-card__body { padding:10px; gap:4px; }
+#main [data-catalogue-view="list"] .vehicle-card__title { min-height:0;font-size:clamp(15px,2.5vw,22px); }
+#main [data-catalogue-view="list"] .vehicle-card__actions { min-height:0; flex-wrap:wrap; }
+#main [data-catalogue-view="list"] .entity-tier-badge--corner { right:auto;left:5px;top:5px; }
+@media (min-width:900px) {
+  #main [data-catalogue-view="list"] { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+/* Editorial, dossier, reference: replace oversized panel chrome with
+   readable content, keep paragraphs and sources fully visible. */
+html[data-ui-density="compact"] #main :is(.rec-sec,[data-testid^="sheet-section-"]) {
+  padding:12px 0; gap:8px; background:transparent; box-shadow:none;
+  border-radius:0; border-bottom:1px solid var(--t-650); overflow:visible;
+}
+html[data-ui-density="compact"] #main [data-testid^="sheet-section-"] .d3 {
+  font-size:clamp(19px,2.1vw,27px);line-height:1.2;overflow-wrap:anywhere;
+}
+html[data-ui-density="compact"] #main :is(.rec-sec,.character-editorial__body) p { line-height:1.6; }
+html[data-ui-density="compact"] #main .rec-metrics { gap:8px; margin-top:12px; }
+html[data-ui-density="compact"] #main .rec-metric { min-width:0;flex:1 1 125px;max-width:100%;padding:10px;gap:4px; }
+html[data-ui-density="compact"] #main .rec-metric .d3 { font-size:clamp(21px,3vw,34px); }
+html[data-ui-density="compact"] #main .rec-nav { margin-block:8px;gap:6px; }
+.density-sheet-toc { display:flex;flex-wrap:wrap;gap:6px; margin-block:10px; }
+.density-sheet-toc button { min-height:36px;max-width:100%;white-space:normal;overflow-wrap:anywhere; }
+.density-sheet-anchor { scroll-margin-top:calc(var(--header-h) + 16px); }
+html[data-ui-density="compact"] #main .character-editorial { max-width:var(--maxw); }
+html[data-ui-density="compact"] #main .character-editorial__header { gap:8px;margin-block:12px; }
+html[data-ui-density="compact"] #main .character-editorial__body { gap:20px;margin-top:16px; }
+html[data-ui-density="compact"] #main .character-editorial__body section { gap:8px; }
+@media (min-width:900px) {
+  html[data-ui-density="compact"] #main .character-editorial {
+    display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+    gap:16px 24px;align-items:start;
+  }
+  html[data-ui-density="compact"] #main .character-editorial > :is(.crumbs,.character-editorial__header) { grid-column:1/-1; }
+  html[data-ui-density="compact"] #main .character-editorial__body { max-width:none;margin:0; }
+}
+html[data-ui-density="compact"] #main .density-dossier-grid { gap:var(--space-block); margin-top:var(--space-block); }
+@media (min-width:900px) {
+  html[data-ui-density="compact"] #main .density-dossier-grid[data-sidebar="true"] { grid-template-columns:minmax(0,7fr) minmax(230px,4fr); }
+}
+@media (max-width:899px) {
+  html[data-ui-density="compact"] #main .density-dossier-grid > aside { position:static; }
+}
+
+/* Home and media retain original assets, with compact previews and
+   visible access to full catalogues, images and tools. */
+html[data-ui-density="compact"] #main .premiere__stage { min-height:0;padding:var(--header-h) var(--pad) 0; }
+html[data-ui-density="compact"] #main .premiere__stage picture { width:min(100%,1000px);min-width:0;height:clamp(150px,34svh,360px);aspect-ratio:auto; }
+html[data-ui-density="compact"] #main .premiere__bar { width:100%;min-width:0;gap:8px;padding:8px 0 0; }
+html[data-ui-density="compact"] #main .premiere__bar .btn { --btn-h:44px; }
+html[data-ui-density="compact"] #main .premiere__next { height:40px;width:44px; }
+html[data-ui-density="compact"] #main .premiere__guide { padding-top:10px;gap:8px; }
+html[data-ui-density="compact"] #main .premiere__guide h2 { font-size:clamp(26px,4vw,48px);line-height:1.12; }
+html[data-ui-density="compact"] #main .story-tiles { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:8px; }
+html[data-ui-density="compact"] #main .story-tiles a { width:auto;aspect-ratio:4/3;padding-bottom:8%; }
+html[data-ui-density="compact"] #main .story-tiles .d2 { font-size:clamp(15px,3vw,34px);overflow-wrap:anywhere; }
+html[data-ui-density="compact"] #main .story-tiles .d4 { font-size:12px; }
+html[data-ui-density="compact"] #main .story-tiles__go { width:28px;height:28px;top:32%; }
+html[data-ui-density="compact"] #main .story-tiles__go svg { width:16px;height:16px; }
+html[data-ui-density="compact"] #main .home-feature__copy { padding:var(--dense-inset);gap:10px; }
+html[data-ui-density="compact"] #main .home-feature__title { font-size:clamp(25px,3.8vw,42px);line-height:1.08; }
+html[data-ui-density="compact"] #main .home-feature__actions { gap:8px; }
+html[data-ui-density="compact"] #main [data-testid^="home-tool-"] { gap:10px; padding:var(--dense-inset); }
+html[data-ui-density="compact"] #main [data-testid^="home-category-"] { gap:10px;padding:var(--dense-inset); }
+html[data-ui-density="compact"] #main [data-testid="story-synopsis"] { min-height:clamp(220px,32vw,420px); }
+html[data-ui-density="compact"] #main .density-gallery { gap:8px; }
+html[data-ui-density="compact"] #main .density-gallery .shot { max-width:100%; }
+@media (max-width:599px) {
+  html[data-ui-density="compact"] #main .premiere__bar { display:grid;grid-template-columns:minmax(0,1fr) auto;text-align:left; }
+  html[data-ui-density="compact"] #main .premiere__platforms { grid-column:1/-1;text-align:left; }
+  html[data-ui-density="compact"] #main .premiere__bar h1 { font-size:17px; }
+  html[data-ui-density="compact"] #main .story-tiles a { aspect-ratio:1/1; }
+  html[data-ui-density="compact"] #main .story-tiles__go { top:27%; }
+  html[data-ui-density="compact"] #main .home-actions .btn { flex:1 1 auto; }
+}
+@media (max-width:359px) {
+  html[data-ui-density="compact"] #main .story-tiles { grid-template-columns:minmax(0,1fr); }
+  html[data-ui-density="compact"] #main .story-tiles a { aspect-ratio:5/2; }
+  html[data-ui-density="compact"] #main .premiere__bar { grid-template-columns:minmax(0,1fr); }
+}
+
+/* Functional layouts: map remains full-screen; comparisons keep their
+   own scroll region, progress and settings use compact rows, game inputs
+   remain accessible without reducing the actual playable surface. */
+html[data-ui-density="compact"] #main[data-page-intent="map"] { --u:3.6px; }
+html[data-ui-density="compact"] #main[data-page-intent="map"] .map__panel { padding:12px; }
+html[data-ui-density="compact"] #main[data-page-intent="map"] .map__info { padding:12px; }
+html[data-ui-density="compact"] #main[data-page-intent="map"] .map-official-banner { height:clamp(52px,8vw,92px); }
+html[data-ui-density="compact"] #main [data-testid="compare-grid"] { grid-auto-columns:minmax(min(100%,230px),1fr)!important; gap:10px; }
+html[data-ui-density="compact"] #main [data-testid^="compare-column-"] { padding:12px;gap:10px;min-width:0; }
+html[data-ui-density="compact"] #main :is([data-page-intent="progress"],[data-page-intent="account"]) { min-width:0; }
+html[data-ui-density="compact"] #main :is([data-testid="settings-preferences"],[data-testid="settings-data"]) .card { padding:12px;gap:8px; }
+html[data-ui-density="compact"] #main [data-testid^="setting-"] > div:first-child { min-width:min(100%,14rem); }
+html[data-ui-density="compact"] #main .nav2-directory-section { margin-top:20px; }
+html[data-ui-density="compact"] #main .nav2-index-link { padding:8px 12px; }
+html[data-ui-density="compact"] #main .nav2-directory-section h2 { font-size:clamp(21px,2.5vw,30px); }
+html[data-ui-density="compact"] #main .nav2-directory-section h3 { font-size:16px; }
+@media (pointer:coarse) {
+  html[data-ui-density="compact"] #main :is(.btn,.icon-btn,.select,.input) { min-height:44px; }
+  html[data-ui-density="compact"] #main .icon-btn { min-width:44px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .density-sheet-toc button { scroll-behavior:auto; }
+}
