@@ -57,6 +57,31 @@ def review_inventory(files):
             raise SystemExit(f"Unknown media review status: {key}")
     return selected
 
+ 
+def review_banners(files, published):
+    """Allow a separately documented header placement without archive clearance."""
+    assignments = json.loads(ASSIGNMENTS.read_text(encoding="utf-8"))
+    rows = json.loads(REGISTER.read_text(encoding="utf-8"))["assets"]
+    full = {p.stem.lower() for _, p in published}
+    selected, routes = [], {}
+    for pack, path in files:
+        key = path.stem.lower()
+        decision = rows[key].get("banner_review", {})
+        status = decision.get("status", "pending")
+        if status == "pending":
+            continue
+        if status != "published_on_valid_basis":
+            raise SystemExit(f"Unknown banner review status: {key}")
+        route = decision.get("route")
+        if assignments.get(route) != key or path.suffix.lower() == ".mp4":
+            raise SystemExit(f"Invalid reviewed banner assignment: {key}")
+        if decision.get("basis_type") not in {"licence", "permission", "documented_exception"} or not all(decision.get(k) for k in ("basis", "evidence", "credit", "reviewed_on")) or decision.get("scope") != "assigned page header and responsive derivatives":
+            raise SystemExit(f"Incomplete banner review: {key}")
+        if key not in full:
+            selected.append((pack, path))
+            routes[key] = route
+    return selected, routes
+
 
 def convert(job):
     from PIL import Image, ImageOps
@@ -104,13 +129,16 @@ def validate_routes(keys):
         raise SystemExit("Banner must be a still image")
     print(f"Verified {len(registered)} registered page banners; zero duplicate artwork families.")
 
-def verify(files, target=TARGET):
+def verify(files, target=TARGET, banner_routes=None):
+    banner_routes = banner_routes or {}
     keys = {p.stem.lower() for _, p in files}
     index = json.loads(INDEX.read_text())
     if set(index) != keys:
         raise SystemExit("Media index does not match the source inventory")
     expected = set()
     for key, item in index.items():
+        if item.get("bannerRoute") != banner_routes.get(key):
+            raise SystemExit(f"Incorrect banner scope in media index: {key}")
         names = [item["video"]] if item.get("video") else list(item["variants"].values())
         if not names or any(Path(name).name != name or not (target / name).is_file() or not (target / name).stat().st_size for name in names):
             raise SystemExit(f"Missing or empty media output: {key}")
@@ -130,12 +158,14 @@ def main():
     files = sources()
     validate_routes({p.stem.lower() for _, p in files})
     source_count = len(files)
-    files = review_inventory(files)
-    print(f"{source_count - len(files)} archive assets held out of the public output.")
+    published = review_inventory(files)
+    banners, banner_routes = review_banners(files, published)
+    files = published + banners
+    print(f"{source_count - len(files)} archive assets held out of the public output; {len(banners)} scoped banners.")
     excerpts = contextual_visuals.eligible()
     if args.check_build:
         contextual_visuals.verify(excerpts, args.check_build / "static" / "contextual-visuals")
-        verify(files, args.check_build / "static" / "official-gtavi")
+        verify(files, args.check_build / "static" / "official-gtavi", banner_routes)
         return
     if not args.verify_only:
         contextual_visuals.render(excerpts)
@@ -145,9 +175,11 @@ def main():
         workers = min(4, max(1, os.cpu_count() or 1))
         with ThreadPoolExecutor(max_workers=workers) as pool:
             index = dict(pool.map(convert, files))
+        for key, route in banner_routes.items():
+            index[key]["bannerRoute"] = route
         INDEX.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         print(f"Prepared {len(index)} official assets, {sum(p.stat().st_size for p in TARGET.iterdir()) / 1024**2:.1f} MiB")
-    verify(files)
+    verify(files, banner_routes=banner_routes)
     contextual_visuals.verify(excerpts)
 
 if __name__ == "__main__":
