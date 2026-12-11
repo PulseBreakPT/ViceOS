@@ -1,0 +1,154 @@
+{
+  "key": "guides",
+  "slug": "gold-doubloons",
+  "name": "Diving for Gold",
+  "summary": "Find gold doubloons on the seabed. Kenton’s sales counter is separate from shipwreck sets.",
+  "status": "community",
+  "checked": "2026-12-11",
+  "source": {
+    "name": "GTABase · 99 reference locations",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=doubloon"
+  },
+  "sources": [
+    {
+      "name": "Detector walkthrough from the game",
+      "url": "https://www.youtube.com/watch?v=UhpHU1IVL0w"
+    },
+    {
+      "name": "PS5 route showing the searches",
+      "url": "https://www.youtube.com/watch?v=3WsWBT4Nfk4"
+    },
+    {
+      "name": "GTABase · 99 reference locations",
+      "url": "https://www.gtabase.com/gta-6/map/?feature=doubloon"
+    },
+    {
+      "name": "Played comparison of coins and sets",
+      "url": "https://www.youtube.com/watch?v=9ZhVmhjnGC0&t=416s"
+    },
+    {
+      "name": "GTA Town · Mapped subset",
+      "url": "https://gtatown.com/collectibles/gold-doubloons"
+    },
+    {
+      "name": "PowerPyx · 100% checklist",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+    },
+    {
+      "name": "PowerPyx · Shipwreck sets",
+      "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Use the detector you get on the first dive",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Island Dreams introduces scuba diving and the metal detector. Once you are searching for coins away from that mission, dive near the reference point and sweep the seabed in short passes. When the signal gets stronger, tighten the sweep instead of swimming farther in the same direction.",
+          "claim_source": {
+            "name": "Detector walkthrough from the game",
+            "url": "https://www.youtube.com/watch?v=UhpHU1IVL0w"
+          }
+        },
+        {
+          "t": "p",
+          "text": "Look for the in-game Treasure prompt as you close in. A pin on a community map gets you to the search area, but it does not mark the depth of the coin or replace the detector.",
+          "claim_source": {
+            "name": "PS5 playthrough of the loose coin route",
+            "url": "https://www.youtube.com/watch?v=3WsWBT4Nfk4"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Count sales, not just pickups",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Loose gold doubloons have a counter out of 99 on Kenton Rees’s contact page. It tracks coins sold. If you have just come ashore with several coins, do not assume the contact counter will already include them. Sell a coin to Kenton at Island Dreams in Key Lento and check the counter again.",
+          "claim_source": {
+            "name": "GTABase · Map and sale counter",
+            "url": "https://www.gtabase.com/gta-6/map/?feature=doubloon"
+          }
+        },
+        {
+          "t": "p",
+          "text": "Pawn shops are another reported place to sell the coins, but use Kenton when you are specifically checking his sale tally. A site’s own found counter is separate from both.",
+          "claim_source": {
+            "name": "Played comparison of coins and sets",
+            "url": "https://www.youtube.com/watch?v=9ZhVmhjnGC0&t=416s"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pick a community map without mixing counters",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTA Town’s map labels 60 of 99 coins as mapped in its 11 December 2026 snapshot. That number is its map coverage, not the in-game total. A second map and a PS5 route document 99 locations. Use one map’s numbering for a session, since a number used by one guide is not an in-game coin ID.",
+          "claim_source": {
+            "name": "GTA Town · Mapped subset",
+            "url": "https://gtatown.com/collectibles/gold-doubloons"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Separate three underwater objectives",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A discovery is a visit to a named site. A Kenton set is a group of identified relics recovered from one wreck. A loose gold coin is a separate pickup for Kenton’s sales tally. One dive can contribute to more than one, but the counters do not substitute for each other.",
+          "claim_source": {
+            "name": "PowerPyx · 100% checklist",
+            "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+          }
+        },
+        {
+          "t": "p",
+          "text": "The documented 100% checklist asks for all 33 underwater discoveries and five of the seven Kenton sets. It does not list the 99 loose coins as a separate requirement. If your aim is 100%, check the discovery and shipwreck entries before clearing an optional coin route.",
+          "claim_source": {
+            "name": "PowerPyx · Shipwreck sets",
+            "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Underwater Discoveries",
+              "ref": [
+                "collectibles",
+                "underwater"
+              ]
+            },
+            {
+              "title": "Kenton Rees",
+              "ref": [
+                "characters",
+                "kenton-rees"
+              ]
+            },
+            {
+              "title": "Kenton’s dive sets",
+              "ref": [
+                "guides",
+                "completion-reference-kenton-sets"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metrics": [],
+  "entity": {
+    "subtitle": "Collectibles",
+    "facets": {
+      "type": "Collectibles"
+    }
+  }
+}

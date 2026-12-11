@@ -64,6 +64,13 @@ def add_dive_dossiers(dossiers):
                       "GTA BOOM · Bobcat gameplay",BOBCAT),
             paragraph("The intro wreck appears in full walkthroughs alongside later sites, but its story doubloons are not one of the seven quest sets. Check the named purple chest and Kenton's Shipwrecks Cleared entry instead of using the number of dives or loose finds as your set count.",
                       "PowerPyx · Kenton sets",SETS)]},
+        "characters/kenton-rees": {"title":"The count at his dive shop", "blocks":[
+            paragraph("Kenton runs Island Dreams in Key Lento. His contact page has a separate Gold Doubloons Sold counter, up to 99. A loose coin sold through that interaction is separate from turning in a named shipwreck set. Check the right line in Progress before repeating a dive.",
+                      "GTABase · Kenton’s loose coin counter", "https://www.gtabase.com/gta-6/map/?feature=doubloon")]},
+        "collectibles/underwater": {"title":"A coin sale is not a discovery", "blocks":[
+            paragraph("You can leave a named dive site with a visit recorded and no loose coins. Gold Doubloons Sold sits on Kenton’s contact page, not the list of 33 discoveries. If only that sale counter changes, do not use it as proof that the site visit registered.",
+                      "GTABase · Kenton’s loose coin counter", "https://www.gtabase.com/gta-6/map/?feature=doubloon"),
+            {"t":"list","track":False,"items":[{"title":"Gold Doubloons guide","ref":["guides","gold-doubloons"]}]}]},
         "animals/red-northern-snapper-fish": {"title":"Map label, not a separate species", "blocks":[
             paragraph("Red Northern Snapper is the wording of this map label. The in-game Fishing progress roster uses Northern Red Snapper and contains just one entry under that name. This hotspot and the other map marker remain separate locations; neither adds a second entry to the roster.",
                       "PowerPyx · Fishing log roster",FISH),
