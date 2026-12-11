@@ -94,7 +94,7 @@ jobs:
             frontend/src/lib/officialMedia.generated.json
             frontend/public/static/contextual-visuals
             frontend/src/lib/contextualVisuals.generated.json
-          key: reviewed-media-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json', 'docs/banner-publication.json', 'scripts/contextual_visuals.py', 'docs/contextual-visual-decisions.json') }}
+          key: category-banners-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json', 'scripts/contextual_visuals.py', 'docs/contextual-visual-decisions.json', 'frontend/src/lib/pageBannerAssignments.json') }}
       - name: Prepare responsive official media
         if: steps.media-cache.outputs.cache-hit != 'true'
         working-directory: .
@@ -102,7 +102,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/viceos-media-venv"
           "$RUNNER_TEMP/viceos-media-venv/bin/python" -m pip install Pillow==11.3.0
           "$RUNNER_TEMP/viceos-media-venv/bin/python" scripts/prepare_official_media.py
-      - name: Verify inventory, assigned routes and reviewed output
+      - name: Verify assigned banners and generated files
         working-directory: .
         run: python3 scripts/prepare_official_media.py --verify-only
       - name: Build frontend
@@ -111,7 +111,7 @@ jobs:
           yarn build
           test -s build/index.html
           touch build/.nojekyll
-      - name: Assert reviewed media output in built candidate
+      - name: Verify generated banner files in built candidate
         run: python3 scripts/prepare_official_media.py --check-build frontend/build
       - name: Verify the final display-only Pages artifact
         if: vars.VICEOS_API_URL == '' && env.STATIC_RELEASE_PROFILE == 'display-only-v1'
