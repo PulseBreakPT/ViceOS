@@ -16,6 +16,7 @@ TARGET = ROOT / "frontend" / "public" / "static" / "official-gtavi"
 INDEX = ROOT / "frontend" / "src" / "lib" / "officialMedia.generated.json"
 REGISTER = ROOT / "docs" / "media-publication-register.json"
 ASSIGNMENTS = INDEX.with_name("pageBannerAssignments.json")
+BANNER_DECISION = ROOT / "docs" / "banner-publication.json"
 PACKS = {"artwork-wallpapers": 146, "screenshots": 138, "ultimate-edition": 51,
          "vintage-vice-city": 12, "videos": 9}
 
@@ -55,6 +56,20 @@ def review_inventory(files):
             selected.append((pack, path))
         elif row["status"] != "pending":
             raise SystemExit(f"Unknown media review status: {key}")
+    return selected
+
+
+def banner_inventory(files):
+    decision = json.loads(BANNER_DECISION.read_text(encoding="utf-8"))
+    assignments = json.loads(ASSIGNMENTS.read_text(encoding="utf-8"))
+    if (decision.get("version"), decision.get("scope"), decision.get("authorization")) != (1, "registered-route-headers-only", "owner-declared"):
+        raise SystemExit("Invalid banner publication decision")
+    if decision.get("routes") != assignments:
+        raise SystemExit("Banner assignments differ from the owner-declared scope")
+    keys = set(assignments.values())
+    selected = [(pack, path) for pack, path in files if path.stem.lower() in keys]
+    if len(selected) != len(keys) or any(pack == "videos" for pack, _ in selected):
+        raise SystemExit("Incomplete or invalid banner inventory")
     return selected
 
 
@@ -104,13 +119,15 @@ def validate_routes(keys):
         raise SystemExit("Banner must be a still image")
     print(f"Verified {len(registered)} registered page banners; zero duplicate artwork families.")
 
-def verify(files, target=TARGET):
+def verify(files, target=TARGET, banner_only=frozenset()):
     keys = {p.stem.lower() for _, p in files}
     index = json.loads(INDEX.read_text())
     if set(index) != keys:
         raise SystemExit("Media index does not match the source inventory")
     expected = set()
     for key, item in index.items():
+        if bool(item.get("bannerOnly")) != (key in banner_only):
+            raise SystemExit(f"Incorrect media scope: {key}")
         names = [item["video"]] if item.get("video") else list(item["variants"].values())
         if not names or any(Path(name).name != name or not (target / name).is_file() or not (target / name).stat().st_size for name in names):
             raise SystemExit(f"Missing or empty media output: {key}")
@@ -130,12 +147,16 @@ def main():
     files = sources()
     validate_routes({p.stem.lower() for _, p in files})
     source_count = len(files)
-    files = review_inventory(files)
-    print(f"{source_count - len(files)} archive assets held out of the public output.")
+    archive_files = review_inventory(files)
+    banner_files = banner_inventory(files)
+    archive_keys = {p.stem.lower() for _, p in archive_files}
+    banner_only = {p.stem.lower() for _, p in banner_files} - archive_keys
+    files = archive_files + [(pack, path) for pack, path in banner_files if path.stem.lower() in banner_only]
+    print(f"{len(banner_only)} route-only banners; {source_count - len(files)} other assets not included.")
     excerpts = contextual_visuals.eligible()
     if args.check_build:
         contextual_visuals.verify(excerpts, args.check_build / "static" / "contextual-visuals")
-        verify(files, args.check_build / "static" / "official-gtavi")
+        verify(files, args.check_build / "static" / "official-gtavi", banner_only)
         return
     if not args.verify_only:
         contextual_visuals.render(excerpts)
@@ -145,9 +166,11 @@ def main():
         workers = min(4, max(1, os.cpu_count() or 1))
         with ThreadPoolExecutor(max_workers=workers) as pool:
             index = dict(pool.map(convert, files))
+        for key in banner_only:
+            index[key]["bannerOnly"] = True
         INDEX.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         print(f"Prepared {len(index)} official assets, {sum(p.stat().st_size for p in TARGET.iterdir()) / 1024**2:.1f} MiB")
-    verify(files)
+    verify(files, banner_only=banner_only)
     contextual_visuals.verify(excerpts)
 
 if __name__ == "__main__":
