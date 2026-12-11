@@ -51,6 +51,25 @@ class MediaPublicationTests(unittest.TestCase):
         self.save()
         self.assertEqual(media.review_inventory(self.files), self.files)
 
+    def test_banner_permission_is_limited_to_assigned_header(self):
+        assignments = self.root / "assignments.json"
+        assignments.write_text(json.dumps({"/sample": "sample"}))
+        self.row["banner_review"] = dict(status="pending", route="/sample")
+        self.save()
+        with patch.object(media, "ASSIGNMENTS", assignments):
+            self.assertEqual(media.review_banners(self.files, []), ([], {}))
+            self.row["banner_review"].update(status="published_on_valid_basis",
+                basis_type="permission", basis="Example permission", evidence="https://example.com/",
+                credit="Fixture", reviewed_on="2026-12-11",
+                scope="assigned page header and responsive derivatives")
+            self.save()
+            self.assertEqual(media.review_inventory(self.files), [])
+            self.assertEqual(media.review_banners(self.files, []), (self.files, {"sample": "/sample"}))
+            self.row["banner_review"]["route"] = "/wrong"
+            self.save()
+            with self.assertRaisesRegex(SystemExit, "assignment"):
+                media.review_banners(self.files, [])
+
     def test_stale_cached_or_build_output_is_rejected(self):
         index = self.root / "index.json"
         index.write_text("{}")
