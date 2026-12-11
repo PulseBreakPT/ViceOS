@@ -48,7 +48,7 @@ export default function Media({ route }) {
   const show = (id) => !route.only || route.only === id;
   const tabs = TABS.filter(([id]) => show(id));
   const localShots = officialAssets.filter(a => a.pack === "screenshots").map(a => ({src: officialRef(a.key), alt: a.group, group: a.group, mediaTitle: a.title, mediaWidth: a.width, mediaHeight: a.height}));
-  const gallery = mergeOfficialGallery(off.gallery, localShots);
+  const gallery = mergeOfficialGallery(off.gallery, localShots).filter(image => rs(image.src));
   const groups = ["All", ...new Set(gallery.map((g) => g.group))];
   const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const shots = gallery.filter(g =>
@@ -108,13 +108,13 @@ export default function Media({ route }) {
               <span className="sm soft" aria-live="polite">{shots.length} {shots.length === 1 ? "match" : "matches"}</span>
             </div>
             {index && <p className="sm soft mb-5" data-testid="media-screenshot-scope">
-              ViceOS indexes {gallery.length} screenshots; the complete Rockstar collection lists {index.publisherTotal}.
+              {gallery.length > 0 ? `ViceOS displays ${gallery.length} reviewed screenshots.` : "The official screenshots are available on Rockstar’s gallery."}
               <ReferenceLink href={index.source} target="_blank" rel="noopener noreferrer">Rockstar Games — screenshot gallery</ReferenceLink>
               <ReferenceLink href={index.launchSource} target="_blank" rel="noopener noreferrer">Rockstar Games — Launch Gallery</ReferenceLink>
             </p>}
             {shots.length > 0
               ? <Gallery key={`${group}:${query}`} images={shots.slice(0, shown)} id="media-gallery" cols="grid-cols-2 md:grid-cols-3 xl:grid-cols-4" feature={false} />
-              : <p className="sm soft">No screenshots match these filters.</p>}
+              : gallery.length > 0 && <p className="sm soft">No screenshots match these filters.</p>}
             {shown < shots.length && (
               <div className="flex justify-center mt-[calc(var(--u)*8)]">
                 <button type="button" className="btn btn--ghost" onClick={() => setShown((n) => n + STEP)} data-testid="media-show-more">Show more ({shots.length - shown} left)</button>
@@ -136,7 +136,7 @@ export default function Media({ route }) {
             <div className="grid-auto" style={{ "--min": "18rem" }}>
               {off.artwork.map((a, i) => (
                 <Reveal key={a.title} delay={(i % 3) * 0.05} className="card">
-                  <div className="card__media aspect-[4/5]"><Img src={a.src} w={720} alt={a.title} className="absolute inset-0" /></div>
+                  {rs(a.src) && <div className="card__media aspect-[4/5]"><Img src={a.src} w={720} alt={a.title} className="absolute inset-0" /></div>}
                   <div className="card__body">
                     <h3 className="h3 !text-white">{a.title}</h3>
                     {a.download && <ReferenceLink className="btn btn--ghost btn--sm w-fit mt-2" href={a.download} target="_blank" rel="noopener noreferrer" data-testid={`media-artwork-${slugify(a.title)}`}><Download aria-hidden="true" /> Download from Rockstar</ReferenceLink>}
@@ -168,7 +168,7 @@ export default function Media({ route }) {
                 <div className="aspect-video bg-black">
                   {video.youtube ? (
                     <iframe title={video.title} src={`https://www.youtube-nocookie.com/embed/${video.youtube}?autoplay=1&rel=0`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen className="w-full h-full border-0" data-testid="video-embed" />
-                  ) : video.mp4 ? (
+                  ) : rs(video.mp4) ? (
                     <video src={rs(video.mp4)} poster={rs(video.thumb, 1280)} controls autoPlay playsInline className="w-full h-full" data-testid="video-player" />
                   ) : (
                     <div className="w-full h-full grid place-items-center"><p className="sm soft">This preview is not available here. The original source is listed below the gallery.</p><ReferenceLink href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Rockstar Games — media</ReferenceLink></div>

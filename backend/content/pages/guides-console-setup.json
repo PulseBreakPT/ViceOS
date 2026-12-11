@@ -3,7 +3,7 @@
   "title": "Console Setup",
   "summary": "Installation space, platform compatibility and ways to play remotely.",
   "status": "official",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "A boxed copy is a voucher, not a disc",
@@ -31,9 +31,15 @@
       "heading": "Before installing",
       "status": "official",
       "body": [
-        "Rockstar lists up to 212 GB of free storage, depending on the console. That is a space-to-install figure, not a claim that every final installation is 212 GB. The console’s own install screen can give you a more specific figure."
+        "Rockstar lists up to 212 GB of free storage, depending on the console. That is a space-to-install figure, not a claim that every final installation is 212 GB. The console’s own install screen can give you a more specific figure.",
+        "Free space on a USB extended-storage drive does not count as space for a playable PS5 install. You can move another PS5 game to USB to make room, but to play a PS5 game stored there you need to move it back to compatible console or M.2 SSD storage."
       ],
-      "links": []
+      "links": [
+        [
+          "PlayStation Support: USB extended storage on PS5",
+          "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"
+        ]
+      ]
     },
     {
       "heading": "Console, cloud and Remote Play",
@@ -65,6 +71,24 @@
           "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
         ]
       ]
+    },
+    {
+      "heading": "Check game text and audio separately on PS5",
+      "status": "official",
+      "body": [
+        "For the Portuguese PlayStation release, Sony lists Portuguese (Brazil) for in-game text. European Portuguese is not listed as a separate option. The game’s voice language is English. A translated menu or subtitles do not indicate that the dialogue has been dubbed.",
+        "For more readable subtitles, adjust their size, background and speaker labels separately. The in-game menu narration and cinematic audio description are separate again: Rockstar documents those options as English-only."
+      ],
+      "links": [
+        [
+          "PlayStation Portugal: Supported GTA VI languages",
+          "https://www.playstation.com/pt-pt/support/games/gta-vi-support/"
+        ],
+        [
+          "Best Settings: Subtitles and narration",
+          "/guides/best-settings"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -91,6 +115,14 @@
     {
       "name": "Rockstar: console error codes",
       "url": "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
+    },
+    {
+      "name": "PlayStation Support: USB extended storage on PS5",
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"
+    },
+    {
+      "name": "PlayStation Portugal: Supported GTA VI languages",
+      "url": "https://www.playstation.com/pt-pt/support/games/gta-vi-support/"
     }
   ]
 }

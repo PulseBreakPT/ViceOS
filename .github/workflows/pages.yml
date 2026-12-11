@@ -15,7 +15,7 @@ jobs:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
     # Playwright 1.56.1 supports Ubuntu 24.04; ubuntu-latest moved to 26.04.
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 40
     env:
       REACT_APP_BACKEND_URL: ${{ vars.VICEOS_API_URL }}
       REACT_APP_STATIC_MODE: ${{ vars.VICEOS_API_URL == '' }}
@@ -92,7 +92,7 @@ jobs:
           path: |
             frontend/public/static/official-gtavi
             frontend/src/lib/officialMedia.generated.json
-          key: official-media-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py') }}
+          key: reviewed-media-v1-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json') }}
       - name: Prepare responsive official media
         if: steps.media-cache.outputs.cache-hit != 'true'
         working-directory: .
@@ -100,7 +100,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/viceos-media-venv"
           "$RUNNER_TEMP/viceos-media-venv/bin/python" -m pip install Pillow==11.3.0
           "$RUNNER_TEMP/viceos-media-venv/bin/python" scripts/prepare_official_media.py
-      - name: Verify unique banner coverage and cached media
+      - name: Verify inventory, assigned routes and reviewed output
         working-directory: .
         run: python3 scripts/prepare_official_media.py --verify-only
       - name: Build frontend
@@ -109,6 +109,8 @@ jobs:
           yarn build
           test -s build/index.html
           touch build/.nojekyll
+      - name: Assert reviewed media output in built candidate
+        run: python3 scripts/prepare_official_media.py --check-build frontend/build
       - name: Verify the final display-only Pages artifact
         if: vars.VICEOS_API_URL == '' && env.STATIC_RELEASE_PROFILE == 'display-only-v1'
         shell: bash
@@ -132,7 +134,7 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/sss-browser" --no-audit --no-fund --save-exact playwright@1.56.1
           "$RUNNER_TEMP/sss-browser/node_modules/.bin/playwright" install --with-deps chromium
-      - name: Mandatory mobile tablet and desktop route and density audit before publication
+      - name: Mandatory mobile and desktop route audit before publication
         run: |
           node scripts/audit_release_pages.mjs frontend/build "$RUNNER_TEMP/sss-release-routes.json" "$RUNNER_TEMP/sss-browser/node_modules/playwright" "$REACT_APP_BACKEND_URL"
       - uses: actions/upload-artifact@v4

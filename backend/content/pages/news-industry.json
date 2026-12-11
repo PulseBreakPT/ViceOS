@@ -6,6 +6,32 @@
   "updated": "2026-12-09",
   "sections": [
     {
+      "heading": "December 10: GTA VI wins Game of the Year",
+      "status": "official",
+      "body": [
+        "Grand Theft Auto VI won eight awards at The Game Awards 2026 in Los Angeles, including Game of the Year. It also won Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design and Best Action/Adventure.",
+        "Manni L. Perez won Best Performance as Lucia Caminos. The eighth prize, Players’ Voice, was decided by fan voting and is separate from the jury categories."
+      ],
+      "links": [
+        [
+          "The Game Awards: Game of the Year",
+          "https://thegameawards.com/winners/game-of-the-year"
+        ],
+        [
+          "The Game Awards: Best Performance",
+          "https://thegameawards.com/winners/best-performance"
+        ],
+        [
+          "MeriStation: complete ceremony results",
+          "https://as.com/meristation/noticias/todos-los-ganadores-en-the-game-awards-2026-goty-y-resto-de-categorias-f202612-n/"
+        ],
+        [
+          "Explore the GTA VI soundtrack",
+          "/music"
+        ]
+      ]
+    },
+    {
       "heading": "December 8: GTA VI streaming reaches Samsung TVs",
       "status": "official",
       "body": [
@@ -28,6 +54,18 @@
     {
       "name": "Xbox Wire: Samsung streaming announcement, December 8, 2026",
       "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+    },
+    {
+      "name": "The Game Awards · Game of the Year",
+      "url": "https://thegameawards.com/winners/game-of-the-year"
+    },
+    {
+      "name": "The Game Awards · Best Performance",
+      "url": "https://thegameawards.com/winners/best-performance"
+    },
+    {
+      "name": "MeriStation · Ceremony results",
+      "url": "https://as.com/meristation/noticias/todos-los-ganadores-en-the-game-awards-2026-goty-y-resto-de-categorias-f202612-n/"
     }
   ],
   "groups": [],

@@ -20,7 +20,7 @@ export const Img = ({ src, w = 960, alt = "", className = "", eager = false, siz
 };
 const ImageResource = ({ url, src, w, alt, className, eager, sizes }) => {
   const [state, setState] = useState("loading");
-  if (!url || state === "error") return <div className={`img-fallback ${className}`} role="img" aria-label={alt} />;
+  if (!url || state === "error") return <div className={`img-fallback ${className}`} aria-hidden="true" />;
   const set = officialSrcSet(src);
   return (
     <img src={url} srcSet={set || undefined} sizes={set ? (sizes || `(max-width: 640px) 100vw, ${w}px`) : undefined} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" className={`img-fade ${className}`} style={{ opacity: state === "ok" ? 1 : 0 }}

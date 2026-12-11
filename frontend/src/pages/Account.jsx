@@ -1,4 +1,3 @@
-import { DENSITY_OPTIONS } from "@/lib/adaptiveDensity.mjs";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
@@ -167,10 +166,6 @@ export function Settings({ route }) {
         <SectionHead title="Preferences" />
         <div className="grid gap-[calc(var(--u)*3)] max-w-[72rem]">
           <Toggle id="spoilers" label="Show spoilers" text="Reveals mission names, trophy descriptions and anything else a source flags as a spoiler." on={prefs.spoilers} onChange={(v) => setPrefs({ spoilers: v })} />
-          <div className="card !flex-row flex-wrap items-center gap-3 p-4" data-testid="setting-density">
-            <div className="flex-1 min-w-0"><h2 className="h3 !text-white">Page density</h2><p className="sm soft m-0 mt-1">Adaptive shows more information per screen. Comfortable restores spacious layouts.</p></div>
-            <ChoicePicker label="Page density" value={prefs.density==="comfortable"?"comfortable":"adaptive"} options={DENSITY_OPTIONS} onChange={density=>setPrefs({density})} testId="density-select" />
-          </div>
           <Toggle id="motion" label="Motion" text="Entrance animations and smooth map movement. Your system's reduced-motion setting is always respected." on={prefs.motion} onChange={(v) => setPrefs({ motion: v })} />
           <div className="card !flex-row flex-wrap items-center gap-[calc(var(--u)*5)] p-[calc(var(--u)*5)]" data-testid="setting-platform">
             <div className="flex-1 min-w-[14rem]"><h2 className="h3 !text-white">Controller glyphs</h2><p className="sm soft m-0 mt-1">Which console's buttons are used to draw cheat codes.</p></div>

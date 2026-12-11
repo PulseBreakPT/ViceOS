@@ -50,10 +50,11 @@ export const Lightbox = ({ images, index, onIndex, onCloseAutoFocus }) => {
 export const Gallery = ({ images, id = "gallery", cols = "grid-cols-2 lg:grid-cols-3", feature = true }) => {
   const [index, setIndex] = useState(null);
   const imageFocus = useDialogReturnFocus();
-  const list = images.map((im) => (typeof im === "string" ? { src: im, alt: "" } : im));
+  const list = images.map((im) => (typeof im === "string" ? { src: im, alt: "" } : im)).filter(im => rs(im?.src));
+  if (!list.length) return null;
   return (
     <>
-      <div className={`density-gallery grid gap-[calc(var(--u)*3)] ${cols}`} data-testid={id}>
+      <div className={`grid gap-[calc(var(--u)*3)] ${cols}`} data-testid={id}>
         {list.map((im, i) => (
           <button key={im.src} type="button" className={`shot ${feature && i % 5 === 0 ? "col-span-2" : ""}`} onClick={(event) => { imageFocus.remember(event.currentTarget); setIndex(i); }} aria-haspopup="dialog"
             aria-label={`Open image ${i + 1}${im.mediaTitle || im.alt ? `: ${im.mediaTitle || im.alt}` : ""}`} data-testid={`${id}-item-${i}`}>

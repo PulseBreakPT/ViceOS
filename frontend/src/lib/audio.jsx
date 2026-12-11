@@ -13,8 +13,10 @@ export const AudioProvider = ({ children }) => {
 
   const play = useCallback((s, at) => {
     const a = ref.current;
+    const src = rs(s.preview);
+    if (!src) return;
     if (a.dataset.slug !== s.slug) {
-      a.src = rs(s.preview);
+      a.src = src;
       a.dataset.slug = s.slug;
       setStation(s);
     }
@@ -46,6 +48,7 @@ export const AudioProvider = ({ children }) => {
 export const StationButton = ({ station, className = "icon-btn", label }) => {
   const { station: current, playing, play, toggle } = useAudio();
   const active = current?.slug === station.slug && playing;
+  if (!rs(station.preview)) return null;
   const onClick = (e) => {
     e.preventDefault();
     e.stopPropagation();

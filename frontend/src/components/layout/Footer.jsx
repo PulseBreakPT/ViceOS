@@ -20,13 +20,14 @@ export const Footer = () => {
         <nav aria-label="Footer" className="flex flex-wrap items-center justify-center gap-2">
           <Link to="/sitemap" className="btn btn--ghost btn--sm" data-testid="footer-sitemap-link">All {m ? m.routes.length : ""} pages</Link>
           <Link to="/corrections" className="btn btn--ghost btn--sm">Report a correction</Link>
+          <Link to="/corrections" className="btn btn--ghost btn--sm">Request media removal</Link>
           <Link to="/credits" className="btn btn--ghost btn--sm" data-testid="footer-credits-link">Credits</Link>
           <Link to="/privacy" className="btn btn--ghost btn--sm">Privacy</Link>
         </nav>
         <div className="mx-auto mt-5 grid gap-2 xs mute max-w-[85ch] text-center">
           <p className="m-0" data-testid="footer-disclaimer">
             Grand Theft Auto, Grand Theft Auto VI and all related names, logos and imagery are trademarks and copyrights of their respective owners.
-            Official images and audio previews are loaded directly from rockstargames.com.
+            Media with a documented publication basis is credited where used. Official sources remain linked.
           </p>
           <p className="m-0 flex flex-wrap justify-center gap-x-4 gap-y-1">
             <a className="credit" href="https://gtatown.com/creators/data" target="_blank" rel="noopener noreferrer">Data: GTA Town</a>

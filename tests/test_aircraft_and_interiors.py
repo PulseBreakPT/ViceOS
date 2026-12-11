@@ -35,6 +35,6 @@ class AircraftInteriorTests(unittest.TestCase):
             self.assertFalse(r.get("spoiler"))
             d = sitemap.load_page(r)
             valid = {s["url"] for s in d["sources"]}
-            self.assertEqual(len(d["sections"]), 3)
+            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 3)
             for s in d["sections"]:
                 self.assertTrue(s["body"] and valid.intersection(url for _, url in s["links"]))

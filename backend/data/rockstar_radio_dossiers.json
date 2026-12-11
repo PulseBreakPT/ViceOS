@@ -36,6 +36,23 @@
     "official_heading": "CIRCOLOCO RECORDS RADIO",
     "count": 27,
     "story": "Seth Troxler and Antonio Carbonaro are the performers credited behind DJ Seth and DJ Antonio. The song list includes both the vocal ANOTR collaboration “Silver Lines” and Jimi Jules’s “Turbo Rosso”.",
+    "single": {
+      "summary": "Larry Latenight’s Addicted is the first single from the announced compilation. The label also offers an Extended Mix separately; neither link is the whole album or a replay of the in-game station.",
+      "sources": [
+        {
+          "name": "Rockstar Games · Vice City Dreamin’ announcement",
+          "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"
+        },
+        {
+          "name": "CircoLoco Records · Addicted official audio",
+          "url": "https://www.youtube.com/watch?v=jiPQ0MoTcE4"
+        },
+        {
+          "name": "CircoLoco Records · Addicted (Extended Mix)",
+          "url": "https://circolocorecords.bandcamp.com/album/addicted-extended-mix-1"
+        }
+      ]
+    },
     "examples": [
       {
         "song": "Silver Lines",

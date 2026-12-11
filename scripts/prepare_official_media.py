@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build once per original asset tree; verify the explicit route assignments on every build."""
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -13,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "media" / "gtavi"
 TARGET = ROOT / "frontend" / "public" / "static" / "official-gtavi"
 INDEX = ROOT / "frontend" / "src" / "lib" / "officialMedia.generated.json"
+REGISTER = ROOT / "docs" / "media-publication-register.json"
 ASSIGNMENTS = INDEX.with_name("pageBannerAssignments.json")
 PACKS = {"artwork-wallpapers": 146, "screenshots": 138, "ultimate-edition": 51,
          "vintage-vice-city": 12, "videos": 9}
@@ -31,6 +33,30 @@ def sources():
             keys.add(key)
             files.append((pack, path))
     return files
+
+def review_inventory(files):
+    doc = json.loads(REGISTER.read_text(encoding="utf-8"))
+    by_asset = doc["assets"]
+    by_key = {p.stem.lower(): (pack, p) for pack, p in files}
+    if set(by_asset) != set(by_key):
+        raise SystemExit("Media inventory changed; update the per-file publication register before release")
+    selected = []
+    for key, (pack, path) in by_key.items():
+        row = by_asset[key]
+        if row["path"] != path.relative_to(SOURCE).as_posix() or row["pack"] != pack:
+            raise SystemExit(f"Media path mismatch: {key}")
+        raw = path.read_bytes()
+        oid = hashlib.sha1(f"blob {len(raw)}\0".encode() + raw, usedforsecurity=False).hexdigest()
+        if row["git_blob"] != oid:
+            raise SystemExit(f"Media bytes changed since review: {key}")
+        if row["status"] == "published_on_valid_basis":
+            if row.get("basis_type") not in {"licence", "permission", "documented_exception"} or not all(row.get(k) for k in ("basis", "evidence", "credit", "reviewed_on")) or row.get("scope") != "site-wide self-hosting and responsive derivatives":
+                raise SystemExit(f"Incomplete or narrower media decision: {key}")
+            selected.append((pack, path))
+        elif row["status"] != "pending":
+            raise SystemExit(f"Unknown media review status: {key}")
+    return selected
+
 
 def convert(job):
     from PIL import Image, ImageOps
@@ -78,24 +104,35 @@ def validate_routes(keys):
         raise SystemExit("Banner must be a still image")
     print(f"Verified {len(registered)} registered page banners; zero duplicate artwork families.")
 
-def verify(files):
+def verify(files, target=TARGET):
     keys = {p.stem.lower() for _, p in files}
-    validate_routes(keys)
     index = json.loads(INDEX.read_text())
     if set(index) != keys:
         raise SystemExit("Media index does not match the source inventory")
+    expected = set()
     for key, item in index.items():
         names = [item["video"]] if item.get("video") else list(item["variants"].values())
-        if not names or any(not (TARGET / name).is_file() or not (TARGET / name).stat().st_size for name in names):
+        if not names or any(Path(name).name != name or not (target / name).is_file() or not (target / name).stat().st_size for name in names):
             raise SystemExit(f"Missing or empty media output: {key}")
-    print(f"Verified {len(index)} prepared media assets.")
+        expected.update(names)
+    actual = {p.name for p in target.iterdir()} if target.is_dir() else set()
+    if actual != expected:
+        raise SystemExit("Unexpected files in the release media directory")
+    print(f"Verified {len(index)} reviewed official assets.")
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--verify-only", action="store_true")
+    parser.add_argument("--check-build", type=Path)
     args = parser.parse_args()
     files = sources()
     validate_routes({p.stem.lower() for _, p in files})
+    source_count = len(files)
+    files = review_inventory(files)
+    print(f"{source_count - len(files)} archive assets held out of the public output.")
+    if args.check_build:
+        verify(files, args.check_build / "static" / "official-gtavi")
+        return
     if not args.verify_only:
         if TARGET.exists():
             shutil.rmtree(TARGET)

@@ -346,7 +346,7 @@ export default function Detail({ route, category, slug, dynamic }) {
       </header>
 
       {lane ? (
-        <div className={`density-dossier-grid wrap grid gap-[var(--space-block)] ${hasSidebar ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)]" : ""} mt-[var(--space-block)]`} data-sidebar={hasSidebar}>
+        <div className={`wrap grid gap-[var(--space-block)] ${hasSidebar ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)]" : ""} mt-[var(--space-block)]`}>
           <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">{lane}</div>
           {hasSidebar && <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">{block && specs}{meta}</aside>}
         </div>

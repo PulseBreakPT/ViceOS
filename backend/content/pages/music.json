@@ -571,6 +571,33 @@
         ]
       },
       {
+        "title": "Why the score does not play like the album",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A player can reach the same mission beat quickly or take much longer to get there. In a GQ interview, Xavier de Rosnay describes learning to build to those moments over a much longer span than a Justice single. That makes the in-game buildup different from the fixed tracks on the album.",
+            "claim_source": {
+              "name": "GQ · Interview with Justice",
+              "url": "https://www.gq.com/story/justice-gta-6-hype",
+              "locus": "On writing for missions of different lengths",
+              "status": "reported",
+              "checked": "2026-12-11"
+            }
+          },
+          {
+            "t": "p",
+            "text": "The opening credits are a fixed cue: ‘Starting from Zero’ plays there, with Michael McDonald on vocals. Justice also discussed the score’s Miami Vice and yacht-rock influences in their interview with Zane Lowe.",
+            "claim_source": {
+              "name": "Apple Music · Justice interview and original score",
+              "url": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134",
+              "locus": "Artist interview and opening-credits song",
+              "status": "reported",
+              "checked": "2026-12-11"
+            }
+          }
+        ]
+      },
+      {
         "title": "The standalone score release",
         "blocks": [
           {
@@ -582,6 +609,17 @@
               "locus": "The standalone score release",
               "status": "official",
               "checked": "2026-12-09"
+            }
+          },
+          {
+            "t": "p",
+            "text": "The standalone score is separate from the radio soundtrack album. The Spotify edition lists 50 tracks, opening with Michael McDonald on “Starting From Zero” and closing with King Gizzard & The Lizard Wizard on “Penthouse (Finale)”. Apple's matching 50-track edition runs just over three hours and twenty minutes; other storefront editions may differ.",
+            "claim_source": {
+              "name": "Spotify and Apple Music",
+              "url": "https://open.spotify.com/album/3G4n0KMaVN3qVpUpk5Ln9B",
+              "locus": "Standalone original score, tracks 1 and 50; Apple Music lists the same track count and total runtime",
+              "status": "official",
+              "checked": "2026-12-11"
             }
           }
         ]

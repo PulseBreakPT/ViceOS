@@ -3,7 +3,7 @@
   "title": "GTA VI on PS Remote Play",
   "summary": "Stream your installed GTA VI session from your own PS5 to a supported phone or tablet.",
   "status": "official",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Pair the phone at home before trying away",
@@ -96,6 +96,24 @@
           "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
         ]
       ]
+    },
+    {
+      "heading": "Play on Portal without connecting to your PS5",
+      "status": "official",
+      "body": [
+        "Sony lists GTA VI for cloud streaming on PS Portal in Portugal with PlayStation Plus Premium. This is separate from Remote Play: select Cloud Streaming on the Portal home screen, then look for GTA VI in Your Library. If your copy is eligible, select Stream. In this mode the Portal connects to Sony’s cloud instead of your console.",
+        "A Premium subscription alone does not establish that the game is included in its catalogue. Check the game in Your Library before making a purchase or subscription decision. If it is not shown, verify the adult account, Premium status and Portal software, or use Remote Play to connect to the PS5 you already use."
+      ],
+      "links": [
+        [
+          "PlayStation Portugal: GTA VI features",
+          "https://www.playstation.com/pt-pt/games/grand-theft-auto-vi/"
+        ],
+        [
+          "PlayStation Support: Stream on PS Portal",
+          "https://www.playstation.com/en-gb/support/subscriptions/psportal-cloud-game-streaming/"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -106,6 +124,14 @@
     {
       "name": "Rockstar Support · Platforms and remote play",
       "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+      "name": "PlayStation Portugal: GTA VI features",
+      "url": "https://www.playstation.com/pt-pt/games/grand-theft-auto-vi/"
+    },
+    {
+      "name": "PlayStation Support: Stream on PS Portal",
+      "url": "https://www.playstation.com/en-gb/support/subscriptions/psportal-cloud-game-streaming/"
     }
   ]
 }

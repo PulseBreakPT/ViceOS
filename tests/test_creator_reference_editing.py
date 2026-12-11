@@ -31,6 +31,11 @@ class CreatorReferenceEditingTests(unittest.TestCase):
         self.assertIn("Material Symbols", str(data))
         self.assertIn("https://www.apache.org/licenses/LICENSE-2.0", str(data))
         phone = sitemap.load_page(self.routes["/guides/phone-apps"])
-        self.assertEqual(len(phone["sections"]), 4)
+        self.assertEqual(len(phone["sections"]), 5)
         self.assertEqual([x["heading"].split(":")[0] for x in phone["sections"][:3]],
                          ["BuckMe", "RydeMe", "WAiNK"])
+
+        garage = next(s for s in phone["sections"] if s["heading"].startswith("Vice City Real Estate:"))
+        urls = {url for _, url in garage["links"]}
+        self.assertIn("/properties", urls)
+        self.assertIn("https://nerdschalk.com/unlock-vice-city-real-estate-gta-6/", urls)

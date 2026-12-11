@@ -3,7 +3,7 @@
   "title": "Best Settings",
   "summary": "Find settings for clearer subtitles, a more readable HUD, a steadier camera and more usable audio.",
   "status": "official",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Start with what is hard to read or hear",
@@ -25,7 +25,8 @@
       "status": "official",
       "body": [
         "Start with Camera settings if shake, bobbing or sway makes the game uncomfortable. Display has separate controls for motion blur and scene brightness. Changing one setting at a time makes it easier to tell which helps.",
-        "If people or interactable objects are hard to pick out, the high-contrast shader can darken the world and highlight them. Its opacity can be adjusted. The UI also offers color-vision presets; those affect the interface, not every color in the scene."
+        "If people or interactable objects are hard to pick out, the high-contrast shader can darken the world and highlight them. Its opacity can be adjusted. The UI also offers color-vision presets; those affect the interface, not every color in the scene.",
+        "If the camera follows you too quickly, try lowering its follow speed for the activity that bothers you. Rockstar lists separate horizontal and vertical controls for situations such as walking and driving, so you need not make the same change to both."
       ]
     },
     {
@@ -90,6 +91,24 @@
       "body": [
         "Rockstar lists Default, Classic and Left-Handed layouts. Sensitivity and stick deadzones can be adjusted separately. On DualSense, trigger vibration and resistance have their own adjustments."
       ]
+    },
+    {
+      "heading": "Separate console graphics from comfort settings",
+      "status": "official",
+      "body": [
+        "Rockstar described a 30 fps target for the console release. That target is not a measurement of every scene. Its launch graphics notes list PSSR image reconstruction and ray-traced shadows as PlayStation 5 Pro enhancements; a standard PS5 or PS5 Digital Edition is not a PS5 Pro.",
+        "If camera movement is the discomfort, try the options above rather than assuming a different hardware mode is available. If you are streaming the game, compare with a local session where possible: Rockstar notes that connection conditions can affect the streamed experience."
+      ],
+      "links": [
+        [
+          "Rockstar Newswire: Console graphics and remote play",
+          "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+        ],
+        [
+          "Console Setup",
+          "/guides/console-setup"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -100,6 +119,10 @@
     {
       "name": "Rockstar Support: Where to find game settings",
       "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+      "name": "Rockstar Newswire: Console graphics and remote play",
+      "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
     }
   ]
 }

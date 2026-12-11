@@ -11,6 +11,18 @@
         "Paste the address of the page, say what is wrong and, if you can, link a source. Community-sourced entries are corrected at their source first, then re-synced here."
       ],
       "links": []
+    },
+    {
+      "heading": "Rights and removal",
+      "body": [
+        "To report an image, video or other material for review, include the ViceOS page URL, the specific material, the original source or rights information, and what you want us to remove or correct. The tracker is public: do not post private contact details or documents. The maintainers review reports and can suspend a disputed file while checking it."
+      ],
+      "links": [
+        [
+          "Open a media removal request",
+          "https://github.com/PulseBreakPT/ViceOS/issues/new?title=Media%20removal%20request"
+        ]
+      ]
     }
   ],
   "sources": []

@@ -59,6 +59,16 @@ def add_station_editorial(dossiers, station_catalogue):
                         ]}
 
 
+        single = row.get("single")
+        if single:
+            single_sources = single["sources"]
+            dossiers[key]["sources"].extend(single_sources)
+            dossiers[key]["sections"].insert(1, {
+                "title": "Listen to the single",
+                "blocks": [{"t": "p", "text": single["summary"], "claim_source": single_sources[0]}],
+            })
+
+
 def add_playlist_editorial(dossiers):
     guide = dossiers["collectibles/playlist"]
     poster_names = ["Drip Drops", "TWA Ponya Tattoo", "Aunt Zola’s Soul Food", "Jack of Hearts", "The Vault nightclub"]
@@ -77,6 +87,16 @@ def add_playlist_editorial(dossiers):
             ]},
         ],
     })
+    programme_credits = {"name": "Rockstar Games · The Sniper of La Perle credits", "url": CREDITS}
+    guide["sections"].append({
+        "title": "Who’s behind The Sniper of La Perle?",
+        "blocks": [
+            {"t": "p", "text": "Rockstar credits Kodak Black as host and Michaël Brun as presenter. They have separate credits as recording artists, too: John Wicks’s “Haiti” features Kodak Black, while Brun is credited with J Balvin, SAINt JHN, Charly Black and J Perry on “Jessica”.",
+             "claim_source": programme_credits}
+        ],
+    })
+    if not any(s.get("url") == CREDITS for s in guide.get("sources", [])):
+        guide.setdefault("sources", []).append(programme_credits)
     progress = dossiers["guides/completion-reference-playlists"]
     progress["sections"].append({"title": "Find the unlock in the right menu", "blocks": [
         {"t": "p", "text": "Listen from a car or through your character’s headphones. Look for The Sniper of La Perle under On Demand and The Vault under Radio. If Sniper is still at three out of four, revisit the four confirmed poster locations rather than following extra Vault markers. The game tracks the playlist, not which individual Sniper posters you have scanned.",
