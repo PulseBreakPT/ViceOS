@@ -30,6 +30,7 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
         {text.split(/\s+/).filter(Boolean).map((word, i) => <Fragment key={i}><span className="w"><span style={{ "--w": i }}>{word}</span></span>{" "}</Fragment>)}{count != null && <span className="count count--lg align-top ml-3" data-testid="page-count">{count.toLocaleString()}</span>}
       </h1>
       {blurb && <p className="lead head__lead" data-testid="page-lead">{blurb}</p>}
+      {officialArt && <p className="xs soft mt-3" data-testid="official-banner-attribution"><ReferenceLink href="https://www.rockstargames.com/VI/">Image © Rockstar Games</ReferenceLink></p>}
       {fallbackArt && !officialArt && <p className="xs soft mt-3" data-testid="explore-banner-attribution">
         Illustration: <a className="credit" href="https://gtatown.com/creators/graphics/stream-kit-backdrop">GTA Town</a> · <a className="credit" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · resized and converted to WebP
       </p>}

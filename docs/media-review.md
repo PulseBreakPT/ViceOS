@@ -11,3 +11,7 @@ The **Explore** header uses [GTA Town's Vice City dusk illustration](https://gta
 The footer links to Corrections, which has a rights and removal request route to the project's existing GitHub issues. Ask only for the affected page, item, source or rights information, and requested action. Don't solicit private contact details in public issues. Temporarily mark a disputed item pending as appropriate before investigation; the next validated release will exclude its responsive variants. Do not add a new public copy while investigating.
 
 Source PNG SHA-256: `cbe13c7326e1a98a3d65c2902b0aaf4111e029939cd42ab96c9a6fc131dd1fd3`. Published WebP SHA-256: `8fc3b8f9a9c98367bc51b9fdd66fa126e1564f04bf8b9b6f2b8da9b2f294a235`.
+
+## Page headers — maintainer-directed selection
+
+The maintainer requested restoration of the 175 original unique header assignments and stated that Rockstar permits their use. The build uses `frontend/src/lib/pageBannerAssignments.json` as the explicit list for that placement, rather than a per-banner rights approval register. It validates file existence, unique assignments, responsive variants and output integrity. The separate contextual still placements are retained. The rest of the media archive is not added to the release by this change. The maintainer's statement is not an independently verified licence; existing attribution and removal contact remain in place.
