@@ -1,3 +1,4 @@
+import { sectionAnchors } from "@/lib/adaptiveDensity.mjs";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
@@ -32,6 +33,7 @@ export function Sheet({ route }) {
   const filled = Boolean(page) && (page.sections.some((s) => s.body?.length) || records.length > 0);
   const hidden = route.spoiler && filled && !prefs.spoilers;
   const related = (route.related || []).map((p) => m.byPath[p]).filter(Boolean);
+  const anchors=sectionAnchors(page?.sections,slugify);
   return (
     <div className="wrap page-head" data-testid="sheet-page">
       <PageHead route={route} count={records.length || undefined}>
@@ -59,9 +61,10 @@ export function Sheet({ route }) {
         <>
           <section className="section" data-testid="sheet-sections">
             <SectionHead title={filled ? "On this page" : "What this page will cover"} count={page.sections.length} />
+            {filled&&anchors.length>2&&<nav className="density-sheet-toc" aria-label="On this page">{anchors.map(({section,id})=><button type="button" key={id} className="chip" onClick={()=>{const el=document.getElementById(id);el?.scrollIntoView({block:"start"});el?.focus({preventScroll:true});}}>{section.heading}</button>)}</nav>}
             <div className={`grid gap-[calc(var(--u)*3)] ${filled ? "max-w-[64rem]" : "md:grid-cols-2 xl:grid-cols-3"}`}>
-              {page.sections.map((s) => (
-                <section key={s.heading} className="card p-[calc(var(--u)*6)] gap-3 prose" data-testid={`sheet-section-${slugify(s.heading)}`}>
+              {anchors.map(({section:s,id}) => (
+                <section key={id} id={id} tabIndex={-1} className="density-sheet-anchor card p-[calc(var(--u)*6)] gap-3 prose" data-testid={`sheet-section-${slugify(s.heading)}`}>
                   <div className="flex items-start justify-between gap-3">
                     <h2 className="d3">{s.heading}</h2>
                     <Status value={s.body?.length ? s.status || page.status : "unknown"} />

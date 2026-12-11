@@ -37,8 +37,8 @@ jobs:
           path: ${{ runner.temp }}/sss-quality.json
           if-no-files-found: warn
   frontend:
-    runs-on: ubuntu-latest
-    timeout-minutes: 25
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: frontend
@@ -87,7 +87,37 @@ jobs:
       - name: Verify unique banner coverage and cached media
         working-directory: .
         run: python3 scripts/prepare_official_media.py --verify-only
+      - name: Prepare isolated PR browser candidate
+        if: github.event_name == 'pull_request'
+        working-directory: .
+        run: |
+          python3 scripts/export_display_candidate.py --out "$RUNNER_TEMP/viceos-pr-data"
+          python3 scripts/check_display_candidate.py "$RUNNER_TEMP/viceos-pr-data"
+          test ! -e frontend/public/data
+          cp -a "$RUNNER_TEMP/viceos-pr-data" frontend/public/data
+          echo 'REACT_APP_BACKEND_URL=' >> "$GITHUB_ENV"
+          echo 'REACT_APP_STATIC_MODE=true' >> "$GITHUB_ENV"
+          echo 'REACT_APP_GTA_TOWN_DISPLAY_ONLY=true' >> "$GITHUB_ENV"
+          echo 'REACT_APP_ROUTER_MODE=hash' >> "$GITHUB_ENV"
+          echo 'PUBLIC_URL=/ViceOS/' >> "$GITHUB_ENV"
+          echo 'GENERATE_SOURCEMAP=false' >> "$GITHUB_ENV"
       - name: Build production bundle
         run: yarn build
       - name: Check build output
         run: test -s build/index.html
+      - name: Install PR audit browser
+        if: github.event_name == 'pull_request'
+        working-directory: .
+        run: |
+          npm install --prefix "$RUNNER_TEMP/sss-browser" --no-audit --no-fund --save-exact playwright@1.56.1
+          "$RUNNER_TEMP/sss-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Validate PR on mobile tablet and desktop
+        if: github.event_name == 'pull_request'
+        working-directory: .
+        run: node scripts/audit_release_pages.mjs frontend/build "$RUNNER_TEMP/sss-pr-routes.json" "$RUNNER_TEMP/sss-browser/node_modules/playwright"
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event_name == 'pull_request'
+        with:
+          name: sss-pr-density-report
+          path: ${{ runner.temp }}/sss-pr-routes.json
+          if-no-files-found: warn

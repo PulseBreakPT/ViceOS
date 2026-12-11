@@ -98,8 +98,8 @@ export const EntityCard = ({ e, layout }) => {
           <h3 className="vehicle-card__title">{e.name}</h3>
           {e.masked ? <Masked /> : (
             <>
-              <p className="vehicle-card__class">{facets.class || facets.type}</p>
-              <p className="vehicle-card__brand">{e.subtitle}</p>
+              {(facets.class || facets.type)&&<p className="vehicle-card__class">{facets.class || facets.type}</p>}
+              {e.subtitle&&<p className="vehicle-card__brand">{e.subtitle}</p>}
               {e.image && e.image_caption && !/^(?:image|photo|artwork)\s*(?:©|credit)|^©|^data:/i.test(e.image_caption) && <div className="vehicle-card__attribution"><span>{e.image_caption}</span></div>}
             </>
           )}
