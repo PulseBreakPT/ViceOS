@@ -23,6 +23,7 @@ jobs:
           python -m compileall -q backend tests
           python -m unittest discover -s tests -p test_sss_intelligence.py
           python -m unittest discover -s tests -p test_contextual_visuals.py
+          python -m unittest discover -s tests -p test_official_media_publication.py
           python scripts/validate_data.py
           python scripts/export_static.py
       - name: Validate the separate Pages data candidate
@@ -79,7 +80,7 @@ jobs:
             frontend/src/lib/officialMedia.generated.json
             frontend/public/static/contextual-visuals
             frontend/src/lib/contextualVisuals.generated.json
-          key: reviewed-media-v2-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json', 'scripts/contextual_visuals.py', 'docs/contextual-visual-decisions.json', 'frontend/src/lib/pageBannerAssignments.json') }}
+          key: category-banners-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json', 'scripts/contextual_visuals.py', 'docs/contextual-visual-decisions.json', 'frontend/src/lib/pageBannerAssignments.json') }}
       - name: Prepare responsive official media
         if: steps.media-cache.outputs.cache-hit != 'true'
         working-directory: .
@@ -87,7 +88,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/viceos-media-venv"
           "$RUNNER_TEMP/viceos-media-venv/bin/python" -m pip install Pillow==11.3.0
           "$RUNNER_TEMP/viceos-media-venv/bin/python" scripts/prepare_official_media.py
-      - name: Verify inventory, assigned routes and reviewed output
+      - name: Verify assigned banners and generated files
         working-directory: .
         run: python3 scripts/prepare_official_media.py --verify-only
       - name: Build isolated public candidate for PR
@@ -105,7 +106,7 @@ jobs:
           echo 'PUBLIC_URL=/ViceOS/' >> "$GITHUB_ENV"
       - name: Build production bundle
         run: yarn build
-      - name: Assert reviewed media output in built candidate
+      - name: Verify generated banner files in built candidate
         working-directory: .
         run: python3 scripts/prepare_official_media.py --check-build frontend/build
       - name: Check build output
