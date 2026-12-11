@@ -81,3 +81,34 @@ export function summarizeDensity(results){
     return [viewport,report];
   }));
 }
+
+
+// Exercise the real persisted preference and catalogue view controls, rather
+// than treating the presence of CSS selectors as a successful UI test.
+export async function auditDensityControls(page,base){
+  await page.goto(base+"#/account/settings",{waitUntil:"domcontentloaded",timeout:20000});
+  const picker=page.getByTestId("density-select");
+  await picker.waitFor({state:"visible",timeout:20000});
+  await picker.click();
+  await page.getByRole("option",{name:"Comfortable",exact:true}).click();
+  await page.waitForFunction(()=>document.documentElement.dataset.uiDensity==="comfortable");
+  await page.reload({waitUntil:"domcontentloaded",timeout:20000});
+  await picker.waitFor({state:"visible",timeout:20000});
+  await page.waitForFunction(()=>document.documentElement.dataset.uiDensity==="comfortable");
+  await picker.click();
+  await page.getByRole("option",{name:"Adaptive (compact)",exact:true}).click();
+  await page.waitForFunction(()=>document.documentElement.dataset.uiDensity==="compact");
+  await page.evaluate(()=>{window.location.hash="/garage/vehicles";});
+  const grid=page.getByTestId("catalog-grid"),toggle=page.getByTestId("catalog-view-toggle");
+  await grid.waitFor({state:"visible",timeout:20000});
+  const keys=()=>grid.locator('article[data-testid^="card-"]').evaluateAll(els=>els.map(el=>el.getAttribute("data-testid")));
+  const original=await keys();
+  if(!original.length)throw Error("Vehicle catalogue has no rendered cards for view validation");
+  await toggle.click();
+  await page.waitForFunction(()=>document.querySelector('[data-testid="catalog-grid"]')?.dataset.catalogueView==="list");
+  if(JSON.stringify(original)!==JSON.stringify(await keys()))throw Error("List mode changed catalogue records");
+  await toggle.click();
+  await page.waitForFunction(()=>document.querySelector('[data-testid="catalog-grid"]')?.dataset.catalogueView==="grid");
+  if(JSON.stringify(original)!==JSON.stringify(await keys()))throw Error("Grid mode changed catalogue records");
+  return {preferencePersisted:true,viewSwitchPreserved:original.length};
+}
