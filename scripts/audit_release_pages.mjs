@@ -83,7 +83,27 @@ async function auditGameGoalsSpoilerScope(page, base) {
   return {gameGoalsSpoilersIsolated:true,storySpoilersStillGated:true};
 }
 
-const targets=[...routes,...slugSamples];
+const visualDecisions=JSON.parse(await readFile(new URL("../docs/contextual-visual-decisions.json",import.meta.url),"utf8")).uses;
+const contextual=new Map(visualDecisions.map(item=>[item.route,item]));
+const targets=[...new Map([...routes,...slugSamples,...visualDecisions.map(item=>({path:item.route,template:"detail",sample:true}))].map(route=>[route.path,route])).values()];
+
+async function auditContextualVisual(page,path){
+  const figure=page.getByTestId("contextual-visual");
+  const entry=contextual.get(path);
+  if(!entry){
+    if(await figure.count())throw Error("Contextual image leaked outside its reviewed placement");
+    return;
+  }
+  if(await figure.count()!==1)throw Error("Expected one contextual image on this exact dossier");
+  const image=figure.getByRole("img",{name:entry.alt,exact:true});
+  await image.scrollIntoViewIfNeeded();
+  await image.evaluate(node=>node.decode());
+  const exact=await image.evaluate((node,file)=>new URL(node.currentSrc).pathname==="/ViceOS/static/contextual-visuals/"+file+".webp",entry.original);
+  if(!exact||await figure.locator("figcaption a").getAttribute("href")!==entry.source||
+    !(await figure.locator("figcaption").textContent()).includes("© Rockstar Games"))
+    throw Error("Contextual image or adjacent publisher credit incorrect");
+}
+
 const viewports=[{name:"mobile",width:390,height:844},{name:"tablet",width:820,height:1180},{name:"desktop",width:1440,height:900}];
 const results=[];
 const navigation=[];
@@ -133,6 +153,7 @@ try{
           if(template==="catalog"&&/Loading/i.test(wrapper.querySelector('[data-testid="catalog-result-count"]')?.textContent||"Loading"))return false;
           return true;
         },{path,blockers,template:route.template},{timeout:20000});
+        await auditContextualVisual(page,path);
         const issues=await page.evaluate(({blockers,template})=>{
           const root=document.querySelector("#main > [data-resolved-path]");
           const list=[];
