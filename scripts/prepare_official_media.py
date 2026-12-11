@@ -135,7 +135,7 @@ def verify(files, target=TARGET, banner_only=frozenset()):
     actual = {p.name for p in target.iterdir()} if target.is_dir() else set()
     if actual != expected:
         raise SystemExit("Unexpected files in the release media directory")
-    print(f"Verified {len(index)} reviewed official assets.")
+    print(f"Verified {len(index)} prepared media assets.")
 
 def main():
     import contextual_visuals
