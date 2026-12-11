@@ -1,5 +1,4 @@
 import { auditNavigation } from "./audit_navigation2.mjs";
-import { auditDensityControls, measureDensity, summarizeDensity } from "./measure_density.mjs";
 // Release gate: inspect every named route of the built site at three viewport
 // sizes. It does not redistribute data, perform mutations or click game actions.
 import { existsSync, statSync } from "node:fs";
@@ -95,7 +94,7 @@ try{
   browser=await chromium.launch({headless:true,args:["--disable-dev-shm-usage"]});
   // One persistent context per viewport preserves the normal SPA's in-memory cache.
   await Promise.all(viewports.map(async viewport=>{
-    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block",hasTouch:viewport.name!=="desktop",isMobile:viewport.name==="mobile"});
+    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block"});
     await routeFiles(context);
     const page=await context.newPage();
     let errors=[];
@@ -110,10 +109,10 @@ try{
       await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
     }
     try{
-      controls.push({viewport:viewport.name,passed:true,...await auditDensityControls(page,base),...await auditGameGoalsSpoilerScope(page,base)});
+      controls.push({viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base)});
     }catch(error){
       controls.push({viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000)});
-      console.error("Density controls",viewport.name,error.message);
+      console.error("Spoiler controls",viewport.name,error.message);
       await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
     }
     const blockers='[data-testid="data-unavailable"],[data-testid="not-found-page"],[data-testid="detail-not-found"],[data-testid="record-not-found"]';
@@ -161,10 +160,6 @@ try{
           return [...new Set(list)];
         },{blockers,template:route.template});
         item.issues.push(...issues,...errors);
-        if(!item.issues.length){
-          item.density=await measureDensity(page,path);
-          item.issues.push(...item.density.problems);
-        }
         item.passed=item.issues.length===0;
       }catch(error){item.issues.push(String(error.message).split("\n")[0].slice(0,300),...errors);}
       item.ms=Math.round(performance.now()-start);
@@ -177,12 +172,10 @@ try{
   await browser?.close();
   const failed=results.filter(x=>!x.passed);
   const complete=results.length===targets.length*viewports.length;
-  const navigationPassed=navigation.length===viewports.length&&navigation.every(x=>x.passed);
   const controlsPassed=controls.length===viewports.length&&controls.every(x=>x.passed);
-  const densitySummary=summarizeDensity(results);
-  console.log("Density measurements:",JSON.stringify(densitySummary));
+  const navigationPassed=navigation.length===viewports.length&&navigation.every(x=>x.passed);
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed,navigation,controls,densitySummary,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed,navigation,controls,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
   console.log("Release routes:",results.length,"/",targets.length*viewports.length,"checks;",failed.length,"failed");
   if(!complete||failed.length||!navigationPassed||!controlsPassed)process.exitCode=1;
 }

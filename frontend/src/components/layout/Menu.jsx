@@ -108,7 +108,6 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
               <button type="button" className="chip" aria-pressed={prefs.spoilers} onClick={()=>setPrefs({spoilers:!prefs.spoilers})} data-testid="pref-spoilers-toggle">{prefs.spoilers?<Eye aria-hidden="true"/>:<EyeOff aria-hidden="true"/>} Spoilers {prefs.spoilers?"shown":"hidden"}</button>
               <details className="nav2-settings"><summary className="chip cursor-pointer">Preferences</summary><div className="flex flex-wrap gap-2 mt-3">
                 <button type="button" className="chip" aria-pressed={prefs.motion} onClick={()=>setPrefs({motion:!prefs.motion})} data-testid="pref-motion-toggle"><Sparkles aria-hidden="true"/> Motion {prefs.motion?"on":"off"}</button>
-                <button type="button" className="chip" aria-pressed={prefs.density!=="comfortable"} onClick={()=>setPrefs({density:prefs.density==="comfortable"?"adaptive":"comfortable"})} data-testid="pref-density-toggle">Density: {prefs.density==="comfortable"?"Comfortable":"Adaptive"}</button>
                 <PlatformToggle/><InstallMenuAction/>
               </div></details>
               <span className="xs soft">Spoiler pages remain listed with a warning. Content and search follow your spoiler preference.</span>

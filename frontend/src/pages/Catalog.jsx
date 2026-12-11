@@ -1,4 +1,3 @@
-import { catalogueView } from "@/lib/adaptiveDensity.mjs";
 import { facetOptions, uniqueEntries } from "@/lib/sssIntelligence.mjs";
 import { usesTextList } from "@/lib/cataloguePresentation.mjs";
 import { canonicalFilters, positiveInt } from "@/lib/siteIntelligence.mjs";
@@ -8,7 +7,7 @@ import { ChoicePicker } from "@/components/ChoicePicker";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import * as Dialog from "@radix-ui/react-dialog";
-import { Eye, EyeOff, Grid2X2, List, Search, SlidersHorizontal, X } from "lucide-react";
+import { Eye, EyeOff, Search, SlidersHorizontal, X } from "lucide-react";
 import { useApi } from "@/lib/api";
 import { cat, slugify } from "@/lib/categories";
 import { usePrefs } from "@/lib/store";
@@ -43,7 +42,6 @@ export default function Catalog({ route }) {
   const locked = preset.map((f) => f.split(":")[0]);
   usePage(route.title, route.theme);
   const [params, setParams] = useSearchParams();
-  const view=catalogueView(params.get("view"),textList);
   const [prefs, setPrefs] = usePrefs();
   const { data: meta } = useApi("/meta");
   const [sheet, setSheet] = useState(false);
@@ -138,7 +136,7 @@ export default function Catalog({ route }) {
         {route.note && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{route.note}</Notice>}
         {c.partial && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{c.partial}</Notice>}
 
-        <div ref={top} className={`density-toolbar flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]${vehicles ? " vehicle-toolbar" : ""}`}>
+        <div ref={top} className={`flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]${vehicles ? " vehicle-toolbar" : ""}`}>
           <label className="relative flex-1 min-w-[13rem] max-w-[28rem]">
             <span className="sr-only">Search {route.title}</span>
             <Search className="absolute left-[1.1rem] top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--t-300)]" aria-hidden="true" />
@@ -156,7 +154,6 @@ export default function Catalog({ route }) {
               {prefs.spoilers ? <Eye aria-hidden="true" /> : <EyeOff aria-hidden="true" />} {prefs.spoilers ? "Spoilers shown" : "Spoilers hidden"}
             </button>
           )}
-          {view!=="text"&&<button type="button" className="btn btn--ghost" aria-label={view==="list"?"Switch to grid view":"Switch to list view"} aria-pressed={view==="list"} onClick={()=>patch(n=>{if(view==="list")n.delete("view");else n.set("view","list");})} data-testid="catalog-view-toggle">{view==="list"?<Grid2X2 aria-hidden="true"/>:<List aria-hidden="true"/>}<span>{view==="list"?"Grid":"List"}</span></button>}
           {c.layout === "cheats" && <PlatformToggle />}
         </div>
 
@@ -175,7 +172,7 @@ export default function Catalog({ route }) {
           </div>
         )}
         {vehicles && dockNav}
-        <p className="density-result-count sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" aria-live="polite" data-testid="catalog-result-count">
+        <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" aria-live="polite" data-testid="catalog-result-count">
           {fresh ? `${fresh.total.toLocaleString()} ${fresh.total === 1 ? "result" : "results"}` : "Loading…"}
           {q && c.spoilers && !prefs.spoilers ? " · entries hidden as spoilers are left out of search" : ""}
         </p>
@@ -186,7 +183,7 @@ export default function Catalog({ route }) {
             {Array.from({ length: 5 }, (_, i) => <div key={i} className="skeleton h-24" />)}
           </div>
         ) : (
-          <div className={gridClass} data-catalogue-view={view} style={{ "--min": MIN[c.layout] }}>
+          <div className={gridClass} style={{ "--min": MIN[c.layout] }}>
             {Array.from({ length: 8 }, (_, i) => <div key={i} className={`skeleton ${c.layout === "cheats" ? SKELETON.cheats : "vehicle-skeleton"}`} />)}
           </div>
         ))}
@@ -200,7 +197,7 @@ export default function Catalog({ route }) {
             {fresh.items.map((e) => <li key={e.slug}><EntityCard e={e} layout="text-list" /></li>)}
           </ul>
         ) : (
-          <div className={gridClass} data-catalogue-view={view} style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
+          <div className={gridClass} style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
             {fresh.items.map((e) => <EntityCard key={e.slug} e={e} />)}
           </div>
         ))}
