@@ -378,3 +378,12 @@
   color:#ffe7c0;
   background:radial-gradient(ellipse at 50% 70%, #59375466, transparent 70%);
 }
+
+.head.official-media-head {
+  min-height: clamp(14rem, 28vw, 23rem);
+  padding-block: clamp(1.75rem, 4vw, 3.5rem);
+  justify-content: center;
+}
+@media (max-width: 640px) {
+  .head.official-media-head { min-height: 14rem; padding-block: 1.75rem; }
+}
