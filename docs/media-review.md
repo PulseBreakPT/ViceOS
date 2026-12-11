@@ -12,6 +12,6 @@ The footer links to Corrections, which has a rights and removal request route to
 
 Source PNG SHA-256: `cbe13c7326e1a98a3d65c2902b0aaf4111e029939cd42ab96c9a6fc131dd1fd3`. Published WebP SHA-256: `8fc3b8f9a9c98367bc51b9fdd66fa126e1564f04bf8b9b6f2b8da9b2f294a235`.
 
-## Restoring original page headers
+## Page headers — maintainer-directed selection
 
-The 175 original unique header assignments remain in `frontend/src/lib/pageBannerAssignments.json`. The maintainer requests restoration and states that Rockstar permits the use. This statement is recorded as a request, not independent evidence of a licence. Each archived image now has a distinct pending `banner_review` for its assigned route. Once a specific documented basis covers that header placement and responsive derivatives, the corresponding decision can be marked `published_on_valid_basis` with its evidence, basis type, credit and review date. The processor includes it only for that header; archive galleries, cards and unrelated placements retain the existing checks. No change to layout spacing or contextual still decisions is intended.
+The maintainer requested restoration of the 175 original unique header assignments and stated that Rockstar permits their use. The build uses `frontend/src/lib/pageBannerAssignments.json` as the explicit list for that placement, rather than a per-banner rights approval register. It validates file existence, unique assignments, responsive variants and output integrity. The separate contextual still placements are retained. The rest of the media archive is not added to the release by this change. The maintainer's statement is not an independently verified licence; existing attribution and removal contact remain in place.
