@@ -219,7 +219,7 @@ html[data-ui-density="compact"] #main[data-page-intent="map"] .map__info { paddi
 html[data-ui-density="compact"] #main[data-page-intent="map"] .map-official-banner { height:clamp(52px,8vw,92px); }
 html[data-ui-density="compact"] #main [data-testid="compare-grid"] { grid-auto-columns:minmax(min(100%,230px),1fr)!important; gap:10px; }
 html[data-ui-density="compact"] #main [data-testid^="compare-column-"] { padding:12px;gap:10px;min-width:0; }
-html[data-ui-density="compact"] #main :is([data-page-intent="progress"],[data-page-intent="account"]) { min-width:0; }
+html[data-ui-density="compact"] #main:is([data-page-intent="progress"],[data-page-intent="account"]) { min-width:0; }
 html[data-ui-density="compact"] #main :is([data-testid="settings-preferences"],[data-testid="settings-data"]) .card { padding:12px;gap:8px; }
 html[data-ui-density="compact"] #main [data-testid^="setting-"] > div:first-child { min-width:min(100%,14rem); }
 html[data-ui-density="compact"] #main .nav2-directory-section { margin-top:20px; }
@@ -232,4 +232,42 @@ html[data-ui-density="compact"] #main .nav2-directory-section h3 { font-size:16p
 }
 @media (prefers-reduced-motion:reduce) {
   .density-sheet-toc button { scroll-behavior:auto; }
+}
+
+/* Route-family-specific density, in addition to the shared layout tokens. */
+html[data-ui-density="compact"] #main[data-page-intent="game"] :is([data-testid="rounds-question"],[data-testid="rank-round"],[data-testid="where-round"],[data-testid="rounds-intro"]) { margin-top:12px; }
+html[data-ui-density="compact"] #main[data-page-intent="game"] :is([data-testid="rounds-prompt"],[data-testid="rank-prompt"]) { font-size:clamp(18px,2.4vw,27px);line-height:1.35;margin-top:12px; }
+html[data-ui-density="compact"] #main[data-page-intent="game"] [aria-label="Answers"] { margin-top:10px;gap:8px; }
+html[data-ui-density="compact"] #main[data-page-intent="game"] .opt { min-height:44px;padding:10px 12px; }
+html[data-ui-density="compact"] #main[data-page-intent="game"] [data-testid="rounds-question"] .card__media { max-height:34svh; }
+html[data-ui-density="compact"] #main[data-page-intent="game"] [data-testid="rounds-question"] .card__media img { object-fit:contain; }
+@media (min-width:600px) {
+  html[data-ui-density="compact"] #main[data-page-intent="game"] [aria-label="Answers"] { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+html[data-ui-density="compact"] #main :is([data-testid="progress-overall"],[data-testid="completion-overall"]) { padding:12px;gap:12px; }
+html[data-ui-density="compact"] #main :is([data-testid="progress-overall"],[data-testid="completion-overall"]) svg { max-width:76px; }
+html[data-ui-density="compact"] #main [data-testid="statistics-category-grid"] { gap:8px; }
+html[data-ui-density="compact"] #main [data-testid="targets-grid"] { --min:16rem!important; }
+html[data-ui-density="compact"] #main [data-testid="money-calculator"] { padding-top:16px; }
+@media (min-width:820px) {
+  html[data-ui-density="compact"] #main [data-testid="money-calculator"] { grid-template-columns:minmax(0,4fr) minmax(0,8fr); }
+}
+html[data-ui-density="compact"] #main [data-testid="editions-page"] .card[class*="min-h-"] { min-height:clamp(240px,36svh,440px); }
+html[data-ui-density="compact"] #main [data-testid="editions-page"] .card[class*="min-h-"] > div.relative { padding:clamp(16px,3vw,32px); }
+html[data-ui-density="compact"] #main [data-testid="music-radio"] .grid-auto { --min:10rem!important; }
+html[data-ui-density="compact"] #main [data-testid="music-page"] .check { padding:8px 10px; gap:8px; }
+html[data-ui-density="compact"] #main [data-testid="media-page"] .grid-auto { --min:12rem!important; }
+html[data-ui-density="compact"] #main [data-testid="media-page"] .density-gallery button { min-width:0; }
+html[data-ui-density="compact"] #main :is([data-testid="dashboard-rows"],[data-testid="completion-sets"],[data-testid="account-pages"]) .grid-auto { --min:14rem!important; }
+html[data-ui-density="compact"] #main :is([data-testid="account-pages"],[data-testid="dashboard-rows"]) .card { padding:12px;gap:8px; }
+html[data-ui-density="compact"] #main :is([data-testid="story-chapters"],[data-testid="walkthrough-chapter"]) .d2 { font-size:clamp(26px,4vw,48px);line-height:1.12; }
+html[data-ui-density="compact"] #main :is(.notice,.empty) { max-width:100%; overflow-wrap:anywhere; }
+html[data-ui-density="compact"] #main [data-testid="coverage-reports"] .btn { max-width:100%; white-space:normal; }
+html[data-ui-density="compact"] #main .text-catalogue-row .vehicle-card__title { font-size:clamp(16px,1.8vw,22px); }
+html[data-ui-density="compact"] #main [data-testid="catalog-page"] .density-toolbar input[type="search"] { font-size:16px; }
+@media (max-width:599px) {
+  html[data-ui-density="compact"] #main .vehicle-card__actions .chip { font-size:12px;padding-inline:8px; }
+  html[data-ui-density="compact"] #main .density-toolbar > .choice-picker { flex:1 1 125px;max-width:100%; }
+  html[data-ui-density="compact"] #main .density-toolbar .choice-picker__trigger { width:100%; }
+  html[data-ui-density="compact"] #main [data-testid="music-radio"] .grid-auto { --min:9rem!important; }
 }
