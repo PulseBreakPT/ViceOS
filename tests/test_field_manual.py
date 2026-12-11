@@ -36,7 +36,8 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 52)
+        self.assertEqual(len(tips), 53)
+        self.assertIn(f"{len(tips)} practical tips", self.index["summary"])
         normalized = lambda text: re.sub(r"[^a-z0-9 ]", "", text.casefold())
         self.assertEqual(len({normalized(tip["heading"]) for tip in tips}), len(tips))
         self.assertEqual(len({normalized(tip["body"][0]) for tip in tips}), len(tips))

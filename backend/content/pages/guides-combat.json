@@ -1,25 +1,75 @@
 {
   "path": "/guides/combat",
   "title": "Combat",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Choose combat accessibility, aim assistance and reticle options in GTA VI.",
+  "status": "official",
+  "updated": "2026-12-11",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Change encounter difficulty without changing aiming",
+      "status": "official",
+      "body": [
+        "If encounters feel too punishing but your controller already feels right, try Accessible Combat in the Gameplay settings first. Rockstar says it adjusts enemy health and damage during encounters. It is not a reticle or stick-sensitivity setting."
+      ],
+      "links": [
+        [
+          "Rockstar Support: Combat accessibility",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "Choose help with target selection or tracking",
+      "status": "official",
+      "body": [
+        "Change the lock-on type if the game selects the wrong target for you. Adjust Aim Assist strength separately if you want to keep more manual control. Rockstar describes Shooting Assist as help tracking targets near your character. Drive-By Assist handles target selection while you are driving, so tune that separately from on-foot settings."
+      ],
+      "links": [
+        [
+          "Rockstar Support: Combat accessibility",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "Make the reticle easier to see",
+      "status": "official",
+      "body": [
+        "In the UI settings, open Reticle and try a different shape or size. If you lose track of the centre when not aiming, try the optional centre dot, which stays visible during gameplay. The optional projected path is a display aid for in-game throwables, distinct from aim assistance."
+      ],
+      "links": [
+        [
+          "Rockstar Support: Settings menu",
+          "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+        ]
+      ]
+    },
+    {
+      "heading": "Test a setting before changing the next one",
+      "status": "official",
+      "body": [
+        "Pick the option that matches the difficulty you are having, then test it in-game before changing another setting. If the HUD is the part you cannot read, use the separate HUD guide rather than changing the controller’s response."
+      ],
+      "links": [
+        [
+          "Adjust HUD and map readability",
+          "/guides/hud"
+        ],
+        [
+          "Controller layouts and input options",
+          "/guides/controls"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI accessibility features",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+    },
+    {
+      "name": "Rockstar Support: Settings menu",
+      "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    }
+  ]
 }

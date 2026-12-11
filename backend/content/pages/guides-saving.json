@@ -3,7 +3,7 @@
   "title": "Saving",
   "summary": "Make a free-roam save, understand why the option can be disabled, and keep a fallback before loading an older file.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Make a manual save in free roam",
@@ -57,6 +57,28 @@
           "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
         ]
       ]
+    },
+    {
+      "heading": "Check Xbox cloud sync without replacing a save",
+      "status": "official",
+      "body": [
+        "The Xbox Store lists cloud saves for GTA VI. That feature syncs save data for the Xbox profile; it is separate from Xbox Cloud Gaming, which streams the game itself. A cloud save does not make an older in-game slot load automatically.",
+        "If you switch Xbox devices, use the same Xbox profile and let any sync prompt finish. In Game > Load Game, compare the date and progress in the listed slots before making a new save. If a data conflict appears and you cannot identify the correct copy, keep both copies untouched rather than deleting save data or starting a new game."
+      ],
+      "links": [
+        [
+          "Xbox Store: GTA VI capabilities",
+          "https://www.xbox.com/en-gb/games/store/grand-theft-auto-vi/9nl3wwnzlzzn"
+        ],
+        [
+          "Xbox Support: Cloud game saves",
+          "https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/cloud-game-saves-faq"
+        ],
+        [
+          "PS5 cloud save checks",
+          "/guides/ps5-cloud-save-check"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -71,6 +93,14 @@
     {
       "name": "Rockstar Support · November 23 launch fixes",
       "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Xbox Store: GTA VI capabilities",
+      "url": "https://www.xbox.com/en-gb/games/store/grand-theft-auto-vi/9nl3wwnzlzzn"
+    },
+    {
+      "name": "Xbox Support: Cloud game saves",
+      "url": "https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/cloud-game-saves-faq"
     }
   ]
 }

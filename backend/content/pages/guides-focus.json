@@ -3,7 +3,7 @@
   "title": "Focus",
   "summary": "Read the purple-eye stat, distinguish the current meter from training, and adjust Focus input.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Find the purple eye in the character profile",
@@ -63,6 +63,23 @@
         [
           "See the controls guide",
           "/guides/controls"
+        ]
+      ]
+    },
+    {
+      "heading": "Make hunting trails easier to see",
+      "status": "official",
+      "body": [
+        "If a trail blends into the ground while hunting, look for the Focus Trails colour option under UI accessibility settings. Rockstar documents an alternative colour for tracking. Use this when the trail is hard to distinguish; for difficulty activating Focus, use the separate input setting above."
+      ],
+      "links": [
+        [
+          "Rockstar Support: Focus Trails accessibility",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ],
+        [
+          "Wildlife Fieldwork",
+          "/guides/wildlife-fieldwork"
         ]
       ]
     }

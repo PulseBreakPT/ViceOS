@@ -1,6 +1,7 @@
 import { mapLayerHref } from "@/lib/mapLayers.mjs";
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
+import GameGoals, { ProgressViewNavigation } from "./GameGoals";
 import { Check, ChevronDown, Eye, EyeOff, Lock, MapPin, RotateCcw } from "lucide-react";
 import { useAll } from "@/lib/api";
 import { useCompletion } from "@/lib/progress";
@@ -13,6 +14,11 @@ const SECTIONS = [["missions", "Missions"], ["trophies", "Trophies"], ["challeng
 const ELSEWHERE = ["vehicles", "outfits"];
 
 export default function Completion({ route }) {
+  const [params] = useSearchParams();
+  return params.get("view") === "game" ? <GameGoals route={route} /> : <CatalogueCompletion route={route} />;
+}
+
+function CatalogueCompletion({ route }) {
   usePage(route.title, route.theme);
   const [prefs, setPrefs] = usePrefs();
   const { done, toggle, reset } = useProgress();
@@ -45,8 +51,9 @@ export default function Completion({ route }) {
         </div>
       </div>
 
+      <ProgressViewNavigation />
       <Notice status="unknown" className="mt-[calc(var(--u)*8)]">
-        The game's own 100% checklist is not reproduced in this companion. This checklist covers what the database holds, so finishing it is not a guarantee of an in-game 100%.
+        This checklist tracks the companion catalogue. Open Game objectives to record the separate in-game checklist.
       </Notice>
 
       <section className="mt-[calc(var(--u)*14)]">

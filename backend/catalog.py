@@ -240,7 +240,10 @@ def map_entities(raw):
         # Open GTA 6 Map's documented conversion, not the attachment's pixel coordinates.
         x, y = round((ref["game_x"] + 16384) / 32, 1), round((16384 - ref["game_y"]) / 32, 1)
         name, area = ref["name"], ref["area"]
-        kind, typ = "building", "Landmark"
+        waterfront = ref.get("waterfront_type")
+        if waterfront is not None and waterfront not in {"Pier", "Marina"}:
+            raise ValueError(f"Unknown reviewed waterfront type: {waterfront}")
+        kind, typ = ("transport", waterfront) if waterfront else ("building", "Landmark")
         pin = {"id": pid, "kind": kind, "type": typ, "name": name, "x": x, "y": y,
                "area": area, "description": ref["description"], "source": gta_credit}
         pins.append(pin)

@@ -3,7 +3,7 @@
   "title": "Aircraft",
   "summary": "Find two aircraft seen at Southwind and check the flight layout for your controller.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sections": [
     {
       "heading": "Choose between the hangar and the dock",
@@ -77,6 +77,20 @@
           "/challenges/helipad-flyovers"
         ]
       ]
+    },
+    {
+      "heading": "Troubleshoot an Under the Bridge flight",
+      "status": "community",
+      "body": [
+        "If a seaplane passes under a marked bridge without registering a stunt, check whether it was still floating. The recorded guide found that taxiing on the water did not count; the aircraft had to be airborne when crossing the marked span.",
+        "To tell a failed attempt from a previously completed marker, check the named entry in the in-game Stunt Spots map filter. Use the existing Cunning Stunts guide for the trophy totals rather than treating every bridge as mandatory."
+      ],
+      "links": [
+        [
+          "PowerPyx: Under the Bridges walkthrough",
+          "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -91,6 +105,10 @@
     {
       "name": "GTA Playbook: filmed civilian flight controls",
       "url": "https://gtaplaybook.com/gta6/guides/flying-a-plane/"
+    },
+    {
+      "name": "PowerPyx: Under the Bridges walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations"
     }
   ]
 }

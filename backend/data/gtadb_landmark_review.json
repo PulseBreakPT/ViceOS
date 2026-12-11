@@ -9,6 +9,24 @@
       "game_x": 2009.9895222286364,
       "game_y": 605.2790948655968,
       "description": "A community-mapped building in Ocean Beach. GTADB identifies Miami Beach’s Art Deco Welcome Center as its real-world counterpart. This pin marks the exterior; it does not confirm that the building can be entered."
+    },
+    {
+      "source_id": "L724",
+      "name": "Captain's Pier",
+      "area": "Watson Bay, Mariana County",
+      "game_x": -5236.704886163782,
+      "game_y": -3447.4055296030047,
+      "waterfront_type": "Pier",
+      "description": "Find this community-mapped pier at the Watson Bay waterfront by Longship Dr, south of the Bite House map marker. It is not the separate Marina pin farther east. The marker is for wayfinding, not a confirmed point to board or buy a boat."
+    },
+    {
+      "source_id": "L5226",
+      "name": "Royal Bay Marina",
+      "area": "Watson Bay, Mariana County",
+      "game_x": -4568.635,
+      "game_y": -3299.918,
+      "waterfront_type": "Marina",
+      "description": "Use this waterfront marker in the part of Watson Bay near Gavin’s Creek, rather than the unnamed marina west of here. The community map links the location to CK Marina in Cedar Key; it does not establish a boat spawn or a service you can buy."
     }
   ],
   "existing": [

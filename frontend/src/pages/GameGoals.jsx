@@ -1,0 +1,83 @@
+import { Link } from "react-router-dom";
+import { usePrefs, useStored } from "@/lib/store";
+import { usePage } from "@/lib/page";
+import { Notice, SectionHead } from "@/components/kit";
+import { PageHead } from "@/components/Page";
+import { GAME_GOALS, objectiveRows, validObjectiveValue } from "@/lib/gameGoals.mjs";
+
+const groups = [["story", "Story & tasks"], ["exploration", "Exploration & activities"], ["discovery", "Discovery"]];
+const EMPTY_GOALS = Object.freeze({});
+const GAME_PROGRESS_KEY = "vi.game-goals.v1";
+const format = (v, unit) => unit === "usd" ? "$" + v.toLocaleString("en-US") : unit === "percent" ? v + "%" : v.toLocaleString("en-US");
+
+export function ProgressViewNavigation({ game = false }) {
+  return <nav className="flex flex-wrap gap-2 mt-4" aria-label="Progress view">
+    <Link className={game ? "btn btn--ghost btn--sm" : "btn btn--sm"} to="/track" aria-current={!game ? "page" : undefined}>Catalogue checklist</Link>
+    <Link className={game ? "btn btn--sm" : "btn btn--ghost btn--sm"} to="/track?view=game" aria-current={game ? "page" : undefined}>Game objectives</Link>
+  </nav>;
+}
+
+export default function GameGoals({ route }) {
+  usePage("Game completion objectives", route.theme);
+  const [prefs, setPrefs] = usePrefs();
+  const [values, setValues] = useStored(GAME_PROGRESS_KEY, EMPTY_GOALS);
+  const rows = objectiveRows(GAME_GOALS, values);
+  const visible = rows.filter(row => prefs.spoilers || !row.spoiler);
+  const setValue = (row, input) => {
+    if (input.validity.badInput) return;
+    if (input.value === "") {
+      setValues(previous => {
+        const kept = { ...previous };
+        delete kept[row.id];
+        return kept;
+      });
+      return;
+    }
+    const value = input.valueAsNumber;
+    if (validObjectiveValue(value, row.unit)) setValues(previous => ({ ...previous, [row.id]: value }));
+  };
+
+  return <div className="wrap page-head" data-testid="game-goals">
+    <PageHead route={route} title="Game completion objectives"
+      lead="Record the numbers from GTA VI’s own checklist, without changing your catalogue or map progress." />
+    <ProgressViewNavigation game />
+    <Notice status="community" className="mt-6">
+      After finishing the story, open Progress → Stats → 100% Completion in GTA VI. Earlier progress still counts.
+      This page counts completed objectives, not the game’s weighted completion percentage. Entries stay in this browser.
+    </Notice>
+    <div className="mt-6 flex flex-wrap items-center gap-4">
+      <p className="sm soft m-0" aria-live="polite" data-testid="game-goal-tally">
+        {visible.filter(row => row.met).length} of {visible.length} visible objectives met
+      </p>
+      <button type="button" className="btn btn--ghost btn--sm" aria-pressed={prefs.spoilers}
+        onClick={() => setPrefs({ spoilers: !prefs.spoilers })} data-testid="game-goals-spoilers">
+        {prefs.spoilers ? "Hide named story objectives" : "Show named story objectives (2)"}
+      </button>
+    </div>
+    {groups.map(([group, name]) =>
+      <section className="section" key={group}>
+        <SectionHead title={name} />
+        <ul className="list-none m-0 p-0 grid gap-2 md:grid-cols-2">
+          {visible.filter(row => row.group === group).map(row =>
+            <li className="card p-4 gap-3" key={row.id} data-testid={`game-goal-row-${row.id}`}>
+              <label htmlFor={`goal-${row.id}`} className="sm font-medium">{row.label}</label>
+              <div className="flex flex-wrap items-center gap-3">
+                <input type="number" id={`goal-${row.id}`} className="input !w-32"
+                  min={0} max={row.unit === "percent" ? 100 : undefined}
+                  step={row.unit === "percent" ? "any" : 1}
+                  inputMode={row.unit === "percent" ? "decimal" : "numeric"}
+                  value={row.value ?? ""} placeholder="Not recorded"
+                  onChange={event => setValue(row, event.currentTarget)}
+                  aria-describedby={`target-${row.id}`} data-testid={`game-goal-input-${row.id}`} />
+                <span id={`target-${row.id}`} className="xs soft">
+                  Target: {format(row.target, row.unit)}{row.met ? " · Met" : ""}
+                </span>
+              </div>
+            </li>
+          )}
+        </ul>
+      </section>
+    )}
+    <p className="sm soft">Reference: <a className="textlink" href="https://www.powerpyx.com/gta-6-100-completion-checklist-guide/" target="_blank" rel="noopener noreferrer">PowerPyx’s in-game checklist research</a>. The numbers in your game take priority if a later update changes an objective.</p>
+  </div>;
+}
