@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { usePrefs, useStored } from "@/lib/store";
 import { usePage } from "@/lib/page";
@@ -19,10 +20,12 @@ export function ProgressViewNavigation({ game = false }) {
 
 export default function GameGoals({ route }) {
   usePage("Game completion objectives", route.theme);
-  const [prefs, setPrefs] = usePrefs();
+  const [prefs] = usePrefs();
+  const [localSpoilers, setLocalSpoilers] = useState(null);
+  const showNamedObjectives = localSpoilers ?? prefs.spoilers;
   const [values, setValues] = useStored(GAME_PROGRESS_KEY, EMPTY_GOALS);
   const rows = objectiveRows(GAME_GOALS, values);
-  const visible = rows.filter(row => prefs.spoilers || !row.spoiler);
+  const visible = rows.filter(row => showNamedObjectives || !row.spoiler);
   const setValue = (row, input) => {
     if (input.validity.badInput) return;
     if (input.value === "") {
@@ -49,11 +52,12 @@ export default function GameGoals({ route }) {
       <p className="sm soft m-0" aria-live="polite" data-testid="game-goal-tally">
         {visible.filter(row => row.met).length} of {visible.length} visible objectives met
       </p>
-      <button type="button" className="btn btn--ghost btn--sm" aria-pressed={prefs.spoilers}
-        onClick={() => setPrefs({ spoilers: !prefs.spoilers })} data-testid="game-goals-spoilers">
-        {prefs.spoilers ? "Hide named story objectives" : "Show named story objectives (2)"}
+      <button type="button" className="btn btn--ghost btn--sm" aria-pressed={showNamedObjectives} aria-describedby="game-goals-spoiler-scope"
+        onClick={() => setLocalSpoilers(!showNamedObjectives)} data-testid="game-goals-spoilers">
+        {showNamedObjectives ? "Hide named story objectives" : "Show named story objectives (2)"}
       </button>
     </div>
+    <p id="game-goals-spoiler-scope" className="xs soft mt-2">This only changes what you see in this checklist.</p>
     {groups.map(([group, name]) =>
       <section className="section" key={group}>
         <SectionHead title={name} />

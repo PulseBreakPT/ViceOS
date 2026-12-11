@@ -58,6 +58,32 @@ if(existsSync(pagesFile)){
     if(record)slugSamples.push({path:route.path+"/"+record.slug,template:"detail",sample:true});
   }
 }
+async function auditGameGoalsSpoilerScope(page, base) {
+  await page.goto(base+"#/track", {waitUntil:"domcontentloaded",timeout:20000});
+  const catalogueToggle=page.getByTestId("completion-spoilers-toggle");
+  await catalogueToggle.waitFor({state:"visible",timeout:20000});
+  if(await catalogueToggle.getAttribute("aria-pressed")!=="false")throw Error("Spoilers must begin hidden in the fresh catalogue");
+  const preferences=()=>page.evaluate(()=>localStorage.getItem("vi.prefs"));
+  const before=await preferences();
+  await page.getByRole("link",{name:"Game objectives",exact:true}).click();
+  const goals=page.getByTestId("game-goal-tally");
+  const reveal=page.getByTestId("game-goals-spoilers");
+  await goals.waitFor({state:"visible",timeout:20000});
+  if(!/of 33 visible objectives/.test(await goals.textContent()))throw Error("Named story objectives were not hidden");
+  await reveal.click();
+  if(!/of 35 visible objectives/.test(await goals.textContent()))throw Error("The local reveal did not unmask two objectives");
+  if(await preferences()!==before)throw Error("Checklist reveal changed the site-wide preferences");
+  await page.getByRole("link",{name:"Catalogue checklist",exact:true}).click();
+  await catalogueToggle.waitFor({state:"visible",timeout:20000});
+  if(await catalogueToggle.getAttribute("aria-pressed")!=="false")throw Error("The catalogue did not preserve its spoiler masking");
+  await page.getByRole("link",{name:"Game objectives",exact:true}).click();
+  await goals.waitFor({state:"visible",timeout:20000});
+  if(!/of 33 visible objectives/.test(await goals.textContent()))throw Error("Checklist reveal leaked across views");
+  await page.goto(base+"#/story/endings", {waitUntil:"domcontentloaded",timeout:20000});
+  await page.getByTestId("sheet-reveal-spoilers").waitFor({state:"visible",timeout:20000});
+  return {gameGoalsSpoilersIsolated:true,storySpoilersStillGated:true};
+}
+
 const targets=[...routes,...slugSamples];
 const viewports=[{name:"mobile",width:390,height:844},{name:"tablet",width:820,height:1180},{name:"desktop",width:1440,height:900}];
 const results=[];
@@ -84,7 +110,7 @@ try{
       await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
     }
     try{
-      controls.push({viewport:viewport.name,passed:true,...await auditDensityControls(page,base)});
+      controls.push({viewport:viewport.name,passed:true,...await auditDensityControls(page,base),...await auditGameGoalsSpoilerScope(page,base)});
     }catch(error){
       controls.push({viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000)});
       console.error("Density controls",viewport.name,error.message);
