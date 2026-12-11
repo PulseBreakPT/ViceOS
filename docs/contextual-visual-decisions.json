@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "uses": [
+    {
+      "original": "boobie_ike_02",
+      "record": "characters/boobie-ike",
+      "route": "/more/characters/boobie-ike",
+      "crop": [
+        65,
+        0,
+        685,
+        720
+      ],
+      "title": "Boobie Ike and the Jack of Hearts",
+      "analysis": "The red Jack of Hearts sign places Boobie at the centre of the club’s public image. Framing him just outside the entrance, phone in hand, ties him to the business without making this an interior or establishing how a player can visit it.",
+      "alt": "Boobie Ike in a pale shirt below the red Jack of Hearts sign",
+      "caption": "Boobie Ike in a pale shirt below the red Jack of Hearts sign.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Boobie_Ike_02.0sp9mtc.1cdzs.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "brian_heder_03",
+      "record": "characters/brian-heder",
+      "route": "/more/characters/brian-heder",
+      "crop": [
+        210,
+        150,
+        825,
+        870
+      ],
+      "title": "An introduction from the passenger seat",
+      "analysis": "Rockstar frames Brian through the open window, giving his papers and pointing hand the foreground. That composition introduces him through an exchange rather than a posed portrait. The clip of paper is visible; its contents and purpose are not established by this shot.",
+      "alt": "Brian Heder with papers and a raised hand through an open car window",
+      "caption": "Brian Heder with papers and a raised hand through an open car window.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Brian_Heder_03.10ntuqh2h6upf.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "cal_hampton_03",
+      "record": "characters/cal-hampton",
+      "route": "/more/characters/cal-hampton",
+      "crop": [
+        0,
+        175,
+        570,
+        960
+      ],
+      "title": "Cal’s poolside introduction",
+      "analysis": "Cal’s promotional pool shot puts loose patterned shorts and sunglasses against the bright pink float. The overhead angle turns an unhurried moment into the whole joke, a contrast to his more crowded social scenes. The shot is not evidence of a playable pool activity.",
+      "alt": "Cal Hampton wearing sunglasses and reclining on a pink float",
+      "caption": "Cal Hampton wearing sunglasses and reclining on a pink float.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Cal_Hampton_03.0.q68~pt1to9z.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "drequan_priest_04",
+      "record": "characters/drequan-priest",
+      "route": "/more/characters/drequan-priest",
+      "crop": [
+        185,
+        135,
+        895,
+        765
+      ],
+      "title": "Dre’Quan behind the mix",
+      "analysis": "This studio framing puts Dre’Quan beside the mixing desk rather than on a performance stage. The desk and the performer working at it make the promotional point that recording is a collaboration. They do not identify the track being produced.",
+      "alt": "Dre’Quan Priest beside a producer operating a mixing desk",
+      "caption": "Dre’Quan Priest beside a producer operating a mixing desk.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/DreQuan_Priest_04.0n~kj~px_fn8t.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "jason_duval_02",
+      "record": "characters/jason-duval",
+      "route": "/more/characters/jason-duval",
+      "crop": [
+        105,
+        30,
+        635,
+        830
+      ],
+      "title": "Reading Jason’s introduction",
+      "analysis": "Seen from the back seat, Jason watches outward while his arm runs along the seat back. The rear window and palms frame him as someone surveying a place, not merely posing inside a car. The scene alone does not establish the vehicle model or who owns it.",
+      "alt": "Jason Duval looking out from the back seat of a car",
+      "caption": "Jason Duval looking out from the back seat of a car.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_02.1486~7_v40cn..jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "lucia_caminos_01",
+      "record": "characters/lucia-caminos",
+      "route": "/more/characters/lucia-caminos",
+      "crop": [
+        90,
+        75,
+        810,
+        700
+      ],
+      "title": "Lucia’s boxing stance",
+      "analysis": "Lucia’s arm cuts across the frame towards the left edge while her shoulders and gaze stay directed forward. The close angle puts the viewer inside the movement rather than presenting a static portrait. The frame does not establish a boxing minigame or a particular move.",
+      "alt": "Lucia Caminos during training, with one arm reaching across the foreground",
+      "caption": "Lucia Caminos during training, with one arm reaching across the foreground.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Lucia_Caminos_01.0a7yqvewctkfp.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "raul_bautista_03",
+      "record": "characters/raul-bautista",
+      "route": "/more/characters/raul-bautista",
+      "crop": [
+        430,
+        50,
+        960,
+        875
+      ],
+      "title": "Raul framed by the marina",
+      "analysis": "Raul is framed against the rail and waterfront at sunset. His folded arms are the still centre of a composition otherwise crowded with boat fittings and distant buildings. The setting is a visual contrast with his enclosed promotional scenes, not evidence that he owns the vessel.",
+      "alt": "Raul Bautista with folded arms beside a boat rail at sunset",
+      "caption": "Raul Bautista with folded arms beside a boat rail at sunset.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Raul_Bautista_03.0-x4xbav_6c40.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "real_dimez_04",
+      "record": "characters/real-dimez",
+      "route": "/more/characters/real-dimez",
+      "crop": [
+        230,
+        75,
+        965,
+        680
+      ],
+      "title": "A shared studio frame",
+      "analysis": "Both performers share the close-up, but the headphones and microphone pull the eye to the performer actively recording. That composition presents Real Dimez as a partnership rather than two interchangeable solo portraits. Nothing in the frame identifies the recording as a playable track.",
+      "alt": "Both Real Dimez performers in a studio beside headphones and microphone",
+      "caption": "Both Real Dimez performers in a studio beside headphones and microphone.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Real_Dimez_04.0wa3vo07lz4e2.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "ambrosia_01",
+      "record": "locations/ambrosia",
+      "route": "/locations/ambrosia",
+      "crop": [
+        55,
+        0,
+        800,
+        585
+      ],
+      "title": "Industrial streets at eye level",
+      "analysis": "Rockstar sets the line of motorcycles below utility wires and roadside signs. Those overhead details make this part of Ambrosia read as a working corridor rather than a skyline. The frame establishes its street character, not a repeatable motorcycle event.",
+      "alt": "Motorcyclists in an Ambrosia street beneath utility wires and signs",
+      "caption": "Motorcyclists in an Ambrosia street beneath utility wires and signs.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Ambrosia_01.0rqphs0gazkm..jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "grassrivers_03",
+      "record": "locations/grassrivers",
+      "route": "/locations/grassrivers",
+      "crop": [
+        160,
+        150,
+        800,
+        835
+      ],
+      "title": "What the airboat frame shows",
+      "analysis": "The overhead image exposes the craft’s flat deck and the protective fan cage while the surrounding vegetation almost swallows the waterline. The image conveys why this silhouette belongs to the Grassrivers marsh; it does not show where the airboat can be obtained.",
+      "alt": "Airboat seen from above beside dense Grassrivers vegetation",
+      "caption": "Airboat seen from above beside dense Grassrivers vegetation.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Grassrivers_03.14cuv-vg9orw4.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "leonida_keys_01",
+      "record": "locations/leonida-keys",
+      "route": "/locations/leonida-keys",
+      "crop": [
+        40,
+        230,
+        680,
+        900
+      ],
+      "title": "Reading the Keys from above",
+      "analysis": "The aerial framing places a thin strip of road between open water and low, wooded islands. That land-to-water ratio is the clearest visual cue in Rockstar’s introduction to the Keys. It is not detailed enough to use as a route map or to identify individual access points.",
+      "alt": "Road threading low wooded islands surrounded by water in the Leonida Keys",
+      "caption": "Road threading low wooded islands surrounded by water in the Leonida Keys.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Leonida_Keys_01.0zgz7tveur6y8.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "mount_kalaga_national_park_04",
+      "record": "locations/mount-kalaga",
+      "route": "/locations/mount-kalaga",
+      "crop": [
+        265,
+        70,
+        875,
+        800
+      ],
+      "title": "The cut through Mount Kalaga",
+      "analysis": "Eroded slopes rise steeply on both sides of the route below. The visible grade and exposed earth do more to explain this part of the park’s character than a distant summit shot would. The image does not establish whether the track is open to every vehicle.",
+      "alt": "A dirt route at the foot of steep exposed slopes in Mount Kalaga",
+      "caption": "A dirt route at the foot of steep exposed slopes in Mount Kalaga.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Mount_Kalaga_National_Park_04.0e1sxnp1mln2u.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "port_gellhorn_01",
+      "record": "locations/port-gellhorn",
+      "route": "/locations/port-gellhorn",
+      "crop": [
+        0,
+        35,
+        670,
+        700
+      ],
+      "title": "The motel seen from the road",
+      "analysis": "A tall, illuminated MOTEL sign stands above a low set of buildings. The gap between the lit sign and the darker frontage explains how the site is advertised to passing drivers. Use it as a visual motif for Port Gellhorn, not as evidence of a mission or bookable room.",
+      "alt": "Illuminated roadside motel sign above a low frontage in Port Gellhorn",
+      "caption": "Illuminated roadside motel sign above a low frontage in Port Gellhorn.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_01.0fmisvza-5-cq.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "vice_city_03",
+      "record": "locations/vice-city",
+      "route": "/locations/vice-city",
+      "crop": [
+        180,
+        160,
+        905,
+        755
+      ],
+      "title": "Towers beside low-rise blocks",
+      "analysis": "The image places towers in the middle distance behind a much lower commercial strip. That visible change in building height distinguishes the foreground neighbourhood from the wider Vice City skyline. It supports the contrast in urban scale, not a specific district boundary.",
+      "alt": "Low-rise urban blocks in front of Vice City towers",
+      "caption": "Low-rise urban blocks in front of Vice City towers.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Vice_City_03.0nqz~lrqdmlze.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "jason_duval_01",
+      "record": "vehicles/principe-alvino-v1",
+      "route": "/garage/vehicles/principe-alvino-v1",
+      "crop": [
+        300,
+        440,
+        730,
+        850
+      ],
+      "title": "Fairing and race number",
+      "analysis": "The small ALVINO V1 wordmark sits above the oversized racing number. The lettering follows the painted surface, while the number reads like a separate graphic field. Together they are better identification cues than the rider or the scenery; they do not establish engine spec or stock livery.",
+      "alt": "Green Principe Alvino V1 fairing with model badge and racing number",
+      "caption": "Green Principe Alvino V1 fairing with model badge and racing number.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_01.07m377xeb6jhq.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "ultimate_edition_grotti_cheetah_01",
+      "record": "vehicles/grotti-cheetah-95",
+      "route": "/garage/vehicles/grotti-cheetah-95",
+      "crop": [
+        150,
+        500,
+        680,
+        790
+      ],
+      "title": "Stripe and intake on the Ultimate Edition Cheetah",
+      "analysis": "In the Ultimate Edition shot, a red stripe crosses the white bonnet and continues down the nose. The dark opening behind the front wheel belongs to the body rather than that stripe. Those are two separate identification cues for this pictured configuration, not proof of what the standard Cheetah ’95 includes.",
+      "alt": "White Ultimate Edition Grotti Cheetah with red bonnet stripe and dark side intake",
+      "caption": "White Ultimate Edition Grotti Cheetah with red bonnet stripe and dark side intake.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_01.0a.wy3s_ogjey.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "ultimate_edition_squalo_01",
+      "record": "vehicles/shitzu-squalo",
+      "route": "/garage/vehicles/shitzu-squalo",
+      "crop": [
+        0,
+        475,
+        740,
+        997
+      ],
+      "title": "The Squalo’s low profile",
+      "analysis": "Against the skyline, the long bow, low screen and open cockpit read as one shallow silhouette. This is the Ultimate Edition promotional configuration. The hull profile can identify the pictured boat, but the coloured lighting is not reliable evidence of its default paint or its top speed.",
+      "alt": "Shitzu Squalo speedboat in profile with long bow and swept screen",
+      "caption": "Shitzu Squalo speedboat in profile with long bow and swept screen.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/ULTIMATE_EDITION_SQUALO_01.0cim7hj58ypb1.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "vintage_vice_city_pack_vapid_stanier_01",
+      "record": "vehicles/vapid-stanier-55",
+      "route": "/garage/vehicles/vapid-stanier-55",
+      "crop": [
+        390,
+        290,
+        990,
+        985
+      ],
+      "title": "Two-tone paint on the Vintage pack Stanier",
+      "analysis": "The promotional car’s bright upper body meets a lighter lower panel along the side trim. The low camera angle also makes the bright front bumper and wheel treatment prominent. These cues describe the Vintage Vice City pack car pictured here, not every ’55 Stanier encountered in play.",
+      "alt": "Front and side of the two-tone Vintage Vice City pack Vapid Stanier",
+      "caption": "Front and side of the two-tone Vintage Vice City pack Vapid Stanier.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.004m_8d1~qngy.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "ultimate_edition_electric_fang_01",
+      "record": "shops/electric-fang-tattoo-tattoo-001",
+      "route": "/shops/electric-fang-tattoo-tattoo-001",
+      "crop": [
+        0,
+        115,
+        645,
+        778
+      ],
+      "title": "How to recognise Electric Fang’s frontage",
+      "analysis": "The round fang emblem does most of the work from a distance, while the shop name sits higher and to its right. This pairing distinguishes the pictured frontage from other tattoo shops without implying that this particular doorway is used for every visit or unlock.",
+      "alt": "Electric Fang’s circular neon emblem beside the storefront",
+      "caption": "Electric Fang’s circular neon emblem beside the storefront.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/ULTIMATE_EDITION_ELECTRIC_FANG_01.04tsytu7qp2b-.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "ultimate_edition_rideout_customs_01",
+      "record": "shops/rideout-customs-vehicle-mod-shop-001",
+      "route": "/shops/rideout-customs-vehicle-mod-shop-001",
+      "crop": [
+        0,
+        360,
+        730,
+        955
+      ],
+      "title": "The show-car stance in the Rideout promotion",
+      "analysis": "The near wheel takes up almost the full height of the front fender in the pictured show build. That relationship is the strongest clue to the promotional build’s emphasis on stance. It does not establish which individual parts can be bought separately at Rideout.",
+      "alt": "Large gold front wheel tucked closely into the fender of a Rideout show car",
+      "caption": "Large gold front wheel tucked closely into the fender of a Rideout show car.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_01.065-ms8~k8vbq.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    },
+    {
+      "original": "ultimate_edition_saras_salon_01",
+      "record": "shops/sara-s-unisex-salon-haircut-001",
+      "route": "/shops/sara-s-unisex-salon-haircut-001",
+      "crop": [
+        260,
+        35,
+        975,
+        630
+      ],
+      "title": "A salon identified by its frontage",
+      "analysis": "The narrow, barred storefront sits behind the figures in this Ultimate Edition shot. Its vertical framing and off-centre doorway are useful visual details, but the exterior tells us nothing about the hairstyle catalogue, price, or access conditions inside.",
+      "alt": "Barred street frontage associated with Sara’s salon in the Ultimate Edition promotion",
+      "caption": "Barred street frontage associated with Sara’s salon in the Ultimate Edition promotion.",
+      "source": "https://www.rockstargames.com/VI/_next/static/media/ULTIMATE_EDITION_SARAS_SALON_01.0gn7dwlvcgz17.jpg",
+      "scope": "single-editorial-placement",
+      "basis": "CDADC-75-2-h-76",
+      "credit": "Rockstar Games",
+      "case_reason": "Excerpt only: the adjacent article analyses the specific visible details retained in this crop."
+    }
+  ]
+}

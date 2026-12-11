@@ -89,3 +89,7 @@ android-sdk/
 credentials.json
 *.key
 .credentials
+
+# Generated rights-gated editorial excerpts
+/frontend/src/lib/contextualVisuals.generated.json
+/frontend/public/static/contextual-visuals/

@@ -121,6 +121,8 @@ def verify(files, target=TARGET):
     print(f"Verified {len(index)} reviewed official assets.")
 
 def main():
+    import contextual_visuals
+
     parser = argparse.ArgumentParser()
     parser.add_argument("--verify-only", action="store_true")
     parser.add_argument("--check-build", type=Path)
@@ -130,10 +132,13 @@ def main():
     source_count = len(files)
     files = review_inventory(files)
     print(f"{source_count - len(files)} archive assets held out of the public output.")
+    excerpts = contextual_visuals.eligible()
     if args.check_build:
+        contextual_visuals.verify(excerpts, args.check_build / "static" / "contextual-visuals")
         verify(files, args.check_build / "static" / "official-gtavi")
         return
     if not args.verify_only:
+        contextual_visuals.render(excerpts)
         if TARGET.exists():
             shutil.rmtree(TARGET)
         TARGET.mkdir(parents=True)
@@ -143,6 +148,7 @@ def main():
         INDEX.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         print(f"Prepared {len(index)} official assets, {sum(p.stat().st_size for p in TARGET.iterdir()) / 1024**2:.1f} MiB")
     verify(files)
+    contextual_visuals.verify(excerpts)
 
 if __name__ == "__main__":
     main()

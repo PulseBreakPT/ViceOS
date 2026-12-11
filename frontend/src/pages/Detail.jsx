@@ -1,3 +1,4 @@
+import { ContextualVisual } from "@/components/ContextualVisual";
 import { safeSummary, titleSize, uniqueEntries } from "@/lib/sssIntelligence.mjs";
 import { entityOfficialGallery, entityOfficialImage, mergeOfficialGallery, routeBannerArt } from "@/lib/officialMedia";
 import { DataUnavailable } from "@/components/RouteRecovery";
@@ -135,6 +136,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         </header>
         {images.length > 0 ? <Gallery images={images.slice(0, 1)} id="character-editorial-cover" cols="grid-cols-1" feature={false} /> : <div className="card p-6 text-center" data-testid="character-portrait-missing"><p className="d4">No verified portrait</p></div>}
         <div className="character-editorial__body">
+          <ContextualVisual entity={e} />
           {sections.map(s => <section key={s.title}><h2 className="h2">{s.title}</h2>{s.blocks.map((b,i) => <div key={i}><p>{b.text}</p><ClaimSource value={b.claim_source} /></div>)}</section>)}
           {!sections.length && <section><h2 className="h2">Biography</h2><p>{e.summary || "No verified biography."}</p></section>}
           {relations.size > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{Array.from(relations.values(), r => <div key={r.slug}><Link to={`${catalogPath("characters")}/${r.slug}`} className="chip">{r.name}</Link>{r.source && <div><ClaimSource value={r.source} /></div>}</div>)}</div></section>}
@@ -344,6 +346,7 @@ export default function Detail({ route, category, slug, dynamic }) {
           </Notice>
         )}
       </header>
+      <ContextualVisual entity={e} wrap />
 
       {lane ? (
         <div className={`wrap grid gap-[var(--space-block)] ${hasSidebar ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)]" : ""} mt-[var(--space-block)]`}>
