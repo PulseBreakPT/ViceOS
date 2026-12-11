@@ -5,14 +5,16 @@ import index from "./officialMedia.generated.json";
 const base = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
 const root = base + "/static/official-gtavi/";
 const marker = "viceos-official:";
-const available = key => Object.prototype.hasOwnProperty.call(index,key);
-export const officialRef = key => available(key)&&!index[key].bannerOnly ? marker+key : null;
+const bannerMarker = "viceos-banner:";
+const hasItem = key => Object.prototype.hasOwnProperty.call(index, key);
+export const officialRef = (key) => hasItem(key) && !index[key].bannerRoute ? marker + key : null;
 const aliases = {
   gtavi_official_cover_art_landscape: "official_cover_art_landscape",
 };
 function keyFor(src) {
   if (typeof src !== "string") return null;
   if (src.startsWith(marker)) return src.slice(marker.length);
+  if (src.startsWith(bannerMarker)) return src.slice(bannerMarker.length);
   let u;
   try { u = new URL(src, "https://www.rockstargames.com"); } catch { return null; }
   if (!["www.rockstargames.com", "rockstargames.com", "media-rockstargames-com.akamaized.net"].includes(u.hostname)) return null;
@@ -23,14 +25,14 @@ function keyFor(src) {
 export function localMedia(src, width = 1280) {
   const key = keyFor(src);
   const item = key && Object.prototype.hasOwnProperty.call(index, key) ? index[key] : null;
-  if (!item || (item.bannerOnly && !src.startsWith(marker))) return null;
+  if (!item || (item.bannerRoute && !src.startsWith(bannerMarker))) return null;
   if (item.video && typeof src === "string" && !src.startsWith(marker) && !/\.mp4(?:[?#]|$)/i.test(src)) return null;
   if (item.video) return root + item.video;
   const widths = widthsByKey.get(key) || [];
   const selected = widths.find(w => w >= width) || widths[widths.length-1];
   return selected ? root + item.variants[selected] : null;
 }
-export const officialAssets = Object.values(index).filter(item=>!item.bannerOnly);
+export const officialAssets = Object.values(index).filter(item => !item.bannerRoute);
 const widthsByKey = new Map(Object.values(index).map(item=>[item.key,Object.keys(item.variants||{}).map(Number).sort((a,b)=>a-b)]));
 const keyName = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
 const entityGroups = {
@@ -92,15 +94,16 @@ export function entityOfficialImage(entity) {
 // Every registered page has its own editorially selected image, including spoiler-safe pages.
 export function routeOfficialArt(route) {
   if (!route || route.spoiler) return null;
-  return officialRef(assignments[route.path]);
+  return Object.prototype.hasOwnProperty.call(assignments, route.path) ? officialRef(assignments[route.path]) : null;
 }
 export function routeBannerArt(route) {
   if (!route || !Object.prototype.hasOwnProperty.call(assignments, route.path)) return null;
-  const key=assignments[route.path];
-  return available(key)&&!index[key].video ? marker+key : null;
+  const key = assignments[route.path];
+  if (hasItem(key) && index[key].bannerRoute === route.path) return bannerMarker + key;
+  return officialRef(key);
 }
 export function officialSrcSet(src) {
   const key = keyFor(src);
   const item = key && Object.prototype.hasOwnProperty.call(index,key) ? index[key] : null;
-  return item?.variants && (!item.bannerOnly || src.startsWith(marker)) ? Object.entries(item.variants).map(([width, file]) => root + file + " " + width + "w").join(", ") : "";
+  return item?.variants && (!item.bannerRoute || src.startsWith(bannerMarker)) ? Object.entries(item.variants).map(([width, file]) => root + file + " " + width + "w").join(", ") : "";
 }
