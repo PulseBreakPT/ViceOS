@@ -30,7 +30,7 @@ export function useStored(key, def) {
   return [value, set];
 }
 
-const PREFS = { spoilers: false, motion: true, platform: "ps5" };
+const PREFS = { spoilers: false, motion: true, platform: "ps5", density: "adaptive" };
 const EMPTY = {};
 const NONE = [];
 
