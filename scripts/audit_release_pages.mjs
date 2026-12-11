@@ -1,5 +1,5 @@
 import { auditNavigation } from "./audit_navigation2.mjs";
-import { measureDensity, summarizeDensity } from "./measure_density.mjs";
+import { auditDensityControls, measureDensity, summarizeDensity } from "./measure_density.mjs";
 // Release gate: inspect every named route of the built site at three viewport
 // sizes. It does not redistribute data, perform mutations or click game actions.
 import { existsSync, statSync } from "node:fs";
@@ -62,6 +62,7 @@ const targets=[...routes,...slugSamples];
 const viewports=[{name:"mobile",width:390,height:844},{name:"tablet",width:820,height:1180},{name:"desktop",width:1440,height:900}];
 const results=[];
 const navigation=[];
+const controls=[];
 const started=performance.now();
 let browser;
 try{
@@ -80,6 +81,13 @@ try{
     }catch(error){
       navigation.push({viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000)});
       console.error("Navigation",viewport.name,error.message);
+      await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
+    }
+    try{
+      controls.push({viewport:viewport.name,passed:true,...await auditDensityControls(page,base)});
+    }catch(error){
+      controls.push({viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000)});
+      console.error("Density controls",viewport.name,error.message);
       await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
     }
     const blockers='[data-testid="data-unavailable"],[data-testid="not-found-page"],[data-testid="detail-not-found"],[data-testid="record-not-found"]';
@@ -144,10 +152,11 @@ try{
   const failed=results.filter(x=>!x.passed);
   const complete=results.length===targets.length*viewports.length;
   const navigationPassed=navigation.length===viewports.length&&navigation.every(x=>x.passed);
+  const controlsPassed=controls.length===viewports.length&&controls.every(x=>x.passed);
   const densitySummary=summarizeDensity(results);
   console.log("Density measurements:",JSON.stringify(densitySummary));
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed,navigation,densitySummary,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed,navigation,controls,densitySummary,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
   console.log("Release routes:",results.length,"/",targets.length*viewports.length,"checks;",failed.length,"failed");
-  if(!complete||failed.length||!navigationPassed)process.exitCode=1;
+  if(!complete||failed.length||!navigationPassed||!controlsPassed)process.exitCode=1;
 }
