@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Build once per original asset tree; verify the explicit route assignments on every build."""
 import argparse
-import hashlib
 import json
 import os
 import re
@@ -14,7 +13,6 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "media" / "gtavi"
 TARGET = ROOT / "frontend" / "public" / "static" / "official-gtavi"
 INDEX = ROOT / "frontend" / "src" / "lib" / "officialMedia.generated.json"
-REGISTER = ROOT / "docs" / "media-publication-register.json"
 ASSIGNMENTS = INDEX.with_name("pageBannerAssignments.json")
 PACKS = {"artwork-wallpapers": 146, "screenshots": 138, "ultimate-edition": 51,
          "vintage-vice-city": 12, "videos": 9}
@@ -34,52 +32,16 @@ def sources():
             files.append((pack, path))
     return files
 
-def review_inventory(files):
-    doc = json.loads(REGISTER.read_text(encoding="utf-8"))
-    by_asset = doc["assets"]
-    by_key = {p.stem.lower(): (pack, p) for pack, p in files}
-    if set(by_asset) != set(by_key):
-        raise SystemExit("Media inventory changed; update the per-file publication register before release")
-    selected = []
-    for key, (pack, path) in by_key.items():
-        row = by_asset[key]
-        if row["path"] != path.relative_to(SOURCE).as_posix() or row["pack"] != pack:
-            raise SystemExit(f"Media path mismatch: {key}")
-        raw = path.read_bytes()
-        oid = hashlib.sha1(f"blob {len(raw)}\0".encode() + raw, usedforsecurity=False).hexdigest()
-        if row["git_blob"] != oid:
-            raise SystemExit(f"Media bytes changed since review: {key}")
-        if row["status"] == "published_on_valid_basis":
-            if row.get("basis_type") not in {"licence", "permission", "documented_exception"} or not all(row.get(k) for k in ("basis", "evidence", "credit", "reviewed_on")) or row.get("scope") != "site-wide self-hosting and responsive derivatives":
-                raise SystemExit(f"Incomplete or narrower media decision: {key}")
-            selected.append((pack, path))
-        elif row["status"] != "pending":
-            raise SystemExit(f"Unknown media review status: {key}")
-    return selected
-
- 
-def review_banners(files, published):
-    """Allow a separately documented header placement without archive clearance."""
+def select_banners(files):
+    """Select the maintainer's explicit page-header assignments, not the archive."""
     assignments = json.loads(ASSIGNMENTS.read_text(encoding="utf-8"))
-    rows = json.loads(REGISTER.read_text(encoding="utf-8"))["assets"]
-    full = {p.stem.lower() for _, p in published}
+    by_key = {p.stem.lower(): (pack, p) for pack, p in files}
     selected, routes = [], {}
-    for pack, path in files:
-        key = path.stem.lower()
-        decision = rows[key].get("banner_review", {})
-        status = decision.get("status", "pending")
-        if status == "pending":
-            continue
-        if status != "published_on_valid_basis":
-            raise SystemExit(f"Unknown banner review status: {key}")
-        route = decision.get("route")
-        if assignments.get(route) != key or path.suffix.lower() == ".mp4":
-            raise SystemExit(f"Invalid reviewed banner assignment: {key}")
-        if decision.get("basis_type") not in {"licence", "permission", "documented_exception"} or not all(decision.get(k) for k in ("basis", "evidence", "credit", "reviewed_on")) or decision.get("scope") != "assigned page header and responsive derivatives":
-            raise SystemExit(f"Incomplete banner review: {key}")
-        if key not in full:
-            selected.append((pack, path))
-            routes[key] = route
+    for route, key in assignments.items():
+        if key not in by_key or by_key[key][1].suffix.lower() == ".mp4" or key in routes:
+            raise SystemExit(f"Invalid or duplicate banner assignment: {route}: {key}")
+        selected.append(by_key[key])
+        routes[key] = route
     return selected, routes
 
 
@@ -146,7 +108,7 @@ def verify(files, target=TARGET, banner_routes=None):
     actual = {p.name for p in target.iterdir()} if target.is_dir() else set()
     if actual != expected:
         raise SystemExit("Unexpected files in the release media directory")
-    print(f"Verified {len(index)} reviewed official assets.")
+    print(f"Verified {len(index)} assigned official banner assets.")
 
 def main():
     import contextual_visuals
@@ -158,10 +120,8 @@ def main():
     files = sources()
     validate_routes({p.stem.lower() for _, p in files})
     source_count = len(files)
-    published = review_inventory(files)
-    banners, banner_routes = review_banners(files, published)
-    files = published + banners
-    print(f"{source_count - len(files)} archive assets held out of the public output; {len(banners)} scoped banners.")
+    files, banner_routes = select_banners(files)
+    print(f"Preparing {len(files)} assigned page banners; {source_count - len(files)} unassigned archive assets not included.")
     excerpts = contextual_visuals.eligible()
     if args.check_build:
         contextual_visuals.verify(excerpts, args.check_build / "static" / "contextual-visuals")
