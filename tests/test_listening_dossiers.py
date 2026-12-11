@@ -28,7 +28,15 @@ class ListeningDossierTests(unittest.TestCase):
         add_playlist_editorial(rec)
         self.assertEqual(len(rec), 9)
         self.assertEqual(sum(r["count"] for r in load("rockstar_radio_dossiers")), 253)
-        self.assertEqual(len(rec["collectibles/playlist"]["sections"][-1]["blocks"][-1]["items"]),5)
+        playlist = rec["collectibles/playlist"]
+        scans = next(s for s in playlist["sections"] if s["title"] == "The five confirmed scans")
+        self.assertEqual(len(scans["blocks"][-1]["items"]), 5)
+        programme = next(s for s in playlist["sections"] if "Sniper of La Perle" in s["title"])
+        self.assertEqual(programme["blocks"][0]["claim_source"]["url"], CREDITS)
+        self.assertIn("Michaël Brun", programme["blocks"][0]["text"])
+        station = rec["radio", "circoloco-records"]
+        self.assertEqual(sum(s["title"] == "Listen to the single" for s in station["sections"]), 1)
+        self.assertTrue(any("addicted-extended-mix-1" in s["url"] for s in station["sources"]))
         for s in off["radio"]:
             row=rec["radio",s["slug"]]
             self.assertEqual(row["name"],s["name"])
