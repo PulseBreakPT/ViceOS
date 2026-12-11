@@ -47,7 +47,13 @@ export async function measureDensity(page,path){
     },mode);
   }
   try{
-    const comfortable=await measure("comfortable"),compact=await measure("compact");
+    let comfortable=await measure("comfortable"),compact=await measure("compact");
+    // Initial provider responses can settle after the route heading appears.
+    // Repeat the pair once if the DOM changed independently of the CSS.
+    if(comfortable.textLength!==compact.textLength||comfortable.links!==compact.links){
+      await page.waitForTimeout(300);
+      comfortable=await measure("comfortable");compact=await measure("compact");
+    }
     const problems=[];
     if(comfortable.textLength!==compact.textLength||comfortable.links!==compact.links)problems.push("Density mode changed content or link count");
     if(compact.overflow>3)problems.push("Compact mode horizontal overflow");
