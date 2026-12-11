@@ -23,9 +23,6 @@ const TOOLS = [
   ["/favorites", Heart, "Favorites", "Everything you have saved, in one place, without an account."],
 ];
 
-const posterSet = (path) => [640, 960, 1280, 1600, 1920, 2560]
-  .map(width => `${rs(path, width)} ${width}w`).join(", ");
-
 const Hero = ({ off, meta }) => {
   const homeArt = routeBannerArt({path: "/"});
   const total = Object.values(meta.counts).reduce((a, b) => a + b, 0);
@@ -33,21 +30,10 @@ const Hero = ({ off, meta }) => {
   return (
     <section className="premiere" data-testid="home-hero">
       <div className="premiere__stage">
-        <picture data-testid="home-hero-art">
-          {!homeArt && <source media="(min-aspect-ratio: 2/1)" sizes="86vw"
-            srcSet={posterSet("/VI/_next/static/media/poster_full.10y8e6nwjx9t5.jpg")} />}
-          {!homeArt && <source media="(min-aspect-ratio: 6/5)" sizes="86vw"
-            srcSet={posterSet("/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg")} />}
-          <img src={rs(homeArt || off.home.hero, 1024)} sizes="100vw"
-            srcSet={homeArt ? officialSrcSet(homeArt) : posterSet("/VI/_next/static/media/poster_full.02ig6s_80ei58.jpg")}
-            onError={event => {
-              const img = event.currentTarget;
-              if (!img.srcset) return;
-              img.parentElement.querySelectorAll("source").forEach(source => source.removeAttribute("srcset"));
-              img.removeAttribute("srcset");
-            }}
+        {homeArt ? <picture data-testid="home-hero-art">
+          <img src={rs(homeArt, 1024)} sizes="100vw" srcSet={officialSrcSet(homeArt) || undefined}
             alt="Grand Theft Auto VI cover art with Jason and Lucia" fetchPriority="high" />
-        </picture>
+        </picture> : <div className="premiere__brand" data-testid="home-hero-art" aria-hidden="true">VICEOS</div>}
         <div className="premiere__bar" data-testid="home-hero-copy">
           <div>
             <h1>Welcome to Leonida</h1>
@@ -72,7 +58,7 @@ const Hero = ({ off, meta }) => {
           <Link to="/gta6-statistics" className="btn" data-testid="hero-statistics-cta">GTA6 statistics</Link>
         </div>
         <p className="sm mute">{total.toLocaleString()} entries · {meta.pins.toLocaleString()} map pins</p>
-        <ReferenceLink href="https://www.rockstargames.com/VI/" data-testid="home-hero-photo-source">Cover art © Rockstar Games</ReferenceLink>
+        <ReferenceLink href="https://www.rockstargames.com/VI/" data-testid="home-hero-photo-source">{homeArt ? "Cover art © Rockstar Games" : "Official GTA VI artwork · Rockstar Games"}</ReferenceLink>
       </div>
     </section>
   );

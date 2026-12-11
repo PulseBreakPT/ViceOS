@@ -369,3 +369,12 @@
 @media (max-width:380px) { .nav2-bar .mark { font-size:1.55rem; } .nav2-bar > div { gap:.3rem; } .nav2-all-pages { font-size:.8rem; } }
 
 .nav2-directory-section { scroll-margin-top:calc(var(--header-h) + 1rem); }
+
+/* Keep the hero's original space when its archived art is not in this release. */
+.premiere__brand {
+  display:grid;place-items:center;
+  width:min(100%,48rem);min-height:clamp(12rem,40svh,32rem);
+  font-weight:900;font-size:clamp(3.75rem,13vw,9rem);letter-spacing:-.06em;
+  color:#ffe7c0;
+  background:radial-gradient(ellipse at 50% 70%, #59375466, transparent 70%);
+}

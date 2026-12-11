@@ -50,7 +50,8 @@ export const Lightbox = ({ images, index, onIndex, onCloseAutoFocus }) => {
 export const Gallery = ({ images, id = "gallery", cols = "grid-cols-2 lg:grid-cols-3", feature = true }) => {
   const [index, setIndex] = useState(null);
   const imageFocus = useDialogReturnFocus();
-  const list = images.map((im) => (typeof im === "string" ? { src: im, alt: "" } : im));
+  const list = images.map((im) => (typeof im === "string" ? { src: im, alt: "" } : im)).filter(im => rs(im?.src));
+  if (!list.length) return null;
   return (
     <>
       <div className={`grid gap-[calc(var(--u)*3)] ${cols}`} data-testid={id}>

@@ -12,17 +12,18 @@ export const fetcher = (url) => http.get(url).then((r) => r.data);
 export const useApi = (path, opts) =>
   useSWR(path, fetcher, { revalidateOnFocus: false, dedupingInterval: 120000, keepPreviousData: false, errorRetryCount: 2, shouldRetryOnError: error => error?.response?.status !== 404 && error?.response?.status !== 400, ...opts });
 
-const RS = "https://www.rockstargames.com";
+const publicBase = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
 export const rs = (src, w = 1280) => {
   if (typeof src !== "string" || !src.trim()) return null;
-  src=src.trim();
+  src = src.trim();
   const local = localMedia(src, w);
   if (local) return local;
-  if (src.startsWith("viceos-official:")) return null;
-  if (/^https?:\/\//i.test(src)) return src;
-  if (/^[a-z][a-z0-9+.-]*:/i.test(src) || src.startsWith("//")) return null;
-  if (!src.startsWith("/")) src="/"+src;
-  return /\.(svg|mp3|mp4)$/.test(src) ? `${RS}${src}` : `${RS}${src}?akim=1&imdensity=1&imwidth=${w}`;
+  // A credit or a legacy upstream URL does not grant permission to show a file.
+  // Pending URLs remain available as editorial references, not media requests.
+  if (/^\/?static\/illustrations\/(?:gtadb|gtatown|hq)\/[a-z0-9-]+\.(?:svg|webp)$/.test(src)) {
+    return publicBase + "/" + src.replace(/^\//, "");
+  }
+  return null;
 };
 
 export const fmtDate = (iso) =>
