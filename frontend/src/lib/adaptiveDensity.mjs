@@ -13,7 +13,8 @@ export function sectionAnchors(sections,slugify){
   const used=new Set();
   return (sections||[]).map((section,i)=>{
     const base="sheet-content-"+(slugify(section.heading)||"section");
-    const id=used.has(base)?base+"-"+(i+1):base;
+    let id=base,n=i+1;
+    while(used.has(id))id=base+"-"+n++;
     used.add(id);
     return {section,id};
   });
