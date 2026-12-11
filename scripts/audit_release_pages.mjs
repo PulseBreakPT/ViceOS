@@ -1,5 +1,6 @@
 import { auditNavigation } from "./audit_navigation2.mjs";
-// Release gate: inspect every named route of the built site at two viewport
+import { measureDensity, summarizeDensity } from "./measure_density.mjs";
+// Release gate: inspect every named route of the built site at three viewport
 // sizes. It does not redistribute data, perform mutations or click game actions.
 import { existsSync, statSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -46,7 +47,19 @@ for(const route of routes){
   sampled.add(route.entity);
   slugSamples.push({path:route.path+"/"+entry.slug,template:"detail",sample:true});
 }
+// Sample authored sheet dossiers as well as local catalogue dossiers, without
+// copying live provider data or exposing spoiler-only records.
+const pagesFile=resolve(build,"data/pages.json");
+if(existsSync(pagesFile)){
+  const pages=JSON.parse(await readFile(pagesFile,"utf8"));
+  for(const route of routes.filter(r=>r.template==="sheet"&&r.detail&&!r.spoiler)){
+    const doc=pages[route.path];
+    const record=doc?.records?.find(e=>!e.spoiler&&/^[a-z0-9][a-z0-9-]*$/.test(e.slug||""));
+    if(record)slugSamples.push({path:route.path+"/"+record.slug,template:"detail",sample:true});
+  }
+}
 const targets=[...routes,...slugSamples];
+const viewports=[{name:"mobile",width:390,height:844},{name:"tablet",width:820,height:1180},{name:"desktop",width:1440,height:900}];
 const results=[];
 const navigation=[];
 const started=performance.now();
@@ -54,8 +67,8 @@ let browser;
 try{
   browser=await chromium.launch({headless:true,args:["--disable-dev-shm-usage"]});
   // One persistent context per viewport preserves the normal SPA's in-memory cache.
-  await Promise.all([{name:"mobile",width:390,height:844},{name:"desktop",width:1440,height:900}].map(async viewport=>{
-    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block"});
+  await Promise.all(viewports.map(async viewport=>{
+    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block",hasTouch:viewport.name!=="desktop",isMobile:viewport.name==="mobile"});
     await routeFiles(context);
     const page=await context.newPage();
     let errors=[];
@@ -114,6 +127,10 @@ try{
           return [...new Set(list)];
         },{blockers,template:route.template});
         item.issues.push(...issues,...errors);
+        if(!item.issues.length){
+          item.density=await measureDensity(page,path);
+          item.issues.push(...item.density.problems);
+        }
         item.passed=item.issues.length===0;
       }catch(error){item.issues.push(String(error.message).split("\n")[0].slice(0,300),...errors);}
       item.ms=Math.round(performance.now()-start);
@@ -125,10 +142,12 @@ try{
 }finally{
   await browser?.close();
   const failed=results.filter(x=>!x.passed);
-  const complete=results.length===targets.length*2;
-  const navigationPassed=navigation.length===2&&navigation.every(x=>x.passed);
+  const complete=results.length===targets.length*viewports.length;
+  const navigationPassed=navigation.length===viewports.length&&navigation.every(x=>x.passed);
+  const densitySummary=summarizeDensity(results);
+  console.log("Density measurements:",JSON.stringify(densitySummary));
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed,navigation,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*2,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
-  console.log("Release routes:",results.length,"/",targets.length*2,"checks;",failed.length,"failed");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed,navigation,densitySummary,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  console.log("Release routes:",results.length,"/",targets.length*viewports.length,"checks;",failed.length,"failed");
   if(!complete||failed.length||!navigationPassed)process.exitCode=1;
 }
