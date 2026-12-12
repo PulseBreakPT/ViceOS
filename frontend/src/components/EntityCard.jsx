@@ -1,4 +1,4 @@
-import { entityOfficialImage } from "@/lib/officialMedia";
+import { entityCardImage } from "@/lib/officialMedia";
 import { TierBadge } from "@/components/TierBadge";
 import { cheatUnlock } from "@/lib/cheatUnlocks";
 import { Link } from "react-router-dom";
@@ -45,7 +45,7 @@ export function CatalogueCard({ name, image, icon, eyebrow, subtitle, masked = f
 
 export const EntityCard = ({ e, layout }) => {
   const c = cat(e.category);
-  const image = entityOfficialImage(e);
+  const image = entityCardImage(e);
   const L = layout || c.layout;
   const [prefs] = usePrefs();
   const id = `${e.category}-${e.slug}`;
