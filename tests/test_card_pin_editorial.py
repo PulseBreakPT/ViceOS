@@ -207,3 +207,23 @@ class CardPinEditorialTests(unittest.TestCase):
         previous = copy.deepcopy(existing)
         expand_arcade(existing)
         self.assertEqual(existing, previous)
+
+
+class ReadingPairFieldNotesTests(unittest.TestCase):
+    def test_paired_racks_use_existing_stores_and_individual_titles(self):
+        from leisure_guides import BOOKS, reading_records
+        base, pins, _, _ = catalog.base_entities(include_legacy=False)
+        docs = {}
+        reading_records(docs, base)
+        magazine = docs[("collectibles", "magazine")]
+        section = next(s for s in magazine["sections"] if s["title"] == "Two more magazine racks with paired titles")
+        self.assertEqual(section["blocks"][0]["claim_source"]["url"], BOOKS)
+        markers = {p["id"]: p for p in pins}
+        stores = section["blocks"][1]["items"]
+        self.assertFalse(section["blocks"][1]["track"])
+        self.assertEqual([x["map_pin"] for x in stores], ["convenience-store-003", "convenience-store-069"])
+        self.assertEqual([markers[x["map_pin"]]["name"] for x in stores], ["Xero Food Mart - Southside", "Eager Beaver Express"])
+        self.assertTrue(all(markers[x["map_pin"]]["kind"] == "store" for x in stores))
+        self.assertIn("Driveshaft and Pêche", stores[0]["text"])
+        self.assertIn("11:59 and Foiled", stores[1]["text"])
+        self.assertEqual(magazine["metrics"], [["27", "regular reading titles"], ["30", "unique reads for completion"]])
