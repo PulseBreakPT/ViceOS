@@ -188,7 +188,16 @@ async function auditHomeVisuals(page) {
   }
 }
 
-const viewports=[{name:"mobile",width:390,height:844},{name:"tablet",width:820,height:1180},{name:"desktop",width:1440,height:900}];
+const viewports=[
+  {name:"mobile-small",width:320,height:640,hasTouch:true},
+  {name:"mobile",width:390,height:844,hasTouch:true},
+  {name:"mobile-landscape",width:844,height:390,hasTouch:true},
+  {name:"tablet",width:820,height:1180,hasTouch:true},
+  {name:"desktop",width:1440,height:900},
+  {name:"tv-1080p",width:1920,height:1080,hasTouch:true,tv:true},
+  {name:"tv-4k",width:3840,height:2160,hasTouch:true,tv:true}
+];
+const previewRoutes=new Set(["/","/guides","/map","/garage/compare","/more/characters","/track"]);
 const results=[];
 const navigation=[];
 const controls=[];
@@ -198,13 +207,22 @@ try{
   browser=await chromium.launch({headless:true,args:["--disable-dev-shm-usage"]});
   // One persistent context per viewport preserves the normal SPA's in-memory cache.
   await Promise.all(viewports.map(async viewport=>{
-    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block"});
+    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block",hasTouch:Boolean(viewport.hasTouch)});
     await routeFiles(context);
     const page=await context.newPage();
     let errors=[];
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
     try {
       const counts=await auditNavigation(page,base,routes);
+      if(viewport.tv){
+        await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
+        const search=page.getByTestId("header-search-button");
+        await search.waitFor({state:"visible",timeout:20000});
+        await search.focus();
+        await page.keyboard.press("ArrowRight");
+        if(await search.evaluate(node=>document.activeElement===node))throw Error("TV directional focus did not move from header search");
+        counts.televisionDirectionalFocus=true;
+      }
       navigation.push({viewport:viewport.name,passed:true,...counts});
       console.log("Navigation",viewport.name,JSON.stringify(counts));
     }catch(error){
@@ -237,6 +255,12 @@ try{
           if(template==="catalog"&&/Loading/i.test(wrapper.querySelector('[data-testid="catalog-result-count"]')?.textContent||"Loading"))return false;
           return true;
         },{path,blockers,template:route.template},{timeout:20000});
+        if(previewRoutes.has(path)){
+          const folder=resolve(dirname(report),"responsive-preview",viewport.name);
+          await mkdir(folder,{recursive:true});
+          await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+          await page.screenshot({path:resolve(folder,(path==="/"?"home":path.slice(1).replaceAll("/","-"))+".png"),animations:"disabled",scale:"css"});
+        }
         await auditContextualVisual(page,path);
         if(path==="/") await auditHomeVisuals(page);
         const issues=await page.evaluate(({blockers,template})=>{

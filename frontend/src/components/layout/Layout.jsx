@@ -1,3 +1,4 @@
+import { useTelevisionNavigation } from "@/hooks/useTelevisionNavigation";
 import { pagePolicy } from "@/lib/sssIntelligence.mjs";
 import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -25,6 +26,7 @@ const Fallback = () => (
 );
 
 export const Layout = ({ children }) => {
+  useTelevisionNavigation();
   const [menu, setMenu] = useState(false);
   const [menuGroup, setMenuGroup] = useState(null);
   const [search, setSearch] = useState(false);

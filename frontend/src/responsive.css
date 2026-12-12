@@ -1,0 +1,111 @@
+/* Adaptive layout: preserve the original spacing and artwork. */
+#main, #main > [data-resolved-path],
+#main :is(.grid-auto, .vehicle-grid, .text-catalogue, .grid) > *,
+#main .field > *, .nav2-layout > * {
+  min-inline-size: 0;
+}
+#main :is(.grid-auto, .vehicle-grid, .text-catalogue, .card, .field, .hit),
+#main :is(.input, .select), .search__input {
+  max-inline-size: 100%;
+}
+#main :is(.field dd, .card__body, .vehicle-card__body, .head__lead, .prose, .hit) {
+  overflow-wrap: anywhere;
+}
+#main :is(.prose, .card__body) :is(pre, table) {
+  max-inline-size: 100%;
+}
+#main .prose pre { overflow-x: auto; }
+#main .prose table { display: block; overflow-x: auto; }
+#main [data-testid="compare-grid"] { max-inline-size: 100%; }
+#main [data-testid="compare-page"] .min-w-\[14rem\],
+#main [data-testid="catalog-page"] .min-w-\[13rem\] {
+  min-inline-size: min(100%, 14rem);
+}
+.character-editorial.wrap {
+  width: min(100%, 1120px);
+  max-width: none;
+  padding-inline: min(var(--pad), 100px);
+}
+#main .character-editorial__body { width: 100%; }
+#main :is(.body, .prose, .text-catalogue-row__text) { min-inline-size: 0; }
+#main :is(a, button, input, select, textarea, summary):focus-visible,
+.header :is(a, button):focus-visible,
+.menu :is(a, button, summary):focus-visible,
+.search :is(a, button, input):focus-visible,
+.rail-nav :is(a, button):focus-visible {
+  outline: 2px solid var(--accent-1);
+  outline-offset: 3px;
+  scroll-margin-block: calc(var(--header-h) + 1rem) 2rem;
+}
+@media (max-width: 1023px) {
+  .wrap { padding-inline: max(var(--pad), env(safe-area-inset-left, 0px)) max(var(--pad), env(safe-area-inset-right, 0px)); }
+  .header.wrap { padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+  .menu, .search { overscroll-behavior: contain; }
+  .character-editorial.wrap { padding-inline: max(var(--gutter), env(safe-area-inset-left, 0px)) max(var(--gutter), env(safe-area-inset-right, 0px)); }
+}
+@media (max-width: 480px) {
+  #main [data-testid="compare-page"] .min-w-\[14rem\],
+  #main [data-testid="catalog-page"] .min-w-\[13rem\] { flex-basis: 100%; max-inline-size: 100%; }
+  #main .text-catalogue-row { grid-template-columns: minmax(0, 1fr) auto; }
+  #main .text-catalogue-row__actions { flex-wrap: wrap; justify-content: flex-end; }
+  #main .field { gap: max(.75rem, calc(var(--u) * 3)); }
+  #main .field dt { flex: 0 1 45%; }
+  #main .field dd { flex: 1 1 0; }
+  .nav2-bar { flex-wrap: wrap; height: auto; min-height: var(--header-h); gap: .75rem; }
+  .nav2-bar > div { min-inline-size: 0; flex-wrap: wrap; }
+  .search__input { font-size: max(16px, var(--fs-sm)); }
+}
+@media (max-width: 359px) {
+  #main .head__title, #main [data-testid="detail-title"] { font-size: min(var(--fs-d1), 3rem); }
+  #main .vehicle-grid { grid-template-columns: minmax(0, 1fr); }
+  .header .mark { font-size: min(calc(var(--u) * 9), 1.8rem); }
+}
+@media (pointer: coarse) {
+  .header :is(.icon-btn, .burger), .menu .icon-btn, .search .icon-btn,
+  .map__zoom .icon-btn { min-width: 44px; min-height: 44px; }
+  #main :is(.btn, .choice-picker__trigger, .input) { min-height: 44px; }
+  #main .input, .search__input { font-size: max(16px, var(--fs-sm)); }
+}
+@media (orientation: landscape) and (max-height: 540px) {
+  .map__tools { left: max(var(--gutter), env(safe-area-inset-left, 0px)); right: max(var(--gutter), env(safe-area-inset-right, 0px)); }
+  .map__panel, .map__info, .map__results { overscroll-behavior: contain; }
+  .map__info { bottom: max(1rem, env(safe-area-inset-bottom, 0px)); }
+  .menu__bar { min-height: 56px; }
+  .choice-picker__menu { max-height: min(22rem, var(--radix-select-content-available-height)); }
+}
+@media (min-width: 2560px) and (min-height: 900px) {
+  :root {
+    --u: clamp(5px, .19vw, 7px);
+    --maxw: clamp(1920px, 76vw, 2900px);
+  }
+  .character-editorial.wrap { width: min(100%, 1500px); }
+  .character-editorial__body { max-width: min(100%, 70ch); }
+  #main .vehicle-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+  .search__input { font-size: var(--fs-h3); }
+}
+/* A remote-first, ten-foot interface when the viewport and input indicate a TV.
+   Width alone does not classify an ordinary desktop as a television. */
+@media (min-width: 1800px) and (min-height: 900px) and (hover: none) {
+  :root {
+    --u: clamp(5px, .23vw, 7px);
+    --gutter: max(calc(var(--u) * 22), 5vw);
+    --maxw: clamp(1640px, 88vw, 2900px);
+    --fs-body: max(22px, calc(var(--u) * 4.3));
+    --fs-sm: max(19px, calc(var(--u) * 3.65));
+    --fs-xs: max(17px, calc(var(--u) * 3.15));
+  }
+  .header.wrap { padding-inline: var(--gutter); }
+  .nav2-links > li > a > span:first-child { font-size: var(--fs-sm); }
+  .nav2-root .menu-nav > ul > li > :is(a, button) { font-size: var(--fs-h2); }
+  :is(.header, .menu, .search, #main) :is(a, button, input, select, summary):focus-visible {
+    outline-width: 4px;
+    outline-offset: 5px;
+  }
+  #main :is(.btn, .choice-picker__trigger), .menu .nav2-links a { min-height: 56px; }
+  .rail-nav { left: max(1.25rem, env(safe-area-inset-left, 0px)); }
+  .rail-nav :is(a, button) { width: 3rem; height: 3rem; }
+  .character-editorial__body section > p { font-size: var(--fs-body); }
+}
+@media (forced-colors: active) {
+  :is(#main, .header, .menu, .search, .rail-nav) :is(a, button, input, select, summary):focus-visible { outline-color: Highlight; }
+}

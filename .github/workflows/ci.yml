@@ -116,7 +116,15 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/sss-browser" --no-audit --no-fund --save-exact playwright@1.56.1
           "$RUNNER_TEMP/sss-browser/node_modules/.bin/playwright" install --with-deps chromium
-      - name: Validate PR on mobile tablet and desktop
+      - name: Validate PR on mobile, tablet, desktop and TV
         if: github.event_name == 'pull_request'
         working-directory: .
         run: node scripts/audit_release_pages.mjs frontend/build "$RUNNER_TEMP/sss-release-routes.json" "$RUNNER_TEMP/sss-browser/node_modules/playwright"
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event_name == 'pull_request'
+        with:
+          name: responsive-preview-and-audit
+          path: |
+            ${{ runner.temp }}/sss-release-routes.json
+            ${{ runner.temp }}/responsive-preview/
+          if-no-files-found: warn
