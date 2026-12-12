@@ -14,10 +14,19 @@ SOURCES = {
     "Stock Car": POWERPYX + "gta-6-stock-car-standout-vehicle-locations/",
     "Throwback": POWERPYX + "gta-6-throwback-standout-vehicle-locations/",
     "DriveShaft Famous": POWERPYX + "gta-6-driveshaft-famous-standout-vehicle-locations/",
+    "Clout Chaser": POWERPYX + "gta-6-clout-chaser-standout-vehicle-locations/",
+    "Law & Order": POWERPYX + "gta-6-law-order-standout-vehicle-locations/",
+    "Ultra-Luxe": POWERPYX + "gta-6-ultra-luxe-standout-vehicle-locations/",
 }
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 SUPPORT = {
+    "atlantic-volatus": {"https://gtatown.com/garage/vehicles/atlantic-volatus": "GTA Town · Airport variant cross-check"},
+    "dantes-vitello": {GTABASE + "dantes-vitello": "GTABase · Variant cross-check"},
+    "dolce-vita-rsx": {"https://gtatown.com/garage/vehicles/dolce-vita-rsx": "GTA Town · Garage cross-check"},
+    "dragonfly-volatus": {"https://gtatown.com/garage/vehicles/dragonfly-volatus": "GTA Town · Rooftop variant cross-check"},
+    "honeycomb-emerus": {"https://gtatown.com/garage/vehicles/honeycomb-emerus": "GTA Town · Rental location cross-check"},
+    "narcos-cavalcade": {"https://gtatown.com/garage/vehicles/narcos-cavalcade": "GTA Town · Downtown car park cross-check"},
     "driveshaft-banshee": {GTABASE + "driveshaft-banshee": "GTABase · Hamlet cross-check"},
     "status-rsx": {GTABASE + "status-rsx": "GTABase · Recovery truck cross-check"},
     "love-fist-shamal": {"https://gtatown.com/garage/vehicles/love-fist-shamal": "GTA Town · Hangar cross-check"},

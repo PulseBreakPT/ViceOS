@@ -1372,5 +1372,557 @@
     },
     "group": "DriveShaft Famous",
     "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "booty-bang-cavalcade",
+    "name": "Booty Bang Cavalcade",
+    "section": {
+      "title": "Check beside the Peacock Bay villa",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The guide puts the Cavalcade at the right side of a villa in Peacock Bay. Look outside before checking garages; the same branding also appears on a separate Nimbus aircraft.",
+          "claim_source": {
+            "name": "PowerPyx · Clout Chaser playthrough",
+            "url": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+            "locus": "Booty Bang Cavalcade",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Booty Bang Cavalcade",
+      "url": "https://gtatown.com/garage/vehicles/booty-bang-cavalcade"
+    },
+    "group": "Clout Chaser",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "booty-bang-nimbus",
+    "name": "Booty Bang Nimbus",
+    "section": {
+      "title": "Start with the northern airport hangar",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Head to the north side of Vice City International Airport and look for the black branded jet inside a hangar. This is the Nimbus, not the Love Fist Shamal found in the airport area.",
+          "claim_source": {
+            "name": "PowerPyx · Clout Chaser playthrough",
+            "url": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+            "locus": "Booty Bang Nimbus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Booty Bang Nimbus",
+      "url": "https://gtatown.com/garage/vehicles/booty-bang-nimbus"
+    },
+    "group": "Clout Chaser",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "copperheads-gauntlet",
+    "name": "Copperheads Gauntlet",
+    "section": {
+      "title": "Look for the garage on Ambrosia’s east side",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reported pickup is a blue muscle car with yellow stripes in a locked residential garage. Search eastern Ambrosia for the variant rather than a racing Gauntlet around the track.",
+          "claim_source": {
+            "name": "PowerPyx · Clout Chaser playthrough",
+            "url": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+            "locus": "Copperheads Gauntlet",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Copperheads Gauntlet",
+      "url": "https://gtatown.com/garage/vehicles/copperheads-gauntlet"
+    },
+    "group": "Clout Chaser",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "dwnplys-schutzen",
+    "name": "DWNPLY's Schutzen",
+    "section": {
+      "title": "Start outside the Stockyard Pay ’n’ Spray",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the street outside Stockyard’s Pay ’n’ Spray. The reported car is pink and parked outside, not inside a service bay. Confirm the full variant name on the scan.",
+          "claim_source": {
+            "name": "PowerPyx · Clout Chaser playthrough",
+            "url": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+            "locus": "DWNPLY's Schutzen",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DWNPLY's Schutzen",
+      "url": "https://gtatown.com/garage/vehicles/dwnplys-schutzen"
+    },
+    "group": "Clout Chaser",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "jackals-caracara",
+    "name": "Jackals Caracara",
+    "section": {
+      "title": "Check inside the Capri running track",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Capri, look in the middle of the running track for the Caracara pickup. The Jackals name also belongs to a dirt-bike variant elsewhere, so distinguish the pickup from the Sanchez.",
+          "claim_source": {
+            "name": "PowerPyx · Clout Chaser playthrough",
+            "url": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+            "locus": "Jackals Caracara",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Jackals Caracara",
+      "url": "https://gtatown.com/garage/vehicles/jackals-caracara"
+    },
+    "group": "Clout Chaser",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "jackals-sanchez",
+    "name": "Jackals Sanchez",
+    "section": {
+      "title": "Use the Motocross Stunt Run entrance as a landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Waning Sands, look near the Motocross Stunt Run entrance for the black-and-orange bike. That entrance is the reference point, not a reported requirement to complete the event.",
+          "claim_source": {
+            "name": "PowerPyx · Clout Chaser playthrough",
+            "url": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+            "locus": "Jackals Sanchez",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Jackals Sanchez",
+      "url": "https://gtatown.com/garage/vehicles/jackals-sanchez"
+    },
+    "group": "Clout Chaser",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "narcos-cavalcade",
+    "name": "Narcos Cavalcade",
+    "section": {
+      "title": "Check VIP 03 on the lowest arena parking level",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Downtown arena car park, descend to the lowest level and look for VIP bay 03 near the northeast corner. The team decal helps distinguish this Cavalcade from the standard model.",
+          "claim_source": {
+            "name": "PowerPyx · Clout Chaser playthrough",
+            "url": "https://www.powerpyx.com/gta-6-clout-chaser-standout-vehicle-locations/",
+            "locus": "Narcos Cavalcade",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Narcos Cavalcade",
+      "url": "https://gtatown.com/garage/vehicles/narcos-cavalcade"
+    },
+    "group": "Clout Chaser",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/narcos-cavalcade"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "alpha-bison",
+    "name": "Alpha Bison",
+    "section": {
+      "title": "Look inside the Moreau police garage in-game",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The recorded variant is the dark truck inside the garage at Moreau. The gold-marked vehicles visible outdoors are not the Alpha Bison from the Law & Order set.",
+          "claim_source": {
+            "name": "PowerPyx · Law & Order playthrough",
+            "url": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+            "locus": "Alpha Bison",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Alpha Bison",
+      "url": "https://gtatown.com/garage/vehicles/alpha-bison"
+    },
+    "group": "Law & Order",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "cold-case-l35p",
+    "name": "Cold Case L35P",
+    "section": {
+      "title": "Check the wetlands south of Watson Bay",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Search the wetlands south of Watson Bay from the water. The guide documents a police boat here, not a road vehicle or a pickup in the town centre.",
+          "claim_source": {
+            "name": "PowerPyx · Law & Order playthrough",
+            "url": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+            "locus": "Cold Case L35P",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Cold Case L35P",
+      "url": "https://gtatown.com/garage/vehicles/cold-case-l35p"
+    },
+    "group": "Law & Order",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "enforcer-coquette",
+    "name": "Enforcer Coquette",
+    "section": {
+      "title": "Look for the display plinth in Capri",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reported vehicle is on the circular display plinth outside the Capri police department in the game. PowerPyx lists the in-game Key Cloner for taking it.",
+          "claim_source": {
+            "name": "PowerPyx · Law & Order playthrough",
+            "url": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+            "locus": "Enforcer Coquette",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Enforcer Coquette",
+      "url": "https://gtatown.com/garage/vehicles/enforcer-coquette"
+    },
+    "group": "Law & Order",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "valiant-tempesta",
+    "name": "Valiant Tempesta",
+    "section": {
+      "title": "Identify the police-livery car in Washington Beach",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx reports this variant among in-game police vehicles at a Washington Beach parade. Look for the black-and-white supercar and distinguish it from ordinary Tempesta traffic.",
+          "claim_source": {
+            "name": "PowerPyx · Law & Order playthrough",
+            "url": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+            "locus": "Valiant Tempesta",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Valiant Tempesta",
+      "url": "https://gtatown.com/garage/vehicles/valiant-tempesta"
+    },
+    "group": "Law & Order",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "atlantic-volatus",
+    "name": "Atlantic Volatus",
+    "section": {
+      "title": "Use the northeast airport hangar",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start in the northeast hangar area at Vice City International Airport. Look for blue-and-white camouflage; the green rooftop Volatus belongs to a different entry.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Atlantic Volatus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Atlantic Volatus",
+      "url": "https://gtatown.com/garage/vehicles/atlantic-volatus"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/atlantic-volatus"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "dantes-vitello",
+    "name": "Dante's Vitello",
+    "section": {
+      "title": "Look inside the Starfish Island mansion garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the enclosed mansion garage on Starfish Island for the green-and-yellow Vitello. The Dubsta pickup is a separate outdoor lead.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Dante's Vitello",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Dante's Vitello",
+      "url": "https://gtatown.com/garage/vehicles/dantes-vitello"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/dantes-vitello"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "dolce-vita-rsx",
+    "name": "Dolce Vita RSX",
+    "section": {
+      "title": "Check a Vespucci Island mansion garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the black-and-red RSX at a mansion on Vespucci Island. Reports agree on the garage but differ on access, so do not assume it opens on every visit.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Dolce Vita RSX",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Dolce Vita RSX",
+      "url": "https://gtatown.com/garage/vehicles/dolce-vita-rsx"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/dolce-vita-rsx"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "dragonfly-volatus",
+    "name": "Dragonfly Volatus",
+    "section": {
+      "title": "Go above street level in Downtown",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the green Volatus on a Downtown rooftop landing pad, not at the airport hangar. The airport camouflage belongs to the Atlantic variant.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Dragonfly Volatus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Dragonfly Volatus",
+      "url": "https://gtatown.com/garage/vehicles/dragonfly-volatus"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/dragonfly-volatus"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "fatstaks-dubsta",
+    "name": "Fatstaks Dubsta",
+    "section": {
+      "title": "Look outdoors on Starfish Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The black Dubsta is reported outside a Starfish Island mansion. Scan the parked SUV before spending time looking behind closed garage doors.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Fatstaks Dubsta",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Fatstaks Dubsta",
+      "url": "https://gtatown.com/garage/vehicles/fatstaks-dubsta"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "honeycomb-emerus",
+    "name": "Honeycomb Emerus",
+    "section": {
+      "title": "Use the yellow tent at Dolos as a landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Crosstown, check the lot at Dolos Exotic Car Rental. The black-and-yellow car is reported beside a yellow tent; the purple Emerus is an unrelated pickup.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Honeycomb Emerus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Honeycomb Emerus",
+      "url": "https://gtatown.com/garage/vehicles/honeycomb-emerus"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/honeycomb-emerus"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "mosaic-dibnah",
+    "name": "Mosaic Dibnah",
+    "section": {
+      "title": "Check the southern docks at Dalton Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Approach the south side of Dalton Island from the water. Check the docked boats for the Mosaic Dibnah rather than looking for a road pickup.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Mosaic Dibnah",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Mosaic Dibnah",
+      "url": "https://gtatown.com/garage/vehicles/mosaic-dibnah"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "purple-drank-emerus",
+    "name": "Purple Drank Emerus",
+    "section": {
+      "title": "Check the blue container on Waxman Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Chatfield Storage & Logistics in the game, look for a purple car within a blue container. Keep it separate from the open-lot Honeycomb.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Purple Drank Emerus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Purple Drank Emerus",
+      "url": "https://gtatown.com/garage/vehicles/purple-drank-emerus"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "royal-ruby-emerus",
+    "name": "Royal Ruby Emerus",
+    "section": {
+      "title": "Look in the mansion parking spot on Vespucci",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The field guide places this red Emerus in a parking spot at the Vespucci Mansion operation. Confirm the full scan rather than counting a nearby RSX.",
+          "claim_source": {
+            "name": "PowerPyx · Ultra-Luxe playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+            "locus": "Royal Ruby Emerus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Royal Ruby Emerus",
+      "url": "https://gtatown.com/garage/vehicles/royal-ruby-emerus"
+    },
+    "group": "Ultra-Luxe",
+    "corroborating_sources": []
   }
 ]
