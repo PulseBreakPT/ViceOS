@@ -1,0 +1,46 @@
+{
+  "home": {
+    "media": "official_cover_art_portrait",
+    "characters": "jason_and_lucia_02_portrait",
+    "leonida": "vice_city_07",
+    "synopsis": "jason_and_lucia_01_landscape",
+    "map": "leonida_map_poster"
+  },
+  "entities": {
+    "characters": {
+      "jason-duval": "jason_duval_03",
+      "lucia-caminos": "lucia_caminos_03",
+      "cal-hampton": "cal_hampton_portrait",
+      "brian-heder": "brian_heder_portrait",
+      "boobie-ike": "boobie_ike_portrait",
+      "drequan-priest": "drequan_priest_portrait",
+      "raul-bautista": "raul_bautista_portrait",
+      "real-dimez": "real_dimez_portrait"
+    },
+    "locations": {
+      "vice-city": "vice_city_01",
+      "leonida-keys": "leonida_keys_02",
+      "grassrivers": "grassrivers_06",
+      "ambrosia": "ambrosia_01",
+      "port-gellhorn": "port_gellhorn_02",
+      "mount-kalaga-national-park": "mount_kalaga_national_park_01"
+    },
+    "vehicles": {
+      "grotti-cheetah-95": "ultimate_edition_grotti_cheetah_01",
+      "vapid-dominator-buggy-67": "ultimate_edition_vapid_buggy_01",
+      "vapid-stanier-55": "vintage_vice_city_pack_vapid_stanier_02",
+      "dinka-enduro-72": "ultimate_edition_safehouse_vehicles_02",
+      "crest-kayak": "ultimate_edition_safehouse_vehicles_03",
+      "shitzu-squalo": "ultimate_edition_squalo_01",
+      "vapid-ganado-70": "ultimate_edition_vapid_ganado_retro_build_01"
+    },
+    "shops": {
+      "rideout-customs-vehicle-mod-shop-001": "ultimate_edition_rideout_customs_03",
+      "sara-s-unisex-salon-haircut-001": "ultimate_edition_saras_salon_02",
+      "electric-fang-tattoo-tattoo-001": "ultimate_edition_electric_fang_01"
+    },
+    "clothing": {
+      "stock-305-clothing-001": "ultimate_edition_stock_305_01"
+    }
+  }
+}
