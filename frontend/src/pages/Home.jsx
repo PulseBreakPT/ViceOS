@@ -1,6 +1,6 @@
 import { navigationModel } from "@/lib/navigation2.mjs";
 import { usePrefs } from "@/lib/store";
-import { routeBannerArt, officialSrcSet, homeCardArt } from "@/lib/officialMedia";
+import { routeBannerArt, officialSrcSet, homeCardArt, entityCardImage } from "@/lib/officialMedia";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronDown, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
@@ -13,6 +13,7 @@ import { EntityCard } from "@/components/EntityCard";
 import { CountUp, Img, Rail, Reveal, SectionHead } from "@/components/kit";
 
 const GROUPS = ["Database", "World", "Story", "Guides", "Media"];
+const featuredWithArt = (items, limit) => [...items].sort((a, b) => Number(Boolean(entityCardImage(b))) - Number(Boolean(entityCardImage(a)))).slice(0, limit);
 const TOOLS = [
   ["/gta6-statistics", BarChart3, "GTA6 statistics", "Explore game-wide counts, catalogue estimates and technical assets."],
   ["/garage/compare", Scale, "Compare", "Put two or three vehicles or weapons side by side, stat by stat."],
@@ -268,7 +269,7 @@ export default function Home() {
   const m = useManifest();
   const { data: off } = useApi("/official");
   const { data: meta } = useApi("/meta");
-  const { data: chars } = useApi("/catalog/characters?limit=8");
+  const { data: chars } = useApi("/catalog/characters?limit=100");
   const { data: regions } = useApi("/catalog/locations?f=type:Region&limit=6");
   if (!off || !meta || !m) return <div className="wrap page-head pb-24" data-testid="home-loading"><div className="skeleton h-[70vh]" /></div>;
   return (
@@ -279,7 +280,7 @@ export default function Home() {
       {chars && (
         <section className="section">
           <Rail title="Characters" count={chars.total} to="/more/characters" id="home-characters">
-            {chars.items.map((e) => <EntityCard key={e.slug} e={e} />)}
+            {featuredWithArt(chars.items, 8).map((e) => <EntityCard key={e.slug} e={e} />)}
           </Rail>
         </section>
       )}
