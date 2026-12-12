@@ -76,6 +76,14 @@ def add_request_dossier_notes(dossiers, rows=None):
                 "vehicles/gallivanter-baller-st-d"} else
             ["rare"] if r["source"] == "wyman" else [])]
         section = {"title":r["title"], "blocks":[{"t":"p", "text":r["note"], "claim_source":source}]}
+        if key == "vehicles/piccia-furia":
+            follow_up = {"name": "GamesRadar+ · Piccia Furia gameplay guide",
+                         "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-piccia-furia/",
+                         "status": "reported", "checked": "2026-12-12",
+                         "locus": "Piccia Furia locations and Randy delivery eligibility"}
+            section["blocks"].append({"t": "p", "claim_source": follow_up,
+                "text": "For a regular Furia, GamesRadar recommends revisiting the Nine1Nine valet after dark if it is empty. The outlet found Dragon Gate in north Vice Beach and Big Cat on Starfish Island. It reports that either special version can fulfil an active Randy request. Scan a special car first if you want its collection entry; a scan and handing the car to Randy are separate actions."})
+            more.append({k: follow_up[k] for k in ("name", "url")})
         if not any(s["title"] == r["title"] for s in record["sections"]):
             pending.append((record,section,[source,*more]))
     for record, section, sources in pending:
