@@ -239,6 +239,34 @@ function captureResponsivePreview(page, viewport, path, output){
   previewQueue=operation.catch(()=>{});
   return operation;
 }
+// Compare the previous Chromium shell capture with a fresh, isolated full
+// Chromium headless process. No CSS or site setting differs between them.
+let preview4k=null;
+async function compareGuides4kRenderer(){
+  const viewport=viewports.find(item=>item.name==="tv-4k");
+  const independent=await chromium.launch({channel:"chromium",headless:true,args:["--disable-dev-shm-usage"]});
+  try{
+    const context=await independent.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block",hasTouch:true});
+    await routeFiles(context);
+    const page=await context.newPage();
+    const folder=resolve(dirname(report),"responsive-preview",viewport.name);
+    await mkdir(folder,{recursive:true});
+    await page.goto(base+"#/guides",{waitUntil:"domcontentloaded",timeout:20000});
+    const output=resolve(folder,"guides-chromium-full.png");
+    await captureResponsivePreview(page,viewport,"/guides",output);
+    const observed=await page.evaluate(()=>{
+      const selector='[data-testid="page-title"],[data-testid="catalog-search-input"],[data-testid="guide-topic-select"],[data-testid="catalog-sort-select"]';
+      const controls=[...document.querySelectorAll(selector)].map(node=>{
+        const box=node.getBoundingClientRect();
+        const hit=document.elementFromPoint(box.x+box.width/2,box.y+box.height/2);
+        return {id:node.dataset.testid,visible:box.width>0&&box.height>0&&box.left>=0&&box.top>=0&&box.right<=innerWidth&&box.bottom<=innerHeight&&Boolean(hit&&node.contains(hit))};
+      });
+      return {viewport:[innerWidth,innerHeight],touchMode:matchMedia("(min-width: 1800px) and (min-height: 900px) and (hover: none)").matches,controls};
+    });
+    const pass=observed.viewport[0]===3840&&observed.viewport[1]===2160&&observed.touchMode&&observed.controls.length===4&&observed.controls.every(item=>item.visible);
+    return {passed:pass,renderer:"full-chromium-headless",screenshots:["guides.png","guides-chromium-full.png"],...observed};
+  }finally{await independent.close();}
+}
 const results=[];
 const navigation=[];
 const controls=[];
@@ -338,14 +366,22 @@ try{
     }
     await context.close();
   }));
+  if(process.env.VICEOS_COMPARE_4K_RENDERER==="1"){
+    await browser.close();
+    browser=null;
+    try{preview4k=await compareGuides4kRenderer();}
+    catch(error){preview4k={passed:false,issue:String(error.message).slice(0,2000)};}
+    console.log("Independent Guides 4K preview",JSON.stringify(preview4k));
+  }
 }finally{
   await browser?.close();
   const failed=results.filter(x=>!x.passed);
   const complete=results.length===targets.length*viewports.length;
   const controlsPassed=controls.length===viewports.length&&controls.every(x=>x.passed);
   const navigationPassed=navigation.length===viewports.length&&navigation.every(x=>x.passed);
+  const previewPassed=process.env.VICEOS_COMPARE_4K_RENDERER!=="1"||preview4k?.passed===true;
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed,navigation,controls,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed&&previewPassed,navigation,controls,preview4k,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
   console.log("Release routes:",results.length,"/",targets.length*viewports.length,"checks;",failed.length,"failed");
-  if(!complete||failed.length||!navigationPassed||!controlsPassed)process.exitCode=1;
+  if(!complete||failed.length||!navigationPassed||!controlsPassed||!previewPassed)process.exitCode=1;
 }
