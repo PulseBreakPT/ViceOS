@@ -3,7 +3,7 @@
   "title": "Industry",
   "summary": "Platform announcements and verified availability updates for Grand Theft Auto VI.",
   "status": "official",
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "sections": [
     {
       "heading": "December 10: GTA VI wins Game of the Year",
@@ -28,6 +28,23 @@
         [
           "Explore the GTA VI soundtrack",
           "/music"
+        ]
+      ]
+    },
+    {
+      "heading": "December 9: GTA VI wins PlayStation’s November fan vote",
+      "status": "official",
+      "body": [
+        "PlayStation announced that Grand Theft Auto VI won its November 2026 Players’ Choice poll. The award reflects votes on PlayStation.Blog for new releases that month; it is separate from both the jury Game of the Year award and The Game Awards’ own Players’ Voice vote."
+      ],
+      "links": [
+        [
+          "PlayStation.Blog: November Players’ Choice result",
+          "https://blog.playstation.com/?p=426083"
+        ],
+        [
+          "What critics said at launch",
+          "/reviews"
         ]
       ]
     },
@@ -66,6 +83,10 @@
     {
       "name": "MeriStation · Ceremony results",
       "url": "https://as.com/meristation/noticias/todos-los-ganadores-en-the-game-awards-2026-goty-y-resto-de-categorias-f202612-n/"
+    },
+    {
+      "name": "PlayStation.Blog · November 2026 Players’ Choice result",
+      "url": "https://blog.playstation.com/?p=426083"
     }
   ],
   "groups": [],
