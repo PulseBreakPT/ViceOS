@@ -62,7 +62,8 @@
       "status": "official",
       "body": [
         "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide.",
-        "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked."
+        "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked.",
+        "On PS5, if GTA VI shows a padlock on the account that owns it, highlight the game, press Options and choose Restore Licence. You can also use Settings › Users and Accounts › Other › Restore Licences. Sony says restoring a licence does not alter saved data. It does not grant a licence to a different account or unlock story rewards."
       ],
       "links": [
         [
@@ -76,6 +77,32 @@
         [
           "Rockstar: official console error-code help",
           "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
+        ],
+        [
+          "PlayStation Portugal · Restore PS5 licences",
+          "https://www.playstation.com/pt-pt/support/games/restore-licences-playstation/"
+        ]
+      ]
+    },
+    {
+      "heading": "Claim a linked Rockstar account benefit in-game",
+      "status": "official",
+      "body": [
+        "If a Rockstar account benefit is missing, first check that the Rockstar Games account is linked to the console account you are playing on. This is separate from restoring a PlayStation licence or reaching a story milestone for an edition reward.",
+        "In the pause menu, open Store › Rockstar Games Account. Find the benefit and read how to collect it, then return to the game and complete those steps."
+      ],
+      "links": [
+        [
+          "Rockstar Support · Linked account rewards",
+          "https://support.rockstargames.com/articles/2EGwZiqvvS0XkOyCqOg1LZ/claiming-linked-rockstar-games-account-benefits-in-grand-theft-auto-vi"
+        ],
+        [
+          "Rockstar account connections",
+          "https://www.rockstargames.com/account/connections"
+        ],
+        [
+          "ViceOS · Check Ultimate and Vintage rewards",
+          "/editions"
         ]
       ]
     },
@@ -134,6 +161,14 @@
     {
       "name": "Xbox Wire: GTA VI on Samsung Gaming Hub",
       "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+    },
+    {
+      "name": "Rockstar Support · Linked account benefits",
+      "url": "https://support.rockstargames.com/articles/2EGwZiqvvS0XkOyCqOg1LZ/claiming-linked-rockstar-games-account-benefits-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "PlayStation Portugal · Restore licences without changing saved data",
+      "url": "https://www.playstation.com/pt-pt/support/games/restore-licences-playstation/"
     }
   ]
 }

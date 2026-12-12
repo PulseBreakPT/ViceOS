@@ -3,7 +3,7 @@
   "title": "Diagnose Common GTA VI Patch Symptoms",
   "summary": "Compare what you see in the game with the exact problem Rockstar cited, without deleting saves.",
   "status": "official",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "sections": [
     {
       "heading": "Keep the title update separate from the console update",
@@ -93,6 +93,20 @@
       "links": [
         [
           "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
+      "heading": "A mission objective will not advance",
+      "status": "official",
+      "body": [
+        "Check the installed game version before replaying the mission. Rockstar’s December 8 notes distinguish several different symptoms, including a duplicate mission-list entry, a Camera objective that will not register, and an item missing only after a retry.",
+        "Match the stage and symptom with Rockstar’s list. If the same issue persists after an update, keep your latest safe save and note whether it started on the first attempt or after a restart. A listed fix does not establish that every progression bug is resolved."
+      ],
+      "links": [
+        [
+          "Rockstar Support · December 8 mission fixes",
           "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
         ]
       ]
