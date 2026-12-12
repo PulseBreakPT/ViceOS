@@ -735,5 +735,642 @@
       ]
     },
     "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "cereza-manana",
+    "name": "Cereza Manana",
+    "section": {
+      "title": "Start at the Ocean Beach crime-scene marker",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The two Lowriders built from the ’77 Manana have different pickup leads. GTABase and GTA Town put the Cereza at the Ocean Beach crime scene; the Hamlet junkyard is for the Teniente instead. Check the vehicle name before treating a parked Manana as the collectible.",
+          "claim_source": {
+            "name": "GTABase · Mapped variant location",
+            "url": "https://www.gtabase.com/gta-6/vehicles/cereza-manana",
+            "locus": "Cereza Manana",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Cereza Manana",
+      "url": "https://gtatown.com/garage/vehicles/cereza-manana"
+    },
+    "group": "Lowriders",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/cereza-manana"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "seafoam-picador",
+    "name": "Seafoam Picador",
+    "section": {
+      "title": "Check the bend at the top of Level 3",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Ocean Beach multi-storey car park, not the street spaces outside. The field guide finds the blue pickup on the left where the third level rises toward the fourth. It is the Seafoam variant; another Picador or the Cereza crime-scene marker is not a substitute.",
+          "claim_source": {
+            "name": "PowerPyx · Lowriders playthrough",
+            "url": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+            "locus": "Seafoam Picador",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Seafoam Picador",
+      "url": "https://gtatown.com/garage/vehicles/seafoam-picador"
+    },
+    "group": "Lowriders",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/seafoam-picador"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "sunrise-emperor",
+    "name": "Sunrise Emperor",
+    "section": {
+      "title": "Look down the painted alley in Stockyard",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Leave the main road in Stockyard and check the mural-lined alley for a red lowrider. The paint gives you a visual lead, but confirm Sunrise Emperor on the in-game scan rather than counting a regular Emperor.",
+          "claim_source": {
+            "name": "PowerPyx · Lowriders playthrough",
+            "url": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+            "locus": "Sunrise Emperor",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Sunrise Emperor",
+      "url": "https://gtatown.com/garage/vehicles/sunrise-emperor"
+    },
+    "group": "Lowriders",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/sunrise-emperor"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "teniente-manana",
+    "name": "Teniente Manana",
+    "section": {
+      "title": "Start with the southeast junkyard garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Go to the M7 junkyard in Hamlet. Within that in-game operation, the field guide places the car in the southeastern garage, in the same building as the safe. This provides a landmark if you arrive looking for the Manana rather than the safe itself.",
+          "claim_source": {
+            "name": "PowerPyx · Lowriders playthrough",
+            "url": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+            "locus": "Teniente Manana",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Teniente Manana",
+      "url": "https://gtatown.com/garage/vehicles/teniente-manana"
+    },
+    "group": "Lowriders",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/teniente-manana"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "verdant-buccaneer",
+    "name": "Verdant Buccaneer",
+    "section": {
+      "title": "Look for the gold detail at the M7 grow site",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the in-game M7 grow operation in East Lummox County, look for a green muscle car with gold side detailing and an exposed engine. The Buccaneer is one of the valuables at this site; it is not the similarly styled Manana from the Hamlet junkyard.",
+          "claim_source": {
+            "name": "PowerPyx · Lowriders playthrough",
+            "url": "https://www.powerpyx.com/gta-6-lowriders-standout-vehicle-locations/",
+            "locus": "Verdant Buccaneer",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Verdant Buccaneer",
+      "url": "https://gtatown.com/garage/vehicles/verdant-buccaneer"
+    },
+    "group": "Lowriders",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/verdant-buccaneer"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "murica-dominator",
+    "name": "Murica Dominator",
+    "section": {
+      "title": "Search the ground-level containers at Port Vice City",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This variant is in a yellow container at ground level in the port. Bring the in-game Cut-Off Tool. Do not head to the raceway looking for the other Stock Car Dominator.",
+          "claim_source": {
+            "name": "PowerPyx · Stock Car playthrough",
+            "url": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+            "locus": "Murica Dominator",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Murica Dominator",
+      "url": "https://gtatown.com/garage/vehicles/murica-dominator"
+    },
+    "group": "Stock Car",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "battler-picador",
+    "name": "Battler Picador",
+    "section": {
+      "title": "Look for a small garage in southern Kelly County",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The field guide places the black Battler in a small garage in southern Kelly County. It does not give a street address. Check the exact scan rather than counting a Picador found in traffic.",
+          "claim_source": {
+            "name": "PowerPyx · Stock Car playthrough",
+            "url": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+            "locus": "Battler Picador",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Battler Picador",
+      "url": "https://gtatown.com/garage/vehicles/battler-picador"
+    },
+    "group": "Stock Car",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "blue-drake-penumbra",
+    "name": "Blue Drake Penumbra",
+    "section": {
+      "title": "Check two separate raceway leads",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx reports one lead south of Ambrosia Raceway and another inside a yellow container at Gellhorn Raceway, where you will need the in-game Cut-Off Tool. Look for the pink livery despite the variant’s name.",
+          "claim_source": {
+            "name": "PowerPyx · Stock Car playthrough",
+            "url": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+            "locus": "Blue Drake Penumbra",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Blue Drake Penumbra",
+      "url": "https://gtatown.com/garage/vehicles/blue-drake-penumbra"
+    },
+    "group": "Stock Car",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "darkling-dominator",
+    "name": "Darkling Dominator",
+    "section": {
+      "title": "Look inside the raceway’s central garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Darkling is the pink racer with pale stripes in a garage within Gellhorn Raceway. Do not confuse this with the pink Blue Drake Penumbra reported inside a container.",
+          "claim_source": {
+            "name": "PowerPyx · Stock Car playthrough",
+            "url": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+            "locus": "Darkling Dominator",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Darkling Dominator",
+      "url": "https://gtatown.com/garage/vehicles/darkling-dominator"
+    },
+    "group": "Stock Car",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "seaspray-emerus",
+    "name": "Seaspray Emerus",
+    "section": {
+      "title": "Check the villa garage in northern Capri",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Try the brown garage door at a villa in northern Capri. PowerPyx reports another vehicle can occupy the same garage. If it does, recheck after a manual save and reload instead of assuming the wrong car counts.",
+          "claim_source": {
+            "name": "PowerPyx · Stock Car playthrough",
+            "url": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+            "locus": "Seaspray Emerus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Seaspray Emerus",
+      "url": "https://gtatown.com/garage/vehicles/seaspray-emerus"
+    },
+    "group": "Stock Car",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "status-rsx",
+    "name": "Status RSX",
+    "section": {
+      "title": "Check the recovery truck instead of the parking bays",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Kelly County, look on the bed of a stationary truck, not among cars parked at road level. GTABase’s mapped report puts the truck by Gellhorn International Raceway.",
+          "claim_source": {
+            "name": "PowerPyx · Stock Car playthrough",
+            "url": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+            "locus": "Status RSX",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Status RSX",
+      "url": "https://gtatown.com/garage/vehicles/status-rsx"
+    },
+    "group": "Stock Car",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/status-rsx"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "bugstars-burrito",
+    "name": "Bugstars Burrito",
+    "section": {
+      "title": "Look outside the pest-control premises in east Capri",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The blue van is parked in front of the pest-control premises in eastern Capri. The stop is outdoors; you do not need to search nearby villa garages.",
+          "claim_source": {
+            "name": "PowerPyx · Throwback playthrough",
+            "url": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+            "locus": "Bugstars Burrito",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Bugstars Burrito",
+      "url": "https://gtatown.com/garage/vehicles/bugstars-burrito"
+    },
+    "group": "Throwback",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "cuban-hermes",
+    "name": "Cuban Hermes",
+    "section": {
+      "title": "Clear the blocked container at Draper Island’s port",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the southwest port, the red container blocks access to the yellow one. The walkthrough uses nearby heavy in-game machinery to move the obstruction before opening the yellow container with the Cut-Off Tool.",
+          "claim_source": {
+            "name": "PowerPyx · Throwback playthrough",
+            "url": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+            "locus": "Cuban Hermes",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Cuban Hermes",
+      "url": "https://gtatown.com/garage/vehicles/cuban-hermes"
+    },
+    "group": "Throwback",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "love-fist-shamal",
+    "name": "Love Fist Shamal",
+    "section": {
+      "title": "Look for the jet in the northern airport hangar",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the north side of Vice City International Airport. The Shamal is the jet inside the hangar; the Love Fist van in the same building is a separate collection entry.",
+          "claim_source": {
+            "name": "PowerPyx · Throwback playthrough",
+            "url": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+            "locus": "Love Fist Shamal",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Love Fist Shamal",
+      "url": "https://gtatown.com/garage/vehicles/love-fist-shamal"
+    },
+    "group": "Throwback",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/love-fist-shamal"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "love-fist-youga",
+    "name": "Love Fist Youga",
+    "section": {
+      "title": "Scan the van separately when visiting the hangar",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the road-going van in the north airport hangar rather than leaving after finding the jet. Both vehicles share the Love Fist branding, but only the van fills the Youga slot.",
+          "claim_source": {
+            "name": "PowerPyx · Throwback playthrough",
+            "url": "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+            "locus": "Love Fist Youga",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Love Fist Youga",
+      "url": "https://gtatown.com/garage/vehicles/love-fist-youga"
+    },
+    "group": "Throwback",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-journey",
+    "name": "DriveShaft Journey",
+    "section": {
+      "title": "Use the blue house in eastern Watson Bay as a landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the red-and-black camper alongside a blue house on the east side of Watson Bay. It is the Journey, not the set’s smaller Youga van.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Journey",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Journey",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-journey"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-marshall",
+    "name": "DriveShaft Marshall",
+    "section": {
+      "title": "Look outside a house in Port Gellhorn",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx reports this monster truck at a Port Gellhorn residence, rather than inside the nearby raceway. The walkthrough does not identify a street number.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Marshall",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Marshall",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-marshall"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-devanity",
+    "name": "DriveShaft Devanity",
+    "section": {
+      "title": "Look inside a barn in North Leonard County",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Search the barn lead in North Leonard County for the two-tone Devanity. Unlike the driveway finds in this set, this sighting is inside the building.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Devanity",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Devanity",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-devanity"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-banshee",
+    "name": "DriveShaft Banshee",
+    "section": {
+      "title": "Use the scrapyard by Boone Speedway",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Both field references place it in a Hamlet scrapyard beside Boone Speedway. Treat the oval as the landmark rather than relying on inconsistent county labels.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Banshee",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Banshee",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-banshee"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/driveshaft-banshee"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-sovereign",
+    "name": "DriveShaft Sovereign",
+    "section": {
+      "title": "Look across the water north of Capri",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reported pickup is a blue motorcycle outside a house in southern Kelly County, across the river north of Capri. Search that side rather than Capri itself.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Sovereign",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Sovereign",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-sovereign"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-youga",
+    "name": "DriveShaft Youga",
+    "section": {
+      "title": "Check a residential spot near Millport",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In southeastern Lummox County, PowerPyx places the van beside a house at the Millport lead. Confirm the Youga rather than the larger Journey camper.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Youga",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Youga",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-youga"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-gauntlet",
+    "name": "DriveShaft Gauntlet",
+    "section": {
+      "title": "Check beside the house in Grayson",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The walkthrough’s Grayson sighting is beside a home, not on the road. Use the blue and yellow finish and the large exposed engine as visual cues.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Gauntlet",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Gauntlet",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-gauntlet"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "driveshaft-hustler",
+    "name": "DriveShaft Hustler",
+    "section": {
+      "title": "Recheck the east Key Lento villa if the bay is empty",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Try the villa in eastern Key Lento. The walkthrough notes that an empty visit is possible; revisiting or reloading a manual save is a reported retry, not a guarantee.",
+          "claim_source": {
+            "name": "PowerPyx · DriveShaft Famous playthrough",
+            "url": "https://www.powerpyx.com/gta-6-driveshaft-famous-standout-vehicle-locations/",
+            "locus": "DriveShaft Hustler",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DriveShaft Hustler",
+      "url": "https://gtatown.com/garage/vehicles/driveshaft-hustler"
+    },
+    "group": "DriveShaft Famous",
+    "corroborating_sources": []
   }
 ]
