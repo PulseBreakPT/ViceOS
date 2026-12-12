@@ -73,7 +73,11 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 50)
+        self.assertEqual(len(actual), 70)
+        self.assertNotIn("vehicles/diamond-jubilee", actual)
+        self.assertNotIn("vehicles/preziosa-cheetah", actual)
+        self.assertNotIn("vehicles/rainbow-ripple-l20s", actual)
+        self.assertNotIn("vehicles/lacewing-maverick", actual)
         self.assertEqual(len([key for key in actual if key.startswith("vehicles/driveshaft-")]), 8)
         self.assertNotIn("vehicles/burning-cypher", actual)
         self.assertNotIn("vehicles/malibu-zombie-bobber", actual)
