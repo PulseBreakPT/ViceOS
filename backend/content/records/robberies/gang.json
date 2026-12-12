@@ -1,535 +1,93 @@
 {
- "key": "robberies",
- "slug": "gang",
- "name": "Illegal operations",
- "kicker": null,
- "summary": "GTA 6 has 39 illegal operations run by 8 gangs and a few independent crews; clear every one for the 100% line. The richest is La Cascara Motel (Kolt & Associates), worth $21,600 to $47,200.",
- "status": "community",
- "checked": "2026-12-08",
- "source": {
-  "name": "GTA Town",
-  "url": "https://gtatown.com/robberies/illegal-operations",
-  "licence": "Data: GTA Town"
- },
- "metrics": [
-  [
-   "39",
-   "operations"
+  "key": "robberies",
+  "slug": "gang",
+  "name": "Illegal operations",
+  "kicker": "GTA VI · Story Mode",
+  "summary": "How to track gang operations in GTA VI and distinguish the 100% checklist from edition-exclusive content.",
+  "status": "community",
+  "checked": "2026-12-12",
+  "source": {
+    "name": "PowerPyx · Gameplay guide",
+    "url": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Compare checklist count and edition coverage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx lists 39 operations for its completion walkthrough and separates the Illegal Goods Store as an Ultimate Edition bonus. Its playthrough shows two tracked PTT Youngin$ operations in the in-game gang menu, not three. GamesRadar counts 40 locations in its wider guide; compare the list scope before treating different totals as a missing objective.",
+          "claim_source": {
+            "name": "PowerPyx",
+            "url": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
+            "locus": "Overview and PTT Youngin$ section",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        },
+        {
+          "t": "p",
+          "text": "Rockstar lists the PTT Youngin$ Illegal Goods Store under Ultimate Edition. That confirms the named bonus, not that every PTT Youngin$ encounter needs that edition.",
+          "claim_source": {
+            "name": "Rockstar Games",
+            "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+            "locus": "Ultimate Edition · PTT Youngin$ Illegal Goods Store",
+            "status": "official",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tell discovery from completion",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Robberies filter on the in-game map to review Illegal Operations, then check the Gangs screen under Progress for the discovered and completed counts. A marker with an operation name shows you have found it; the encounter’s Key Valuables list helps confirm what is still outstanding.",
+          "claim_source": {
+            "name": "PowerPyx",
+            "url": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
+            "locus": "Introductory map and progress-menu explanation",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Do not treat take value as cash in hand",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GamesRadar treats the map’s take estimate as the potential value of what is there, rather than a fixed reward paid on arrival. The guide also observes that locations can reopen after in-game time passes; a reset is not evidence that your first completion failed.",
+          "claim_source": {
+            "name": "GamesRadar+",
+            "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+            "locus": "Take Value and encounter reset sections",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    }
   ],
-  [
-   "8",
-   "gangs"
-  ],
-  [
-   "$47,200",
-   "best take"
+  "sources": [
+    {
+      "name": "PowerPyx · Gameplay guide",
+      "url": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+    },
+    {
+      "name": "GamesRadar+ · Gameplay guide",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/"
+    },
+    {
+      "name": "Rockstar Games · Ultimate Edition",
+      "url": "https://www.rockstargames.com/VI/editions/ultimate-edition"
+    },
+    {
+      "name": "GTA Town · Existing operation reference",
+      "url": "https://gtatown.com/robberies/illegal-operations"
+    }
   ]
- ],
- "sections": [
-  {
-   "title": "At a glance",
-   "blocks": [
-    {
-     "t": "sub",
-     "text": "Chapter 1 illegal operations"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "1 Fishing Shacks Kingfishers · Southern Grassrivers",
-       "meta": "High $4,000-$16,000"
-      },
-      {
-       "title": "2 Exotic Animals Front Independent crew · Key Lento",
-       "meta": "Medium $5,000-$7,000"
-      }
-     ]
-    },
-    {
-     "t": "sub",
-     "text": "Chapter 2 illegal operations"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "3 M7 Compound M7 · Hamlet",
-       "meta": "High"
-      },
-      {
-       "title": "4 Sunrise RV Park Kingfishers · Southern Grassrivers",
-       "meta": "High $23,800-$42,200"
-      },
-      {
-       "title": "5 Manatee Motel Kingfishers · Southern Grassrivers",
-       "meta": "High $2,800-$6,200"
-      },
-      {
-       "title": "6 Kingpin Bowling Kolt & Associates · Port Gellhorn",
-       "meta": "High $15,100-$25,600"
-      },
-      {
-       "title": "7 June Warehouse Kolt & Associates · Port Gellhorn",
-       "meta": "High $5,800-$10,200"
-      },
-      {
-       "title": "8 La Cascara Motel Kolt & Associates · Port Gellhorn",
-       "meta": "High $21,600-$47,200"
-      },
-      {
-       "title": "9 Brooks Boatworks Kolt & Associates · Port Gellhorn",
-       "meta": "High $30,100-$42,600"
-      },
-      {
-       "title": "10 Stash House Kolt & Associates · Port Gellhorn",
-       "meta": "Medium"
-      },
-      {
-       "title": "11 Industrial Weed Grow Independent crew · Breakwater Quarry",
-       "meta": "High $15,200-$28,500"
-      },
-      {
-       "title": "12 Backroom Weed Front Independent crew · Port Gellhorn",
-       "meta": "Low $7,000-$13,500"
-      }
-     ]
-    },
-    {
-     "t": "sub",
-     "text": "Vice-Dale County illegal operations"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "13 Sound4Sound Studio San4San · Stockyard",
-       "meta": "High $8,000-$18,900"
-      },
-      {
-       "title": "14 La Perle Trap House",
-       "meta": "San4San · La Perle"
-      },
-      {
-       "title": "15 Illegal Sneaker Trade",
-       "meta": "San4San · Vice City"
-      },
-      {
-       "title": "16 JanJak's Garage San4San · La Perle",
-       "meta": "High $14,300-$22,000"
-      },
-      {
-       "title": "17 Parlor Apartments",
-       "meta": "San4San · Rockridge"
-      },
-      {
-       "title": "18 Southside Trap House",
-       "meta": "PTT Youngin$ · Southside"
-      },
-      {
-       "title": "19 Kamar Devon Community Center PTT Youngin$ · Southside",
-       "meta": "High"
-      },
-      {
-       "title": "20 Saber Shipping Yard The Guardia Brothers · Little Cuba",
-       "meta": "$13,000-$22,000"
-      },
-      {
-       "title": "21 Casa Guardia The Guardia Brothers · Little Cuba",
-       "meta": "High $19,400-$27,000"
-      },
-      {
-       "title": "22 Saber Shipping Facility",
-       "meta": "The Guardia Brothers · Balsero"
-      },
-      {
-       "title": "23 Slator Towing Inc Independent crew · Salton",
-       "meta": "High $5,500-$7,500"
-      },
-      {
-       "title": "24 Leonida Carrier Warehouse Independent crew · Balsero",
-       "meta": "High $12,000-$13,000"
-      }
-     ],
-     "more": 4
-    },
-    {
-     "t": "sub",
-     "text": "Kelly County illegal operations"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "29 Hog Stars Garage Final Chapter · Ambrosia",
-       "meta": "High $5,300-$6,300"
-      },
-      {
-       "title": "30 Irons Building Supply Final Chapter · Ambrosia",
-       "meta": "High $9,400-$24,600"
-      },
-      {
-       "title": "31 Gas Station Meth Front Independent crew · South Ambrosia",
-       "meta": "Low $8,100-$14,400"
-      },
-      {
-       "title": "32 Walker Farm",
-       "meta": "Independent crew · Frogswater"
-      }
-     ]
-    },
-    {
-     "t": "sub",
-     "text": "Mariana County illegal operations"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "33 Palmer Fishing Warehouse La Polilla Negra · Watson Bay",
-       "meta": "High $14,400-$22,600"
-      },
-      {
-       "title": "34 Watson Bay Safehouse",
-       "meta": "La Polilla Negra · Watson Bay"
-      },
-      {
-       "title": "35 Mill Station Radar Base Independent crew · Northern Grassrivers",
-       "meta": "High"
-      }
-     ]
-    },
-    {
-     "t": "sub",
-     "text": "Lummox County illegal operations"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "36 Weed Grow",
-       "meta": "M7 · Tallaloko"
-      },
-      {
-       "title": "37 Carter Mining Boathouse Independent crew · Bonanza",
-       "meta": "High $18,000-$37,000"
-      }
-     ]
-    },
-    {
-     "t": "sub",
-     "text": "Leonard County illegal operations"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "38 Farm Fix Meth Lab Final Chapter · East Ambrosia",
-       "meta": "High $22,500-$37,600"
-      },
-      {
-       "title": "39 Biker Hideout Final Chapter · East Ambrosia",
-       "meta": "High $10,100-$13,300"
-      }
-     ]
-    },
-    {
-     "t": "sub",
-     "text": "Ultimate Edition illegal operation"
-    },
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "Illegal Goods Store PTT Youngin$ · Southside",
-       "meta": "Ultimate Edition"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Every illegal operation by take and key valuables",
-   "blocks": [
-    {
-     "t": "table",
-     "head": [
-      "Operation",
-      "Security",
-      "Take",
-      "Key valuables"
-     ],
-     "rows": [
-      [
-       "La Cascara Motel Kolt & Associates",
-       "High",
-       "$21,600 to $47,200",
-       "Vapid Firebug Dominator, Top-floor gated safe, Scrapper VF5C SMG"
-      ],
-      [
-       "Brooks Boatworks Kolt & Associates",
-       "High",
-       "$30,100 to $42,600",
-       "Main warehouse upstairs safe, Green wooden building office safe, Vapid Smuggler Caracara, Clunker 556 Assault Rifle"
-      ],
-      [
-       "Sunrise RV Park Kingfishers",
-       "High",
-       "$23,800 to $42,200",
-       "Office safe behind reception, Dock bait shop safe, Kingfishers Akulus Revolver, RV bathroom small safe"
-      ],
-      [
-       "Farm Fix Meth Lab Final Chapter",
-       "High",
-       "$22,500 to $37,600",
-       "Upstairs office tall black safe, Throttler Verro, Searing Zombie Bobber"
-      ],
-      [
-       "Carter Mining Boathouse Independent crew",
-       "High",
-       "$18,000 to $37,000",
-       "-"
-      ],
-      [
-       "Industrial Weed Grow Independent crew",
-       "High",
-       "$15,200 to $28,500",
-       "Vapid Cultivator Sandking, West office safe, Chronic Vatra SMG"
-      ],
-      [
-       "Casa Guardia The Guardia Brothers",
-       "High",
-       "$19,400 to $27,000",
-       "Upstairs corner office floor safe, Guardia Brothers FRA, Crowex Ambassador, Benefactor Nightlight Schafter"
-      ],
-      [
-       "Kingpin Bowling Kolt & Associates",
-       "High",
-       "$15,100 to $25,600",
-       "Back office safe, Gutterball Moreland 850 Shotgun, Crowex Octane 'Orca'"
-      ],
-      [
-       "Irons Building Supply Final Chapter",
-       "High",
-       "$9,400 to $24,600",
-       "Office safe, Final Chapter KVGA-12"
-      ],
-      [
-       "Palmer Fishing Warehouse La Polilla Negra",
-       "High",
-       "$14,400 to $22,600",
-       "Upstairs safe, La Polilla Negra KZ-59, Crowex Octane Elite"
-      ],
-      [
-       "JanJak's Garage San4San",
-       "High",
-       "$14,300 to $22,000",
-       "Office safe, San4San KZ-59, Declasse Pink Gin Tulip"
-      ],
-      [
-       "Saber Shipping Yard The Guardia Brothers",
-       "-",
-       "$13,000 to $22,000",
-       "Office safe, The Guardian ES18 Pistol, Dundreary Cherry Bomb Chino"
-      ]
-     ],
-     "refs": {},
-     "more": 27
-    }
-   ]
-  },
-  {
-   "title": "How illegal operations start",
-   "blocks": [
-    {
-     "t": "p",
-     "text": "Known leads. You can also start a site by walking into its area."
-    },
-    {
-     "t": "table",
-     "head": [
-      "Operation",
-      "How it starts"
-     ],
-     "rows": [
-      [
-       "Fishing Shacks Kingfishers",
-       "A contact tips you off."
-      ],
-      [
-       "Exotic Animals Front Independent crew",
-       "Ask the liquor store clerk about the noises in the back."
-      ],
-      [
-       "M7 Compound M7",
-       "Spot bikers dropping off a bag."
-      ],
-      [
-       "June Warehouse Kolt & Associates",
-       "Overhear Kolt & Associates members talk about moving pills."
-      ],
-      [
-       "La Cascara Motel Kolt & Associates",
-       "Find the note or map with its safe code."
-      ],
-      [
-       "Stash House Kolt & Associates",
-       "A contact tips you off."
-      ],
-      [
-       "Backroom Weed Front Independent crew",
-       "Overhear people talk about a pickup in the back."
-      ],
-      [
-       "Kamar Devon Community Center PTT Youngin$",
-       "Boobie points you to it."
-      ]
-     ],
-     "refs": {}
-    }
-   ]
-  },
-  {
-   "title": "Illegal operations by gang",
-   "blocks": [
-    {
-     "t": "list",
-     "items": [
-      {
-       "title": "San4San",
-       "meta": "5 sites",
-       "ref": [
-        "gangs",
-        "san4san"
-       ]
-      },
-      {
-       "title": "PTT Youngin$",
-       "meta": "2 sites",
-       "ref": [
-        "gangs",
-        "ptt-youngin"
-       ]
-      },
-      {
-       "title": "The Guardia Brothers",
-       "meta": "3 sites",
-       "ref": [
-        "gangs",
-        "the-guardia-brothers"
-       ]
-      },
-      {
-       "title": "M7",
-       "meta": "2 sites"
-      },
-      {
-       "title": "La Polilla Negra",
-       "meta": "2 sites",
-       "ref": [
-        "gangs",
-        "la-polilla-negra"
-       ]
-      },
-      {
-       "title": "Kingfishers",
-       "meta": "3 sites",
-       "ref": [
-        "gangs",
-        "kingfishers"
-       ]
-      },
-      {
-       "title": "Kolt & Associates",
-       "meta": "5 sites",
-       "ref": [
-        "gangs",
-        "kolt-associates"
-       ]
-      },
-      {
-       "title": "Final Chapter",
-       "meta": "4 sites"
-      },
-      {
-       "title": "Independent crews",
-       "meta": "13 sites"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Illegal operation questions",
-   "blocks": [
-    {
-     "t": "qa",
-     "items": [
-      {
-       "q": "How many illegal operations are in GTA 6?",
-       "a": "39 count for the 100% list, 40 with the Ultimate Edition site. They are spread over 8 gangs plus independent crews and open chapter by chapter."
-      },
-      {
-       "q": "How do illegal operations work in GTA 6?",
-       "a": "They show as a Robbery Opportunity until you walk into the area or get a tip (a note, a wall map, overheard talk). Hover the yellow icon to see the key valuables: a safe, a unique weapon, a watch or a car. Take every key valuable to clear the site; it greys out and restocks cash and drugs after a long cooldown, but key valuables never come back."
-      },
-      {
-       "q": "Do illegal operations unlock by chapter?",
-       "a": "Only loosely. The first two open in Chapter 1 and the Port Gellhorn and Grassrivers sites in Chapter 2; the rest open as you reach their area, so they are grouped by county here."
-      },
-      {
-       "q": "What is the Ultimate Edition illegal operation?",
-       "a": "A 40th site, the PTT Youngin$ Illegal Goods Store in Southside near the airport. It is not tracked in the in-game Gangs menu and is not needed for 100% or Pest Control."
-      },
-      {
-       "q": "What is the best illegal operation in GTA 6?",
-       "a": "By take: La Cascara Motel ($21,600 to $47,200), Brooks Boatworks ($30,100 to $42,600), Sunrise RV Park ($23,800 to $42,200). Takes vary run to run, so treat these as ranges."
-      },
-      {
-       "q": "Which illegal operations open in Chapter 1?",
-       "a": "Fishing Shacks, Exotic Animals Front."
-      },
-      {
-       "q": "Are there trophies for illegal operations?",
-       "a": "Pest Control (one per gang); Hidden trophy 23 (3 Kingpin Bowling valuables)."
-      }
-     ]
-    }
-   ]
-  }
- ],
- "sources": [
-  {
-   "name": "Bloxodes: Bloxodes: robberies",
-   "url": "https://bloxodes.com/wiki/gta-6/robberies"
-  },
-  {
-   "name": "CodexHQ: CodexHQ: hideouts",
-   "url": "https://codexhq.gg/gta-vi/hideouts/"
-  },
-  {
-   "name": "IGN: IGN: Illegal Operations",
-   "url": "https://www.ign.com/wikis/gta-6/Illegal_Operations"
-  },
-  {
-   "name": "Leonipedia: Leonipedia: gang operations",
-   "url": "https://leonipedia.com/guides/gang-operations/"
-  },
-  {
-   "name": "IGN: IGN: Fishing Shacks",
-   "url": "https://www.ign.com/wikis/gta-6/Fishing_Shacks"
-  },
-  {
-   "name": "IGN: IGN: Sunrise RV Park",
-   "url": "https://www.ign.com/wikis/gta-6/Sunrise_RV_Park"
-  },
-  {
-   "name": "IGN: IGN: Manatee Motel",
-   "url": "https://www.ign.com/wikis/gta-6/Manatee_Motel"
-  },
-  {
-   "name": "IGN: IGN: Kingpin Bowling",
-   "url": "https://www.ign.com/wikis/gta-6/Kingpin_Bowling"
-  }
- ]
 }
