@@ -32,7 +32,9 @@ class TestFieldManual(unittest.TestCase):
             self.assertEqual(len(matching), 1)
             self.assertEqual(matching[0]["template"], "sheet")
             self.assertEqual(load(path)["title"], matching[0]["title"])
-        self.assertIn('to="/guides/field-manual"', (ROOT / "frontend/src/pages/Catalog.jsx").read_text())
+        self.assertIn('route.path === "/guides" ? <GuidesIndex', (ROOT / "frontend/src/pages/Catalog.jsx").read_text())
+        self.assertIn('item.path === "/guides/field-manual" ? "guides-field-manual-link"', (ROOT / "frontend/src/pages/GuidesIndex.jsx").read_text())
+        self.assertIn('"/guides/field-manual"', (ROOT / "frontend/src/lib/catalogueBrowse.mjs").read_text())
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
