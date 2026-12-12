@@ -188,7 +188,85 @@ async function auditHomeVisuals(page) {
   }
 }
 
-const viewports=[{name:"mobile",width:390,height:844},{name:"tablet",width:820,height:1180},{name:"desktop",width:1440,height:900}];
+const viewports=[
+  {name:"mobile-small",width:320,height:640,hasTouch:true},
+  {name:"mobile",width:390,height:844,hasTouch:true},
+  {name:"mobile-landscape",width:844,height:390,hasTouch:true},
+  {name:"tablet",width:820,height:1180,hasTouch:true},
+  {name:"desktop",width:1440,height:900},
+  {name:"tv-1080p",width:1920,height:1080,hasTouch:true,tv:true},
+  {name:"tv-4k",width:3840,height:2160,hasTouch:true,tv:true}
+];
+const previewRoutes=new Set(["/","/guides","/map","/garage/compare","/more/characters","/track"]);
+// Only serialize preview capture; route and control assertions stay unchanged.
+let previewQueue=Promise.resolve();
+function captureResponsivePreview(page, viewport, path, output){
+  const operation=previewQueue.then(async()=>{
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+    if(viewport.name==="tv-4k"&&path==="/guides"){
+      await page.waitForFunction(()=>{
+        const head=document.querySelector('[data-testid="page-head"][data-banner]');
+        const count=document.querySelector('[data-testid="catalog-result-count"]');
+        return Boolean(head&&count&&/^[1-9][0-9,]* results?$/.test(count.textContent.trim())&&
+          document.querySelector('[data-testid="guide-topic-platform"]')&&
+          document.querySelector('[data-testid="guides-field-manual-link"]'));
+      },null,{timeout:10000});
+      await page.evaluate(async()=>{
+        const head=document.querySelector('[data-testid="page-head"][data-banner]');
+        const style=head.style.getPropertyValue("--scene").trim();
+        const match=/^url\("([^"]+)"\)$/.exec(style);
+        if(!match)throw Error("Guides 4K preview banner URL is missing");
+        const url=new URL(match[1],location.href);
+        if(url.origin!==location.origin)throw Error("Unexpected preview banner origin");
+        const image=new Image();
+        image.src=url.href;
+        let timer;
+        try {
+          await Promise.race([
+            (async()=>{
+              await Promise.all([document.fonts.ready,image.decode()]);
+              if(!image.naturalWidth)throw Error("Guides 4K preview banner did not decode");
+              await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+            })(),
+            new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error("Guides 4K preview paint timed out")),10000);})
+          ]);
+        } finally { clearTimeout(timer); }
+      });
+    }
+    await page.screenshot({path:output,animations:"disabled",scale:"css"});
+  });
+  // A capture failure is reported by the caller without blocking other viewports.
+  previewQueue=operation.catch(()=>{});
+  return operation;
+}
+// Compare the previous Chromium shell capture with a fresh, isolated full
+// Chromium headless process. No CSS or site setting differs between them.
+let preview4k=null;
+async function compareGuides4kRenderer(){
+  const viewport=viewports.find(item=>item.name==="tv-4k");
+  const independent=await chromium.launch({channel:"chromium",headless:true,args:["--disable-dev-shm-usage"]});
+  try{
+    const context=await independent.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block",hasTouch:true});
+    await routeFiles(context);
+    const page=await context.newPage();
+    const folder=resolve(dirname(report),"responsive-preview",viewport.name);
+    await mkdir(folder,{recursive:true});
+    await page.goto(base+"#/guides",{waitUntil:"domcontentloaded",timeout:20000});
+    const output=resolve(folder,"guides-chromium-full.png");
+    await captureResponsivePreview(page,viewport,"/guides",output);
+    const observed=await page.evaluate(()=>{
+      const selector='[data-testid="page-title"],[data-testid="catalog-search-input"],[data-testid="guide-topic-select"],[data-testid="catalog-sort-select"]';
+      const controls=[...document.querySelectorAll(selector)].map(node=>{
+        const box=node.getBoundingClientRect();
+        const hit=document.elementFromPoint(box.x+box.width/2,box.y+box.height/2);
+        return {id:node.dataset.testid,visible:box.width>0&&box.height>0&&box.left>=0&&box.top>=0&&box.right<=innerWidth&&box.bottom<=innerHeight&&Boolean(hit&&node.contains(hit))};
+      });
+      return {viewport:[innerWidth,innerHeight],touchMode:matchMedia("(min-width: 1800px) and (min-height: 900px) and (hover: none)").matches,controls};
+    });
+    const pass=observed.viewport[0]===3840&&observed.viewport[1]===2160&&observed.touchMode&&observed.controls.length===4&&observed.controls.every(item=>item.visible);
+    return {passed:pass,renderer:"full-chromium-headless",screenshots:["guides.png","guides-chromium-full.png"],...observed};
+  }finally{await independent.close();}
+}
 const results=[];
 const navigation=[];
 const controls=[];
@@ -198,13 +276,22 @@ try{
   browser=await chromium.launch({headless:true,args:["--disable-dev-shm-usage"]});
   // One persistent context per viewport preserves the normal SPA's in-memory cache.
   await Promise.all(viewports.map(async viewport=>{
-    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block"});
+    const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height},serviceWorkers:"block",hasTouch:Boolean(viewport.hasTouch)});
     await routeFiles(context);
     const page=await context.newPage();
     let errors=[];
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
     try {
       const counts=await auditNavigation(page,base,routes);
+      if(viewport.tv){
+        await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
+        const search=page.getByTestId("header-search-button");
+        await search.waitFor({state:"visible",timeout:20000});
+        await search.focus();
+        await page.keyboard.press("ArrowRight");
+        if(await search.evaluate(node=>document.activeElement===node))throw Error("TV directional focus did not move from header search");
+        counts.televisionDirectionalFocus=true;
+      }
       navigation.push({viewport:viewport.name,passed:true,...counts});
       console.log("Navigation",viewport.name,JSON.stringify(counts));
     }catch(error){
@@ -237,6 +324,11 @@ try{
           if(template==="catalog"&&/Loading/i.test(wrapper.querySelector('[data-testid="catalog-result-count"]')?.textContent||"Loading"))return false;
           return true;
         },{path,blockers,template:route.template},{timeout:20000});
+        if(previewRoutes.has(path)){
+          const folder=resolve(dirname(report),"responsive-preview",viewport.name);
+          await mkdir(folder,{recursive:true});
+          await captureResponsivePreview(page,viewport,path,resolve(folder,(path==="/"?"home":path.slice(1).replaceAll("/","-"))+".png"));
+        }
         await auditContextualVisual(page,path);
         if(path==="/") await auditHomeVisuals(page);
         const issues=await page.evaluate(({blockers,template})=>{
@@ -274,14 +366,22 @@ try{
     }
     await context.close();
   }));
+  if(process.env.VICEOS_COMPARE_4K_RENDERER==="1"){
+    await browser.close();
+    browser=null;
+    try{preview4k=await compareGuides4kRenderer();}
+    catch(error){preview4k={passed:false,issue:String(error.message).slice(0,2000)};}
+    console.log("Independent Guides 4K preview",JSON.stringify(preview4k));
+  }
 }finally{
   await browser?.close();
   const failed=results.filter(x=>!x.passed);
   const complete=results.length===targets.length*viewports.length;
   const controlsPassed=controls.length===viewports.length&&controls.every(x=>x.passed);
   const navigationPassed=navigation.length===viewports.length&&navigation.every(x=>x.passed);
+  const previewPassed=process.env.VICEOS_COMPARE_4K_RENDERER!=="1"||preview4k?.passed===true;
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed,navigation,controls,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed&&previewPassed,navigation,controls,preview4k,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
   console.log("Release routes:",results.length,"/",targets.length*viewports.length,"checks;",failed.length,"failed");
-  if(!complete||failed.length||!navigationPassed||!controlsPassed)process.exitCode=1;
+  if(!complete||failed.length||!navigationPassed||!controlsPassed||!previewPassed)process.exitCode=1;
 }
