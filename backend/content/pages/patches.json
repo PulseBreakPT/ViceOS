@@ -3,14 +3,15 @@
   "title": "Patch Notes",
   "summary": "An index of the publisher’s full title update and launch notes.",
   "status": "official",
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "sections": [
     {
       "heading": "Title Update 930.087.001",
       "status": "official",
       "body": [
         "Rockstar groups the 30 November and 8 December 2026 fixes under Title Update 930.087.001. Use the date headings in the article to find the changes for each rollout.",
-        "The December section does not provide a separate build number. Check the original article when matching a fix to a version."
+        "The December section does not provide a separate build number. Check the original article when matching a fix to a version.",
+        "If you are troubleshooting the December release, start with the game’s installed version and identify the objective that failed. The December notes report fixes for three mission blockers, autosave reliability, heat haze and getting stuck at Joey’s Mod Shop."
       ],
       "links": [
         [
@@ -20,6 +21,10 @@
         [
           "Spoiler-light fixes",
           "/fixes"
+        ],
+        [
+          "Diagnose patch symptoms without deleting saves",
+          "/guides/patch-symptom-checks"
         ]
       ]
     },
