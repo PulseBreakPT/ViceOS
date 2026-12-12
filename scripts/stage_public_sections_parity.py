@@ -47,11 +47,15 @@ def apply(stage):
   src=source('Independent gameplay documentation',url)
   if not any(i['slug']==slug for i in tab[kind]):
    e={'category':kind,'slug':slug,'name':name,'subtitle':subtitle,'summary':summary,'status':'community','record':True,'spoiler':kind=='secrets','image':None,'tags':[],'facets':{},'stats':{},'fields':[],'source':src,'order':75,'pin':0,'search':f'{name} {subtitle}'.lower()}
+   if kind=='secrets':e['facets']['collection']='Guides & other secrets'
    tab[kind].append(e)
    search.append({k:v for k,v in e.items() if k!='fields'})
   records.setdefault(key,{'key':kind,'slug':slug,'name':name,'summary':summary,'status':'community','spoiler':kind=='secrets','checked':'2026-12-09','source':src,'sources':[src],'metrics':[],'sections':[{'title':'Game context','blocks':[{'t':'p','text':summary}]}]})
  for kind,items in tab.items():
   meta['counts'][kind]=len(items)
+  if kind=='secrets':
+   from collections import Counter
+   meta['facets'][kind]['collection']=dict(Counter(i['facets']['collection'] for i in items))
   for route in routes['routes']:
    if route.get('entity')==kind and route.get('path')==f'/{kind}':route['count']=len(items)
   save(f'catalog/{kind}.json',items)
