@@ -270,5 +270,70 @@
       "name": "PowerPyx: Kenton Sets walkthrough",
       "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
     }
+  },
+  {
+    "category": "collectibles",
+    "slug": "mural",
+    "title": "Activate the hunt before taking photos",
+    "text": "Find the 1010 x Grotti collaboration in Snapmatic’s Discovery tab and open it. Check that the hunt is on your in-game tracker before visiting the markers. Use the phone’s Camera from the marked viewpoint, not WAiNK. In Crosstown, if a bridge shot is rejected, wait for the painted train to be correctly positioned and photograph the train, not the empty bridge.",
+    "source": {
+      "name": "GamesRadar+ · 1010 murals playthrough",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/"
+    },
+    "claim": {
+      "locus": "Starting the hunt and the Crosstown railway photo",
+      "status": "reported",
+      "checked": "2026-12-12"
+    },
+    "stops": [
+      {
+        "map_pin": "mural-001",
+        "title": "Privatized Pains Socialized Gains",
+        "text": "PowerPyx places this viewpoint in Ocean Beach, on the pavement northwest of Effluvia. Face southeast toward the painted underside of the parking garage. Guides disagree on the district label; use the landmark and confirm the in-game marker.",
+        "claim_source": {
+          "name": "PowerPyx · 1010 murals playthrough",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+          "locus": "Privatized Pains Socialized Gains, Ocean Beach",
+          "status": "reported",
+          "checked": "2026-12-12"
+        }
+      },
+      {
+        "map_pin": "mural-002",
+        "title": "You Signed the Terms & Conditions",
+        "text": "At the Crosstown railway marker, wait for the painted train to stop in view. A passing or overshooting train can leave part of the mural out of frame; if the photo is rejected, wait for the next train to stop in position."
+      },
+      {
+        "map_pin": "mural-003",
+        "title": "Loophole Architecture",
+        "text": "Use the Parlor Apartments lobby lift in south Rockridge. At the northwest rooftop viewpoint, look down into the circular building for the rings."
+      },
+      {
+        "map_pin": "mural-004",
+        "title": "Extraction Service",
+        "text": "In southern Downtown, use the New Quay Plaza lobby lift. On the rooftop, head across to the corner by the helipad for the viewpoint."
+      },
+      {
+        "map_pin": "mural-005",
+        "title": "Compliance Theater",
+        "text": "At Piker Financial Center west of Port Vice City, the rooftop lift is only the first step. Continue up the radio tower for the marker near the wooden board."
+      }
+    ]
+  },
+  {
+    "category": "properties",
+    "slug": "southside-storage-garage-017",
+    "title": "Claim the car without paying its scan estimate",
+    "text": "After the game accepts all five mural photos, check the prize message and go to Southside Storage. Use 1010 on the keypad. GamesRadar reports driving the reward car out of this garage registered it for free even though its scan showed a registration estimate. The same completion unlocks the garage for storage.",
+    "source": {
+      "name": "GamesRadar+ · 1010 murals playthrough",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/"
+    },
+    "claim": {
+      "locus": "Final message and Southside Storage reward",
+      "status": "reported",
+      "checked": "2026-12-12"
+    },
+    "spoiler": true
   }
 ]
