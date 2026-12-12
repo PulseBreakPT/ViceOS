@@ -33,6 +33,15 @@ class MediaPublicationTests(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, "assignment"):
                 media.select_banners(self.files)
 
+    def test_card_media_is_explicit_and_can_share_banner_asset(self):
+        card_assignments = self.root / "cards.json"
+        card_assignments.write_text(json.dumps({"home": {"story": "sample"}, "entities": {"characters": {"example": "sample"}}}))
+        with patch.object(media, "CARD_ASSIGNMENTS", card_assignments):
+            self.assertEqual(media.select_card_media(self.files), ([self.files[0]], {"sample"}))
+            card_assignments.write_text(json.dumps({"home": {"story": "missing"}, "entities": {}}))
+            with self.assertRaisesRegex(SystemExit, "card media"):
+                media.select_card_media(self.files)
+
     def test_stale_cached_or_build_output_is_rejected(self):
         index = self.root / "index.json"
         index.write_text("{}")

@@ -80,7 +80,7 @@ jobs:
             frontend/src/lib/officialMedia.generated.json
             frontend/public/static/contextual-visuals
             frontend/src/lib/contextualVisuals.generated.json
-          key: category-banners-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json', 'scripts/contextual_visuals.py', 'docs/contextual-visual-decisions.json', 'frontend/src/lib/pageBannerAssignments.json') }}
+          key: category-banners-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json', 'scripts/contextual_visuals.py', 'docs/contextual-visual-decisions.json', 'frontend/src/lib/pageBannerAssignments.json', 'frontend/src/lib/cardMediaAssignments.json') }}
       - name: Prepare responsive official media
         if: steps.media-cache.outputs.cache-hit != 'true'
         working-directory: .

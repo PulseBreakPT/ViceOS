@@ -14,6 +14,7 @@ SOURCE = ROOT / "media" / "gtavi"
 TARGET = ROOT / "frontend" / "public" / "static" / "official-gtavi"
 INDEX = ROOT / "frontend" / "src" / "lib" / "officialMedia.generated.json"
 ASSIGNMENTS = INDEX.with_name("pageBannerAssignments.json")
+CARD_ASSIGNMENTS = INDEX.with_name("cardMediaAssignments.json")
 PACKS = {"artwork-wallpapers": 146, "screenshots": 138, "ultimate-edition": 51,
          "vintage-vice-city": 12, "videos": 9}
 
@@ -43,6 +44,17 @@ def select_banners(files):
         selected.append(by_key[key])
         routes[key] = route
     return selected, routes
+
+
+def select_card_media(files):
+    assignments = json.loads(CARD_ASSIGNMENTS.read_text(encoding="utf-8"))
+    keys = set(assignments["home"].values())
+    for group in assignments["entities"].values():
+        keys.update(group.values())
+    by_key = {p.stem.lower(): (pack, p) for pack, p in files}
+    if any(key not in by_key or by_key[key][1].suffix.lower() == ".mp4" for key in keys):
+        raise SystemExit("Unknown or invalid card media assignment")
+    return [by_key[key] for key in sorted(keys)], keys
 
 
 def convert(job):
@@ -91,8 +103,9 @@ def validate_routes(keys):
         raise SystemExit("Banner must be a still image")
     print(f"Verified {len(registered)} registered page banners; zero duplicate artwork families.")
 
-def verify(files, target=TARGET, banner_routes=None):
+def verify(files, target=TARGET, banner_routes=None, card_keys=None):
     banner_routes = banner_routes or {}
+    card_keys = card_keys or set()
     keys = {p.stem.lower() for _, p in files}
     index = json.loads(INDEX.read_text())
     if set(index) != keys:
@@ -101,6 +114,8 @@ def verify(files, target=TARGET, banner_routes=None):
     for key, item in index.items():
         if item.get("bannerRoute") != banner_routes.get(key):
             raise SystemExit(f"Incorrect banner scope in media index: {key}")
+        if bool(item.get("cardMedia")) != (key in card_keys):
+            raise SystemExit(f"Incorrect card scope in media index: {key}")
         names = [item["video"]] if item.get("video") else list(item["variants"].values())
         if not names or any(Path(name).name != name or not (target / name).is_file() or not (target / name).stat().st_size for name in names):
             raise SystemExit(f"Missing or empty media output: {key}")
@@ -120,12 +135,14 @@ def main():
     files = sources()
     validate_routes({p.stem.lower() for _, p in files})
     source_count = len(files)
-    files, banner_routes = select_banners(files)
-    print(f"Preparing {len(files)} assigned page banners; {source_count - len(files)} unassigned archive assets not included.")
+    banners, banner_routes = select_banners(files)
+    cards, card_keys = select_card_media(files)
+    files = banners + [(pack, path) for pack, path in cards if path.stem.lower() not in banner_routes]
+    print(f"Preparing {len(banner_routes)} banners and {len(card_keys)} assigned card assets; {source_count - len(files)} unassigned archive assets not included.")
     excerpts = contextual_visuals.eligible()
     if args.check_build:
         contextual_visuals.verify(excerpts, args.check_build / "static" / "contextual-visuals")
-        verify(files, args.check_build / "static" / "official-gtavi", banner_routes)
+        verify(files, args.check_build / "static" / "official-gtavi", banner_routes, card_keys)
         return
     if not args.verify_only:
         contextual_visuals.render(excerpts)
@@ -137,9 +154,11 @@ def main():
             index = dict(pool.map(convert, files))
         for key, route in banner_routes.items():
             index[key]["bannerRoute"] = route
+        for key in card_keys:
+            index[key]["cardMedia"] = True
         INDEX.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         print(f"Prepared {len(index)} official assets, {sum(p.stat().st_size for p in TARGET.iterdir()) / 1024**2:.1f} MiB")
-    verify(files, banner_routes=banner_routes)
+    verify(files, banner_routes=banner_routes, card_keys=card_keys)
     contextual_visuals.verify(excerpts)
 
 if __name__ == "__main__":
