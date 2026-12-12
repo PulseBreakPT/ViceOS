@@ -57,6 +57,45 @@ if(existsSync(pagesFile)){
     if(record)slugSamples.push({path:route.path+"/"+record.slug,template:"detail",sample:true});
   }
 }
+async function auditCatalogueCategories(page, base) {
+  const select = async (testId, name) => {
+    await page.getByTestId(testId).click({timeout:15000});
+    await page.getByRole("option", {name}).click({timeout:10000});
+  };
+  await page.goto(base+"#/guides", {waitUntil:"domcontentloaded",timeout:20000});
+  await page.getByTestId("guide-topic-start").waitFor({state:"visible",timeout:20000});
+  const manual = page.getByTestId("guides-field-manual-link");
+  await manual.waitFor({state:"visible",timeout:15000});
+  if(!(await manual.getAttribute("href"))?.endsWith("#/guides/field-manual"))throw Error("Field Manual URL changed");
+  await select("guide-topic-select", "Platforms & troubleshooting");
+  await page.getByTestId("guide-topic-platform").waitFor({state:"visible",timeout:10000});
+  if(await page.getByTestId("guide-topic-start").count())throw Error("Nonselected guide categories are still shown");
+  await page.getByTestId("catalog-search-input").fill("Remote Play");
+  await page.getByRole("link",{name:/GTA VI on PS Remote Play/}).click({timeout:10000});
+  await page.waitForURL(/#\/guides\/ps5-remote-play$/,{timeout:10000});
+  for (const [path, filter, label] of [
+    ["/locations/landmarks","type:Natural features",/^Natural features \(/],
+    ["/locations/businesses","type:Hotel",/^Hotel \(/],
+    ["/wildlife","type:Birds",/^Birds \(/],
+    ["/more/characters","role:Protagonist",/^Protagonist \(/],
+    ["/shops","type:Ammu-Nation",/^Ammu-Nation \(/],
+    ["/style/stores","type:Shoe shop",/^Shoe shop \(/],
+    ["/secrets","collection:Guides & other secrets",/^Guides & other secrets \(/],
+  ]) {
+    await page.goto(base+"#"+path, {waitUntil:"domcontentloaded",timeout:20000});
+    const wrapper=page.locator(`[data-resolved-path="${path}"]`);
+    await wrapper.getByTestId("catalog-category-select").waitFor({state:"visible",timeout:15000});
+    await wrapper.getByTestId("catalog-category-select").click();
+    await page.getByRole("option",{name:label}).click({timeout:10000});
+    await page.waitForFunction(({path,filter})=>{
+      const [route,query]=window.location.hash.slice(1).split("?");
+      return route===path&&new URLSearchParams(query).getAll("f").includes(filter);
+    },{path,filter},{timeout:10000});
+    await wrapper.getByTestId("catalog-active-filters").waitFor({state:"visible",timeout:10000});
+  }
+  return {guidesByCategory:true,largeCataloguesByFacet:true};
+}
+
 async function auditGameGoalsSpoilerScope(page, base) {
   await page.goto(base+"#/track", {waitUntil:"domcontentloaded",timeout:20000});
   const catalogueToggle=page.getByTestId("completion-spoilers-toggle");
@@ -170,7 +209,7 @@ try{
       await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
     }
     try{
-      controls.push({viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base)});
+      controls.push({viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base)});
     }catch(error){
       controls.push({viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000)});
       console.error("Spoiler controls",viewport.name,error.message);

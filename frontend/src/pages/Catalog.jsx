@@ -1,11 +1,13 @@
 import { facetOptions, uniqueEntries } from "@/lib/sssIntelligence.mjs";
 import { usesTextList } from "@/lib/cataloguePresentation.mjs";
+import { primaryCatalogueFacet } from "@/lib/catalogueBrowse.mjs";
+import GuidesIndex from "@/pages/GuidesIndex";
 import { canonicalFilters, positiveInt } from "@/lib/siteIntelligence.mjs";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router-dom";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Eye, EyeOff, Search, SlidersHorizontal, X } from "lucide-react";
 import { useApi } from "@/lib/api";
@@ -33,6 +35,10 @@ const browserRoute = () => {
 };
 
 export default function Catalog({ route }) {
+  return route.path === "/guides" ? <GuidesIndex route={route} /> : <EntityCatalogue route={route} />;
+}
+
+function EntityCatalogue({ route }) {
   const category = route.entity;
   const c = cat(category);
   const vehicles = category === "vehicles";
@@ -40,6 +46,7 @@ export default function Catalog({ route }) {
   const gridClass = c.layout === "cheats" ? "grid-auto universal-cheat-grid" : "grid-auto vehicle-grid";
   const preset = route.preset || NONE;
   const locked = preset.map((f) => f.split(":")[0]);
+  const primary = primaryCatalogueFacet(category,locked);
   usePage(route.title, route.theme);
   const [params, setParams] = useSearchParams();
   const [prefs, setPrefs] = usePrefs();
@@ -84,6 +91,13 @@ export default function Catalog({ route }) {
     if (value != null && !all.includes(tag)) n.append("f", tag);
     n.delete("page");
   });
+  const pickCategory = (value) => patch((n) => {
+    const rest = n.getAll("f").filter(f => !f.startsWith(primary+":"));
+    n.delete("f");
+    rest.forEach(f => n.append("f", f));
+    if (value) n.append("f", `${primary}:${value}`);
+    n.delete("page");
+  });
   const clear = () => patch((n) => { n.delete("f"); n.delete("q"); n.delete("page"); });
   const onSort = (value) => patch((n) => {
     if (value === "default") n.delete("sort");
@@ -110,7 +124,11 @@ export default function Catalog({ route }) {
   const facetMeta = fresh?.facets || meta?.facets?.[category] || {};
   const selectedFor = key => filters.filter(f=>f.startsWith(key+":")).map(f=>f.slice(key.length+1));
   const optionsFor = key => facetOptions(facetMeta[key],selectedFor(key));
-  const dock = c.dock && !locked.includes(c.dock) ? c.dock : null;
+  const primaryOptions = primary ? optionsFor(primary) : NONE;
+  const primarySelected = primary ? selectedFor(primary) : NONE;
+  const showPrimary = primaryOptions.length > 1 || primarySelected.length > 0;
+  const primaryLabel = c.facets.find(([key])=>key===primary)?.[1] || "Category";
+  const dock = c.dock && !locked.includes(c.dock) && !(showPrimary && c.dock===primary) ? c.dock : null;
   const dockValues = dock ? optionsFor(dock).map(([v])=>v) : NONE;
   const dockActive = dock ? selectedFor(dock)[0] : null;
   const facets = c.facets.filter(([key]) => !locked.includes(key) && (optionsFor(key).length > 1 || selectedFor(key).length));
@@ -128,11 +146,6 @@ export default function Catalog({ route }) {
     <>
       <div className={`wrap page-head${vehicles ? " vehicle-catalogue" : ""}`} data-testid="catalog-page">
         <PageHead route={route} count={route.count} />
-        {route.path === "/guides" && (
-          <Link to="/guides/field-manual" className="btn btn--ghost mt-4" data-testid="guides-field-manual-link">
-            Leonida Field Manual
-          </Link>
-        )}
         {route.note && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{route.note}</Notice>}
         {c.partial && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{c.partial}</Notice>}
 
@@ -144,6 +157,13 @@ export default function Catalog({ route }) {
           </label>
           <ChoicePicker label={`Sort ${route.title}`} value={sort} onChange={onSort} testId="catalog-sort-select"
             options={[["default", "Featured order"], ["name", "Name A–Z"], ["-name", "Name Z–A"], ...(c.sorts || [])]} />
+          {showPrimary && (
+            <ChoicePicker label={`Browse ${route.title} by ${primaryLabel.toLowerCase()}`}
+              value={primarySelected.length > 1 ? undefined : primarySelected[0] || ""}
+              placeholder={`Choose ${primaryLabel.toLowerCase()}`}
+              onChange={pickCategory} testId="catalog-category-select"
+              options={[["","All categories"], ...primaryOptions.map(([value,n]) => [value,`${value} (${n.toLocaleString()})`])]} />
+          )}
           {facets.length > 0 && (
             <button type="button" className="btn btn--ghost" onClick={(event) => { sheetFocus.remember(event.currentTarget); setSheet(true); }} aria-haspopup="dialog" data-testid="catalog-filters-button">
               <SlidersHorizontal aria-hidden="true" /> Filters{filters.length > 0 && <span className="count" data-testid="catalog-filters-count">{filters.length}</span>}
