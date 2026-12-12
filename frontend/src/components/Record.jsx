@@ -18,6 +18,20 @@ const jump = (id) => (ev) => {
   if (el) scrollToY(el.getBoundingClientRect().top + window.scrollY - 130);
 };
 
+export const editorialSectionClass = (title) =>
+  /^(?:warnings?|caution|important|tips?|pro tips?|quick tips?|comparison)(?:$|\s*[:–-])/i.test(title)
+    ? "card editorial-section editorial-section--callout"
+    : "editorial-section";
+
+export const EditorialContents = ({ sections, record = false }) => sections.length > 1 ? (
+  <details className="editorial-contents" data-testid={record ? "record-nav" : "editorial-contents"}>
+    <summary><span>On this page</span><span className="count">{sections.length}</span><ChevronDown aria-hidden="true" /></summary>
+    <nav aria-label="On this page">
+      {sections.map((s) => <a key={s.id} href={`#${s.id}`} onClick={jump(s.id)} className="rec-link" data-testid={record ? `record-nav-${slugify(s.title)}` : undefined}>{s.title}</a>)}
+    </nav>
+  </details>
+) : null;
+
 const NONE = {};
 const TICK = ["collectibles", "activities", "guides", "robberies"];
 const useChecks = () => {
@@ -174,20 +188,16 @@ export const RecordMetrics = ({ rec }) =>
 export const RecordNav = ({ rec }) => {
   const [prefs] = usePrefs();
   const sections = visibleRecordSections(rec, prefs.spoilers);
-  return sections.length > 1 ? (
-    <nav className="rec-nav no-scrollbar" aria-label="Sections of this record" data-testid="record-nav">
-      {sections.map((s) => <a key={s.title} href={`#${sid(s)}`} onClick={jump(sid(s))} className="chip" data-testid={`record-nav-${slugify(s.title)}`}>{s.title}</a>)}
-    </nav>
-  ) : null;
+  return <EditorialContents record sections={sections.map(s => ({ title: s.title, id: sid(s) }))} />;
 };
 
 export const RecordSections = ({ rec, startIndex = 0 }) => {
   const [prefs] = usePrefs();
   const sections = visibleRecordSections(rec, prefs.spoilers);
   return sections.length ? (
-    <div className="grid gap-[calc(var(--u)*3)]" data-testid="record-sections">
+    <div className="editorial-flow" data-testid="record-sections">
       {sections.map((s, n) => (
-        <section key={s.title} id={sid(s)} className="card rec-sec" data-testid={`record-section-${slugify(s.title)}`}>
+        <section key={s.title} id={sid(s)} className={editorialSectionClass(s.title)} data-testid={`record-section-${slugify(s.title)}`}>
           <header className="flex items-baseline gap-3"><span className="rec-sec__n">{String(startIndex + n + 1).padStart(2, "0")}</span><h2 className="h2">{s.title}</h2></header>
           {s.blocks.map((b, i) => <Block key={i} b={{ ...b, key: `${rec.key}/${rec.slug}/${slugify(s.title)}/${i}` }} id={sid(s)} tick={TICK.includes(rec.key) ? "all" : "steps"} />)}
         </section>

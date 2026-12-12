@@ -13,7 +13,7 @@ import { usePage } from "@/lib/page";
 import { orderCategoryRecord } from "@/lib/categoryDetail.mjs";
 import { Credit, Empty, Img, Notice, SectionHead, ShareButton, Status } from "@/components/kit";
 import { LinkList, PageHead, RouteCard } from "@/components/Page";
-import { RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
+import { EditorialContents, editorialSectionClass, RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { Gallery } from "@/components/Lightbox";
 
 const usePageDoc = (route) => {
@@ -58,13 +58,13 @@ export function Sheet({ route }) {
       {page && !hidden && (
         <>
           <section className="section" data-testid="sheet-sections">
-            <SectionHead title={filled ? "On this page" : "What this page will cover"} count={page.sections.length} />
-            <div className={`grid gap-[calc(var(--u)*3)] ${filled ? "max-w-[64rem]" : "md:grid-cols-2 xl:grid-cols-3"}`}>
-              {page.sections.map((s) => (
-                <section key={s.heading} className="card p-[calc(var(--u)*6)] gap-3 prose" data-testid={`sheet-section-${slugify(s.heading)}`}>
-                  <div className="flex items-start justify-between gap-3">
+            {filled ? <EditorialContents sections={page.sections.map((s, i) => ({ title: s.heading, id: `sheet-${i}-${slugify(s.heading)}` }))} /> : <SectionHead title="What this page will cover" count={page.sections.length} />}
+            <div className={filled ? "editorial-flow max-w-[64rem]" : "grid gap-[calc(var(--u)*3)] md:grid-cols-2 xl:grid-cols-3"}>
+              {page.sections.map((s, i) => (
+                <section key={s.heading} id={`sheet-${i}-${slugify(s.heading)}`} className={filled ? editorialSectionClass(s.heading) : "card p-[calc(var(--u)*6)] gap-3 prose"} data-testid={`sheet-section-${slugify(s.heading)}`}>
+                  <div className="editorial-heading">
                     <h2 className="d3">{s.heading}</h2>
-                    <Status value={s.body?.length ? s.status || page.status : "unknown"} />
+                    {(!filled || !s.body?.length || (s.status && s.status !== page.status)) && <Status value={s.body?.length ? s.status || page.status : "unknown"} />}
                   </div>
                   {s.body?.length ? <Body section={s} /> : <p className="sm mute m-0">Not documented.</p>}
                   <LinkList links={s.links} id="sheet-link" />
@@ -242,14 +242,17 @@ export function Article({ route }) {
       <PageHead route={route} />
       {!page ? (error ? <DataUnavailable retry={()=>mutate()} /> : <Loading />) : (
         <div className="grid gap-[calc(var(--u)*12)] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] mt-[calc(var(--u)*14)]">
-          <div className="grid gap-[calc(var(--u)*10)] content-start prose" data-testid="article-body">
-            {page.sections.map((s) => (
-              <section key={s.heading} className="grid gap-4" data-testid={`article-section-${slugify(s.heading)}`}>
+          <div className="content-start prose min-w-0" data-testid="article-body">
+            <EditorialContents sections={page.sections.map((s, i) => ({ title: s.heading, id: `article-${i}-${slugify(s.heading)}` }))} />
+            <div className="editorial-flow">
+            {page.sections.map((s, i) => (
+              <section key={s.heading} id={`article-${i}-${slugify(s.heading)}`} className={editorialSectionClass(s.heading)} data-testid={`article-section-${slugify(s.heading)}`}>
                 <h2 className="lead">{s.heading}</h2>
                 <Body section={s} />
                 <LinkList links={s.links} id="article-link" />
               </section>
             ))}
+            </div>
           </div>
           <aside className="grid gap-[calc(var(--u)*3)] content-start lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)] self-start">
             {route.form && <MessageForm kind={route.form} />}
@@ -272,10 +275,10 @@ export function Notes({ route }) {
   return (
     <section className="wrap section" data-testid="page-notes">
       <SectionHead title="Notes" count={sections.length} />
-      <div className="grid gap-[calc(var(--u)*3)] max-w-[64rem]">
+      <div className="editorial-flow max-w-[64rem]">
         {sections.map((s) => (
-          <section key={s.heading} className="card p-[calc(var(--u)*6)] gap-3 prose">
-            <div className="flex items-start justify-between gap-3"><h2 className="d3">{s.heading}</h2>{s.status && <Status value={s.status} />}</div>
+          <section key={s.heading} className={editorialSectionClass(s.heading)}>
+            <div className="editorial-heading"><h2 className="d3">{s.heading}</h2>{s.status && <Status value={s.status} />}</div>
             <Body section={s} />
             <LinkList links={s.links} id="notes-link" />
           </section>
