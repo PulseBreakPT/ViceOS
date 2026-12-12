@@ -1,6 +1,7 @@
 import { PublisherSources } from "@/components/PublisherSources";
 import { lazy } from "react";
 import "@/App.css";
+import "@/editorial.css";
 import { BrowserRouter, HashRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AudioProvider } from "@/lib/audio";
 import { catalogPath, resolve, useManifestState } from "@/lib/routes";

@@ -1,0 +1,56 @@
+.editorial-flow {
+  display: grid;
+  min-width: 0;
+  gap: 0;
+}
+.editorial-section {
+  display: grid;
+  min-width: 0;
+  gap: calc(var(--u) * 4);
+  padding-block: calc(var(--u) * 7);
+  scroll-margin-top: calc(var(--header-h) + 2rem);
+  overflow-wrap: anywhere;
+}
+.editorial-flow > .editorial-section + .editorial-section {
+  border-top: 1px solid color-mix(in srgb, var(--t-400) 24%, transparent);
+}
+.editorial-flow > .editorial-section:first-child { padding-top: calc(var(--u) * 4); }
+.editorial-section > :is(h2, header),
+.editorial-section .editorial-heading > h2 { color: var(--t-250); }
+.editorial-section .body { max-width: 70ch; }
+.editorial-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: calc(var(--u) * 2) calc(var(--u) * 4);
+}
+.editorial-heading h2 { min-width: 0; }
+.editorial-section.editorial-section--callout {
+  padding: calc(var(--u) * 6);
+  margin-block: calc(var(--u) * 3);
+}
+.editorial-contents {
+  width: 100%;
+  max-width: 64rem;
+  margin-block: calc(var(--u) * 4);
+  border-block: 1px solid color-mix(in srgb, var(--t-400) 30%, transparent);
+  text-align: left;
+}
+.editorial-contents > summary {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 3);
+  padding-block: calc(var(--u) * 3);
+  cursor: pointer;
+  font-weight: 700;
+  list-style: none;
+}
+.editorial-contents > summary::-webkit-details-marker { display: none; }
+.editorial-contents > summary > svg { margin-inline-start: auto; width: 1.15em; height: 1.15em; flex: none; }
+.editorial-contents[open] > summary > svg { transform: rotate(180deg); }
+.editorial-contents > nav { display: grid; gap: calc(var(--u) * 2); padding-bottom: calc(var(--u) * 4); }
+.editorial-contents > nav > a { display: block; padding-block: calc(var(--u) * 1.5); overflow-wrap: anywhere; }
+.editorial-contents :is(summary, a):focus-visible { outline: 2px solid var(--t-250); outline-offset: 3px; }
+@media (min-width: 768px) {
+  .editorial-contents > nav { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: calc(var(--u) * 6); }
+}

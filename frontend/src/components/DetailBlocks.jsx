@@ -11,6 +11,8 @@ import { StationButton, useAudio } from "@/lib/audio";
 import { Img, PlatformToggle } from "@/components/kit";
 import { Gallery } from "@/components/Lightbox";
 import { CheatCode } from "@/components/CheatCode";
+import { EditorialContents, editorialSectionClass } from "@/components/Record";
+import { slugify } from "@/lib/categories";
 
 const clock = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 const SETS = ["collectibles", "activities", "robberies"];
@@ -151,15 +153,18 @@ const Gang = ({ x }) => (
 );
 
 const Guide = ({ x }) => (
-  <div className="grid gap-[calc(var(--u)*10)]" data-testid="guide-body">
-    {x.sections.map((s) => (
-      <section key={s.h}>
+  <div className="grid gap-[calc(var(--u)*6)]" data-testid="guide-body">
+    <EditorialContents sections={x.sections.map((s, i) => ({ title: s.h, id: `guide-${i}-${slugify(s.h)}` }))} />
+    <div className="editorial-flow">
+    {x.sections.map((s, i) => (
+      <section key={s.h} id={`guide-${i}-${slugify(s.h)}`} className={editorialSectionClass(s.h)}>
         <h2 className="lead">{s.h}</h2>
-        <div className="grid gap-4 mt-[calc(var(--u)*4)]">
+        <div className="grid gap-4">
           {s.p.map((p) => <p key={p.slice(0, 40)} className="body soft max-w-[58ch] m-0">{p}</p>)}
         </div>
       </section>
     ))}
+    </div>
     <div className="flex flex-wrap gap-3">
       {x.links.map((l) => <Link key={l.to} to={l.to} className="btn" data-testid={`guide-link-${l.to.slice(1).replace(/\//g, "-")}`}>{l.label} <ArrowRight className="nudge" aria-hidden="true" /></Link>)}
     </div>
