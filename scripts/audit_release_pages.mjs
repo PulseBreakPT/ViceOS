@@ -104,6 +104,21 @@ async function auditContextualVisual(page,path){
     throw Error("Contextual image or adjacent publisher credit incorrect");
 }
 
+// A lazy responsive image can switch requests immediately after scrolling it into
+// view. Decode the currently selected candidate only after it has loaded, and
+// require it to remain selected until decode completes. Broken files never pass.
+async function decodedHomepageImage(selector) {
+  const image = document.querySelector(selector);
+  const selected = image?.currentSrc;
+  if (!selected || !image.complete || image.naturalWidth <= 0) return false;
+  try {
+    await image.decode();
+  } catch {
+    return false;
+  }
+  return image.isConnected && image.currentSrc === selected && image.complete && image.naturalWidth > 0;
+}
+
 async function auditHomeVisuals(page) {
   const selectors = [
     '[data-testid="home-hero-art"] img',
@@ -118,10 +133,8 @@ async function auditHomeVisuals(page) {
     await image.waitFor({state:"attached",timeout:10000});
     await image.scrollIntoViewIfNeeded();
     try {
-      await image.evaluate(async node => {
-        await node.decode();
-        if (!node.naturalWidth) throw Error("Missing homepage image");
-      });
+      const decoded = await page.waitForFunction(decodedHomepageImage, selector, { timeout:8000, polling:100 });
+      await decoded.dispose();
     } catch (error) {
       const state = await image.evaluate(node => ({
         src: node.currentSrc || node.src, complete: node.complete,
