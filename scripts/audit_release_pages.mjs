@@ -68,8 +68,12 @@ async function auditCatalogueCategories(page, base) {
   await manual.waitFor({state:"visible",timeout:15000});
   if(!(await manual.getAttribute("href"))?.endsWith("#/guides/field-manual"))throw Error("Field Manual URL changed");
   await select("guide-topic-select", "Platforms & troubleshooting");
+  await page.waitForFunction(() => {
+    const [path,query]=window.location.hash.slice(1).split("?");
+    return path==="/guides"&&new URLSearchParams(query).get("topic")==="platform";
+  },{},{timeout:10000});
   await page.getByTestId("guide-topic-platform").waitFor({state:"visible",timeout:10000});
-  if(await page.getByTestId("guide-topic-start").count())throw Error("Nonselected guide categories are still shown");
+  await page.getByTestId("guide-topic-start").waitFor({state:"detached",timeout:10000});
   await page.getByTestId("catalog-search-input").fill("Remote Play");
   await page.getByRole("link",{name:/GTA VI on PS Remote Play/}).click({timeout:10000});
   await page.waitForURL(/#\/guides\/ps5-remote-play$/,{timeout:10000});
