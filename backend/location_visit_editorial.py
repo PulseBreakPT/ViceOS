@@ -93,4 +93,19 @@ def overlay(out, base, rows=None):
         if not any(c.get("url")==source_url for c in rec["credits"]):
             rec["credits"].append({"name":"GTADB and contributors — location identity","url":source_url,"licence":"CC BY 4.0"})
         stats["enriched"] += 1
+    starlet = out.get(("landmarks", "starlet-motel-l304"))
+    point = by_pin.get("L304", [])
+    if (starlet and len(point) == 1 and point[0]["slug"] == "starlet-motel-l304"
+            and point[0]["name"] == "Starlet Motel"
+            and not any(s.get("title") == "Two proposed Florida references" for s in starlet["sections"])):
+        ogm = "https://github.com/fbritoferreira/gta6"
+        case = "https://mapheist.com/en/case/port-gellhorn-01/"
+        starlet["sections"].append({"title": "Two proposed Florida references", "spoiler": False, "blocks": [
+            {"t": "p", "text": "Open GTA 6 Map associates this landmark with the Economy Inn in Lawtey. Treat that identification as a community proposal, not a confirmed Rockstar reference.",
+             "claim_source": {"name": "Open GTA 6 Map", "url": ogm, "status": "reported", "checked": "2026-12-12", "locus": "Starlet Motel landmark record L304"}},
+            {"t": "p", "text": "Mapheist instead proposes the Dixie Motel in Hilliard after comparing the roadside sign and building. The two references are different Florida sites. This disagreement does not change where to find the motel in the game.",
+             "claim_source": {"name": "Mapheist · Starlet Motel case study", "url": case, "status": "reported", "checked": "2026-12-12", "locus": "Exterior comparison and prototype entry"}},
+        ]})
+        add_source(starlet, "Open GTA 6 Map · community landmark reference", ogm, GANG_LICENCE)
+        add_source(starlet, "Mapheist · community case study", case)
     return dict(stats)
