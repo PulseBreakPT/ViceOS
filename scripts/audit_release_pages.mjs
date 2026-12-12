@@ -198,6 +198,47 @@ const viewports=[
   {name:"tv-4k",width:3840,height:2160,hasTouch:true,tv:true}
 ];
 const previewRoutes=new Set(["/","/guides","/map","/garage/compare","/more/characters","/track"]);
+// Only serialize preview capture; route and control assertions stay unchanged.
+let previewQueue=Promise.resolve();
+function captureResponsivePreview(page, viewport, path, output){
+  const operation=previewQueue.then(async()=>{
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+    if(viewport.name==="tv-4k"&&path==="/guides"){
+      await page.waitForFunction(()=>{
+        const head=document.querySelector('[data-testid="page-head"][data-banner]');
+        const count=document.querySelector('[data-testid="catalog-result-count"]');
+        return Boolean(head&&count&&/^[1-9][0-9,]* results?$/.test(count.textContent.trim())&&
+          document.querySelector('[data-testid="guide-topic-platform"]')&&
+          document.querySelector('[data-testid="guides-field-manual-link"]'));
+      },null,{timeout:10000});
+      await page.evaluate(async()=>{
+        const head=document.querySelector('[data-testid="page-head"][data-banner]');
+        const style=head.style.getPropertyValue("--scene").trim();
+        const match=/^url\("([^"]+)"\)$/.exec(style);
+        if(!match)throw Error("Guides 4K preview banner URL is missing");
+        const url=new URL(match[1],location.href);
+        if(url.origin!==location.origin)throw Error("Unexpected preview banner origin");
+        const image=new Image();
+        image.src=url.href;
+        let timer;
+        try {
+          await Promise.race([
+            (async()=>{
+              await Promise.all([document.fonts.ready,image.decode()]);
+              if(!image.naturalWidth)throw Error("Guides 4K preview banner did not decode");
+              await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+            })(),
+            new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error("Guides 4K preview paint timed out")),10000);})
+          ]);
+        } finally { clearTimeout(timer); }
+      });
+    }
+    await page.screenshot({path:output,animations:"disabled",scale:"css"});
+  });
+  // A capture failure is reported by the caller without blocking other viewports.
+  previewQueue=operation.catch(()=>{});
+  return operation;
+}
 const results=[];
 const navigation=[];
 const controls=[];
@@ -258,8 +299,7 @@ try{
         if(previewRoutes.has(path)){
           const folder=resolve(dirname(report),"responsive-preview",viewport.name);
           await mkdir(folder,{recursive:true});
-          await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
-          await page.screenshot({path:resolve(folder,(path==="/"?"home":path.slice(1).replaceAll("/","-"))+".png"),animations:"disabled",scale:"css"});
+          await captureResponsivePreview(page,viewport,path,resolve(folder,(path==="/"?"home":path.slice(1).replaceAll("/","-"))+".png"));
         }
         await auditContextualVisual(page,path);
         if(path==="/") await auditHomeVisuals(page);
