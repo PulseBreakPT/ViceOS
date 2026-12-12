@@ -15,6 +15,23 @@ class OfficialUpdatesTests(unittest.TestCase):
         self.assertEqual(p['sections'][0]['heading'], 'Title Update 930.087.001')
         self.assertIn('does not provide a separate build number', p['sections'][0]['body'][1])
 
+    def test_december_dossier_uses_primary_notes_and_has_no_stale_forecast(self):
+        path = ROOT / 'backend/content/records/patches/update-1-003-001.json'
+        record = json.loads(path.read_text())
+        index = json.loads((PAGES / 'patches.json').read_text())
+        self.assertEqual((record['key'], record['slug']), ('patches', 'update-1-003-001'))
+        self.assertEqual(record['status'], 'official')
+        self.assertEqual(record['source']['url'], index['sources'][0]['url'])
+        self.assertIn(record['source']['url'], {s['url'] for s in record['sources']})
+        self.assertIn('/guides/patch-symptom-checks', {url for _, url in index['sections'][0]['links']})
+        items = record['sections'][0]['blocks'][0]['items']
+        self.assertEqual([i['title'].split(' · ')[0] for i in items],
+                         ['Fully Catered', 'Power Play', 'The Cartel Heist'])
+        text = json.dumps(record, ensure_ascii=False)
+        self.assertIn('does not give a separate build number', text)
+        for stale in ('No official notes', '11 Dec to 16 Dec', 'GTA Online Holiday Calendar'):
+            self.assertNotIn(stale, text)
+
     def test_timeline_and_press_post_remain_separate(self):
         p = json.loads((PAGES / 'updates.json').read_text())
         self.assertEqual([x['heading'] for x in p['sections'][:3]], ['8 December 2026', '30 November 2026', '23 November 2026'])
