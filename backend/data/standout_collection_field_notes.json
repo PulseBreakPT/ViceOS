@@ -1,0 +1,739 @@
+[
+  {
+    "key": "vehicles",
+    "slug": "anarchist-dominator",
+    "name": "Anarchist Dominator",
+    "section": {
+      "title": "Crosstown rooftop rather than street parking",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Enter the multi-storey car park and go to the open top level. Scan around the yellow L3 marking for the dark Dominator with red stripes. A visit with an empty bay does not rule out the location.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Anarchist Dominator",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Anarchist Dominator",
+      "url": "https://gtatown.com/garage/vehicles/anarchist-dominator"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "blazin-phoenix",
+    "name": "Blazin' Phoenix",
+    "section": {
+      "title": "The story car is not the collection unlock",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start with Catch a Bigger Fish and finish Cal’s fishing challenges. Follow up with Joey at Coastal Auto Care and check behind the workshop. The Phoenix you drive during Unwanted Attention does not fill the same collection entry.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Blazin' Phoenix",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Blazin' Phoenix",
+      "url": "https://gtatown.com/garage/vehicles/blazin-phoenix"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "bloodbath-phoenix",
+    "name": "Bloodbath Phoenix",
+    "section": {
+      "title": "Check the Salton towing compound",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the Phoenix at the Slator Towing operation in Salton. The black upper body and red wheel trim distinguish this one from the other Phoenix variants in the same set.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Bloodbath Phoenix",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Bloodbath Phoenix",
+      "url": "https://gtatown.com/garage/vehicles/bloodbath-phoenix"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "bullion-gauntlet",
+    "name": "Bullion Gauntlet",
+    "section": {
+      "title": "Search the Millport container rather than the road",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Identify the yellow SCOOP container in Millport. If debris is blocking its opening, move the obstruction with an in-game vehicle before trying to scan the Gauntlet.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Bullion Gauntlet",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Bullion Gauntlet",
+      "url": "https://gtatown.com/garage/vehicles/bullion-gauntlet"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "cherry-bomb-chino",
+    "name": "Cherry Bomb Chino",
+    "section": {
+      "title": "One car, two progress checks",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the eastern yard of Saber Shipping in Little Cuba. The red open-top Chino counts both as a Standout scan and as a valuable for the site, so confirm the two progress counters separately.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Cherry Bomb Chino",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Cherry Bomb Chino",
+      "url": "https://gtatown.com/garage/vehicles/cherry-bomb-chino"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "citrus-ganado",
+    "name": "Citrus Ganado",
+    "section": {
+      "title": "Start with residential parking",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx found the Ganado outside a white home in Mariana County. The published clue does not identify a street, so match the vehicle name before treating another white house as the location.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Citrus Ganado",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Citrus Ganado",
+      "url": "https://gtatown.com/garage/vehicles/citrus-ganado"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "devils-rope-gauntlet",
+    "name": "Devil's Rope Gauntlet",
+    "section": {
+      "title": "Find the Final Chapter operation",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the black Gauntlet at the Final Chapter site near Ambrosia. The web-like livery distinguishes it from the orange Revenant; collecting the site valuable and confirming the vehicle scan are separate checks.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Devil's Rope Gauntlet",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Devil's Rope Gauntlet",
+      "url": "https://gtatown.com/garage/vehicles/devils-rope-gauntlet"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "emancipator-stallion",
+    "name": "Emancipator Stallion",
+    "section": {
+      "title": "Open the garage west of Ambrosia",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Frogswater, look for the garage rather than circling the road. PowerPyx used 120113 on its in-game keypad. Expect a flat bonnet and twin grilles on the Stallion inside.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Emancipator Stallion",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Emancipator Stallion",
+      "url": "https://gtatown.com/garage/vehicles/emancipator-stallion"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/emancipator-stallion"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "firebug-dominator",
+    "name": "Firebug Dominator",
+    "section": {
+      "title": "Find the Dominator at the west-side operation",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Visit the Kolts & Associates site west of Port Gellhorn. Look for its red-and-black Dominator and confirm the vehicle entry as well as the operation’s key valuable.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Firebug Dominator",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Firebug Dominator",
+      "url": "https://gtatown.com/garage/vehicles/firebug-dominator"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "marthas-vamos",
+    "name": "Martha's Vamos",
+    "section": {
+      "title": "The Bonanza lead is a garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the garage in Bonanza, in northwestern Lummox County. In the dark, the Vamos’s black steel wheels are more useful than judging its worn green paint alone.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Martha's Vamos",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Martha's Vamos",
+      "url": "https://gtatown.com/garage/vehicles/marthas-vamos"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "revenant-gauntlet",
+    "name": "Revenant Gauntlet",
+    "section": {
+      "title": "Look in a barn, not the operation yard",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "West of Ambrosia, check the barn for an orange Gauntlet in rough condition. It is not the black Devil’s Rope car from the nearby Final Chapter site.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Revenant Gauntlet",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Revenant Gauntlet",
+      "url": "https://gtatown.com/garage/vehicles/revenant-gauntlet"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "soaring-phoenix",
+    "name": "Soaring Phoenix",
+    "section": {
+      "title": "Try the side button at the Watson Bay garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Watson Bay garage, look for the control to the right of the door behind the boxes. Once it opens, you can scan the Phoenix there rather than trying to clear enough space to drive it outside.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Soaring Phoenix",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Soaring Phoenix",
+      "url": "https://gtatown.com/garage/vehicles/soaring-phoenix"
+    },
+    "group": "Ripped & Shredded",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "blazing-mallard",
+    "name": "Blazing Mallard",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Blazing Mallard",
+      "url": "https://gtatown.com/garage/vehicles/blazing-mallard"
+    },
+    "section": {
+      "title": "Look outside the airstrip hangar",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bobcat Key's airstrip is the right stop for this aircraft, not the road garage. Look for the yellow Mallard with red flames beside the hangar.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Blazing Mallard",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "blood-fever-sovereign",
+    "name": "Blood Fever Sovereign",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Blood Fever Sovereign",
+      "url": "https://gtatown.com/garage/vehicles/blood-fever-sovereign"
+    },
+    "section": {
+      "title": "Check the La Perle fire station garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The white bay at the La Perle fire station is the pickup lead. PowerPyx reports the motorcycle does not always appear, so one empty visit is not a definitive check.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Blood Fever Sovereign",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "brimstone-golfer",
+    "name": "Brimstone Golfer",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Brimstone Golfer",
+      "url": "https://gtatown.com/garage/vehicles/brimstone-golfer"
+    },
+    "section": {
+      "title": "The mansion garage is the landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the southeastern end of Leaf Links, use the garage of the large mansion as the landmark. The existing blue-flame identification helps distinguish the hot rod once you reach it.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Brimstone Golfer",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "broken-oak-bobcat",
+    "name": "Broken Oak Bobcat",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Broken Oak Bobcat",
+      "url": "https://gtatown.com/garage/vehicles/broken-oak-bobcat"
+    },
+    "section": {
+      "title": "Search residential parking in northern Leonard County",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The documented lead is a yellow-toned Bobcat outside a house in northern Leonard County. A pink bonnet helps confirm you have the right variant; the published description alone does not establish a street address.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Broken Oak Bobcat",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "caliente-picador",
+    "name": "Caliente Picador",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Caliente Picador",
+      "url": "https://gtatown.com/garage/vehicles/caliente-picador"
+    },
+    "section": {
+      "title": "Clear the container entrance before scanning",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the yellow SCOOP container in Mariana County. The playthrough used the nearby in-game bulldozer to clear red containers from the approach; the yellow container then still needs to be opened in-game.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Caliente Picador",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "oxygen-zombie-bobber",
+    "name": "Oxygen Zombie Bobber",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Oxygen Zombie Bobber",
+      "url": "https://gtatown.com/garage/vehicles/oxygen-zombie-bobber"
+    },
+    "section": {
+      "title": "Look beneath the bridge, not on it",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The blue motorcycle is documented below the bridge between Oldby Island and Washington Island. Check at ground level rather than riding across and mistaking an empty roadway for a failed spawn.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Oxygen Zombie Bobber",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "rampant-stallion",
+    "name": "Rampant Stallion",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Rampant Stallion",
+      "url": "https://gtatown.com/garage/vehicles/rampant-stallion"
+    },
+    "section": {
+      "title": "Waning Sands garage and the base Stallion",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "GTABase documents the modified Stallion inside a Waning Sands garage, not as ordinary traffic. Look for the exposed supercharger to distinguish this build from the stock ’68 Stallion.",
+          "claim_source": {
+            "name": "GTABase · Variant location and map",
+            "url": "https://www.gtabase.com/gta-6/vehicles/rampant-stallion",
+            "locus": "Rampant Stallion",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/rampant-stallion"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "red-hot-hustler",
+    "name": "Red Hot Hustler",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Red Hot Hustler",
+      "url": "https://gtatown.com/garage/vehicles/red-hot-hustler"
+    },
+    "section": {
+      "title": "Use the car park behind the Capri hotel",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look behind the hotel by the Capri beach, rather than at its front approach. Use the existing flame treatment and upright cab as a match; the car park is the useful location clue.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Red Hot Hustler",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "rocket-slamvan",
+    "name": "Rocket Slamvan",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Rocket Slamvan",
+      "url": "https://gtatown.com/garage/vehicles/rocket-slamvan"
+    },
+    "section": {
+      "title": "The Watson Bay vehicle is in the north room",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the north end of the garage in Watson Bay rather than the front rooms. If the in-game door prompt is still unavailable, check your Chapter 3 progress and whether you've received Yasmani’s Snap Gun.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Rocket Slamvan",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": [
+      "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "turbo-ruiner",
+    "name": "Turbo Ruiner",
+    "group": "Hot Rods",
+    "identity": {
+      "name": "Turbo Ruiner",
+      "url": "https://gtatown.com/garage/vehicles/turbo-ruiner"
+    },
+    "section": {
+      "title": "Use the red house as the landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The lead is a small red house on the east side of Key Lento. The Ruiner itself is grey; the building colour describes where to look, not the vehicle’s trim.",
+          "claim_source": {
+            "name": "PowerPyx · Hot Rods playthrough",
+            "url": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+            "locus": "Turbo Ruiner",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "blue-silk-walton",
+    "name": "Blue Silk Walton",
+    "group": "Donks",
+    "identity": {
+      "name": "Blue Silk Walton",
+      "url": "https://gtatown.com/garage/vehicles/blue-silk-walton"
+    },
+    "section": {
+      "title": "Check the riverside car park in Rockridge",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx found the blue pickup in a Rockridge car park near the river. Use the blue finish to confirm the Walton; the lead is a parked vehicle rather than ordinary traffic.",
+          "claim_source": {
+            "name": "PowerPyx · Donks playthrough",
+            "url": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+            "locus": "Blue Silk Walton",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "bourbon-windsor",
+    "name": "Bourbon Windsor",
+    "group": "Donks",
+    "identity": {
+      "name": "Bourbon Windsor",
+      "url": "https://gtatown.com/garage/vehicles/bourbon-windsor"
+    },
+    "section": {
+      "title": "Find the photo shoot at Sound4Sound",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look inside the Sound4Sound Studio operation in Stockyard. The garage photo setup is the distinguishing location clue; a Windsor elsewhere will not necessarily be this variant.",
+          "claim_source": {
+            "name": "PowerPyx · Donks playthrough",
+            "url": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+            "locus": "Bourbon Windsor",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "charred-toros",
+    "name": "Charred Toros",
+    "group": "Donks",
+    "identity": {
+      "name": "Charred Toros",
+      "url": "https://gtatown.com/garage/vehicles/charred-toros"
+    },
+    "section": {
+      "title": "The Donks variant is a separate La Perle lead",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx places the Charred variant by the house at a San4San operation in La Perle. This is separate from the regular Toros and Lustrous leads on the islands in the base Toros dossier.",
+          "claim_source": {
+            "name": "PowerPyx · Donks playthrough",
+            "url": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+            "locus": "Charred Toros",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "peppermint-stanier",
+    "name": "Peppermint Stanier",
+    "group": "Donks",
+    "identity": {
+      "name": "Peppermint Stanier",
+      "url": "https://gtatown.com/garage/vehicles/peppermint-stanier"
+    },
+    "section": {
+      "title": "Turn into the La Perle shop alley",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look beside the neighbourhood minimarket in the alley rather than on the main road. The metallic turquoise car is the Peppermint variant, not a standard Stanier.",
+          "claim_source": {
+            "name": "PowerPyx · Donks playthrough",
+            "url": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+            "locus": "Peppermint Stanier",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "pink-gin-tulip",
+    "name": "Pink Gin Tulip",
+    "group": "Donks",
+    "identity": {
+      "name": "Pink Gin Tulip",
+      "url": "https://gtatown.com/garage/vehicles/pink-gin-tulip"
+    },
+    "section": {
+      "title": "Check both Janjak’s Garage counters",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look inside the garage at Janjak’s operation in La Perle. The pink car is also an operation valuable, so verify the operation and Standout progress separately.",
+          "claim_source": {
+            "name": "PowerPyx · Donks playthrough",
+            "url": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+            "locus": "Pink Gin Tulip",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "corroborating_sources": []
+  }
+]

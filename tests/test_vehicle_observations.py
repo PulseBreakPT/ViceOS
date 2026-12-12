@@ -55,3 +55,41 @@ class VehicleObservationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             add_vehicle_profiles(dossiers, [{**row, "evidence":"different-vehicle.jpg"}])
         self.assertEqual(dossiers, saved)
+
+
+class StandoutCollectionFieldNotesTest(unittest.TestCase):
+    def test_collection_adds_27_individual_notes_without_erasing_sightings(self):
+        from standout_collection_field_notes import SOURCES, RAMPANT_SOURCE, append_notes
+        from vehicle_observations import add_vehicle_profiles
+
+        dossiers = {}
+        add_vehicle_profiles(dossiers)
+        original = {key: list(dossiers[key]["sections"]) for key in
+                    ("vehicles/bloodbath-phoenix", "vehicles/red-hot-hustler", "vehicles/charred-toros")}
+        dossiers["vehicles/bloodbath-phoenix"]["gallery"] = [{"src": "/keep.webp"}]
+        append_notes(dossiers)
+        append_notes(dossiers)
+        allowed = {*SOURCES.values(), RAMPANT_SOURCE}
+        actual = {key for key, row in dossiers.items() if any(
+            b.get("claim_source", {}).get("url") in allowed
+            for s in row["sections"] for b in s["blocks"])}
+        self.assertEqual(len(actual), 27)
+        self.assertNotIn("vehicles/axanthic-transgressor", actual)
+        for key, sections in original.items():
+            self.assertEqual(dossiers[key]["sections"][:-1], sections)
+        updated = dossiers["vehicles/bloodbath-phoenix"]
+        self.assertEqual(updated["gallery"], [{"src": "/keep.webp"}])
+        self.assertEqual(sum(r["url"] == SOURCES["Ripped & Shredded"] for r in updated["sources"]), 1)
+        self.assertTrue(all("entity" not in dossiers[key] for key in actual))
+        rampant = dossiers["vehicles/rampant-stallion"]
+        self.assertEqual(rampant["sections"][-1]["blocks"][0]["claim_source"]["url"], RAMPANT_SOURCE)
+
+    def test_rejects_unknown_source_before_mutating(self):
+        import json
+        from standout_collection_field_notes import DATA, append_notes
+        rows = json.loads((DATA / "standout_collection_field_notes.json").read_text())
+        rows[-1]["section"]["blocks"][0]["claim_source"]["url"] = "https://example.com/unknown"
+        dossiers = {}
+        with self.assertRaises(ValueError):
+            append_notes(dossiers, rows)
+        self.assertEqual(dossiers, {})
