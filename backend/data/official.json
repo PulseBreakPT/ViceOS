@@ -2670,6 +2670,19 @@
   },
   "news": [
     {
+      "slug": "justice-original-score-out-now",
+      "title": "Justice’s GTA VI Original Score is out now",
+      "date": "2026-12-11",
+      "image": null,
+      "href": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+      "source": "Rockstar Newswire",
+      "summary": "Rockstar released Justice’s standalone original score on December 11. It is separate from the compilation soundtrack and includes vocal collaborations with Michael McDonald, Djo and The Weeknd.",
+      "related": {
+        "path": "/music",
+        "label": "Compare the original score and soundtrack"
+      }
+    },
+    {
       "slug": "vice-city-dreamin",
       "title": "CircoLoco Records announces Vice City Dreamin’",
       "date": "2026-12-04",

@@ -44,3 +44,19 @@ class TestMusicReleases(unittest.TestCase):
             self.assertTrue(x['source'] == MUSIC or x['source'].startswith(MUSIC + '/'))
         circoloco = next(x for x in stations if x['slug'] == 'circoloco-records')
         self.assertTrue(circoloco['announcement'].startswith('https://www.rockstargames.com/newswire/'))
+
+    def test_december_score_release_has_distinct_scoped_counts(self):
+        rows = self.official['news']
+        self.assertEqual(len(rows), len({row['slug'] for row in rows}))
+        self.assertEqual([row['date'] for row in rows], sorted((row['date'] for row in rows), reverse=True))
+        release = next(row for row in rows if row['slug'] == 'justice-original-score-out-now')
+        self.assertEqual((release['date'], release['related']['path']), ('2026-12-11', '/music'))
+        page = json.loads((ROOT / 'backend/content/pages/music.json').read_text(encoding='utf-8'))
+        section = next(row for row in page['score_credits']['sections'] if row['title'] == 'The standalone score release')
+        publisher, storefront, spotify = section['blocks']
+        self.assertEqual(urlsplit(spotify['claim_source']['url']).hostname, 'open.spotify.com')
+        self.assertEqual(publisher['claim_source']['url'], release['href'])
+        self.assertIn('51 tracks', publisher['text'])
+        self.assertEqual(urlsplit(storefront['claim_source']['url']).hostname, 'music.apple.com')
+        self.assertIn('50 tracks', storefront['text'])
+        self.assertIn('neither source establishes why', storefront['text'])

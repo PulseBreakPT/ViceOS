@@ -34,3 +34,14 @@ class PlayerHelpGuideTests(unittest.TestCase):
         self.assertIn("fictional recovery item", text)
         ride = str(sitemap.load_page(routes["/guides/fast-travel"]))
         self.assertIn("on top of the regular fare", ride)
+
+    def test_samsung_cloud_is_not_a_native_platform_or_licence_transfer(self):
+        route = next(route for route in sitemap.ROUTES if route['path'] == '/guides/console-setup')
+        page = sitemap.load_page(route)
+        section = next(row for row in page['sections'] if row['heading'] == 'Console, cloud and Remote Play')
+        source = 'https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/'
+        self.assertIn(source, {item['url'] for item in page['sources']})
+        self.assertIn(source, {url for _, url in section['links']})
+        body = ' '.join(section['body'])
+        for detail in ('selected Samsung', 'Bluetooth controller', 'ad-supported', 'does not establish an Xbox licence'):
+            self.assertIn(detail, body)

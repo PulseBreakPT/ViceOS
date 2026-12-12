@@ -602,22 +602,33 @@
         "blocks": [
           {
             "t": "p",
-            "text": "Rockstar lists 30 tracks on the standalone release and additional tracks for the digital edition. The publisher page presents five singles but does not publish the complete album sequence.",
+            "text": "Rockstar announced the standalone digital score on December 11 and described it as containing 51 tracks. This is the Justice score, not the separate compilation soundtrack or a list of tracks heard on specific radio stations.",
             "claim_source": {
-              "name": "Rockstar Games",
-              "url": "https://www.rockstargames.com/VI/music",
-              "locus": "The standalone score release",
+              "name": "Rockstar Newswire · Original Score release",
+              "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+              "locus": "December 11 release announcement; publisher track total",
               "status": "official",
-              "checked": "2026-12-09"
+              "checked": "2026-12-12"
             }
           },
           {
             "t": "p",
-            "text": "The standalone score is separate from the radio soundtrack album. The Spotify edition lists 50 tracks, opening with Michael McDonald on “Starting From Zero” and closing with King Gizzard & The Lizard Wizard on “Penthouse (Finale)”. Apple's matching 50-track edition runs just over three hours and twenty minutes; other storefront editions may differ.",
+            "text": "Apple Music’s US listing shows 50 tracks and a running time of 3 hours 22 minutes. That listing and Rockstar’s announcement give different counts; neither source establishes why, so check the listing for the edition you plan to play.",
             "claim_source": {
-              "name": "Spotify and Apple Music",
+              "name": "Apple Music · US Original Score listing",
+              "url": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134",
+              "locus": "US digital listing; date, track total and duration",
+              "status": "official",
+              "checked": "2026-12-12"
+            }
+          },
+          {
+            "t": "p",
+            "text": "The standalone score also has a Spotify album listing. Use each service’s own tracklist when comparing editions.",
+            "claim_source": {
+              "name": "Spotify · Original Score album",
               "url": "https://open.spotify.com/album/3G4n0KMaVN3qVpUpk5Ln9B",
-              "locus": "Standalone original score, tracks 1 and 50; Apple Music lists the same track count and total runtime",
+              "locus": "Standalone original score listing",
               "status": "official",
               "checked": "2026-12-11"
             }

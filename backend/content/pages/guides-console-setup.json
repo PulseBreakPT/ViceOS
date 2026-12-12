@@ -3,7 +3,7 @@
   "title": "Console Setup",
   "summary": "Installation space, platform compatibility and ways to play remotely.",
   "status": "official",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "sections": [
     {
       "heading": "A boxed copy is a voucher, not a disc",
@@ -46,9 +46,16 @@
       "status": "official",
       "body": [
         "The native console releases are for PS5 and Xbox Series X|S. Rockstar separately describes Xbox Cloud Gaming access on Xbox Series X|S and Xbox One using Series S graphics settings. Cloud access is not a native Xbox One release.",
-        "Rockstar confirms Remote Play for PlayStation and Xbox and notes that network conditions can affect the experience. Check the relevant platform for current service availability."
+        "Rockstar confirms Remote Play for PlayStation and Xbox and notes that network conditions can affect the experience. Check the relevant platform for current service availability.",
+        "Xbox also documents console-free play on selected Samsung smart TVs from 2021 onward. Open the Xbox app in Samsung Gaming Hub, sign in and pair a compatible Bluetooth controller. This streams the Xbox game rather than installing it on the TV.",
+        "An eligible Xbox copy does not need to be purchased again. Cloud playtime is separate from owning the game: Xbox describes included time with Game Pass, a paid playtime option for non-subscribers, and an ad-supported option at no extra charge. Check eligibility on your TV and account; owning the PlayStation release does not establish an Xbox licence."
       ],
-      "links": []
+      "links": [
+        [
+          "Xbox Wire: Samsung TV cloud setup and eligibility",
+          "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+        ]
+      ]
     },
     {
       "heading": "If the download or installation fails",
@@ -123,6 +130,10 @@
     {
       "name": "PlayStation Portugal: Supported GTA VI languages",
       "url": "https://www.playstation.com/pt-pt/support/games/gta-vi-support/"
+    },
+    {
+      "name": "Xbox Wire: GTA VI on Samsung Gaming Hub",
+      "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
     }
   ]
 }
