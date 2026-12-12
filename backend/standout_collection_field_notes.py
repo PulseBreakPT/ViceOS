@@ -7,6 +7,7 @@ DATA = Path(__file__).parent / "data"
 POWERPYX = "https://www.powerpyx.com/"
 GTABASE = "https://www.gtabase.com/gta-6/vehicles/"
 SOURCES = {
+    "Street Racer": POWERPYX + "gta-6-street-racer-standout-vehicle-locations/",
     "Ripped & Shredded": POWERPYX + "gta-6-ripped-shredded-standout-vehicle-locations/",
     "Hot Rods": POWERPYX + "gta-6-hot-rods-standout-vehicle-locations/",
     "Donks": POWERPYX + "gta-6-donks-standout-vehicle-locations/",
@@ -21,6 +22,8 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 SUPPORT = {
+    "bloodless-jugular": {"https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/": "PC Gamer · North Belville garage cross-check"},
+    "pixel-elegy": {"https://gtatown.com/garage/vehicles/pixel-elegy": "GTA Town · Capri container cross-check"},
     "atlantic-volatus": {"https://gtatown.com/garage/vehicles/atlantic-volatus": "GTA Town · Airport variant cross-check"},
     "dantes-vitello": {GTABASE + "dantes-vitello": "GTABase · Variant cross-check"},
     "dolce-vita-rsx": {"https://gtatown.com/garage/vehicles/dolce-vita-rsx": "GTA Town · Garage cross-check"},

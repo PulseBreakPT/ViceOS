@@ -73,7 +73,14 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 70)
+        self.assertEqual(len(actual), 84)
+        street = {key for key, row in dossiers.items() if any(
+            b.get("claim_source", {}).get("url") == SOURCES["Street Racer"]
+            for s in row["sections"] for b in s["blocks"])}
+        self.assertEqual(len(street), 14)
+        self.assertTrue({"vehicles/bloodless-jugular", "vehicles/pixel-elegy"} <= street)
+        for slug in ("moses-sultan", "yagos-elegy", "venturas-blvd-elegy"):
+            self.assertNotIn("vehicles/" + slug, street)
         self.assertNotIn("vehicles/diamond-jubilee", actual)
         self.assertNotIn("vehicles/preziosa-cheetah", actual)
         self.assertNotIn("vehicles/rainbow-ripple-l20s", actual)

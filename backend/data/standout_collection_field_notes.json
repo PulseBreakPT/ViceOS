@@ -1924,5 +1924,387 @@
     },
     "group": "Ultra-Luxe",
     "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "bareback-cypher",
+    "name": "Bareback Cypher",
+    "section": {
+      "title": "Check in front of the white garage in Crosstown",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reported spot is outside a garage in Crosstown. Look for the red Cypher in front of a white garage door and check its displayed name before scanning. This is an outdoor sighting, not a claim that the garage has to be opened.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Bareback Cypher",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Bareback Cypher",
+      "url": "https://gtatown.com/garage/vehicles/bareback-cypher"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "black-widow-emerus",
+    "name": "Black Widow Emerus",
+    "section": {
+      "title": "Look for the ground-level yellow container at the port",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Port Vice City, search the fenced stack of red containers beside a parked bulldozer. The yellow container for this Emerus sits on the ground with nothing blocking it. PowerPyx shows a red lock that calls for the in-game Cut-Off Tool; this is not the container you need to clear with a bulldozer.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Black Widow Emerus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Black Widow Emerus",
+      "url": "https://gtatown.com/garage/vehicles/black-widow-emerus"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "bloodless-jugular",
+    "name": "Bloodless Jugular",
+    "section": {
+      "title": "Narrow the search to the garage at the north edge of Belville",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the small group of homes on Belville’s north edge. PC Gamer’s sighting puts the white Jugular in the garage at the southernmost property in that group. Check its displayed variant name instead of counting a different Jugular on the road.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Bloodless Jugular",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Bloodless Jugular",
+      "url": "https://gtatown.com/garage/vehicles/bloodless-jugular"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": [
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "chameleon-elegy",
+    "name": "Chameleon Elegy",
+    "section": {
+      "title": "Search the Ocean Beach park’s open car park",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the parking spaces at the large Ocean Beach park rather than the multi-storey garage. The reported sighting is a purple Elegy; scan the name since other Elegy variants have their own entries. If the lot is empty, the report notes an intermittent appearance.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Chameleon Elegy",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Chameleon Elegy",
+      "url": "https://gtatown.com/garage/vehicles/chameleon-elegy"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "drifter-elegy",
+    "name": "Drifter Elegy",
+    "section": {
+      "title": "Check the north-west garage at Gellhorn Raceway",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the circuit as the landmark, then check the enclosed garage on the north-west side of Gellhorn Raceway. The location is a garage, not a sighting of an Elegy driving the course. Verify the Drifter name before counting the find.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Drifter Elegy",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Drifter Elegy",
+      "url": "https://gtatown.com/garage/vehicles/drifter-elegy"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "hornet-growler",
+    "name": "Hornet Growler",
+    "section": {
+      "title": "Go one level up in the Ocean Beach car park",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Enter the multi-storey parking building from street level and take the ramp up once to Level 2. Look for the gold Growler there rather than assuming it will be on the roof or in the open park lot.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Hornet Growler",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Hornet Growler",
+      "url": "https://gtatown.com/garage/vehicles/hornet-growler"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "kinetic-dominator",
+    "name": "Kinetic Dominator",
+    "section": {
+      "title": "Look below Synergy Plaza without going underground",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Synergy Plaza in Rockridge, use the parking space under the central part of the building. The reported spot is at street height even though it is covered by the building. PowerPyx reports intermittent appearances, so an empty bay is not conclusive.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Kinetic Dominator",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Kinetic Dominator",
+      "url": "https://gtatown.com/garage/vehicles/kinetic-dominator"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "lagoon-schafter",
+    "name": "Lagoon Schafter",
+    "section": {
+      "title": "Check the locked yellow container in the Ocean Beach park",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Head into the Ocean Beach park and look for the yellow container with a red lock. The reported pickup requires the in-game Cut-Off Tool to open that lock. The Lagoon is not the outdoor Elegy sighting in the park’s parking lot.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Lagoon Schafter",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Lagoon Schafter",
+      "url": "https://gtatown.com/garage/vehicles/lagoon-schafter"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "mojito-tempesta",
+    "name": "Mojito Tempesta",
+    "section": {
+      "title": "Use the Akio entrance as the Tequesta Retreat landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In south-west Tequesta Retreat, check directly in front of the Akio building entrance. The reported Tempesta is parked outside. Confirm the Mojito name rather than treating every nearby Tempesta as the collection car.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Mojito Tempesta",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Mojito Tempesta",
+      "url": "https://gtatown.com/garage/vehicles/mojito-tempesta"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "nightlight-schafter",
+    "name": "Nightlight Schafter",
+    "section": {
+      "title": "Search behind the Casa Guardia site in Little Cuba",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use Casa Guardia as the Little Cuba landmark and check the back of the property for the orange Schafter. PowerPyx reports a route over the wall. This is a separate sighting from the locked Lagoon Schafter at Ocean Beach.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Nightlight Schafter",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Nightlight Schafter",
+      "url": "https://gtatown.com/garage/vehicles/nightlight-schafter"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "pixel-elegy",
+    "name": "Pixel Elegy",
+    "section": {
+      "title": "Clear the blue portable toilets before opening the Capri container",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Capri construction site, look for the yellow shipping container blocked by blue portable toilets. The reported in-game sequence is to move them with the site bulldozer, then open the container lock with the Cut-Off Tool. GTA Town independently identifies the container on Capri.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Pixel Elegy",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Pixel Elegy",
+      "url": "https://gtatown.com/garage/vehicles/pixel-elegy"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/pixel-elegy"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "tsunami-zorrusso",
+    "name": "Tsunami Zorrusso",
+    "section": {
+      "title": "Search the villa’s brown garage door in Peacock Bay",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The reported car is inside a villa garage in Peacock Bay. Look for a locked brown garage door rather than checking only the driveway. Confirm it is the Tsunami when you enter; no exact spawn guarantee is documented.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Tsunami Zorrusso",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Tsunami Zorrusso",
+      "url": "https://gtatown.com/garage/vehicles/tsunami-zorrusso"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "twinstripe-vigero",
+    "name": "Twinstripe Vigero",
+    "section": {
+      "title": "Check the frontage of Brian’s Lockup",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In southern Key Lento, check outside Brian’s Lockup for a white Vigero with blue stripes. The reported spot is outside, not in the lockup. If it is absent, recheck on a later visit rather than marking it unavailable.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Twinstripe Vigero",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Twinstripe Vigero",
+      "url": "https://gtatown.com/garage/vehicles/twinstripe-vigero"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "vice-vinyl-coquette",
+    "name": "Vice Vinyl Coquette",
+    "section": {
+      "title": "Look behind a white mansion garage door on Vespucci Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the locked white garage at the mansion on Vespucci Island. The report puts the Vice Vinyl inside, not in an outdoor parking space. Check the displayed name before scanning or driving the car.",
+          "claim_source": {
+            "name": "PowerPyx · Street Racer playthrough",
+            "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+            "locus": "Vice Vinyl Coquette",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Vice Vinyl Coquette",
+      "url": "https://gtatown.com/garage/vehicles/vice-vinyl-coquette"
+    },
+    "group": "Street Racer",
+    "corroborating_sources": []
   }
 ]
