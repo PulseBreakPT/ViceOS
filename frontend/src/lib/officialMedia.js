@@ -99,7 +99,7 @@ export function mergeOfficialGallery(existing = [], added = []) {
 export function entityCardImage(entity) {
   if (!entity || entity.masked) return null;
   const original = entity.image;
-  if (typeof original === "string" && (localMedia(original, 720) || /^\\/?static\\/illustrations\\/(?:gtadb|gtatown|hq)\\/[a-z0-9-]+\\.(?:svg|webp)$/.test(original))) return original;
+  if (typeof original === "string" && (localMedia(original, 720) || /^\/?static\/illustrations\/(?:gtadb|gtatown|hq)\/[a-z0-9-]+\.(?:svg|webp)$/.test(original))) return original;
   const group = cards.entities[entity.category];
   const slug = keyName(entity.slug).replace(/_/g, "-");
   const name = keyName(entity.name).replace(/_/g, "-");
