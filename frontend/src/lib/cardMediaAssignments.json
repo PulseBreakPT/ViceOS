@@ -15,7 +15,10 @@
       "boobie-ike": "boobie_ike_portrait",
       "drequan-priest": "drequan_priest_portrait",
       "raul-bautista": "raul_bautista_portrait",
-      "real-dimez": "real_dimez_portrait"
+      "real-dimez": "real_dimez_portrait",
+      "bae-luxe": "real_dimez_01",
+      "roxy-rashad": "real_dimez_03",
+      "lori-heder": "brian_heder_04"
     },
     "locations": {
       "vice-city": "vice_city_01",
@@ -23,24 +26,58 @@
       "grassrivers": "grassrivers_06",
       "ambrosia": "ambrosia_01",
       "port-gellhorn": "port_gellhorn_02",
-      "mount-kalaga-national-park": "mount_kalaga_national_park_01"
+      "mount-kalaga-national-park": "mount_kalaga_national_park_01",
+      "mount-kalaga": "mount_kalaga_national_park_01"
     },
     "vehicles": {
       "grotti-cheetah-95": "ultimate_edition_grotti_cheetah_01",
       "vapid-dominator-buggy-67": "ultimate_edition_vapid_buggy_01",
-      "vapid-stanier-55": "vintage_vice_city_pack_vapid_stanier_02",
+      "vapid-stanier-55": "vintage_vice_city_pack_vapid_stanier_01",
       "dinka-enduro-72": "ultimate_edition_safehouse_vehicles_02",
       "crest-kayak": "ultimate_edition_safehouse_vehicles_03",
       "shitzu-squalo": "ultimate_edition_squalo_01",
-      "vapid-ganado-70": "ultimate_edition_vapid_ganado_retro_build_01"
+      "vapid-ganado-70": "ultimate_edition_vapid_ganado_retro_build_01",
+      "principe-alvino-v1": "jason_duval_01",
+      "mammoth-dodo": "leonida_keys_01",
+      "axanthic-transgressor": "ultimate_edition_wyman_car_collection_02",
+      "survivor-riata": "ultimate_edition_wyman_car_collection_03",
+      "endurance-mamba-gt": "ultimate_edition_wyman_car_collection_04",
+      "revival-kit-car": "ultimate_edition_wyman_car_collection_05",
+      "born-free-deviant": "ultimate_edition_wyman_car_collection_06"
     },
     "shops": {
       "rideout-customs-vehicle-mod-shop-001": "ultimate_edition_rideout_customs_03",
-      "sara-s-unisex-salon-haircut-001": "ultimate_edition_saras_salon_02",
-      "electric-fang-tattoo-tattoo-001": "ultimate_edition_electric_fang_01"
+      "sara-s-unisex-salon-haircut-001": "ultimate_edition_saras_salon_01",
+      "electric-fang-tattoo-tattoo-001": "ultimate_edition_electric_fang_01",
+      "one-eyed-willie-s-auto-shop-vehicle-mod-shop-015": "ultimate_edition_one_eyed_willie_03",
+      "ptt-youngins-illegal-goods-store": "ultimate_edition_ptt_store_01"
     },
     "clothing": {
-      "stock-305-clothing-001": "ultimate_edition_stock_305_01"
+      "stock-305-clothing-001": "ultimate_edition_stock_305_03"
+    },
+    "properties": {
+      "jason-s-house-safehouse-001": "ultimate_edition_safehouse_vehicles_01",
+      "starlet-motel-safehouse-003": "port_gellhorn_01"
+    },
+    "businesses": {
+      "the-rusty-anchor-food-and-drink-002": "leonida_keys_03",
+      "delights-nightclub-002": "port_gellhorn_04",
+      "jack-of-hearts-nightclub-003": "boobie_ike_02"
+    },
+    "animals": {
+      "green-iguana": "leonida_keys_06",
+      "red-lionfish-fish": "leonida_keys_07"
+    },
+    "landmarks": {
+      "jack-of-hearts-l172": "boobie_ike_02",
+      "starlet-motel-l304": "port_gellhorn_01",
+      "starlet-motel-sign-l307": "port_gellhorn_01",
+      "the-rusty-anchor-l325": "leonida_keys_03",
+      "delights-l629": "port_gellhorn_04"
+    },
+    "activities": {
+      "classic-car-collection": "ultimate_edition_wyman_car_collection_01",
+      "arcade": "cal_hampton_02"
     }
   }
 }
