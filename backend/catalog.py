@@ -213,11 +213,19 @@ def map_entities(raw):
                      "description": f"Real-life counterpart: {p['real_life']}" if p.get("real_life") else "", "source": SRC_OGM})
         common = dict(map={"x": p["x"], "y": p["y"], "pin": pid}, source=SRC_OGM)
         slug = f"{slugify(p['name'])[:60]}-{slugify(p['id'])}"
-        fl = fields(("Area", p.get("area")), ("Real-life counterpart", p.get("real_life")), ("Service", p.get("service")))
+        disputed_prototype = p["id"] == "L304" and p["name"] == "Starlet Motel"
+        prototype = p.get("real_life")
+        summary = ("Community sources disagree on the Florida model for this motel."
+                   if disputed_prototype else (f"Inspired by {prototype}." if prototype else None))
+        if disputed_prototype:
+            pins[-1]["description"] = "Community sources disagree on the Florida model; the in-game pin is unchanged."
+        fl = fields(("Area", p.get("area")),
+                    ("Community proposal (Open GTA 6 Map)" if disputed_prototype else "Real-life counterpart", prototype),
+                    ("Service", p.get("service")))
         if p["kind"] == "hotel":
-            ents.append(E("businesses", slug, p["name"], subtitle="Hotel", summary=p.get("real_life") and f"Inspired by {p['real_life']}.", facets={"type": "Hotel", "area": p.get("area")}, fields=fl, **common))
-        ents.append(E("landmarks", slug, p["name"], subtitle=p.get("area") or kname, summary=p.get("real_life") and f"Inspired by {p['real_life']}.",
-                      facets={"type": kname, "inspiration": "Real-life match" if p.get("real_life") else None}, fields=fl, **common))
+            ents.append(E("businesses", slug, p["name"], subtitle="Hotel", summary=summary, facets={"type": "Hotel", "area": p.get("area")}, fields=fl, **common))
+        ents.append(E("landmarks", slug, p["name"], subtitle=p.get("area") or kname, summary=summary,
+                      facets={"type": kname, "inspiration": ("Disputed community match" if disputed_prototype else "Real-life match") if prototype else None}, fields=fl, **common))
     # Small, reviewed additions from the original CC BY 4.0 source, never the compiled export.
     # Place and WAiNK identities stay on the original pin IDs, including saved progress.
     review = load("gtadb_landmark_review.json")

@@ -23,3 +23,18 @@ class LocationVisitEditorialTest(unittest.TestCase):
         count=sum(any(s.get("title")=="Visiting this location" for s in r["sections"]) for r in records.values())
         print("Distinct location visit dossiers:",count)
         self.assertGreaterEqual(count,101)
+
+    def test_starlet_distinguishes_the_two_community_proposals(self):
+        from catalog import base_entities
+        from records import load
+        base, pins, _, _ = base_entities(include_legacy=False)
+        entity = next(e for e in base if e["category"] == "landmarks" and e["slug"] == "starlet-motel-l304")
+        pin = next(p for p in pins if p["id"] == "place-L304")
+        self.assertIn("disagree", entity["summary"])
+        self.assertIn("disagree", pin["description"])
+        self.assertEqual(entity["map"]["pin"], "place-L304")
+        dossier = load(base)[("landmarks", "starlet-motel-l304")]
+        block = next(s for s in dossier["sections"] if s["title"] == "Two proposed Florida references")["blocks"]
+        self.assertIn("Economy Inn", block[0]["text"])
+        self.assertIn("Dixie Motel", block[1]["text"])
+        self.assertEqual([x["claim_source"]["status"] for x in block], ["reported", "reported"])
