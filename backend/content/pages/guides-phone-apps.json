@@ -3,7 +3,7 @@
   "title": "Phone Apps",
   "summary": "BuckMe, RydeMe, WAiNK and the difference between Camera, Gallery and Snapmatic.",
   "status": "official",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "sections": [
     {
       "heading": "BuckMe: a deposit no longer fits",
@@ -20,10 +20,26 @@
       ]
     },
     {
-      "heading": "WAiNK: register vehicles",
+      "heading": "WAiNK: scanning a car does not make it yours",
       "status": "community",
       "body": [
-        "PowerPyx demonstrates using WAiNK on the in-game phone to scan a vehicle. This registers the vehicle for progress; it is separate from buying one or saving it to a garage."
+        "PowerPyx demonstrates using WAiNK on the in-game phone to scan a vehicle. This registers the vehicle for progress; it is separate from buying one or saving it to a garage.",
+        "To keep a car, check the tracker label and registration price in the game. If Pay ’n’ Spray refuses an advanced tracker, continue Randy’s requests and the Chapter 4 story. GamesRadar reports finishing Photo/Shoot with Dre’Quan before the Mamba GT request. Completing Dale Mamba and receiving Randy’s follow-up call are the checkpoints to look for; PowerPyx reports that you do not need to deliver the entire Wish List.",
+        "After the call, selling the car and registering it are separate choices at Pay ’n’ Spray. Check the fee in the registration menu rather than assuming it is the car’s sale value."
+      ],
+      "links": [
+        [
+          "GamesRadar+ · Chapter 4 and Randy’s call",
+          "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/"
+        ],
+        [
+          "PowerPyx · Tracker tiers and Wish List requirements",
+          "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/"
+        ],
+        [
+          "Browse the vehicle catalogue",
+          "/garage/vehicles"
+        ]
       ]
     },
     {
@@ -90,6 +106,14 @@
     {
       "name": "Nerd’s Chalk · in-game garage and phone walkthrough",
       "url": "https://nerdschalk.com/unlock-vice-city-real-estate-gta-6/"
+    },
+    {
+      "name": "GamesRadar+ · Advanced tracker walkthrough",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/"
+    },
+    {
+      "name": "PowerPyx · Registering advanced tracker vehicles",
+      "url": "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/"
     }
   ],
   "fields": [

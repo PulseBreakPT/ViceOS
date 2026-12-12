@@ -3,7 +3,7 @@
   "slug": "pegassi-toros",
   "name": "Pegassi Toros",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-12",
   "summary": "Pegassi Toros is catalogued by Leonida Bay in its suvs group. Its reported visual reference is Lamborghini Urus, Lamborghini Aventador, Audi Q8.",
   "source": {
     "name": "Leonida Bay (CC BY 4.0)",
@@ -66,6 +66,33 @@
             "scope": "Adapted from the released-game reference table; community report, not publisher confirmation.",
             "dataset": "https://leonidabay.com/datos/vehiculos.json",
             "licence": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Two island leads for Randy",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If the showroom is empty, PC Gamer found the gold Lustrous Toros at a house with a circular driveway halfway along the south shore of Cassonova Island. Its other documented lead is a regular Toros on Starfish Island. Treat these as alternatives from a playthrough, not guaranteed spawns.",
+          "claim_source": {
+            "name": "PC Gamer · Pegassi Toros gameplay guide",
+            "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+            "locus": "Cassonova Island and Starfish Island sightings",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        },
+        {
+          "t": "p",
+          "text": "PC Gamer reports that Randy accepts both versions at the same base payout. The gold finish does not add money, but the car’s condition affects the delivery bonus. That payout is separate from the registration cost if you choose to keep a Toros instead.",
+          "claim_source": {
+            "name": "PC Gamer · Pegassi Toros gameplay guide",
+            "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+            "locus": "Regular and Lustrous payout, condition bonus",
+            "status": "reported",
+            "checked": "2026-12-12"
           }
         }
       ]
@@ -146,6 +173,10 @@
     {
       "name": "Upstream identity reference indexed by GTA6Gang: Dexerto GTA 6 wiki",
       "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/pegassi-toros/"
+    },
+    {
+      "name": "PC Gamer · Pegassi Toros gameplay guide",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/"
     }
   ],
   "credits": [
