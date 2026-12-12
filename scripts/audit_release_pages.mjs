@@ -117,7 +117,18 @@ async function auditHomeVisuals(page) {
     const image = page.locator(selector);
     await image.waitFor({state:"attached",timeout:10000});
     await image.scrollIntoViewIfNeeded();
-    await image.evaluate(async node => { await node.decode(); if (!node.naturalWidth) throw Error("Missing homepage image"); });
+    try {
+      await image.evaluate(async node => {
+        await node.decode();
+        if (!node.naturalWidth) throw Error("Missing homepage image");
+      });
+    } catch (error) {
+      const state = await image.evaluate(node => ({
+        src: node.currentSrc || node.src, complete: node.complete,
+        naturalWidth: node.naturalWidth, loading: node.loading,
+      }), undefined, {timeout: 1000}).catch(() => null);
+      throw Error(`Homepage image ${selector} ${JSON.stringify(state)}: ${error.message}`);
+    }
   }
 }
 
