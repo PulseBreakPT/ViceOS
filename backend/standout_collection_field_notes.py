@@ -10,9 +10,22 @@ SOURCES = {
     "Ripped & Shredded": POWERPYX + "gta-6-ripped-shredded-standout-vehicle-locations/",
     "Hot Rods": POWERPYX + "gta-6-hot-rods-standout-vehicle-locations/",
     "Donks": POWERPYX + "gta-6-donks-standout-vehicle-locations/",
+    "Lowriders": POWERPYX + "gta-6-lowriders-standout-vehicle-locations/",
+    "Stock Car": POWERPYX + "gta-6-stock-car-standout-vehicle-locations/",
+    "Throwback": POWERPYX + "gta-6-throwback-standout-vehicle-locations/",
+    "DriveShaft Famous": POWERPYX + "gta-6-driveshaft-famous-standout-vehicle-locations/",
 }
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
+CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 SUPPORT = {
+    "driveshaft-banshee": {GTABASE + "driveshaft-banshee": "GTABase · Hamlet cross-check"},
+    "status-rsx": {GTABASE + "status-rsx": "GTABase · Recovery truck cross-check"},
+    "love-fist-shamal": {"https://gtatown.com/garage/vehicles/love-fist-shamal": "GTA Town · Hangar cross-check"},
+    "cereza-manana": {"https://gtatown.com/garage/vehicles/cereza-manana": "GTA Town · Variant cross-check"},
+    "seafoam-picador": {"https://gtatown.com/garage/vehicles/seafoam-picador": "GTA Town · Variant cross-check"},
+    "sunrise-emperor": {"https://gtatown.com/garage/vehicles/sunrise-emperor": "GTA Town · Variant cross-check"},
+    "teniente-manana": {GTABASE + "teniente-manana": "GTABase · Variant cross-check"},
+    "verdant-buccaneer": {"https://gtatown.com/garage/vehicles/verdant-buccaneer": "GTA Town · Variant cross-check"},
     "bullion-gauntlet": {GTABASE + "bullion-gauntlet": "GTABase · Variant cross-check"},
     "emancipator-stallion": {GTABASE + "emancipator-stallion": "GTABase · Variant cross-check"},
     "rampant-stallion": {"https://gtatown.com/garage/vehicles/rampant-stallion": "GTA Town · Variant cross-check"},
@@ -33,14 +46,14 @@ def append_notes(dossiers, rows=None):
         section = row["section"]
         block, = section["blocks"]
         claim = block["claim_source"]
-        official_reference = RAMPANT_SOURCE if slug == "rampant-stallion" else SOURCES.get(group)
+        location_reference = {"rampant-stallion": RAMPANT_SOURCE, "cereza-manana": CEREZA_SOURCE}.get(slug, SOURCES.get(group))
         allowed = SUPPORT.get(slug, {})
         references = row["corroborating_sources"]
         if (row["key"] != "vehicles" or slug in seen or not entity or group not in SOURCES
                 or (entity["name"], entity["url"]) != (identity["name"], identity["url"])
                 or row["name"] != entity["name"] or group not in entity["summary"]
                 or entity.get("spoiler") or entity.get("edition") != "standard"
-                or block["t"] != "p" or claim["url"] != official_reference or claim["status"] != "reported"
+                or block["t"] != "p" or claim["url"] != location_reference or claim["status"] != "reported"
                 or claim["locus"] != row["name"] or not section["title"] or not block["text"]
                 or len(set(references)) != len(references) or any(url not in allowed for url in references)):
             raise ValueError(f"Unverified Standout location identity: {slug}")

@@ -58,8 +58,8 @@ class VehicleObservationTests(unittest.TestCase):
 
 
 class StandoutCollectionFieldNotesTest(unittest.TestCase):
-    def test_collection_adds_27_individual_notes_without_erasing_sightings(self):
-        from standout_collection_field_notes import SOURCES, RAMPANT_SOURCE, append_notes
+    def test_collection_adds_individual_notes_without_erasing_sightings(self):
+        from standout_collection_field_notes import SOURCES, RAMPANT_SOURCE, CEREZA_SOURCE, append_notes
         from vehicle_observations import add_vehicle_profiles
 
         dossiers = {}
@@ -69,11 +69,16 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         dossiers["vehicles/bloodbath-phoenix"]["gallery"] = [{"src": "/keep.webp"}]
         append_notes(dossiers)
         append_notes(dossiers)
-        allowed = {*SOURCES.values(), RAMPANT_SOURCE}
+        allowed = {*SOURCES.values(), RAMPANT_SOURCE, CEREZA_SOURCE}
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 27)
+        self.assertEqual(len(actual), 50)
+        self.assertEqual(len([key for key in actual if key.startswith("vehicles/driveshaft-")]), 8)
+        self.assertNotIn("vehicles/burning-cypher", actual)
+        self.assertNotIn("vehicles/malibu-zombie-bobber", actual)
+        self.assertTrue({"vehicles/" + slug for slug in ("cereza-manana", "seafoam-picador", "sunrise-emperor", "teniente-manana", "verdant-buccaneer")} <= actual)
+        self.assertEqual(dossiers["vehicles/cereza-manana"]["sections"][-1]["blocks"][0]["claim_source"]["url"], CEREZA_SOURCE)
         self.assertNotIn("vehicles/axanthic-transgressor", actual)
         for key, sections in original.items():
             self.assertEqual(dossiers[key]["sections"][:-1], sections)
