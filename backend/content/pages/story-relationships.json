@@ -1,22 +1,47 @@
 {
   "path": "/story/relationships",
   "title": "Character Relationships",
-  "summary": "Who knows whom, and how.",
-  "status": "unknown",
-  "updated": null,
+  "summary": "How player choices shape Jason and Lucia’s bond without changing their shared starting point.",
+  "status": "official",
+  "updated": "2026-12-12",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "Jason and Lucia start with common goals",
+      "status": "official",
+      "body": [
+        "Rockstar senior design director Luke Howard told Game Informer that Jason and Lucia can remain on friendly terms without a romance. The story is built around their need to work together, so a less romantic playthrough does not erase their shared goals."
+      ],
+      "links": [
+        [
+          "Game Informer: interview with Rockstar’s design team",
+          "https://gameinformer.com/exclusive-interview/2026/11/19/exclusive-behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+        ],
+        [
+          "Browse the character catalogue",
+          "/more/characters"
+        ]
+      ]
     },
     {
-      "heading": "Details",
-      "status": "unknown",
-      "body": []
+      "heading": "Choices can change the tone of some scenes",
+      "status": "official",
+      "body": [
+        "The design team described several ways that pivotal emotional scenes can play, depending on how the relationship develops. That does not establish a fixed minute-by-minute timer or say that the relationship alone decides an ending. This guide keeps the examples spoiler-free."
+      ],
+      "links": [
+        [
+          "Game Informer: conversation about scene variations",
+          "https://gameinformer.com/exclusive-interview/2026/11/19/exclusive-behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+        ]
+      ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Game Informer · interview with Rockstar’s GTA VI design team",
+      "url": "https://gameinformer.com/exclusive-interview/2026/11/19/exclusive-behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+    }
+  ],
   "fields": [
     "Character",
     "Connected to",
