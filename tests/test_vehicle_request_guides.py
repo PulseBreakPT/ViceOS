@@ -31,3 +31,15 @@ class VehicleRequestNotes(unittest.TestCase):
         self.assertTrue(all(not r["sections"] for r in source.values()))
         self.assertEqual(add_request_dossier_notes(source,data),36)
         self.assertEqual(add_request_dossier_notes(source,data),0)
+
+    def test_furia_follow_up_is_individually_sourced(self):
+        rows = review()["dossiers"]
+        dossiers = {r["id"]: {"sections": [], "sources": []} for r in rows}
+        add_request_dossier_notes(dossiers, rows)
+        furia = dossiers["vehicles/piccia-furia"]
+        self.assertEqual(len(furia["sections"][0]["blocks"]), 2)
+        claim = furia["sections"][0]["blocks"][1]
+        self.assertEqual(claim["claim_source"]["status"], "reported")
+        self.assertIn("Nine1Nine", claim["text"])
+        self.assertIn(claim["claim_source"]["url"], {s["url"] for s in furia["sources"]})
+        self.assertTrue(all(len(r["sections"][0]["blocks"]) == 1 for k,r in dossiers.items() if k != "vehicles/piccia-furia"))
