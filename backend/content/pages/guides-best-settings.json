@@ -26,7 +26,8 @@
       "body": [
         "Start with Camera settings if shake, bobbing or sway makes the game uncomfortable. Display has separate controls for motion blur and scene brightness. Changing one setting at a time makes it easier to tell which helps.",
         "If people or interactable objects are hard to pick out, the high-contrast shader can darken the world and highlight them. Its opacity can be adjusted. The UI also offers color-vision presets; those affect the interface, not every color in the scene.",
-        "If the camera follows you too quickly, try lowering its follow speed for the activity that bothers you. Rockstar lists separate horizontal and vertical controls for situations such as walking and driving, so you need not make the same change to both."
+        "If the camera follows you too quickly, try lowering its follow speed for the activity that bothers you. Rockstar lists separate horizontal and vertical controls for situations such as walking and driving, so you need not make the same change to both.",
+        "If a trail blends into the ground while hunting, try the alternative Focus Trails colours. This changes the trail cue, not the animal study or the requirements for a Target Deck."
       ]
     },
     {
@@ -54,9 +55,15 @@
       "heading": "Reduce bright effects and ringing",
       "status": "official",
       "body": [
-        "The Display settings let you use a dark effect in place of the usual bright flashbang effect. Audio offers a separate setting that reduces the ringing from flashbangs. Choose the options independently depending on what is uncomfortable."
+        "The Display settings let you use a dark effect in place of the usual bright flashbang effect. Audio offers a separate setting that reduces the ringing from flashbangs. Choose the options independently depending on what is uncomfortable.",
+        "If the screen effects around low health, impacts or a pursuit are distracting, try lowering their intensity before dimming the entire scene. Rockstar lists a separate filter for overall world brightness. Compare one change at a time so you can keep the one that helps."
       ],
-      "links": []
+      "links": [
+        [
+          "Rockstar Support · Display accessibility options",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ]
+      ]
     },
     {
       "heading": "Change one setting at a time",

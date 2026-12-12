@@ -26,7 +26,8 @@
       "status": "official",
       "body": [
         "Some actions can switch from holding to tapping, and the game can shorten certain holds. Other actions can use a hold instead of repeated taps.",
-        "There are separate input options for reeling while fishing. Simplified minigames can reduce simultaneous inputs where that mode is supported."
+        "There are separate input options for reeling while fishing. Simplified minigames can reduce simultaneous inputs where that mode is supported.",
+        "Try the tap alternative for aiming or triggering a vehicle’s nitrous if holding a button is uncomfortable. Focus Mode has its own input option. Not every action can switch from a hold to a tap."
       ]
     },
     {
