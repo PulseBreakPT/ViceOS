@@ -31,7 +31,10 @@ class CreatorReferenceEditingTests(unittest.TestCase):
         self.assertIn("Material Symbols", str(data))
         self.assertIn("https://www.apache.org/licenses/LICENSE-2.0", str(data))
         phone = sitemap.load_page(self.routes["/guides/phone-apps"])
-        self.assertEqual(len(phone["sections"]), 5)
+        self.assertEqual(len(phone["sections"]), 6)
+        gallery = next(s for s in phone["sections"] if s["heading"] == "Camera says the Gallery is full")
+        self.assertIn("November 30", gallery["body"][0])
+        self.assertIn("/guides/patch-symptom-checks", {url for _, url in gallery["links"]})
         self.assertEqual([x["heading"].split(":")[0] for x in phone["sections"][:3]],
                          ["BuckMe", "RydeMe", "WAiNK"])
 

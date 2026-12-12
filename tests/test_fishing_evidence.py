@@ -30,3 +30,21 @@ class FishingEvidenceTests(unittest.TestCase):
         for key in DOSSIERS:
             self.assertEqual(records[key]["sections"][0], original["sections"][0])
             self.assertEqual(records[key]["sources"][0], original["sources"][0])
+
+
+    def test_cal_challenges_live_on_independent_fishing_activity(self):
+        import records
+        base, _, _, _ = catalog.base_entities(include_legacy=False)
+        docs = records.load(base)
+        fishing = docs[("activities", "fishing")]
+        self.assertIn("powerpyx.com", fishing["source"]["url"])
+        self.assertTrue(any(x["category"] == "activities" and x["slug"] == "fishing" for x in base))
+        sections = {s["title"]: s for s in fishing["sections"]}
+        for title in ("For a species study", "For catch-based progress"):
+            self.assertIn(title, sections)
+        chain = sections["Cal’s later fishing challenges"]
+        prize = sections["The full series has a separate vehicle reward"]
+        self.assertFalse(chain.get("spoiler", False))
+        self.assertTrue(prize["spoiler"])
+        self.assertEqual(len(chain["blocks"][1]["items"]), 4)
+        self.assertEqual(prize["blocks"][1]["items"][0]["ref"], ["vehicles", "blazin-phoenix"])

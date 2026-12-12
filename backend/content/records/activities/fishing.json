@@ -46,6 +46,68 @@
           }
         }
       ]
+    },
+    {
+      "title": "Cal’s later fishing challenges",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Catch a Bigger Fish is the first record, not the entire fishing series. For the later challenges, follow the marker in Cal’s latest text; a qualifying fish caught outside the active area may not offer the photo. Use the species and weight shown by your game before sending it."
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Atlantic spadefish",
+              "text": "Look offshore at the Leonida Straits marker. The reported setup uses a Medium Saltwater Lure."
+            },
+            {
+              "title": "Channel catfish",
+              "text": "Switch to freshwater at the Buckskin Swamp marker; the reported lure is Medium Freshwater."
+            },
+            {
+              "title": "Permit",
+              "text": "Use the active marker off Catalan Key and switch to Large Saltwater."
+            },
+            {
+              "title": "Cobia",
+              "text": "Keep the Large Saltwater Lure and follow the next Ocean Beach marker rather than reusing the Permit spot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The full series has a separate vehicle reward",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The first fishing trophy does not award the car. PowerPyx reports collecting it after all of Cal’s fishing challenges, by talking to Joey at Coastal Auto Care and checking behind the shop. The Phoenix driven during the Chapter 1 story and the collection reward are separate.",
+          "claim_source": {
+            "name": "PowerPyx · Ripped & Shredded vehicle playthrough",
+            "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+            "locus": "Blazin’ Phoenix collection reward",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Blazin’ Phoenix",
+              "text": "Related Ripped & Shredded vehicle entry",
+              "ref": [
+                "vehicles",
+                "blazin-phoenix"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -55,6 +117,14 @@
       "locus": "Fishing log and underwater studies",
       "checked": "2026-12-09",
       "status": "reported"
+    },
+    {
+      "name": "GTA Village · Cal’s complete fishing challenge guide",
+      "url": "https://gtavillage.com/gta-6/guides/9786-cals-five-fishing-challenges-blazin-phoenix"
+    },
+    {
+      "name": "PowerPyx · Ripped & Shredded vehicle playthrough",
+      "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/"
     }
   ]
 }
