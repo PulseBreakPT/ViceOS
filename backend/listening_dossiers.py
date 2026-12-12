@@ -71,8 +71,16 @@ def add_station_editorial(dossiers, station_catalogue):
 
 def add_playlist_editorial(dossiers):
     guide = dossiers["collectibles/playlist"]
-    poster_names = ["Drip Drops", "TWA Ponya Tattoo", "Aunt Zola’s Soul Food", "Jack of Hearts", "The Vault nightclub"]
-    posters = [r for r in load("playlist_observations") if r["confirmed_capture"]]
+    poster_names = {
+        "playlist-001": "Drip Drops",
+        "playlist-002": "TWA Ponya Tattoo",
+        "playlist-003": "Aunt Zola’s Soul Food",
+        "playlist-004": "Jack of Hearts",
+        "playlist-007": "The Vault nightclub",
+    }
+    posters = {r["id"]: r for r in load("playlist_observations") if r["confirmed_capture"]}
+    if posters.keys() != poster_names.keys():
+        raise ValueError("The playlist itinerary must match the five confirmed scans")
     guide["sections"].append({
         "title": "The five confirmed scans",
         "blocks": [
@@ -81,9 +89,10 @@ def add_playlist_editorial(dossiers):
             {"t": "p", "text": "If you have only three Sniper scans and the Jack of Hearts booth is locked, return after the chapter-three visit.",
              "claim_source": {"name": "PC Gamer · On-location gameplay", "url": PCG}},
             {"t": "list", "track": False, "items": [
-                {"title": name, "text": row["description"],
-                 "claim_source": {"name": "PowerPyx · Gameplay capture", "url": f"{STILLS}{row['confirmed_capture']}.jpg"}}
-                for name, row in zip(poster_names, posters)
+                {"title": name, "text": posters[pin]["description"], "map_pin": pin,
+                 "claim_source": {"name": "PowerPyx · Gameplay capture",
+                                  "url": f"{STILLS}{posters[pin]['confirmed_capture']}.jpg"}}
+                for pin, name in poster_names.items()
             ]},
         ],
     })
