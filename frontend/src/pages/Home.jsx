@@ -1,6 +1,6 @@
 import { navigationModel } from "@/lib/navigation2.mjs";
 import { usePrefs } from "@/lib/store";
-import { routeOfficialArt, routeBannerArt, officialSrcSet, officialRef } from "@/lib/officialMedia";
+import { routeBannerArt, officialSrcSet, homeCardArt } from "@/lib/officialMedia";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronDown, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
@@ -64,15 +64,15 @@ const Hero = ({ off, meta }) => {
   );
 };
 
-const Features = ({ off }) => (
+const Features = () => (
   <nav className="wrap section story-tiles" aria-label="Explore Grand Theft Auto VI">
     {[
-      ["/media", "Browse", "Media", off.home.cards?.media],
-      ["/more/characters", "Meet", "Characters", off.videos?.find(v => v.slug === "launch-trailer")?.thumb],
-      ["/locations/region", "Discover", "Leonida", off.home.cards?.leonida],
+      ["/media", "Browse", "Media", "media"],
+      ["/more/characters", "Meet", "Characters", "characters"],
+      ["/locations/region", "Discover", "Leonida", "leonida"],
     ].map(([path, label, title, art]) => (
       <Link key={path} to={path}>
-        <Img src={routeOfficialArt({path, section: path === "/media" ? "creators" : path === "/more/characters" ? "story" : "map", entity: path === "/more/characters" ? "characters" : undefined}) || art || off.home.hero} w={960} alt="" />
+        <Img src={homeCardArt(art)} w={960} alt="" />
         <span className="story-tiles__go"><ArrowRight aria-hidden="true" /></span>
         <span className="d4">{label}</span>
         <span className="d2">{title}</span>
@@ -97,7 +97,7 @@ const Synopsis = ({ home }) => (
   <section className="section wrap">
     <Reveal as="article" className="card home-feature" data-testid="home-synopsis">
       <div className="home-feature__art" data-testid="home-synopsis-art">
-        <Img src={officialRef("jason_and_lucia_01_landscape") || home.synopsis_bg} w={1920} alt="Official artwork from the world of Grand Theft Auto VI" />
+        <Img src={homeCardArt("synopsis") || home.synopsis_bg} w={1920} alt="Official artwork from the world of Grand Theft Auto VI" />
       </div>
       <div className="home-feature__copy">
         <p className="d4">The story</p>
@@ -185,7 +185,7 @@ const MapPromo = ({ home, meta }) => (
   <section className="section wrap">
     <Reveal as="article" className="card home-feature home-feature--map" data-testid="home-map-promo">
       <div className="home-feature__art" data-testid="home-map-art">
-        <Img src={home.cards.map} w={1920} alt="Interactive map of Leonida" />
+        <Img src={homeCardArt("map") || home.cards.map} w={1920} alt="Interactive map of Leonida" />
       </div>
       <div className="home-feature__copy">
         <p className="d4">Interactive map</p>
@@ -274,7 +274,7 @@ export default function Home() {
   return (
     <div data-testid="home-page">
       <Hero off={off} meta={meta} />
-      <Features off={off} />
+      <Features />
       <Synopsis home={off.home} />
       {chars && (
         <section className="section">
