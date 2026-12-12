@@ -197,6 +197,8 @@ def prepare(out):
     from vehicle_observations import add_vehicle_profiles
     dossiers = read(out, "records")
     add_vehicle_profiles(dossiers)
+    from standout_collection_field_notes import append_notes as add_standout_collection_notes
+    add_standout_collection_notes(dossiers)
     from field_observations import add_field_editorial
     add_field_editorial(dossiers)
     from underwater_discoveries import add_dive_sections
