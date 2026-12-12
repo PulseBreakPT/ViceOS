@@ -45,3 +45,11 @@ class PlayerHelpGuideTests(unittest.TestCase):
         body = ' '.join(section['body'])
         for detail in ('selected Samsung', 'Bluetooth controller', 'ad-supported', 'does not establish an Xbox licence'):
             self.assertIn(detail, body)
+
+    def test_relationship_explainer_preserves_existing_spoiler_route(self):
+        route = next(route for route in sitemap.ROUTES if route['path'] == '/story/relationships')
+        self.assertTrue(route.get('spoiler'))
+        page = sitemap.load_page(route)
+        sources = {row['url'] for row in page['sources']}
+        self.assertTrue(any(url.startswith('https://gameinformer.com/exclusive-interview/') for url in sources))
+        self.assertTrue(all(section['body'] and any(url in sources for _,url in section['links']) for section in page['sections']))
