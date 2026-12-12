@@ -104,6 +104,23 @@ async function auditContextualVisual(page,path){
     throw Error("Contextual image or adjacent publisher credit incorrect");
 }
 
+async function auditHomeVisuals(page) {
+  const selectors = [
+    '[data-testid="home-hero-art"] img',
+    '.story-tiles a:nth-child(1) img',
+    '.story-tiles a:nth-child(2) img',
+    '.story-tiles a:nth-child(3) img',
+    '[data-testid="home-synopsis-art"] img',
+    '[data-testid="home-map-art"] img',
+  ];
+  for (const selector of selectors) {
+    const image = page.locator(selector);
+    await image.waitFor({state:"attached",timeout:10000});
+    await image.scrollIntoViewIfNeeded();
+    await image.evaluate(async node => { await node.decode(); if (!node.naturalWidth) throw Error("Missing homepage image"); });
+  }
+}
+
 const viewports=[{name:"mobile",width:390,height:844},{name:"tablet",width:820,height:1180},{name:"desktop",width:1440,height:900}];
 const results=[];
 const navigation=[];
@@ -154,6 +171,7 @@ try{
           return true;
         },{path,blockers,template:route.template},{timeout:20000});
         await auditContextualVisual(page,path);
+        if(path==="/") await auditHomeVisuals(page);
         const issues=await page.evaluate(({blockers,template})=>{
           const root=document.querySelector("#main > [data-resolved-path]");
           const list=[];
