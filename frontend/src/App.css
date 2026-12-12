@@ -548,6 +548,8 @@ button.chip--wrapping svg { flex: none; }
 .vehicle-card { min-width: 0; container-type: inline-size; }
 .vehicle-card__media { aspect-ratio: 4 / 3; }
 .vehicle-card__media img { object-position: center; }
+[data-testid^="card-characters-"] .vehicle-card__media img { object-fit: contain; object-position: center; }
+[data-testid^="card-characters-"]:hover .vehicle-card__media img { transform: none; }
 .vehicle-card__attribution {
     display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .55rem;
     color: var(--t-250); font-size: .75rem; line-height: 1.4; overflow-wrap: anywhere;
