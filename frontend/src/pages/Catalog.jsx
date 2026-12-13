@@ -209,7 +209,7 @@ function EntityCatalogue({ route }) {
             {fresh.items.map((e) => <EntityCard key={e.slug} e={e} />)}
           </div>
         ))}
-        {fresh && <Pager page={fresh.page} pages={fresh.pages} onPage={onPage} />}
+        {fresh && <Pager page={fresh.page} pages={fresh.pages} onPage={onPage} allowJump />}
         {(sourceMap.size > 0 || imageCredits.length > 0) && <details className="catalogue-sources mt-6"><summary className="xs mute cursor-pointer">{textList ? "Catalogue sources" : "Catalogue sources & image credits"}</summary><div className="flex flex-wrap gap-3 mt-2">{[...sourceMap.values()].map(source => <Credit key={source.url} source={source} />)}{imageCredits.map(credit => <span key={credit} className="xs mute">{credit}</span>)}</div></details>}
       </div>
 
