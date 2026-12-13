@@ -74,7 +74,7 @@ export function navigationModel(manifest,spoilers=false){
   }
   return groups;
 }
-export const QUICK_PATHS=["/map","/garage/vehicles","/garage/weapons","/more/characters","/cheats","/track"];
+export const QUICK_PATHS=["/map","/guides","/garage/vehicles","/garage/weapons","/cheats","/track"];
 export function recentPages(manifest,history,current,spoilers=false,limit=4){
   const out=[],seen=new Set([current,"/"]);
   for(const item of Array.isArray(history)?history:[]){
@@ -111,7 +111,7 @@ export function initialNavigation(manifest,path,memory,requested){
 export function contextualLinks(route,manifest,spoilers=false,limit=6){
   const loc=navLocation(route),group=navigationModel(manifest,spoilers).find(g=>g.id===loc?.group);
   const topic=group?.topics.find(t=>t.id===loc?.topic);
-  const candidates=[...(route.related||[]),...(route.children||[]),...(topic?.routes||[]).map(r=>r.path),route.parent,group?.hub];
+  const candidates=[route.parent,...(route.related||[]),...(route.children||[]),group?.hub,...(topic?.routes||[]).map(r=>r.path)];
   const seen=new Set([route.path,"/"]);
   return candidates.map(p=>manifest?.byPath?.[p]).filter(r=>r&&(spoilers||!r.spoiler)&&!seen.has(r.path)&&seen.add(r.path)).slice(0,limit);
 }

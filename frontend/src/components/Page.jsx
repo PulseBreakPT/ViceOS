@@ -5,7 +5,7 @@ import { TierBadge } from "@/components/TierBadge";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { Fragment } from "react";
 import { Link } from "react-router-dom";
-import { ArrowUpRight, Check, Lock } from "lucide-react";
+import { ArrowUpRight, ChevronRight, Check, Lock } from "lucide-react";
 import { API, STATIC_MODE, rs } from "@/lib/api";
 import { CATS, SECTION_ICONS, TEMPLATE_ICONS, slugify } from "@/lib/categories";
 import { crumbsFor, sectionOf, tid, useManifest } from "@/lib/routes";
@@ -63,10 +63,9 @@ export const SectionStrip = ({ route }) => {
   if(!ordered.length)return null;
   return (
     <nav className="wrap section" aria-label="Related pages" data-testid="section-strip">
-      <p className="d4 mb-[calc(var(--u)*3)]">Related pages</p>
-      <div className="flex flex-wrap gap-2">
-        {ordered.map(r=><Link key={r.path} to={r.path} className="chip" data-testid={`strip-${tid(r.path)}`}>{r.title}</Link>)}
-        <Link className="chip" to="/sitemap">All pages</Link>
+      <p className="d4 mb-[calc(var(--u)*3)]">Continue exploring</p>
+      <div className="nav3-related">
+        {ordered.map(r=><Link key={r.path} to={r.path} className="nav3-related-link" data-testid={`strip-${tid(r.path)}`}><span>{r.title}</span><ChevronRight aria-hidden="true"/></Link>)}
       </div>
     </nav>
   );

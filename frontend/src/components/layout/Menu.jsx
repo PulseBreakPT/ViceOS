@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, ChevronRight, Eye, EyeOff, Heart, Search, Sparkles, X } from "lucide-react";
-import { NAV_GROUPS, navigationModel, initialNavigation, quickLinks, recentPages } from "@/lib/navigation2.mjs";
+import { ArrowLeft, ChevronDown, ChevronRight, Eye, EyeOff, Heart, Search, Sparkles, X } from "lucide-react";
+import { NAV_GROUPS, navigationModel, initialNavigation, quickLinks, recentPages, navLocation } from "@/lib/navigation2.mjs";
 import { useFavorites, useHistory, usePrefs, useStored } from "@/lib/store";
-import { tid, useManifest } from "@/lib/routes";
+import { tid, resolve, useManifest } from "@/lib/routes";
+import "@/global-navigation.css";
 import { Mark } from "@/components/layout/Header";
 import { PlatformToggle } from "@/components/kit";
 import { InstallMenuAction } from "@/components/layout/InstallPromotion";
@@ -28,24 +29,27 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
   const { items: history } = useHistory();
   const { favs } = useFavorites();
   const [selection, setSelection] = useState({group:null,topic:null});
+  const [expanded, setExpanded] = useState({});
   const panel = useRef(null);
   const root = useRef(null);
   const groups = useMemo(()=>navigationModel(m,true),[m]);
   const ready=Boolean(m);
   useEffect(()=>{
-    if(open&&ready)setSelection(initialNavigation(m,pathname,memory,requestedGroup));
+    if(open&&ready){setSelection(initialNavigation(m,pathname,memory,requestedGroup));setExpanded({});}
     // Keep an explicit selection while the dialog is open, including storage updates.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   },[open,pathname,requestedGroup,ready]);
   const close=()=>onOpenChange(false);
   const choose=(group,topic=null)=>{
     setSelection({group,topic});
+    setExpanded({});
     if(group)setMemory(group);
     requestAnimationFrame(()=>{const target=group?panel:root; target.current?.focus({preventScroll:true}); target.current?.closest(".menu")?.scrollTo({top:0});});
   };
   if(!m)return null;
   const group=groups.find(g=>g.id===selection.group);
-  const topic=group?.topics.find(t=>t.id===selection.topic);
+  const here=resolve(pathname);
+  const current=navLocation(here.route||here.parent);
   const quick=quickLinks(m,history,favs,pathname,prefs.spoilers);
   const recent=recentPages(m,history,pathname,prefs.spoilers);
   const remembered=NAV_GROUPS.find(g=>g.id===memory);
@@ -70,7 +74,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
                     <li><Link to="/" onClick={close} className={pathname==="/"?"is-active":""} aria-current={pathname==="/"?"page":undefined} data-nav-path="/" data-testid="menu-link-home">Home</Link></li>
                     {groups.map(g=><li key={g.id}>
                       <button type="button" onClick={()=>choose(g.id)} aria-expanded={group?.id===g.id} aria-controls="nav2-panel" className={group?.id===g.id?"is-active":""} data-testid={`menu-group-${g.id}`}>
-                        <span>{g.label}</span><ChevronRight aria-hidden="true"/>
+                        <span>{g.label}</span><small className="nav3-group-count">{g.topics.reduce((n,t)=>n+t.routes.length,Number(Boolean(g.overview)))}</small><ChevronRight aria-hidden="true"/>
                       </button>
                     </li>)}
                   </ul>
@@ -86,21 +90,26 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
               </div>
               <section id="nav2-panel" className="nav2-panel" ref={panel} tabIndex={-1} data-testid="menu-panel" aria-label={group?.label||"Explore ViceOS"}>
                 {group ? <>
-                  <button type="button" className="nav2-back btn btn--ghost btn--sm" onClick={()=>choose(topic?group.id:null)} data-testid="nav-back"><ArrowLeft aria-hidden="true"/> {topic?group.label:"All categories"}</button>
-                  <h2 className="d3 m-0">{topic?.label||group.label}</h2>
-                  {topic ? <LinkRows entries={topic.routes} pathname={pathname} onPick={close}/> : <>
-                    {group.overview&&<Link to={group.overview.path} onClick={close} className="btn btn--ghost btn--sm w-fit" data-nav-path={group.overview.path} data-testid={`nav-overview-${group.id}`}>Open {group.overview.title}<ChevronRight aria-hidden="true"/></Link>}
-                    <div className="nav2-topics">
-                      {group.topics.map(t=><div className="nav2-topic" key={t.id}>
-                        <button type="button" className="nav2-topic-button" onClick={()=>choose(group.id,t.id)} aria-controls="nav2-panel" data-testid={`nav-topic-${t.id}`}><span>{t.label} <small className="nav2-topic-count">({t.routes.length} pages)</small></span><ChevronRight aria-hidden="true"/></button>
-                        {t.routes[0]&&<Link to={t.routes[0].path} onClick={close} className="nav2-direct" data-testid={`nav-direct-${tid(t.routes[0].path)}`}>{t.routes[0].title}{t.routes[0].spoiler&&<small className="nav2-spoiler"> · Spoilers</small>}</Link>}
-                      </div>)}
-                    </div>
-                  </>}
+                  <button type="button" className="nav2-back btn btn--ghost btn--sm" onClick={()=>choose(null)} data-testid="nav-back"><ArrowLeft aria-hidden="true"/> All categories</button>
+                  <h2 className="d3 m-0">{group.label}</h2>
+                  {group.overview&&<Link to={group.overview.path} onClick={close} className="btn btn--ghost btn--sm w-fit" data-nav-path={group.overview.path} data-testid={`nav-overview-${group.id}`}>Open {group.overview.title}<ChevronRight aria-hidden="true"/></Link>}
+                  <div className="nav3-topics">
+                    {group.topics.map(t=>{
+                      const openAll=expanded[t.id] ?? (current?.group===group.id && current.topic===t.id);
+                      const visible=openAll?t.routes:t.routes.slice(0,3);
+                      return <section className="nav3-topic" key={t.id} aria-label={t.label}>
+                        <h3 className="h3 m-0">{t.label} <small className="nav3-group-count">{t.routes.length}</small></h3>
+                        <LinkRows entries={visible} pathname={pathname} onPick={close}/>
+                        {t.routes.length>3&&<button type="button" className="nav3-more" aria-expanded={Boolean(openAll)} onClick={()=>setExpanded(old=>({...old,[t.id]:!openAll}))} data-testid={`nav-topic-${t.id}`}>
+                          {openAll?"Show fewer":`See all ${t.routes.length} pages`} <ChevronDown aria-hidden="true"/>
+                        </button>}
+                      </section>;
+                    })}
+                  </div>
                 </>:<div className="nav2-recent">
-                  <h2 className="d3 m-0">Jump back in</h2>
+                  <h2 className="d3 m-0">{recent.length?"Recently viewed":"Find anything"}</h2>
                   {recent.length?<LinkRows entries={recent} pathname={pathname} onPick={close} prefix="nav-recent"/>:<p className="soft">Choose a category or search the companion.</p>}
-                  <Link to="/account/history" className="btn btn--ghost btn--sm w-fit" onClick={close}>Recently viewed</Link>
+                  {recent.length>0&&<Link to="/account/history" className="btn btn--ghost btn--sm w-fit" onClick={close}>View history</Link>}
                 </div>}
               </section>
             </div>

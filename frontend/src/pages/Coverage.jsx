@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { navigationModel } from "@/lib/navigation2.mjs";
 import { textKey } from "@/lib/sssIntelligence.mjs";
 import { Link, useSearchParams } from "react-router-dom";
@@ -8,6 +8,7 @@ import { usePage } from "@/lib/page";
 import { Notice, SectionHead } from "@/components/kit";
 import { LinkList, PageHead, Stat } from "@/components/Page";
 
+const groupsForFilter=["map","garage","guides","progress","news","site"];
 const REPORTS = ["route-manifest", "navigation-tree", "entity-relations", "route-coverage", "source-sitemap"];
 
 export default function Coverage({ route }) {
@@ -15,14 +16,13 @@ export default function Coverage({ route }) {
   const m = useManifest();
   const { data: cov } = useApi("/coverage");
   const [query,setQuery]=useState("");
-  const [params]=useSearchParams();
-  const category=params.get("category");
-  useEffect(()=>{
-    if(category)document.getElementById("directory-"+category)?.scrollIntoView({block:"start"});
-  },[category]);
+  const [params,setParams]=useSearchParams();
+  const requested=params.get("category");
+  const category=groupsForFilter.includes(requested)?requested:null;
   const groups=navigationModel(m,true);
   const needle=textKey(query);
-  const matches=r=>r&&(!needle||textKey(r.title+" "+r.path).includes(needle));
+  const allowed=category?new Set(groups.filter(g=>g.id===category).flatMap(g=>[g.overview,...g.topics.flatMap(t=>t.routes)].filter(Boolean).map(r=>r.path))):null;
+  const matches=r=>r&&(!allowed||allowed.has(r.path))&&(!needle||textKey(r.title+" "+r.path+" "+(r.blurb||"")).includes(needle));
   const total=m.routes.filter(matches).length;
   const pageLink=r=><li key={r.path}><Link to={r.path} className="hit nav2-index-link" data-sitemap-path={r.path} data-testid={`sitemap-link-${tid(r.path)}`}><span className="min-w-0"><span className="block font-medium">{r.title}</span>{r.spoiler&&<small className="nav2-spoiler">Spoilers</small>}</span></Link></li>;
   return (
@@ -36,7 +36,7 @@ export default function Coverage({ route }) {
           {query&&<button type="button" className="chip" onClick={()=>setQuery("")}>Clear search</button>}
           <span className="sm soft" aria-live="polite">{total} of {m.routes.length} pages</span>
         </div>
-        <nav className="flex flex-wrap gap-2 mb-6" aria-label="Jump to category">{groups.map(g=><button type="button" className="chip" key={g.id} onClick={()=>{setQuery("");requestAnimationFrame(()=>document.getElementById("directory-"+g.id)?.scrollIntoView({block:"start"}));}}>{g.label}</button>)}</nav>
+        <nav className="flex flex-wrap gap-2 mb-6" aria-label="Filter by category"><button type="button" className="chip" aria-pressed={!category} onClick={()=>setParams({}, {replace:true})}>All categories</button>{groups.map(g=><button type="button" className="chip" aria-pressed={category===g.id} key={g.id} onClick={()=>setParams({category:g.id}, {replace:true})}>{g.label}</button>)}</nav>
         {matches(m.byPath["/"])&&<ul className="list-none p-0 mb-4">{pageLink(m.byPath["/"])}</ul>}
         {groups.map(g=>{
           const topics=g.topics.map(t=>({...t,routes:t.routes.filter(matches)})).filter(t=>t.routes.length);

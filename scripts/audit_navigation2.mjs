@@ -31,13 +31,10 @@ export async function auditNavigation(page,base,routes){
     await menu.getByTestId("menu-sitemap-link").waitFor({state:"visible"});
     await capture(panel,"data-nav-path",found);
     const topics=await panel.locator('[data-testid^="nav-topic-"]').evaluateAll(els=>els.map(el=>el.getAttribute("data-testid")));
-    assert.ok(topics.length,id+" has no topics");
     for(const topic of topics){
-      await panel.getByTestId(topic).click();
-      await panel.locator(".nav2-links a").first().waitFor({state:"visible"});
+      const button=panel.getByTestId(topic);
+      if(await button.getAttribute("aria-expanded")!=="true")await button.click();
       await capture(panel,"data-nav-path",found);
-      await menu.getByTestId("nav-back").click();
-      await panel.getByTestId(topic).waitFor({state:"visible"});
     }
     await menu.getByTestId("nav-back").click();
     await menu.getByTestId("menu-link-home").waitFor({state:"visible"});
@@ -45,7 +42,6 @@ export async function auditNavigation(page,base,routes){
   assert.deepEqual([...found].sort(),expected,"Registered pages missing from actual menu");
   // A real navigation click, rather than a synthetic hash change.
   await menu.getByTestId("menu-group-garage").click();
-  await panel.getByTestId("nav-topic-weapons").click();
   await panel.getByTestId("menu-link-garage-weapons").click();
   await page.locator('#main > [data-resolved-path="/garage/weapons"] h1').first().waitFor({state:"visible",timeout:20000});
   await menu.waitFor({state:"hidden",timeout:10000});
@@ -59,6 +55,9 @@ export async function auditNavigation(page,base,routes){
   assert.deepEqual([...indexed].sort(),expected,"Registered pages missing from actual full index");
   const count=await index.locator("a[data-sitemap-path]").count();
   assert.equal(count,expected.length,"Duplicate index links");
+  await index.getByRole("button",{name:"Database",exact:true}).click();
+  assert.ok(await index.locator("a[data-sitemap-path]").count()<expected.length,"Directory category did not narrow results");
+  await index.getByRole("button",{name:"All categories",exact:true}).click();
   await index.getByTestId("sitemap-search").fill("weapons");
   await index.getByTestId("sitemap-link-garage-weapons").waitFor({state:"visible"});
   await index.getByTestId("sitemap-search").fill("");

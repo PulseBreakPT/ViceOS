@@ -17,6 +17,7 @@ export const Footer = () => {
         Unofficial fan project · Not affiliated with Rockstar Games
       </Link>
       <div className="wrap py-[calc(var(--u)*7)] bg-[var(--t-950)]">
+        <nav className="nav3-footer-primary" aria-label="Explore ViceOS"><Link to="/map">Map</Link><Link to="/guides">Guides</Link><Link to="/garage">Database</Link><Link to="/progress">Progress</Link></nav>
         <nav aria-label="Footer" className="flex flex-wrap items-center justify-center gap-2">
           <Link to="/sitemap" className="btn btn--ghost btn--sm" data-testid="footer-sitemap-link">All {m ? m.routes.length : ""} pages</Link>
           <Link to="/corrections" className="btn btn--ghost btn--sm">Report a correction</Link>

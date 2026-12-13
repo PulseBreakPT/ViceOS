@@ -121,7 +121,7 @@ const Sections = ({ m }) => {
     <div className="home-section-intro lg:sticky lg:top-[calc(var(--header-h)+var(--u)*4)] self-start">
       <h2 className="d2 mt-3">Browse by category</h2>
       <p className="body soft mt-[calc(var(--u)*5)] max-w-[38ch]">
-        Explore {m.routes.length} pages through six clear categories.
+        Find what you need in six categories, with direct links to the most useful pages.
       </p>
       <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*6)]">
         <Link to="/sitemap" className="btn" data-testid="home-sitemap-link">See all pages</Link>
@@ -131,12 +131,12 @@ const Sections = ({ m }) => {
     <div className="grid-auto" style={{ "--min": "17rem" }}>
       {groups.map((s, i) => {
         const Icon = SECTION_ICONS[s.id];
-        const list = s.topics.map(t=>t.routes[0]).filter(Boolean);
+        const list = [...new Map([s.overview,...s.topics.map(t=>t.routes[0])].filter(Boolean).map(r=>[r.path,r])).values()];
         const count = s.topics.reduce((n,t)=>n+t.routes.length,Number(Boolean(s.overview)));
         return (
           <Reveal key={s.id} delay={(i % 3) * 0.05} className="card p-[calc(var(--u)*5)] gap-[calc(var(--u)*4)]" data-testid={`home-section-${s.id}`}>
             <span className="flex items-center justify-between"><Icon className="w-6 h-6 text-[var(--accent-2)]" aria-hidden="true" /><span className="count count--lg">{count}</span></span>
-            <h3 className="d3"><Link to={`/sitemap?category=${s.id}`} className="text-inherit no-underline hover:underline" data-testid={`home-section-link-${s.id}`}>{s.label}</Link></h3>
+            <h3 className="d3"><Link to={s.overview?.path || `/sitemap?category=${s.id}`} className="text-inherit no-underline hover:underline" data-testid={`home-section-link-${s.id}`}>{s.label}</Link></h3>
             <ul className="list-none m-0 p-0 grid gap-2">
               {list.slice(0, 5).map((r) => (
                 <li key={r.path}><Link to={r.path} className="tap sm soft hover:text-white transition-colors flex items-center gap-2" data-testid={`home-link-${tid(r.path)}`}>{r.title}{r.status === "sheet" && <i className="pip" aria-label="Open sheet" />}</Link></li>
