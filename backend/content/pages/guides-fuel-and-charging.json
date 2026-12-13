@@ -3,7 +3,7 @@
   "title": "Fuel, Charging and Repairs",
   "summary": "Choose the right stop for your vehicle, recognise the two service prompts and check the price before paying.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Petrol: stop close enough to open Services",
@@ -62,6 +62,24 @@
           "/garage/vehicles/coil-raiden"
         ]
       ]
+    },
+    {
+      "heading": "Boats: check fuel before leaving the dock",
+      "status": "community",
+      "body": [
+        "Look at the fuel icon before taking a boat or jet ski offshore. Rare Thief tested tying up at a dock and sleeping at Jason’s house; neither refilled the boat. Do not rely on a dockside pump or assume a road-vehicle service is available on the water.",
+        "Rare Thief restored fuel by manually saving and then reloading that save. Use a separate manual slot if saving is available, and expect a reload to reset the trip; the test does not guarantee that a borrowed vessel remains where you left it. When you need to stay on the same outing, returning to shore early or switching craft avoids relying on a reload."
+      ],
+      "links": [
+        [
+          "Rare Thief · on-water fuel tests",
+          "https://rarethief.com/how-to-refuel-a-boat-in-gta-vi/"
+        ],
+        [
+          "Saving and recovery",
+          "/guides/saving"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -80,6 +98,10 @@
     {
       "name": "Open GTA 6 Map · charging reference frames",
       "url": "https://github.com/fbritoferreira/gta6/tree/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots"
+    },
+    {
+      "name": "Rare Thief · on-water fuel tests",
+      "url": "https://rarethief.com/how-to-refuel-a-boat-in-gta-vi/"
     }
   ]
 }
