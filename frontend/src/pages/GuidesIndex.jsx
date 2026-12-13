@@ -1,4 +1,5 @@
 import { ChevronRight, Search, X, SlidersHorizontal } from "lucide-react";
+import { useEffect, useRef } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import useSWR from "swr";
 import { DataUnavailable } from "@/components/RouteRecovery";
@@ -19,6 +20,9 @@ export default function GuidesIndex({ route }) {
   const manifest = useManifest();
   const [prefs] = usePrefs();
   const [params, setParams] = useSearchParams();
+  const focusNext = useRef(false);
+  const topics = useRef(null);
+  const result = useRef(null);
   const q = (params.get("q") || "").slice(0,120), topic = params.get("topic") || "";
   const sort = ["name","-name"].includes(params.get("sort")) ? params.get("sort") : "default";
   const {data,error,mutate} = useSWR(["guides-by-topic",Boolean(prefs.spoilers)],
@@ -47,6 +51,11 @@ export default function GuidesIndex({ route }) {
     return next;
   }, {replace:true});
   const loading = !data && !error;
+  useEffect(() => {
+    if (!focusNext.current) return;
+    focusNext.current = false;
+    (overview ? topics.current : result.current)?.focus();
+  }, [overview, active, topic]);
   const sources = [...new Map(displayed.flatMap(group => group.items)
     .map(item => item.entry?.source).filter(source => source?.url).map(source => [source.url,source])).values()];
   const clear = () => setParams(prev => {
@@ -71,23 +80,23 @@ export default function GuidesIndex({ route }) {
             testId="catalog-sort-select" options={[["default","Featured order"],["name","Name A–Z"],["-name","Name Z–A"]]} />
         </details>
       </div>
-      {overview && <nav className="guide-topics" aria-label="Guide categories" data-testid="guide-topic-nav">
+      {overview && <nav ref={topics} tabIndex={-1} className="guide-topics" aria-label="Guide categories" data-testid="guide-topic-nav">
         <h2 className="h3 m-0">Browse by topic</h2>
         <div className="guide-topics__grid">
           {allGroups.map(g => <button key={g.key} type="button" className="guide-topic" aria-pressed={active === g.key}
-            onClick={() => setParams(prev => { const next = new URLSearchParams(prev); next.delete("q"); next.set("topic",g.key); return next; }, {replace:true})} data-testid={`guide-browse-${g.key}`}>
+            onClick={() => { focusNext.current = true; setParams(prev => { const next = new URLSearchParams(prev); next.delete("q"); next.set("topic",g.key); return next; }, {replace:true}); }} data-testid={`guide-browse-${g.key}`}>
             <span>{g.label}</span><span className="count">{g.items.length}</span><ChevronRight aria-hidden="true" />
           </button>)}
-          <button type="button" className="guide-topic" aria-pressed={topic === "all" && !q} onClick={() => setParams(prev => { const next = new URLSearchParams(prev); next.delete("q"); next.set("topic","all"); return next; }, {replace:true})} data-testid="guide-browse-all">
+          <button type="button" className="guide-topic" aria-pressed={topic === "all" && !q} onClick={() => { focusNext.current = true; setParams(prev => { const next = new URLSearchParams(prev); next.delete("q"); next.set("topic","all"); return next; }, {replace:true}); }} data-testid="guide-browse-all">
             <span>All guides</span><span className="count">{total}</span><ChevronRight aria-hidden="true" />
           </button>
         </div>
       </nav>}
-      <div className="catalogue-nav__result">
+      <div ref={result} tabIndex={-1} className="catalogue-nav__result">
         <p className="sm soft m-0" aria-live="polite" data-testid="catalog-result-count">
           {loading ? "Loading…" : `${(overview ? total : count).toLocaleString()} ${(overview ? total : count) === 1 ? "result" : "results"}`}
         </p>
-        {(active || q || topic === "all") && <button type="button" className="chip" onClick={clear}>Back to topics</button>}
+        {(active || q || topic === "all") && <button type="button" className="chip" onClick={() => { focusNext.current = true; clear(); }}>Back to topics</button>}
       </div>
       {error && !data && <DataUnavailable retry={() => mutate()} />}
       {!loading && count === 0 && <Empty title="Nothing matches" action={<button type="button" className="btn mt-2" onClick={clear}>Clear search and category</button>}>
