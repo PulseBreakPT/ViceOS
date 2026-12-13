@@ -55,6 +55,7 @@ function EntityCatalogue({ route }) {
   const [sheet, setSheet] = useState(false);
   const sheetFocus = useDialogReturnFocus();
   const top = useRef(null);
+  const resultStatus = useRef(null);
 
   const q = (params.get("q") || "").trim().slice(0,120);
   const requestedSort = params.get("sort");
@@ -106,6 +107,9 @@ function EntityCatalogue({ route }) {
     n.delete("page");
   });
   const onPage = (p) => {
+    // The pager is removed while the next data page loads. Move focus to
+    // the persistent status before that happens so Tab starts at the cards.
+    resultStatus.current?.focus({ preventScroll: true });
     patch((n) => (p > 1 ? n.set("page", String(p)) : n.delete("page")));
     scrollToY((top.current?.getBoundingClientRect().top || 0) + window.scrollY - 140);
   };
@@ -180,9 +184,10 @@ function EntityCatalogue({ route }) {
             <button type="button" className="chip" style={{ backgroundColor: "transparent" }} onClick={clear} data-testid="catalog-clear-filters">Clear all</button>
           </div>
         )}
-        <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" aria-live="polite" data-testid="catalog-result-count">
+        <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" ref={resultStatus} tabIndex={-1} aria-live="polite" data-testid="catalog-result-count">
           {fresh ? `${fresh.total.toLocaleString()} ${fresh.total === 1 ? "result" : "results"}` : "Loading…"}
           {q && c.spoilers && !prefs.spoilers ? " · entries hidden as spoilers are left out of search" : ""}
+          {fresh?.pages > 1 && <span className="sr-only"> · Page {fresh.page} of {fresh.pages}</span>}
         </p>
 
         {error && !fresh && <DataUnavailable retry={()=>mutate()} />}
