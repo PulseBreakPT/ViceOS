@@ -22,7 +22,7 @@ class EarlyGameGuideTests(unittest.TestCase):
             self.assertFalse(route.get("spoiler"))
             p = sitemap.load_page(route)
             self.assertEqual(p["path"], path)
-            self.assertEqual(len(p["sections"]), {"beginners-guide": 5, "saving": 4, "fuel-and-charging": 3}[slug])
+            self.assertEqual(len(p["sections"]), {"beginners-guide": 5, "saving": 4, "fuel-and-charging": 4}[slug])
             if slug == "beginners-guide":
                 self.assertEqual([x["heading"] for x in p["sections"][-2:]], [
                     "Switch control, not just who joins you",
@@ -42,3 +42,20 @@ class EarlyGameGuideTests(unittest.TestCase):
                         self.assertIn(parse_qs(u.query)["pin"][0], panel_ids)
                     else:
                         self.assertTrue(u.path in routes or u.path == "/garage/vehicles/coil-raiden")
+
+
+    def test_boat_fuel_is_a_reported_save_workaround_not_a_dock_service(self):
+        route = next(r for r in sitemap.ROUTES if r["path"] == "/guides/fuel-and-charging")
+        page = sitemap.load_page(route)
+        section = page["sections"][-1]
+        self.assertEqual(section["status"], "community")
+        self.assertEqual(section["heading"], "Boats: check fuel before leaving the dock")
+        links = {u for _, u in section["links"]}
+        source = "https://rarethief.com/how-to-refuel-a-boat-in-gta-vi/"
+        self.assertIn(source, links)
+        self.assertIn(source, {s["url"] for s in page["sources"]})
+        self.assertIn("/guides/saving", links)
+        text = " ".join(section["body"])
+        self.assertIn("neither refilled the boat", text)
+        self.assertIn("separate manual slot if saving is available", text)
+        self.assertIn("does not guarantee", text)

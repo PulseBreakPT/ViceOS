@@ -290,6 +290,38 @@ def stage_challenge_guides(dossiers, rows=None):
         other = {"name":"PowerPyx · " + ("Gameplay demonstration" if is_clip else "Related walkthrough"),
                  "url":other_url, "checked":"2026-12-10", "status":"reported"}
         blocks = [{"t":"p", "text":text, "claim_source":other if is_clip else claim}]
+        if row["slug"] == "waning-sands-run":
+            blocks.append({
+                "t": "p",
+                "text": (
+                    "For the timed run, PowerPyx recommends starting with a character whose "
+                    "stamina is fully trained. Alternate short sprints with jogging to recover "
+                    "rather than trying to sprint the whole way. Stay on sidewalks where possible "
+                    "and check for traffic at crossings: a hit can invalidate an otherwise fast run."
+                ),
+                "claim_source": {**claim, "checked": "2026-12-13"},
+            })
+        if row["slug"] == "tequesta-swim":
+            blocks.append({
+                "t": "p",
+                "text": (
+                    "PowerPyx recommends starting with a character whose stamina is fully trained. "
+                    "Alternate faster swimming in open stretches with slower strokes to recover "
+                    "stamina so you can speed up again later in the crossing."
+                ),
+                "claim_source": {**claim, "checked": "2026-12-13"},
+            })
+        if row["slug"] == "southwind-cycle":
+            blocks.append({
+                "t": "p",
+                "text": (
+                    "Find the bicycle before starting the timer. PowerPyx reports finding an "
+                    "Endurex Aerobike east of Ledford Motorcycle Workshop, under a shelter behind "
+                    "a house. Bring it to Williams Guest House before starting the timed ride; "
+                    "the workshop is a landmark, not a confirmed bicycle pickup pin."
+                ),
+                "claim_source": {**claim, "checked": "2026-12-13"},
+            })
         if row["evidence"] in REFS:
             cat, slug, label = REFS[row["evidence"]]
             if (cat, slug) not in dossiers:
