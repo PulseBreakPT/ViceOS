@@ -39,6 +39,20 @@ class ContextualVisualTests(unittest.TestCase):
                 with self.assertRaises(SystemExit):
                     self.verify(manifest)
 
+    def test_full_frame_presentation_preserves_placement_and_credit(self):
+        uses = self.verify(self.manifest)
+        index = media.presentation_index(uses)
+        keys = media.published_keys()
+        self.assertEqual(len(index), len(uses))
+        for item, _ in uses:
+            entry = index[item["route"]]
+            self.assertEqual(entry["full"], item["original"] in keys)
+            self.assertEqual(entry["source"], item["source"])
+            self.assertEqual(entry["credit"], item["credit"])
+            self.assertNotIn("crop", entry)
+            self.assertNotIn("caption", entry)
+            self.assertNotIn("file", entry)
+
     def test_duplicate_placement_and_original(self):
         manifest = copy.deepcopy(self.manifest)
         manifest["uses"].append(manifest["uses"][0])

@@ -19,3 +19,8 @@ These figures use limited excerpts to support original critical commentary about
 | **Still images** | **347** | **21** | **326** | **Zero full official originals mirrored.** |
 
 The separate nine videos are unchanged. The [347+9 asset register](media-publication-register.json) records each original file name, publisher provenance and intended contexts. Its status addresses publishing **the full file**, not its independent use as a critique excerpt. Join by `original` to the [placement decisions](contextual-visual-decisions.json) for the exact dossier, caption, rationale, crop and source URL of every derivative. A full-size exclusion does not reject the source file for all future editorial contexts.
+
+
+## Full-frame presentation update
+
+The 21 existing contextual analysis placements remain attached to their exact records. The user requested full frames and removal of verbose descriptive captions. The historical crop coordinates and rationale above remain as review evidence; they no longer drive public derivatives. Of the 21 placements, 20 reuse full-size-aspect responsive originals already included by the existing card/banner assignments; the Raul Bautista placement links to the publisher's original instead of creating a new full-image publication. Zero new originals, zero newly generated cropped derivatives, 21 old crop outputs excluded from the new candidate. No archive or card/banner assignment changes; the nine video assets remain unchanged. The source credit remains a concise clickable attribution beside each placement. This update records a presentation decision, not a new rights determination.

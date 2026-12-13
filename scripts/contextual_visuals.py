@@ -15,7 +15,6 @@ TARGET = ROOT / "frontend/public/static/contextual-visuals"
 RECORD = re.compile(r"(characters|locations|vehicles|shops|clothing|animals|weapons)/[a-z0-9][a-z0-9-]*$")
 ASSET = re.compile(r"[a-z0-9_]+$")
 CROPPED_MAX = 450_000
-IMAGE_WIDTH = 720
 
 def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -67,43 +66,43 @@ def eligible():
         result.append((item, path))
     return result
 
+def published_keys():
+    """Only reuse originals already included by the existing banner/card inventory."""
+    directory = ROOT / "frontend/src/lib"
+    banners = read(directory / "pageBannerAssignments.json")
+    cards = read(directory / "cardMediaAssignments.json")
+    return set(banners.values()) | set(cards["home"].values()) | {
+        key for group in cards["entities"].values() for key in group.values()
+    }
+
+
+def presentation_index(uses):
+    keys = published_keys()
+    return {
+        item["route"]: {k: item[k] for k in (
+            "original", "record", "title", "analysis", "alt", "source", "credit"
+        )} | {"full": item["original"] in keys}
+        for item, _ in uses
+    }
+
+
 def render(uses):
-    from PIL import Image, ImageOps
+    # Retain the reviewed crop coordinates in the historical manifest, but
+    # never produce cropped files for the public site. Reuse an existing full
+    # derivative or offer a direct publisher link if it is not in the release.
     import shutil
     if TARGET.exists():
         shutil.rmtree(TARGET)
     TARGET.mkdir(parents=True)
-    index = {}
-    for item, path in uses:
-        with Image.open(path) as raw:
-            im = ImageOps.exif_transpose(raw).convert("RGB")
-            w, h = im.size
-            box = tuple(round(n * d / 1000) for n, d in zip(item["crop"], (w, h, w, h)))
-            im = im.crop(box)
-            im.thumbnail((IMAGE_WIDTH, 460), Image.Resampling.LANCZOS)
-            file = item["original"] + ".webp"
-            im.save(TARGET / file, "WEBP", quality=86, method=5)
-            index[item["route"]] = {k: item[k] for k in ("record","title","analysis","alt","caption","source","credit")} | {
-                "file": file, "width": im.width, "height": im.height,
-                "sha256": hashlib.sha256((TARGET / file).read_bytes()).hexdigest()}
-    ASSIGNMENTS.write_text(json.dumps(index, ensure_ascii=False, separators=(",",":"))+"\n", encoding="utf-8")
+    index = presentation_index(uses)
+    ASSIGNMENTS.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8")
+
 
 def verify(uses, target=TARGET):
-    expected = {item["route"]: item for item, _ in uses}
-    index = read(ASSIGNMENTS)
-    if set(expected) != set(index):
-        raise SystemExit("Build lost or leaked a contextual placement")
-    names = set()
-    for route, v in index.items():
-        item = expected[route]
-        if any(v[k] != item[k] for k in ("record","title","analysis","alt","caption","source","credit")):
-            raise SystemExit(f"Incorrect contextual attribution or scope: {route}")
-        f = item["original"] + ".webp"
-        if v["file"] != f or v["width"] > IMAGE_WIDTH or v["height"] > 460:
-            raise SystemExit(f"Unexpected excerpt derivative: {route}")
-        if not (target / f).is_file() or hashlib.sha256((target / f).read_bytes()).hexdigest() != v["sha256"]:
-            raise SystemExit(f"Missing or modified excerpt derivative: {route}")
-        names.add(f)
-    if names != ({p.name for p in target.iterdir()} if target.is_dir() else set()):
-        raise SystemExit("Unexpected extra files in contextual media")
-    print(f"Verified {len(uses)} contextual stills at {len(index)} exact detail routes.")
+    expected = presentation_index(uses)
+    if read(ASSIGNMENTS) != expected:
+        raise SystemExit("Incorrect contextual placement or original link")
+    if target.is_dir() and any(target.iterdir()):
+        raise SystemExit("Unexpected cropped contextual media in release")
+    full = sum(item["full"] for item in expected.values())
+    print(f"Verified {full} existing full-frame originals and {len(expected)-full} publisher-only links at exact dossier routes; zero cropped derivatives.")

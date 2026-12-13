@@ -1,0 +1,16 @@
+/* Show the entire publisher frame at its native aspect ratio.
+   Empty space is preferable to losing part of the original artwork. */
+img[data-official-image="true"],
+img[src*="/static/official-gtavi/"],
+img[srcset*="/static/official-gtavi/"] {
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+}
+.head.official-media-head[data-banner^="viceos-"]::before,
+.head.official-media-head[data-banner^="viceos-"]::after,
+.map-official-banner {
+  background-size: 100% 100%, contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+}
