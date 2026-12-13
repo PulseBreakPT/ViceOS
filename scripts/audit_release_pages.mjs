@@ -256,11 +256,11 @@ async function compareGuides4kRenderer(){
     const output=resolve(folder,"guides-chromium-full.png");
     await captureResponsivePreview(page,viewport,"/guides",output);
     const observed=await page.evaluate(()=>{
-      const selector='[data-testid="page-title"],[data-testid="catalog-search-input"],[data-testid="guide-topic-nav"]';
+      const selector='[data-testid="page-title"],[data-testid="catalog-search-input"],[data-testid="guide-browse-platform"],details.catalogue-nav__options > summary';
       const controls=[...document.querySelectorAll(selector)].map(node=>{
         const box=node.getBoundingClientRect();
         const hit=document.elementFromPoint(box.x+box.width/2,box.y+box.height/2);
-        return {id:node.dataset.testid,visible:box.width>0&&box.height>0&&box.left>=0&&box.top>=0&&box.right<=innerWidth&&box.bottom<=innerHeight&&Boolean(hit&&node.contains(hit))};
+        return {id:node.dataset.testid || 'guide-sort-summary',visible:box.width>0&&box.height>0&&box.left>=0&&box.top>=0&&box.right<=innerWidth&&box.bottom<=innerHeight&&Boolean(hit&&node.contains(hit))};
       });
       return {viewport:[innerWidth,innerHeight],touchMode:matchMedia("(min-width: 1800px) and (min-height: 900px) and (hover: none)").matches,controls};
     });
