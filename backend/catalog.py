@@ -160,6 +160,8 @@ def map_entities(raw):
         kinds["basejump"]["name"] = "BASE jumps"
         kinds["parachute"] = {**kinds["basejump"], "key": "parachute", "name": "Parachute pickups", "colour": "#91dce3"}
     ents, pins = [], []
+    pickup_pins = []
+    pickup_aliases = {f"clothing-{n:03}": f"clothing-pickups-{9000+n}" for n in range(71, 85)}
     fish, gangs = defaultdict(list), defaultdict(list)
     for loc in raw["locations"]:
         kind, typ, name, desc = loc["kind"], (loc.get("type") or "").strip(), loc["name"], loc.get("description") or ""
@@ -179,6 +181,11 @@ def map_entities(raw):
         if loc.get("edition"):
             pin["edition"] = loc["edition"]
         pins.append(pin)
+        # The pinned Open Map reconciliation identifies these exact retired shop IDs as pickups.
+        # Reclassify the marker only; the stable clothing catalogue entry still uses this ID.
+        upstream_id = pickup_aliases.get(loc["id"])
+        if upstream_id and kind == "shop" and typ == "Clothes shop" and upstream_id in loc.get("upstream_ids", ()):
+            pickup_pins.append(pin)
         common = dict(map={"x": loc["x"], "y": loc["y"], "pin": loc["id"], "attribution": OGM_ATTRIBUTION, **({"real_world": match} if match else {})}, source=SRC_OGM)
         slug = f"{slugify(name)[:60]}-{slugify(loc['id'])}"
         area = loc.get("area")
@@ -207,6 +214,12 @@ def map_entities(raw):
             parts = dict(p.split(": ", 1) for p in desc.split("; ") if ": " in p)
             if parts.get("Gang") and parts["Gang"] != "Independent":
                 gangs[parts["Gang"]].append({"name": name, "pin": loc["id"], "security": parts.get("Security"), "take": parts.get("Take value"), "text": desc.split(";")[0]})
+    if pickup_pins:
+        pickup_layer = kinds["x-clothing-pickups"]
+        for pin in pickup_pins:
+            kinds["shop"]["count"] -= 1
+            pickup_layer["count"] += 1
+            pin.update(kind=pickup_layer["key"], type=pickup_layer["name"])
     for species, spots in fish.items():
         ents.append(E("animals", f"{slugify(species)}-fish", species, subtitle="Fish", summary=f"Caught at {len(spots)} mapped fishing hotspot{'s' if len(spots) > 1 else ''}.",
                       facets={"type": "Fish"}, map={"x": spots[0]["x"], "y": spots[0]["y"], "pin": spots[0]["id"]}, source=SRC_OGM))

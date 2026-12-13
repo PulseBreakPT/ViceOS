@@ -89,3 +89,35 @@ test("local alias selection does not turn on the unrequested duplicate layer", (
   assert.deepEqual([...readMapLayers(selectMapPinUrl("layers=underwater", aquatic, kinds, aliases))], ["underwater"]);
   assert.equal(readMapLayers(selectMapPinUrl("", bottle, kinds, aliases)), null);
 });
+
+test("reviewed clothing pickups keep old URLs and one reversible found key", () => {
+  const pickup = "x-clothing-pickups";
+  const kinds = [{ key:"shop",group:"Places" }, { key:pickup,group:"Collectibles" }];
+  const moved = Array.from({length:14},(_,i) => [`clothing-0${i + 71}`,1,i,20,`Pickup ${i}`]);
+  const shop = ["clothing-070",0,10,20,"Shop"];
+  const native = ["clothing-pickups-999",1,15,20,"Other pickup"];
+  const data = {kinds,pins:[shop,...moved,native]};
+  const byId = new Map(data.pins.map(p => [p[0],p]));
+  assert.deepEqual(visiblePinGroups(data,[true,false]),[[shop],[]]);
+  assert.deepEqual(visiblePinGroups(data,[false,true]),[[],[...moved,native]]);
+  assert.equal(visiblePinGroups(data,[true,true]).flat().length,16);
+  for (const pin of moved) {
+    for (const suffix of ["","&layers=shop",`&layers=${pickup}`]) {
+      assert.equal(readMapFocus(new URLSearchParams(`pin=${pin[0]}${suffix}`),byId,{}).pin,pin);
+    }
+    const key = foundKey("shop",pin[0]);
+    assert.equal(foundKey(pickup,pin[0]),key);
+    assert.equal(displayedPinKind("shop",pin[0]),pickup);
+    const persisted = {[key]:true,"pin:shop:unrelated":true};
+    delete persisted[foundKey(pickup,pin[0])];
+    const reloaded = JSON.parse(JSON.stringify(persisted));
+    assert.equal(reloaded[foundKey("shop",pin[0])],undefined);
+    assert.equal(reloaded["pin:shop:unrelated"],true);
+  }
+  assert.equal(displayedPinKind("shop",shop[0]),"shop");
+  assert.equal(displayedPinKind("shop","clothing-085"),"shop");
+  assert.equal(foundKey(pickup,native[0]),`pin:${pickup}:${native[0]}`);
+  const marked = {"pin:shop:clothing-071":true,"pin:shop:clothing-070":true};
+  const progress = completionFromIndex({entities:{},kinds:[{...kinds[1],ids:moved.map(p=>p[0])}]},marked);
+  assert.deepEqual(progress.sets.map(p=>[p.key,p.n,p.total]),[[pickup,1,14]]);
+});

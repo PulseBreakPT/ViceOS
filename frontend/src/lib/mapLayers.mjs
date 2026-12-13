@@ -23,9 +23,13 @@ export function writeMapLayers(params, keys, all) {
 export const mapLayerHref = kind => `/map?${writeMapLayers("", [kind], false)}`;
 
 // Preserve the saved key and restore the correct new layer's badge count.
-export const progressPinKind = kind => kind === "parachute" ? "basejump" : kind;
+const clothingPickupLayer = "x-clothing-pickups";
+const retainedShopPickup = id => /^clothing-0(?:7[1-9]|8[0-4])$/.test(id);
+export const progressPinKind = (kind, id) =>
+  kind === "parachute" ? "basejump" : kind === clothingPickupLayer && retainedShopPickup(id) ? "shop" : kind;
 export const displayedPinKind = (kind, id) =>
-  kind === "basejump" && /^parachuting-\d+$/.test(id) ? "parachute" : kind;
+  kind === "basejump" && /^parachuting-\d+$/.test(id) ? "parachute" :
+    kind === "shop" && retainedShopPickup(id) ? clothingPickupLayer : kind;
 
 // A discovery may also be a Secret. Keep one pin and one saved key.
 export function aliasLayerIndex(kinds, alias) {

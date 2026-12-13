@@ -2,7 +2,7 @@ import { AQUATIC_PIN, LEGACY_LEVIATHAN_PIN, progressPinKind } from "./mapLayers.
 // Deterministic page-specific decision rules. All inputs are game-catalogue records.
 export const TRACKED = [["missions","Missions","/walkthrough"],["trophies","Trophies","/track/trophies"],["challenges","Challenges","/challenges"],["vehicles","Vehicle collections","/garage/collections"],["outfits","Wardrobe","/style/wardrobe"]];
 export const PIN_GROUPS = ["Collectibles","Activities","Crime"];
-export const foundKey = (kind,id) => `pin:${progressPinKind(kind)}:${id}`;
+export const foundKey = (kind,id) => `pin:${progressPinKind(kind,id)}:${id}`;
 export const isDone = (done,key) => done?.[key] === true;
 export const validBar = v => typeof v==="number"&&Number.isFinite(v)&&v>=0&&v<=10;
 const cmp=(a,b)=>a===b?0:a<b?-1:1;

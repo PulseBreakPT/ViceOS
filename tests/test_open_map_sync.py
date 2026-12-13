@@ -60,3 +60,24 @@ class OpenMapSyncTests(unittest.TestCase):
         self.assertIn("pano=abc", real_world(dict(row, real_life_street_view_pano="abc"))["url"])
         self.assertIsNone(real_world(dict(row, id="L304")))
         self.assertIsNone(real_world(pin("x","No match")))
+
+    def test_retired_clothing_pickups_move_only_the_map_marker(self):
+        from catalog import base_entities, load
+
+        entries, pins, kinds, *_ = base_entities(include_legacy=False)
+        old = {row["id"]: row for row in load("ogm_locations.json")}
+        actual = {pin["id"]: pin for pin in pins}
+        ids = {f"clothing-{i:03}" for i in range(71, 85)}
+        self.assertEqual(len(actual), len(pins))
+        for id_ in ids:
+            pin, orig = actual[id_], old[id_]
+            self.assertEqual((pin["kind"],pin["type"]), ("x-clothing-pickups","Clothing Pickups"))
+            self.assertEqual([pin[k] for k in ("name","x","y")], [orig[k] for k in ("name","x","y")])
+            self.assertEqual(pin["source"]["licence"],"CC BY 4.0")
+            matches = [e for e in entries if e.get("map",{}).get("pin") == id_]
+            self.assertEqual([e["category"] for e in matches],["clothing"])
+            self.assertNotIn(f"clothing-pickups-{9000+int(id_[-3:])}",actual)
+        self.assertEqual(actual["clothing-070"]["kind"], "shop")
+        for group in ("shop","x-clothing-pickups"):
+            self.assertEqual(next(k["count"] for k in kinds if k["key"]==group),
+                             sum(p["kind"]==group for p in pins))
