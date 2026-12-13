@@ -1,0 +1,23 @@
+name: Report a ViceOS issue
+description: Report a reproducible problem in production
+title: "[Bug]: "
+body:
+  - type: input
+    id: route
+    attributes:
+      label: Affected route or dossier URL
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [Mobile, Tablet, Desktop, TV, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected result and actual result
+    validations:
+      required: true

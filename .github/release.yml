@@ -1,0 +1,12 @@
+changelog:
+  categories:
+    - title: Automation
+      labels: ["area:automation"]
+    - title: Catalogue
+      labels: ["area:catalogue"]
+    - title: Frontend
+      labels: ["area:frontend"]
+    - title: Documentation
+      labels: ["area:documentation"]
+    - title: Other changes
+      labels: ["*"]

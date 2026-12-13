@@ -1,0 +1,33 @@
+name: ViceOS PR coordination
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, ready_for_review]
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+concurrency:
+  group: viceos-pr-coordination-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Classify PR by changed paths without checking out PR code
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          paths=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --jq '.[].filename')
+          classify() {
+            if printf '%s\n' "$paths" | grep -Eq "$2"; then
+              gh label create "area:$1" --repo "$GITHUB_REPOSITORY" --color 64748b --force
+              gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label "area:$1"
+            fi
+          }
+          classify automation '^(\.github/|scripts/)'
+          classify catalogue '^backend/data/'
+          classify frontend '^frontend/'
+          classify documentation '^docs/'
