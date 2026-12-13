@@ -3,7 +3,7 @@
   "title": "Controls",
   "summary": "Find the built-in controller layouts, tune sticks and reduce long or repeated button inputs.",
   "status": "official",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Choose a layout before fine-tuning",
@@ -31,6 +31,20 @@
       ]
     },
     {
+      "heading": "Let someone help with the same PS5 player",
+      "status": "official",
+      "body": [
+        "If shorter holds and tap alternatives still do not help with a difficult sequence, PS5 can combine input from two paired controllers. From the console home screen, go to Settings > Accessibility > Controllers, open the second-controller assistance setting and turn on the assist controller. Press PS on each controller and assign both to the same user.",
+        "Both controllers then control the same player. This is a PS5 accessibility feature, not GTA VI split-screen or a second character. Sony limits a DualSense Edge to the main controller role; the assist controller does not get adaptive triggers, haptics, microphone functions or custom button assignments."
+      ],
+      "links": [
+        [
+          "PlayStation Portugal · Setup, compatibility and limitations",
+          "https://www.playstation.com/pt-pt/support/hardware/second-controller-assistance/"
+        ]
+      ]
+    },
+    {
       "heading": "Adjust feedback or restore defaults",
       "status": "official",
       "body": [
@@ -53,6 +67,10 @@
     {
       "name": "Rockstar Support: Where to find game settings",
       "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+      "name": "PlayStation Support · PS5 second-controller assistance",
+      "url": "https://www.playstation.com/pt-pt/support/hardware/second-controller-assistance/"
     }
   ],
   "fields": [

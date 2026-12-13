@@ -1,5 +1,7 @@
 """Protect first-hand evidence and existing spoiler-safe guide routes."""
 
+import json
+from pathlib import Path
 import unittest
 from urllib.parse import urlsplit
 
@@ -16,7 +18,7 @@ class PlayerHelpGuideTests(unittest.TestCase):
             self.assertEqual(page["path"], route["path"])
             self.assertEqual(route["template"], "sheet")
             self.assertFalse(route.get("spoiler"))
-            self.assertEqual(len(page["sections"]), 4 if slug in {"fast-travel", "health", "focus"} else 3)
+            self.assertEqual(len(page["sections"]), {"fast-travel": 6, "health": 4, "hud": 3, "focus": 4}[slug])
             sources = {item["url"] for item in page["sources"]}
             for section in page["sections"]:
                 self.assertTrue(section["body"])
@@ -27,6 +29,10 @@ class PlayerHelpGuideTests(unittest.TestCase):
                     if u.scheme:
                         self.assertEqual(u.scheme, "https")
                         self.assertIn(url, sources)
+                    elif u.path == "/challenges/rail-tour":
+                        self.assertTrue(sitemap.is_detail_parent(routes["/challenges"]))
+                        snapshot = Path(__file__).resolve().parents[1] / "backend/data/gtatown_challenges.json"
+                        self.assertIn("rail-tour", {row["slug"] for row in json.loads(snapshot.read_text())["entries"]})
                     else:
                         self.assertIn(u.path, routes)
         text = str(sitemap.load_page(routes["/guides/health"]))
@@ -34,6 +40,12 @@ class PlayerHelpGuideTests(unittest.TestCase):
         self.assertIn("fictional recovery item", text)
         ride = str(sitemap.load_page(routes["/guides/fast-travel"]))
         self.assertIn("on top of the regular fare", ride)
+        travel = sitemap.load_page(routes["/guides/fast-travel"])
+        self.assertEqual([s["heading"] for s in travel["sections"][-2:]],
+                         ["Read the full name of the airport station", "Use Amloco for a trip between counties"])
+        pins = {u for s in travel["sections"][-2:] for _, u in s["links"] if u.startswith("/map?pin=")}
+        self.assertEqual(pins, {"/map?pin=public-transport-039", "/map?pin=public-transport-009",
+                                "/map?pin=public-transport-002"})
 
     def test_samsung_cloud_is_not_a_native_platform_or_licence_transfer(self):
         route = next(route for route in sitemap.ROUTES if route['path'] == '/guides/console-setup')

@@ -3,7 +3,7 @@
   "title": "Clothing",
   "summary": "Edition outfits, Stock 305 and the difference between a set and an individual garment.",
   "status": "official",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Where to browse",
@@ -18,6 +18,32 @@
       "body": [
         "Vice City Style is listed as an Ultimate Edition benefit. The Vintage Vice City Pack includes outfits and hairstyles as a separate benefit. A named edition set is not evidence that the same pieces can be bought individually in the standard game."
       ]
+    },
+    {
+      "heading": "If an Ultimate Edition item is missing from a shop",
+      "status": "official",
+      "body": [
+        "Rockstar’s November 30 patch notes record a fix for some Ultimate Edition items failing to appear at shops or businesses. If the in-game bonus description sends you to a shop and the expected item is missing, check the installed game update before buying anything again.",
+        "A shop item missing after you have identified the bonus is not the same as a missing edition entitlement. In the pause menu, open Store, select Ultimate Edition and read the named bonus’s claim instructions before returning to the shop. Rockstar did not name Stock 305 in this fix or list the affected items."
+      ],
+      "links": [
+        [
+          "Rockstar Support: November 30 store and business fix",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Rockstar Support: Find the named Ultimate Edition bonus",
+          "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
+        ],
+        [
+          "ViceOS: Check where to claim an edition bonus",
+          "/editions"
+        ],
+        [
+          "ViceOS: Check the installed update",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -28,6 +54,14 @@
     {
       "name": "Rockstar Games",
       "url": "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+    },
+    {
+      "name": "Rockstar Support: November 30 store and business fix",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Rockstar Support: Find the named Ultimate Edition bonus",
+      "url": "https://support.rockstargames.com/articles/1tnvcdbUMG0v1yJ1SVn0WU/claiming-ultimate-edition-bonuses-in-grand-theft-auto-vi"
     }
   ],
   "fields": [

@@ -3,7 +3,7 @@
   "title": "Fast Travel",
   "summary": "Call a taxi or book a ride, then decide whether to pay to skip it.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Call a taxi before RydeMe unlocks",
@@ -79,6 +79,50 @@
           "/guides/public-buses"
         ]
       ]
+    },
+    {
+      "heading": "Read the full name of the airport station",
+      "status": "community",
+      "body": [
+        "If you are heading toward the airport, match the station name to the route you need. The photographed map cards identify Airport Village and Airport Central as different stops on the Mule Airport Line. The ViceOS map also lists a separate marker called Vice City International Airport Metromover Station.",
+        "Train and metro rides follow their lines rather than a taxi waypoint. Check the station sign before boarding; a similar map label is not evidence that two stops are the same platform."
+      ],
+      "links": [
+        [
+          "Leonida Notebook: original train station map cards",
+          "https://leonidanotebook.com/guides/gta-6-train-stations-locations/"
+        ],
+        [
+          "Vice City Airport Village Station",
+          "/map?pin=public-transport-039"
+        ],
+        [
+          "Vice City International Airport Metromover Station",
+          "/map?pin=public-transport-009"
+        ]
+      ]
+    },
+    {
+      "heading": "Use Amloco for a trip between counties",
+      "status": "community",
+      "body": [
+        "At Vice City Central, the in-game map card identifies the regional service as Amloco Railway. If the destination is Waning Sands or Millport, check that the train is using that branch; the observed reverse route between Grayson and Vice City Central uses Ambrosia instead. Do not rely on the same stops in both directions.",
+        "If you are aiming for Rail Tour, ride instead of choosing Skip Journey. The challenge counts distance in all five counties, not how many station names you pass."
+      ],
+      "links": [
+        [
+          "GTA6transit: observed Amloco route and branches",
+          "https://gta6transit.com/routes/aml/"
+        ],
+        [
+          "Port Gellhorn Train Station",
+          "/map?pin=public-transport-002"
+        ],
+        [
+          "Rail Tour challenge",
+          "/challenges/rail-tour"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -89,6 +133,14 @@
     {
       "name": "GTA6.house: bus stop and journey walkthrough",
       "url": "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
+    },
+    {
+      "name": "Leonida Notebook: original train station map cards",
+      "url": "https://leonidanotebook.com/guides/gta-6-train-stations-locations/"
+    },
+    {
+      "name": "GTA6transit: observed Amloco route and branches",
+      "url": "https://gta6transit.com/routes/aml/"
     }
   ]
 }

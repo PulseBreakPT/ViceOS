@@ -21,6 +21,24 @@
       ]
     },
     {
+      "heading": "Read a small detail with PS5 system zoom",
+      "status": "official",
+      "body": [
+        "If a prompt is still hard to read after resizing GTA VI’s interface, try the console’s temporary zoom during local play. Turn it on under PS5 Settings > Accessibility > Display and Sound > Zoom. On the screen you want to inspect, use PS + Square to select the magnification and Cross to confirm. To leave zoom, press PS + Square and then Circle.",
+        "Sony lists Remote Play, broadcasting and screen sharing as exceptions. During Remote Play, use GTA VI’s own UI scaling and subtitle options instead. System zoom enlarges the display; it does not change the game’s text settings."
+      ],
+      "links": [
+        [
+          "PlayStation Support · PS5 display zoom",
+          "https://www.playstation.com/pt-pt/support/hardware/ps5-accessibility-settings/"
+        ],
+        [
+          "ViceOS · GTA VI on PS Remote Play",
+          "/guides/ps5-remote-play"
+        ]
+      ]
+    },
+    {
       "heading": "Reduce visual motion and glare",
       "status": "official",
       "body": [
@@ -107,7 +125,18 @@
       "heading": "Choose how much help you want while driving",
       "status": "official",
       "body": [
-        "Auto Drive can follow a destination when available in the cinematic camera. The less restrictive setting expands the situations where the game can use it; it does not make Auto Drive universally available. Reduced vehicle damage is a separate setting."
+        "Auto Drive can follow a destination when available in the cinematic camera. The less restrictive setting expands the situations where the game can use it; it does not make Auto Drive universally available. Reduced vehicle damage is a separate setting.",
+        "If a small impact causes unexpectedly severe damage in-game with Reduced Vehicle Damage enabled, check the installed game update. Rockstar listed a fix for unrealistic damage with this option on November 30. The note does not give a damage threshold or say that enabling it prevents all collision damage."
+      ],
+      "links": [
+        [
+          "Rockstar Support: November 30 reduced vehicle damage fix",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS: Check the installed update",
+          "/guides/patch-symptom-checks"
+        ]
       ]
     },
     {
@@ -156,6 +185,14 @@
     {
       "name": "Rockstar Support · Muting licensed music for capture",
       "url": "https://support.rockstargames.com/articles/3imCdEnB8z1bwQ6MNVL8Tr/muting-licensed-music-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "PlayStation Support · PS5 display zoom",
+      "url": "https://www.playstation.com/pt-pt/support/hardware/ps5-accessibility-settings/"
+    },
+    {
+      "name": "Rockstar Support: November 30 reduced vehicle damage fix",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
   ]
 }

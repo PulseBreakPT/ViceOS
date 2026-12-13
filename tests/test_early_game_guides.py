@@ -22,7 +22,13 @@ class EarlyGameGuideTests(unittest.TestCase):
             self.assertFalse(route.get("spoiler"))
             p = sitemap.load_page(route)
             self.assertEqual(p["path"], path)
-            self.assertEqual(len(p["sections"]), 4 if slug == "saving" else 3)
+            self.assertEqual(len(p["sections"]), {"beginners-guide": 5, "saving": 4, "fuel-and-charging": 3}[slug])
+            if slug == "beginners-guide":
+                self.assertEqual([x["heading"] for x in p["sections"][-2:]], [
+                    "Switch control, not just who joins you",
+                    "Distinguish a story restriction from a stuck character switch",
+                ])
+                self.assertNotIn("Missing Tourists", str(p["sections"][-2:]))
             sources = {s["url"] for s in p["sources"]}
             for section in p["sections"]:
                 self.assertTrue(section["body"])
