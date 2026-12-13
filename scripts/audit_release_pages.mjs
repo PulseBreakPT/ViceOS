@@ -101,10 +101,18 @@ async function auditCatalogueCategories(page, base) {
   return {guidesByCategory:true,largeCataloguesByFacet:true};
 }
 
+async function waitForCatalogueSpoilerToggle(toggle, stage) {
+  try {
+    await toggle.waitFor({state:"visible",timeout:20000});
+  } catch (error) {
+    throw new Error(`${stage}: ${error.message}`,{cause:error});
+  }
+}
+
 async function auditGameGoalsSpoilerScope(page, base) {
   await page.goto(base+"#/track", {waitUntil:"domcontentloaded",timeout:20000});
   const catalogueToggle=page.getByTestId("completion-spoilers-toggle");
-  await catalogueToggle.waitFor({state:"visible",timeout:20000});
+  await waitForCatalogueSpoilerToggle(catalogueToggle,"initial catalogue entry");
   if(await catalogueToggle.getAttribute("aria-pressed")!=="false")throw Error("Spoilers must begin hidden in the fresh catalogue");
   const preferences=()=>page.evaluate(()=>localStorage.getItem("vi.prefs"));
   const before=await preferences();
@@ -117,7 +125,7 @@ async function auditGameGoalsSpoilerScope(page, base) {
   if(!/of 35 visible objectives/.test(await goals.textContent()))throw Error("The local reveal did not unmask two objectives");
   if(await preferences()!==before)throw Error("Checklist reveal changed the site-wide preferences");
   await page.getByRole("link",{name:"Catalogue checklist",exact:true}).click();
-  await catalogueToggle.waitFor({state:"visible",timeout:20000});
+  await waitForCatalogueSpoilerToggle(catalogueToggle,"return from Game objectives");
   if(await catalogueToggle.getAttribute("aria-pressed")!=="false")throw Error("The catalogue did not preserve its spoiler masking");
   await page.getByRole("link",{name:"Game objectives",exact:true}).click();
   await goals.waitFor({state:"visible",timeout:20000});
@@ -285,6 +293,23 @@ async function compareGuides4kRenderer(){
   }finally{await independent.close();}
 }
 const results=[];
+// Keep the navigation focus check and the controls audit independent. The
+// controls still share a document and preferences within their full round trip.
+async function auditViewportControls(context, base, viewport) {
+  let page;
+  const errors=[];
+  try {
+    page=await context.newPage();
+    page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base)};
+  } catch(error) {
+    const location=page?.url()??"about:blank";
+    return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};
+  } finally {
+    await page?.close();
+  }
+}
+
 const navigation=[];
 const controls=[];
 const started=performance.now();
@@ -316,13 +341,9 @@ try{
       console.error("Navigation",viewport.name,error.message);
       await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
     }
-    try{
-      controls.push({viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base)});
-    }catch(error){
-      controls.push({viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000)});
-      console.error("Spoiler controls",viewport.name,error.message);
-      await page.goto(base+"#/",{waitUntil:"domcontentloaded",timeout:20000});
-    }
+    const controlResult=await auditViewportControls(context,base,viewport);
+    controls.push(controlResult);
+    if(!controlResult.passed) console.error("Spoiler controls",viewport.name,controlResult.issue,controlResult.location,controlResult.errors);
     const blockers='[data-testid="data-unavailable"],[data-testid="not-found-page"],[data-testid="detail-not-found"],[data-testid="record-not-found"]';
     for(const route of targets){
       const start=performance.now(), path=route.path;
