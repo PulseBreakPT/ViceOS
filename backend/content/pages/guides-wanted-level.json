@@ -1,25 +1,87 @@
 {
   "path": "/guides/wanted-level",
   "title": "Wanted Level",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Tell a stuck or wrongly applied Wanted Level from the specific issues Rockstar patched.",
+  "status": "official",
+  "updated": "2026-12-13",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "What changed on November 30",
+      "status": "official",
+      "body": [
+        "Rockstar separates three symptoms: GTA VI incorrectly marks you as Wanted, the level rises or falls at the wrong time (or not at all), and certain situations apply a level without a witness.",
+        "These are patch notes, not a complete explanation of when Wanted Levels trigger. Treat the absence of a witness on screen as an observation, not proof about what the game detected."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "What changed on December 8",
+      "status": "official",
+      "body": [
+        "Rockstar lists another fix for Wanted Levels not being applied correctly. The December entry does not specify which trigger changed, so do not ascribe the November witness fix to the December update.",
+        "Check that GTA VI itself is current on PS5 or Xbox Series X|S before comparing the two dated sections. Updating console software alone does not establish that the game patch is installed."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Check title update symptoms",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "What to record if it still happens",
+      "status": "official",
+      "body": [
+        "Write down which symptom you saw: a level appearing unexpectedly, failing to change, or persisting after the same in-game sequence. Note the console and installed game version.",
+        "Capture what happened immediately before the HUD changed. Keep your save and report whether it recurs after a fresh launch rather than deleting data to test it."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · HUD and map indicators",
+          "/guides/hud"
+        ]
+      ]
+    },
+    {
+      "heading": "Why pedestrians do not all react the same way",
+      "status": "community",
+      "body": [
+        "In a December 3 GamesBeat interview, Rockstar North co-studio head Rob Nelson described Leonida’s impatient pedestrians as a comic take on modern life. He said the team wanted more varied character reactions, especially in the denser city, rather than one routine shared by every passer-by.",
+        "A heated reaction by itself is not evidence that a patch broke the wanted system. For repeatable problems with the wanted indicator, use Rockstar’s dated fixes as the reference. The interview does not give a universal delay or trigger for every pedestrian."
+      ],
+      "links": [
+        [
+          "GamesBeat · Rob Nelson interview, December 3, 2026",
+          "https://gamesbeat.com/rockstars-rob-nelson-explains-how-gta-vi-became-a-living-world/"
+        ],
+        [
+          "ViceOS · Diagnose patch symptoms",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Support · November 30 and December 8 patch notes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "GamesBeat · Rob Nelson interview, December 3, 2026",
+      "url": "https://gamesbeat.com/rockstars-rob-nelson-explains-how-gta-vi-became-a-living-world/"
+    }
+  ]
 }

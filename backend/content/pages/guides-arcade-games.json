@@ -2,7 +2,7 @@
   "path": "/guides/arcade-games",
   "title": "Arcade and JoySystem Games",
   "summary": "Find the home console and the cabinet, then choose the right route for 100% or Stick Fiddler.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "status": "community",
   "sections": [
     {
@@ -36,6 +36,24 @@
         [
           "Rockstar’s in-game cast and music credits",
           "/media/in-game"
+        ]
+      ]
+    },
+    {
+      "heading": "If a JoySystem game opens but does not behave as expected",
+      "status": "official",
+      "body": [
+        "Rockstar’s November 30 notes list fixes for games on the in-game JoySystem console without naming individual titles or symptoms. The notes do not establish that the outdoor Bang For Your Buck cabinet was affected, or that a title that fails to open will count as played.",
+        "Check that GTA VI itself is up to date. Then note which home title you selected and whether the problem is opening the game, playing a level, or getting credit in the completion checklist after play begins. If it persists, report that stage and your game version rather than deleting saves or replaying all four games."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 JoySystem fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Compare installed version and symptoms",
+          "/guides/patch-symptom-checks"
         ]
       ]
     },
@@ -91,6 +109,10 @@
     {
       "name": "Rockstar Games credits",
       "url": "https://www.rockstargames.com/VI/credits"
+    },
+    {
+      "name": "Rockstar Support · November 30 JoySystem fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
   ]
 }

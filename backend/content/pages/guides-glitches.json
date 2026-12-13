@@ -1,25 +1,115 @@
 {
   "path": "/guides/glitches",
   "title": "Glitches",
-  "summary": "",
-  "status": "unknown",
-  "updated": null,
+  "summary": "Find the right GTA VI troubleshooting route for PS5 error CE-108255-1, console launch failures or gameplay bugs.",
+  "status": "official",
+  "updated": "2026-12-12",
   "sections": [
     {
-      "heading": "Overview",
-      "status": "unknown",
-      "body": []
+      "heading": "The console displays a code",
+      "status": "official",
+      "body": [
+        "Write down the complete error code and whether it appeared during download, at launch, or after the game opened. Rockstar directs PS5 and Xbox Series X|S codes to the relevant platform’s error-code guide.",
+        "If GTA VI will not start, use the console setup checks first. A store padlock or a download failure is a different starting point from a mission that will not advance."
+      ],
+      "links": [
+        [
+          "Rockstar Support · Console error-code troubleshooting",
+          "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
+        ],
+        [
+          "PlayStation · GTA VI support",
+          "https://www.playstation.com/en-gb/support/games/gta-vi-support/"
+        ],
+        [
+          "ViceOS · Console Setup",
+          "/guides/console-setup"
+        ]
+      ]
     },
     {
-      "heading": "How it works",
-      "status": "unknown",
-      "body": []
+      "heading": "If PS5 shows CE-108255-1",
+      "status": "official",
+      "body": [
+        "Sony describes CE-108255-1 as a game or application error, not a GTA VI mission code. Highlight GTA VI on the PS5 home screen, press Options and choose Check for Update.",
+        "If the error persists on the current version, follow the PlayStation support page for that code. Rockstar’s November and December patch notes do not identify CE-108255-1 as a code they fixed; do not assume the error is the same as a listed mission blocker."
+      ],
+      "links": [
+        [
+          "PlayStation Portugal · CE-108255-1",
+          "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-108255-1/"
+        ],
+        [
+          "PlayStation Portugal · Check for a game update",
+          "https://www.playstation.com/pt-pt/support/hardware/playstation-system-software-application-version/"
+        ],
+        [
+          "Rockstar Support · Dated GTA VI patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
     },
     {
-      "heading": "Tips",
-      "status": "unknown",
-      "body": []
+      "heading": "The game opens, but an action or mission fails",
+      "status": "official",
+      "body": [
+        "Skip the console error-code lookup if there is no code. In the title update notes, check the date heading and find the exact symptom rather than stopping at a similar-looking mission or objective.",
+        "Use the symptom guide to narrow down what to retest; do not delete a save just to see whether a patch fixed the issue."
+      ],
+      "links": [
+        [
+          "Rockstar Support · Title update fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Diagnose patch symptoms",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    },
+    {
+      "heading": "Find out whether the issue is already documented",
+      "status": "official",
+      "body": [
+        "For a game problem that still happens on the current version, use the ViceOS Bugs page to check known fixes and see what details to collect. It is the same checklist whether you found the problem through Glitches or Patch Notes.",
+        "Use Rockstar’s GTA VI support hub for the game itself. If the issue starts with a console error code instead, use the platform-specific guide linked above."
+      ],
+      "links": [
+        [
+          "Rockstar Support · GTA VI help",
+          "https://support.rockstargames.com/VI"
+        ],
+        [
+          "ViceOS · Known bugs and reporting checklist",
+          "/bugs"
+        ]
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "Rockstar Support · Console error-code troubleshooting",
+      "url": "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
+    },
+    {
+      "name": "PlayStation · GTA VI support",
+      "url": "https://www.playstation.com/en-gb/support/games/gta-vi-support/"
+    },
+    {
+      "name": "Rockstar Support · Title update fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Rockstar Support · GTA VI help",
+      "url": "https://support.rockstargames.com/VI"
+    },
+    {
+      "name": "PlayStation Portugal · CE-108255-1",
+      "url": "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-108255-1/"
+    },
+    {
+      "name": "PlayStation Portugal · Check for a game update",
+      "url": "https://www.playstation.com/pt-pt/support/hardware/playstation-system-software-application-version/"
+    }
+  ]
 }

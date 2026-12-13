@@ -3,7 +3,7 @@
   "title": "Diagnose Common GTA VI Patch Symptoms",
   "summary": "Compare what you see in the game with the exact problem Rockstar cited, without deleting saves.",
   "status": "official",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Keep the title update separate from the console update",
@@ -89,6 +89,20 @@
       "body": [
         "If GTA VI leaves you stuck in Joey’s Mod Shop, identify the shop and what you were doing before the issue. Verify the December 8 update and test an ordinary visit before changing other vehicle or camera settings.",
         "A hang in a different garage is not, on its own, evidence that the Joey’s Mod Shop fix failed."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
+      "heading": "Separate a missing mission marker from an objective that will not advance",
+      "status": "official",
+      "body": [
+        "If a mission icon is missing, first check whether all mission icons disappeared or only the one you were looking for. Rockstar’s November 30 notes list an all-markers display issue and a separate fix for one named mission. An empty map does not, by itself, establish that a mission was deleted or its objective failed.",
+        "Check the installed game update, then compare the map and mission list after a clean restart without deleting saves. If the mission still appears in the list, report the missing icon separately from an objective failing after you start it. The December 8 mission fixes address specific progression symptoms, not every missing marker."
       ],
       "links": [
         [
