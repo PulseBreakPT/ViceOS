@@ -3642,5 +3642,266 @@
     "corroborating_sources": [
       "https://gtatown.com/locations/principe-thicc-esskey"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "blood-moon-bandito",
+    "name": "Blood Moon Bandito",
+    "section": {
+      "title": "Check the paddock canopy, not the racing surface",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Boone Speedway in Hamlet, start along the paddock rather than on the oval. The photographed pickup is under a dark canopy alongside another buggy, so match the Standout name rather than taking the first off-roader there.",
+          "claim_source": {
+            "name": "Leonida Motor Club · Attributed Game8 gameplay",
+            "url": "https://leonidamotorclub.com/gta-6/cars/blood-moon-bandito/",
+            "locus": "Blood Moon Bandito",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Blood Moon Bandito",
+      "url": "https://gtatown.com/garage/vehicles/blood-moon-bandito"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/blood-moon-bandito"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "cultivator-sandking",
+    "name": "Cultivator Sandking",
+    "section": {
+      "title": "Use the factory’s open loading bay as the landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the large North Mariana County factory, look across the yard for the open bay in the long shed. The gameplay stills show two dark tanks to the left of the opening and the truck facing the yard inside it. Check this bay rather than the nearby closed loading doors.",
+          "claim_source": {
+            "name": "Leonida Motor Club · Attributed factory gameplay",
+            "url": "https://leonidamotorclub.com/gta-6/cars/cultivator-sandking/",
+            "locus": "Cultivator Sandking",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Cultivator Sandking",
+      "url": "https://gtatown.com/garage/vehicles/cultivator-sandking"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/cultivator-sandking"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "flipside-enduro",
+    "name": "Flipside Enduro",
+    "section": {
+      "title": "Follow the hillside road rather than the railway",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Head east from Grayson toward Mount Kalaga along the hillside road. The reported pickup is in a marked SCOOP container just off that road, not at the railway. If the in-game lock still needs a tool you have not unlocked, keep the spot for a later visit.",
+          "claim_source": {
+            "name": "GTA After Dark · Mount Kalaga route guide",
+            "url": "https://gtaafterdark.com/guides/vehicle-guide-dinka-flipside-enduro/",
+            "locus": "Flipside Enduro",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Flipside Enduro",
+      "url": "https://gtatown.com/garage/vehicles/flipside-enduro"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/flipside-enduro"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "muckspreader-bandito",
+    "name": "Muckspreader Bandito",
+    "section": {
+      "title": "Use the old school bus to find the right doors",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the Hamlet junkyard southeast of Boone Speedway, look past the wrecks for an old school bus. Gameplay shows a forklift in front of the adjacent SCOOP doors and a green wreck on the container roof. Use those landmarks rather than relying on the container colour in a map guide.",
+          "claim_source": {
+            "name": "Leonida Motor Club · Attributed Mobalytics gameplay",
+            "url": "https://leonidamotorclub.com/gta-6/cars/muckspreader-bandito/",
+            "locus": "Muckspreader Bandito",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Muckspreader Bandito",
+      "url": "https://gtatown.com/garage/vehicles/muckspreader-bandito"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://mappulse.gg/gta-6/standout-vehicles/bf-muckspreader-bandito"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "chrome-street-blazer",
+    "name": "Chrome Street Blazer",
+    "section": {
+      "title": "Check the roadside works near Gellhorn Roadworks East",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the roadside construction area near the Gellhorn Roadworks East stunt jump. The quad is reported in a SCOOP container at the worksite, not parked beside the road. Maps use different area labels, so use the roadworks landmark rather than the county name.",
+          "claim_source": {
+            "name": "GTA Culture · Roadworks location map",
+            "url": "https://gtaculture.com/map?p=standout-vehicles-nagasaki-chrome-street-blazer",
+            "locus": "Chrome Street Blazer",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Chrome Street Blazer",
+      "url": "https://gtatown.com/garage/vehicles/chrome-street-blazer"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/chrome-street-blazer"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "black-moth-kamacho",
+    "name": "Black Moth Kamacho",
+    "section": {
+      "title": "Follow Baypoint Road to the garage under the balcony",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Watson Bay river bend, follow the short driveway off Baypoint Road to the raised house. Head under its wraparound balcony rather than into the pale outbuilding by the gate. In the attributed gameplay, the truck\u2019s bay is immediately left of a stack of green crates.",
+          "claim_source": {
+            "name": "Leonida Motor Club \u00b7 Attributed Abseedy driveway footage",
+            "url": "https://leonidamotorclub.com/gta-6/cars/black-moth-kamacho/",
+            "locus": "Black Moth Kamacho",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Black Moth Kamacho",
+      "url": "https://gtatown.com/garage/vehicles/black-moth-kamacho"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "gunrunner-kamacho",
+    "name": "Gunrunner Kamacho",
+    "section": {
+      "title": "Go to the southeast garage by the Balsero rail yard",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the tracks to identify the white Leonida Carrier Warehouse in Balsero. The exterior stairs mark the complex, but the green camouflage pickup is reported in the garage at its southeast corner. Check the garage bay rather than trying to spot the truck on the roof.",
+          "claim_source": {
+            "name": "Leonida Motor Club \u00b7 Warehouse and gameplay references",
+            "url": "https://leonidamotorclub.com/gta-6/cars/gunrunner-kamacho/",
+            "locus": "Gunrunner Kamacho",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Gunrunner Kamacho",
+      "url": "https://gtatown.com/garage/vehicles/gunrunner-kamacho"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-048/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "nancys-crawler",
+    "name": "Nancy's Crawler",
+    "section": {
+      "title": "Look for the detached garage by Nancy\u2019s mobile home",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start on the Moreau coast southwest of Bonanza and look for the mobile home with a separate garage. The named Crawler is reported in that garage, not at the radio tower. Reports disagree on whether you can walk in immediately, so check the in-game prompt at the door before assuming the vehicle is absent.",
+          "claim_source": {
+            "name": "Leonida Motor Club \u00b7 Moreau location and Gamer Guru gameplay reference",
+            "url": "https://leonidamotorclub.com/gta-6/cars/nancys-crawler/",
+            "locus": "Nancy's Crawler",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Nancy's Crawler",
+      "url": "https://gtatown.com/garage/vehicles/nancys-crawler"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/nancys-crawler"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "brets-rebel",
+    "name": "Bret's Rebel",
+    "section": {
+      "title": "Return to Killtelligence Provisions after the last hunting deck",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bret\u2019s Rebel is a reward, not a random pickup. After finishing all 15 hunting target decks, return to Killtelligence Provisions to collect it. If you want to keep it, register it after collection rather than relying on a respawn: players have reported different outcomes.",
+          "claim_source": {
+            "name": "GTABase \u00b7 Hunting reward and updated respawn advice",
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/brets-rebel",
+            "locus": "Bret's Rebel",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Bret's Rebel",
+      "url": "https://gtatown.com/garage/vehicles/brets-rebel"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.youtube.com/watch?v=Uqyt903shL4"
+    ]
   }
 ]
