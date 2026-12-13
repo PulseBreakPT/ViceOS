@@ -51,13 +51,13 @@
       "heading": "Check resolution before waiting for a phone upload",
       "status": "official",
       "body": [
-        "If a gameplay clip is missing from PlayStation App, open the original on PS5 and check its format before redoing the capture. Sony’s automatic mobile workflow does not accept 4K clips and has a three-minute cap.",
-        "Keep the original locally and choose a compatible shorter clip or USB export when phone delivery is not suitable."
+        "If a GTA VI clip is missing from PlayStation App, open the original on PS5 and check its format. Sony’s capture guide describes the three-minute boundary two ways. For fewer upload problems, choose a clip at 1080p or lower and make it shorter than three minutes.",
+        "If the compatible clip was recorded after Captures was enabled, try Media Gallery › highlight the clip › Options › Upload to PlayStation App. Keep the original on PS5. Use USB export to keep a longer or higher-resolution original."
       ],
       "links": [
         [
-          "PlayStation · App capture requirements",
-          "https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/"
+          "PlayStation Portugal · App capture requirements and manual upload",
+          "https://www.playstation.com/pt-pt/support/games/ps5-game-captures-ps-app/"
         ],
         [
           "PlayStation · Media Gallery and USB export",
@@ -83,13 +83,17 @@
       "heading": "Use USB for an original capture you want to keep",
       "status": "official",
       "body": [
-        "Connect a compatible USB device, find the screenshot or clip in PS5 Media Gallery and use its copy option. This is useful for retaining a long original clip or moving a file to a computer without the phone rules.",
-        "Open the exported file from the USB device before deleting your console copy."
+        "Use a separate USB drive formatted as FAT or exFAT, not a drive set up as USB extended storage for PS5 games. In Media Gallery, select the GTA VI screenshot or clip, open the options menu and choose Copy to USB Drive.",
+        "Open the exported file from the USB device before deleting your console copy. If your only drive is used for games, leave it as it is and use a separate drive for captures."
       ],
       "links": [
         [
           "PlayStation · Media Gallery and USB export",
-          "https://www.playstation.com/en-ie/support/games/ps5-media-gallery-view-screenshots/"
+          "https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/"
+        ],
+        [
+          "PlayStation · FAT/exFAT capture storage",
+          "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/"
         ]
       ]
     }
@@ -105,7 +109,11 @@
     },
     {
       "name": "PlayStation · Media Gallery and USB export",
-      "url": "https://www.playstation.com/en-ie/support/games/ps5-media-gallery-view-screenshots/"
+      "url": "https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/"
+    },
+    {
+      "name": "PlayStation · FAT/exFAT capture storage",
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/"
     }
   ]
 }

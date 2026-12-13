@@ -32,12 +32,21 @@
       "status": "official",
       "body": [
         "Rockstar lists up to 212 GB of free storage, depending on the console. That is a space-to-install figure, not a claim that every final installation is 212 GB. The console’s own install screen can give you a more specific figure.",
-        "Free space on a USB extended-storage drive does not count as space for a playable PS5 install. You can move another PS5 game to USB to make room, but to play a PS5 game stored there you need to move it back to compatible console or M.2 SSD storage."
+        "Free space on a USB extended-storage drive does not count as space for a playable PS5 install. You can move another PS5 game to USB to make room, but to play a PS5 game stored there you need to move it back to compatible console or M.2 SSD storage.",
+        "On Xbox Series X|S, check free space on the internal SSD or a compatible Storage Expansion Card before installing GTA VI. An ordinary USB drive can store the game, but the native Series X|S version needs to be moved back to playable storage before you launch it. If space is tight, move a game you are not using instead of deleting GTA VI saved data."
       ],
       "links": [
         [
           "PlayStation Support: USB extended storage on PS5",
           "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"
+        ],
+        [
+          "Xbox Store · GTA VI Series X|S optimisation",
+          "https://www.xbox.com/en-gb/games/store/grand-theft-auto-vi/9nl3wwnzlzzn"
+        ],
+        [
+          "Xbox Wire · Compare USB and Expansion Card storage",
+          "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"
         ]
       ]
     },
@@ -46,7 +55,7 @@
       "status": "official",
       "body": [
         "The native console releases are for PS5 and Xbox Series X|S. Rockstar separately describes Xbox Cloud Gaming access on Xbox Series X|S and Xbox One using Series S graphics settings. Cloud access is not a native Xbox One release.",
-        "Rockstar confirms Remote Play for PlayStation and Xbox and notes that network conditions can affect the experience. Check the relevant platform for current service availability.",
+        "Remote Play streams GTA VI from your own console, not from Samsung Gaming Hub’s cloud service. On Xbox Series X|S, enable Remote Features, then sign in to Xbox Remote Play with the same account on a compatible device. Xbox lists a 10 Mbps connection; test the stream before relying on it away from home. For PS5 setup and wake from Rest Mode, follow the dedicated guide.",
         "Xbox also documents console-free play on selected Samsung smart TVs from 2021 onward. Open the Xbox app in Samsung Gaming Hub, sign in and pair a compatible Bluetooth controller. This streams the Xbox game rather than installing it on the TV.",
         "An eligible Xbox copy does not need to be purchased again. Cloud playtime is separate from owning the game: Xbox describes included time with Game Pass, a paid playtime option for non-subscribers, and an ad-supported option at no extra charge. Check eligibility on your TV and account; owning the PlayStation release does not establish an Xbox licence."
       ],
@@ -54,6 +63,14 @@
         [
           "Xbox Wire: Samsung TV cloud setup and eligibility",
           "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+        ],
+        [
+          "ViceOS · Set up PS Remote Play",
+          "/guides/ps5-remote-play"
+        ],
+        [
+          "Xbox · Remote Play requirements and compatible devices",
+          "https://www.xbox.com/en-US/play/consoles"
         ]
       ]
     },
@@ -169,6 +186,18 @@
     {
       "name": "PlayStation Portugal · Restore licences without changing saved data",
       "url": "https://www.playstation.com/pt-pt/support/games/restore-licences-playstation/"
+    },
+    {
+      "name": "Xbox Store · GTA VI Series X|S optimisation",
+      "url": "https://www.xbox.com/en-gb/games/store/grand-theft-auto-vi/9nl3wwnzlzzn"
+    },
+    {
+      "name": "Xbox Wire · Compare USB and Expansion Card storage",
+      "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"
+    },
+    {
+      "name": "Xbox · Remote Play requirements and compatible devices",
+      "url": "https://www.xbox.com/en-US/play/consoles"
     }
   ]
 }
