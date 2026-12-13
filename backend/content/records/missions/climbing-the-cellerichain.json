@@ -37,6 +37,17 @@
             "status": "reported",
             "checked": "2026-12-12"
           }
+        },
+        {
+          "t": "p",
+          "text": "Chapter 3 is when the invitation can first appear, not a confirmed deadline. Rare Thief started the chain in Chapter 4 and finished it in Chapter 5. If you have advanced the story, switch to Lucia and check Optional jobs and Andy’s messages before assuming you missed the chain.",
+          "claim_source": {
+            "name": "Rare Thief · Cellerica playthrough",
+            "url": "https://rarethief.com/how-to-get-the-cellerica-private-jet-in-gta-vi/",
+            "locus": "Cross-chapter availability in the recorded playthrough",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
         }
       ]
     },
@@ -116,6 +127,28 @@
             "status": "reported",
             "checked": "2026-12-12"
           }
+        },
+        {
+          "t": "p",
+          "text": "Rare Thief found the apron empty even after completing the chain and receiving Andy’s payment. After making a manual save and reloading it, they found the jet when they returned to the north end of the runway. Try a separate manual slot before repeating missions; the reload is a reported fix, not a guaranteed spawn.",
+          "claim_source": {
+            "name": "Rare Thief · Cellerica playthrough",
+            "url": "https://rarethief.com/how-to-get-the-cellerica-private-jet-in-gta-vi/",
+            "locus": "Empty airstrip after the finale and manual save test",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Open the Cellerica Shamal point on the map",
+              "map_pin": "standout-vehicle-197",
+              "text": "Community map reference for the north apron; it does not mark your personal progress or guarantee a spawn."
+            }
+          ]
         }
       ]
     }
@@ -144,6 +177,10 @@
     {
       "name": "GTA Town · Existing mission reference",
       "url": "https://gtatown.com/track/side-missions/andy"
+    },
+    {
+      "name": "Rare Thief · Cellerica playthrough",
+      "url": "https://rarethief.com/how-to-get-the-cellerica-private-jet-in-gta-vi/"
     }
   ],
   "entity": {

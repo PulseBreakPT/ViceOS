@@ -7,6 +7,24 @@ PAGES = ROOT / 'backend/content/pages'
 
 
 class OfficialUpdatesTests(unittest.TestCase):
+    def test_bugs_support_routes_distinguish_progression_and_performance(self):
+        page = json.loads((PAGES / 'bugs.json').read_text())
+        self.assertEqual(len(page['sections']), 2)
+        self.assertEqual(page['sections'][0]['links'], [['Confirmed fixes', '/fixes']])
+        body, evidence = page['sections'][1]['body']
+        self.assertIn('Story mode technical support', body)
+        self.assertIn('Performance support', body)
+        self.assertIn('exact error code', evidence)
+        self.assertIn('Do not include your account details', evidence)
+        urls = {url for _, url in page['sections'][1]['links']}
+        self.assertEqual(urls, {
+            'https://support.rockstargames.com/VI',
+            'https://support.rockstargames.com/request/VI/performance-support',
+            '/guides/patch-symptom-checks',
+        })
+        self.assertLessEqual({url for url in urls if url.startswith('https')},
+                             {source['url'] for source in page['sources']})
+
     def test_patch_index_does_not_invent_december_build(self):
         p = json.loads((PAGES / 'patches.json').read_text())
         self.assertEqual(p['status'], 'official')

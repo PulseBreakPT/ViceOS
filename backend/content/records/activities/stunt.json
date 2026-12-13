@@ -62,6 +62,23 @@
           }
         }
       ]
+    },
+    {
+      "title": "A missing reward is not another jump to find",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Rockstar’s November 30 notes list a fix for a Stunt Jump registration error that could block the reward even after all jumps were done. If your completed entries and the reward disagree, check for a game update and compare the Stunt Jumps count in your current save before repeating routes. The notes do not say whether every previously affected save receives the reward automatically.",
+          "claim_source": {
+            "name": "Rockstar Support · November 30 gameplay fixes",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "Stunt Jump registration and final reward",
+            "status": "official",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -78,6 +95,13 @@
       "locus": "In-game Stunt Spots, regional view, and optional requirements",
       "checked": "2026-12-10",
       "status": "reported"
+    },
+    {
+      "name": "Rockstar Support · November 30 gameplay fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "locus": "Stunt Jump registration and final reward",
+      "status": "official",
+      "checked": "2026-12-13"
     }
   ]
 }
