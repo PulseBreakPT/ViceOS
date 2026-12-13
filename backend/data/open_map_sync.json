@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "source_revision": "7b56ff30c9e03cff854d1859d23334f6ce675671",
+  "locations": [
+    {
+      "id": "random-event-9001",
+      "kind": "event",
+      "x": 354.6,
+      "y": 372,
+      "name": "Jump Off the Bridge",
+      "type": "Random event",
+      "description": "A couple dares you to jump off the bridge. If you do, they steal your car and leave it about a mile away."
+    },
+    {
+      "id": "vehicle-request-024",
+      "kind": "vehicle",
+      "x": 495.09375,
+      "y": 466.34375,
+      "name": "Buckingham Windsor Drop (Randy's request)",
+      "type": "Vehicle request",
+      "description": "At Status Auto Imports in Bayside, west of Dynamix Fitness: in the north-east corner of the showroom (often two of them).; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)"
+    },
+    {
+      "id": "vehicle-request-026",
+      "kind": "vehicle",
+      "x": 460.75,
+      "y": 568.09375,
+      "name": "Pegassi Toros (Randy's request)",
+      "type": "Vehicle request",
+      "description": "In the middle one of the three hexagonal showrooms in Southside, in its north-east corner.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)"
+    },
+    {
+      "id": "yellow-loot-box-907",
+      "kind": "other",
+      "x": 297.78125,
+      "y": 475.75,
+      "name": "Yellow Loot Box (next to two chairs)",
+      "type": "Yellow Loot Box",
+      "description": "Random contents (a card, cash, jewelry...). Can contain the Chrissy DeAngelo card."
+    },
+    {
+      "id": "hidden-package-388",
+      "kind": "package",
+      "x": 376.40625,
+      "y": 336.90625,
+      "name": "Lockbox (by the basketball hoop)",
+      "type": "Hidden package",
+      "description": "A small lockbox. Random contents: a member found the Lupin Juarez card here."
+    },
+    {
+      "id": "hidden-package-389",
+      "kind": "package",
+      "x": 500.071875,
+      "y": 441.875,
+      "name": "Lockbox (office)",
+      "type": "Hidden package",
+      "description": "A black lockbox in the office, in the same room as the card pinned to the wall. Random contents: a member found the J.D. Wild card here."
+    },
+    {
+      "id": "yellow-loot-box-908",
+      "kind": "other",
+      "x": 432.28125,
+      "y": 698.8125,
+      "name": "Yellow Loot Box (phone box)",
+      "type": "Yellow Loot Box",
+      "description": "Random contents (a card, cash, jewelry...). Can contain the Lionel Taber card. Inside a phone box."
+    },
+    {
+      "id": "yellow-loot-box-909",
+      "kind": "other",
+      "x": 347.40625,
+      "y": 257.9375,
+      "name": "Yellow Loot Box (blue shipping container)",
+      "type": "Yellow Loot Box",
+      "description": "Random contents (a card, cash, jewelry...). Inside the blue container, next to the tattoo magazine. Can contain the Kalvyn card."
+    },
+    {
+      "id": "yellow-loot-box-910",
+      "kind": "other",
+      "x": 512.84375,
+      "y": 474.46875,
+      "name": "Yellow Loot Box (roof)",
+      "type": "Yellow Loot Box",
+      "description": "Random contents (a card, cash, jewelry...). On the middle of the roof, near a vent: easiest by helicopter. Can contain the Armando Ibarra Jr. card."
+    },
+    {
+      "id": "yellow-loot-box-911",
+      "kind": "other",
+      "x": 299.625,
+      "y": 458.28125,
+      "name": "Yellow Loot Box",
+      "type": "Yellow Loot Box",
+      "description": "Random contents (a card, cash, jewelry...). Can contain the Reggie Pierce card."
+    },
+    {
+      "id": "hidden-package-390",
+      "kind": "package",
+      "x": 311.28125,
+      "y": 426.6875,
+      "name": "Mailbox",
+      "type": "Hidden package",
+      "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Bingo Johnson card here."
+    },
+    {
+      "id": "hidden-package-391",
+      "kind": "package",
+      "x": 427.21875,
+      "y": 623.28125,
+      "name": "Mailbox",
+      "type": "Hidden package",
+      "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Katie K card here."
+    },
+    {
+      "id": "hidden-package-392",
+      "kind": "package",
+      "x": 304.25,
+      "y": 509.5,
+      "name": "Mailbox",
+      "type": "Hidden package",
+      "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. In front of the house with the luxury watch. A member found the Ricardo Zamudio card here."
+    },
+    {
+      "id": "scoop-container-379",
+      "kind": "other",
+      "x": 295.84375,
+      "y": 692.375,
+      "name": "SCOOP Container (military base)",
+      "type": "Scoop Container",
+      "description": "Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. Can contain a Vice City Flamingos card."
+    },
+    {
+      "id": "yellow-loot-box-912",
+      "kind": "other",
+      "x": 557.40625,
+      "y": 454.90625,
+      "name": "Yellow Loot Box (phone box by the roof ladder)",
+      "type": "Yellow Loot Box",
+      "description": "On the roof, next to the ladder by the red door at the back of the building. Random contents: can contain cash, a DRIIP vape, Zombix or a card."
+    }
+  ],
+  "places": [],
+  "patches": {
+    "clothing-001": {
+      "edition": "ultimate"
+    },
+    "haircut-001": {
+      "edition": "ultimate"
+    },
+    "tattoo-001": {
+      "edition": "ultimate"
+    },
+    "vehicle-mod-shop-001": {
+      "edition": "ultimate"
+    },
+    "garage-001": {
+      "edition": "ultimate"
+    },
+    "gang-compound-001": {
+      "edition": "ultimate"
+    },
+    "vehicle-mod-shop-015": {
+      "edition": "ultimate"
+    },
+    "gang-operation-039": {
+      "edition": "ultimate"
+    },
+    "standout-vehicle-064": {
+      "edition": "ultimate"
+    },
+    "vehicle-spawn-004": {
+      "edition": "ultimate"
+    },
+    "garage-014": {
+      "edition": "ultimate"
+    }
+  },
+  "aliases": {
+    "clothing-pickups-9071": "clothing-071",
+    "clothing-pickups-9072": "clothing-072",
+    "clothing-pickups-9073": "clothing-073",
+    "clothing-pickups-9074": "clothing-074",
+    "clothing-pickups-9075": "clothing-075",
+    "clothing-pickups-9076": "clothing-076",
+    "clothing-pickups-9077": "clothing-077",
+    "clothing-pickups-9079": "clothing-079",
+    "clothing-pickups-9080": "clothing-080",
+    "clothing-pickups-9078": "clothing-078",
+    "clothing-pickups-9081": "clothing-081",
+    "clothing-pickups-9082": "clothing-082",
+    "clothing-pickups-9083": "clothing-083",
+    "clothing-pickups-9084": "clothing-084"
+  },
+  "review": [
+    {
+      "id": "vehicle-request-025",
+      "candidates": [
+        "vehicle-spawn-165"
+      ]
+    },
+    {
+      "id": "vehicle-request-027",
+      "candidates": [
+        "vehicle-spawn-082"
+      ]
+    },
+    {
+      "id": "vehicle-request-028",
+      "candidates": [
+        "vehicle-spawn-091"
+      ]
+    }
+  ],
+  "missing": [
+    "ahol-street-art-073",
+    "ahol-street-art-079",
+    "book-swap-008",
+    "card-los-santos-panic-019",
+    "card-vice-city-manatees-027",
+    "card-vice-city-narcos-014",
+    "clothing-071",
+    "clothing-072",
+    "clothing-073",
+    "clothing-074",
+    "clothing-075",
+    "clothing-076",
+    "clothing-077",
+    "clothing-078",
+    "clothing-079",
+    "clothing-080",
+    "clothing-081",
+    "clothing-082",
+    "clothing-083",
+    "clothing-084",
+    "hidden-package-016",
+    "hidden-package-021",
+    "hidden-package-024",
+    "hidden-package-247",
+    "luxury-watch-005",
+    "luxury-watch-018",
+    "magazine-031",
+    "magazine-052",
+    "random-event-181",
+    "scoop-container-001",
+    "vehicle-spawn-082",
+    "vehicle-spawn-091",
+    "vehicle-spawn-165",
+    "waink-landmark-032",
+    "yellow-loot-box-166",
+    "yellow-loot-box-168",
+    "yellow-loot-box-179"
+  ],
+  "category_changes": [
+    "clothing",
+    "doubloon",
+    "easteregg",
+    "kittylab",
+    "loot",
+    "scoop",
+    "watch"
+  ],
+  "counts": {
+    "upstream_locations": 8792,
+    "upstream_places": 1021,
+    "upstream_categories": 55
+  }
+}

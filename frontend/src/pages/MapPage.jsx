@@ -592,6 +592,8 @@ export default function MapPage({ route }) {
             <button type="button" className="icon-btn icon-btn--sm" onClick={deselect} aria-label="Close pin details" data-testid="map-pin-close"><X /></button>
           </div>
           {sel.description && <p className="sm mt-3 mb-0" data-testid="map-pin-description">{sel.description}</p>}
+          {sel.edition && <p className="sm soft mt-2 mb-0">Edition: {sel.edition}</p>}
+          {sel.real_world && <p className="sm soft mt-2 mb-0"><ReferenceLink href={sel.real_world.url} target="_blank" rel="noopener noreferrer" className="credit" data-testid="map-real-world-link">{sel.real_world.name} · Google Maps</ReferenceLink> · Community match</p>}
           {sel.discovery && <div className="mt-4">
             <h3 className="d4">{sel.discovery.name}</h3>
             <p className="sm soft mt-2 mb-0" data-testid="map-pin-discovery">{sel.discovery.note}</p>

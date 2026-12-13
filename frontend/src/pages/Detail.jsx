@@ -199,6 +199,9 @@ export default function Detail({ route, category, slug, dynamic }) {
         <Status value={e.status} testid="detail-status" />
         <p className="sm soft m-0">{e.verification_note || SOURCE_TEXT[e.status] || SOURCE_TEXT.community}</p>
         <Credit source={e.source} />
+        {e.source?.licence_url && <ReferenceLink className="credit" href={e.source.licence_url} target="_blank" rel="noopener noreferrer">License</ReferenceLink>}
+        {e.source?.adaptation && <p className="xs mute m-0">{e.source.adaptation}</p>}
+        {e.map?.real_world && <ReferenceLink className="credit" href={e.map.real_world.url} target="_blank" rel="noopener noreferrer" data-testid="detail-real-world-link">{e.map.real_world.name} · Google Maps (community match)</ReferenceLink>}
         {e.image && e.status !== "official" && <span className="xs mute">Images © Rockstar Games</span>}
       </div>
     </>

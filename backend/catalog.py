@@ -8,7 +8,7 @@ import records
 
 DATA = Path(__file__).parent / "data"
 SRC_RS = {"name": "Rockstar Games", "url": "https://www.rockstargames.com/VI", "licence": "Official"}
-SRC_OGM = {"name": "Open GTA 6 Map", "url": "https://github.com/fbritoferreira/gta6", "licence": "CC BY 4.0"}
+SRC_OGM = {"name": "Open GTA 6 Map", "url": "https://github.com/fbritoferreira/gta6", "licence": "CC BY 4.0", "licence_url": "https://creativecommons.org/licenses/by/4.0/", "adaptation": "Map data adapted by ViceOS; community identities and legacy layers retained."}
 GT_FILES = ["vehicles", "weapons", "cheats", "trophies", "missions", "challenges"]
 OGM_FILES = ["locations", "places", "categories"]
 OTHER_GROUPS = {"Yellow Loot Box": "Collectibles", "Scoop Container": "Collectibles", "Easter Egg": "Secrets", "Doubloon": "Collectibles",
@@ -151,6 +151,7 @@ def official_entities(off):
 
 def map_entities(raw):
     """Returns (entities, pins, kinds) from the Open GTA 6 Map snapshot."""
+    from open_map_sync import real_world
     cats = raw["categories"]
     kinds = {k["key"]: {**k, "count": 0} for k in cats["kinds"]}
     if "basejump" in kinds:
@@ -170,8 +171,13 @@ def map_entities(raw):
         kinds[kind]["count"] += 1
         pin = {"id": loc["id"], "kind": kind, "type": typ, "name": name, "x": loc["x"], "y": loc["y"], "description": desc,
                "area": loc.get("area"), "source": SRC_OGM}
+        match = real_world(loc)
+        if match:
+            pin["real_world"] = match
+        if loc.get("edition"):
+            pin["edition"] = loc["edition"]
         pins.append(pin)
-        common = dict(map={"x": loc["x"], "y": loc["y"], "pin": loc["id"]}, source=SRC_OGM)
+        common = dict(map={"x": loc["x"], "y": loc["y"], "pin": loc["id"], **({"real_world": match} if match else {})}, source=SRC_OGM)
         slug = f"{slugify(name)[:60]}-{slugify(loc['id'])}"
         area = loc.get("area")
         if loc["kind"] == "shop" and typ not in ("ATM", "EV charger"):
@@ -211,7 +217,10 @@ def map_entities(raw):
         pid = f"place-{p['id']}"
         pins.append({"id": pid, "kind": p["kind"], "type": kname, "name": p["name"], "x": p["x"], "y": p["y"], "area": p.get("area"),
                      "description": f"Real-life counterpart: {p['real_life']}" if p.get("real_life") else "", "source": SRC_OGM})
-        common = dict(map={"x": p["x"], "y": p["y"], "pin": pid}, source=SRC_OGM)
+        match = real_world(p)
+        if match:
+            pins[-1]["real_world"] = match
+        common = dict(map={"x": p["x"], "y": p["y"], "pin": pid, **({"real_world": match} if match else {})}, source=SRC_OGM)
         slug = f"{slugify(p['name'])[:60]}-{slugify(p['id'])}"
         disputed_prototype = p["id"] == "L304" and p["name"] == "Starlet Motel"
         prototype = p.get("real_life")
@@ -317,7 +326,8 @@ def guide_entities(raw, counts):
 
 def base_entities(*, include_legacy=True):
     raw = {n: (load(f"gtatown_{n}.json")["entries"] if include_legacy else []) for n in GT_FILES}
-    raw.update({n: load(f"ogm_{n}.json") for n in OGM_FILES})
+    from open_map_sync import apply as apply_open_map
+    raw.update(apply_open_map({n: load(f"ogm_{n}.json") for n in OGM_FILES}, load("open_map_sync.json")))
     off = load("official.json")
     ents = gt_entities(raw) + official_entities(off)
     m_ents, pins, kinds = map_entities(raw)
