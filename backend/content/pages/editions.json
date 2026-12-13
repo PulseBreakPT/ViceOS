@@ -63,6 +63,17 @@
             "checked": "2026-12-10",
             "status": "official"
           }
+        },
+        {
+          "t": "p",
+          "text": "Rockstar’s December 8 patch fixed in-game Store tiles that opened the wrong page. If a link misdirects you, check the installed game update and confirm your edition on the purchasing account before paying again. A wrong link is not the same as an item missing from the shop where you claim it.",
+          "claim_source": {
+            "name": "Rockstar Support: December 8 Store link fix",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "December 8, General: incorrect Store Page tile links",
+            "status": "official",
+            "checked": "2026-12-13"
+          }
         }
       ]
     },
