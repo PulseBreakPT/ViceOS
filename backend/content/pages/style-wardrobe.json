@@ -3,7 +3,7 @@
   "title": "Wardrobe",
   "summary": "Track owned clothing and outfits in this browser without modifying your GTA VI save.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Track what you own, not what you are wearing",
@@ -38,6 +38,24 @@
           "/style/create"
         ]
       ]
+    },
+    {
+      "heading": "If clothing disappears from the in-game wardrobe",
+      "status": "official",
+      "body": [
+        "Rockstar’s November 30 update notes describe two different issues: clothing you already owned could disappear from the wardrobe, while clothing temporarily assigned by the game could stay on your character longer than intended. Wearing an item is not proof that it is permanently owned.",
+        "If something you previously owned is missing, check the installed game update and look in the in-game wardrobe with the same character before buying it again. A ViceOS checkmark is only a note in this browser; it cannot confirm or restore a purchase. Rockstar does not say whether every affected save recovers a missing item."
+      ],
+      "links": [
+        [
+          "Rockstar Support: November 30 wardrobe fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS: Check the installed update",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -48,6 +66,10 @@
     {
       "name": "All Things How: captured wardrobe and trunk prompts",
       "url": "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+    },
+    {
+      "name": "Rockstar Support: November 30 wardrobe fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
   ]
 }

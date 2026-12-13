@@ -3,7 +3,7 @@
   "title": "Phone Apps",
   "summary": "BuckMe, RydeMe, WAiNK and the difference between Camera, Gallery and Snapmatic.",
   "status": "official",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "BuckMe: a deposit no longer fits",
@@ -98,6 +98,28 @@
           "/guides/patch-symptom-checks"
         ]
       ]
+    },
+    {
+      "heading": "WhatUp: check in without switching characters",
+      "status": "community",
+      "body": [
+        "Open WhatUp from the in-game phone to check in with the other main character. When the character panel shows that shortcut, hold Right on the D-pad and use Triangle on PS5 or Y on Xbox. Use the on-screen prompt to tell whether you are sending a message or arranging to meet up.",
+        "A message is not a switch of the playable character. If you meant to change who you control, use the separate character-switch prompt when it is available."
+      ],
+      "links": [
+        [
+          "GamesRadar+: WhatUp shortcut and character panel",
+          "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/"
+        ],
+        [
+          "Push Square: inviting versus changing characters",
+          "https://www.pushsquare.com/guides/gta-6-how-to-change-characters"
+        ],
+        [
+          "ViceOS: switch the playable character",
+          "/guides/beginners-guide"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -136,6 +158,14 @@
     {
       "name": "Rockstar Support · November 30 fixes in the cumulative update notes",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "GamesRadar+: WhatUp shortcut and character panel",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/"
+    },
+    {
+      "name": "Push Square: inviting versus changing characters",
+      "url": "https://www.pushsquare.com/guides/gta-6-how-to-change-characters"
     }
   ],
   "fields": [

@@ -3,7 +3,7 @@
   "title": "Beginner's Guide",
   "summary": "Set up a readable screen, protect your progress and make your first free-roam drives easier.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Make the HUD readable before driving",
@@ -55,6 +55,46 @@
           "/guides/fuel-and-charging"
         ]
       ]
+    },
+    {
+      "heading": "Switch control, not just who joins you",
+      "status": "community",
+      "body": [
+        "Character switching becomes available as the story progresses. When both characters are available, hold Right on the D-pad and use R1 on PS5 or RB on Xbox to change who you control. If the swap is not offered during a story sequence, check again in free roam. The game can temporarily restrict it.",
+        "Contacting or inviting the other character leaves you in control of the current one. Read the prompt before pressing it: an invite does not switch your character."
+      ],
+      "links": [
+        [
+          "GamesRadar+: character switching on PS5 and Xbox",
+          "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/"
+        ],
+        [
+          "ViceOS: WhatUp and the in-game phone",
+          "/guides/phone-apps"
+        ]
+      ]
+    },
+    {
+      "heading": "Distinguish a story restriction from a stuck character switch",
+      "status": "community",
+      "body": [
+        "If the switch worked previously but is now missing, finish the active story sequence when practical and check again in quiet free roam. If the prompt is still unavailable, note the mission or area and the game version before changing any save files.",
+        "If switching stays unavailable after both characters were already unlocked, check the installed game update. Rockstar documented a blocked switch after a Chapter 3 mission and other character-swap issues in the November 30 notes. That does not mean every greyed-out prompt is a bug; record where it happened without deleting a save."
+      ],
+      "links": [
+        [
+          "Rockstar Support: November 30 character-switch fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Push Square: story restrictions on switching",
+          "https://www.pushsquare.com/guides/gta-6-how-to-change-characters"
+        ],
+        [
+          "ViceOS: diagnose other common patch symptoms",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -69,6 +109,18 @@
     {
       "name": "PC Gamer · first-hand fuel, charging and repair",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/"
+    },
+    {
+      "name": "GamesRadar+: character switching on PS5 and Xbox",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/"
+    },
+    {
+      "name": "Rockstar Support · November 30 and December 8 patch notes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Push Square: story restrictions on switching",
+      "url": "https://www.pushsquare.com/guides/gta-6-how-to-change-characters"
     }
   ]
 }
