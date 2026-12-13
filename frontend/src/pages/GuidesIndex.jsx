@@ -71,7 +71,7 @@ export default function GuidesIndex({ route }) {
             testId="catalog-sort-select" options={[["default","Featured order"],["name","Name A–Z"],["-name","Name Z–A"]]} />
         </details>
       </div>
-      <nav className="guide-topics" aria-label="Guide categories" data-testid="guide-topic-nav">
+      {overview && <nav className="guide-topics" aria-label="Guide categories" data-testid="guide-topic-nav">
         <h2 className="h3 m-0">Browse by topic</h2>
         <div className="guide-topics__grid">
           {allGroups.map(g => <button key={g.key} type="button" className="guide-topic" aria-pressed={active === g.key}
@@ -82,7 +82,7 @@ export default function GuidesIndex({ route }) {
             <span>All guides</span><span className="count">{total}</span><ChevronRight aria-hidden="true" />
           </button>
         </div>
-      </nav>
+      </nav>}
       <div className="catalogue-nav__result">
         <p className="sm soft m-0" aria-live="polite" data-testid="catalog-result-count">
           {loading ? "Loading…" : `${(overview ? total : count).toLocaleString()} ${(overview ? total : count) === 1 ? "result" : "results"}`}
