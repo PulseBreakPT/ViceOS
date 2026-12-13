@@ -7,6 +7,7 @@ DATA = Path(__file__).parent / "data"
 POWERPYX = "https://www.powerpyx.com/"
 GTABASE = "https://www.gtabase.com/gta-6/vehicles/"
 SOURCES = {
+    "All-Terrain": "https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain",
     "Race Bikes": POWERPYX + "gta-6-race-bikes-standout-vehicle-locations/",
     "Topper": POWERPYX + "gta-6-topper-standout-vehicle-locations/",
     "Girlypop": POWERPYX + "gta-6-girlypop-standout-vehicle-locations/",
@@ -26,6 +27,8 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 LOCATION_OVERRIDES = {
+    "smuggler-caracara": "https://grandtheftautowiki.com/locations/brooks-boatworks",
+    "thicc-esskey": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
     "rampant-stallion": RAMPANT_SOURCE,
     "cereza-manana": CEREZA_SOURCE,
     "cotton-candy-devanity": "https://gtatown.com/locations/girlypop-cotton-candy-devanity-waning-sands",
@@ -34,6 +37,13 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "sludge-wraith-injection": {"https://www.gtabase.com/gta-6/vehicles/sludge-wraith-injection": "GTABase · Mud Club location"},
+    "mountain-yosemite": {"https://gtatown.com/garage/vehicles/mountain-yosemite": "GTA Town · Watson Bay residence cross-check"},
+    "tactical-caddy": {"https://www.gtabase.com/pt/gta-6/veiculos/tactical-caddy": "GTABase · Moreau motel cross-check"},
+    "smuggler-caracara": {"https://leonidamotorclub.com/gta-6/cars/smuggler-caracara/": "Leonida Motor Club · Attributed yard image"},
+    "dirt-rocket-zombie-bobber": {"https://www.gtabase.com/gta-6/vehicles/dirt-rocket-zombie-bobber": "GTABase · Cabin and off-road tyres"},
+    "sandblasted-cliffhanger": {"https://gtadojo.com/guides/where-to-find-the-cliffhanger": "GTA Dojo · Quarry stack cross-check"},
+    "thicc-esskey": {"https://gtatown.com/locations/principe-thicc-esskey": "GTA Town · Southside shop cross-check"},
     "royal-sanchez": {"https://leonidamotorclub.com/gta-6/cars/royal-sanchez/": "Leonida Motor Club · North Mariana gameplay location"},
     "smokescreen-carbon-rs": {"https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles": "Mobalytics · Construction site cross-check"},
     "cotton-candy-devanity": {"https://leonidamotorclub.com/gta-6/cars/cotton-candy-devanity/": "Leonida Motor Club · Estate and livery cross-check"},

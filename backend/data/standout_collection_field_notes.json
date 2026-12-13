@@ -3439,5 +3439,208 @@
       "corroborating_sources": [
         "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles"
       ]
-    }
+    },
+  {
+    "key": "vehicles",
+    "slug": "sludge-wraith-injection",
+    "name": "Sludge Wraith Injection",
+    "section": {
+      "title": "Use the Mud Club bar as your starting point",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the Thrillbilly Mud Club bar in North Kelly County. MapPulse marks the buggy northeast of the bar; the club name identifies the area, not necessarily the space right beside the building.",
+          "claim_source": {
+            "name": "MapPulse · All-Terrain location guide",
+            "url": "https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain",
+            "locus": "Sludge Wraith Injection",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Sludge Wraith Injection",
+      "url": "https://gtatown.com/garage/vehicles/sludge-wraith-injection"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/sludge-wraith-injection"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "mountain-yosemite",
+    "name": "Mountain Yosemite",
+    "section": {
+      "title": "Look under the riverside house’s carport",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In northeastern Watson Bay, head east of the Paradise RV Park bar. A location guide places the pickup under the carport at a small wooden house beside the Pelican River, not in the RV park itself.",
+          "claim_source": {
+            "name": "MapPulse · All-Terrain location guide",
+            "url": "https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain",
+            "locus": "Mountain Yosemite",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Mountain Yosemite",
+      "url": "https://gtatown.com/garage/vehicles/mountain-yosemite"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/mountain-yosemite"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "tactical-caddy",
+    "name": "Tactical Caddy",
+    "section": {
+      "title": "Check the motel exterior in Moreau",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Moreau, check the parking area outside the motel for this off-road Caddy rather than heading to a golf course. The location sources identify the motel but do not name a particular parking space.",
+          "claim_source": {
+            "name": "MapPulse · All-Terrain location guide",
+            "url": "https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain",
+            "locus": "Tactical Caddy",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Tactical Caddy",
+      "url": "https://gtatown.com/garage/vehicles/tactical-caddy"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.gtabase.com/pt/gta-6/veiculos/tactical-caddy"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "smuggler-caracara",
+    "name": "Smuggler Caracara",
+    "section": {
+      "title": "Check the boatyard beside the wooden shed",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Brooks Boatworks in Port Gellhorn, look beside the wooden boat shed in the waterfront yard for the orange pickup. The location footage shows the truck outside, so start with the yard rather than searching the interior.",
+          "claim_source": {
+            "name": "GTAWiki · GameSight PS5 location evidence",
+            "url": "https://grandtheftautowiki.com/locations/brooks-boatworks",
+            "locus": "Smuggler Caracara",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Smuggler Caracara",
+      "url": "https://gtatown.com/garage/vehicles/smuggler-caracara"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://leonidamotorclub.com/gta-6/cars/smuggler-caracara/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "dirt-rocket-zombie-bobber",
+    "name": "Dirt Rocket Zombie Bobber",
+    "section": {
+      "title": "Check outside the cabin on the West Kalaga side",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look outside a cabin near Mount Kalaga on the West Kalaga side. Use the bike’s unusually thick off-road tyres to distinguish it from a stock Zombie Bobber; the location guides do not place it inside the cabin.",
+          "claim_source": {
+            "name": "MapPulse · All-Terrain location guide",
+            "url": "https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain",
+            "locus": "Dirt Rocket Zombie Bobber",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Dirt Rocket Zombie Bobber",
+      "url": "https://gtatown.com/garage/vehicles/dirt-rocket-zombie-bobber"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/dirt-rocket-zombie-bobber"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "sandblasted-cliffhanger",
+    "name": "Sandblasted Cliffhanger",
+    "section": {
+      "title": "Look above ground level at the quarry",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Breakwater Quarry, check the top of the container stack for the yellow SCOOP unit. The reported pickup is on the stack, not by the quarry bridge or in one of the ground-level containers.",
+          "claim_source": {
+            "name": "MapPulse · All-Terrain location guide",
+            "url": "https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain",
+            "locus": "Sandblasted Cliffhanger",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Sandblasted Cliffhanger",
+      "url": "https://gtatown.com/garage/vehicles/sandblasted-cliffhanger"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://gtadojo.com/guides/where-to-find-the-cliffhanger"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "thicc-esskey",
+    "name": "Thicc Esskey",
+    "section": {
+      "title": "Use the west-side garage door in Southside",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Find the Southside convenience store and go round to its west side. GTABase places the bike behind the garage door there, rather than at the pumps or beside the front entrance.",
+          "claim_source": {
+            "name": "GTABase · Southside garage location",
+            "url": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
+            "locus": "Thicc Esskey",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Thicc Esskey",
+      "url": "https://gtatown.com/garage/vehicles/thicc-esskey"
+    },
+    "group": "All-Terrain",
+    "corroborating_sources": [
+      "https://gtatown.com/locations/principe-thicc-esskey"
+    ]
+  }
 ]
