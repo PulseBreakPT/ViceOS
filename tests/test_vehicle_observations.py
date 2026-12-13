@@ -73,7 +73,13 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 98)
+        self.assertEqual(len(actual), 115)
+        for group, count in (("Topper", 6), ("Girlypop", 11)):
+            self.assertEqual(sum(any(
+                b.get("claim_source", {}).get("url") == SOURCES[group]
+                for sec in row["sections"] for b in sec["blocks"])
+                for row in dossiers.values()), count)
+        self.assertNotIn("vehicles/vanessas-growler", actual)
         street = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Street Racer"]
             for s in row["sections"] for b in s["blocks"])}
