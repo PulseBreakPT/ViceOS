@@ -39,3 +39,12 @@
 @media (min-width:1800px) and (hover:none) {
   .guide-topic { min-height:64px; }
 }
+
+.plain-hub-list { gap:0; }
+.plain-hub-list .text-catalogue-row { border-radius:0; box-shadow:none; background:transparent; border-bottom:1px solid var(--t-650); }
+.plain-hub-list .text-catalogue-row:hover { background:var(--t-800); transform:none; }
+@media (min-width:390px) and (max-width:640px) {
+  .guide-topics__grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .guide-topic { grid-template-columns:minmax(0,1fr) auto; gap:.4rem; }
+  .guide-topic > svg { display:none; }
+}
