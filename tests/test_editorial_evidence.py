@@ -225,3 +225,39 @@ class RetailGlitchRetestEvidenceTest(unittest.TestCase):
         self.assertIn("not confirmation about every platform", claim)
         self.assertTrue(section["links"][0][1].startswith("https://insider-gaming.com/"))
         self.assertEqual(section["links"][-1][1], "/guides/money-and-buckme")
+
+
+class InGameHudMapRotationEvidenceTest(unittest.TestCase):
+    def test_map_rotation_remains_distinct_from_controls_and_patch_symptoms(self):
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        guide = json.loads((root / "backend/content/pages/guides-hud.json").read_text())
+        [entry] = [s for s in guide["sections"] if "3D map" in s["heading"]]
+        self.assertEqual(entry["status"], "official")
+        self.assertIn("3D map inversion", entry["body"][0])
+        self.assertIn("separately from inverting movement or camera look", entry["body"][0])
+        self.assertIn("separate from the GPS", entry["body"][1])
+        [source, symptoms] = entry["links"]
+        self.assertEqual(source[1], guide["sources"][0]["url"])
+        self.assertEqual(symptoms[1], "/guides/patch-symptom-checks")
+        self.assertTrue((root / "backend/content/pages/guides-patch-symptom-checks.json").is_file())
+
+
+class LaunchFixesAtPointOfUseTest(unittest.TestCase):
+    def test_phone_and_fitness_use_specific_dated_rockstar_notes(self):
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        source = "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        for slug, heading, wording, route in [
+            ("phone-apps", "The phone works, but the story call never comes", "incoming calls that failed to trigger", "/guides/patch-symptom-checks"),
+            ("fitness-and-gyms", "The deadlift bar will not start the exercise", "bar interaction", "/bugs"),
+        ]:
+            guide = json.loads((root / f"backend/content/pages/guides-{slug}.json").read_text())
+            [section] = [s for s in guide["sections"] if s["heading"] == heading]
+            self.assertEqual(section["status"], "official")
+            self.assertIn("November 23", section["body"][0])
+            self.assertIn(wording, section["body"][0])
+            self.assertIn(source, {s["url"] for s in guide["sources"]})
+            self.assertEqual([url for _, url in section["links"]], [source, route])

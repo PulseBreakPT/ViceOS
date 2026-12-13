@@ -3,7 +3,7 @@
   "title": "HUD",
   "summary": "Make the in-game minimap, status bars, subtitles and directions easier to read.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Start at Settings > UI",
@@ -64,6 +64,24 @@
         [
           "More display settings",
           "/guides/best-settings"
+        ]
+      ]
+    },
+    {
+      "heading": "Change how the in-game 3D map rotates",
+      "status": "official",
+      "body": [
+        "If turning the map feels backwards, look for the 3D map inversion option in GTA VI’s settings. Rockstar documents this separately from inverting movement or camera look. Change the map option first rather than changing the controls you already use on foot.",
+        "Map rotation is also separate from the GPS. If the route goes to the wrong place, an audio cue plays too early or the minimap line is missing, use the patch checks for that exact symptom instead of changing rotation."
+      ],
+      "links": [
+        [
+          "Rockstar Support: 3D map rotation and inverted inputs",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ],
+        [
+          "ViceOS · Test GPS symptoms",
+          "/guides/patch-symptom-checks"
         ]
       ]
     }

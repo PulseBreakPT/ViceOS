@@ -3,7 +3,7 @@
   "title": "Fitness and Gyms",
   "summary": "Choose a workout for Strength or Cardio, then check whether the game recorded it.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Train the stat you are trying to raise",
@@ -91,6 +91,24 @@
           "https://www.youtube.com/watch?v=EGKRyhN9z18&t=173s"
         ]
       ]
+    },
+    {
+      "heading": "The deadlift bar will not start the exercise",
+      "status": "official",
+      "body": [
+        "If you can enter the gym but cannot use its deadlift bar, check that the game is up to date. Rockstar’s November 23 launch notes list a fix for the bar interaction. That is a different symptom from an entrance that will not open or a workout that starts but does not count.",
+        "If the problem still happens, record which gym you tried and whether the workout prompt appears. Try another available weights station to check whether the problem is specific to the bar; the patch notes do not promise that every station is unlocked."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 23 launch fixes",
+          "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Report a repeatable issue",
+          "/bugs"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -109,6 +127,10 @@
     {
       "name": "HarryNinetyFour: gym entrances in gameplay",
       "url": "https://www.youtube.com/watch?v=EGKRyhN9z18&t=173s"
+    },
+    {
+      "name": "Rockstar Support · November 23 launch fixes",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
     }
   ]
 }

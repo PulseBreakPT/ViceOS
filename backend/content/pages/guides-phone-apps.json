@@ -118,6 +118,24 @@
       ]
     },
     {
+      "heading": "The phone works, but the story call never comes",
+      "status": "official",
+      "body": [
+        "If the phone opens and its apps work, but a call needed to continue the story never arrives, check the installed game update. Rockstar’s November 23 launch notes cover incoming calls that failed to trigger; they do not say every story delay is a phone bug.",
+        "If it persists on the current version, note the last completed objective and whether other calls still come through. Keep your save. A missing call, every app being unavailable, and a mission marker missing after a call are different symptoms."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 23 launch fixes",
+          "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Diagnose patch symptoms",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    },
+    {
       "heading": "WhatUp: check in without switching characters",
       "status": "community",
       "body": [
@@ -184,6 +202,10 @@
     {
       "name": "Push Square: inviting versus changing characters",
       "url": "https://www.pushsquare.com/guides/gta-6-how-to-change-characters"
+    },
+    {
+      "name": "Rockstar Support · November 23 launch fixes",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
     }
   ],
   "fields": [

@@ -18,7 +18,7 @@ class PlayerHelpGuideTests(unittest.TestCase):
             self.assertEqual(page["path"], route["path"])
             self.assertEqual(route["template"], "sheet")
             self.assertFalse(route.get("spoiler"))
-            self.assertEqual(len(page["sections"]), {"fast-travel": 6, "health": 4, "hud": 3, "focus": 4}[slug])
+            self.assertEqual(len(page["sections"]), {"fast-travel": 6, "health": 4, "hud": 4, "focus": 4}[slug])
             sources = {item["url"] for item in page["sources"]}
             for section in page["sections"]:
                 self.assertTrue(section["body"])
