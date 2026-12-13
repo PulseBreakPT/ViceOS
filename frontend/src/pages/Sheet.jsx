@@ -59,9 +59,9 @@ export function Sheet({ route }) {
         <>
           <section className="section" data-testid="sheet-sections">
             {filled ? <EditorialContents sections={page.sections.map((s, i) => ({ title: s.heading, id: `sheet-${i}-${slugify(s.heading)}` }))} /> : <SectionHead title="What this page will cover" count={page.sections.length} />}
-            <div className={filled ? "editorial-flow max-w-[64rem]" : "grid gap-[calc(var(--u)*3)] md:grid-cols-2 xl:grid-cols-3"}>
+            <div className="editorial-flow max-w-[64rem]">
               {page.sections.map((s, i) => (
-                <section key={s.heading} id={`sheet-${i}-${slugify(s.heading)}`} className={filled ? editorialSectionClass(s.heading) : "card p-[calc(var(--u)*6)] gap-3 prose"} data-testid={`sheet-section-${slugify(s.heading)}`}>
+                <section key={s.heading} id={`sheet-${i}-${slugify(s.heading)}`} className={filled ? editorialSectionClass(s.heading) : "editorial-section"} data-testid={`sheet-section-${slugify(s.heading)}`}>
                   <div className="editorial-heading">
                     <h2 className="d3">{s.heading}</h2>
                     {(!filled || !s.body?.length || (s.status && s.status !== page.status)) && <Status value={s.body?.length ? s.status || page.status : "unknown"} />}
@@ -77,7 +77,7 @@ export function Sheet({ route }) {
             <section className="section" data-testid="sheet-records">
               <SectionHead title="Entries" count={records.length} />
               {records.length === 0 ? (
-                <div className="card p-[calc(var(--u)*6)] gap-4 max-w-[64rem]" data-testid="sheet-schema">
+                <div className="editorial-section gap-4 max-w-[64rem]" data-testid="sheet-schema">
                   <p className="body soft m-0">Fields tracked for this catalogue:</p>
                   <div className="flex flex-wrap gap-2">{["Name", ...page.fields, "Status", "Source"].map((f) => <span key={f} className="chip">{f}</span>)}</div>
                   {page.groups?.length > 0 && (

@@ -1,3 +1,4 @@
+import { scoreAdaptive, observedMetrics } from "../frontend/src/lib/adaptiveScore.mjs";
 import { auditMapDetailShards } from "./audit_map_detail_shards.mjs";
 import { auditClothingPickupLinks } from "./audit_clothing_pickup_links.mjs";
 import { auditNavigation } from "./audit_navigation2.mjs";
@@ -429,6 +430,19 @@ try{
           return [...new Set(list)];
         },{blockers,template:route.template});
         item.issues.push(...issues,...errors);
+        const metrics=await page.evaluate(()=>{
+          const root=document.querySelector("#main > [data-resolved-path]");
+          const visible=node=>node.getClientRects().length>0;
+          const ids=[...root.querySelectorAll("[id]")].map(x=>x.id);
+          return {headingCount:[...root.querySelectorAll("h1")].filter(visible).length,
+            hasOverflow:document.documentElement.scrollWidth>innerWidth+3,
+            nestedCards:root.querySelectorAll(".card .card").length,
+            duplicateIds:ids.length-new Set(ids).size,
+            hasRouteLink:[...root.querySelectorAll("a[href]")].some(a=>visible(a)&&(a.getAttribute("href")||"").startsWith("#/")),
+            format:document.querySelector("#main")?.dataset.contentFormat};
+        });
+        item.adaptive=scoreAdaptive(observedMetrics({...metrics,hasError:item.issues.length>0,unreadable:issues.some(x=>x.startsWith("Unreadable text"))}));
+        item.adaptiveObservations=metrics;
         item.passed=item.issues.length===0;
       }catch(error){item.issues.push(String(error.message).split("\n")[0].slice(0,300),...errors);}
       item.ms=Math.round(performance.now()-start);
