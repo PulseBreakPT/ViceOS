@@ -1,3 +1,5 @@
+import "@/adaptive-content.css";
+import { routeLinkPresentation } from "@/lib/adaptiveContent.mjs";
 import { contextualLinks } from "@/lib/navigation2.mjs";
 import { safeSummary, titleSize } from "@/lib/sssIntelligence.mjs";
 import { routeBannerArt } from "@/lib/officialMedia";
@@ -41,6 +43,19 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
 
 export const RouteCard = ({ route: r, small = false, feature = false }) => {
   const Icon = CATS[r.entity]?.icon || TEMPLATE_ICONS[r.template] || SECTION_ICONS[r.section];
+  if (routeLinkPresentation({feature}) === "list") return (
+    <Link to={r.path} className="adaptive-route-row" data-testid={`route-card-${tid(r.path)}`}>
+      {Icon && <Icon className="adaptive-route-row__icon" aria-hidden="true" />}
+      <span className="adaptive-route-row__copy">
+        <span className="h3 !text-white block">{r.title}</span>
+        {r.blurb && <span className="xs mute mt-1 block">{r.blurb}</span>}
+      </span>
+      <span className="adaptive-route-row__end">
+        {r.count != null ? <span className="count tabular-nums">{r.count.toLocaleString()}</span> : r.status === "sheet" ? <Status value="unknown" label="Awaiting sources" /> : null}
+        <ChevronRight aria-hidden="true" />
+      </span>
+    </Link>
+  );
   return (
     <Link to={r.path} className={`card card--hover route-card ${feature ? "route-card--feature" : small ? "route-card--small" : ""}`} data-testid={`route-card-${tid(r.path)}`}>
       <span className="flex items-start justify-between gap-3">
