@@ -146,3 +146,25 @@ class OfficialEditionEvidenceTests(unittest.TestCase):
             b = rec['sections'][0]['blocks'][0]
             self.assertIn('weapon locker', b['text'])
             self.assertEqual(b['claim_source']['url'], 'https://www.rockstargames.com/VI/add-ons/' + addon)
+
+
+class MissionPatchDossiersTest(unittest.TestCase):
+    def test_december_mission_records_are_specific_and_spoiler_gated(self):
+        from pathlib import Path
+        ROOT = Path(__file__).resolve().parents[1]
+        rows = json.loads((ROOT / "backend/data/gtatown_missions.json").read_text())["entries"]
+        by_slug = {row["slug"]: row for row in rows}
+        subjects = {"fully-catered": "duplicate listing", "power-play": "objective photos",
+                    "the-cartel-heist": "checkpoint reload issue"}
+        for slug, wording in subjects.items():
+            r = json.loads((ROOT / f"backend/content/records/missions/{slug}.json").read_text())
+            self.assertEqual((r["key"], r["slug"], r["name"]), ("missions", slug, by_slug[slug]["name"]))
+            self.assertTrue(r["spoiler"] and by_slug[slug]["spoiler"])
+            self.assertTrue(all(section["spoiler"] for section in r["sections"]))
+            self.assertNotIn("entity", r, "Do not replace the live catalogue's mission entry")
+            patch = next(s for s in r["sections"] if s["title"] == "What the December 8 update addressed")
+            claim = patch["blocks"][0]["claim_source"]
+            self.assertEqual(claim["status"], "official")
+            self.assertEqual(claim["url"], r["source"]["url"])
+            self.assertIn("December 8", claim["locus"])
+            self.assertIn(wording, patch["blocks"][0]["text"])

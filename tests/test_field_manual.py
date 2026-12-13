@@ -24,6 +24,30 @@ class TestFieldManual(unittest.TestCase):
         self.paths = [target for section in self.index["sections"] for _, target in section["links"]]
         self.pages = [load(path) for path in self.paths]
 
+    def test_ps5_audio_focus_is_not_a_game_audio_setting(self):
+        page = load(PREFIX + "best-settings")
+        tip = next(t for t in page["sections"] if t["heading"] == "Adjust sound and narration")
+        self.assertEqual(len(tip["body"]), 2)
+        text = tip["body"][1]
+        for detail in ("headphones connected", "Settings > Sound > Volume > Audio Focus",
+                       "Boost Voices", "start at Weak", "Audio Preview", "Dialogue slider", "TV speakers"):
+            self.assertIn(detail, text)
+        url = "https://www.playstation.com/en-gb/support/hardware/audio-focus-ps5/"
+        self.assertIn(url, {target for _, target in tip["links"]})
+        self.assertIn(url, {source["url"] for source in page["sources"]})
+
+    def test_ps5_console_mute_is_not_a_licensed_radio_setting(self):
+        page = load(PREFIX + "best-settings")
+        tip = next(t for t in page["sections"] if t["heading"] == "Check why in-game radio music is silent")
+        self.assertEqual(len(tip["body"]), 2)
+        text = tip["body"][0]
+        for detail in ("Gone Fishing", "Mute Licensed Music", "dialogue and effects",
+                       "mute button is blinking", "console audio and the microphone", "before resuming voice chat"):
+            self.assertIn(detail, text)
+        url = "https://www.playstation.com/en-gb/support/hardware/ps5-change-audio-output/"
+        self.assertIn(url, {target for _, target in tip["links"]})
+        self.assertIn(url, {source["url"] for source in page["sources"]})
+
     def test_native_routes_and_links(self):
         self.assertEqual(len(set(self.paths)), len(self.paths))
         self.assertEqual(len(self.paths), 9)

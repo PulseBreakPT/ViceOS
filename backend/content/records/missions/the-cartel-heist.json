@@ -1,0 +1,50 @@
+{
+  "key": "missions",
+  "slug": "the-cartel-heist",
+  "name": "The Cartel Heist",
+  "kicker": "GTA VI · Story Mode",
+  "summary": "Diagnose the in-game progress blocker documented by Rockstar and check what changed in the December 8 update.",
+  "status": "official",
+  "spoiler": true,
+  "checked": "2026-12-13",
+  "source": {
+    "name": "Rockstar Support: GTA VI title update notes",
+    "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "What the December 8 update addressed",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The December 8 notes describe a mission item failing to reappear in the van after a player death. This is a checkpoint reload issue, not a second objective or an indication that the mission items have moved to another location.",
+          "claim_source": {
+            "name": "Rockstar Support: GTA VI title update notes",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "December 8 · Headline Fixes · The Cartel Heist",
+            "status": "official",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    {
+      "title": "If the blocker still happens",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If it still happens on the updated game, note whether the objective was present before the death and disappeared immediately after the checkpoint reloaded. The patch notes do not guarantee that an older save will recover."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI title update notes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    }
+  ]
+}
