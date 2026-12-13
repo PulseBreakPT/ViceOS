@@ -23,7 +23,7 @@ const ImageResource = ({ url, src, w, alt, className, eager, sizes }) => {
   if (!url || state === "error") return <div className={`img-fallback ${className}`} aria-hidden="true" />;
   const set = officialSrcSet(src);
   return (
-    <img src={url} srcSet={set || undefined} sizes={set ? (sizes || `(max-width: 640px) 100vw, ${w}px`) : undefined} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" className={`img-fade ${className}`} style={{ opacity: state === "ok" ? 1 : 0 }}
+    <img data-official-image={set ? "true" : undefined} src={url} srcSet={set || undefined} sizes={set ? (sizes || `(max-width: 640px) 100vw, ${w}px`) : undefined} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" className={`img-fade ${className}`} style={{ opacity: state === "ok" ? 1 : 0 }}
       ref={(el) => { if (el?.complete && el.naturalWidth) setState("ok"); }} onLoad={() => setState("ok")} onError={() => setState("error")} />
   );
 };

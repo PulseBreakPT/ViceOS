@@ -129,6 +129,9 @@ async function auditGameGoalsSpoilerScope(page, base) {
 
 const visualDecisions=JSON.parse(await readFile(new URL("../docs/contextual-visual-decisions.json",import.meta.url),"utf8")).uses;
 const contextual=new Map(visualDecisions.map(item=>[item.route,item]));
+const bannerAssignments=JSON.parse(await readFile(new URL("../frontend/src/lib/pageBannerAssignments.json",import.meta.url),"utf8"));
+const cardAssignments=JSON.parse(await readFile(new URL("../frontend/src/lib/cardMediaAssignments.json",import.meta.url),"utf8"));
+const publishedContextualKeys=new Set([...Object.values(bannerAssignments),...Object.values(cardAssignments.home),...Object.values(cardAssignments.entities).flatMap(Object.values)]);
 const targets=[...new Map([...routes,...slugSamples,...visualDecisions.map(item=>({path:item.route,template:"detail",sample:true}))].map(route=>[route.path,route])).values()];
 
 async function auditContextualVisual(page,path){
@@ -138,14 +141,27 @@ async function auditContextualVisual(page,path){
     if(await figure.count())throw Error("Contextual image leaked outside its reviewed placement");
     return;
   }
-  if(await figure.count()!==1)throw Error("Expected one contextual image on this exact dossier");
+  if(await figure.count()!==1)throw Error("Expected one contextual analysis on this exact dossier");
+  const link=figure.locator("figcaption a");
+  if(await link.getAttribute("href")!==entry.source||
+    !(await link.textContent()).includes("© Rockstar Games")||
+    (await figure.locator("figcaption").textContent()).includes("Cropped from"))
+    throw Error("Incorrect concise publisher credit");
   const image=figure.getByRole("img",{name:entry.alt,exact:true});
+  if(!publishedContextualKeys.has(entry.original)){
+    if(await image.count())throw Error("Unassigned original should be a publisher link only");
+    return;
+  }
   await image.scrollIntoViewIfNeeded();
   await image.evaluate(node=>node.decode());
-  const exact=await image.evaluate((node,file)=>new URL(node.currentSrc).pathname==="/ViceOS/static/contextual-visuals/"+file+".webp",entry.original);
-  if(!exact||await figure.locator("figcaption a").getAttribute("href")!==entry.source||
-    !(await figure.locator("figcaption").textContent()).includes("© Rockstar Games"))
-    throw Error("Contextual image or adjacent publisher credit incorrect");
+  const exact=await image.evaluate((node,key)=>{
+    const path=new URL(node.currentSrc).pathname;
+    const expected="/ViceOS/static/official-gtavi/"+key+"-";
+    const style=getComputedStyle(node);
+    return path.startsWith(expected)&&path.endsWith(".webp")&&style.objectFit==="contain"&&
+      Math.abs(node.naturalWidth/node.naturalHeight-Number(node.width)/Number(node.height))<.015;
+  },entry.original);
+  if(!exact)throw Error("Expected full-frame publisher image");
 }
 
 // A lazy responsive image can switch requests immediately after scrolling it into
