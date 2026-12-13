@@ -73,7 +73,7 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 132)
+        self.assertEqual(len(actual), 141)
         for group, count in (("Topper", 6), ("Girlypop", 11), ("Race Bikes", 6)):
             self.assertEqual(sum(any(
                 b.get("claim_source", {}).get("url") == SOURCES[group]
@@ -89,7 +89,9 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
             self.assertTrue(all(refs.count(url) == 1 for url in SUPPORT[slug]))
         all_terrain = ("sludge-wraith-injection", "mountain-yosemite", "tactical-caddy",
                        "smuggler-caracara", "dirt-rocket-zombie-bobber",
-                       "sandblasted-cliffhanger", "thicc-esskey")
+                       "sandblasted-cliffhanger", "thicc-esskey", "blood-moon-bandito",
+                       "cultivator-sandking", "flipside-enduro", "muckspreader-bandito", "chrome-street-blazer",
+                       "black-moth-kamacho", "gunrunner-kamacho", "nancys-crawler", "brets-rebel")
         for slug in all_terrain:
             record = dossiers["vehicles/" + slug]
             expected = LOCATION_OVERRIDES.get(slug, SOURCES["All-Terrain"])
@@ -99,8 +101,7 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
             self.assertEqual(claims[0]["status"], "reported")
             refs = [src["url"] for src in record["sources"]]
             self.assertTrue(all(refs.count(url) == 1 for url in SUPPORT[slug]), slug)
-        for slug in ("survivor-riata", "nancys-crawler", "brets-rebel", "black-moth-kamacho"):
-            self.assertNotIn("vehicles/" + slug, actual)
+        self.assertNotIn("vehicles/survivor-riata", actual)
         self.assertNotIn("vehicles/vanessas-growler", actual)
         for slug in ("highwayman-sanchez", "kds-sfb-1000", "memorial-sanchez", "tropical-manchez", "crushed-velvet-double-t"):
             self.assertNotIn("vehicles/" + slug, actual)

@@ -27,6 +27,15 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 LOCATION_OVERRIDES = {
+    "black-moth-kamacho": "https://leonidamotorclub.com/gta-6/cars/black-moth-kamacho/",
+    "gunrunner-kamacho": "https://leonidamotorclub.com/gta-6/cars/gunrunner-kamacho/",
+    "nancys-crawler": "https://leonidamotorclub.com/gta-6/cars/nancys-crawler/",
+    "brets-rebel": "https://www.gtabase.com/pt/gta-6/veiculos/brets-rebel",
+    "blood-moon-bandito": "https://leonidamotorclub.com/gta-6/cars/blood-moon-bandito/",
+    "cultivator-sandking": "https://leonidamotorclub.com/gta-6/cars/cultivator-sandking/",
+    "flipside-enduro": "https://gtaafterdark.com/guides/vehicle-guide-dinka-flipside-enduro/",
+    "muckspreader-bandito": "https://leonidamotorclub.com/gta-6/cars/muckspreader-bandito/",
+    "chrome-street-blazer": "https://gtaculture.com/map?p=standout-vehicles-nagasaki-chrome-street-blazer",
     "smuggler-caracara": "https://grandtheftautowiki.com/locations/brooks-boatworks",
     "thicc-esskey": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
     "rampant-stallion": RAMPANT_SOURCE,
@@ -37,6 +46,15 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "black-moth-kamacho": {"https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain": "MapPulse · Watson Bay property cross-check"},
+    "gunrunner-kamacho": {"https://gtaafterdark.com/guides/standout-vehicle-048/": "GTA After Dark · Southeast garage cross-check"},
+    "nancys-crawler": {"https://www.gtabase.com/gta-6/vehicles/nancys-crawler": "GTABase · Moreau garage and reported access differences"},
+    "brets-rebel": {"https://www.youtube.com/watch?v=Uqyt903shL4": "Community gameplay · Hunting chain and vehicle reward"},
+    "blood-moon-bandito": {"https://www.gtabase.com/gta-6/vehicles/blood-moon-bandito": "GTABase · Boone Speedway location"},
+    "cultivator-sandking": {"https://www.gtabase.com/gta-6/vehicles/cultivator-sandking": "GTABase · Factory location"},
+    "flipside-enduro": {"https://www.gtabase.com/gta-6/vehicles/flipside-enduro": "GTABase · Mount Kalaga container"},
+    "muckspreader-bandito": {"https://mappulse.gg/gta-6/standout-vehicles/bf-muckspreader-bandito": "MapPulse · Hamlet junkyard placement"},
+    "chrome-street-blazer": {"https://gtatown.com/garage/vehicles/chrome-street-blazer": "GTA Town · Gellhorn roadside crate"},
     "sludge-wraith-injection": {"https://www.gtabase.com/gta-6/vehicles/sludge-wraith-injection": "GTABase · Mud Club location"},
     "mountain-yosemite": {"https://gtatown.com/garage/vehicles/mountain-yosemite": "GTA Town · Watson Bay residence cross-check"},
     "tactical-caddy": {"https://www.gtabase.com/pt/gta-6/veiculos/tactical-caddy": "GTABase · Moreau motel cross-check"},
