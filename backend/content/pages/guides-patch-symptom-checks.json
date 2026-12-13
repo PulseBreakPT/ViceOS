@@ -112,6 +112,28 @@
       ]
     },
     {
+      "heading": "An autosave warning is not the same as lost progress",
+      "status": "official",
+      "body": [
+        "Rockstar’s November 30 notes address an incorrect ‘unable to autosave’ warning. The December 8 notes describe a separate improvement to unreliable autosaves.",
+        "Neither entry says that installing the update restores progress that was never saved. Check the in-game load list before replacing or deleting any saved data."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Check local save slots",
+          "/guides/saving"
+        ],
+        [
+          "ViceOS · Check PS5 cloud sync",
+          "/guides/ps5-cloud-save-check"
+        ]
+      ]
+    },
+    {
       "heading": "Preserve the scene for a useful bug report",
       "status": "official",
       "body": [

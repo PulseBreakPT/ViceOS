@@ -38,10 +38,16 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 54)
+        self.assertEqual(len(tips), 55)
         mission = next(tip for tip in tips if tip["heading"] == "A mission objective will not advance")
         self.assertEqual(mission["status"], "official")
         self.assertIn("December 8", mission["body"][0])
+        autosave = next(tip for tip in tips if tip["heading"] == "An autosave warning is not the same as lost progress")
+        autosave_guide_links = {"/guides/saving", "/guides/ps5-cloud-save-check"}
+        self.assertEqual(autosave["status"], "official")
+        self.assertIn("November 30", autosave["body"][0])
+        self.assertIn("December 8", autosave["body"][0])
+        self.assertEqual({url for _, url in autosave["links"] if url.startswith("/")}, autosave_guide_links)
         self.assertIn(f"{len(tips)} practical tips", self.index["summary"])
         normalized = lambda text: re.sub(r"[^a-z0-9 ]", "", text.casefold())
         self.assertEqual(len({normalized(tip["heading"]) for tip in tips}), len(tips))
@@ -50,9 +56,12 @@ class TestFieldManual(unittest.TestCase):
             with self.subTest(tip=tip["heading"]):
                 self.assertEqual(len(tip["body"]), 2)
                 self.assertTrue(all(len(paragraph.split()) >= 8 for paragraph in tip["body"]))
-                self.assertTrue(tip["links"])
+                self.assertTrue(any(urlparse(url).hostname in ALLOWED for _, url in tip["links"]))
                 for label, url in tip["links"]:
                     self.assertTrue(label)
+                    if tip is autosave and url in autosave_guide_links:
+                        self.assertTrue(any(route["path"] == url for route in ROUTES))
+                        continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")
                     self.assertIn(parsed.hostname, ALLOWED)
