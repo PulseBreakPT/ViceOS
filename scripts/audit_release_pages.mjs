@@ -58,16 +58,12 @@ if(existsSync(pagesFile)){
   }
 }
 async function auditCatalogueCategories(page, base) {
-  const select = async (testId, name) => {
-    await page.getByTestId(testId).click({timeout:15000});
-    await page.getByRole("option", {name}).click({timeout:10000});
-  };
   await page.goto(base+"#/guides", {waitUntil:"domcontentloaded",timeout:20000});
   await page.getByTestId("guide-topic-start").waitFor({state:"visible",timeout:20000});
   const manual = page.getByTestId("guides-field-manual-link");
   await manual.waitFor({state:"visible",timeout:15000});
   if(!(await manual.getAttribute("href"))?.endsWith("#/guides/field-manual"))throw Error("Field Manual URL changed");
-  await select("guide-topic-select", "Platforms & troubleshooting");
+  await page.getByTestId("guide-browse-platform").click();
   await page.waitForFunction(() => {
     const [path,query]=window.location.hash.slice(1).split("?");
     return path==="/guides"&&new URLSearchParams(query).get("topic")==="platform";
@@ -77,6 +73,11 @@ async function auditCatalogueCategories(page, base) {
   await page.getByTestId("catalog-search-input").fill("Remote Play");
   await page.getByRole("link",{name:/GTA VI on PS Remote Play/}).click({timeout:10000});
   await page.waitForURL(/#\/guides\/ps5-remote-play$/,{timeout:10000});
+  await page.goto(base+"#/guides", {waitUntil:"domcontentloaded",timeout:20000});
+  await page.getByTestId("guide-browse-all").click();
+  await page.getByTestId("guide-topic-platform").waitFor({state:"visible",timeout:10000});
+  await page.getByRole("button",{name:"Back to topics"}).click();
+  await page.getByTestId("guide-topic-start").waitFor({state:"visible",timeout:10000});
   for (const [path, filter, label] of [
     ["/locations/landmarks","type:Natural features",/^Natural features \(/],
     ["/locations/businesses","type:Hotel",/^Hotel \(/],
@@ -208,7 +209,7 @@ function captureResponsivePreview(page, viewport, path, output){
         const head=document.querySelector('[data-testid="page-head"][data-banner]');
         const count=document.querySelector('[data-testid="catalog-result-count"]');
         return Boolean(head&&count&&/^[1-9][0-9,]* results?$/.test(count.textContent.trim())&&
-          document.querySelector('[data-testid="guide-topic-platform"]')&&
+          document.querySelector('[data-testid="guide-browse-platform"]')&&
           document.querySelector('[data-testid="guides-field-manual-link"]'));
       },null,{timeout:10000});
       await page.evaluate(async()=>{
@@ -255,7 +256,7 @@ async function compareGuides4kRenderer(){
     const output=resolve(folder,"guides-chromium-full.png");
     await captureResponsivePreview(page,viewport,"/guides",output);
     const observed=await page.evaluate(()=>{
-      const selector='[data-testid="page-title"],[data-testid="catalog-search-input"],[data-testid="guide-topic-select"],[data-testid="catalog-sort-select"]';
+      const selector='[data-testid="page-title"],[data-testid="catalog-search-input"],[data-testid="guide-topic-nav"]';
       const controls=[...document.querySelectorAll(selector)].map(node=>{
         const box=node.getBoundingClientRect();
         const hit=document.elementFromPoint(box.x+box.width/2,box.y+box.height/2);

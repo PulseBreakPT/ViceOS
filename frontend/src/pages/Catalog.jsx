@@ -2,6 +2,7 @@ import { facetOptions, uniqueEntries } from "@/lib/sssIntelligence.mjs";
 import { usesTextList } from "@/lib/cataloguePresentation.mjs";
 import { primaryCatalogueFacet } from "@/lib/catalogueBrowse.mjs";
 import GuidesIndex from "@/pages/GuidesIndex";
+import "@/catalogue-navigation.css";
 import { canonicalFilters, positiveInt } from "@/lib/siteIntelligence.mjs";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
@@ -46,7 +47,7 @@ function EntityCatalogue({ route }) {
   const gridClass = c.layout === "cheats" ? "grid-auto universal-cheat-grid" : "grid-auto vehicle-grid";
   const preset = route.preset || NONE;
   const locked = preset.map((f) => f.split(":")[0]);
-  const primary = primaryCatalogueFacet(category,locked);
+  const primary = primaryCatalogueFacet(category,locked) || (c.dock && !locked.includes(c.dock) ? c.dock : c.facets.find(([key]) => !locked.includes(key))?.[0]);
   usePage(route.title, route.theme);
   const [params, setParams] = useSearchParams();
   const [prefs, setPrefs] = usePrefs();
@@ -98,7 +99,7 @@ function EntityCatalogue({ route }) {
     if (value) n.append("f", `${primary}:${value}`);
     n.delete("page");
   });
-  const clear = () => patch((n) => { n.delete("f"); n.delete("q"); n.delete("page"); });
+  const clear = () => { setDraft(""); patch((n) => { n.delete("f"); n.delete("q"); n.delete("page"); n.delete("sort"); }); };
   const onSort = (value) => patch((n) => {
     if (value === "default") n.delete("sort");
     else n.set("sort", value);
@@ -128,19 +129,8 @@ function EntityCatalogue({ route }) {
   const primarySelected = primary ? selectedFor(primary) : NONE;
   const showPrimary = primaryOptions.length > 1 || primarySelected.length > 0;
   const primaryLabel = c.facets.find(([key])=>key===primary)?.[1] || "Category";
-  const dock = c.dock && !locked.includes(c.dock) && !(showPrimary && c.dock===primary) ? c.dock : null;
-  const dockValues = dock ? optionsFor(dock).map(([v])=>v) : NONE;
-  const dockActive = dock ? selectedFor(dock)[0] : null;
-  const facets = c.facets.filter(([key]) => !locked.includes(key) && (optionsFor(key).length > 1 || selectedFor(key).length));
-
-  const dockNav = (dockValues.length > 1 || Boolean(dockActive)) && (
-    <nav className={vehicles ? "vehicle-dock" : "dock no-scrollbar"} aria-label={`Filter ${route.title}`} data-testid="catalog-dock">
-      <button type="button" aria-pressed={!dockActive} onClick={() => setFilter(dock, null, true)} data-testid="dock-all">All</button>
-      {dockValues.map((v) => (
-        <button key={v} type="button" aria-pressed={dockActive === v} onClick={() => setFilter(dock, v, true)} data-testid={`dock-${slugify(v)}`}>{v}</button>
-      ))}
-    </nav>
-  );
+  const facets = c.facets.filter(([key]) => !locked.includes(key) && (!showPrimary || key !== primary) && (optionsFor(key).length > 1 || selectedFor(key).length));
+  const optionsCount = filters.filter(f => !showPrimary || !f.startsWith(primary+":")).length + (sort !== "default" ? 1 : 0);
 
   return (
     <>
@@ -149,14 +139,12 @@ function EntityCatalogue({ route }) {
         {route.note && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{route.note}</Notice>}
         {c.partial && <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">{c.partial}</Notice>}
 
-        <div ref={top} className={`flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]${vehicles ? " vehicle-toolbar" : ""}`}>
-          <label className="relative flex-1 min-w-[13rem] max-w-[28rem]">
+        <div ref={top} className={`catalogue-nav${vehicles ? " vehicle-toolbar" : ""}`}>
+          <label className="catalogue-nav__search">
             <span className="sr-only">Search {route.title}</span>
             <Search className="absolute left-[1.1rem] top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--t-300)]" aria-hidden="true" />
             <input type="search" className="input !pl-11" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder={`Search ${route.title.toLowerCase()}`} data-testid="catalog-search-input" />
           </label>
-          <ChoicePicker label={`Sort ${route.title}`} value={sort} onChange={onSort} testId="catalog-sort-select"
-            options={[["default", "Featured order"], ["name", "Name A–Z"], ["-name", "Name Z–A"], ...(c.sorts || [])]} />
           {showPrimary && (
             <ChoicePicker label={`Browse ${route.title} by ${primaryLabel.toLowerCase()}`}
               value={primarySelected.length > 1 ? undefined : primarySelected[0] || ""}
@@ -164,9 +152,9 @@ function EntityCatalogue({ route }) {
               onChange={pickCategory} testId="catalog-category-select"
               options={[["","All categories"], ...primaryOptions.map(([value,n]) => [value,`${value} (${n.toLocaleString()})`])]} />
           )}
-          {facets.length > 0 && (
+          {(
             <button type="button" className="btn btn--ghost" onClick={(event) => { sheetFocus.remember(event.currentTarget); setSheet(true); }} aria-haspopup="dialog" data-testid="catalog-filters-button">
-              <SlidersHorizontal aria-hidden="true" /> Filters{filters.length > 0 && <span className="count" data-testid="catalog-filters-count">{filters.length}</span>}
+              <SlidersHorizontal aria-hidden="true" /> {facets.length ? "Filter & sort" : "Sort"}{optionsCount > 0 && <span className="count" data-testid="catalog-filters-count">{optionsCount}</span>}
             </button>
           )}
           {c.spoilers && (
@@ -177,7 +165,7 @@ function EntityCatalogue({ route }) {
           {c.layout === "cheats" && <PlatformToggle />}
         </div>
 
-        {(filters.length > 0 || q) && (
+        {(filters.length > 0 || q || sort !== "default") && (
           <div className="flex flex-wrap items-center gap-2 mt-[calc(var(--u)*4)]" data-testid="catalog-active-filters">
             {filters.map((f) => {
               const [key, ...rest] = f.split(":");
@@ -188,10 +176,10 @@ function EntityCatalogue({ route }) {
                 </button>
               );
             })}
+            {sort !== "default" && <button type="button" className="chip chip--on chip--wrapping" onClick={() => onSort("default")} aria-label="Reset sorting">Sorted <X aria-hidden="true" /></button>}
             <button type="button" className="chip" style={{ backgroundColor: "transparent" }} onClick={clear} data-testid="catalog-clear-filters">Clear all</button>
           </div>
         )}
-        {vehicles && dockNav}
         <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" aria-live="polite" data-testid="catalog-result-count">
           {fresh ? `${fresh.total.toLocaleString()} ${fresh.total === 1 ? "result" : "results"}` : "Loading…"}
           {q && c.spoilers && !prefs.spoilers ? " · entries hidden as spoilers are left out of search" : ""}
@@ -225,15 +213,18 @@ function EntityCatalogue({ route }) {
         {(sourceMap.size > 0 || imageCredits.length > 0) && <details className="catalogue-sources mt-6"><summary className="xs mute cursor-pointer">{textList ? "Catalogue sources" : "Catalogue sources & image credits"}</summary><div className="flex flex-wrap gap-3 mt-2">{[...sourceMap.values()].map(source => <Credit key={source.url} source={source} />)}{imageCredits.map(credit => <span key={credit} className="xs mute">{credit}</span>)}</div></details>}
       </div>
 
-      {!vehicles && dockNav}
 
       <Dialog.Root open={sheet} onOpenChange={setSheet}>
         <Dialog.Portal>
           <Dialog.Overlay className="scrim" />
           <Dialog.Content className="sheet" onCloseAutoFocus={sheetFocus.restore} aria-describedby={undefined} data-testid="catalog-filter-sheet">
             <div className="flex items-center justify-between mb-[calc(var(--u)*6)]">
-              <Dialog.Title className="d3 m-0">Filters</Dialog.Title>
+              <Dialog.Title className="d3 m-0">{facets.length ? "Filter & sort" : "Sort"}</Dialog.Title>
               <Dialog.Close className="icon-btn" aria-label="Close filters" data-testid="filter-sheet-close"><X /></Dialog.Close>
+            </div>
+            <div className="mb-[calc(var(--u)*7)]">
+              <ChoicePicker label={`Sort ${route.title}`} value={sort} onChange={onSort} testId="catalog-sort-select" showLabel
+                options={[["default", "Featured order"], ["name", "Name A–Z"], ["-name", "Name Z–A"], ...(c.sorts || [])]} />
             </div>
             {facets.map(([key, label]) => (
               <fieldset key={key} className="mb-[calc(var(--u)*7)] p-0 m-0 border-0">

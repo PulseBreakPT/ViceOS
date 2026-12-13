@@ -1,8 +1,9 @@
-import { ChevronDown, ChevronRight, Search } from "lucide-react";
+import { ChevronRight, Search, X, SlidersHorizontal } from "lucide-react";
 import { Link, useSearchParams } from "react-router-dom";
 import useSWR from "swr";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { ChoicePicker } from "@/components/ChoicePicker";
+import "@/catalogue-navigation.css";
 import { EntityCard } from "@/components/EntityCard";
 import { Credit, Empty, Status } from "@/components/kit";
 import { PageHead } from "@/components/Page";
@@ -34,45 +35,68 @@ export default function GuidesIndex({ route }) {
   }, {replace:true});
   const allGroups = guideIndex({entries:data || [], routes:manifest?.routes, spoilers:prefs.spoilers});
   const active = allGroups.some(group => group.key === topic) ? topic : "";
+  const overview = !active && topic !== "all" && !q.trim();
   const matches = guideIndex({entries:data || [], routes:manifest?.routes, spoilers:prefs.spoilers, query:q, sort});
-  const displayed = matches.filter(group => !active || active === group.key);
+  const displayed = matches.filter(group => active ? active === group.key : overview ? group.key === (allGroups.find(g => g.key === "start") || allGroups[0])?.key : true);
   const count = displayed.reduce((total,group) => total + group.items.length,0);
   const total = allGroups.reduce((sum,group) => sum + group.items.length,0);
+  const search = value => setParams(prev => {
+    const next = new URLSearchParams(prev);
+    if (value) next.set("q", value.slice(0,120)); else next.delete("q");
+    next.delete("topic"); next.delete("page");
+    return next;
+  }, {replace:true});
   const loading = !data && !error;
   const sources = [...new Map(displayed.flatMap(group => group.items)
     .map(item => item.entry?.source).filter(source => source?.url).map(source => [source.url,source])).values()];
   const clear = () => setParams(prev => {
     const next = new URLSearchParams(prev);
-    for (const key of ["q","topic","page"]) next.delete(key);
+    for (const key of ["q","topic","page","sort"]) next.delete(key);
     return next;
   }, {replace:true});
   return (
     <div className="wrap page-head" data-testid="catalog-page">
       <PageHead route={route} count={data ? total : undefined} />
-      <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*10)]">
-        <label className="relative flex-1 min-w-[min(100%,13rem)] max-w-[28rem]">
-          <span className="sr-only">Search guides</span>
+      <div className="catalogue-nav" aria-label="Find a guide">
+        <label className="catalogue-nav__search">
+          <span className="sr-only">Search all guides</span>
           <Search className="absolute left-[1.1rem] top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--t-300)]" aria-hidden="true" />
-          <input type="search" className="input !pl-11" value={q} onChange={(e) => patch("q", e.target.value.slice(0,120))}
-            placeholder="Search guides" data-testid="catalog-search-input" />
+          <input type="search" className="input !pl-11" value={q} onChange={e => search(e.target.value)}
+            placeholder="Search all guides" data-testid="catalog-search-input" />
         </label>
-        <ChoicePicker label="Guide category" value={active} onChange={v => patch("topic",v)}
-          testId="guide-topic-select" options={[["","All categories"], ...allGroups.map(g => [g.key,g.label])]} />
-        <ChoicePicker label="Sort guides within categories" value={sort} onChange={v => patch("sort",v === "default" ? "" : v)}
-          testId="catalog-sort-select" options={[["default","Featured order"],["name","Name A–Z"],["-name","Name Z–A"]]} />
+        {q && <button type="button" className="icon-btn" onClick={clear} aria-label="Clear search"><X /></button>}
+        <details className="catalogue-nav__options">
+          <summary className="btn btn--ghost"><SlidersHorizontal aria-hidden="true" /> Sort</summary>
+          <ChoicePicker label="Sort guides" value={sort} onChange={v => patch("sort",v === "default" ? "" : v)}
+            testId="catalog-sort-select" options={[["default","Featured order"],["name","Name A–Z"],["-name","Name Z–A"]]} />
+        </details>
       </div>
-      <p className="sm soft mt-[calc(var(--u)*5)]" aria-live="polite" data-testid="catalog-result-count">
-        {loading ? "Loading…" : `${count.toLocaleString()} ${count === 1 ? "result" : "results"}`}
-      </p>
+      <nav className="guide-topics" aria-label="Guide categories" data-testid="guide-topic-nav">
+        <h2 className="h3 m-0">Browse by topic</h2>
+        <div className="guide-topics__grid">
+          {allGroups.map(g => <button key={g.key} type="button" className="guide-topic" aria-pressed={active === g.key}
+            onClick={() => setParams(prev => { const next = new URLSearchParams(prev); next.delete("q"); next.set("topic",g.key); return next; }, {replace:true})} data-testid={`guide-browse-${g.key}`}>
+            <span>{g.label}</span><span className="count">{g.items.length}</span><ChevronRight aria-hidden="true" />
+          </button>)}
+          <button type="button" className="guide-topic" aria-pressed={topic === "all" && !q} onClick={() => setParams(prev => { const next = new URLSearchParams(prev); next.delete("q"); next.set("topic","all"); return next; }, {replace:true})} data-testid="guide-browse-all">
+            <span>All guides</span><span className="count">{total}</span><ChevronRight aria-hidden="true" />
+          </button>
+        </div>
+      </nav>
+      <div className="catalogue-nav__result">
+        <p className="sm soft m-0" aria-live="polite" data-testid="catalog-result-count">
+          {loading ? "Loading…" : `${(overview ? total : count).toLocaleString()} ${(overview ? total : count) === 1 ? "result" : "results"}`}
+        </p>
+        {(active || q || topic === "all") && <button type="button" className="chip" onClick={clear}>Back to topics</button>}
+      </div>
       {error && !data && <DataUnavailable retry={() => mutate()} />}
       {!loading && count === 0 && <Empty title="Nothing matches" action={<button type="button" className="btn mt-2" onClick={clear}>Clear search and category</button>}>
         No guides match the current search and category.
       </Empty>}
       <div data-testid="catalog-text-list" aria-label="Guides by category">
-        {displayed.map(({key,label,items},i) => (
-          <details key={`${key}:${active}:${Boolean(q.trim())}`} open={Boolean(active || q.trim() || i === 0)}
-            className="editorial-contents !max-w-none" data-testid={`guide-topic-${key}`}>
-            <summary><span>{label}</span><span className="count">{items.length}</span><ChevronDown aria-hidden="true" /></summary>
+        {displayed.map(({key,label,items}) => (
+          <section key={key} className="guide-result-section" data-testid={`guide-topic-${key}`}>
+            <h2 className="h3">{overview ? "Start here" : label} <span className="count">{items.length}</span></h2>
             <ul className="text-catalogue pb-4" role="list" aria-label={label}>
               {items.map(item => (
                 <li key={item.path}>{item.entry ? <EntityCard e={item.entry} layout="text-list" /> : (
@@ -88,7 +112,7 @@ export default function GuidesIndex({ route }) {
                 )}</li>
               ))}
             </ul>
-          </details>
+          </section>
         ))}
       </div>
       {sources.length > 0 && <details className="catalogue-sources mt-6">
