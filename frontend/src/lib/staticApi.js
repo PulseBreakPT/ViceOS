@@ -1,6 +1,7 @@
 import { readStaticMapDetail } from "./mapDetails.mjs";
 import { contextualFacets, uniqueEntries } from "./sssIntelligence.mjs";
-import { positiveInt, searchRelevance } from "./siteIntelligence.mjs";
+import { positiveInt, searchRelevance, compareKnown, relatedDossiers } from "./siteIntelligence.mjs";
+import { cleanQuestions, validBar } from "./pageIntelligence.mjs";
 import { BEST_TIER_SORT, sortByOverallTier } from "./rankingPalette.mjs";
 import { createGtaTownClient } from "./gtatownLive.mjs";
 import { createDisplayProjection } from "./gtatownDisplay.mjs";
@@ -97,8 +98,8 @@ async function questions(params) {
     for(const e of known) add(topic,topic==="Vehicles"?"Which manufacturer makes the "+e.name+"?":"Which weapon class does the "+e.name+" belong to?",known.map(x=>x.facets[key]),e.facets[key],null,e.source);
   }
   const topics=["Characters","Locations","Radio","Music","Vehicles","Weapons"];
-  let selected=shuffle(qs.filter(q=>!params.get("topic")||q.topic===params.get("topic")),rng);
-  const n=Math.max(3,Math.min(20,Number(params.get("n")||10)));
+  let selected=shuffle(cleanQuestions(qs).filter(q=>!params.get("topic")||q.topic===params.get("topic")),rng);
+  const n=Math.max(3,positiveInt(params.get("n"),10,20));
   const focus=params.get("focus")?.split(",")||[];
   if(focus.length){const first=selected.filter(q=>focus.includes(q.topic)).slice(0,Math.floor(n/2));selected=shuffle([...first,...selected.filter(q=>!first.includes(q)).slice(0,n-first.length)],rng);}
   return {questions:selected.slice(0,n),topics};
@@ -112,19 +113,18 @@ async function request(path) {
     if(id) {
       const entity=rows.find(e=>e.slug===id);
       if(!entity)throw fail(404,"Not found");
-      const key=["class","type","chapter","category","grade","region","genre","group","source"].find(k=>k in entity.facets);
-      const related=key?rows.filter(e=>e.slug!==id&&(spoilers||!e.spoiler)&&e.facets?.[key]===entity.facets[key]).sort(rank).slice(0,8).map(e=>mask(e,spoilers,false)):[];
+      const related=relatedDossiers(entity,rows,spoilers).map(e=>mask(e,spoilers,false));
       const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&["vehicles","weapons","missions","challenges","trophies"].includes(cat)))?{}:await json("records");
       const links=[], areas=[];
       if(!shown.masked){
-        const f=entity.facets, want=[];
+        const f=entity.facets||{}, want=[];
         if(["vehicles","weapons"].includes(cat)&&f.manufacturer)want.push(["Manufacturer","brands",slugify(f.manufacturer)+"-"+cat]);
         if(cat==="characters"&&f.region)want.push(["Region","locations",slugify(f.region)]);
         if(cat==="missions")for(const [n,s] of [["Jason","jason-duval"],["Lucia","lucia-caminos"]])if([n,"Both","Either"].includes(f.protagonist))want.push(["Played as","characters",s]);
         if(f.area)want.push(["District","locations",slugify(f.area)]);
         const all=await json("search-index");
         for(const [label,c,s] of want){const e=all.find(x=>x.category===c&&x.slug===s);if(e&&(spoilers||!e.spoiler))links.push({label,category:c,slug:s,name:e.name,facets:e.facets});}
-        if(cat==="locations"){const area=entity.extra?.district||entity.name, counts={};for(const e of all)if(e.facets.area===area)counts[e.category]=(counts[e.category]||0)+1;for(const [category,count] of Object.entries(counts))areas.push({category,count,area});areas.sort((a,b)=>b.count-a.count);}
+        if(cat==="locations"){const area=entity.extra?.district||entity.name, counts={};for(const e of all)if((spoilers||!e.spoiler)&&e.facets?.area===area)counts[e.category]=(counts[e.category]||0)+1;for(const [category,count] of Object.entries(counts))areas.push({category,count,area});areas.sort((a,b)=>b.count-a.count);}
       }
       const original=own(records,cat+"/"+id)||null;
       let record=live&&!shown.masked?makeLiveEditorial(entity,rows,original):original;
@@ -145,11 +145,12 @@ async function request(path) {
     const list=matching.filter(e=>[...filters].every(([k,v])=>v.includes(String(e.facets?.[k]))));
     const facets=p.get("facets")==="true"?contextualFacets(matching,filters,e=>spoilers||!e.spoiler):undefined;
     const sort=p.get("sort")||"default", field=sort.replace(/^-/,""), direction=sort.startsWith("-")?-1:1;
-    const val=e=>field.startsWith("stats.")?e.stats[field.slice(6)]:e[field];
+    const numeric=field!=="name";
+    const val=e=>!spoilers&&(e.spoiler||e.masked)?null:field.startsWith("stats.")?e.stats?.[field.slice(6)]:e[field];
     if(sort===BEST_TIER_SORT && ["vehicles","weapons"].includes(cat)) {
       const overall=live ? await live.tiers(cat,"overall") : (await json("tiers/"+cat)).overall.all;
       list.splice(0,list.length,...sortByOverallTier(list,{[cat]:overall}));
-    } else list.sort(["name","count","price"].includes(field)||field.startsWith("stats.")?(a,b)=>direction*cmp(val(a),val(b))||cmp(a.name,b.name):rank);
+    } else list.sort(["name","count","price"].includes(field)||field.startsWith("stats.")?(a,b)=>compareKnown(val(a),val(b),direction,numeric)||cmp(!spoilers&&a.spoiler?null:a.name,!spoilers&&b.spoiler?null:b.name)||cmp(a.slug,b.slug):rank);
     const page=positiveInt(p.get("page")),limit=positiveInt(p.get("limit"),24,100);
     return {items:list.slice((page-1)*limit,page*limit).map(e=>mask(e,spoilers,p.get("full")==="true")),total:list.length,page,pages:Math.max(1,Math.ceil(list.length/limit)),...(facets?{facets}:{})};
   }
@@ -178,7 +179,7 @@ async function request(path) {
   }
   if(kind==="quiz")return questions(p);
   if(kind==="play"&&cat==="true-false"){const data=await questions(p);return {statements:data.questions.map(q=>{const truth=Math.random()<.5;const i=truth?q.answer:(q.answer+1)%q.options.length;return {topic:q.topic,statement:q.prompt+" — "+q.options[i],answer:truth,explain:truth?null:q.options[q.answer],source:q.source};})};}
-  if(kind==="play"&&cat==="rank"){const stats=[["speed","Speed"],["acceleration","Acceleration"],["handling","Handling"],["offroad","Off-road"],["strength","Strength"]];const [stat,label]=shuffle(stats)[0];const seen=new Set(),items=[];for(const e of shuffle(await json("catalog/vehicles"))){const value=e.stats[stat];if(!e.spoiler&&value!=null&&!seen.has(value)){seen.add(value);items.push({slug:e.slug,category:e.category,name:e.name,subtitle:e.subtitle,facets:e.facets,value,source:e.source});if(items.length===4)break;}}return {stat,label,items};}
+  if(kind==="play"&&cat==="rank"){const stats=[["speed","Speed"],["acceleration","Acceleration"],["handling","Handling"],["offroad","Off-road"],["strength","Strength"]];const [stat,label]=shuffle(stats)[0];const seen=new Set(),items=[];for(const e of shuffle(await json("catalog/vehicles"))){const value=e.stats?.[stat];if(!e.spoiler&&validBar(value)&&!seen.has(value)){seen.add(value);items.push({slug:e.slug,category:e.category,name:e.name,subtitle:e.subtitle,facets:e.facets,value,source:e.source});if(items.length===4)break;}}return {stat,label,items};}
   if(["meta","official","routes","coverage","heists","answers","collections"].includes(kind)&&!cat)return json(kind);
   if(kind==="map"&&["geometry","pins"].includes(cat))return json("map/"+cat);
   if(kind==="reports"&&cat)return json("reports/"+encodeURIComponent(cat));

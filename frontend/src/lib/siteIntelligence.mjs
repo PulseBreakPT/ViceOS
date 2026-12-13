@@ -50,20 +50,23 @@ export function positiveInt(value,fallback=1,max=Number.MAX_SAFE_INTEGER){
   return Number.isFinite(n)&&n>=1?Math.min(max,Math.floor(n)):fallback;
 }
 export function canonicalFilters(preset=[],filters=[]){
-  const locked=new Set(preset.map(f=>f.split(":")[0]));
-  const valid=f=>typeof f==="string"&&/^[a-z_]+:.+$/i.test(f);
-  return [...new Set([...preset.filter(valid),...filters.filter(f=>valid(f)&&!locked.has(f.split(":")[0]))])];
+  const valid=f=>typeof f==="string"&&/^[a-z_]+:.+$/i.test(f)&&f.slice(f.indexOf(":")+1).trim().length>0;
+  const fixed=(Array.isArray(preset)?preset:[]).filter(valid);
+  const locked=new Set(fixed.map(f=>f.split(":")[0]));
+  return [...new Set([...fixed,...(Array.isArray(filters)?filters:[]).filter(f=>valid(f)&&!locked.has(f.split(":")[0]))])];
 }
 export const normalizeSearch = textKey;
 export function searchRelevance(query,title,secondary=""){
   const q=normalizeSearch(query),t=normalizeSearch(title),s=normalizeSearch(secondary);
   if(!q)return -1;
   if(t===q)return 0;
+  // Short queries match complete words or word prefixes, not arbitrary infixes.
+  const tokens=[...new Set(q.split(" "))], titleWords=t.split(" "), allWords=(t+" "+s).split(" ");
+  const match=(word,list)=>list.some(v=>v===word||(word.length>=2&&v.startsWith(word)));
   if(t.startsWith(q))return 1;
-  if(t.includes(q))return 2;
-  const tokens=q.split(" ");
-  if(tokens.every(x=>t.includes(x)))return 3;
-  if(tokens.every(x=>(t+" "+s).includes(x)))return 4;
+  if(q.length>=3&&t.includes(q))return 2;
+  if(tokens.every(x=>match(x,titleWords)))return 3;
+  if(tokens.every(x=>match(x,allWords)))return 4;
   return fuzzyTitle(q,t);
 }
 export function rankedRouteSearch(routes,query,limit=8,spoilers=false){
@@ -74,14 +77,40 @@ export function rankedRouteSearch(routes,query,limit=8,spoilers=false){
 }
 export async function collectCatalogue(fetchPage,category){
   const first=await fetchPage(1);
-  if(!Array.isArray(first?.items))throw Error("Invalid catalogue response");
+  if(!Array.isArray(first?.items)||(first.page!=null&&Number(first.page)!==1))throw Error("Invalid catalogue response");
   const pages=positiveInt(first.pages,1,10000);
   if(first.pages>10000)throw Error("Catalogue page count exceeds safety limit");
   // Batch requests to avoid flooding the browser or provider.
   const result=[...first.items];
   for(let i=2;i<=pages;i+=4){
     const batch=await Promise.all(Array.from({length:Math.min(4,pages-i+1)},(_,k)=>fetchPage(i+k)));
-    for(const page of batch){if(!Array.isArray(page?.items))throw Error("Invalid catalogue page");result.push(...page.items);}
+    for(const [offset,page] of batch.entries()){
+      if(!Array.isArray(page?.items))throw Error("Invalid catalogue page");
+      if(page.page!=null&&Number(page.page)!==i+offset)throw Error("Catalogue returned an unexpected page");
+      if(page.pages!=null&&Number(page.pages)!==pages)throw Error("Catalogue changed during collection; retry");
+      result.push(...page.items);
+    }
   }
   return uniqueEntries(result,category);
+}
+
+/** Unknown numeric values always sort last, including descending sorts. */
+export function compareKnown(a,b,direction=1,numeric=false){
+  const known=v=>numeric?typeof v==="number"&&Number.isFinite(v):typeof v==="string"&&v.trim().length>0;
+  const ak=known(a),bk=known(b);
+  if(ak!==bk)return ak?-1:1;
+  if(!ak)return 0;
+  return direction*(numeric?(a-b):a.localeCompare(b,undefined,{numeric:true,sensitivity:"base"}));
+}
+/** Related dossiers require actual shared facets, with more specific matches first. */
+export function relatedDossiers(entry,rows,spoilers=false,limit=8){
+  if(!entry||(!spoilers&&(entry.spoiler||entry.masked)))return [];
+  const weights={class:5,type:5,chapter:5,category:4,grade:2,region:3,genre:4,group:4,source:1,manufacturer:4,area:3,collection:5,role:3};
+  return uniqueEntries(rows,entry.category).filter(e=>e.slug!==entry.slug&&(spoilers||(!e.spoiler&&!e.masked)))
+    .map(e=>({e,score:Object.entries(weights).reduce((sum,[key,w])=>{
+      const v=entry.facets?.[key];
+      return sum+(typeof v==="string"&&v.trim()&&!/^(unknown|not documented|n\/a|—)$/i.test(v)&&e.facets?.[key]===v?w:0);
+    },0)})).filter(x=>x.score>0)
+    .sort((a,b)=>b.score-a.score||String(a.e.name||"").localeCompare(String(b.e.name||""))||a.e.slug.localeCompare(b.e.slug))
+    .slice(0,limit).map(x=>x.e);
 }
