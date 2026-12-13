@@ -31,7 +31,7 @@ class CreatorReferenceEditingTests(unittest.TestCase):
         self.assertIn("Material Symbols", str(data))
         self.assertIn("https://www.apache.org/licenses/LICENSE-2.0", str(data))
         phone = sitemap.load_page(self.routes["/guides/phone-apps"])
-        self.assertEqual(len(phone["sections"]), 8)
+        self.assertEqual(len(phone["sections"]), 9)
         symptoms = next(s for s in phone["sections"] if s["heading"].startswith("All apps say unavailable"))
         self.assertEqual(symptoms["status"], "official")
         self.assertIn("November 30", symptoms["body"][0])
