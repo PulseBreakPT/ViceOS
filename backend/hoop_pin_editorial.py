@@ -78,8 +78,21 @@ def restore_hoop_challenge_prose(dossiers, authored_records):
         if block["t"] != "p" or block.get("claim_source", {}).get("url") != source_url:
             raise ValueError(f"Unverified challenge source: {slug}")
         source = block["claim_source"]
+        sources = [source]
+        if slug == "basketball-rookie":
+            title = "Use the Salton–Tequesta courts if you are in Vice City"
+            extra = [s for s in original.get("sections", []) if s["title"] == title]
+            if len(extra) != 1 or len(extra[0]["blocks"]) != 1:
+                raise ValueError(f"Missing reviewed challenge section: {title}")
+            note = extra[0]["blocks"][0]
+            backing = note.get("claim_source", {})
+            if (note["t"] != "p" or backing.get("status") != "reported"
+                    or backing.get("url") != "https://www.powerpyx.com/gta-6-all-challenges-guide/"):
+                raise ValueError(f"Unverified challenge source: {title}")
+            sections.extend(extra)
+            sources.append(backing)
         dossiers.setdefault(key, {
             "key": key[0], "slug": slug, "name": name, "status": "community",
             "checked": source["checked"], "source": source, "sections": sections,
-            "sources": [source], "metrics": [],
+            "sources": sources, "metrics": [],
         })

@@ -158,6 +158,117 @@ ROOFTOP_GUIDES = {'skyscrapers': {'sources': [{'name': 'Recorded Skyscrapers rou
                                     'spoiler': False}]}}
 
 
+SPORT_GUIDES = {'golf-rookie': {'sources': [{'name': 'Gtamen · Sports challenge video description',
+                              'url': 'https://www.youtube.com/watch?v=BkCSkWommhU',
+                              'locus': 'Golf Rookie segment description at 00:25',
+                              'checked': '2026-12-13',
+                              'status': 'reported'}],
+                 'sections': [{'title': 'Use the challenge timer and scorecard',
+                               'blocks': [{'t': 'p',
+                                           'text': 'Play the full 18-hole option and check the running score '
+                                                   'against par. Gtamen’s video description gives a time below '
+                                                   '30 minutes and a score of three under par or better. '
+                                                   'PowerPyx’s written guide is internally inconsistent on the '
+                                                   'timer, so use the named in-game challenge as the final '
+                                                   'check.',
+                                           'claim_source': {'name': 'Gtamen · Sports challenge video '
+                                                                    'description',
+                                                            'url': 'https://www.youtube.com/watch?v=BkCSkWommhU',
+                                                            'locus': 'Golf Rookie segment description at 00:25',
+                                                            'checked': '2026-12-13',
+                                                            'status': 'reported'}}],
+                               'spoiler': False}]},
+ 'pool-streak': {'sources': [{'name': 'Magic Game World · Three-venue route',
+                              'url': 'https://www.magicgameworld.com/gta-6-pool-streak-guide-win-at-three-different-bars-in-one-day/',
+                              'locus': 'Delights, Kowaachobee and The Thirsty Wolf',
+                              'checked': '2026-12-13',
+                              'status': 'reported'}],
+                 'sections': [{'title': 'Check the access-limited stop first',
+                               'blocks': [{'t': 'p',
+                                           'text': 'One reported route starts at Delights Cabaret, then uses '
+                                                   'Kowaachobee Cafe & Bar and The Thirsty Wolf. Only commit '
+                                                   'to that run if Delights is open and the opponents are '
+                                                   'available. If it is closed, line up a substitute such as '
+                                                   'Skeeter’s before the first match; this is a route '
+                                                   'suggestion, not a promise that those opponents will be '
+                                                   'there.',
+                                           'claim_source': {'name': 'Magic Game World · Three-venue route',
+                                                            'url': 'https://www.magicgameworld.com/gta-6-pool-streak-guide-win-at-three-different-bars-in-one-day/',
+                                                            'locus': 'Delights, Kowaachobee and The Thirsty '
+                                                                     'Wolf',
+                                                            'checked': '2026-12-13',
+                                                            'status': 'reported'}}],
+                               'spoiler': False}]}}
+
+SPORT_GUIDES['8-ball-break'] = {'sources': [{'name': 'HarryNinetyFour · 8-Ball Break gameplay description',
+              'url': 'https://www.youtube.com/watch?v=jf_G-C9K5kw',
+              'locus': 'Move Cue Ball alignment and opening-shot win',
+              'checked': '2026-12-13',
+              'status': 'reported'}],
+ 'sections': [{'title': 'Set up a side break and confirm the win',
+               'spoiler': False,
+               'blocks': [{'t': 'p',
+                           'text': 'On a fresh rack, try the setup described by HarryNinetyFour: '
+                                   'move the cue ball toward one long side of the table, leave a '
+                                   'small gap from the rail, and aim at the second ball on that '
+                                   'side instead of the tip of the triangle. Take the break at '
+                                   'full power as in that method. If the 8-ball drops, check that '
+                                   'the game awards the win and marks the challenge complete. This '
+                                   'is a reported setup, not a guaranteed result.',
+                           'claim_source': {'name': 'HarryNinetyFour · 8-Ball Break gameplay '
+                                                    'description',
+                                            'url': 'https://www.youtube.com/watch?v=jf_G-C9K5kw',
+                                            'locus': 'Move Cue Ball alignment and opening-shot win',
+                                            'checked': '2026-12-13',
+                                            'status': 'reported'}}]}]}
+
+_SPORT_BASKETBALL_STREAK = {
+    "name": "PowerPyx · Challenge walkthrough", "url": GUIDE,
+    "locus": "Sports 3", "checked": "2026-12-10", "status": "reported",
+}
+_SPORT_TRIPLE_BANK = {
+    "name": "Vice Keys · Triple Bank clip analysis",
+    "url": "https://getvicekeys.com/guides/gta-6-8-ball-break-triple-bank-pool",
+    "locus": "RSP clip, 00:05 setup and 00:13 challenge update",
+    "checked": "2026-12-13", "status": "reported",
+}
+SPORT_GUIDES.update({
+    "basketball-streak": {
+        "sources": [],
+        "sections": [{
+            "title": "Repeat the same aim and release cue",
+            "spoiler": False,
+            "blocks": [{
+                "t": "p",
+                "text": "PowerPyx uses the marked free-throw area as the starting spot "
+                        "and the centre of the backboard square as the aim point. Watch "
+                        "the shot meter and release as the moving ring reaches the middle "
+                        "of the pink band. Use the same spot and aim after each rebound "
+                        "rather than adjusting both during the timed streak.",
+                "claim_source": _SPORT_BASKETBALL_STREAK,
+            }],
+        }],
+    },
+    "triple-bank": {
+        "sources": [_SPORT_TRIPLE_BANK],
+        "sections": [{
+            "title": "Wait for an assigned ball group, then check the award",
+            "spoiler": False,
+            "blocks": [{
+                "t": "p",
+                "text": "After the table assigns solids or stripes, try the bank on a legal "
+                        "target from your group. Vice Keys points to a recorded shot from "
+                        "near a corner that credits the challenge before the match ends. "
+                        "Check the Triple Bank card after the pot instead of assuming you "
+                        "must win the rack. The cited open-table attempt does not establish "
+                        "whether an unassigned group can earn credit.",
+                "claim_source": _SPORT_TRIPLE_BANK,
+            }],
+        }],
+    },
+})
+
+
 def stage_challenge_guides(dossiers, rows=None):
     rows = json.loads(DATA.read_text(encoding="utf-8")) if rows is None else rows
     pending = {}
@@ -189,7 +300,7 @@ def stage_challenge_guides(dossiers, rows=None):
                         "metrics":[], "sources":[claim] + ([other] if other_url != GUIDE else []),
                         "sections":[{"title":row["title"], "blocks":blocks,
                                      "spoiler":False}]}
-    for slug, extension in ROOFTOP_GUIDES.items():
+    for slug, extension in (ROOFTOP_GUIDES | SPORT_GUIDES).items():
         key = ("challenges", slug)
         record = pending.get(key)
         if record:

@@ -62,5 +62,10 @@ class HoopPinEditorialTests(unittest.TestCase):
             self.assertNotIn("summary", entry)
             self.assertNotIn("entity", entry)
             self.assertNotIn("gtatown.com", json.dumps(entry))
-            self.assertEqual(len(entry["sections"]), 1)
-            self.assertEqual(entry["sections"], authored[key]["sections"][-1:])
+            count = 2 if key[1] == "basketball-rookie" else 1
+            self.assertEqual(len(entry["sections"]), count)
+            self.assertEqual(entry["sections"], authored[key]["sections"][-count:])
+            if count == 2:
+                self.assertEqual(entry["sections"][0]["title"], "Three baskets at one stop")
+                self.assertIn("boundary between Salton and Tequesta", entry["sections"][1]["blocks"][0]["text"])
+                self.assertEqual(entry["sources"][-1]["url"], "https://www.powerpyx.com/gta-6-all-challenges-guide/")
