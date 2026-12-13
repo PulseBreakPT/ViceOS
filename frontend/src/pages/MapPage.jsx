@@ -592,6 +592,8 @@ export default function MapPage({ route }) {
             <button type="button" className="icon-btn icon-btn--sm" onClick={deselect} aria-label="Close pin details" data-testid="map-pin-close"><X /></button>
           </div>
           {sel.description && <p className="sm mt-3 mb-0" data-testid="map-pin-description">{sel.description}</p>}
+          {sel.edition && <p className="sm soft mt-2 mb-0">Edition: {sel.edition}</p>}
+          {sel.real_world && <p className="sm soft mt-2 mb-0"><ReferenceLink href={sel.real_world.url} target="_blank" rel="noopener noreferrer" className="credit" data-testid="map-real-world-link">{sel.real_world.name} · Google Maps</ReferenceLink> · Community match</p>}
           {sel.discovery && <div className="mt-4">
             <h3 className="d4">{sel.discovery.name}</h3>
             <p className="sm soft mt-2 mb-0" data-testid="map-pin-discovery">{sel.discovery.note}</p>
@@ -606,12 +608,12 @@ export default function MapPage({ route }) {
           <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
             {sel.source && <Credit source={sel.source} />}
             {sel.reference_source && <Credit source={sel.reference_source} />}
-            {(sel.reference_source || sel.source)?.licence_url && (
-              <ReferenceLink className="credit" href={(sel.reference_source || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</ReferenceLink>
+            {(sel.reference_source || sel.attribution || sel.source)?.licence_url && (
+              <ReferenceLink className="credit" href={(sel.reference_source || sel.attribution || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</ReferenceLink>
             )}
           </div>
-          {(sel.reference_source || sel.source)?.adaptation && (
-            <p className="xs mute mb-0 mt-1">{(sel.reference_source || sel.source).adaptation}</p>
+          {(sel.reference_source || sel.attribution || sel.source)?.adaptation && (
+            <p className="xs mute mb-0 mt-1">{(sel.reference_source || sel.attribution || sel.source).adaptation}</p>
           )}
         </section>
       )}

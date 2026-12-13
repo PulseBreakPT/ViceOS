@@ -21,6 +21,7 @@ jobs:
       - name: Validate Python and catalogue data
         run: |
           python -m compileall -q backend tests
+          python -m unittest discover -s tests -p test_open_map_sync.py
           python -m unittest discover -s tests -p test_sss_intelligence.py
           python -m unittest discover -s tests -p test_contextual_visuals.py
           python -m unittest discover -s tests -p test_official_media_publication.py
