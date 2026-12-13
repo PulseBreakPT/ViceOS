@@ -53,14 +53,24 @@
       "status": "official",
       "body": [
         "Use the Audio settings to change dialogue, effects and interface volume independently, or switch to mono for one speaker or earbud. Turn indicators can use a spoken cue or a tone if you prefer not to look at the minimap.",
-        "Menu narration covers most menus and audio description covers cinematic content. Rockstar lists English as the only supported language for these narration and description settings."
+        "Menu narration covers most menus and audio description covers cinematic content. Rockstar lists English as the only supported language for these narration and description settings. For hard-to-hear voices on PS5, try Audio Focus with headphones connected: Settings > Sound > Volume > Audio Focus. Select Boost Voices, start at Weak and use Audio Preview to check the volume. This changes the console’s headphone output; it is separate from GTA VI’s Dialogue slider and does not apply to TV speakers."
+      ],
+      "links": [
+        [
+          "Rockstar Support: GTA VI accessibility features",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ],
+        [
+          "PlayStation Support: PS5 Audio Focus",
+          "https://www.playstation.com/en-gb/support/hardware/audio-focus-ps5/"
+        ]
       ]
     },
     {
       "heading": "Check why in-game radio music is silent",
       "status": "official",
       "body": [
-        "Rockstar says radio stations unlock after the Gone Fishing mission. If the stations are already available but the music is silent during private play, check Pause > Settings > Audio > Mute Licensed Music. Off restores licensed music if that switch was the reason it was muted.",
+        "Rockstar says radio stations unlock after the Gone Fishing mission. If the stations are already available but the music is silent during private play, check Pause > Settings > Audio > Mute Licensed Music. Off restores licensed music if that switch was the reason it was muted. If dialogue and effects are silent too on PS5, check whether the DualSense mute button is blinking. Holding it silences console audio and the microphone, not just the radio. Press it again to restore the previous state and check the microphone setting before resuming voice chat.",
         "If you are streaming or recording for publication, Rockstar recommends leaving Mute Licensed Music on. It is separate from changing dialogue, effects or general volume, and it does not grant permission to reuse music."
       ],
       "links": [
@@ -71,6 +81,10 @@
         [
           "Rockstar Support · Muting licensed music for capture",
           "https://support.rockstargames.com/articles/3imCdEnB8z1bwQ6MNVL8Tr/muting-licensed-music-in-grand-theft-auto-vi"
+        ],
+        [
+          "PlayStation Support: PS5 sound output and microphone",
+          "https://www.playstation.com/en-gb/support/hardware/ps5-change-audio-output/"
         ]
       ]
     },
@@ -193,6 +207,14 @@
     {
       "name": "Rockstar Support: November 30 reduced vehicle damage fix",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "PlayStation Support: PS5 Audio Focus",
+      "url": "https://www.playstation.com/en-gb/support/hardware/audio-focus-ps5/"
+    },
+    {
+      "name": "PlayStation Support: PS5 sound output and microphone",
+      "url": "https://www.playstation.com/en-gb/support/hardware/ps5-change-audio-output/"
     }
   ]
 }
