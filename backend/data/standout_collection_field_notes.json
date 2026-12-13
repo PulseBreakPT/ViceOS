@@ -2306,5 +2306,395 @@
     },
     "group": "Street Racer",
     "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "ambergris-torlan",
+    "name": "Ambergris Torlan",
+    "section": {
+      "title": "Look inside the Waning Sands storage building",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the gold-coloured yacht already on a trailer inside the large Waning Sands storehouse. Search inside on land, rather than looking for a yacht out on the water.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Ambergris Torlan",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Ambergris Torlan",
+      "url": "https://gtatown.com/garage/vehicles/ambergris-torlan"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": [
+      "https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "big-shot-baller-std",
+    "name": "Big Shot Baller-STD",
+    "section": {
+      "title": "Search beyond the planted wall in Washington Beach",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the parking area partly screened by a wall and shrubs. Among the parked SUVs, look for the black Baller with gold wheels, not the pink variant in Belville.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Big Shot Baller-STD",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Big Shot Baller-STD",
+      "url": "https://gtatown.com/garage/vehicles/big-shot-baller-std"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": [
+      "https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "booty-fcr-1000",
+    "name": "Booty FCR 1000",
+    "section": {
+      "title": "Use Section A on the west side of the airport lockup",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the airport vehicle lockup, find the garage marked Section A on the building’s west side. The control beside the door opens the bay where the motorcycle was reported.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Booty FCR 1000",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Booty FCR 1000",
+      "url": "https://gtatown.com/garage/vehicles/booty-fcr-1000"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "buttermilk-comet-retro",
+    "name": "Buttermilk Comet Retro",
+    "section": {
+      "title": "Check the rear entrance to the Capri garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Capri, look for the garage with a brown access door at the rear. The playthrough identifies it by the boxes obstructing that door; this is the gold Comet variant, not a random car parked outside.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Buttermilk Comet Retro",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Buttermilk Comet Retro",
+      "url": "https://gtatown.com/garage/vehicles/buttermilk-comet-retro"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "gilded-dubsta",
+    "name": "Gilded Dubsta",
+    "section": {
+      "title": "Check the white garage on Starfish Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look inside the locked white garage of the mansion on Starfish Island. The gold Dubsta is the target here; the Red Queen has a separate pickup spot on Leaf Links.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Gilded Dubsta",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Gilded Dubsta",
+      "url": "https://gtatown.com/garage/vehicles/gilded-dubsta"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "glamor-caddy",
+    "name": "Glamor Caddy",
+    "section": {
+      "title": "Search Mount Hailes Country Club for the gold cart",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Mount Hailes Country Club in Waning Sands, look for the golf cart with the gold finish. This find belongs with the club’s small carts, not the yacht or road cars listed around Waning Sands.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Glamor Caddy",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Glamor Caddy",
+      "url": "https://gtatown.com/garage/vehicles/glamor-caddy"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "gold-rope-infernus",
+    "name": "Gold Rope Infernus",
+    "section": {
+      "title": "Check residential driveways in northern Ambrosia",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The pickup report puts the Infernus in a private driveway rather than on a public lot. Look at the houses in northern Ambrosia for the car with the gold-rope finish.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Gold Rope Infernus",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Gold Rope Infernus",
+      "url": "https://gtatown.com/garage/vehicles/gold-rope-infernus"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "gold-rush-tempesta",
+    "name": "Gold Rush Tempesta",
+    "section": {
+      "title": "Check the roadside outside Cirque de Cuisine",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Go to the restaurant entrance in Ocean Beach and check the curb immediately outside. This gold Tempesta is reported on the street, not in the district’s parking structures.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Gold Rush Tempesta",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Gold Rush Tempesta",
+      "url": "https://gtatown.com/garage/vehicles/gold-rush-tempesta"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": [
+      "https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "lustrous-toros",
+    "name": "Lustrous Toros",
+    "section": {
+      "title": "Check the southern garage on Casanova Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Search the southern part of Casanova Island for the garage containing the gold Toros. The reported spot is indoors, unlike Toros sightings that simply point to neighbourhood traffic.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Lustrous Toros",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Lustrous Toros",
+      "url": "https://gtatown.com/garage/vehicles/lustrous-toros"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "nugget-boomazoom",
+    "name": "Nugget Boomazoom",
+    "section": {
+      "title": "Look at the mansion entrance on Catalan Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for a small gold scooter by the front entrance of the mansion on Catalan Island. Check the doorstep area first rather than searching street parking for a full-size vehicle.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Nugget Boomazoom",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Nugget Boomazoom",
+      "url": "https://gtatown.com/garage/vehicles/nugget-boomazoom"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "pink-sunset-baller",
+    "name": "Pink Sunset Baller",
+    "section": {
+      "title": "Look in a south Belville garage for the pink SUV",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Search the garages in southern Belville for the pink Baller. The paint colour and indoor spot distinguish this variant from the black Big Shot farther away in Washington Beach.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Pink Sunset Baller",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Pink Sunset Baller",
+      "url": "https://gtatown.com/garage/vehicles/pink-sunset-baller"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "red-queen-dubsta",
+    "name": "Red Queen Dubsta",
+    "section": {
+      "title": "Check the west-side garage of the Leaf Links mansion",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the mansion on Leaf Links as the reference and check the garage on its west side. The location distinguishes the Red Queen from the Gilded Dubsta on Starfish Island.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Red Queen Dubsta",
+            "status": "reported",
+            "checked": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Red Queen Dubsta",
+      "url": "https://gtatown.com/garage/vehicles/red-queen-dubsta"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": [
+      "https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "gold-scarab-windsor",
+    "name": "Gold Scarab Windsor",
+    "section": {
+      "title": "Look for the garage on the right of the long drive",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "On the mansion-lined coast between Waning Sands and Vice Beach, use the estate with the long driveway. The Windsor is inside the garage on the right as you head up the drive. PowerPyx lists the spot under southern Vinewood Beach; use the estate and garage to distinguish it from the Paragon parked outdoors.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Gold Scarab Windsor",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Gold Scarab Windsor",
+      "url": "https://gtatown.com/garage/vehicles/gold-scarab-windsor"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": [
+      "https://insider-gaming.com/how-to-find-the-buckingham-gold-scarab-windsor-in-gta-6/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "queen-bee-paragon",
+    "name": "Queen Bee Paragon",
+    "section": {
+      "title": "Use the tennis court to find the outdoor parking spot",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the estate with a tennis court on the same coastal stretch, between Waning Sands and Vice Beach. From the court, the steps on its left lead towards the outdoor parking spot. PowerPyx files it under southern Vinewood Beach; unlike the nearby Windsor, this one is outside the mansion.",
+          "claim_source": {
+            "name": "PowerPyx · Blinged Up playthrough",
+            "url": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+            "locus": "Queen Bee Paragon",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Queen Bee Paragon",
+      "url": "https://gtatown.com/garage/vehicles/queen-bee-paragon"
+    },
+    "group": "Blinged Up",
+    "corroborating_sources": [
+      "https://insider-gaming.com/how-to-find-the-ascot-queen-bee-paragon-in-gta-6/"
+    ]
   }
 ]

@@ -7,6 +7,7 @@ DATA = Path(__file__).parent / "data"
 POWERPYX = "https://www.powerpyx.com/"
 GTABASE = "https://www.gtabase.com/gta-6/vehicles/"
 SOURCES = {
+    "Blinged Up": POWERPYX + "gta-6-blinged-up-standout-vehicle-locations/",
     "Street Racer": POWERPYX + "gta-6-street-racer-standout-vehicle-locations/",
     "Ripped & Shredded": POWERPYX + "gta-6-ripped-shredded-standout-vehicle-locations/",
     "Hot Rods": POWERPYX + "gta-6-hot-rods-standout-vehicle-locations/",
@@ -22,6 +23,13 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 SUPPORT = {
+    "gold-scarab-windsor": {"https://insider-gaming.com/how-to-find-the-buckingham-gold-scarab-windsor-in-gta-6/": "Insider Gaming · In-game location screenshots"},
+    "queen-bee-paragon": {"https://insider-gaming.com/how-to-find-the-ascot-queen-bee-paragon-in-gta-6/": "Insider Gaming · In-game location screenshots"},
+    "ambergris-torlan": {"https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up": "MapPulse · Blinged Up area cross-check"},
+    "big-shot-baller-std": {"https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up": "MapPulse · Blinged Up area cross-check"},
+    "gold-rush-tempesta": {"https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up": "MapPulse · Blinged Up area cross-check"},
+    "red-queen-dubsta": {"https://mappulse.gg/gta-6/standout-vehicles/sets/blinged-up": "MapPulse · Blinged Up area cross-check"},
+
     "bloodless-jugular": {"https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/": "PC Gamer · North Belville garage cross-check"},
     "pixel-elegy": {"https://gtatown.com/garage/vehicles/pixel-elegy": "GTA Town · Capri container cross-check"},
     "atlantic-volatus": {"https://gtatown.com/garage/vehicles/atlantic-volatus": "GTA Town · Airport variant cross-check"},
