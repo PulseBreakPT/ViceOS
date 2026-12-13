@@ -7,6 +7,7 @@ DATA = Path(__file__).parent / "data"
 POWERPYX = "https://www.powerpyx.com/"
 GTABASE = "https://www.gtabase.com/gta-6/vehicles/"
 SOURCES = {
+    "Race Bikes": POWERPYX + "gta-6-race-bikes-standout-vehicle-locations/",
     "Topper": POWERPYX + "gta-6-topper-standout-vehicle-locations/",
     "Girlypop": POWERPYX + "gta-6-girlypop-standout-vehicle-locations/",
     "Blinged Up": POWERPYX + "gta-6-blinged-up-standout-vehicle-locations/",
@@ -24,7 +25,21 @@ SOURCES = {
 }
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
+LOCATION_OVERRIDES = {
+    "rampant-stallion": RAMPANT_SOURCE,
+    "cereza-manana": CEREZA_SOURCE,
+    "cotton-candy-devanity": "https://gtatown.com/locations/girlypop-cotton-candy-devanity-waning-sands",
+    "glitterbomb-apoc": "https://gamersocialclub.ca/2026/11/30/grand-theft-auto-vi-where-to-find-the-ubermacht-glitterbomb-apoc/",
+    "pink-champagne-caddy": "https://vicehustle.com/vehicles/maibatsu-pink-champagne-caddy/",
+    "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
+}
 SUPPORT = {
+    "royal-sanchez": {"https://leonidamotorclub.com/gta-6/cars/royal-sanchez/": "Leonida Motor Club · North Mariana gameplay location"},
+    "smokescreen-carbon-rs": {"https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles": "Mobalytics · Construction site cross-check"},
+    "cotton-candy-devanity": {"https://leonidamotorclub.com/gta-6/cars/cotton-candy-devanity/": "Leonida Motor Club · Estate and livery cross-check"},
+    "glitterbomb-apoc": {"https://www.gtabase.com/gta-6/vehicles/glitterbomb-apoc": "GTABase · Belville variant cross-check"},
+    "pink-champagne-caddy": {"https://gtatown.com/garage/vehicles/pink-champagne-caddy": "GTA Town · Waning Sands neighborhood cross-check"},
+    "shes-all-that-blista": {"https://gtaafterdark.com/guides/standout-vehicle-132/": "GTA After Dark · Beauty shop and livery cross-check"},
     "pussycat-mammatus": {"https://gtatown.com/locations/girlypop-pussycat-mammatus-hangar-airstrip": "GTA Town · Exact hangar location cross-check"},
     "gold-scarab-windsor": {"https://insider-gaming.com/how-to-find-the-buckingham-gold-scarab-windsor-in-gta-6/": "Insider Gaming · In-game location screenshots"},
     "queen-bee-paragon": {"https://insider-gaming.com/how-to-find-the-ascot-queen-bee-paragon-in-gta-6/": "Insider Gaming · In-game location screenshots"},
@@ -69,7 +84,7 @@ def append_notes(dossiers, rows=None):
         section = row["section"]
         block, = section["blocks"]
         claim = block["claim_source"]
-        location_reference = {"rampant-stallion": RAMPANT_SOURCE, "cereza-manana": CEREZA_SOURCE}.get(slug, SOURCES.get(group))
+        location_reference = LOCATION_OVERRIDES.get(slug, SOURCES.get(group))
         allowed = SUPPORT.get(slug, {})
         references = row["corroborating_sources"]
         if (row["key"] != "vehicles" or slug in seen or not entity or group not in SOURCES

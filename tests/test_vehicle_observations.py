@@ -59,7 +59,7 @@ class VehicleObservationTests(unittest.TestCase):
 
 class StandoutCollectionFieldNotesTest(unittest.TestCase):
     def test_collection_adds_individual_notes_without_erasing_sightings(self):
-        from standout_collection_field_notes import SOURCES, RAMPANT_SOURCE, CEREZA_SOURCE, append_notes
+        from standout_collection_field_notes import SOURCES, RAMPANT_SOURCE, CEREZA_SOURCE, LOCATION_OVERRIDES, SUPPORT, append_notes
         from vehicle_observations import add_vehicle_profiles
 
         dossiers = {}
@@ -69,17 +69,27 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         dossiers["vehicles/bloodbath-phoenix"]["gallery"] = [{"src": "/keep.webp"}]
         append_notes(dossiers)
         append_notes(dossiers)
-        allowed = {*SOURCES.values(), RAMPANT_SOURCE, CEREZA_SOURCE}
+        allowed = {*SOURCES.values(), *LOCATION_OVERRIDES.values()}
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 115)
-        for group, count in (("Topper", 6), ("Girlypop", 11)):
+        self.assertEqual(len(actual), 125)
+        for group, count in (("Topper", 6), ("Girlypop", 11), ("Race Bikes", 6)):
             self.assertEqual(sum(any(
                 b.get("claim_source", {}).get("url") == SOURCES[group]
                 for sec in row["sections"] for b in sec["blocks"])
                 for row in dossiers.values()), count)
+        for slug in ("cotton-candy-devanity","glitterbomb-apoc","pink-champagne-caddy","shes-all-that-blista"):
+            record = dossiers["vehicles/" + slug]
+            matches = [b for sec in record["sections"] for b in sec["blocks"]
+                       if b.get("claim_source", {}).get("url") == LOCATION_OVERRIDES[slug]]
+            self.assertEqual(len(matches), 1)
+            self.assertEqual(matches[0]["claim_source"]["status"], "reported")
+            refs = [src["url"] for src in record["sources"]]
+            self.assertTrue(all(refs.count(url) == 1 for url in SUPPORT[slug]))
         self.assertNotIn("vehicles/vanessas-growler", actual)
+        for slug in ("highwayman-sanchez", "kds-sfb-1000", "memorial-sanchez", "tropical-manchez", "crushed-velvet-double-t"):
+            self.assertNotIn("vehicles/" + slug, actual)
         street = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Street Racer"]
             for s in row["sections"] for b in s["blocks"])}
@@ -115,10 +125,11 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
 
     def test_rejects_unknown_source_before_mutating(self):
         import json
-        from standout_collection_field_notes import DATA, append_notes
-        rows = json.loads((DATA / "standout_collection_field_notes.json").read_text())
-        rows[-1]["section"]["blocks"][0]["claim_source"]["url"] = "https://example.com/unknown"
-        dossiers = {}
-        with self.assertRaises(ValueError):
-            append_notes(dossiers, rows)
-        self.assertEqual(dossiers, {})
+        from standout_collection_field_notes import DATA, LOCATION_OVERRIDES, append_notes
+        for bad_url in ("https://example.com/unknown", LOCATION_OVERRIDES["glitterbomb-apoc"]):
+            rows = json.loads((DATA / "standout_collection_field_notes.json").read_text())
+            rows[-1]["section"]["blocks"][0]["claim_source"]["url"] = bad_url
+            dossiers = {}
+            with self.assertRaises(ValueError):
+                append_notes(dossiers, rows)
+            self.assertEqual(dossiers, {})

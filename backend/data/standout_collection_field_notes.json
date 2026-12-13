@@ -3157,5 +3157,287 @@
     },
     "group": "Girlypop",
     "corroborating_sources": []
-  }
+  },
+    {
+      "key": "vehicles",
+      "slug": "cotton-candy-devanity",
+      "name": "Cotton Candy Devanity",
+      "section": {
+        "title": "Look in the waterfront estate’s flamingo garage",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "On the Waning Sands coast, look for the garage of a large gated waterfront property. Inside, look for the two-tone pink-and-white Albany with tall rear fins. This is the estate garage pickup, not the nearby Queen Bee Paragon parked outdoors.",
+            "claim_source": {
+              "name": "GTA Town · Location with attributed gameplay",
+              "url": "https://gtatown.com/locations/girlypop-cotton-candy-devanity-waning-sands",
+              "locus": "Cotton Candy Devanity",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Cotton Candy Devanity",
+        "url": "https://gtatown.com/garage/vehicles/cotton-candy-devanity"
+      },
+      "group": "Girlypop",
+      "corroborating_sources": [
+        "https://leonidamotorclub.com/gta-6/cars/cotton-candy-devanity/"
+      ]
+    },
+    {
+      "key": "vehicles",
+      "slug": "glitterbomb-apoc",
+      "name": "Glitterbomb APOC",
+      "section": {
+        "title": "Check the residential garage in Belville",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "In Belville, look for the sparkly pink APOC inside the residential garage shown in the location guide, rather than among the cars parked on the street. The guide shows the approach to the house and the car inside the garage.",
+            "claim_source": {
+              "name": "Gamer Social Club · In-game location guide",
+              "url": "https://gamersocialclub.ca/2026/11/30/grand-theft-auto-vi-where-to-find-the-ubermacht-glitterbomb-apoc/",
+              "locus": "Glitterbomb APOC",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Glitterbomb APOC",
+        "url": "https://gtatown.com/garage/vehicles/glitterbomb-apoc"
+      },
+      "group": "Girlypop",
+      "corroborating_sources": [
+        "https://www.gtabase.com/gta-6/vehicles/glitterbomb-apoc"
+      ]
+    },
+    {
+      "key": "vehicles",
+      "slug": "pink-champagne-caddy",
+      "name": "Pink Champagne Caddy",
+      "section": {
+        "title": "Check the curbside parking bays on Mamey Circle",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "In Waning Sands, check the residential stretch of Mamey Circle for the pink golf cart. Vice Hustle documents one roadside-bay sighting there on PS5. Treat it as a place to check, not a guarantee that it will be parked in that bay on every visit.",
+            "claim_source": {
+              "name": "Vice Hustle · PS5 gameplay evidence",
+              "url": "https://vicehustle.com/vehicles/maibatsu-pink-champagne-caddy/",
+              "locus": "Pink Champagne Caddy",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Pink Champagne Caddy",
+        "url": "https://gtatown.com/garage/vehicles/pink-champagne-caddy"
+      },
+      "group": "Girlypop",
+      "corroborating_sources": [
+        "https://gtatown.com/garage/vehicles/pink-champagne-caddy"
+      ]
+    },
+    {
+      "key": "vehicles",
+      "slug": "shes-all-that-blista",
+      "name": "She's All That Blista",
+      "section": {
+        "title": "Look outside Port Gellhorn’s beauty supply shop",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Check the parking area in front of the Port Gellhorn beauty supply shop. Look for the pink hatchback with eyelashes over its headlights and lips on the front: those details separate this Girlypop entry from a standard Blista.",
+            "claim_source": {
+              "name": "GTA Town · Location with attributed gameplay",
+              "url": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
+              "locus": "She's All That Blista",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "She's All That Blista",
+        "url": "https://gtatown.com/garage/vehicles/shes-all-that-blista"
+      },
+      "group": "Girlypop",
+      "corroborating_sources": [
+        "https://gtaafterdark.com/guides/standout-vehicle-132/"
+      ]
+    },
+    {
+      "key": "vehicles",
+      "slug": "burnished-alvino",
+      "name": "Burnished Alvino",
+      "section": {
+        "title": "Check the open garage left of the mansion entrance",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "On Starfish Island, look for the open garage to the left of the mansion’s entrance. The Burnished Alvino is the purple bike reported inside; check the model name before treating another Alvino as the collection pickup.",
+            "claim_source": {
+              "name": "PowerPyx · Race Bikes playthrough",
+              "url": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+              "locus": "Burnished Alvino",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Burnished Alvino",
+        "url": "https://gtatown.com/garage/vehicles/burnished-alvino"
+      },
+      "group": "Race Bikes",
+      "corroborating_sources": []
+    },
+    {
+      "key": "vehicles",
+      "slug": "emilios-lectro",
+      "name": "Emilio's Lectro",
+      "section": {
+        "title": "Go behind the Rockridge gas station",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Look for the garage behind the Rockridge gas station. PowerPyx gives two ways to spot the same garage: the red door behind the station, or the inside of the shop leading through to it.",
+            "claim_source": {
+              "name": "PowerPyx · Race Bikes playthrough",
+              "url": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+              "locus": "Emilio's Lectro",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Emilio's Lectro",
+        "url": "https://gtatown.com/garage/vehicles/emilios-lectro"
+      },
+      "group": "Race Bikes",
+      "corroborating_sources": []
+    },
+    {
+      "key": "vehicles",
+      "slug": "pacific-manchez",
+      "name": "Pacific Manchez",
+      "section": {
+        "title": "Use the garage attached to the South Kelly shop",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "In South Kelly County, look for the bike in the garage attached to a gas station and convenience store. The guide reached the garage through the shop, so do not limit your search to the pumps or roadside.",
+            "claim_source": {
+              "name": "PowerPyx · Race Bikes playthrough",
+              "url": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+              "locus": "Pacific Manchez",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Pacific Manchez",
+        "url": "https://gtatown.com/garage/vehicles/pacific-manchez"
+      },
+      "group": "Race Bikes",
+      "corroborating_sources": []
+    },
+    {
+      "key": "vehicles",
+      "slug": "pharaoh-sanchez",
+      "name": "Pharaoh Sanchez",
+      "section": {
+        "title": "Look at the house south of the Wild Hog Point airstrip",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Use the Wild Hog Point airstrip as your landmark. PowerPyx saw the Pharaoh Sanchez outside a house to the south, rather than at an airfield building.",
+            "claim_source": {
+              "name": "PowerPyx · Race Bikes playthrough",
+              "url": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+              "locus": "Pharaoh Sanchez",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Pharaoh Sanchez",
+        "url": "https://gtatown.com/garage/vehicles/pharaoh-sanchez"
+      },
+      "group": "Race Bikes",
+      "corroborating_sources": []
+    },
+    {
+      "key": "vehicles",
+      "slug": "royal-sanchez",
+      "name": "Royal Sanchez",
+      "section": {
+        "title": "Check the container beside the ruined building in North Mariana",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Look beside the ruined building in North Mariana County for the container holding the Royal Sanchez. Guides describe the container colour differently, so use the building as the landmark rather than relying on its paint.",
+            "claim_source": {
+              "name": "PowerPyx · Race Bikes playthrough",
+              "url": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+              "locus": "Royal Sanchez",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Royal Sanchez",
+        "url": "https://gtatown.com/garage/vehicles/royal-sanchez"
+      },
+      "group": "Race Bikes",
+      "corroborating_sources": [
+        "https://leonidamotorclub.com/gta-6/cars/royal-sanchez/"
+      ]
+    },
+    {
+      "key": "vehicles",
+      "slug": "smokescreen-carbon-rs",
+      "name": "Smokescreen Carbon RS",
+      "section": {
+        "title": "Locate the blocked yellow container east of Port Gellhorn",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Use the construction site on the east side of Port Gellhorn, not its raceway. The yellow SCOOP container holding the bike has an obstructed entrance in the reported pickup. Check the in-game access prompts at the site.",
+            "claim_source": {
+              "name": "PowerPyx · Race Bikes playthrough",
+              "url": "https://www.powerpyx.com/gta-6-race-bikes-standout-vehicle-locations/",
+              "locus": "Smokescreen Carbon RS",
+              "status": "reported",
+              "checked": "2026-12-13"
+            }
+          }
+        ]
+      },
+      "identity": {
+        "name": "Smokescreen Carbon RS",
+        "url": "https://gtatown.com/garage/vehicles/smokescreen-carbon-rs"
+      },
+      "group": "Race Bikes",
+      "corroborating_sources": [
+        "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles"
+      ]
+    }
 ]
