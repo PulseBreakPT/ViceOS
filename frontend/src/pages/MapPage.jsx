@@ -608,12 +608,12 @@ export default function MapPage({ route }) {
           <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
             {sel.source && <Credit source={sel.source} />}
             {sel.reference_source && <Credit source={sel.reference_source} />}
-            {(sel.reference_source || sel.source)?.licence_url && (
-              <ReferenceLink className="credit" href={(sel.reference_source || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</ReferenceLink>
+            {(sel.reference_source || sel.attribution || sel.source)?.licence_url && (
+              <ReferenceLink className="credit" href={(sel.reference_source || sel.attribution || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</ReferenceLink>
             )}
           </div>
-          {(sel.reference_source || sel.source)?.adaptation && (
-            <p className="xs mute mb-0 mt-1">{(sel.reference_source || sel.source).adaptation}</p>
+          {(sel.reference_source || sel.attribution || sel.source)?.adaptation && (
+            <p className="xs mute mb-0 mt-1">{(sel.reference_source || sel.attribution || sel.source).adaptation}</p>
           )}
         </section>
       )}

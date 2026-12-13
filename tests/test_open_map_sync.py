@@ -13,6 +13,23 @@ def snapshot(rows):
     return {"locations": rows, "places": [], "categories": {"kinds": [{"key":"shop"}, {"key":"other"}]}}
 
 class OpenMapSyncTests(unittest.TestCase):
+    def test_overlay_preserves_reviewed_clothing_source_identity(self):
+        from catalog import base_entities
+        from clothing_display import restore
+
+        base, pins, *_ = base_entities(include_legacy=False)
+        records = {}
+        restored = restore(records, base)
+        self.assertIn("aline-s-thrift-store-clothing-068", restored)
+        self.assertIn(("clothing", "donnie-s-aviators-clothing-077"), records)
+        entry = next(row for row in base if row["slug"] == "aline-s-thrift-store-clothing-068")
+        pin = next(row for row in pins if row["id"] == entry["map"]["pin"])
+        cc_by = "https://creativecommons.org/licenses/by/4.0/"
+        self.assertEqual(entry["map"]["attribution"]["licence_url"], cc_by)
+        self.assertEqual(pin["attribution"]["licence_url"], cc_by)
+        self.assertNotIn("licence_url", entry["source"])
+        self.assertEqual(pin["source"], entry["source"])
+
     def test_preserve_id_and_add_without_media(self):
         old = snapshot([pin("old", "Shop")])
         new = snapshot([pin("new", "Shop"), pin("second", "New shop", 50, screenshot="screenshots/a.webp")])

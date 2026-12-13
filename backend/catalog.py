@@ -8,7 +8,9 @@ import records
 
 DATA = Path(__file__).parent / "data"
 SRC_RS = {"name": "Rockstar Games", "url": "https://www.rockstargames.com/VI", "licence": "Official"}
-SRC_OGM = {"name": "Open GTA 6 Map", "url": "https://github.com/fbritoferreira/gta6", "licence": "CC BY 4.0", "licence_url": "https://creativecommons.org/licenses/by/4.0/", "adaptation": "Map data adapted by ViceOS; community identities and legacy layers retained."}
+# Persisted map dossiers compare this record exactly. Extended attribution lives in docs/open-map-sync.md.
+SRC_OGM = {"name": "Open GTA 6 Map", "url": "https://github.com/fbritoferreira/gta6", "licence": "CC BY 4.0"}
+OGM_ATTRIBUTION = {"licence_url": "https://creativecommons.org/licenses/by/4.0/", "adaptation": "Map data adapted by ViceOS; community identities and legacy layers retained."}
 GT_FILES = ["vehicles", "weapons", "cheats", "trophies", "missions", "challenges"]
 OGM_FILES = ["locations", "places", "categories"]
 OTHER_GROUPS = {"Yellow Loot Box": "Collectibles", "Scoop Container": "Collectibles", "Easter Egg": "Secrets", "Doubloon": "Collectibles",
@@ -170,14 +172,14 @@ def map_entities(raw):
                 kinds[kind] = {"key": kind, "name": typ, "colour": OTHER_COLOURS[len(kinds) % len(OTHER_COLOURS)], "group": OTHER_GROUPS.get(typ, "Other"), "count": 0}
         kinds[kind]["count"] += 1
         pin = {"id": loc["id"], "kind": kind, "type": typ, "name": name, "x": loc["x"], "y": loc["y"], "description": desc,
-               "area": loc.get("area"), "source": SRC_OGM}
+               "area": loc.get("area"), "source": SRC_OGM, "attribution": OGM_ATTRIBUTION}
         match = real_world(loc)
         if match:
             pin["real_world"] = match
         if loc.get("edition"):
             pin["edition"] = loc["edition"]
         pins.append(pin)
-        common = dict(map={"x": loc["x"], "y": loc["y"], "pin": loc["id"], **({"real_world": match} if match else {})}, source=SRC_OGM)
+        common = dict(map={"x": loc["x"], "y": loc["y"], "pin": loc["id"], "attribution": OGM_ATTRIBUTION, **({"real_world": match} if match else {})}, source=SRC_OGM)
         slug = f"{slugify(name)[:60]}-{slugify(loc['id'])}"
         area = loc.get("area")
         if loc["kind"] == "shop" and typ not in ("ATM", "EV charger"):
@@ -216,11 +218,11 @@ def map_entities(raw):
         kname = kinds[p["kind"]]["name"]
         pid = f"place-{p['id']}"
         pins.append({"id": pid, "kind": p["kind"], "type": kname, "name": p["name"], "x": p["x"], "y": p["y"], "area": p.get("area"),
-                     "description": f"Real-life counterpart: {p['real_life']}" if p.get("real_life") else "", "source": SRC_OGM})
+                     "description": f"Real-life counterpart: {p['real_life']}" if p.get("real_life") else "", "source": SRC_OGM, "attribution": OGM_ATTRIBUTION})
         match = real_world(p)
         if match:
             pins[-1]["real_world"] = match
-        common = dict(map={"x": p["x"], "y": p["y"], "pin": pid, **({"real_world": match} if match else {})}, source=SRC_OGM)
+        common = dict(map={"x": p["x"], "y": p["y"], "pin": pid, "attribution": OGM_ATTRIBUTION, **({"real_world": match} if match else {})}, source=SRC_OGM)
         slug = f"{slugify(p['name'])[:60]}-{slugify(p['id'])}"
         disputed_prototype = p["id"] == "L304" and p["name"] == "Starlet Motel"
         prototype = p.get("real_life")
