@@ -49,3 +49,24 @@ class ChallengeFieldGuides(unittest.TestCase):
         for slug, record in (("skyscrapers", sky), ("helipad-flyovers", fly)):
             self.assertEqual(record["sources"][1:], ROOFTOP_GUIDES[slug]["sources"])
             self.assertTrue(all(not s["spoiler"] for s in record["sections"]))
+
+
+    def test_sport_updates_preserve_earlier_guidance(self):
+        from challenge_field_guides import SPORT_GUIDES
+
+        stage_challenge_guides(self.local)
+        self.assertEqual(set(SPORT_GUIDES), {"golf-rookie", "pool-streak", "8-ball-break", "basketball-streak", "triple-bank"})
+        for slug, extension in SPORT_GUIDES.items():
+            record = self.local["challenges", slug]
+            self.assertEqual(len(record["sections"]), 2)
+            self.assertEqual(record["sections"][1:], extension["sections"])
+            if extension["sources"]:
+                self.assertEqual(record["sources"][-len(extension["sources"]):], extension["sources"])
+            self.assertEqual(len(record["sources"]), len({s["url"] for s in record["sources"]}))
+            self.assertFalse(record["sections"][1]["spoiler"])
+            self.assertIn(record["sections"][1]["blocks"][0]["claim_source"], record["sources"])
+        self.assertIn("below 30 minutes", self.local["challenges", "golf-rookie"]["sections"][1]["blocks"][0]["text"])
+        self.assertIn("if Delights is open", self.local["challenges", "pool-streak"]["sections"][1]["blocks"][0]["text"])
+        self.assertIn("second ball", self.local["challenges", "8-ball-break"]["sections"][1]["blocks"][0]["text"])
+        self.assertIn("pink band", self.local["challenges", "basketball-streak"]["sections"][1]["blocks"][0]["text"])
+        self.assertIn("before the match ends", self.local["challenges", "triple-bank"]["sections"][1]["blocks"][0]["text"])

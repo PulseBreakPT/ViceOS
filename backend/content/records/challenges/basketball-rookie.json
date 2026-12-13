@@ -117,6 +117,22 @@
      }
     }
    ]
+  },
+  {
+   "title": "Use the Salton–Tequesta courts if you are in Vice City",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "If you are already in Vice City, PowerPyx reports another four-hoop stop beneath the highway near the boundary between Salton and Tequesta. Use the ends of the two courts to score at three different hoops in the same in-game day. This is a local alternative, not a second leg of the Port Gellhorn route.",
+     "claim_source": {
+      "name": "PowerPyx · Challenge walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+      "locus": "Sports 1",
+      "status": "reported",
+      "checked": "2026-12-13"
+     }
+    }
+   ]
   }
  ],
  "sources": [
