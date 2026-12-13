@@ -1,6 +1,6 @@
 import { ContextualVisual } from "@/components/ContextualVisual";
 import { safeSummary, titleSize, uniqueEntries } from "@/lib/sssIntelligence.mjs";
-import { entityOfficialGallery, entityOfficialImage, mergeOfficialGallery, routeBannerArt } from "@/lib/officialMedia";
+import { entityOfficialGallery, entityOfficialImage, entityDisplayGallery, displayableEntityImage, routeBannerArt } from "@/lib/officialMedia";
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { TierSort, useTierSort, isEquipment } from "@/components/TierSort";
 import { TierBadge } from "@/components/TierBadge";
@@ -106,7 +106,7 @@ export default function Detail({ route, category, slug, dynamic }) {
 
   if (category === "characters" && !e.masked) {
     const record = orderCategoryRecord(data.record, category);
-    const images = mergeOfficialGallery(e.extra?.images?.length ? e.extra.images : e.image ? [{ src: e.image, alt: e.name }] : [], entityOfficialGallery(e));
+    const images = entityDisplayGallery(e, e.extra?.images || []).map(im => typeof im === "string" ? {src: im, alt: e.name} : im);
     const sections = (record?.sections || []).filter(s => prefs.spoilers || !s.spoiler).map(s => ({ ...s, blocks: s.blocks.filter(b => b.t === "p") })).filter(s => s.blocks.length);
     const relations = new Map();
     if (prefs.spoilers) {
@@ -162,7 +162,8 @@ export default function Detail({ route, category, slug, dynamic }) {
   const fields = (e.fields || []).filter(([label]) => !(rec?.liveEditorialFields || []).includes(label));
   const quickFields = vehicle ? fields.filter(([label, value]) => QUICK_FIELD.test(label) && value != null && value !== "") : [];
   const technicalFields = vehicle ? fields.filter((field) => !quickFields.includes(field)) : fields;
-  const gallery = vehicle ? mergeOfficialGallery(rec?.gallery || [], entityOfficialGallery(e)) : [];
+  const recordGallery = (rec?.gallery || []).filter(im => displayableEntityImage(typeof im === "string" ? im : im?.src)).map(im => typeof im === "string" ? {src: im, alt: e.name} : im);
+  const gallery = vehicle ? entityDisplayGallery(e, recordGallery).map(im => typeof im === "string" ? {src: im, alt: e.name} : im) : [];
   const overviewSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) === 0) : [];
   const mainSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) > 0 && vehicleRank(s.title) < 9) : [];
   const finalSections = vehicle ? (story?.sections || []).filter(s => vehicleRank(s.title) >= 9) : [];
@@ -247,7 +248,7 @@ export default function Detail({ route, category, slug, dynamic }) {
   ) : null;
   const leadBlock = ["cheats", "radio", "news", "guides", "locations", "outfits"].includes(category);
   const locationGallery = ["locations", "shops", "clothing", "weapons"].includes(category) && !e.masked ? entityOfficialGallery(e).filter(im => !rec?.gallery?.some(g => rs(typeof g === "string" ? g : g.src, 960) === rs(im.src, 960)) && (category === "weapons" || rs(e.image, 960) !== rs(im.src, 960))) : [];
-  const cover = !e.masked && !block && !rec?.gallery?.length && e.image;
+  const cover = !e.masked && !["locations", "radio", "news", "outfits"].some(kind => kind === category && block) && !recordGallery.length && !locationGallery.length && e.image;
   const hasSidebar = Boolean(vehicle || (block && specs) || facets.length || links.length || areas.length || e.masked);
   const lane = vehicle ? (
     <div className="grid gap-[calc(var(--u)*5)]" data-testid="vehicle-editorial">
@@ -294,10 +295,10 @@ export default function Detail({ route, category, slug, dynamic }) {
       {vehicleReference}
     </div>
   ) : (block || specs || rec || cover || (weapon && hasStats)) && <>
-    {!e.masked && rec?.gallery?.length > 0 && (
+    {!e.masked && recordGallery.length > 0 && (
       <section className="grid gap-3" aria-label="Dossier images" data-testid="detail-official-gallery">
-        <Gallery images={rec.gallery} id="detail-official-gallery" cols={rec.gallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
-        {rec.gallery[0].credit && <p className="xs mute m-0">{rec.gallery[0].credit}</p>}
+        <Gallery images={recordGallery} id="detail-official-gallery" cols={recordGallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
+        {recordGallery[0].credit && <p className="xs mute m-0">{recordGallery[0].credit}</p>}
       </section>
     )}
     {locationGallery.length > 0 && <section className="grid gap-3" aria-label="Official subject gallery"><h2 className="h3">Official screenshots</h2><Gallery images={locationGallery} id="location-local-gallery" /><p className="xs mute">{category === "weapons" ? "Official edition imagery depicts the personalized variants; some screenshots show both variants. " : ""}Images © Rockstar Games</p></section>}

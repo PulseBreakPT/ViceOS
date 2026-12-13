@@ -96,10 +96,13 @@ export function mergeOfficialGallery(existing = [], added = []) {
     return true;
   });
 }
+export function displayableEntityImage(src) {
+  return typeof src === "string" && Boolean(localMedia(src, 720) || /^\/?static\/illustrations\/(?:gtadb|gtatown|hq)\/[a-z0-9-]+\.(?:svg|webp)$/.test(src));
+}
 export function entityCardImage(entity) {
   if (!entity || entity.masked) return null;
   const original = entity.image;
-  if (typeof original === "string" && (localMedia(original, 720) || /^\/?static\/illustrations\/(?:gtadb|gtatown|hq)\/[a-z0-9-]+\.(?:svg|webp)$/.test(original))) return original;
+  if (displayableEntityImage(original)) return original;
   const group = cards.entities[entity.category];
   const slug = keyName(entity.slug).replace(/_/g, "-");
   const name = keyName(entity.name).replace(/_/g, "-");
@@ -107,8 +110,17 @@ export function entityCardImage(entity) {
 }
 export function entityOfficialImage(entity) {
   if (!entity || entity.masked) return null;
-  // Preserve the approved image; only fill genuine gaps with exact named subjects.
-  return entity.image || entityOfficialGallery(entity)[0]?.src || null;
+  // The card mapping identifies an exact entity, never a generic category.
+  // Reuse the same prepared image on that entity's dossier if its original is unavailable.
+  return entityCardImage(entity);
+}
+export function entityDisplayGallery(entity, existing = []) {
+  if (!entity || entity.masked) return [];
+  const visible = mergeOfficialGallery(existing, entityOfficialGallery(entity))
+    .filter(im => displayableEntityImage(typeof im === "string" ? im : im?.src));
+  if (visible.length) return visible;
+  const src = entityOfficialImage(entity);
+  return src ? [{src, alt: entity.name}] : [];
 }
 // Every registered page has its own editorially selected image, including spoiler-safe pages.
 export function routeOfficialArt(route) {

@@ -10,6 +10,7 @@ import { usePrefs } from "@/lib/store";
 import { StationButton, useAudio } from "@/lib/audio";
 import { Img, PlatformToggle } from "@/components/kit";
 import { Gallery } from "@/components/Lightbox";
+import { entityDisplayGallery, displayableEntityImage } from "@/lib/officialMedia";
 import { CheatCode } from "@/components/CheatCode";
 import { EditorialContents, editorialSectionClass } from "@/components/Record";
 import { slugify } from "@/lib/categories";
@@ -30,22 +31,24 @@ const Character = ({ x }) => (
   </div>
 );
 
-const Region = ({ x }) => (
+const Region = ({ e, x }) => (
   <div className="grid gap-[calc(var(--u)*10)]">
     <p className="body max-w-[54ch] m-0" data-testid="detail-intro">{x.body}</p>
-    <Gallery images={x.images} id="detail-gallery" />
+    <Gallery images={entityDisplayGallery(e, x.images || [])} id="detail-gallery" />
   </div>
 );
 
-const Radio = ({ x }) => {
+const Radio = ({ e, x }) => {
   const { play } = useAudio();
+  const art = displayableEntityImage(x.art) ? x.art : e.image;
+  const background = displayableEntityImage(x.background) ? x.background : null;
   return (
     <div className="grid gap-[calc(var(--u)*8)]">
       <div className="card justify-end min-h-[22rem]">
-        <Img src={x.background} w={1280} alt="" className="absolute inset-0 w-full h-full object-cover" />
+        {background && <Img src={background} w={1280} alt="" className="absolute inset-0 w-full h-full object-cover" />}
         <div className="absolute inset-0 media-veil" />
         <div className="relative flex flex-wrap items-end gap-[calc(var(--u)*5)] p-[calc(var(--u)*6)]">
-          <Img src={x.art} w={320} alt={`${x.name} station art`} className="w-[calc(var(--u)*34)] h-[calc(var(--u)*34)] rounded-[var(--radius)] object-cover" />
+          {art && <Img src={art} w={320} alt={`${x.name} station art`} className="w-[calc(var(--u)*34)] h-[calc(var(--u)*34)] rounded-[var(--radius)] object-contain" />}
           <div className="flex-1 min-w-[12rem]">
             <p className="d4">Hosted by</p>
             <p className="h2 !text-white mt-1">{x.hosts}</p>
@@ -187,8 +190,8 @@ export const blockFor = (e) => {
   const x = e.extra || {};
   if (e.masked) return null;
   if (e.category === "characters") return <Character x={x} />;
-  if (e.category === "locations" && x.images) return <Region x={x} />;
-  if (e.category === "radio" && !x.creditsOnly) return <Radio x={x} />;
+  if (e.category === "locations" && x.images) return <Region e={e} x={x} />;
+  if (e.category === "radio" && !x.creditsOnly) return <Radio e={e} x={x} />;
   if (e.category === "news") return <News e={e} x={x} />;
   if (e.category === "outfits" && x.images?.length) return <Gallery images={x.images.map((src) => ({ src, alt: e.name }))} id="detail-gallery" />;
   if (e.category === "cheats") return <Cheat x={x} />;
