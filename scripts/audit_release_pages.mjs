@@ -293,6 +293,33 @@ async function compareGuides4kRenderer(){
   }finally{await independent.close();}
 }
 const results=[];
+async function auditCataloguePageJump(page, base, viewport) {
+  if (viewport.name !== "mobile" && viewport.name !== "desktop") return {};
+  await page.goto(base+"#/locations/landmarks?sort=name",{waitUntil:"domcontentloaded",timeout:20000});
+  const jump=page.getByTestId("pager-jump");
+  await jump.waitFor({state:"visible",timeout:16000});
+  const end=await jump.locator("option").count();
+  if (end < 20 || end > 200 || (await jump.inputValue()) !== "1") {
+    throw Error("Landmarks page jump does not start on the first page");
+  }
+  await jump.selectOption(String(end));
+  await page.waitForFunction(({target,end})=>{
+    const params=new URLSearchParams(location.hash.split("?")[1]);
+    return params.get("page")===String(target) && params.get("sort")==="name"
+      && document.querySelector('[data-testid="pager-status"]')?.textContent===`Page ${target} of ${end}`
+      && document.querySelector('[data-testid="pager-jump"]')?.value===String(target);
+  },{target:end,end},{timeout:16000});
+  if (!(await page.getByTestId("pager-next").isDisabled())) throw Error("Landmarks next page is enabled on the last page");
+  await jump.selectOption("1");
+  await page.waitForFunction(()=>{
+    const params=new URLSearchParams(location.hash.split("?")[1]);
+    return !params.has("page") && params.get("sort")==="name"
+      && document.querySelector('[data-testid="pager-jump"]')?.value==="1"
+      && document.querySelector('[data-testid="pager-prev"]')?.disabled;
+  },null,{timeout:16000});
+  return {largeCataloguePageJump:true};
+}
+
 // Keep the navigation focus check and the controls audit independent. The
 // controls still share a document and preferences within their full round trip.
 async function auditViewportControls(context, base, viewport) {
@@ -301,7 +328,7 @@ async function auditViewportControls(context, base, viewport) {
   try {
     page=await context.newPage();
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
-    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base)};
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport)};
   } catch(error) {
     const location=page?.url()??"about:blank";
     return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};

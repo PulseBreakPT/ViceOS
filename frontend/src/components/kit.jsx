@@ -131,14 +131,24 @@ export const Empty = ({ title, children, action }) => (
   </div>
 );
 
-export const Pager = ({ page, pages, onPage }) =>
-  pages > 1 ? (
+export const Pager = ({ page, pages, onPage, allowJump = false }) => {
+  if (!(pages > 1)) return null;
+  const jump = allowJump && Number.isSafeInteger(pages) && pages >= 20 && pages <= 200;
+  return (
     <nav className="flex items-center justify-center gap-4 mt-[calc(var(--u)*10)]" aria-label="Pagination">
       <button type="button" className="icon-btn" disabled={page <= 1} onClick={() => onPage(page - 1)} aria-label="Previous page" data-testid="pager-prev"><ChevronLeft /></button>
-      <span className="sm soft tabular-nums" data-testid="pager-status">Page {page} of {pages}</span>
+      <span className={jump ? "sr-only" : "sm soft tabular-nums"} data-testid="pager-status">Page {page} of {pages}</span>
+      {jump && <select className="input !w-auto appearance-auto sm tabular-nums" aria-label="Jump to page" value={page}
+        onChange={event => {
+          const next = Number(event.currentTarget.value);
+          if (Number.isSafeInteger(next) && next >= 1 && next <= pages && next !== page) onPage(next);
+        }} data-testid="pager-jump">
+        {Array.from({ length: pages }, (_, index) => <option key={index + 1} value={index + 1}>Page {index + 1} of {pages}</option>)}
+      </select>}
       <button type="button" className="icon-btn" disabled={page >= pages} onClick={() => onPage(page + 1)} aria-label="Next page" data-testid="pager-next"><ChevronRight /></button>
     </nav>
-  ) : null;
+  );
+};
 
 export const Crumbs = ({ items = [] }) => {
   const compact=compactCrumbs(items);
