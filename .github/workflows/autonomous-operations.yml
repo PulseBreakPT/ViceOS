@@ -1,0 +1,65 @@
+name: ViceOS autonomous operations
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  pull-requests: read
+concurrency:
+  group: viceos-autonomous-operations
+  cancel-in-progress: false
+jobs:
+  intelligence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/github_autonomy.py
+            tests/test_github_autonomy.py
+            backend/data/source_registry.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_github_autonomy.py
+      - name: Restore previous successful intelligence report
+        continue-on-error: true
+        run: |
+          run=$(gh run list --workflow autonomous-operations.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          if [ -n "$run" ]; then gh run download "$run" -n viceos-operations -D "$RUNNER_TEMP/previous"; fi
+      - name: Operational and source intelligence
+        run: python scripts/github_autonomy.py --out "$RUNNER_TEMP/report/operations.json" --previous "$RUNNER_TEMP/previous/operations.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: viceos-operations
+          path: ${{ runner.temp }}/report/operations.json
+          retention-days: 7
+  notify:
+    needs: intelligence
+    if: github.ref == 'refs/heads/main' && vars.VICEOS_AUTO_ISSUES == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: viceos-operations
+      - name: Open or close one operational alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title='ViceOS operational alert: production unavailable'
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$title in:title" --json number,title --jq '.[] | select(.title=="ViceOS operational alert: production unavailable") | .number' | head -1)
+          if jq -e '.site.status == 200' operations.json >/dev/null; then
+            if [ -n "$number" ]; then gh issue close "$number" --repo "$GITHUB_REPOSITORY" --comment "Production HTTP probe recovered."; fi
+          elif [ -z "$number" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "Production probe failed. Inspect the latest autonomous operations artifact. Confirm independently before any rollback."
+          fi
