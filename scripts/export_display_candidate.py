@@ -5,6 +5,7 @@ is for review; a successful export is not approval to deploy it.
 """
 import argparse
 from collections import defaultdict
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -36,6 +37,19 @@ def write(directory, key, obj):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n",
                     encoding="utf-8")
+
+
+def write_map_detail_shards(directory, details):
+    version = sha256((directory / "map/details.json").read_bytes()).hexdigest()
+    buckets = [{} for _ in range(32)]
+    for pin_id, detail in details.items():
+        value = 2166136261
+        for byte in pin_id.encode("utf-8"):
+            value = ((value ^ byte) * 16777619) & 0xFFFFFFFF
+        buckets[value % 32][pin_id] = detail
+    for index, bucket in enumerate(buckets):
+        write(directory, f"map/detail-shards/{version}/{index:02}", bucket)
+    return version
 
 
 def read(directory, key):
@@ -124,10 +138,12 @@ def write_base(out):
     apply_civic_panels(pins)
     from meteorite_field_editorial import apply_meteorite_field_panels
     apply_meteorite_field_panels(pins)
-    write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "pins": [
+    details = {p["id"]: p for p in pins}
+    write(out, "map/details", details)
+    details_version = write_map_detail_shards(out, details)
+    write(out, "map/pins", {"kinds": meta["kinds"], "aliases": aliases, "detailsVersion": details_version, "pins": [
         [p["id"], idx[p["kind"]], p["x"], p["y"], p["name"]] for p in pins if p["kind"] in idx
     ]})
-    write(out, "map/details", {p["id"]: p for p in pins})
     cats = defaultdict(list)
     for row in ents:
         cats[row["category"]].append(row)

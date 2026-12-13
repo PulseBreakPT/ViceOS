@@ -1,3 +1,4 @@
+import { readStaticMapDetail } from "./mapDetails.mjs";
 import { contextualFacets, uniqueEntries } from "./sssIntelligence.mjs";
 import { positiveInt, searchRelevance } from "./siteIntelligence.mjs";
 import { BEST_TIER_SORT, sortByOverallTier } from "./rankingPalette.mjs";
@@ -160,7 +161,7 @@ async function request(path) {
   }
   if(kind==="page"){const data=own(await json("pages"),p.get("path"));if(!data)throw fail(404,"Not found");return data;}
   if(kind==="records"){const data=own(await json("records"),cat+"/"+id);if(!data)throw fail(404,"Not found");return data;}
-  if(kind==="map"&&cat==="pins"&&id){const data=own(await json("map/details"),id);if(!data)throw fail(404,"Not found");return data;}
+  if(kind==="map"&&cat==="pins"&&id){const data=await readStaticMapDetail(json,id);if(!data)throw fail(404,"Not found");return data;}
   if(kind==="tiers" && live) {
     const result=await live.tiers(cat,p.get("by")||"overall",p.get("group"));
     if(!result)throw fail(404,"Unknown stat");

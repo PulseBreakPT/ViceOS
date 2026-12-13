@@ -1,3 +1,4 @@
+import { auditMapDetailShards } from "./audit_map_detail_shards.mjs";
 import { auditNavigation } from "./audit_navigation2.mjs";
 import { auditCatalogueKeyboardFocus } from "./audit_catalogue_keyboard_focus.mjs";
 import { auditMapLayerFocus } from "./audit_map_layer_focus.mjs";
@@ -20,6 +21,8 @@ const manifest=JSON.parse(await readFile(resolve(build,"data/routes.json"),"utf8
   return response.text();
 }));
 const routes=manifest.routes;
+const pinsFile=resolve(build,"data/map/pins.json");
+const mapIndex=existsSync(pinsFile) ? JSON.parse(await readFile(pinsFile,"utf8")) : null;
 if(!Array.isArray(routes)||!routes.length||new Set(routes.map(r=>r.path)).size!==routes.length)throw Error("Invalid release route manifest");
 // Serve exactly the built files in an isolated browser context with the real
 // Pages origin, so production CORS is checked without touching the live site.
@@ -330,7 +333,7 @@ async function auditViewportControls(context, base, viewport) {
   try {
     page=await context.newPage();
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
-    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{})};
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{})};
   } catch(error) {
     const location=page?.url()??"about:blank";
     return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};
