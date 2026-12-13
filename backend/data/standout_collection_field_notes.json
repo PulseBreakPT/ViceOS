@@ -2696,5 +2696,466 @@
     "corroborating_sources": [
       "https://insider-gaming.com/how-to-find-the-ascot-queen-bee-paragon-in-gta-6/"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "cherry-popper-boxville",
+    "name": "Cherry Popper Boxville",
+    "section": {
+      "title": "Check the ice cream shop in Grassrivers",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Grassrivers, look out front of the ice cream shop for the pink ice cream truck. Use the shop as the landmark rather than scanning an ordinary Boxville elsewhere.",
+          "claim_source": {
+            "name": "PowerPyx · Topper playthrough",
+            "url": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+            "locus": "Cherry Popper Boxville",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Cherry Popper Boxville",
+      "url": "https://gtatown.com/garage/vehicles/cherry-popper-boxville"
+    },
+    "group": "Topper",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "cousin-carlos-akane",
+    "name": "Cousin Carlo's Akane",
+    "section": {
+      "title": "Use the pizza shop as a landmark in south Key Lento",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In southern Key Lento, check along the pizza shop frontage. The white Akane has a pizza display on its roof, which distinguishes it from the plain version.",
+          "claim_source": {
+            "name": "PowerPyx · Topper playthrough",
+            "url": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+            "locus": "Cousin Carlo's Akane",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Cousin Carlo's Akane",
+      "url": "https://gtatown.com/garage/vehicles/cousin-carlos-akane"
+    },
+    "group": "Topper",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "fruit-outlet-walton",
+    "name": "Fruit Outlet Walton",
+    "section": {
+      "title": "Check Sarena’s Bargain Store on the west side of Port Gellhorn",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Follow the main road on the western side of Port Gellhorn to Sarena’s Bargain Store. Look outside for the Walton carrying an oversized apple; this is the shop truck, not the Rancher at the orchard.",
+          "claim_source": {
+            "name": "PowerPyx · Topper playthrough",
+            "url": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+            "locus": "Fruit Outlet Walton",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Fruit Outlet Walton",
+      "url": "https://gtatown.com/garage/vehicles/fruit-outlet-walton"
+    },
+    "group": "Topper",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "red-apple-orchard-rancher",
+    "name": "Red Apple Orchard Rancher",
+    "section": {
+      "title": "Look for the red orchard truck in Manifest Canyon",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the roadside in Manifest Canyon for the red Rancher with an apple display. This is the orchard vehicle rather than the apple-topped Walton at Sarena’s Bargain Store in Port Gellhorn.",
+          "claim_source": {
+            "name": "PowerPyx · Topper playthrough",
+            "url": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+            "locus": "Red Apple Orchard Rancher",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Red Apple Orchard Rancher",
+      "url": "https://gtatown.com/garage/vehicles/red-apple-orchard-rancher"
+    },
+    "group": "Topper",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "shrimp-and-save-shifter",
+    "name": "Shrimp and Save Shifter",
+    "section": {
+      "title": "Look outside the pink shrimp shop in south Key Lento",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Shrimp and Save shop in southern Key Lento is the landmark. Look for its pink Shifter with the oversized shrimp on the roof rather than the pizza-topped car elsewhere in the area.",
+          "claim_source": {
+            "name": "PowerPyx · Topper playthrough",
+            "url": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+            "locus": "Shrimp and Save Shifter",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Shrimp and Save Shifter",
+      "url": "https://gtatown.com/garage/vehicles/shrimp-and-save-shifter"
+    },
+    "group": "Topper",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "smush-ganado",
+    "name": "Smush! Ganado",
+    "section": {
+      "title": "Check the Fresh Juice frontage on Interstate 183",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In South Kelly County, look outside the Fresh Juice building on Interstate 183. The Ganado’s orange display tells it apart from the apple-themed Topper trucks.",
+          "claim_source": {
+            "name": "PowerPyx · Topper playthrough",
+            "url": "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/",
+            "locus": "Smush! Ganado",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Smush! Ganado",
+      "url": "https://gtatown.com/garage/vehicles/smush-ganado"
+    },
+    "group": "Topper",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "azalea-street-blazer",
+    "name": "Azalea Street Blazer",
+    "section": {
+      "title": "Look behind the pink house near Watson Bay",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the pink house east of Watson Bay as the landmark. The Blazer is a quad rather than a car; look at the rear of the house instead of checking only the road.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Azalea Street Blazer",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Azalea Street Blazer",
+      "url": "https://gtatown.com/garage/vehicles/azalea-street-blazer"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "beach-candy-bobcat",
+    "name": "Beach Candy Bobcat",
+    "section": {
+      "title": "Check the car park in north Bobcat Key",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Head to the north end of Bobcat Key and check the car park for a pink pickup. The inflatable flamingo in its bed distinguishes this Bobcat from the regular model.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Beach Candy Bobcat",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Beach Candy Bobcat",
+      "url": "https://gtatown.com/garage/vehicles/beach-candy-bobcat"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "bubblegum-growler",
+    "name": "Bubblegum Growler",
+    "section": {
+      "title": "Use the white mansion garage on Vespucci Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx reports the Bubblegum Growler in the white garage of a mansion on Vespucci Island. Another Girlypop model is reported at the same property, so verify that this is the Growler before counting it.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Bubblegum Growler",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Bubblegum Growler",
+      "url": "https://gtatown.com/garage/vehicles/bubblegum-growler"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "gilf-windsor",
+    "name": "GILF Windsor",
+    "section": {
+      "title": "Look outside the villa in north Capri",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the villa frontage in northern Capri rather than a garage in another district. PowerPyx observed the Windsor there but also saw its owner drive away, so an empty driveway is not proof that the place is wrong.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "GILF Windsor",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "GILF Windsor",
+      "url": "https://gtatown.com/garage/vehicles/gilf-windsor"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "lipgloss-vitello",
+    "name": "Lipgloss Vitello",
+    "section": {
+      "title": "Look below the yellow canopy at Dolos Exotic Car Rental",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Crosstown, find Dolos Exotic Car Rental and check the yellow canopy in the lot. The reported vehicle is the pink Vitello rather than one of the other cars in the rental area.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Lipgloss Vitello",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Lipgloss Vitello",
+      "url": "https://gtatown.com/garage/vehicles/lipgloss-vitello"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "ocean-pearl-cb69",
+    "name": "Ocean Pearl CB69",
+    "section": {
+      "title": "Check the eastern docks of Tequesta",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Go to the docks on the east side of Tequesta and look for the large pink yacht in the water. Use the docks, not the nearby road, when checking this CB69.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Ocean Pearl CB69",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Ocean Pearl CB69",
+      "url": "https://gtatown.com/garage/vehicles/ocean-pearl-cb69"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "party-girl-penumbra",
+    "name": "Party Girl Penumbra",
+    "section": {
+      "title": "Check the Capri car park for pink mirrors",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for a white Penumbra in a Capri car park. Pink door mirrors and a spotted black-and-white interior are two clues for telling it apart from an ordinary Penumbra.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Party Girl Penumbra",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Party Girl Penumbra",
+      "url": "https://gtatown.com/garage/vehicles/party-girl-penumbra"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "pink-licorice-astron",
+    "name": "Pink Licorice Astron",
+    "section": {
+      "title": "Check for the Astron in the Vespucci Island mansion garage",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PowerPyx places the Astron in the white mansion garage on Vespucci Island, also used as a landmark for the Bubblegum Growler. Check the vehicle name before recording a discovery; the Astron is a separate entry.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Pink Licorice Astron",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Pink Licorice Astron",
+      "url": "https://gtatown.com/garage/vehicles/pink-licorice-astron"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "princess-jubilee",
+    "name": "Princess Jubilee",
+    "section": {
+      "title": "Look for the Jubilee in a mansion garage on Catalan Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Catalan Island mansion as the landmark. The guide found the Jubilee behind a locked garage door; a search of the driveway alone can miss it.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Princess Jubilee",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Princess Jubilee",
+      "url": "https://gtatown.com/garage/vehicles/princess-jubilee"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
+  },
+  {
+    "key": "vehicles",
+    "slug": "pussycat-mammatus",
+    "name": "Pussycat Mammatus",
+    "section": {
+      "title": "Check the hangar at the south end of the Mariana airstrip",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look in the hangar toward the southern end of the airstrip in Mariana County. The standout is the pink Mammatus, not one of the ordinary planes.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Pussycat Mammatus",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Pussycat Mammatus",
+      "url": "https://gtatown.com/garage/vehicles/pussycat-mammatus"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": [
+      "https://gtatown.com/locations/girlypop-pussycat-mammatus-hangar-airstrip"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "seashell-boomazoom",
+    "name": "Seashell Boomazoom",
+    "section": {
+      "title": "Look at the Wildland Zoo entrance on Waxman Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the entrance to Wildland Zoo on Waxman Island. The reported Boomazoom is pink and blue; look for the small scooter rather than a full-size vehicle in the car park.",
+          "claim_source": {
+            "name": "PowerPyx · Girlypop playthrough",
+            "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+            "locus": "Seashell Boomazoom",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Seashell Boomazoom",
+      "url": "https://gtatown.com/garage/vehicles/seashell-boomazoom"
+    },
+    "group": "Girlypop",
+    "corroborating_sources": []
   }
 ]
