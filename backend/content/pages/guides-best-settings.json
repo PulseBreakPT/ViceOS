@@ -3,7 +3,7 @@
   "title": "Best Settings",
   "summary": "Find settings for clearer subtitles, a more readable HUD, a steadier camera and more usable audio.",
   "status": "official",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "sections": [
     {
       "heading": "Start with what is hard to read or hear",
@@ -36,6 +36,24 @@
       "body": [
         "Use the Audio settings to change dialogue, effects and interface volume independently, or switch to mono for one speaker or earbud. Turn indicators can use a spoken cue or a tone if you prefer not to look at the minimap.",
         "Menu narration covers most menus and audio description covers cinematic content. Rockstar lists English as the only supported language for these narration and description settings."
+      ]
+    },
+    {
+      "heading": "Check why in-game radio music is silent",
+      "status": "official",
+      "body": [
+        "Rockstar says radio stations unlock after the Gone Fishing mission. If the stations are already available but the music is silent during private play, check Pause > Settings > Audio > Mute Licensed Music. Off restores licensed music if that switch was the reason it was muted.",
+        "If you are streaming or recording for publication, Rockstar recommends leaving Mute Licensed Music on. It is separate from changing dialogue, effects or general volume, and it does not grant permission to reuse music."
+      ],
+      "links": [
+        [
+          "Rockstar Support · Radio unlock and audio setting",
+          "https://support.rockstargames.com/articles/3y2wC6RnyZReZ1B30vU8gg/in-game-radio-not-working-in-grand-theft-auto-vi"
+        ],
+        [
+          "Rockstar Support · Muting licensed music for capture",
+          "https://support.rockstargames.com/articles/3imCdEnB8z1bwQ6MNVL8Tr/muting-licensed-music-in-grand-theft-auto-vi"
+        ]
       ]
     },
     {
@@ -130,6 +148,14 @@
     {
       "name": "Rockstar Newswire: Console graphics and remote play",
       "url": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+    },
+    {
+      "name": "Rockstar Support · Radio unlock and audio setting",
+      "url": "https://support.rockstargames.com/articles/3y2wC6RnyZReZ1B30vU8gg/in-game-radio-not-working-in-grand-theft-auto-vi"
+    },
+    {
+      "name": "Rockstar Support · Muting licensed music for capture",
+      "url": "https://support.rockstargames.com/articles/3imCdEnB8z1bwQ6MNVL8Tr/muting-licensed-music-in-grand-theft-auto-vi"
     }
   ]
 }
