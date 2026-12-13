@@ -1,4 +1,4 @@
-import { entityOfficialGallery, entityOfficialImage, localMedia, mergeOfficialGallery, officialRef, routeOfficialArt, routeBannerArt } from "./officialMedia";
+import { entityOfficialGallery, entityOfficialImage, entityCardImage, entityDisplayGallery, localMedia, mergeOfficialGallery, officialRef, routeOfficialArt, routeBannerArt } from "./officialMedia";
 
 jest.mock("./officialMedia.generated.json", () => {
   const shot = (key, pack = "screenshots") => ({key, pack, title: key, variants: {"480": key + "-480.webp", "960": key + "-960.webp"}});
@@ -9,6 +9,8 @@ jest.mock("./officialMedia.generated.json", () => {
     leonida_map_poster: shot("leonida_map_poster", "artwork-wallpapers"),
     jason_and_lucia_03: shot("jason_and_lucia_03"),
     vice_city_27: shot("vice_city_27"),
+    jason_duval_03: {...shot("jason_duval_03"), cardMedia: true, bannerRoute: "/another-route"},
+    cal_hampton_portrait: {...shot("cal_hampton_portrait", "artwork-wallpapers"), cardMedia: true},
     jason_duval_01: shot("jason_duval_01"),
     jason_duval_02: shot("jason_duval_02"),
     vice_city_01: shot("vice_city_01"),
@@ -33,7 +35,7 @@ test("uses only the subject's own named gallery and preserves verified existing 
   const entity = {category:"characters",slug:"jason-duval",name:"Jason Duval"};
   expect(entityOfficialGallery(entity)).toHaveLength(2);
   expect(entityOfficialGallery({...entity,masked:true})).toHaveLength(0);
-  expect(entityOfficialImage({...entity,image:"existing.jpg"})).toBe("existing.jpg");
+  expect(entityOfficialImage({...entity,image:"/VI/_next/static/media/Jason_Duval_02.jpg"})).toBe("/VI/_next/static/media/Jason_Duval_02.jpg");
   expect(entityOfficialGallery({...entity,category:"vehicles"})).toHaveLength(0);
   expect(entityOfficialGallery({category:"vehicles",slug:"grotti-cheetah-95",name:"Cheetah"})).toHaveLength(1);
   expect(entityOfficialGallery({category:"vehicles",slug:"grotti-cheetah",name:"Cheetah"})).toHaveLength(0);
@@ -61,3 +63,18 @@ test("verified vehicles and paired weapon variants use only identified images", 
   expect(entityOfficialGallery({category:"weapons",slug:"duval-signature-es9",masked:true})).toEqual([]);
 });
 
+
+test("reuses exact prepared card art on its own dossier when old sources are unavailable", () => {
+  const entity = {category:"characters",slug:"cal-hampton",name:"Cal Hampton",image:"/VI/_next/static/media/Cal_Hampton_99.jpg"};
+  expect(entityCardImage(entity)).toBe("viceos-card:cal_hampton_portrait");
+  expect(entityOfficialImage(entity)).toBe(entityCardImage(entity));
+  expect(entityDisplayGallery(entity,[{src:entity.image}])).toEqual([{src:entityCardImage(entity),alt:"Cal Hampton"}]);
+  expect(entityDisplayGallery({...entity,masked:true})).toEqual([]);
+  expect(entityOfficialImage({category:"radio",slug:"unknown",image:"https://example.com/image.jpg"})).toBeNull();
+});
+test("filters unavailable gallery images before selecting the lead", () => {
+  const entity = {category:"characters",slug:"jason-duval",name:"Jason Duval"};
+  const gallery = entityDisplayGallery(entity,[{src:"https://example.com/missing.jpg"},{src:"/VI/_next/static/media/Jason_Duval_02.jpg",alt:"Verified lead"}]);
+  expect(gallery[0].alt).toBe("Verified lead");
+  expect(gallery).toHaveLength(2);
+});
