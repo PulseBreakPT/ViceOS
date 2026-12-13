@@ -55,12 +55,25 @@ export async function auditNavigation(page,base,routes){
   assert.deepEqual([...indexed].sort(),expected,"Registered pages missing from actual full index");
   const count=await index.locator("a[data-sitemap-path]").count();
   assert.equal(count,expected.length,"Duplicate index links");
+  const databasePaths=new Set();
+  await capture(index.getByTestId("sitemap-section-garage"),"data-sitemap-path",databasePaths);
+  assert.ok(databasePaths.size>0&&databasePaths.size<expected.length,"Database category must be a nonempty subset of the full index");
   await index.getByRole("button",{name:"Database",exact:true}).click();
-  assert.ok(await index.locator("a[data-sitemap-path]").count()<expected.length,"Directory category did not narrow results");
+  await index.getByRole("button",{name:"Database",exact:true,pressed:true}).waitFor({state:"visible"});
+  const narrowed=new Set();
+  await capture(index,"data-sitemap-path",narrowed);
+  assert.deepEqual([...narrowed].sort(),[...databasePaths].sort(),"Directory filter must show exactly the Database links");
   await index.getByRole("button",{name:"All categories",exact:true}).click();
+  await index.getByRole("button",{name:"All categories",exact:true,pressed:true}).waitFor({state:"visible"});
+  assert.equal(await index.locator("a[data-sitemap-path]").count(),expected.length,"Clearing the category must restore the full index");
   await index.getByTestId("sitemap-search").fill("weapons");
+  const clear=index.getByRole("button",{name:"Clear search",exact:true});
+  await clear.waitFor({state:"visible"});
   await index.getByTestId("sitemap-link-garage-weapons").waitFor({state:"visible"});
-  await index.getByTestId("sitemap-search").fill("");
-  assert.equal(await index.locator("a[data-sitemap-path]").count(),expected.length);
+  const hits=await index.locator("a[data-sitemap-path]").count();
+  assert.ok(hits>0&&hits<expected.length,"Directory search must narrow results");
+  await clear.click();
+  await clear.waitFor({state:"hidden"});
+  assert.equal(await index.locator("a[data-sitemap-path]").count(),expected.length,"Clearing search must restore the full index");
   return {menuLinks:found.size,indexLinks:indexed.size,registered:expected.length};
 }
