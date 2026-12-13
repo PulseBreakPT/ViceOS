@@ -60,3 +60,21 @@ class UnderwaterDiscoveriesTests(unittest.TestCase):
         self.assertEqual((anchors[LEGACY_LEVIATHAN]["x"], anchors[LEGACY_LEVIATHAN]["y"]), (288.25, 609.6875))
         self.assertIn("northwest", anchors[LEGACY_LEVIATHAN]["discovery"]["name"])
         self.assertEqual(rows()[27]["map_image"], 55)
+
+
+class DiveEquipmentAdvice(unittest.TestCase):
+    def test_equipment_steps_and_patch_claim_remain_separate(self):
+        from pathlib import Path
+        import json
+
+        path = Path(__file__).resolve().parents[1] / "backend/content/records/collectibles/underwater.json"
+        record = json.loads(path.read_text(encoding="utf-8"))
+        section = next(s for s in record["sections"] if s["title"] == "Check the kit before a long dive")
+        self.assertFalse(section["spoiler"])
+        gear, fix = section["blocks"]
+        self.assertIn("mask and tank", gear["text"])
+        self.assertEqual(gear["claim_source"]["status"], "reported")
+        self.assertIn("November 30", fix["text"])
+        self.assertIn("does not establish a universal dive duration", fix["text"])
+        self.assertEqual(fix["claim_source"]["status"], "official")
+        self.assertTrue(all(b["claim_source"] in record["sources"] for b in (gear, fix)))

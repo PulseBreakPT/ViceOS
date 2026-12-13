@@ -32,6 +32,34 @@
       ]
     },
     {
+      "title": "Check the kit before a long dive",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For a Key Lento dive, Rare Thief shows a kit on Kenton’s boat outside Island Dreams Boat Charters. Use the equipment prompt and confirm your character is actually wearing the mask and tank before leaving the boat. Being beside a kit is not the same as equipping it.",
+          "claim_source": {
+            "name": "Rare Thief · Scuba gear walkthrough",
+            "url": "https://rarethief.com/where-to-find-scuba-gear-in-gta-vi/",
+            "locus": "Key Lento and putting on scuba gear",
+            "checked": "2026-12-13",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "If you see unexpected oxygen loss with the kit on, surface in the game and check for an update. Rockstar’s November 30 notes list a fix for running out of oxygen while wearing scuba gear. This is separate from diving unequipped; the fix does not establish a universal dive duration.",
+          "claim_source": {
+            "name": "Rockstar Support · November 30 gameplay fixes",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "Oxygen while wearing scuba gear",
+            "checked": "2026-12-13",
+            "status": "official"
+          }
+        }
+      ]
+    },
+    {
       "title": "When the dive also counts for Kenton",
       "blocks": [
         {
@@ -62,6 +90,20 @@
       "locus": "Kenton Sets versus underwater discovery sites",
       "checked": "2026-12-09",
       "status": "reported"
+    },
+    {
+      "name": "Rare Thief · Scuba gear walkthrough",
+      "url": "https://rarethief.com/where-to-find-scuba-gear-in-gta-vi/",
+      "locus": "Key Lento and putting on scuba gear",
+      "checked": "2026-12-13",
+      "status": "reported"
+    },
+    {
+      "name": "Rockstar Support · November 30 gameplay fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "locus": "Oxygen while wearing scuba gear",
+      "checked": "2026-12-13",
+      "status": "official"
     }
   ]
 }

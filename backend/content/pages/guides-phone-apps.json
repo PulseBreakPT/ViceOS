@@ -82,6 +82,24 @@
       ]
     },
     {
+      "heading": "All apps say unavailable or WAiNK briefly flashes",
+      "status": "official",
+      "body": [
+        "Rockstar’s November 30 notes list separate fixes for all the phone apps incorrectly showing as unavailable and for a momentary flash while WAiNK is open. An individual app that has not unlocked yet is a different case.",
+        "Check for a game update before changing saves. If the symptom still appears, note whether every app is affected or only WAiNK before using the patch checklist. A brief flash by itself does not establish that a scan failed; check the scan result in the app."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Check patch symptoms safely",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    },
+    {
       "heading": "Camera says the Gallery is full",
       "status": "official",
       "body": [

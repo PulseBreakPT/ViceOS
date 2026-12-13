@@ -22,7 +22,22 @@
       "heading": "If the problem still occurs",
       "status": "official",
       "body": [
-        "A similar symptom can have a different cause. Before reporting it to Rockstar, note your platform, game version, what you were doing and whether the issue repeats. Do not include your account details in public posts."
+        "A similar symptom can have a different cause. For a mission or progression issue, open the GTA VI support page, choose Submit a Request, then select Story mode technical support. For a crash, freeze or controller problem, choose Performance support and select the symptom before choosing your console.",
+        "Note your platform, game version, what you expected to happen and what actually happened. If it repeats, write down the shortest steps that trigger it; include the chapter or mission for progression issues, or the exact error code if one appeared. Do not include your account details in public posts."
+      ],
+      "links": [
+        [
+          "Rockstar Support: Grand Theft Auto VI",
+          "https://support.rockstargames.com/VI"
+        ],
+        [
+          "Rockstar Support: Performance support",
+          "https://support.rockstargames.com/request/VI/performance-support"
+        ],
+        [
+          "Diagnose common patch symptoms",
+          "/guides/patch-symptom-checks"
+        ]
       ]
     }
   ],
@@ -30,6 +45,14 @@
     {
       "name": "Rockstar Support: GTA VI title update notes",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Rockstar Support: Grand Theft Auto VI",
+      "url": "https://support.rockstargames.com/VI"
+    },
+    {
+      "name": "Rockstar Support: Performance support",
+      "url": "https://support.rockstargames.com/request/VI/performance-support"
     }
   ],
   "records": []
