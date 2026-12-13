@@ -41,6 +41,7 @@ export default function MapPage({ route }) {
   const [prefs] = usePrefs();
   const wrap = useRef(null);
   const cv = useRef(null);
+  const layersButton = useRef(null);
   const view = useRef({ k: 1, x: 0, y: 0 });
   const cam = useRef({ ...(is3d ? CAM.tilted : CAM.flat) });
   const fit = useRef(1);
@@ -500,6 +501,12 @@ export default function MapPage({ route }) {
     });
   };
 
+  const layersOpen = Boolean(panel && on && !results);
+  const closeLayers = () => {
+    layersButton.current?.focus({ preventScroll: true });
+    setPanel(false);
+  };
+
   return (
     <div className="map" ref={wrap} data-testid="map-page" data-mode={is3d ? "3d" : "2d"} data-layers={panel && !results ? "open" : "closed"} data-search={results ? "open" : "closed"}>
       <h1 className="sr-only">{route.title} of Leonida</h1>
@@ -533,7 +540,7 @@ export default function MapPage({ route }) {
             </ul>
           )}
         </div>
-        <button type="button" className="btn btn--ghost glass" onClick={() => { setQuery(""); setPanel((v) => results ? true : !v); }} aria-expanded={panel && !results} aria-controls="map-layers" data-testid="map-layers-button">
+        <button ref={layersButton} type="button" className="btn btn--ghost glass" onClick={() => { setQuery(""); setPanel((v) => results ? true : !v); }} aria-expanded={layersOpen} aria-controls={layersOpen ? "map-layers" : undefined} data-testid="map-layers-button">
           <Layers aria-hidden="true" /> <span>Layers</span> <span className="count" data-testid="map-layers-count">{activeCount}</span>
         </button>
         <Link to={{ pathname: is3d ? "/map" : "/3d", search: params.toString() ? `?${params}` : "" }} className="btn btn--ghost glass" aria-label={is3d ? "Switch to the flat 2D map" : "Switch to the tilted 3D map"} data-testid="map-mode-link">{is3d ? "2D" : "3D"}</Link>
@@ -542,14 +549,14 @@ export default function MapPage({ route }) {
         </button>
       </div>
 
-      {panel && on && !results && (
+      {layersOpen && (
         <section className="map__panel glass" id="map-layers" aria-label="Map layers" data-testid="map-layers-panel">
           <div className="flex items-center justify-between gap-2 mb-4">
             <h2 className="d3">Layers</h2>
             <div className="flex items-center gap-2">
               <button type="button" className="chip" onClick={() => setAll(true)} data-testid="map-layers-all">All</button>
               <button type="button" className="chip" onClick={() => setAll(false)} data-testid="map-layers-none">None</button>
-              <button type="button" className="icon-btn icon-btn--sm" onClick={() => setPanel(false)} aria-label="Close layers" data-testid="map-layers-close"><X /></button>
+              <button type="button" className="icon-btn icon-btn--sm" onClick={closeLayers} aria-label="Close layers" data-testid="map-layers-close"><X /></button>
             </div>
           </div>
           {grouped.map((g) => {

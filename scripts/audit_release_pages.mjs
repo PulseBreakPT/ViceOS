@@ -1,4 +1,6 @@
 import { auditNavigation } from "./audit_navigation2.mjs";
+import { auditCatalogueKeyboardFocus } from "./audit_catalogue_keyboard_focus.mjs";
+import { auditMapLayerFocus } from "./audit_map_layer_focus.mjs";
 // Release gate: inspect every named route of the built site at three viewport
 // sizes. It does not redistribute data, perform mutations or click game actions.
 import { existsSync, statSync } from "node:fs";
@@ -317,7 +319,7 @@ async function auditCataloguePageJump(page, base, viewport) {
       && document.querySelector('[data-testid="pager-jump"]')?.value==="1"
       && document.querySelector('[data-testid="pager-prev"]')?.disabled;
   },null,{timeout:16000});
-  return {largeCataloguePageJump:true};
+  return {largeCataloguePageJump:true,...(viewport.name==="desktop"?await auditCatalogueKeyboardFocus(page):{})};
 }
 
 // Keep the navigation focus check and the controls audit independent. The
@@ -328,7 +330,7 @@ async function auditViewportControls(context, base, viewport) {
   try {
     page=await context.newPage();
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
-    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport)};
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{})};
   } catch(error) {
     const location=page?.url()??"about:blank";
     return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};
