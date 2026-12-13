@@ -26,6 +26,7 @@ export const Header = ({ onMenu, onSearch, pinned }) => {
   const count = Object.keys(useFavorites().favs).length;
   return (
     <header className="header wrap" data-testid="site-header"
+      data-scroll-hidden={state.hidden && !pinned ? "true" : "false"}
       style={{ transform: state.hidden && !pinned ? "translateY(-165%)" : "none", "--header-veil": state.veil || pinned ? 1 : 0 }}>
       <Mark />
       <div className="flex items-center gap-2 sm:gap-3">

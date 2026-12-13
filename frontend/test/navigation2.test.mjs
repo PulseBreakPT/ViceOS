@@ -45,3 +45,9 @@ test("future or non-menu routes retain a deterministic discoverable fallback",()
   const all=routes(navigationModel(extended,true));
   assert.equal(all.filter(r=>r.path==="/future-unknown").length,1);
 });
+
+test("contextual navigation prioritizes the registered parent",()=>{
+  const child=m.routes.find(r=>r.parent&&m.byPath[r.parent]&&!m.byPath[r.parent].spoiler&&r.parent!=="/");
+  assert.ok(child);
+  assert.equal(contextualLinks(child,m,false)[0].path,child.parent);
+});

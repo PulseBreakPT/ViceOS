@@ -16,6 +16,7 @@ const NONE = [];
 export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   const [q, setQ] = useState("");
   const [term, setTerm] = useState("");
+  const [scope,setScope]=useState("all");
   const [prefs, setPrefs] = usePrefs();
   const [recent, setRecent] = useStored("vi.recent", NONE);
   const { items: visited } = useHistory();
@@ -33,6 +34,8 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
   const { data, isLoading,error,mutate } = useApi(active ? `/search?q=${encodeURIComponent(term)}&spoilers=${prefs.spoilers}` : null);
   const results = active && data?.q?.trim().toLowerCase() === term.trim().toLowerCase() && Array.isArray(data.groups) ? data : null;
   const needle = term.toLowerCase();
+  const showPages=scope==="all"||scope==="pages";
+  const showEntries=scope==="all"||scope==="entries";
   const pages = active && m ? rankedRouteSearch(m.routes.map(r=>({...r,blurb:(r.blurb||"")+" "+(NAV_GROUPS.find(g=>g.id===navLocation(r)?.group)?.label||"")})),term,8,prefs.spoilers) : [];
   const commands = [
     [`Spoilers: ${prefs.spoilers ? "hide" : "show"}`, "spoilers", () => setPrefs({ spoilers: !prefs.spoilers })],
@@ -53,7 +56,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
     if (next < 0) box.current.querySelector("input").focus();
     else hits[Math.min(next, hits.length - 1)].focus();
   };
-  const empty = results && results.total === 0 && !pages.length && !commands.length;
+  const empty = scope==="pages" ? active&&!pages.length&&!commands.length : results && (!showEntries||results.total===0) && (!showPages||(!pages.length&&!commands.length));
 
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
@@ -67,12 +70,14 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
             <label className="relative block">
               <span className="sr-only">Search the whole companion</span>
               <Search className="absolute left-[1.3em] top-1/2 -translate-y-1/2 w-[1.3em] h-[1.3em] text-[var(--accent-1)]" aria-hidden="true" />
-              <input autoFocus type="search" className="search__input" value={q} maxLength={120} onChange={(e) => setQ(e.target.value)} placeholder="Pages, vehicles, weapons, missions, places…" data-testid="search-input" />
+              <input autoFocus type="search" className="search__input" value={q} maxLength={120} onChange={(e) => {setQ(e.target.value);if(!e.target.value.trim())setScope("all");}} placeholder="Pages, vehicles, weapons, missions, places…" data-testid="search-input" />
+              {q && <button type="button" className="nav3-search-clear icon-btn icon-btn--sm" aria-label="Clear search" onClick={()=>{setQ("");setTerm("");setScope("all");box.current?.querySelector("input")?.focus();}}><X /></button>}
             </label>
             <p className="xs mute mt-3 mb-0 flex flex-wrap items-center gap-x-4 gap-y-1">
               <span>↑ ↓ to move</span><span className="inline-flex items-center gap-1"><CornerDownLeft className="w-3 h-3" aria-hidden="true" /> to open</span><span>Esc to close</span><span>/ or Ctrl K to search from any page</span>
             </p>
 
+            {active && <nav className="nav3-search-scopes" aria-label="Search scope">{[["all","All results"],["pages","Pages"],["entries","Database"]].map(([key,label])=><button type="button" key={key} className="chip" aria-pressed={scope===key} onClick={()=>setScope(key)} data-testid={`search-scope-${key}`}>{label}</button>)}</nav>}
             {!active && m && (
               <div className="grid gap-[calc(var(--u)*8)] mt-[calc(var(--u)*8)]">
                 {recent.length > 0 && (
@@ -102,7 +107,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
               </div>
             )}
 
-            {(pages.length > 0 || commands.length > 0) && (
+            {showPages && (pages.length > 0 || commands.length > 0) && (
               <div className="grid-auto mt-[calc(var(--u)*8)]" style={{ "--min": "21rem", alignItems: "start" }}>
                 {pages.length > 0 && (
                   <section data-testid="search-group-pages">
@@ -129,10 +134,10 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
                 )}
               </div>
             )}
-            {active && error && <p className="sm soft mt-4" role="alert">Database search unavailable. <button className="chip" onClick={()=>mutate()}>Retry</button></p>}
-            {active && !results && isLoading && !error && <p className="soft mt-[calc(var(--u)*10)]" data-testid="search-loading">Searching…</p>}
+            {showEntries && active && error && <p className="sm soft mt-4" role="alert">Database search unavailable. <button className="chip" onClick={()=>mutate()}>Retry</button></p>}
+            {showEntries && active && !results && isLoading && !error && <p className="soft mt-[calc(var(--u)*10)]" data-testid="search-loading">Searching…</p>}
             {empty && <p className="lead mt-[calc(var(--u)*10)] [overflow-wrap:anywhere]" data-testid="search-empty">Nothing in the companion matches “{term}”.</p>}
-            {results && results.total > 0 && (
+            {showEntries && results && results.total > 0 && (
               <div className="mt-[calc(var(--u)*8)]" data-testid="search-results">
                 <p className="sm soft mb-[calc(var(--u)*5)]" data-testid="search-total">{results.total >= 600 ? "600+" : results.total} database entries</p>
                 <div className="grid-auto" style={{ "--min": "21rem", alignItems: "start" }}>
