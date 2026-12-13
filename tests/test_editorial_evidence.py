@@ -89,7 +89,9 @@ class OfficialEditionEvidenceTests(unittest.TestCase):
         data = official['editions']
         self.assertEqual(len(data['ultimate']['items']), 16)
         self.assertEqual(len(data['vintage']['items']), 3)
-        self.assertEqual(len(data['buyerGuide']['links']), 7)
+        self.assertEqual(len(data['buyerGuide']['links']), 8)
+        self.assertEqual(len({link['url'] for link in data['buyerGuide']['links']}), 8)
+        self.assertIn('2Xfk96a8GyQSMKFrogTzNL', data['buyerGuide']['links'][-1]['url'])
         self.assertIn('Xbox codes are not region-locked', data['buyerGuide']['items'][3]['text'])
         self.assertIn('one month of GTA+', data['buyerGuide']['items'][4]['text'])
         self.assertNotEqual(data['ultimate']['source'], data['vintage']['source'])
@@ -103,6 +105,24 @@ class OfficialEditionEvidenceTests(unittest.TestCase):
         self.assertTrue(set(refs) <= identities)
         self.assertIn('active membership', official['gtaplus']['conditions'])
 
+    def test_gtaplus_claiming_and_boost_toggle_are_distinct(self):
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        gta = json.loads((root / "backend/data/official.json").read_text())["gtaplus"]
+        self.assertEqual(len(gta["benefits"]), 4)
+        self.assertIn("active membership", gta["conditions"])
+        help_ = gta["claimHelp"]
+        for term in ("open Store", "Account, then Rockstar Games", "Some benefits cannot be toggled",
+                     "does not cancel your membership"):
+            self.assertIn(term, help_["text"])
+        self.assertEqual({url for _, url in help_["links"]}, {
+            "https://support.rockstargames.com/articles/xnog5TdRlbJNQosdltLFS/claiming-gta-benefits-in-grand-theft-auto-vi",
+            "https://support.rockstargames.com/articles/26KW2dEj0DijhIBv89ZlO6/toggling-gta-benefits-off-and-on-in-grand-theft-auto-vi",
+        })
+        page = (root / "frontend/src/pages/Editions.jsx").read_text()
+        self.assertIn('data-testid="edition-gtaplus-claim-help"', page)
+        self.assertIn('gtaplus.claimHelp.links.map', page)
+
     def test_new_platform_claims_and_vintage_sheets_keep_their_evidence(self):
         from pathlib import Path
         root = Path(__file__).resolve().parents[1]
@@ -110,6 +130,8 @@ class OfficialEditionEvidenceTests(unittest.TestCase):
         data = read('data/official.json')['editions']['buyerGuide']
         claims = {r['title']:r['text'] for r in data['items']}
         self.assertIn('does not skip the story milestone', claims['Find the reward in the game'])
+        self.assertIn('December 8 patch fixed in-game Store tiles', claims['Find the reward in the game'])
+        self.assertIn('purchasing account before paying again', claims['Find the reward in the game'])
         self.assertIn('March 31, 2027', claims['GTA+ launch month on PlayStation'])
         self.assertIn('within 180 days', claims['GTA+ launch month on Xbox'])
         self.assertIn('renews unless cancelled', claims['GTA+ launch month on Xbox'])
@@ -168,3 +190,38 @@ class MissionPatchDossiersTest(unittest.TestCase):
             self.assertEqual(claim["url"], r["source"]["url"])
             self.assertIn("December 8", claim["locus"])
             self.assertIn(wording, patch["blocks"][0]["text"])
+
+
+class OptionalDatePatchEvidenceTest(unittest.TestCase):
+    def test_optional_date_fix_matches_the_existing_spoiler_gated_card(self):
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        rows = json.loads((root / "backend/data/gtatown_missions.json").read_text())["entries"]
+        [row] = [row for row in rows if row["slug"] == "its-a-date"]
+        record = json.loads((root / "backend/content/records/missions/its-a-date.json").read_text())
+        self.assertEqual((record["slug"], record["name"]), (row["slug"], row["name"]))
+        self.assertTrue(record["spoiler"] and row["spoiler"])
+        self.assertTrue(all(section["spoiler"] for section in record["sections"]))
+        self.assertNotIn("entity", record)
+        claim = record["sections"][0]["blocks"][0]["claim_source"]
+        self.assertEqual(claim["status"], "official")
+        self.assertIn("November 30", claim["locus"])
+
+
+class RetailGlitchRetestEvidenceTest(unittest.TestCase):
+    def test_stash_bag_retest_is_not_presented_as_an_official_fix(self):
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        guide = json.loads((root / "backend/content/pages/guides-glitches.json").read_text())
+        [section] = [s for s in guide["sections"] if "stash-bag" in s["heading"]]
+        self.assertEqual(section["status"], "community")
+        claim = section["body"][0]
+        self.assertIn("Xbox", claim)
+        self.assertIn("December 8", claim)
+        self.assertIn("could not reproduce", claim)
+        self.assertIn("do not list this change", claim)
+        self.assertIn("not confirmation about every platform", claim)
+        self.assertTrue(section["links"][0][1].startswith("https://insider-gaming.com/"))
+        self.assertEqual(section["links"][-1][1], "/guides/money-and-buckme")

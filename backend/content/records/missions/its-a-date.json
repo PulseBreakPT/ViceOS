@@ -1,0 +1,50 @@
+{
+  "key": "missions",
+  "slug": "its-a-date",
+  "name": "It's a Date!",
+  "kicker": "GTA VI · Story Mode",
+  "summary": "Check the published fix if the optional mission no longer appears on the in-game map.",
+  "status": "official",
+  "spoiler": true,
+  "checked": "2026-12-13",
+  "source": {
+    "name": "Rockstar Support: GTA VI title update notes",
+    "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "When the date marker disappears",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The November 30 update addressed a bug that could remove the marker for this optional mission from the map. A vanished marker on an older build is not proof that you missed the mission permanently.",
+          "claim_source": {
+            "name": "Rockstar Support: GTA VI title update notes",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "November 30 · Headline Fixes · It’s a Date",
+            "status": "official",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Check the marker before replaying",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If the marker was visible earlier, install the current update, restart the game and check the same save before replaying earlier missions. If it never appeared, record that separately when asking for help. The published fix does not establish that the marker is available at every story stage or that every affected save will recover."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rockstar Support: GTA VI title update notes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    }
+  ]
+}

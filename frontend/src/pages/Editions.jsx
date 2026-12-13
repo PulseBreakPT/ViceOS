@@ -104,6 +104,9 @@ export default function Editions({ route }) {
           {gtaplus.benefits.map((b, i) => <Reveal key={b.name} delay={i * 0.05}><Item item={b} id={`gtaplus-${i}`} /></Reveal>)}
         </div>
         {gtaplus.conditions && <p className="sm soft mt-4" data-testid="edition-gtaplus-conditions">{gtaplus.conditions}{" "}<ReferenceLink className="credit" href={gtaplus.terms} target="_blank" rel="noopener noreferrer">GTA+ terms</ReferenceLink></p>}
+        {gtaplus.claimHelp && <p className="sm soft mt-4" data-testid="edition-gtaplus-claim-help">
+          {gtaplus.claimHelp.text}{gtaplus.claimHelp.links.map(([label, url]) => <span key={url}>{" "}<ReferenceLink className="credit" href={url} target="_blank" rel="noopener noreferrer">{label}</ReferenceLink></span>)}
+        </p>}
         <ReferenceLink className="credit inline-block mt-[calc(var(--u)*5)]" href={gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</ReferenceLink>
       </section>
     </div>

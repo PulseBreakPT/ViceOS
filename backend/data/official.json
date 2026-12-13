@@ -2589,7 +2589,7 @@
         },
         {
           "title": "Find the reward in the game",
-          "text": "In the pause menu, open Store and select Ultimate Edition or Vintage Vice City Pack, depending on the reward. Open the named item to see its requirement, then return to the game to collect it. Having the add-on on your account does not skip the story milestone."
+          "text": "In the pause menu, open Store and select Ultimate Edition or Vintage Vice City Pack, depending on the reward. Open the named item to see its requirement, then return to the game to collect it. Having the add-on on your account does not skip the story milestone. Rockstar’s December 8 patch fixed in-game Store tiles that opened the wrong page. If a link misdirects you, check the installed game update and confirm your edition on the purchasing account before paying again. A wrong link is not the same as an item missing from the shop where you claim it."
         },
         {
           "title": "GTA+ launch month on PlayStation",
@@ -2628,6 +2628,10 @@
         {
           "label": "Rockstar Support: redeem the included GTA+ month",
           "url": "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order"
+        },
+        {
+          "label": "Rockstar Support: December 8 Store link fix",
+          "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
         }
       ]
     }
@@ -2666,7 +2670,14 @@
       }
     ],
     "conditions": "Rockstar requires an active membership and an internet connection to access or claim GTA+ benefits. Subscription and availability terms can change.",
-    "terms": "https://www.rockstargames.com/gta-plus/legal"
+    "terms": "https://www.rockstargames.com/gta-plus/legal",
+    "claimHelp": {
+      "text": "To claim a benefit, open Store in the pause menu and select GTA+. Read the item’s instructions before returning to the game. To turn supported boosts off during play, open Account, then Rockstar Games, then GTA+ Boosts. Some benefits cannot be toggled. This switch does not cancel your membership.",
+      "links": [
+        ["How to claim benefits", "https://support.rockstargames.com/articles/xnog5TdRlbJNQosdltLFS/claiming-gta-benefits-in-grand-theft-auto-vi"],
+        ["How to toggle boosts", "https://support.rockstargames.com/articles/26KW2dEj0DijhIBv89ZlO6/toggling-gta-benefits-off-and-on-in-grand-theft-auto-vi"]
+      ]
+    }
   },
   "news": [
     {
