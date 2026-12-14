@@ -106,6 +106,13 @@ class TestFieldManual(unittest.TestCase):
         normalized = lambda text: re.sub(r"[^a-z0-9 ]", "", text.casefold())
         self.assertEqual(len({normalized(tip["heading"]) for tip in tips}), len(tips))
         self.assertEqual(len({normalized(tip["body"][0]) for tip in tips}), len(tips))
+        resume_heading = "Check a stale Xbox frame rate after a full restart"
+        resume_source = "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
+        resume_tip = next(tip for tip in tips if tip["heading"] == resume_heading)
+        self.assertIn("Save first", resume_tip["body"][0])
+        self.assertIn("Quick Resume settings", resume_tip["body"][0])
+        self.assertEqual(sum(url == resume_source for _, url in resume_tip["links"]), 1)
+        self.assertIn(resume_source, {source["url"] for source in load(PREFIX + "patch-symptom-checks")["sources"]})
         waink_pins = {
             "Pair two different scans in Ambrosia": {"waink-landmark-011", "waink-curiosity-014"},
             "Treat Bobcat Key as its own stop": {"waink-landmark-026"},
@@ -135,6 +142,8 @@ class TestFieldManual(unittest.TestCase):
                         continue
                     if tip["heading"] == waink_ambrosia and url == "/track/trophies/you-wainker":
                         self.assertIn("you-wainker", trophy_ids)
+                        continue
+                    if tip["heading"] == resume_heading and url == resume_source:
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")

@@ -45,6 +45,20 @@
       ]
     },
     {
+      "heading": "Share control of one player on Xbox Series X|S",
+      "status": "official",
+      "body": [
+        "If you want help steering or handling a tricky sequence on a local Xbox Series console, Xbox Controller Assist can combine input from two controllers. One person can steer while the other helps with the remaining controls.",
+        "Both controllers act as one player. This is a console accessibility feature, not a way to unlock local multiplayer in GTA VI."
+      ],
+      "links": [
+        [
+          "Xbox Accessibility · Controller Assist",
+          "https://www.xbox.com/en-GB/community/for-everyone/accessibility"
+        ]
+      ]
+    },
+    {
       "heading": "Adjust feedback or restore defaults",
       "status": "official",
       "body": [
@@ -80,6 +94,10 @@
     {
       "name": "PlayStation Support · PS5 second-controller assistance",
       "url": "https://www.playstation.com/pt-pt/support/hardware/second-controller-assistance/"
+    },
+    {
+      "name": "Xbox Accessibility · Controller Assist",
+      "url": "https://www.xbox.com/en-GB/community/for-everyone/accessibility"
     }
   ],
   "fields": [

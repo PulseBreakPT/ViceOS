@@ -64,7 +64,8 @@
       "status": "community",
       "body": [
         "Use the in-game Camera to take a phone picture and Gallery to look for that saved shot. For a composed screenshot from the pause menu, use Photo Studio instead and check the console’s capture gallery after saving.",
-        "Use Snapmatic to look through in-game posts. When you want to visit a pictured place, set a map destination from the post; the feed is not the place to send your own studio capture."
+        "Use Snapmatic to look through in-game posts. When you want to visit a pictured place, set a map destination from the post; the feed is not the place to send your own studio capture.",
+        "To send a GTA VI screenshot to your phone on PS5, capture the scene with the console’s Create button. If it does not appear automatically, find it in PS5 Media Gallery and use Options > Upload to PlayStation App. Sony lists eligible captures in the app for 14 days. A shot saved only to GTA VI’s phone Gallery is not a console capture."
       ],
       "links": [
         [
@@ -78,6 +79,10 @@
         [
           "In-game Photo Studio",
           "/creators/photo-studio"
+        ],
+        [
+          "PlayStation Portugal · Send a PS5 capture to the PlayStation App",
+          "https://www.playstation.com/pt-pt/support/games/ps5-game-captures-ps-app/"
         ]
       ]
     },
