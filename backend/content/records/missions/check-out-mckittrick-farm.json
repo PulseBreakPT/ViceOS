@@ -1,0 +1,61 @@
+{
+  "key": "missions",
+  "slug": "check-out-mckittrick-farm",
+  "name": "Check Out McKittrick Farm",
+  "kicker": "GTA VI · Story Mode",
+  "summary": "An optional mission guide with the steps kept behind the spoiler filter.",
+  "status": "reported",
+  "spoiler": true,
+  "checked": "2026-12-14",
+  "source": {
+    "name": "PowerPyx: Check Out McKittrick Farm walkthrough",
+    "url": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Read the pilot-job flyer before driving to the farm",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look on the wall outside the Starlet Motel reception in Kelly County. Interact with Kyle’s flyer to add this optional job to the map, then head for the airstrip east of the motel. If you have reached the airstrip without a marker, check the flyer before assuming the job is unavailable.",
+          "claim_source": {
+            "name": "PowerPyx: Check Out McKittrick Farm walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+            "locus": "Read Kyle’s Flyer; Check Out McKittrick Farm",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Select the spray tool and finish at the airstrip",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "After accepting the job, take off in Kyle’s crop duster. Select Spray Chemicals in the game’s weapon wheel and follow the field marked by Kyle on the map or minimap. After the objective clears, land back at the airstrip and speak to Kyle; landing alone does not finish the job.",
+          "claim_source": {
+            "name": "PowerPyx: Check Out McKittrick Farm walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+            "locus": "Crop Dust over Kyle; Land and Speak to Kyle",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx: Check Out McKittrick Farm walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"
+    },
+    {
+      "name": "GTABase: Check Out McKittrick Farm mission guide",
+      "url": "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm"
+    }
+  ]
+}

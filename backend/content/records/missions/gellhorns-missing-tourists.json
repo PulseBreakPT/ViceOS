@@ -1,0 +1,61 @@
+{
+  "key": "missions",
+  "slug": "gellhorns-missing-tourists",
+  "name": "Gellhorn's Missing Tourists",
+  "kicker": "GTA VI · Side mission",
+  "summary": "A spoiler-gated guide to starting and following this optional investigation.",
+  "status": "community",
+  "spoiler": true,
+  "checked": "2026-12-13",
+  "source": {
+    "name": "PowerPyx · Gellhorn’s Missing Tourists walkthrough",
+    "url": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Start from a poster you can still reach",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Inspect a missing-person poster in Port Gellhorn to begin. The Starlet Motel office is one Chapter 2 option, not the only trigger. If you have lost access to the office, check the exterior wall of the Port Gellhorn 247 store just south of Delights instead.",
+          "claim_source": {
+            "name": "PowerPyx · Gellhorn’s Missing Tourists walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+            "locus": "Starting Location · Missing Persons Poster",
+            "status": "community",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Use the three photographs to plan your search",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Once you have the case photographs, treat the pond, junkyard and trailer park as separate stops. The tree photo points toward the small curved pond between the airstrip and town; the junkyard is east of Port Gellhorn’s Pay ’n’ Spray. Check that the game registers each lead before leaving the area.",
+          "claim_source": {
+            "name": "PowerPyx · Gellhorn’s Missing Tourists walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+            "locus": "Objectives · Tree Photo, Junkyard Photo and Trailer Park Photo",
+            "status": "community",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PowerPyx · Gellhorn’s Missing Tourists walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"
+    },
+    {
+      "name": "IGN · Gellhorn’s Missing Tourists gameplay walkthrough (spoilers)",
+      "url": "https://www.youtube.com/watch?v=9ghxq2sC1f0"
+    }
+  ]
+}

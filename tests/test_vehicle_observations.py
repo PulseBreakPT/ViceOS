@@ -73,7 +73,17 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 141)
+        self.assertEqual(len(actual), 149)
+        self.assertEqual({key for key, row in dossiers.items() if any(
+            b.get("claim_source", {}).get("url") == SOURCES["Leonida Man"]
+            for sec in row["sections"] for b in sec["blocks"])},
+            {"vehicles/big-cat-furia", "vehicles/partytime-caddy",
+             "vehicles/ghosts-exposed-parkland", "vehicles/erotic-journey", "vehicles/rudolph-tao",
+             "vehicles/flamingo-bobcat", "vehicles/punk-putter-caddy"})
+        for slug in ("big-cat-furia", "partytime-caddy", "ghosts-exposed-parkland", "erotic-journey", "rudolph-tao", "flamingo-bobcat", "punk-putter-caddy"):
+            refs = [src["url"] for src in dossiers["vehicles/" + slug]["sources"]]
+            self.assertEqual(refs.count(SOURCES["Leonida Man"]), 1)
+            self.assertTrue(all(refs.count(url) == 1 for url in SUPPORT[slug]))
         for group, count in (("Topper", 6), ("Girlypop", 11), ("Race Bikes", 6)):
             self.assertEqual(sum(any(
                 b.get("claim_source", {}).get("url") == SOURCES[group]
@@ -103,8 +113,16 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
             self.assertTrue(all(refs.count(url) == 1 for url in SUPPORT[slug]), slug)
         self.assertNotIn("vehicles/survivor-riata", actual)
         self.assertNotIn("vehicles/vanessas-growler", actual)
-        for slug in ("highwayman-sanchez", "kds-sfb-1000", "memorial-sanchez", "tropical-manchez", "crushed-velvet-double-t"):
+        for slug in ("highwayman-sanchez", "kds-sfb-1000", "memorial-sanchez", "tropical-manchez"):
             self.assertNotIn("vehicles/" + slug, actual)
+        crushed = dossiers["vehicles/crushed-velvet-double-t"]
+        [note] = [b for sec in crushed["sections"] for b in sec["blocks"]
+                  if b.get("claim_source", {}).get("url") == LOCATION_OVERRIDES["crushed-velvet-double-t"]]
+        self.assertIn("Sound4Sound", note["text"])
+        self.assertIn("south of the studio", note["text"])
+        self.assertEqual(note["claim_source"]["status"], "reported")
+        self.assertTrue(all(sum(s["url"] == url for s in crushed["sources"]) == 1
+                            for url in SUPPORT["crushed-velvet-double-t"]))
         street = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Street Racer"]
             for s in row["sections"] for b in s["blocks"])}

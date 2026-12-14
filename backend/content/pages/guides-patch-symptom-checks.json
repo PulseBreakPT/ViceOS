@@ -42,7 +42,7 @@
       "status": "official",
       "body": [
         "When GPS seems broken, test one simple route and check the destination, the minimap line and spoken cue independently. Rockstar lists fixes for each failure, and the UI has separate navigation options.",
-        "Write down which part fails; hearing a turn early is not the same as selecting or showing the wrong destination."
+        "Write down which part fails; hearing a turn early is not the same as selecting or showing the wrong destination. If a directional audio indicator itself freezes with HDR on, Rockstar lists a separate November 30 fix. On the current game version, note whether sound still plays and which indicator stopped updating. For a problem with the whole picture instead, see the HDR setup checklist."
       ],
       "links": [
         [
@@ -52,6 +52,10 @@
         [
           "Rockstar Support · Settings categories",
           "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+        ],
+        [
+          "Rockstar Support · General HDR troubleshooting",
+          "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
         ]
       ]
     },
@@ -182,6 +186,10 @@
     {
       "name": "PlayStation · Game launch diagnostics",
       "url": "https://www.playstation.com/en-gb/support/games/game-launch-issues/"
+    },
+    {
+      "name": "Rockstar Support \u00b7 General HDR troubleshooting",
+      "url": "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
     }
   ]
 }
