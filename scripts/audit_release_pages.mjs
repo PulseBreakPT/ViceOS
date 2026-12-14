@@ -327,6 +327,43 @@ async function auditCataloguePageJump(page, base, viewport) {
   return {largeCataloguePageJump:true,...(viewport.name==="desktop"?await auditCatalogueKeyboardFocus(page):{})};
 }
 
+const recordsPath=resolve(build,"data/records.json");
+const hasAholDossier=existsSync(recordsPath)&&Boolean(
+  JSON.parse(await readFile(recordsPath,"utf8"))["vehicles/ahol-blista"]);
+
+async function auditAholSpoilerScope(page, base) {
+  await page.goto(base+"#/garage/vehicles/ahol-blista",{waitUntil:"domcontentloaded",timeout:20000});
+  const dossier=page.getByTestId("detail-page");
+  await dossier.getByRole("heading",{name:/Design inspiration/i}).waitFor({state:"visible",timeout:20000});
+  const detail=dossier.getByRole("heading",{name:"Collection requirement and pickup",exact:true});
+  const mapLink=dossier.getByTestId("record-map-pin-standout-vehicle-307");
+  async function checkHidden() {
+    if(await detail.count()||await mapLink.count()||
+      /Diablo Roofing Garage|scanning its 112 pieces/i.test(await dossier.textContent())){
+      throw Error("Ahol Blista collection or pickup details leaked with spoilers hidden");
+    }
+  }
+  async function setSpoilers(visible) {
+    await page.getByTestId("header-menu-button").click();
+    const toggle=page.getByTestId("pref-spoilers-toggle");
+    await toggle.waitFor({state:"visible",timeout:10000});
+    if((await toggle.getAttribute("aria-pressed"))!==String(visible))await toggle.click();
+    await page.getByTestId("menu-close-button").click();
+  }
+  await setSpoilers(false);
+  await checkHidden();
+  await setSpoilers(true);
+  await detail.waitFor({state:"visible",timeout:10000});
+  if(!(await mapLink.isVisible())||
+    !(await mapLink.getAttribute("href"))?.endsWith("#/map?pin=standout-vehicle-307")||
+    !/Diablo Roofing Garage/i.test(await dossier.textContent())){
+    throw Error("Ahol Blista reveal did not show the expected vehicle pickup and link");
+  }
+  await setSpoilers(false);
+  await checkHidden();
+  return {aholBlistaPickupSpoilerGated:true};
+}
+
 // Keep the navigation focus check and the controls audit independent. The
 // controls still share a document and preferences within their full round trip.
 async function auditViewportControls(context, base, viewport) {
@@ -335,7 +372,7 @@ async function auditViewportControls(context, base, viewport) {
   try {
     page=await context.newPage();
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
-    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{})};
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(hasAholDossier&&["desktop","mobile"].includes(viewport.name)?await auditAholSpoilerScope(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{})};
   } catch(error) {
     const location=page?.url()??"about:blank";
     return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};
