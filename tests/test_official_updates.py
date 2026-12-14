@@ -11,7 +11,7 @@ class OfficialUpdatesTests(unittest.TestCase):
         page = json.loads((PAGES / 'bugs.json').read_text())
         self.assertEqual(len(page['sections']), 2)
         self.assertEqual(page['sections'][0]['links'], [['Confirmed fixes', '/fixes']])
-        body, evidence, ps5_triage = page['sections'][1]['body']
+        body, evidence, ps5_triage, venue_triage = page['sections'][1]['body']
         self.assertIn('Story mode technical support', body)
         self.assertIn('Performance support', body)
         self.assertIn('exact error code', evidence)
@@ -19,6 +19,12 @@ class OfficialUpdatesTests(unittest.TestCase):
         self.assertIn('Options > Information > Download Status', ps5_triage)
         self.assertIn('other installed games', ps5_triage)
         self.assertIn('A console reset is not a first diagnostic step', ps5_triage)
+        self.assertIn('If a bar or club will not let you in', venue_triage)
+        self.assertIn('a venue you can enter but find empty', venue_triage)
+        self.assertIn('November 30 update', venue_triage)
+        self.assertIn('without naming venues or specifying opening hours', venue_triage)
+        self.assertIn('whether you saw an entry prompt or crossed the doorway', venue_triage)
+        self.assertIn('One visit is not enough', venue_triage)
         urls = {url for _, url in page['sections'][1]['links']}
         self.assertEqual(urls, {
             'https://support.rockstargames.com/VI',
