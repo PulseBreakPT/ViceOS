@@ -73,7 +73,16 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 149)
+        self.assertEqual(len(actual), 155)
+        fine_slugs = ('pop-art-cypher', 'king-of-swing-youga', 'elven-queen-youga', 'flower-powered-rancher', 'flower-child-woodland', 'dot-matrix-dibnah')
+        self.assertEqual({key for key, row in dossiers.items() if any(
+            b.get("claim_source", {}).get("url") == SOURCES["Fine Art"]
+            for sec in row["sections"] for b in sec["blocks"])},
+            {"vehicles/" + slug for slug in fine_slugs})
+        for slug in fine_slugs:
+            refs = [src["url"] for src in dossiers["vehicles/" + slug]["sources"]]
+            self.assertEqual(refs.count(SOURCES["Fine Art"]), 1)
+            self.assertTrue(all(refs.count(url) == 1 for url in SUPPORT[slug]))
         self.assertEqual({key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Leonida Man"]
             for sec in row["sections"] for b in sec["blocks"])},

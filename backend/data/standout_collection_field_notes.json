@@ -4137,5 +4137,184 @@
       "https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy",
       "https://map.informant.gg/places/maibatsu-punk-putter-caddy"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "pop-art-cypher",
+    "name": "Pop Art Cypher",
+    "section": {
+      "title": "Look in the parking structure by Panos Plaza",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Bayside, start at Panos Plaza and check the parking structure next to it, not the plaza’s street frontage. The walkthrough places the bright patterned Cypher between the stairways; match the Pop Art variant before scanning.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Pop Art Cypher",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Pop Art Cypher",
+      "url": "https://gtatown.com/garage/vehicles/pop-art-cypher"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://map.informant.gg/places/ubermacht-pop-art-cypher",
+      "https://gtaafterdark.com/guides/standout-vehicle-241/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "king-of-swing-youga",
+    "name": "King of Swing Youga",
+    "section": {
+      "title": "Start at the eastern Watson Bay RV park",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the parking area at the RV park on the east side of Watson Bay for the painted Youga van. The Erotic Journey at the same park is a different Standout: that one is a motorhome with a flamingo on its roof.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "King of Swing Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "King of Swing Youga",
+      "url": "https://gtatown.com/garage/vehicles/king-of-swing-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-281/",
+      "https://mappulse.gg/gta-6/standout-vehicles/bravado-king-of-swing-youga"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "elven-queen-youga",
+    "name": "Elven Queen Youga",
+    "section": {
+      "title": "Use Fort Acid’s rainbow fence as the landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Fort Acid north of Capri, check the side approach by the rainbow-painted fence for the van with fantasy artwork. The nearby Acid Youga is a separate entry, so match the Elven Queen name before counting it.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Elven Queen Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Elven Queen Youga",
+      "url": "https://gtatown.com/garage/vehicles/elven-queen-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://map.informant.gg/places/bravado-elven-queen-youga",
+      "https://leonidamotorclub.com/gta-6/cars/elven-queen-youga/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "flower-powered-rancher",
+    "name": "Flower Powered Rancher",
+    "section": {
+      "title": "Check the barn, not the roadside",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the Mount Kalaga park area, check inside the large barn off Forest Mill Road for the pickup with flower artwork. Confirm the Flower Powered name rather than counting a standard Rancher parked elsewhere.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Flower Powered Rancher",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Flower Powered Rancher",
+      "url": "https://gtatown.com/garage/vehicles/flower-powered-rancher"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gta6secrets.net/en/secrets/flower-powered-rancher/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "flower-child-woodland",
+    "name": "Flower Child Woodland",
+    "section": {
+      "title": "Use the Psychic Boutique & Garden sign",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Key Lento, follow the road south from The Wonder Whale to Psychic Boutique & Garden. Look near the shop sign for the green wagon with a rainbow and peace emblem. 'Psychic parlour' and 'Boutique & Garden' refer to this same shop, not two confirmed pickup spots.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Flower Child Woodland",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Flower Child Woodland",
+      "url": "https://gtatown.com/garage/vehicles/flower-child-woodland"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-095/",
+      "https://gta6.house/library/businesses/psychic-boutique-garden"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "dot-matrix-dibnah",
+    "name": "Dot Matrix Dibnah",
+    "section": {
+      "title": "Look for the yacht at a villa dock on Vespucci Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Search the waterfront at the north end of Vespucci Island for the brightly painted yacht tied outside a villa. Guides using the wider Rialto Islands label are describing the same island group; start on Vespucci rather than searching all the islands.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Dot Matrix Dibnah",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Dot Matrix Dibnah",
+      "url": "https://gtatown.com/garage/vehicles/dot-matrix-dibnah"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://www.magicgameworld.com/gta-6-dot-matrix-dibnah-location-on-the-vespucci-island-canal/",
+      "https://gta6.house/library/locations/vespucci-island"
+    ]
   }
 ]
