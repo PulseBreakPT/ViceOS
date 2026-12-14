@@ -1,0 +1,51 @@
+{
+  "key": "vehicles",
+  "slug": "ahol-blista",
+  "name": "Ahol Blista",
+  "status": "community",
+  "source": {
+    "name": "ViceOS editorial",
+    "url": "https://pulsebreakpt.github.io/ViceOS/#/about"
+  },
+  "metrics": [],
+  "sources": [],
+  "sections": [
+    {
+      "title": "Collection requirement and pickup",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Finish Geographies of Trash by scanning its 112 pieces with WAiNK. Check the in-game totals under Progress › Collections › Ahol Street Art, not the number of pins on the ViceOS map.",
+          "claim_source": {
+            "name": "PowerPyx · Ahol Street Art walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/",
+            "locus": "112 scans across 11 sets",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        },
+        {
+          "t": "p",
+          "text": "After completing the scans, look for the Blista at Diablo Roofing Garage in Salton. The Downtown street-art pin shows where to scan a piece, not where to collect the car.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Ahol Blista · garage in Salton after the collection",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "title": "Open the Ahol Blista vehicle pin",
+              "map_pin": "standout-vehicle-307"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
