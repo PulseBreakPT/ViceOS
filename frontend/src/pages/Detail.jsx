@@ -1,4 +1,5 @@
 import { ContextualVisual } from "@/components/ContextualVisual";
+import { IFruitAvatar, IFruitCredit, hasIFruitAvatar } from "@/components/IFruitAvatar";
 import { safeSummary, titleSize, uniqueEntries } from "@/lib/sssIntelligence.mjs";
 import { entityOfficialGallery, entityOfficialImage, entityDisplayGallery, displayableEntityImage, routeBannerArt } from "@/lib/officialMedia";
 import { DataUnavailable } from "@/components/RouteRecovery";
@@ -130,7 +131,7 @@ export default function Detail({ route, category, slug, dynamic }) {
         <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
         <header className="character-editorial__header">
           <p className="d4">{e.facets.role || "Character"}{e.facets.region ? " · " + e.facets.region : ""}</p>
-          <h1 className="d1" data-testid="detail-title">{e.name}</h1>
+          {hasIFruitAvatar(e) ? <div className="flex items-center gap-3"><IFruitAvatar entity={e} size={48} /><h1 className="d1" data-testid="detail-title">{e.name}</h1></div> : <h1 className="d1" data-testid="detail-title">{e.name}</h1>}
           {e.status === "official" && e.subtitle && <p className="lead">{e.subtitle}</p>}
           <div className="flex flex-wrap gap-3"><FavButton entity={e} size="md" /><ShareButton /></div>
         </header>
@@ -139,10 +140,10 @@ export default function Detail({ route, category, slug, dynamic }) {
           <ContextualVisual entity={e} />
           {sections.map(s => <section key={s.title}><h2 className="h2">{s.title}</h2>{s.blocks.map((b,i) => <div key={i}><p>{b.text}</p><ClaimSource value={b.claim_source} /></div>)}</section>)}
           {!sections.length && <section><h2 className="h2">Biography</h2><p>{e.summary || "No verified biography."}</p></section>}
-          {relations.size > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{Array.from(relations.values(), r => <div key={r.slug}><Link to={`${catalogPath("characters")}/${r.slug}`} className="chip">{r.name}</Link>{r.source && <div><ClaimSource value={r.source} /></div>}</div>)}</div></section>}
+          {relations.size > 0 && <section><h2 className="h2">Related characters</h2><div className="flex flex-wrap gap-2">{Array.from(relations.values(), r => <div key={r.slug}><Link to={`${catalogPath("characters")}/${r.slug}`} className="chip"><IFruitAvatar entity={{ category: "characters", slug: r.slug }} size={24} />{r.name}</Link>{r.source && <div><ClaimSource value={r.source} /></div>}</div>)}</div></section>}
           {e.extra?.quotes?.[0] && <blockquote className="quote grad-text">“{e.extra.quotes[0]}”</blockquote>}
           {images.length > 1 && <section><h2 className="h2">Gallery</h2><Gallery images={images.slice(1)} id="character-editorial-gallery" /></section>}
-          <footer className="character-editorial__sources"><p className="xs mute">Sources</p>{(record?.sources || [e.source]).filter(Boolean).map(s => <ReferenceLink key={s.url} className="credit" href={s.url} target="_blank" rel="noreferrer">{s.name}</ReferenceLink>)}{images.length > 0 && <p className="xs mute">Artwork © Rockstar Games{portrait && <> · <ReferenceLink className="credit" href={portrait.url} target="_blank" rel="noreferrer">{portrait.name}</ReferenceLink></>}</p>}</footer>
+          <footer className="character-editorial__sources"><p className="xs mute">Sources</p>{(hasIFruitAvatar(e) || Array.from(relations.values()).some(r => hasIFruitAvatar({ category: "characters", slug: r.slug }))) && <IFruitCredit />}{(record?.sources || [e.source]).filter(Boolean).map(s => <ReferenceLink key={s.url} className="credit" href={s.url} target="_blank" rel="noreferrer">{s.name}</ReferenceLink>)}{images.length > 0 && <p className="xs mute">Artwork © Rockstar Games{portrait && <> · <ReferenceLink className="credit" href={portrait.url} target="_blank" rel="noreferrer">{portrait.name}</ReferenceLink></>}</p>}</footer>
         </div>
       </article>
     );
