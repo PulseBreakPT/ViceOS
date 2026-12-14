@@ -95,6 +95,14 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn("December 8", autosave["body"][0])
         self.assertEqual({url for _, url in autosave["links"] if url.startswith("/")}, autosave_guide_links)
         self.assertIn(f"{len(tips)} practical tips", self.index["summary"])
+        debug_targets = {
+            "Keep the title update separate from the console update": {"/patches"},
+            "Separate written route, turn sound and absent line": {"/guides/hud"},
+            "Preserve the scene for a useful bug report": {"/bugs"},
+        }
+        for heading, targets in debug_targets.items():
+            block = next(tip for tip in tips if tip["heading"] == heading)
+            self.assertEqual({url for _, url in block["links"] if url.startswith("/")}, targets)
         normalized = lambda text: re.sub(r"[^a-z0-9 ]", "", text.casefold())
         self.assertEqual(len({normalized(tip["heading"]) for tip in tips}), len(tips))
         self.assertEqual(len({normalized(tip["body"][0]) for tip in tips}), len(tips))
@@ -117,7 +125,7 @@ class TestFieldManual(unittest.TestCase):
                 self.assertTrue(any(urlparse(url).hostname in ALLOWED for _, url in tip["links"]))
                 for label, url in tip["links"]:
                     self.assertTrue(label)
-                    if tip is autosave and url in autosave_guide_links:
+                    if (tip is autosave and url in autosave_guide_links) or url in debug_targets.get(tip["heading"], set()):
                         self.assertTrue(any(route["path"] == url for route in ROUTES))
                         continue
                     if tip["heading"] in waink_pins and url.startswith("/map?pin="):
