@@ -18,8 +18,21 @@ export function fuzzyTitle(query,title) {
   const q=words(query),t=words(title);
   if(!q.length||q.length>8||!t.length)return -1;
   const eq=(x,y)=>canonical(x)===canonical(y);
-  if(q.every(x=>t.some(y=>eq(x,y))))return 5;
-  if(q.every(x=>t.some(y=>eq(x,y)||(x.length>=4&&y.length>=4&&oneEdit(x,y)))))return 6;
+  const distinct=[...new Set(q.map(canonical))];
+  const assign=(match)=> {
+    const owners=new Map();
+    function visit(i,seen){
+      for(let j=0;j<t.length;j++)if(!seen.has(j)&&match(distinct[i],t[j])){
+        seen.add(j);
+        if(!owners.has(j)||visit(owners.get(j),seen)){owners.set(j,i);return true;}
+      }
+      return false;
+    }
+    return distinct.every((_,i)=>visit(i,new Set()));
+  };
+  if(assign(eq))return 5;
+  // Bound fuzzy work; at most one typo across a multi-word query.
+  if(distinct.some((word,i)=>assign((x,y)=>eq(x,y)||(x===word&&x.length>=4&&y.length>=4&&oneEdit(x,y)))))return 6;
   return -1;
 }
 const groups={
