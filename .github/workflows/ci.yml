@@ -97,7 +97,9 @@ jobs:
         working-directory: .
         run: |
           python3 scripts/export_display_candidate.py --out "$RUNNER_TEMP/viceos-pr-data"
+          records_manifest=$(python3 scripts/prepare_record_shards.py "$RUNNER_TEMP/viceos-pr-data")
           python3 scripts/check_display_candidate.py "$RUNNER_TEMP/viceos-pr-data"
+          printf 'REACT_APP_RECORD_SHARDS=%s\n' "$records_manifest" >> "$GITHUB_ENV"
           test ! -e frontend/public/data
           cp -a "$RUNNER_TEMP/viceos-pr-data" frontend/public/data
           echo 'REACT_APP_BACKEND_URL=' >> "$GITHUB_ENV"
