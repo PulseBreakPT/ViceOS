@@ -73,8 +73,8 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 155)
-        fine_slugs = ('pop-art-cypher', 'king-of-swing-youga', 'elven-queen-youga', 'flower-powered-rancher', 'flower-child-woodland', 'dot-matrix-dibnah')
+        self.assertEqual(len(actual), 159)
+        fine_slugs = ('pop-art-cypher', 'king-of-swing-youga', 'elven-queen-youga', 'flower-powered-rancher', 'flower-child-woodland', 'dot-matrix-dibnah', 'street-art-squalo', 'tap-tap-walton', 'third-eye-youga')
         self.assertEqual({key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Fine Art"]
             for sec in row["sections"] for b in sec["blocks"])},
@@ -93,6 +93,14 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
             refs = [src["url"] for src in dossiers["vehicles/" + slug]["sources"]]
             self.assertEqual(refs.count(SOURCES["Leonida Man"]), 1)
             self.assertTrue(all(refs.count(url) == 1 for url in SUPPORT[slug]))
+        tropic = dossiers["vehicles/tropic-dawn-youga"]
+        uri = LOCATION_OVERRIDES["tropic-dawn-youga"]
+        [note] = [b for sec in tropic["sections"] for b in sec["blocks"]
+                  if b.get("claim_source", {}).get("url") == uri]
+        self.assertIn("New Wave Customs", note["text"])
+        self.assertEqual(note["claim_source"]["status"], "reported")
+        refs = [src["url"] for src in tropic["sources"]]
+        self.assertTrue(all(refs.count(url) == 1 for url in [uri, *SUPPORT["tropic-dawn-youga"]]))
         for group, count in (("Topper", 6), ("Girlypop", 11), ("Race Bikes", 6)):
             self.assertEqual(sum(any(
                 b.get("claim_source", {}).get("url") == SOURCES[group]

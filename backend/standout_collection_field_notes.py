@@ -29,6 +29,7 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 LOCATION_OVERRIDES = {
+    "tropic-dawn-youga": "https://gtaafterdark.com/guides/standout-vehicle-082/",
     "crushed-velvet-double-t": "https://gtaafterdark.com/guides/standout-vehicle-208/",
     "black-moth-kamacho": "https://leonidamotorclub.com/gta-6/cars/black-moth-kamacho/",
     "gunrunner-kamacho": "https://leonidamotorclub.com/gta-6/cars/gunrunner-kamacho/",
@@ -49,6 +50,10 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "street-art-squalo": {"https://gtaafterdark.com/guides/standout-vehicle-093/": "gtaafterdark.com · Location cross-check", "https://gta6.house/library/vehicles/street-art-squalo": "gta6.house · Location cross-check"},
+    "tap-tap-walton": {"https://gtaafterdark.com/guides/standout-vehicle-214/": "gtaafterdark.com · Location cross-check", "https://www.magicgameworld.com/gta-6-tap-tap-walton-location-at-arrow-gas-in-la-perle/": "magicgameworld.com · Location cross-check"},
+    "third-eye-youga": {"https://mygta.gg/vehicles/third-eye-youga/": "mygta.gg · Location cross-check"},
+    "tropic-dawn-youga": {"https://www.magicgameworld.com/gta-6-tropic-dawn-youga-location-inside-the-new-wave-customs-workshop/": "magicgameworld.com · Location cross-check", "https://gta6.house/pt/biblioteca/veiculos/tropic-dawn-youga": "gta6.house · Location cross-check"},
     "pop-art-cypher": {"https://map.informant.gg/places/ubermacht-pop-art-cypher": "map.informant.gg · Location cross-check", "https://gtaafterdark.com/guides/standout-vehicle-241/": "gtaafterdark.com · Location cross-check"},
     "king-of-swing-youga": {"https://gtaafterdark.com/guides/standout-vehicle-281/": "gtaafterdark.com · Location cross-check", "https://mappulse.gg/gta-6/standout-vehicles/bravado-king-of-swing-youga": "mappulse.gg · Location cross-check"},
     "elven-queen-youga": {"https://map.informant.gg/places/bravado-elven-queen-youga": "map.informant.gg · Location cross-check", "https://leonidamotorclub.com/gta-6/cars/elven-queen-youga/": "leonidamotorclub.com · Location cross-check"},
