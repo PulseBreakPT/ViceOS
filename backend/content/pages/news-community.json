@@ -1,10 +1,28 @@
 {
   "path": "/news/community",
   "title": "Community",
-  "summary": "Dated community news, from the PlayStation poll to the Miami launch festival.",
-  "status": "official",
-  "updated": "2026-12-09",
+  "summary": "Dated community news, from the speedrun leaderboard to fan votes and launch events.",
+  "status": "live",
+  "updated": "2026-12-14",
   "sections": [
+    {
+      "heading": "14 December 2026: GTA VI community speedrun board opens",
+      "status": "community",
+      "body": [
+        "Speedrun.com opened submissions for its community GTA VI leaderboard on 14 December. Its Any% boards separate runs that allow mission checkpoint skips from those that do not. Pick a category and check its timing rules before recording a run.",
+        "The board’s moderators limit entries to official platforms and unmodified gameplay. They exclude bonuses that are not readily available to players with the base game, including restricted preorder, GTA+ and Ultimate Edition items. A reported time is not a leaderboard record until verified. The board is community-run, not a Rockstar competition."
+      ],
+      "links": [
+        [
+          "Speedrun.com · GTA VI community leaderboard",
+          "https://www.speedrun.com/gtavi"
+        ],
+        [
+          "Speedrun.com · Moderator category and eligibility notes",
+          "https://www.speedrun.com/gtavi/news/4309vg35"
+        ]
+      ]
+    },
     {
       "heading": "9 December 2026: Players’ Choice result",
       "status": "official",
@@ -28,6 +46,14 @@
     {
       "name": "Rockstar Newswire",
       "url": "https://www.rockstargames.com/newswire/article/o39o87a435a25a/grand-theft-auto-vi-the-festival"
+    },
+    {
+      "name": "Speedrun.com · GTA VI community leaderboard",
+      "url": "https://www.speedrun.com/gtavi"
+    },
+    {
+      "name": "Speedrun.com · Moderator category and eligibility notes",
+      "url": "https://www.speedrun.com/gtavi/news/4309vg35"
     }
   ],
   "fields": [

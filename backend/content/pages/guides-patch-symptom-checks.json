@@ -20,6 +20,10 @@
         [
           "PlayStation · GTA VI troubleshooting",
           "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ],
+        [
+          "ViceOS · Check console update steps and release dates",
+          "/patches"
         ]
       ]
     },
@@ -27,13 +31,17 @@
       "heading": "Check a stale Xbox frame rate after a full restart",
       "status": "official",
       "body": [
-        "If the frame rate changes after resuming GTA VI on Xbox Series, distinguish a resumed session from a clean launch. Restart the game rather than testing only through resume, and compare the same scene under the same game settings.",
+        "If the frame rate changes after resuming GTA VI on Xbox Series, distinguish a resumed session from a clean launch. Restart the game rather than testing only through resume, and compare the same scene under the same game settings. Save first. If you need to repeat the clean-launch test on an updated Xbox, open the GTA VI tile’s Manage game and add-ons > Quick Resume settings and temporarily turn off Quick Resume for this game if the option is available. You can turn it back on after the comparison.",
         "The November notes describe a resume-specific fix. A slowdown that also happens after a clean launch may be a different issue."
       ],
       "links": [
         [
           "Rockstar Support · November 30 and December 8 patch notes",
           "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "Xbox Wire · Per-game Quick Resume settings",
+          "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
         ]
       ]
     },
@@ -56,6 +64,10 @@
         [
           "Rockstar Support · General HDR troubleshooting",
           "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
+        ],
+        [
+          "ViceOS · Adjust HUD and GPS cues",
+          "/guides/hud"
         ]
       ]
     },
@@ -180,6 +192,10 @@
         [
           "PlayStation · Game launch diagnostics",
           "https://www.playstation.com/en-gb/support/games/game-launch-issues/"
+        ],
+        [
+          "ViceOS · Find the right support category",
+          "/bugs"
         ]
       ]
     }
@@ -204,6 +220,10 @@
     {
       "name": "Rockstar Support \u00b7 General HDR troubleshooting",
       "url": "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
+    },
+    {
+      "name": "Xbox Wire · Per-game Quick Resume settings",
+      "url": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
     }
   ]
 }

@@ -11,16 +11,20 @@ class OfficialUpdatesTests(unittest.TestCase):
         page = json.loads((PAGES / 'bugs.json').read_text())
         self.assertEqual(len(page['sections']), 2)
         self.assertEqual(page['sections'][0]['links'], [['Confirmed fixes', '/fixes']])
-        body, evidence = page['sections'][1]['body']
+        body, evidence, ps5_triage = page['sections'][1]['body']
         self.assertIn('Story mode technical support', body)
         self.assertIn('Performance support', body)
         self.assertIn('exact error code', evidence)
         self.assertIn('Do not include your account details', evidence)
+        self.assertIn('Options > Information > Download Status', ps5_triage)
+        self.assertIn('other installed games', ps5_triage)
+        self.assertIn('A console reset is not a first diagnostic step', ps5_triage)
         urls = {url for _, url in page['sections'][1]['links']}
         self.assertEqual(urls, {
             'https://support.rockstargames.com/VI',
             'https://support.rockstargames.com/request/VI/performance-support',
             '/guides/patch-symptom-checks',
+            'https://www.playstation.com/pt-pt/support/games/game-freeze-crash/',
         })
         self.assertLessEqual({url for url in urls if url.startswith('https')},
                              {source['url'] for source in page['sources']})

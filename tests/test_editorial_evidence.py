@@ -22,9 +22,16 @@ class EvidenceTests(unittest.TestCase):
         self.assertIn("minimap line", block["body"][0])
         self.assertIn("whether sound still plays", block["body"][1])
         urls = [url for _, url in block["links"]]
-        self.assertIn("2Xfk96a8GyQSMKFrogTzNL", urls[0])
-        self.assertIn("55qmovuRBfBiz4Sm5AW1Ma", urls[-1])
-        self.assertTrue(set(urls) <= {source["url"] for source in page["sources"]})
+        self.assertEqual(len(urls), len(set(urls)))
+        editorial_links = {url for url in urls if url.startswith("/")}
+        self.assertEqual(editorial_links, {"/guides/hud"})
+        external_sources = set(urls) - editorial_links
+        self.assertEqual(external_sources, {
+            "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings",
+            "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting",
+        })
+        self.assertTrue(external_sources <= {source["url"] for source in page["sources"]})
 
     def test_published_fields_and_confirmed_sources(self):
         rows, records, report = generate(self.input)
