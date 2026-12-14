@@ -23,10 +23,14 @@ SOURCES = {
     "Clout Chaser": POWERPYX + "gta-6-clout-chaser-standout-vehicle-locations/",
     "Law & Order": POWERPYX + "gta-6-law-order-standout-vehicle-locations/",
     "Ultra-Luxe": POWERPYX + "gta-6-ultra-luxe-standout-vehicle-locations/",
+    "Leonida Man": POWERPYX + "gta-6-leonida-man-standout-vehicle-locations/",
+    "Fine Art": POWERPYX + "gta-6-fine-art-standout-vehicle-locations/",
 }
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 LOCATION_OVERRIDES = {
+    "tropic-dawn-youga": "https://gtaafterdark.com/guides/standout-vehicle-082/",
+    "crushed-velvet-double-t": "https://gtaafterdark.com/guides/standout-vehicle-208/",
     "black-moth-kamacho": "https://leonidamotorclub.com/gta-6/cars/black-moth-kamacho/",
     "gunrunner-kamacho": "https://leonidamotorclub.com/gta-6/cars/gunrunner-kamacho/",
     "nancys-crawler": "https://leonidamotorclub.com/gta-6/cars/nancys-crawler/",
@@ -46,6 +50,24 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "street-art-squalo": {"https://gtaafterdark.com/guides/standout-vehicle-093/": "gtaafterdark.com · Location cross-check", "https://gta6.house/library/vehicles/street-art-squalo": "gta6.house · Location cross-check"},
+    "tap-tap-walton": {"https://gtaafterdark.com/guides/standout-vehicle-214/": "gtaafterdark.com · Location cross-check", "https://www.magicgameworld.com/gta-6-tap-tap-walton-location-at-arrow-gas-in-la-perle/": "magicgameworld.com · Location cross-check"},
+    "third-eye-youga": {"https://mygta.gg/vehicles/third-eye-youga/": "mygta.gg · Location cross-check"},
+    "tropic-dawn-youga": {"https://www.magicgameworld.com/gta-6-tropic-dawn-youga-location-inside-the-new-wave-customs-workshop/": "magicgameworld.com · Location cross-check", "https://gta6.house/pt/biblioteca/veiculos/tropic-dawn-youga": "gta6.house · Location cross-check"},
+    "pop-art-cypher": {"https://map.informant.gg/places/ubermacht-pop-art-cypher": "map.informant.gg · Location cross-check", "https://gtaafterdark.com/guides/standout-vehicle-241/": "gtaafterdark.com · Location cross-check"},
+    "king-of-swing-youga": {"https://gtaafterdark.com/guides/standout-vehicle-281/": "gtaafterdark.com · Location cross-check", "https://mappulse.gg/gta-6/standout-vehicles/bravado-king-of-swing-youga": "mappulse.gg · Location cross-check"},
+    "elven-queen-youga": {"https://map.informant.gg/places/bravado-elven-queen-youga": "map.informant.gg · Location cross-check", "https://leonidamotorclub.com/gta-6/cars/elven-queen-youga/": "leonidamotorclub.com · Location cross-check"},
+    "flower-powered-rancher": {"https://gta6secrets.net/en/secrets/flower-powered-rancher/": "gta6secrets.net · Location cross-check"},
+    "flower-child-woodland": {"https://gtaafterdark.com/guides/standout-vehicle-095/": "gtaafterdark.com · Location cross-check", "https://gta6.house/library/businesses/psychic-boutique-garden": "gta6.house · Location cross-check"},
+    "dot-matrix-dibnah": {"https://www.magicgameworld.com/gta-6-dot-matrix-dibnah-location-on-the-vespucci-island-canal/": "magicgameworld.com · Location cross-check", "https://gta6.house/library/locations/vespucci-island": "gta6.house · Location cross-check"},
+    "ghosts-exposed-parkland": {GTABASE + "ghosts-exposed-parkland": "GTABase · Halloween-decorated Capri residence"},
+    "erotic-journey": {GTABASE + "erotic-journey": "GTABase · Watson Bay RV park"},
+    "rudolph-tao": {GTABASE + "rudolph-tao": "GTABase · Key Lento house exterior"},
+    "flamingo-bobcat": {"https://www.gtabase.com/gta-6/vehicles/flamingo-bobcat": "GTABase · Variant location", "https://www.magicgameworld.com/where-to-find-the-flamingo-bobcat-on-belpoint-in-gta-6/": "Independent guide · Broad area cross-check"},
+    "punk-putter-caddy": {"https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy": "GTABase · Variant location", "https://map.informant.gg/places/maibatsu-punk-putter-caddy": "Independent guide · Broad area cross-check"},
+    "big-cat-furia": {GTABASE + "big-cat-furia": "GTABase · Starfish Island residence"},
+    "partytime-caddy": {GTABASE + "partytime-caddy": "GTABase · Port Gellhorn shopfront"},
+    "crushed-velvet-double-t": {GTABASE + "crushed-velvet-double-t": "GTABase · Sound4Sound Studio location cross-check"},
     "black-moth-kamacho": {"https://mappulse.gg/gta-6/standout-vehicles/sets/all-terrain": "MapPulse · Watson Bay property cross-check"},
     "gunrunner-kamacho": {"https://gtaafterdark.com/guides/standout-vehicle-048/": "GTA After Dark · Southeast garage cross-check"},
     "nancys-crawler": {"https://www.gtabase.com/gta-6/vehicles/nancys-crawler": "GTABase · Moreau garage and reported access differences"},

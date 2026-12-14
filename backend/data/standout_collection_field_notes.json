@@ -3903,5 +3903,537 @@
     "corroborating_sources": [
       "https://www.youtube.com/watch?v=Uqyt903shL4"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "crushed-velvet-double-t",
+    "name": "Crushed Velvet Double-T",
+    "section": {
+      "title": "Look outside Sound4Sound Studio in Stockyard",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use Sound4Sound Studio as your starting landmark in Stockyard. Check the outdoor space south of the studio marker rather than looking for a garage. Read the model name before counting the bike toward Race Bikes: this pickup is the Crushed Velvet version, not an ordinary Dinka Double-T.",
+          "claim_source": {
+            "name": "GTA After Dark \u00b7 Stockyard field guide",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-208/",
+            "locus": "Crushed Velvet Double-T",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Crushed Velvet Double-T",
+      "url": "https://gtatown.com/garage/vehicles/crushed-velvet-double-t"
+    },
+    "group": "Race Bikes",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/crushed-velvet-double-t"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "big-cat-furia",
+    "name": "Big Cat Furia",
+    "section": {
+      "title": "Look for the leopard-print Furia at the mansion entrance",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start in the northeast of Starfish Island. Look at the entrance to the mansion for the leopard-patterned Furia. Scan that car, rather than a standard Piccia Furia nearby, if you are filling the Leonida Man set.",
+          "claim_source": {
+            "name": "PowerPyx \u00b7 Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Big Cat Furia",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Big Cat Furia",
+      "url": "https://gtatown.com/garage/vehicles/big-cat-furia"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/big-cat-furia"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "partytime-caddy",
+    "name": "Partytime Caddy",
+    "section": {
+      "title": "Check the shopfront along the western road",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Follow the western main road through Port Gellhorn to Sarena\u2019s Bargain Store. Look outside for the Caddy with balloons. Check the name in the scan: the balloons alone do not distinguish it from the Celebration Caddy at the golf club.",
+          "claim_source": {
+            "name": "PowerPyx \u00b7 Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Partytime Caddy",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Partytime Caddy",
+      "url": "https://gtatown.com/garage/vehicles/partytime-caddy"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/partytime-caddy"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "ghosts-exposed-parkland",
+    "name": "Ghosts Exposed Parkland",
+    "section": {
+      "title": "Look outside the Halloween house in Capri",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Capri, look in front of the house with Halloween decorations. Check the Parkland’s Halloween finish and its exact name before marking it found; an ordinary Parkland ’71 is a separate entry.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Ghosts Exposed Parkland",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Ghosts Exposed Parkland",
+      "url": "https://gtatown.com/garage/vehicles/ghosts-exposed-parkland"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/ghosts-exposed-parkland"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "erotic-journey",
+    "name": "Erotic Journey",
+    "section": {
+      "title": "Check the RV park east of Watson Bay",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the RV park on the east side of Watson Bay. Look among the motorhomes for the one with a pink flamingo on its roof, then confirm the vehicle name before counting it toward Leonida Man.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Erotic Journey",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Erotic Journey",
+      "url": "https://gtatown.com/garage/vehicles/erotic-journey"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/erotic-journey"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "rudolph-tao",
+    "name": "Rudolph Tao",
+    "section": {
+      "title": "Look beside the Christmas decorations in Key Lento",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check outside the decorated house near the middle of Key Lento, rather than looking for the boat at the marina. The Santa and snowmen in front are the landmarks in the walkthrough. Match the boat name before counting the variant.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Rudolph Tao",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Rudolph Tao",
+      "url": "https://gtatown.com/garage/vehicles/rudolph-tao"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/rudolph-tao"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "flamingo-bobcat",
+    "name": "Flamingo Bobcat",
+    "section": {
+      "title": "Check the ranger-station area on Belpoint’s shore",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Belpoint ranger station as a landmark, then check the nearby shoreline at the south end of the island. Look for the red pickup carrying lawn flamingos, and confirm Flamingo Bobcat in the scan. The beach and ranger station describe the same search area, not two confirmed spawns.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Flamingo Bobcat",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Flamingo Bobcat",
+      "url": "https://gtatown.com/garage/vehicles/flamingo-bobcat"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/flamingo-bobcat",
+      "https://www.magicgameworld.com/where-to-find-the-flamingo-bobcat-on-belpoint-in-gta-6/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "punk-putter-caddy",
+    "name": "Punk Putter Caddy",
+    "section": {
+      "title": "Use Mount Hailes Country Club as the landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start around the Mount Hailes Country Club grounds and check for the Caddy with oversized wheels. Some maps use the wider Millport area label; that does not mean you need to search Millport’s town centre. Confirm Punk Putter in the scan rather than counting the different Celebration Caddy from the garage.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Punk Putter Caddy",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Punk Putter Caddy",
+      "url": "https://gtatown.com/garage/vehicles/punk-putter-caddy"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy",
+      "https://map.informant.gg/places/maibatsu-punk-putter-caddy"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "pop-art-cypher",
+    "name": "Pop Art Cypher",
+    "section": {
+      "title": "Look in the parking structure by Panos Plaza",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Bayside, start at Panos Plaza and check the parking structure next to it, not the plaza’s street frontage. The walkthrough places the bright patterned Cypher between the stairways; match the Pop Art variant before scanning.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Pop Art Cypher",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Pop Art Cypher",
+      "url": "https://gtatown.com/garage/vehicles/pop-art-cypher"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://map.informant.gg/places/ubermacht-pop-art-cypher",
+      "https://gtaafterdark.com/guides/standout-vehicle-241/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "king-of-swing-youga",
+    "name": "King of Swing Youga",
+    "section": {
+      "title": "Start at the eastern Watson Bay RV park",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the parking area at the RV park on the east side of Watson Bay for the painted Youga van. The Erotic Journey at the same park is a different Standout: that one is a motorhome with a flamingo on its roof.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "King of Swing Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "King of Swing Youga",
+      "url": "https://gtatown.com/garage/vehicles/king-of-swing-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-281/",
+      "https://mappulse.gg/gta-6/standout-vehicles/bravado-king-of-swing-youga"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "elven-queen-youga",
+    "name": "Elven Queen Youga",
+    "section": {
+      "title": "Use Fort Acid’s rainbow fence as the landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Fort Acid north of Capri, check the side approach by the rainbow-painted fence for the van with fantasy artwork. The nearby Acid Youga is a separate entry, so match the Elven Queen name before counting it.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Elven Queen Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Elven Queen Youga",
+      "url": "https://gtatown.com/garage/vehicles/elven-queen-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://map.informant.gg/places/bravado-elven-queen-youga",
+      "https://leonidamotorclub.com/gta-6/cars/elven-queen-youga/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "flower-powered-rancher",
+    "name": "Flower Powered Rancher",
+    "section": {
+      "title": "Check the barn, not the roadside",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the Mount Kalaga park area, check inside the large barn off Forest Mill Road for the pickup with flower artwork. Confirm the Flower Powered name rather than counting a standard Rancher parked elsewhere.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Flower Powered Rancher",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Flower Powered Rancher",
+      "url": "https://gtatown.com/garage/vehicles/flower-powered-rancher"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gta6secrets.net/en/secrets/flower-powered-rancher/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "flower-child-woodland",
+    "name": "Flower Child Woodland",
+    "section": {
+      "title": "Use the Psychic Boutique & Garden sign",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Key Lento, follow the road south from The Wonder Whale to Psychic Boutique & Garden. Look near the shop sign for the green wagon with a rainbow and peace emblem. 'Psychic parlour' and 'Boutique & Garden' refer to this same shop, not two confirmed pickup spots.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Flower Child Woodland",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Flower Child Woodland",
+      "url": "https://gtatown.com/garage/vehicles/flower-child-woodland"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-095/",
+      "https://gta6.house/library/businesses/psychic-boutique-garden"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "dot-matrix-dibnah",
+    "name": "Dot Matrix Dibnah",
+    "section": {
+      "title": "Look for the yacht at a villa dock on Vespucci Island",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Search the waterfront at the north end of Vespucci Island for the brightly painted yacht tied outside a villa. Guides using the wider Rialto Islands label are describing the same island group; start on Vespucci rather than searching all the islands.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Dot Matrix Dibnah",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Dot Matrix Dibnah",
+      "url": "https://gtatown.com/garage/vehicles/dot-matrix-dibnah"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://www.magicgameworld.com/gta-6-dot-matrix-dibnah-location-on-the-vespucci-island-canal/",
+      "https://gta6.house/library/locations/vespucci-island"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "street-art-squalo",
+    "name": "Street Art Squalo",
+    "section": {
+      "title": "Check driveways off Sunset Drive in Key Lento",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Key Lento, check the residential driveways off Sunset Drive for a painted Squalo on a boat trailer. This is a land-side pickup: do not start by looking for the boat in a marina berth.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Street Art Squalo",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Street Art Squalo",
+      "url": "https://gtatown.com/garage/vehicles/street-art-squalo"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-093/",
+      "https://gta6.house/library/vehicles/street-art-squalo"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "tap-tap-walton",
+    "name": "Tap-Tap Walton",
+    "section": {
+      "title": "Check the Arrow Gas forecourt in La Perle",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Arrow Gas station in La Perle as your landmark. Check the edges of the forecourt for the painted Walton pickup and confirm the Tap-Tap name, rather than counting a standard Walton.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Tap-Tap Walton",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Tap-Tap Walton",
+      "url": "https://gtatown.com/garage/vehicles/tap-tap-walton"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-214/",
+      "https://www.magicgameworld.com/gta-6-tap-tap-walton-location-at-arrow-gas-in-la-perle/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "third-eye-youga",
+    "name": "Third Eye Youga",
+    "section": {
+      "title": "Start at the main junction in Grayson",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Grayson, start on the roadside by the main intersection and look for the purple Youga. Match the Third Eye name before scanning. The purple finish is a clue, not a substitute for checking the variant name.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Third Eye Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Third Eye Youga",
+      "url": "https://gtatown.com/garage/vehicles/third-eye-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://mygta.gg/vehicles/third-eye-youga/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "tropic-dawn-youga",
+    "name": "Tropic Dawn Youga",
+    "section": {
+      "title": "Check inside New Wave Customs on Dolphin Drive",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look inside the New Wave Customs boat workshop on Dolphin Drive in Key Lento, not just in the forecourt. The Youga’s sunset and sailing-ship artwork distinguish it from the standard van; confirm the Tropic Dawn name in the scan.",
+          "claim_source": {
+            "name": "GTA After Dark · New Wave Customs walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-082/",
+            "locus": "Tropic Dawn Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Tropic Dawn Youga",
+      "url": "https://gtatown.com/garage/vehicles/tropic-dawn-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://www.magicgameworld.com/gta-6-tropic-dawn-youga-location-inside-the-new-wave-customs-workshop/",
+      "https://gta6.house/pt/biblioteca/veiculos/tropic-dawn-youga"
+    ]
   }
 ]
