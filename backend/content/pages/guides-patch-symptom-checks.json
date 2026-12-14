@@ -152,6 +152,20 @@
       ]
     },
     {
+      "heading": "Heat haze and scenery pop-in are different symptoms",
+      "status": "official",
+      "body": [
+        "Rockstar’s December 8 notes list separate fixes for the heat-haze effect and models switching detail abruptly as you move. If you still see either problem, note whether a shimmering effect is wrong or whether a specific object visibly changes when you approach it.",
+        "Capture the same view from a fixed spot and then while moving toward the object. Record the platform and installed game version so the clip can be compared with the relevant fix. The notes do not say that the update eliminates all scenery pop-in or normal heat shimmer."
+      ],
+      "links": [
+        [
+          "Rockstar Support · December 8 fixes for heat haze and LOD pops",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
       "heading": "Preserve the scene for a useful bug report",
       "status": "official",
       "body": [

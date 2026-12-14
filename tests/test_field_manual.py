@@ -62,7 +62,12 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 56)
+        self.assertEqual(len(tips), 57)
+        visual = next(tip for tip in tips if tip["heading"] == "Heat haze and scenery pop-in are different symptoms")
+        self.assertEqual(visual["status"], "official")
+        self.assertIn("December 8", visual["body"][0])
+        self.assertIn("fixed spot", visual["body"][1])
+        self.assertIn("do not say", visual["body"][1])
         manual_route = next(route for route in ROUTES if route["path"] == self.index["path"])
         self.assertEqual(manual_route["blurb"], self.index["summary"])
         marker = next(tip for tip in tips if tip["heading"] == "Separate a missing mission marker from an objective that will not advance")

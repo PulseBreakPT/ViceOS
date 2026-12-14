@@ -131,7 +131,7 @@ for _slug, _title, _kw in [("beginners-guide", "Beginner's Guide", {}), ("gear",
         "pc-version": "Rockstar lists PS5 and Xbox Series X|S. See how streaming differs from running GTA VI natively on a PC.",
     }
     sheet(f"/guides/{_slug}", _title, "guides", "guide", guide_leads.get(_slug, ""), **_kw)
-sheet("/guides/field-manual", "Leonida Field Manual", "guides", "guide", "Nine focused guides with 56 practical tips for exploration, racing, console play and troubleshooting.", related=["/guides"])
+sheet("/guides/field-manual", "Leonida Field Manual", "guides", "guide", "Nine focused guides with 57 practical tips for exploration, racing, console play and troubleshooting.", related=["/guides"])
 sheet("/guides/waink-field-routes", "WAiNK Field Routes", "guides", "guide", "Plan a few useful scan stops in Ambrosia, Vice Beach, Bobcat Key and the city.", related=["/map", "/guides/phone-apps", "/collectibles"])
 sheet("/guides/wildlife-fieldwork", "Wildlife Fieldwork", "guides", "guide", "Find missing animal entries by habitat and choose how to study them on land or in water.", related=["/wildlife", "/track", "/guides/focus"])
 sheet("/guides/race-medal-workshop", "Race Medal Workshop", "guides", "guide", "Pick a setup for six distinct trial mechanics, from bike handling to score rings.", related=["/activities", "/garage/vehicles", "/track", "/guides/race-meet-playbook"])
