@@ -29,6 +29,13 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 LOCATION_OVERRIDES = {
+    "diy-chavos": "https://gtaafterdark.com/guides/standout-vehicle-221/",
+    "preachers-moocher": "https://gtaafterdark.com/guides/standout-vehicle-150/",
+    "finns-reclaimer": "https://gtaafterdark.com/guides/standout-vehicle-011/",
+    "truther-burrito": "https://gtaafterdark.com/guides/standout-vehicle-015/",
+    "myways-manchez": "https://gtaafterdark.com/guides/standout-vehicle-007/",
+    "westbound-azure": "https://gtaafterdark.com/guides/standout-vehicle-078/",
+    "donk-verus": "https://gtaafterdark.com/?spot=vehicle-guide-dinka-donk-verus",
     "lowrider-boomazoom": "https://gtaafterdark.com/guides/standout-vehicle-187/",
     "lowrider-caddy": "https://gtaafterdark.com/guides/standout-vehicle-192/",
     "donk-caddy": "https://gtaafterdark.com/guides/standout-vehicle-189/",
@@ -62,6 +69,13 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "diy-chavos": {"https://gtatown.com/locations/dinka-diy-chavos": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check"},
+    "preachers-moocher": {"https://gtatown.com/locations/willard-preachers-moocher": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check"},
+    "finns-reclaimer": {"https://gtadojo.com/guides/where-to-find-finns-reclaimer": "gtadojo.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check"},
+    "truther-burrito": {"https://gta6secrets.net/en/secrets/truther-burrito/": "gta6secrets.net · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check"},
+    "myways-manchez": {"https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check", "https://openleonida.com/guides/gta-vi-standout-vehicles/": "openleonida.com · Location cross-check"},
+    "westbound-azure": {"https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check", "https://openleonida.com/guides/gta-vi-standout-vehicles/": "openleonida.com · Location cross-check"},
+    "donk-verus": {"https://gtatown.com/garage/vehicles/donk-verus": "gtatown.com · Location cross-check", "https://www.gtafinder.com/gta-6/vehicles/dinka-donk-verus": "www.gtafinder.com · Location cross-check"},
     "lowrider-boomazoom": {"https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
     "lowrider-caddy": {"https://www.gta6pros.com/vehicles/lowrider-caddy": "gta6pros.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
     "donk-caddy": {"https://gtatown.com/locations/maibatsu-donk-caddy": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},

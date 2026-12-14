@@ -65,7 +65,9 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         dossiers = {}
         add_vehicle_profiles(dossiers)
         original = {key: list(dossiers[key]["sections"]) for key in
-                    ("vehicles/bloodbath-phoenix", "vehicles/red-hot-hustler", "vehicles/charred-toros")}
+                    ("vehicles/bloodbath-phoenix", "vehicles/red-hot-hustler", "vehicles/charred-toros",
+                     "vehicles/finns-reclaimer", "vehicles/truther-burrito",
+                     "vehicles/myways-manchez", "vehicles/westbound-azure")}
         dossiers["vehicles/bloodbath-phoenix"]["gallery"] = [{"src": "/keep.webp"}]
         append_notes(dossiers)
         append_notes(dossiers)
@@ -73,7 +75,7 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 174)
+        self.assertEqual(len(actual), 181)
         fine_slugs = ('pop-art-cypher', 'king-of-swing-youga', 'elven-queen-youga', 'flower-powered-rancher', 'flower-child-woodland', 'dot-matrix-dibnah', 'street-art-squalo', 'tap-tap-walton', 'third-eye-youga', 'trippin-picador', 'splattered-vitello', 'hung-carbon-rs')
         self.assertEqual({key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Fine Art"]
@@ -122,6 +124,13 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
             ('celebration-caddy', 'Punk Putter'),
             ('monster-futo', 'yellow SCOOP container'),
             ('speedy-boomazoom', 'El Gabeto Center'),
+            ('diy-chavos', 'Jeudy’s Food Depot'),
+            ('preachers-moocher', 'Macalister Gold Mine'),
+            ('finns-reclaimer', 'Tallaloko Lake Road'),
+            ('truther-burrito', 'Chestnut Drive'),
+            ('myways-manchez', 'edge of the bridge'),
+            ('westbound-azure', 'research-station dock'),
+            ('donk-verus', 'waterfront scrapyard'),
         ):
             record = dossiers["vehicles/" + slug]
             uri = LOCATION_OVERRIDES[slug]
