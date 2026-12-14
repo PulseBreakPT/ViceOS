@@ -402,11 +402,17 @@ async function auditPlayerHelpLinks(page, base) {
   }
   await page.getByTestId("online-open-questions").getByRole("heading",{name:"Not confirmed"}).waitFor({state:"visible",timeout:10000});
   await page.goto(base+"#/guides/console-setup",options);
-  const redeem=page.getByRole("link",{name:"Microsoft Support: redeem an Xbox download code",exact:true});
-  await redeem.waitFor({state:"visible",timeout:16000});
-  if(!(await redeem.getAttribute("href"))?.startsWith("https://support.microsoft.com/")||
-     !(await page.getByText(/Redeemed or Completed entry/).first().isVisible())||
-     !(await page.getByRole("link",{name:"PlayStation: voucher steps and restrictions",exact:true}).isVisible())){
+  const vouchers=page.getByTestId("sheet-section-a-boxed-copy-is-a-voucher-not-a-disc");
+  for(const [label,href] of [
+    ["Microsoft Support: redeem an Xbox download code","https://support.microsoft.com/en-us/accounts-billing/redeem-a-gift-card-or-code-to-your-microsoft-account"],
+    ["Microsoft Support: check the owning account’s order history","https://support.microsoft.com/en-us/accounts-billing/view-your-microsoft-store-order-history"],
+    ["PlayStation: voucher steps and restrictions","https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/"],
+  ]){
+    const link=vouchers.getByRole("link",{name:label,exact:true});
+    await link.waitFor({state:"visible",timeout:16000});
+    if(await link.getAttribute("href")!==href)throw Error("Console Setup has the wrong voucher link: "+label);
+  }
+  if(!(await vouchers.getByText(/Redeemed or Completed entry/).isVisible())){
     throw Error("Console Setup does not distinguish Xbox redemption from PS5 vouchers");
   }
   await page.goto(base+"#/guides/waink-field-routes",options);
