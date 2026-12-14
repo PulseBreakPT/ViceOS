@@ -5,7 +5,12 @@
   "status": "live",
   "updated": null,
   "sections": [],
-  "sources": [],
+  "sources": [
+    {
+      "name": "Apple Music US · Larry Latenight’s Addicted single",
+      "url": "https://music.apple.com/us/album/addicted-single/6836401558"
+    }
+  ],
   "listening_guide": {
     "key": "music",
     "slug": "spoken-programmes",
@@ -483,6 +488,17 @@
               "status": "official",
               "checked": "2026-12-09"
             }
+          },
+          {
+            "t": "p",
+            "text": "Apple Music’s US catalogue lists Larry Latenight’s one-track Addicted single on December 4 under CircoLoco Records. The label also offers a 5:33 Extended Mix on Bandcamp. These are separate release listings; neither identifies which mix plays in GTA VI or gives a specific day for the March 2027 compilation.",
+            "claim_source": {
+              "name": "CircoLoco Records · Bandcamp single listing",
+              "url": "https://circolocorecords.bandcamp.com/album/addicted-extended-mix-1",
+              "locus": "Addicted (Extended Mix) · artist, release date and running time",
+              "status": "official",
+              "checked": "2026-12-14"
+            }
           }
         ]
       },
@@ -609,6 +625,17 @@
               "locus": "December 11 release announcement; publisher track total",
               "status": "official",
               "checked": "2026-12-12"
+            }
+          },
+          {
+            "t": "p",
+            "text": "For a format comparison, Rockstar lists 30 tracks common to CD, vinyl and streaming, plus 21 digital bonus tracks. That describes the publisher’s edition breakdown; individual streaming listings may still show a different count.",
+            "claim_source": {
+              "name": "Rockstar Games · Official GTA VI music page",
+              "url": "https://www.rockstargames.com/VI/music",
+              "locus": "Original Score · 30 tracks across formats and 21 digital bonus tracks",
+              "status": "official",
+              "checked": "2026-12-14"
             }
           },
           {

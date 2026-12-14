@@ -327,6 +327,123 @@ async function auditCataloguePageJump(page, base, viewport) {
   return {largeCataloguePageJump:true,...(viewport.name==="desktop"?await auditCatalogueKeyboardFocus(page):{})};
 }
 
+const recordsPath=resolve(build,"data/records.json");
+const hasAholDossier=existsSync(recordsPath)&&Boolean(
+  JSON.parse(await readFile(recordsPath,"utf8"))["vehicles/ahol-blista"]);
+
+async function auditAholSpoilerScope(page, base) {
+  await page.goto(base+"#/garage/vehicles/ahol-blista",{waitUntil:"domcontentloaded",timeout:20000});
+  const dossier=page.getByTestId("detail-page");
+  await dossier.getByRole("heading",{name:/Design inspiration/i}).waitFor({state:"visible",timeout:20000});
+  const detail=dossier.getByRole("heading",{name:"Collection requirement and pickup",exact:true});
+  const mapLink=dossier.getByTestId("record-map-pin-standout-vehicle-307");
+  async function checkHidden() {
+    if(await detail.count()||await mapLink.count()||
+      /Diablo Roofing Garage|scanning its 112 pieces/i.test(await dossier.textContent())){
+      throw Error("Ahol Blista collection or pickup details leaked with spoilers hidden");
+    }
+  }
+  async function setSpoilers(visible) {
+    await page.getByTestId("header-menu-button").click();
+    const toggle=page.getByTestId("pref-spoilers-toggle");
+    await toggle.waitFor({state:"visible",timeout:10000});
+    if((await toggle.getAttribute("aria-pressed"))!==String(visible))await toggle.click();
+    await page.getByTestId("menu-close-button").click();
+  }
+  await setSpoilers(false);
+  await checkHidden();
+  await setSpoilers(true);
+  await detail.waitFor({state:"visible",timeout:10000});
+  if(!(await mapLink.isVisible())||
+    !(await mapLink.getAttribute("href"))?.endsWith("#/map?pin=standout-vehicle-307")||
+    !/Diablo Roofing Garage/i.test(await dossier.textContent())){
+    throw Error("Ahol Blista reveal did not show the expected vehicle pickup and link");
+  }
+  await setSpoilers(false);
+  await checkHidden();
+  return {aholBlistaPickupSpoilerGated:true};
+}
+
+async function auditPublishedEditorialViews(page, base) {
+  const options={waitUntil:"domcontentloaded",timeout:20000};
+  await page.goto(base+"#/editions",options);
+  const edition=page.getByTestId("edition-buyer-guide");
+  await edition.getByText(/A missing Ultimate item has a separate patch entry/i).waitFor({state:"visible",timeout:16000});
+  if(!(await edition.getByText(/December 8 patch fixed in-game Store tiles/i).isVisible())){
+    throw Error("Edition buyer guide does not distinguish the November and December fixes");
+  }
+  await page.goto(base+"#/music",options);
+  const stations=page.getByTestId("music-station-tracks");
+  const fold=stations.getByText("Browse the seven stations",{exact:true});
+  await fold.waitFor({state:"visible",timeout:16000});
+  await fold.click();
+  await stations.getByText(/offers a 5:33 Extended Mix on Bandcamp/i).waitFor({state:"visible",timeout:10000});
+  for(const [label,url] of [[/Apple Music US.*Larry Latenight/i,"https://music.apple.com/us/album/addicted-single/6836401558"],[/Bandcamp.*listing/i,"https://circolocorecords.bandcamp.com/album/addicted-extended-mix-1"]]){
+    const source=stations.getByRole("link",{name:label});
+    await source.waitFor({state:"visible",timeout:10000});
+    if(await source.getAttribute("href")!==url)throw Error("Wrong CircoLoco release source");
+  }
+  return {publishedEditorialViews:true};
+}
+
+async function auditPlayerHelpLinks(page, base) {
+  const options={waitUntil:"domcontentloaded",timeout:20000};
+  await page.goto(base+"#/online",options);
+  const confirmed=page.getByTestId("online-confirmed");
+  const which=confirmed.getByTestId("online-which-game");
+  const claimed=confirmed.getByTestId("online-claimed-vs-ongoing");
+  await claimed.waitFor({state:"visible",timeout:16000});
+  const terms=page.getByRole("link",{name:/GTA\+ subscription terms/});
+  await terms.waitFor({state:"visible",timeout:10000});
+  if(!/Vinewood Car Club in GTA Online/.test(await which.textContent())||
+     !/Unclaimed rewards are lost/.test(await claimed.textContent())||
+     await terms.getAttribute("href")!=="https://www.rockstargames.com/gta-plus/legal"){
+    throw Error("GTA+ account benefits and GTA Online offer guidance is missing");
+  }
+  await page.getByTestId("online-open-questions").getByRole("heading",{name:"Not confirmed"}).waitFor({state:"visible",timeout:10000});
+  await page.goto(base+"#/guides/console-setup",options);
+  const vouchers=page.getByTestId("sheet-section-a-boxed-copy-is-a-voucher-not-a-disc");
+  for(const [label,href] of [
+    ["Microsoft Support: redeem an Xbox download code","https://support.microsoft.com/en-us/accounts-billing/redeem-a-gift-card-or-code-to-your-microsoft-account"],
+    ["Microsoft Support: check the owning account’s order history","https://support.microsoft.com/en-us/accounts-billing/view-your-microsoft-store-order-history"],
+    ["PlayStation: voucher steps and restrictions","https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/"],
+  ]){
+    const link=vouchers.getByRole("link",{name:label,exact:true});
+    await link.waitFor({state:"visible",timeout:16000});
+    if(await link.getAttribute("href")!==href)throw Error("Console Setup has the wrong voucher link: "+label);
+  }
+  if(!(await vouchers.getByText(/Redeemed or Completed entry/).isVisible())){
+    throw Error("Console Setup does not distinguish Xbox redemption from PS5 vouchers");
+  }
+  await page.goto(base+"#/guides/waink-field-routes",options);
+  const stop=page.getByRole("link",{name:"Old Goliath · landmark",exact:true});
+  await stop.waitFor({state:"visible",timeout:16000});
+  if(!(await page.getByText(/target of 100 distinct WAiNK locations/).first().isVisible())||
+     !(await stop.getAttribute("href"))?.endsWith("#/map?pin=waink-landmark-011")){
+    throw Error("WAiNK checklist cue or map link is missing");
+  }
+  await stop.click();
+  const pin=page.getByTestId("map-pin-name");
+  await pin.waitFor({state:"visible",timeout:16000});
+  if(!/Old Goliath/i.test(await pin.textContent()))throw Error("WAiNK example opened the wrong map pin");
+  await page.goto(base+"#/guides/controls",options);
+  const controller=page.getByRole("link",{name:"PlayStation Portugal · System-wide controller feedback",exact:true});
+  await controller.waitFor({state:"visible",timeout:16000});
+  if(!(await page.getByText(/Vibration Intensity and Trigger Effect Intensity/).first().isVisible())||
+     await controller.getAttribute("href")!=="https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/"){
+    throw Error("PS5 controller feedback scope or source is missing");
+  }
+  await page.goto(base+"#/guides/best-settings",options);
+  const mono=page.getByRole("link",{name:"PlayStation Support · PS5 mono audio for headphones",exact:true});
+  await mono.waitFor({state:"visible",timeout:16000});
+  if(!(await page.getByText(/Mono Audio for Headphones/).first().isVisible())||
+     !(await page.getByText(/Select Boost Voices/).first().isVisible())||
+     await mono.getAttribute("href")!=="https://www.playstation.com/pt-pt/support/hardware/ps5-accessibility-settings/"){
+    throw Error("PS5 headphone mono scope or source is missing");
+  }
+  return {playerHelpLinks:true};
+}
+
 // Keep the navigation focus check and the controls audit independent. The
 // controls still share a document and preferences within their full round trip.
 async function auditViewportControls(context, base, viewport) {
@@ -335,7 +452,7 @@ async function auditViewportControls(context, base, viewport) {
   try {
     page=await context.newPage();
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
-    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{})};
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(hasAholDossier&&["desktop","mobile"].includes(viewport.name)?await auditAholSpoilerScope(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{}),...(["desktop","mobile"].includes(viewport.name)?await auditPublishedEditorialViews(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditPlayerHelpLinks(page,base):{})};
   } catch(error) {
     const location=page?.url()??"about:blank";
     return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};
