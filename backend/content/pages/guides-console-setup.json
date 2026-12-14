@@ -3,14 +3,15 @@
   "title": "Console Setup",
   "summary": "Installation space, platform compatibility and ways to play remotely.",
   "status": "official",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "sections": [
     {
       "heading": "A boxed copy is a voucher, not a disc",
       "status": "official",
       "body": [
         "Redeem a boxed Standard copy on the console account you want to own the download. On PS5, open PlayStation Store, press Triangle for the menu, then use More and Redeem Code. After the 12-digit voucher is accepted, download the game from that account.",
-        "If a PlayStation code fails, check the account region against the voucher. If it says the code has already been used, check that account’s transaction history before buying another copy. Xbox owners should use Microsoft’s redemption support for their console."
+        "If a PlayStation code fails, check the account region against the voucher. If it says the code has already been used, check that account’s transaction history before buying another copy.",
+        "For an Xbox download code, use Microsoft’s Redeem code page and sign in to the account that should own GTA VI. If redemption succeeds but the game is missing, check that account’s Microsoft Store order history for a Redeemed or Completed entry before buying again. Keep the voucher code out of publicly shared screenshots."
       ],
       "links": [
         [
@@ -20,6 +21,14 @@
         [
           "PlayStation: voucher steps and restrictions",
           "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/"
+        ],
+        [
+          "Microsoft Support: redeem an Xbox download code",
+          "https://support.microsoft.com/en-us/accounts-billing/redeem-a-gift-card-or-code-to-your-microsoft-account"
+        ],
+        [
+          "Microsoft Support: check the owning account’s order history",
+          "https://support.microsoft.com/en-us/accounts-billing/view-your-microsoft-store-order-history"
         ],
         [
           "Compare the editions",
@@ -57,7 +66,8 @@
         "The native console releases are for PS5 and Xbox Series X|S. Rockstar separately describes Xbox Cloud Gaming access on Xbox Series X|S and Xbox One using Series S graphics settings. Cloud access is not a native Xbox One release.",
         "Remote Play streams GTA VI from your own console, not from Samsung Gaming Hub’s cloud service. On Xbox Series X|S, enable Remote Features, then sign in to Xbox Remote Play with the same account on a compatible device. Xbox lists a 10 Mbps connection; test the stream before relying on it away from home. For PS5 setup and wake from Rest Mode, follow the dedicated guide.",
         "Xbox also documents console-free play on selected Samsung smart TVs from 2021 onward. Open the Xbox app in Samsung Gaming Hub, sign in and pair a compatible Bluetooth controller. This streams the Xbox game rather than installing it on the TV.",
-        "An eligible Xbox copy does not need to be purchased again. Cloud playtime is separate from owning the game: Xbox describes included time with Game Pass, a paid playtime option for non-subscribers, and an ad-supported option at no extra charge. Check eligibility on your TV and account; owning the PlayStation release does not establish an Xbox licence."
+        "An eligible Xbox copy does not need to be purchased again. Cloud playtime is separate from owning the game: Xbox describes included time with Game Pass, a paid playtime option for non-subscribers, and an ad-supported option at no extra charge. Check eligibility on your TV and account; owning the PlayStation release does not establish an Xbox licence.",
+        "PlayStation lists the installed PS5 edition of GTA VI as playable offline. Before relying on it without a connection, finish the download and check Settings > Users and Accounts > Other > Console Sharing and Offline Play on the purchasing account. Sony allows that setting on one PS5 at a time; it does not make cloud streaming available offline."
       ],
       "links": [
         [
@@ -71,6 +81,14 @@
         [
           "Xbox · Remote Play requirements and compatible devices",
           "https://www.xbox.com/en-US/play/consoles"
+        ],
+        [
+          "PlayStation Portugal · GTA VI product features",
+          "https://www.playstation.com/pt-pt/games/grand-theft-auto-vi/"
+        ],
+        [
+          "PlayStation Portugal · Console Sharing and Offline Play",
+          "https://www.playstation.com/pt-pt/support/account/ps5-console-sharing-offline-play/"
         ]
       ]
     },
@@ -80,7 +98,8 @@
       "body": [
         "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide.",
         "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked.",
-        "On PS5, if GTA VI shows a padlock on the account that owns it, highlight the game, press Options and choose Restore Licence. You can also use Settings › Users and Accounts › Other › Restore Licences. Sony says restoring a licence does not alter saved data. It does not grant a licence to a different account or unlock story rewards."
+        "On PS5, if GTA VI shows a padlock on the account that owns it, highlight the game, press Options and choose Restore Licence. You can also use Settings › Users and Accounts › Other › Restore Licences. Sony says restoring a licence does not alter saved data. It does not grant a licence to a different account or unlock story rewards.",
+        "If a queued GTA VI download stalls on PS5, open Downloads/Uploads in the control centre, select the transfer, then choose Pause and Resume. This retries the transfer. Restore Licence is for a padlock and is not the first step for a stalled download."
       ],
       "links": [
         [
@@ -98,6 +117,10 @@
         [
           "PlayStation Portugal · Restore PS5 licences",
           "https://www.playstation.com/pt-pt/support/games/restore-licences-playstation/"
+        ],
+        [
+          "PlayStation Portugal: stalled GTA VI downloads on PS5",
+          "https://www.playstation.com/pt-pt/support/games/gta-vi-game/"
         ]
       ]
     },
@@ -143,6 +166,14 @@
     }
   ],
   "sources": [
+    {
+      "name": "Microsoft Support: redeem an Xbox download code",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/redeem-a-gift-card-or-code-to-your-microsoft-account"
+    },
+    {
+      "name": "Microsoft Support: check the owning account’s order history",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/view-your-microsoft-store-order-history"
+    },
     {
       "name": "Installation space",
       "url": "https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements"
@@ -198,6 +229,18 @@
     {
       "name": "Xbox · Remote Play requirements and compatible devices",
       "url": "https://www.xbox.com/en-US/play/consoles"
+    },
+    {
+      "name": "PlayStation Portugal: stalled GTA VI downloads on PS5",
+      "url": "https://www.playstation.com/pt-pt/support/games/gta-vi-game/"
+    },
+    {
+      "name": "PlayStation Portugal · GTA VI product features",
+      "url": "https://www.playstation.com/pt-pt/games/grand-theft-auto-vi/"
+    },
+    {
+      "name": "PlayStation Portugal · Console Sharing and Offline Play",
+      "url": "https://www.playstation.com/pt-pt/support/account/ps5-console-sharing-offline-play/"
     }
   ]
 }

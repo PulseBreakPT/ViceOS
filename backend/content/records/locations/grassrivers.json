@@ -28,6 +28,17 @@
             "checked": "2026-12-09",
             "status": "official"
           }
+        },
+        {
+          "t": "p",
+          "text": "For a real-world comparison, the U.S. Geological Survey’s Everglades photograph shows the arching prop roots of red mangroves. It documents wetlands in Florida; it is not a GTA VI screenshot or confirmation that Rockstar modelled the Grassrivers on this exact location.",
+          "claim_source": {
+            "name": "U.S. Geological Survey · Michael J. Osland",
+            "url": "https://www.usgs.gov/media/images/prop-roots-red-mangrove-trees-everglades-national-park",
+            "locus": "Photograph and description: red-mangrove prop roots in the Everglades",
+            "checked": "2026-12-14",
+            "status": "reported"
+          }
         }
       ]
     },
@@ -63,6 +74,13 @@
       "locus": "Grassrivers",
       "checked": "2026-12-09",
       "status": "official"
+    },
+    {
+      "name": "U.S. Geological Survey · Michael J. Osland",
+      "url": "https://www.usgs.gov/media/images/prop-roots-red-mangrove-trees-everglades-national-park",
+      "locus": "Photograph and description: red-mangrove prop roots in the Everglades",
+      "checked": "2026-12-14",
+      "status": "reported"
     }
   ]
 }
