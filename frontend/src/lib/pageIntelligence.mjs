@@ -1,4 +1,5 @@
 import { AQUATIC_PIN, LEGACY_LEVIATHAN_PIN, progressPinKind } from "./mapLayers.mjs";
+import { textKey } from "./sssIntelligence.mjs";
 // Deterministic page-specific decision rules. All inputs are game-catalogue records.
 export const TRACKED = [["missions","Missions","/walkthrough"],["trophies","Trophies","/track/trophies"],["challenges","Challenges","/challenges"],["vehicles","Vehicle collections","/garage/collections"],["outfits","Wardrobe","/style/wardrobe"]];
 export const PIN_GROUPS = ["Collectibles","Activities","Crime"];
@@ -60,20 +61,27 @@ export function equipmentComparison(entries,defs){
 export function validScore(score,total){return Number.isFinite(score)&&Number.isFinite(total)&&total>0&&score>=0&&score<=total;}
 export function cleanQuestions(list){
   if(!Array.isArray(list))return [];
-  const seen=new Set();
-  return list.filter(q=>{
-    if(!q||typeof q.prompt!=="string"||!q.prompt.trim()||!Array.isArray(q.options)||q.options.length<2||q.options.some(o=>typeof o!=="string"||!o.trim())||new Set(q.options.map(o=>o.trim().toLowerCase())).size!==q.options.length||!Number.isInteger(q.answer)||q.answer<0||q.answer>=q.options.length)return false;
-    const key=JSON.stringify([q.prompt.trim(),q.image||"",q.options[q.answer]]);
-    if(seen.has(key))return false;
-    seen.add(key);return true;
-  });
+  const byPrompt=new Map(), conflicts=new Set();
+  for(const q of list){
+    if(!q||typeof q.prompt!=="string"||!textKey(q.prompt)||!Array.isArray(q.options)||q.options.length<2||q.options.some(o=>typeof o!=="string"||!textKey(o))||new Set(q.options.map(textKey)).size!==q.options.length||!Number.isInteger(q.answer)||q.answer<0||q.answer>=q.options.length)continue;
+    const key=JSON.stringify([textKey(q.prompt),q.image||""]);
+    const prior=byPrompt.get(key);
+    if(prior&&textKey(prior.options[prior.answer])!==textKey(q.options[q.answer]))conflicts.add(key);
+    if(!prior)byPrompt.set(key,q);
+  }
+  return [...byPrompt].filter(([key])=>!conflicts.has(key)).map(([,q])=>q);
 }
 export function rankRound(items,order){
   if(!Array.isArray(items)||items.length!==4||new Set(items.map(e=>e.slug)).size!==4||items.some(e=>!validBar(e.value)))return null;
   const values=new Map(items.map(e=>[e.slug,e.value]));
   const sorted=[...items].sort((a,b)=>b.value-a.value||cmp(a.slug,b.slug));
   const correct=sorted.map(e=>e.slug);
-  const score=order.filter((slug,i)=>values.has(slug)&&values.get(slug)===sorted[i]?.value).length;
+  const seen=new Set();
+  const score=(Array.isArray(order)?order:[]).slice(0,items.length).filter((slug,i)=>{
+    if(seen.has(slug))return false;
+    seen.add(slug);
+    return values.has(slug)&&values.get(slug)===sorted[i]?.value;
+  }).length;
   return {correct,score};
 }
 export const validTake=t=>typeof t?.min==="number"&&typeof t.max==="number"&&Number.isFinite(t.min)&&Number.isFinite(t.max)&&t.min>=0&&t.max>=t.min;

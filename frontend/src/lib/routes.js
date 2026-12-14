@@ -13,7 +13,7 @@ const FALLBACK = cached();
 let last = null, INDEX = null;
 const index = (m) => {
   if (m === last) return INDEX;
-  if(!validManifest(m))return null;
+  if(!validManifest(m))return INDEX;
   const next = createRouteIndex(withStatisticsRoute(m));
   if(!next)return null;
   last = m; INDEX = next;
@@ -25,8 +25,8 @@ export const useManifestState = () => {
     fallbackData:FALLBACK,revalidateOnMount:true,
     onSuccess:d=>{if(validManifest(d))try{localStorage.setItem(KEY,JSON.stringify(d));}catch{/* storage unavailable */}}
   });
-  const manifest = data ? index(data) : null;
-  return {manifest,error:error|| (data&&!manifest?new Error("Invalid route manifest"):null),isValidating,mutate};
+  const manifest = data ? index(data) : INDEX;
+  return {manifest,error:error|| (data&&!validManifest(data)?new Error("Invalid route manifest"):null),isValidating,mutate};
 };
 export const useManifest = () => useManifestState().manifest;
 export const tid = (path) => path.slice(1).replace(/[^a-z0-9]+/gi, "-").toLowerCase() || "home";
