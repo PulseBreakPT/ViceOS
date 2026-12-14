@@ -29,6 +29,9 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 LOCATION_OVERRIDES = {
+    "circles-of-hell-youga": "https://gtaafterdark.com/guides/standout-vehicle-024/",
+    "interdimensional-youga": "https://gtaafterdark.com/guides/vehicle-guide-bravado-interdimensional-youga/",
+    "acid-youga": "https://gtaafterdark.com/guides/standout-vehicle-239/",
     "tropic-dawn-youga": "https://gtaafterdark.com/guides/standout-vehicle-082/",
     "crushed-velvet-double-t": "https://gtaafterdark.com/guides/standout-vehicle-208/",
     "black-moth-kamacho": "https://leonidamotorclub.com/gta-6/cars/black-moth-kamacho/",
@@ -50,6 +53,12 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "trippin-picador": {"https://gtaafterdark.com/guides/standout-vehicle-182/": "gtaafterdark.com · Location cross-check", "https://gta6.house/library/vehicles/trippin-picador": "gta6.house · Location cross-check"},
+    "splattered-vitello": {"https://gtaafterdark.com/guides/standout-vehicle-115/": "gtaafterdark.com · Location cross-check", "https://awesomeclipsgta6.com/2026/11/28/gta-6-hidden-car-locations/": "awesomeclipsgta6.com · Location cross-check"},
+    "circles-of-hell-youga": {"https://map.informant.gg/places/bravado-circles-of-hell-youga": "map.informant.gg · Location cross-check"},
+    "hung-carbon-rs": {"https://gtatown.com/news/where-to-find-gta-6s-hung-and-smokescreen-carbon-rs-bikes": "gtatown.com · Location cross-check", "https://alcasthq.com/gta-6-hung-carbon-rs/": "alcasthq.com · Location cross-check"},
+    "interdimensional-youga": {"https://mapvi.net/hidden-cars/interdimensional-youga/": "mapvi.net · Location cross-check"},
+    "acid-youga": {"https://gtatown.com/locations/fort-acid": "gtatown.com · Location cross-check", "https://map.informant.gg/places/bravado-acid-youga": "map.informant.gg · Location cross-check"},
     "street-art-squalo": {"https://gtaafterdark.com/guides/standout-vehicle-093/": "gtaafterdark.com · Location cross-check", "https://gta6.house/library/vehicles/street-art-squalo": "gta6.house · Location cross-check"},
     "tap-tap-walton": {"https://gtaafterdark.com/guides/standout-vehicle-214/": "gtaafterdark.com · Location cross-check", "https://www.magicgameworld.com/gta-6-tap-tap-walton-location-at-arrow-gas-in-la-perle/": "magicgameworld.com · Location cross-check"},
     "third-eye-youga": {"https://mygta.gg/vehicles/third-eye-youga/": "mygta.gg · Location cross-check"},

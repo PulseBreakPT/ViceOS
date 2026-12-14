@@ -4435,5 +4435,183 @@
       "https://www.magicgameworld.com/gta-6-tropic-dawn-youga-location-inside-the-new-wave-customs-workshop/",
       "https://gta6.house/pt/biblioteca/veiculos/tropic-dawn-youga"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "trippin-picador",
+    "name": "Trippin' Picador",
+    "section": {
+      "title": "Check inside the farm garage in Frogswater",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Head to the farm on the west side of Frogswater. Look in the large garage for the purple Picador instead of searching roadside parking, and verify the Trippin’ variant name before scanning.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Trippin' Picador",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Trippin' Picador",
+      "url": "https://gtatown.com/garage/vehicles/trippin-picador"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-182/",
+      "https://gta6.house/library/vehicles/trippin-picador"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "splattered-vitello",
+    "name": "Splattered Vitello",
+    "section": {
+      "title": "Look outside Capri’s paint-splattered house",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "On Vela Rota Drive in Capri, look at the brick driveway in front of the paint-splattered house. Confirm the Vitello variant there; the Key Cloner applies to opening the car when the in-game prompt is shown, not to recognising it on the driveway.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Splattered Vitello",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Splattered Vitello",
+      "url": "https://gtatown.com/garage/vehicles/splattered-vitello"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtaafterdark.com/guides/standout-vehicle-115/",
+      "https://awesomeclipsgta6.com/2026/11/28/gta-6-hidden-car-locations/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "circles-of-hell-youga",
+    "name": "Circles of Hell Youga",
+    "section": {
+      "title": "Check outside the house on Gellhorn Avenue",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start outside the Circles of Hell house on Gellhorn Avenue in northern Port Gellhorn. Look for the painted Youga and confirm the exact name in the scan. The van is a separate collection entry from the nearby magazine or activity.",
+          "claim_source": {
+            "name": "GTA After Dark · Port Gellhorn walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-024/",
+            "locus": "Circles of Hell Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Circles of Hell Youga",
+      "url": "https://gtatown.com/garage/vehicles/circles-of-hell-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://map.informant.gg/places/bravado-circles-of-hell-youga"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "hung-carbon-rs",
+    "name": "Hung Carbon RS",
+    "section": {
+      "title": "Look up into the lone tree near Belville",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start north of Belville and look above ground for the Carbon RS hanging from a tree. The hanging bike is the variant landmark; looking only at roadside parking can miss it.",
+          "claim_source": {
+            "name": "PowerPyx · Fine Art playthrough",
+            "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+            "locus": "Hung Carbon RS",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Hung Carbon RS",
+      "url": "https://gtatown.com/garage/vehicles/hung-carbon-rs"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtatown.com/news/where-to-find-gta-6s-hung-and-smokescreen-carbon-rs-bikes",
+      "https://alcasthq.com/gta-6-hung-carbon-rs/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "interdimensional-youga",
+    "name": "Interdimensional Youga",
+    "section": {
+      "title": "Start on the hillside above the highway bend",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Lummox–Kelly county line in Mount Kalaga National Park, use the pond inside the broad highway bend to get your bearings. Walk uphill toward the campsite rather than searching the highway shoulder. Look for the orange van and verify its name.",
+          "claim_source": {
+            "name": "GTA After Dark · Mount Kalaga walkthrough",
+            "url": "https://gtaafterdark.com/guides/vehicle-guide-bravado-interdimensional-youga/",
+            "locus": "Interdimensional Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Interdimensional Youga",
+      "url": "https://gtatown.com/garage/vehicles/interdimensional-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://mapvi.net/hidden-cars/interdimensional-youga/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "acid-youga",
+    "name": "Acid Youga",
+    "section": {
+      "title": "Check the waterside end of the Fort Acid turnoff",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use Fort Acid north of Capri as your landmark. Check the waterside end of the turnoff for the hand-painted Youga. The Elven Queen Youga by the painted fence is a separate Fine Art entry; check the Acid Youga name in the scan.",
+          "claim_source": {
+            "name": "GTA After Dark · Fort Acid walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-239/",
+            "locus": "Acid Youga",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Acid Youga",
+      "url": "https://gtatown.com/garage/vehicles/acid-youga"
+    },
+    "group": "Fine Art",
+    "corroborating_sources": [
+      "https://gtatown.com/locations/fort-acid",
+      "https://map.informant.gg/places/bravado-acid-youga"
+    ]
   }
 ]
