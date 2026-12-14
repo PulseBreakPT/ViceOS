@@ -1,3 +1,4 @@
+import { createReader as createRecordReader } from "./recordShards.mjs";
 import { readStaticMapDetail } from "./mapDetails.mjs";
 import { contextualFacets, uniqueEntries } from "./sssIntelligence.mjs";
 import { positiveInt, searchRelevance, compareKnown, relatedDossiers } from "./siteIntelligence.mjs";
@@ -13,10 +14,10 @@ import { progressEditorial } from "./progressEditorial.mjs";
 export const STATIC_DATA_BASE = (process.env.PUBLIC_URL || "").replace(/\/+$/, "") + "/data";
 const cache = new Map();
 const fail = (status, message) => Object.assign(new Error(message), { response: { status, data: { detail: message } } });
-const staticFile = (path) => {
+const staticFile = (path, {timeout: timeoutMs = 20000} = {}) => {
   if (!cache.has(path)) {
     const controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort(),20000);
+    const timeout=setTimeout(()=>controller.abort(),timeoutMs);
     const promise = fetch(STATIC_DATA_BASE + "/" + path + ".json", {cache:"no-cache",signal:controller.signal}).then(r => {
       if (!r.ok) throw fail(r.status, "Data unavailable: " + path);
       return r.json();
@@ -38,6 +39,15 @@ const json = (path) => {
   if (path.startsWith("catalog/")) return live.catalogue(decodeURIComponent(path.slice(8)));
   return staticFile(path);
 };
+// Only isolated static previews currently provide this exact-export manifest.
+function releaseRecordManifest() {
+  try {
+    return JSON.parse(process.env.REACT_APP_RECORD_SHARDS || "null");
+  } catch {
+    return null;
+  }
+}
+const readRecord = createRecordReader(staticFile, releaseRecordManifest());
 const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key) ? obj[key] : undefined;
 const slugify = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const mask = (entry, spoilers, full = true) => {
@@ -114,7 +124,9 @@ async function request(path) {
       const entity=rows.find(e=>e.slug===id);
       if(!entity)throw fail(404,"Not found");
       const related=relatedDossiers(entity,rows,spoilers).map(e=>mask(e,spoilers,false));
-      const shown=mask(entity,spoilers), records=shown.masked||(!entity.record&&!(live&&["vehicles","weapons","missions","challenges","trophies"].includes(cat)))?{}:await json("records");
+      const shown=mask(entity,spoilers);
+      const eligible=Boolean(entity.record||(live&&["vehicles","weapons","missions","challenges","trophies"].includes(cat)));
+      const original=await readRecord(cat,id,{eligible,masked:shown.masked});
       const links=[], areas=[];
       if(!shown.masked){
         const f=entity.facets||{}, want=[];
@@ -126,7 +138,6 @@ async function request(path) {
         for(const [label,c,s] of want){const e=all.find(x=>x.category===c&&x.slug===s);if(e&&(spoilers||!e.spoiler))links.push({label,category:c,slug:s,name:e.name,facets:e.facets});}
         if(cat==="locations"){const area=entity.extra?.district||entity.name, counts={};for(const e of all)if((spoilers||!e.spoiler)&&e.facets?.area===area)counts[e.category]=(counts[e.category]||0)+1;for(const [category,count] of Object.entries(counts))areas.push({category,count,area});areas.sort((a,b)=>b.count-a.count);}
       }
-      const original=own(records,cat+"/"+id)||null;
       let record=live&&!shown.masked?makeLiveEditorial(entity,rows,original):original;
       if(live&&!shown.masked&&["missions","challenges","trophies"].includes(cat)){
         const crossCategory=cat==="missions"?"trophies":cat==="trophies"?"missions":null;

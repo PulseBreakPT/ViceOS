@@ -1,5 +1,6 @@
 import { scoreAdaptive, observedMetrics } from "../frontend/src/lib/adaptiveScore.mjs";
 import { auditMapDetailShards } from "./audit_map_detail_shards.mjs";
+import { auditRecordShards } from "./audit_record_shards.mjs";
 import { auditClothingPickupLinks } from "./audit_clothing_pickup_links.mjs";
 import { auditNavigation } from "./audit_navigation2.mjs";
 import { auditCatalogueKeyboardFocus } from "./audit_catalogue_keyboard_focus.mjs";
@@ -15,6 +16,7 @@ import { performance } from "node:perf_hooks";
 const [buildArg, reportArg, playwrightModule, apiOrigin] = process.argv.slice(2);
 if(!buildArg||!reportArg||!playwrightModule)throw new Error("Usage: node audit_release_pages.mjs BUILD REPORT PLAYWRIGHT_MODULE [API_ORIGIN]");
 const build=resolve(buildArg), report=resolve(reportArg);
+const recordShardPreview=process.env.REACT_APP_RECORD_SHARDS ? JSON.parse(process.env.REACT_APP_RECORD_SHARDS) : null;
 const {chromium}=createRequire(import.meta.url)(resolve(playwrightModule));
 const manifest=JSON.parse(await readFile(resolve(build,"data/routes.json"),"utf8").catch(async e=>{
   if(!apiOrigin)throw e;
@@ -452,7 +454,7 @@ async function auditViewportControls(context, base, viewport) {
   try {
     page=await context.newPage();
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
-    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(hasAholDossier&&["desktop","mobile"].includes(viewport.name)?await auditAholSpoilerScope(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{}),...(["desktop","mobile"].includes(viewport.name)?await auditPublishedEditorialViews(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditPlayerHelpLinks(page,base):{})};
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...await auditRecordShards(context,base,build,viewport.name,recordShardPreview),...(hasAholDossier&&["desktop","mobile"].includes(viewport.name)?await auditAholSpoilerScope(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{}),...(["desktop","mobile"].includes(viewport.name)?await auditPublishedEditorialViews(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditPlayerHelpLinks(page,base):{})};
   } catch(error) {
     const location=page?.url()??"about:blank";
     return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};
