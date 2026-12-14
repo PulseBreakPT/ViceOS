@@ -11,6 +11,21 @@ class EvidenceTests(unittest.TestCase):
     def setUp(self):
         self.input = load_review()
 
+    def test_hdr_indicator_note_distinguishes_display_from_gps(self):
+        from pathlib import Path
+
+        path = Path(__file__).resolve().parents[1] / "backend/content/pages/guides-patch-symptom-checks.json"
+        page = json.loads(path.read_text(encoding="utf-8"))
+        [block] = [row for row in page["sections"] if row["heading"] == "Separate written route, turn sound and absent line"]
+        self.assertEqual(block["status"], "official")
+        self.assertIn("separate November 30 fix", block["body"][1])
+        self.assertIn("minimap line", block["body"][0])
+        self.assertIn("whether sound still plays", block["body"][1])
+        urls = [url for _, url in block["links"]]
+        self.assertIn("2Xfk96a8GyQSMKFrogTzNL", urls[0])
+        self.assertIn("55qmovuRBfBiz4Sm5AW1Ma", urls[-1])
+        self.assertTrue(set(urls) <= {source["url"] for source in page["sources"]})
+
     def test_published_fields_and_confirmed_sources(self):
         rows, records, report = generate(self.input)
         self.assertEqual(len(rows), 4)

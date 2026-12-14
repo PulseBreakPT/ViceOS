@@ -27,3 +27,12 @@ class TestBuckmeGuide(unittest.TestCase):
         texts = " ".join(line for section in guide["sections"] for line in section["body"])
         for phrase in ("$15,000 Checking limit", "$2 million Checking cap", "$200,000 interest", "one-off", "not a way to buy shares"):
             self.assertIn(phrase, texts)
+
+    def test_bag_handover_is_not_a_bank_payment(self):
+        guide = json.loads((ROOT / "backend/content/pages/guides-money-and-buckme.json").read_text())
+        [section] = [row for row in guide["sections"] if row["heading"] == "Distinguish a delayed payment from missing cash"]
+        text = section["body"][-1]
+        for detail in ("sale has not been confirmed", "November 23", "hand over bags", "bank deposit", "interest payment"):
+            self.assertIn(detail, text)
+        self.assertIn("sN5pEdFYZdlvijKXd6xpJ", section["links"][-1][1])
+        self.assertIn(section["links"][-1][1], {source["url"] for source in guide["sources"]})

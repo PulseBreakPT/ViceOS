@@ -3903,5 +3903,239 @@
     "corroborating_sources": [
       "https://www.youtube.com/watch?v=Uqyt903shL4"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "crushed-velvet-double-t",
+    "name": "Crushed Velvet Double-T",
+    "section": {
+      "title": "Look outside Sound4Sound Studio in Stockyard",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use Sound4Sound Studio as your starting landmark in Stockyard. Check the outdoor space south of the studio marker rather than looking for a garage. Read the model name before counting the bike toward Race Bikes: this pickup is the Crushed Velvet version, not an ordinary Dinka Double-T.",
+          "claim_source": {
+            "name": "GTA After Dark \u00b7 Stockyard field guide",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-208/",
+            "locus": "Crushed Velvet Double-T",
+            "status": "reported",
+            "checked": "2026-12-13"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Crushed Velvet Double-T",
+      "url": "https://gtatown.com/garage/vehicles/crushed-velvet-double-t"
+    },
+    "group": "Race Bikes",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/crushed-velvet-double-t"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "big-cat-furia",
+    "name": "Big Cat Furia",
+    "section": {
+      "title": "Look for the leopard-print Furia at the mansion entrance",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start in the northeast of Starfish Island. Look at the entrance to the mansion for the leopard-patterned Furia. Scan that car, rather than a standard Piccia Furia nearby, if you are filling the Leonida Man set.",
+          "claim_source": {
+            "name": "PowerPyx \u00b7 Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Big Cat Furia",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Big Cat Furia",
+      "url": "https://gtatown.com/garage/vehicles/big-cat-furia"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/big-cat-furia"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "partytime-caddy",
+    "name": "Partytime Caddy",
+    "section": {
+      "title": "Check the shopfront along the western road",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Follow the western main road through Port Gellhorn to Sarena\u2019s Bargain Store. Look outside for the Caddy with balloons. Check the name in the scan: the balloons alone do not distinguish it from the Celebration Caddy at the golf club.",
+          "claim_source": {
+            "name": "PowerPyx \u00b7 Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Partytime Caddy",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Partytime Caddy",
+      "url": "https://gtatown.com/garage/vehicles/partytime-caddy"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/partytime-caddy"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "ghosts-exposed-parkland",
+    "name": "Ghosts Exposed Parkland",
+    "section": {
+      "title": "Look outside the Halloween house in Capri",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Capri, look in front of the house with Halloween decorations. Check the Parkland’s Halloween finish and its exact name before marking it found; an ordinary Parkland ’71 is a separate entry.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Ghosts Exposed Parkland",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Ghosts Exposed Parkland",
+      "url": "https://gtatown.com/garage/vehicles/ghosts-exposed-parkland"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/ghosts-exposed-parkland"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "erotic-journey",
+    "name": "Erotic Journey",
+    "section": {
+      "title": "Check the RV park east of Watson Bay",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start at the RV park on the east side of Watson Bay. Look among the motorhomes for the one with a pink flamingo on its roof, then confirm the vehicle name before counting it toward Leonida Man.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Erotic Journey",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Erotic Journey",
+      "url": "https://gtatown.com/garage/vehicles/erotic-journey"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/erotic-journey"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "rudolph-tao",
+    "name": "Rudolph Tao",
+    "section": {
+      "title": "Look beside the Christmas decorations in Key Lento",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check outside the decorated house near the middle of Key Lento, rather than looking for the boat at the marina. The Santa and snowmen in front are the landmarks in the walkthrough. Match the boat name before counting the variant.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Rudolph Tao",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Rudolph Tao",
+      "url": "https://gtatown.com/garage/vehicles/rudolph-tao"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/rudolph-tao"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "flamingo-bobcat",
+    "name": "Flamingo Bobcat",
+    "section": {
+      "title": "Check the ranger-station area on Belpoint’s shore",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Belpoint ranger station as a landmark, then check the nearby shoreline at the south end of the island. Look for the red pickup carrying lawn flamingos, and confirm Flamingo Bobcat in the scan. The beach and ranger station describe the same search area, not two confirmed spawns.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Flamingo Bobcat",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Flamingo Bobcat",
+      "url": "https://gtatown.com/garage/vehicles/flamingo-bobcat"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/flamingo-bobcat",
+      "https://www.magicgameworld.com/where-to-find-the-flamingo-bobcat-on-belpoint-in-gta-6/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "punk-putter-caddy",
+    "name": "Punk Putter Caddy",
+    "section": {
+      "title": "Use Mount Hailes Country Club as the landmark",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start around the Mount Hailes Country Club grounds and check for the Caddy with oversized wheels. Some maps use the wider Millport area label; that does not mean you need to search Millport’s town centre. Confirm Punk Putter in the scan rather than counting the different Celebration Caddy from the garage.",
+          "claim_source": {
+            "name": "PowerPyx · Leonida Man playthrough",
+            "url": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+            "locus": "Punk Putter Caddy",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Punk Putter Caddy",
+      "url": "https://gtatown.com/garage/vehicles/punk-putter-caddy"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy",
+      "https://map.informant.gg/places/maibatsu-punk-putter-caddy"
+    ]
   }
 ]
