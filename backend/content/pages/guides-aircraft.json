@@ -32,7 +32,8 @@
       "status": "community",
       "body": [
         "Open Pause > Settings > Control Scheme and select Aircraft. Rockstar also lists Parachute under its own layout, so do not assume the same actions or controls apply after leaving an aircraft.",
-        "In the default plane layout shown in released gameplay, R2 or RT increases throttle and L2 or LT reduces speed. Use the left stick for pitch and roll. The landing-gear control only matters on aircraft with retractable gear. If your settings differ, follow your on-screen layout."
+        "In the default plane layout shown in released gameplay, R2 or RT increases throttle and L2 or LT reduces speed. Use the left stick for pitch and roll. The landing-gear control only matters on aircraft with retractable gear. If your settings differ, follow your on-screen layout.",
+        "If pitch feels backwards, adjust the aircraft vertical inversion setting rather than changing the regular camera look on foot. Test the change in ordinary flight before trying a timed pass or rooftop landing."
       ],
       "links": [
         [
@@ -42,6 +43,10 @@
         [
           "GTA Playbook: filmed civilian flight controls",
           "https://gtaplaybook.com/gta6/guides/flying-a-plane/"
+        ],
+        [
+          "Rockstar Support: aircraft vertical input accessibility",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
         ],
         [
           "Controller layouts",
@@ -83,12 +88,21 @@
       "status": "community",
       "body": [
         "If a seaplane passes under a marked bridge without registering a stunt, check whether it was still floating. The recorded guide found that taxiing on the water did not count; the aircraft had to be airborne when crossing the marked span.",
-        "To tell a failed attempt from a previously completed marker, check the named entry in the in-game Stunt Spots map filter. Use the existing Cunning Stunts guide for the trophy totals rather than treating every bridge as mandatory."
+        "To tell a failed attempt from a previously completed marker, check the named entry in the in-game Stunt Spots map filter. Use the existing Cunning Stunts guide for the trophy totals rather than treating every bridge as mandatory.",
+        "Match the name and stunt type before retrying. ViceOS marks 202 Under the Bridge locations. At West Moreau Railroad North, the bridge marker is for the flight below the span. The MyWays Manchez marker is for a separate vehicle at track level; finding that bike does not register the stunt."
       ],
       "links": [
         [
           "PowerPyx: Under the Bridges walkthrough",
           "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations"
+        ],
+        [
+          "West Moreau Railroad North · bridge flight",
+          "/map?pin=under-the-bridge-005"
+        ],
+        [
+          "Cunning Stunts · trophy requirements",
+          "/track/trophies/cunning-stunts"
         ]
       ]
     }
@@ -109,6 +123,10 @@
     {
       "name": "PowerPyx: Under the Bridges walkthrough",
       "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations"
+    },
+    {
+      "name": "Rockstar Support: aircraft vertical input accessibility",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
     }
   ]
 }

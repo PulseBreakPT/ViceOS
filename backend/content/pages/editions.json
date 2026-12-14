@@ -74,6 +74,17 @@
             "status": "official",
             "checked": "2026-12-13"
           }
+        },
+        {
+          "t": "p",
+          "text": "A missing Ultimate item has a separate patch entry. On November 30 Rockstar fixed some Ultimate Edition content not appearing at in-game stores and businesses. If the pause-menu entry opens normally, read the named bonus’s requirements and check the place it directs you to before assuming you need to buy the upgrade again.",
+          "claim_source": {
+            "name": "Rockstar Support: November 30 missing Ultimate content",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "November 30, General: absent Ultimate Edition content at in-game stores and businesses",
+            "status": "official",
+            "checked": "2026-12-14"
+          }
         }
       ]
     },

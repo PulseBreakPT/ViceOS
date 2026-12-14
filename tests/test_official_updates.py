@@ -11,16 +11,20 @@ class OfficialUpdatesTests(unittest.TestCase):
         page = json.loads((PAGES / 'bugs.json').read_text())
         self.assertEqual(len(page['sections']), 2)
         self.assertEqual(page['sections'][0]['links'], [['Confirmed fixes', '/fixes']])
-        body, evidence = page['sections'][1]['body']
+        body, evidence, ps5_triage = page['sections'][1]['body']
         self.assertIn('Story mode technical support', body)
         self.assertIn('Performance support', body)
         self.assertIn('exact error code', evidence)
         self.assertIn('Do not include your account details', evidence)
+        self.assertIn('Options > Information > Download Status', ps5_triage)
+        self.assertIn('other installed games', ps5_triage)
+        self.assertIn('A console reset is not a first diagnostic step', ps5_triage)
         urls = {url for _, url in page['sections'][1]['links']}
         self.assertEqual(urls, {
             'https://support.rockstargames.com/VI',
             'https://support.rockstargames.com/request/VI/performance-support',
             '/guides/patch-symptom-checks',
+            'https://www.playstation.com/pt-pt/support/games/game-freeze-crash/',
         })
         self.assertLessEqual({url for url in urls if url.startswith('https')},
                              {source['url'] for source in page['sources']})
@@ -28,8 +32,14 @@ class OfficialUpdatesTests(unittest.TestCase):
     def test_patch_index_does_not_invent_december_build(self):
         p = json.loads((PAGES / 'patches.json').read_text())
         self.assertEqual(p['status'], 'official')
-        self.assertEqual(len(p['sources']), 2)
-        self.assertTrue(all(s['url'].startswith('https://support.rockstargames.com/articles/') for s in p['sources']))
+        self.assertEqual([s['url'] for s in p['sources']], [
+            'https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s',
+            'https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s',
+            'https://www.playstation.com/en-gb/support/hardware/playstation-system-software-application-version/',
+        ])
+        self.assertIn('choose Check for Update', p['sections'][0]['body'][-1])
+        self.assertIn('not the console’s system software', p['sections'][0]['body'][-1])
+        self.assertIn(p['sources'][2]['url'], {url for _, url in p['sections'][0]['links']})
         self.assertEqual(p['sections'][0]['heading'], 'Title Update 930.087.001')
         self.assertIn('does not provide a separate build number', p['sections'][0]['body'][1])
 
