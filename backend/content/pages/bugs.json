@@ -23,7 +23,8 @@
       "status": "official",
       "body": [
         "A similar symptom can have a different cause. For a mission or progression issue, open the GTA VI support page, choose Submit a Request, then select Story mode technical support. For a crash, freeze or controller problem, choose Performance support and select the symptom before choosing your console.",
-        "Note your platform, game version, what you expected to happen and what actually happened. If it repeats, write down the shortest steps that trigger it; include the chapter or mission for progression issues, or the exact error code if one appeared. Do not include your account details in public posts."
+        "Note your platform, game version, what you expected to happen and what actually happened. If it repeats, write down the shortest steps that trigger it; include the chapter or mission for progression issues, or the exact error code if one appeared. Do not include your account details in public posts.",
+        "On PS5, check Options > Information > Download Status to confirm GTA VI finished installing. If other installed games also routinely freeze or crash, use PlayStation’s console troubleshooting rather than assuming GTA VI’s patch caused it. A console reset is not a first diagnostic step."
       ],
       "links": [
         [
@@ -37,6 +38,10 @@
         [
           "Diagnose common patch symptoms",
           "/guides/patch-symptom-checks"
+        ],
+        [
+          "PlayStation Support · Troubleshoot a PS5 game that freezes or crashes",
+          "https://www.playstation.com/pt-pt/support/games/game-freeze-crash/"
         ]
       ]
     }
@@ -53,6 +58,10 @@
     {
       "name": "Rockstar Support: Performance support",
       "url": "https://support.rockstargames.com/request/VI/performance-support"
+    },
+    {
+      "name": "PlayStation Support · Troubleshoot a PS5 game that freezes or crashes",
+      "url": "https://www.playstation.com/pt-pt/support/games/game-freeze-crash/"
     }
   ],
   "records": []

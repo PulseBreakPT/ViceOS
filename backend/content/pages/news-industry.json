@@ -28,6 +28,10 @@
         [
           "Explore the GTA VI soundtrack",
           "/music"
+        ],
+        [
+          "The Game Awards: Players’ Voice winner",
+          "https://thegameawards.com/brackets/players-voice"
         ]
       ]
     },
@@ -104,6 +108,10 @@
     {
       "name": "BAFTA · 2027 Games Awards longlist, December 8, 2026",
       "url": "https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/"
+    },
+    {
+      "name": "The Game Awards: Players’ Voice winner",
+      "url": "https://thegameawards.com/brackets/players-voice"
     }
   ],
   "groups": [],

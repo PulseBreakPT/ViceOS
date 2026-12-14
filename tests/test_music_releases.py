@@ -53,7 +53,12 @@ class TestMusicReleases(unittest.TestCase):
         self.assertEqual((release['date'], release['related']['path']), ('2026-12-11', '/music'))
         page = json.loads((ROOT / 'backend/content/pages/music.json').read_text(encoding='utf-8'))
         section = next(row for row in page['score_credits']['sections'] if row['title'] == 'The standalone score release')
-        publisher, storefront, spotify = section['blocks']
+        publisher, formats, storefront, spotify = section['blocks']
+        self.assertEqual(formats['claim_source']['url'], MUSIC)
+        self.assertEqual(formats['claim_source']['status'], 'official')
+        self.assertIn('30 tracks common to CD, vinyl and streaming', formats['text'])
+        self.assertIn('21 digital bonus tracks', formats['text'])
+        self.assertIn('individual streaming listings may still show a different count', formats['text'])
         self.assertEqual(urlsplit(spotify['claim_source']['url']).hostname, 'open.spotify.com')
         self.assertEqual(publisher['claim_source']['url'], release['href'])
         self.assertIn('51 tracks', publisher['text'])
