@@ -73,7 +73,7 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 165)
+        self.assertEqual(len(actual), 174)
         fine_slugs = ('pop-art-cypher', 'king-of-swing-youga', 'elven-queen-youga', 'flower-powered-rancher', 'flower-child-woodland', 'dot-matrix-dibnah', 'street-art-squalo', 'tap-tap-walton', 'third-eye-youga', 'trippin-picador', 'splattered-vitello', 'hung-carbon-rs')
         self.assertEqual({key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Fine Art"]
@@ -104,6 +104,25 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         for slug, landmark in (("circles-of-hell-youga", "Gellhorn Avenue"),
                                ("interdimensional-youga", "campsite"),
                                ("acid-youga", "Fort Acid")):
+            record = dossiers["vehicles/" + slug]
+            uri = LOCATION_OVERRIDES[slug]
+            [note] = [b for sec in record["sections"] for b in sec["blocks"]
+                      if b.get("claim_source", {}).get("url") == uri]
+            self.assertIn(landmark, note["text"])
+            self.assertEqual(note["claim_source"]["status"], "reported")
+            refs = [src["url"] for src in record["sources"]]
+            self.assertTrue(all(refs.count(url) == 1 for url in [uri, *SUPPORT[slug]]))
+        for slug, landmark in (
+            ('lowrider-boomazoom', 'Dwindle Wood'),
+            ('lowrider-caddy', 'pink Dwindle Wood condos'),
+            ('donk-caddy', 'Waning Sands Marina'),
+            ('donk-boomazoom', 'wooden bench'),
+            ('beer-nuts-yosemite', 'Gellhorn Avenue'),
+            ('lacewing-maverick', 'police station roof'),
+            ('celebration-caddy', 'Punk Putter'),
+            ('monster-futo', 'yellow SCOOP container'),
+            ('speedy-boomazoom', 'El Gabeto Center'),
+        ):
             record = dossiers["vehicles/" + slug]
             uri = LOCATION_OVERRIDES[slug]
             [note] = [b for sec in record["sections"] for b in sec["blocks"]
@@ -168,7 +187,7 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         self.assertNotIn("vehicles/diamond-jubilee", actual)
         self.assertNotIn("vehicles/preziosa-cheetah", actual)
         self.assertNotIn("vehicles/rainbow-ripple-l20s", actual)
-        self.assertNotIn("vehicles/lacewing-maverick", actual)
+        self.assertIn("vehicles/lacewing-maverick", actual)  # Its separately sourced rooftop note is now verified.
         self.assertEqual(len([key for key in actual if key.startswith("vehicles/driveshaft-")]), 8)
         self.assertNotIn("vehicles/burning-cypher", actual)
         self.assertNotIn("vehicles/malibu-zombie-bobber", actual)

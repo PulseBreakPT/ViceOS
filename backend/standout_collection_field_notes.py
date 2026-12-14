@@ -29,6 +29,15 @@ SOURCES = {
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
 LOCATION_OVERRIDES = {
+    "lowrider-boomazoom": "https://gtaafterdark.com/guides/standout-vehicle-187/",
+    "lowrider-caddy": "https://gtaafterdark.com/guides/standout-vehicle-192/",
+    "donk-caddy": "https://gtaafterdark.com/guides/standout-vehicle-189/",
+    "donk-boomazoom": "https://gtaafterdark.com/guides/standout-vehicle-191/",
+    "beer-nuts-yosemite": "https://gtaafterdark.com/guides/standout-vehicle-146/",
+    "lacewing-maverick": "https://tracker.gg/gta6/map?poi=lacewing-maverick",
+    "celebration-caddy": "https://gtaafterdark.com/guides/standout-vehicle-164/",
+    "monster-futo": "https://gtaafterdark.com/guides/vehicle-guide-karin-monster-futo/",
+    "speedy-boomazoom": "https://gtaafterdark.com/guides/standout-vehicle-058/",
     "circles-of-hell-youga": "https://gtaafterdark.com/guides/standout-vehicle-024/",
     "interdimensional-youga": "https://gtaafterdark.com/guides/vehicle-guide-bravado-interdimensional-youga/",
     "acid-youga": "https://gtaafterdark.com/guides/standout-vehicle-239/",
@@ -53,6 +62,15 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "lowrider-boomazoom": {"https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
+    "lowrider-caddy": {"https://www.gta6pros.com/vehicles/lowrider-caddy": "gta6pros.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
+    "donk-caddy": {"https://gtatown.com/locations/maibatsu-donk-caddy": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
+    "donk-boomazoom": {"https://gtatown.com/locations/maibatsu-donk-boomazoom": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
+    "beer-nuts-yosemite": {"https://gta6.house/library/vehicles/beer-nuts-yosemite": "gta6.house · Location cross-check", "https://heisthomie.com/gems/tp-beer-nuts-custom-truck-in-port-gellhorn-stan-6af2dd": "heisthomie.com · Location cross-check"},
+    "lacewing-maverick": {"https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/": "powerpyx.com · Location cross-check", "https://pt.libertycity.net/map/gta6/3218-lacewing-maverick.html": "pt.libertycity.net · Location cross-check"},
+    "celebration-caddy": {"https://gtatown.com/garage/vehicles/celebration-caddy": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
+    "monster-futo": {"https://gtatown.com/garage/vehicles/monster-futo": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
+    "speedy-boomazoom": {"https://gtatown.com/garage/vehicles/speedy-boomazoom": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "powerpyx.com · Location cross-check"},
     "trippin-picador": {"https://gtaafterdark.com/guides/standout-vehicle-182/": "gtaafterdark.com · Location cross-check", "https://gta6.house/library/vehicles/trippin-picador": "gta6.house · Location cross-check"},
     "splattered-vitello": {"https://gtaafterdark.com/guides/standout-vehicle-115/": "gtaafterdark.com · Location cross-check", "https://awesomeclipsgta6.com/2026/11/28/gta-6-hidden-car-locations/": "awesomeclipsgta6.com · Location cross-check"},
     "circles-of-hell-youga": {"https://map.informant.gg/places/bravado-circles-of-hell-youga": "map.informant.gg · Location cross-check"},
