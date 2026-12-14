@@ -24,6 +24,7 @@ SOURCES = {
     "Law & Order": POWERPYX + "gta-6-law-order-standout-vehicle-locations/",
     "Ultra-Luxe": POWERPYX + "gta-6-ultra-luxe-standout-vehicle-locations/",
     "Leonida Man": POWERPYX + "gta-6-leonida-man-standout-vehicle-locations/",
+    "Fine Art": POWERPYX + "gta-6-fine-art-standout-vehicle-locations/",
 }
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
 CEREZA_SOURCE = GTABASE + "cereza-manana"  # PowerPyx lists the vehicle, not its pickup location.
@@ -48,6 +49,12 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 SUPPORT = {
+    "pop-art-cypher": {"https://map.informant.gg/places/ubermacht-pop-art-cypher": "map.informant.gg · Location cross-check", "https://gtaafterdark.com/guides/standout-vehicle-241/": "gtaafterdark.com · Location cross-check"},
+    "king-of-swing-youga": {"https://gtaafterdark.com/guides/standout-vehicle-281/": "gtaafterdark.com · Location cross-check", "https://mappulse.gg/gta-6/standout-vehicles/bravado-king-of-swing-youga": "mappulse.gg · Location cross-check"},
+    "elven-queen-youga": {"https://map.informant.gg/places/bravado-elven-queen-youga": "map.informant.gg · Location cross-check", "https://leonidamotorclub.com/gta-6/cars/elven-queen-youga/": "leonidamotorclub.com · Location cross-check"},
+    "flower-powered-rancher": {"https://gta6secrets.net/en/secrets/flower-powered-rancher/": "gta6secrets.net · Location cross-check"},
+    "flower-child-woodland": {"https://gtaafterdark.com/guides/standout-vehicle-095/": "gtaafterdark.com · Location cross-check", "https://gta6.house/library/businesses/psychic-boutique-garden": "gta6.house · Location cross-check"},
+    "dot-matrix-dibnah": {"https://www.magicgameworld.com/gta-6-dot-matrix-dibnah-location-on-the-vespucci-island-canal/": "magicgameworld.com · Location cross-check", "https://gta6.house/library/locations/vespucci-island": "gta6.house · Location cross-check"},
     "ghosts-exposed-parkland": {GTABASE + "ghosts-exposed-parkland": "GTABase · Halloween-decorated Capri residence"},
     "erotic-journey": {GTABASE + "erotic-journey": "GTABase · Watson Bay RV park"},
     "rudolph-tao": {GTABASE + "rudolph-tao": "GTABase · Key Lento house exterior"},
