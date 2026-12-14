@@ -27,7 +27,7 @@ class TestFieldManual(unittest.TestCase):
     def test_ps5_audio_focus_is_not_a_game_audio_setting(self):
         page = load(PREFIX + "best-settings")
         tip = next(t for t in page["sections"] if t["heading"] == "Adjust sound and narration")
-        self.assertEqual(len(tip["body"]), 2)
+        self.assertEqual(len(tip["body"]), 3)
         text = tip["body"][1]
         for detail in ("headphones connected", "Settings > Sound > Volume > Audio Focus",
                        "Boost Voices", "start at Weak", "Audio Preview", "Dialogue slider", "TV speakers"):
@@ -35,6 +35,17 @@ class TestFieldManual(unittest.TestCase):
         url = "https://www.playstation.com/en-gb/support/hardware/audio-focus-ps5/"
         self.assertIn(url, {target for _, target in tip["links"]})
         self.assertIn(url, {source["url"] for source in page["sources"]})
+
+    def test_ps5_headphone_mono_is_not_audio_focus(self):
+        page = load(PREFIX + "best-settings")
+        tip = next(t for t in page["sections"] if t["heading"] == "Adjust sound and narration")
+        text = tip["body"][2]
+        for detail in ("GTA VI’s Mono setting", "other apps", "Mono Audio for Headphones",
+                       "left/right sound cues", "not the same as Audio Focus"):
+            self.assertIn(detail, text)
+        mono = "https://www.playstation.com/pt-pt/support/hardware/ps5-accessibility-settings/"
+        self.assertIn(mono, {target for _, target in tip["links"]})
+        self.assertIn(mono, {source["url"] for source in page["sources"]})
 
     def test_ps5_console_mute_is_not_a_licensed_radio_setting(self):
         page = load(PREFIX + "best-settings")
@@ -87,6 +98,18 @@ class TestFieldManual(unittest.TestCase):
         normalized = lambda text: re.sub(r"[^a-z0-9 ]", "", text.casefold())
         self.assertEqual(len({normalized(tip["heading"]) for tip in tips}), len(tips))
         self.assertEqual(len({normalized(tip["body"][0]) for tip in tips}), len(tips))
+        waink_pins = {
+            "Pair two different scans in Ambrosia": {"waink-landmark-011", "waink-curiosity-014"},
+            "Treat Bobcat Key as its own stop": {"waink-landmark-026"},
+            "Scan the outdoor piece at the Vice Museum of Art": {"waink-sculpture-011"},
+            "Keep the Vice City Sign separate from downtown stops": {"waink-landmark-022"},
+        }
+        waink_ambrosia = "Pair two different scans in Ambrosia"
+        map_rows = json.loads((ROOT / "backend/data/ogm_locations.json").read_text(encoding="utf-8"))
+        locations = {row["id"]: row for row in map_rows if row["kind"] == "waink"}
+        trophy_rows = json.loads((ROOT / "backend/data/gtatown_trophies.json").read_text(encoding="utf-8"))
+        trophy_ids = {row["slug"] for rows in trophy_rows.values() if isinstance(rows, list)
+                      for row in rows if isinstance(row, dict) and "slug" in row}
         for tip in tips:
             with self.subTest(tip=tip["heading"]):
                 self.assertEqual(len(tip["body"]), 2)
@@ -96,6 +119,14 @@ class TestFieldManual(unittest.TestCase):
                     self.assertTrue(label)
                     if tip is autosave and url in autosave_guide_links:
                         self.assertTrue(any(route["path"] == url for route in ROUTES))
+                        continue
+                    if tip["heading"] in waink_pins and url.startswith("/map?pin="):
+                        pin = url.removeprefix("/map?pin=")
+                        self.assertIn(pin, waink_pins[tip["heading"]])
+                        self.assertIn(pin, locations)
+                        continue
+                    if tip["heading"] == waink_ambrosia and url == "/track/trophies/you-wainker":
+                        self.assertIn("you-wainker", trophy_ids)
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")
