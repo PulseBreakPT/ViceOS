@@ -23,7 +23,14 @@
       "heading": "8 December 2026 · Graphics and display",
       "status": "official",
       "body": [
-        "The update notes address heat distortion, overlapping or invisible player models, and abrupt changes in detail on distant objects."
+        "The update notes address heat distortion, overlapping or invisible player models, and abrupt changes in detail on distant objects.",
+        "The December 8 notes distinguish two on-screen symptoms: a player model blending into another and a player model disappearing. The November 30 entry separately mentions the player or their partner becoming invisible. If you still see either issue, record which character disappeared or overlapped and what happened immediately beforehand. The patch notes do not establish that the symptoms share one cause."
+      ],
+      "links": [
+        [
+          "ViceOS · What to capture for a bug report",
+          "/guides/patch-symptom-checks"
+        ]
       ]
     },
     {
