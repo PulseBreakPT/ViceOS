@@ -45,13 +45,32 @@
       ]
     },
     {
+      "heading": "Share control of one player on Xbox Series X|S",
+      "status": "official",
+      "body": [
+        "If you want help steering or handling a tricky sequence on a local Xbox Series console, Xbox Controller Assist can combine input from two controllers. One person can steer while the other helps with the remaining controls.",
+        "Both controllers act as one player. This is a console accessibility feature, not a way to unlock local multiplayer in GTA VI."
+      ],
+      "links": [
+        [
+          "Xbox Accessibility · Controller Assist",
+          "https://www.xbox.com/en-GB/community/for-everyone/accessibility"
+        ]
+      ]
+    },
+    {
       "heading": "Adjust feedback or restore defaults",
       "status": "official",
       "body": [
         "You can lower vibration in Settings. On PS5, Rockstar also documents control over DualSense trigger resistance; this does not add adaptive triggers to Xbox controllers.",
+        "For a change that applies beyond GTA VI, use the PS5 home screen’s Settings > Accessories > Controller (General). Sony lists separate Vibration Intensity and Trigger Effect Intensity settings there. If only L2 or R2 feels stiff, change the trigger setting first so you can keep vibration cues.",
         "Use Restore Default or Restore All from the Settings menu if you want to undo experiments. For subtitles, navigation cues and camera comfort, see the settings guide."
       ],
       "links": [
+        [
+          "PlayStation Portugal · System-wide controller feedback",
+          "https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/"
+        ],
         [
           "Readable HUD and camera settings",
           "/guides/best-settings"
@@ -60,6 +79,10 @@
     }
   ],
   "sources": [
+    {
+      "name": "PlayStation Support · General controller settings",
+      "url": "https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/"
+    },
     {
       "name": "Rockstar Support: GTA VI accessibility features",
       "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
@@ -71,6 +94,10 @@
     {
       "name": "PlayStation Support · PS5 second-controller assistance",
       "url": "https://www.playstation.com/pt-pt/support/hardware/second-controller-assistance/"
+    },
+    {
+      "name": "Xbox Accessibility · Controller Assist",
+      "url": "https://www.xbox.com/en-GB/community/for-everyone/accessibility"
     }
   ],
   "fields": [

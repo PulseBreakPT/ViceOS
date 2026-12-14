@@ -57,6 +57,23 @@
       ]
     },
     {
+      "heading": "Choose the right map for your first route",
+      "status": "official",
+      "body": [
+        "For a paper overview of Leonida, open Rockstar’s Media page and choose Leonida Map & Cover Art Poster for the print-ready map. Use the ViceOS interactive map when you need to search for a particular stop."
+      ],
+      "links": [
+        [
+          "Rockstar Games · Official print-ready Leonida map",
+          "https://www.rockstargames.com/VI/media"
+        ],
+        [
+          "ViceOS · Interactive map",
+          "/map"
+        ]
+      ]
+    },
+    {
       "heading": "Switch control, not just who joins you",
       "status": "community",
       "body": [
@@ -121,6 +138,10 @@
     {
       "name": "Push Square: story restrictions on switching",
       "url": "https://www.pushsquare.com/guides/gta-6-how-to-change-characters"
+    },
+    {
+      "name": "Rockstar Games · Official print-ready Leonida map",
+      "url": "https://www.rockstargames.com/VI/media"
     }
   ]
 }
