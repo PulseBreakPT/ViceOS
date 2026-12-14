@@ -11,7 +11,7 @@
       "body": [
         "Rockstar groups the 30 November and 8 December 2026 fixes under Title Update 930.087.001. Use the date headings in the article to find the changes for each rollout.",
         "The December section does not provide a separate build number. Check the original article when matching a fix to a version.",
-        "If you are troubleshooting the December release, start with the game’s installed version and identify the objective that failed. The December notes report fixes for three mission blockers, autosave reliability, heat haze and getting stuck at Joey’s Mod Shop."
+        "If you are troubleshooting the December release, start with the game’s installed version and identify the objective that failed. The December notes report fixes for three mission blockers, autosave reliability, heat haze and getting stuck at Joey’s Mod Shop. On PS5, highlight GTA VI on the games home screen, press the controller’s Options button and choose Check for Update. That checks the game patch, not the console’s system software."
       ],
       "links": [
         [
@@ -25,6 +25,10 @@
         [
           "Diagnose patch symptoms without deleting saves",
           "/guides/patch-symptom-checks"
+        ],
+        [
+          "PlayStation Support: check PS5 game updates",
+          "https://www.playstation.com/en-gb/support/hardware/playstation-system-software-application-version/"
         ]
       ]
     },
@@ -54,6 +58,10 @@
     {
       "name": "Rockstar Support: Launch Updates",
       "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "PlayStation Support: check PS5 game updates",
+      "url": "https://www.playstation.com/en-gb/support/hardware/playstation-system-software-application-version/"
     }
   ]
 }

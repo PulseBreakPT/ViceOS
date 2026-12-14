@@ -53,7 +53,8 @@
       "status": "official",
       "body": [
         "Use the Audio settings to change dialogue, effects and interface volume independently, or switch to mono for one speaker or earbud. Turn indicators can use a spoken cue or a tone if you prefer not to look at the minimap.",
-        "Menu narration covers most menus and audio description covers cinematic content. Rockstar lists English as the only supported language for these narration and description settings. For hard-to-hear voices on PS5, try Audio Focus with headphones connected: Settings > Sound > Volume > Audio Focus. Select Boost Voices, start at Weak and use Audio Preview to check the volume. This changes the console’s headphone output; it is separate from GTA VI’s Dialogue slider and does not apply to TV speakers."
+        "Menu narration covers most menus and audio description covers cinematic content. Rockstar lists English as the only supported language for these narration and description settings. For hard-to-hear voices on PS5, try Audio Focus with headphones connected: Settings > Sound > Volume > Audio Focus. Select Boost Voices, start at Weak and use Audio Preview to check the volume. This changes the console’s headphone output; it is separate from GTA VI’s Dialogue slider and does not apply to TV speakers.",
+        "If you can hear through only one ear on PS5, choose GTA VI’s Mono setting when you only want to change the game. To have both channels reach either ear in other apps too, use PS5 Settings > Sound > Audio Output > Headphones > Mono Audio for Headphones. Mono combines the two channels, so it is a trade-off if you rely on left/right sound cues. It is not the same as Audio Focus, which can still be used with mono."
       ],
       "links": [
         [
@@ -63,6 +64,10 @@
         [
           "PlayStation Support: PS5 Audio Focus",
           "https://www.playstation.com/en-gb/support/hardware/audio-focus-ps5/"
+        ],
+        [
+          "PlayStation Support · PS5 mono audio for headphones",
+          "https://www.playstation.com/pt-pt/support/hardware/ps5-accessibility-settings/"
         ]
       ]
     },
@@ -165,7 +170,8 @@
       "status": "official",
       "body": [
         "Rockstar described a 30 fps target for the console release. That target is not a measurement of every scene. Its launch graphics notes list PSSR image reconstruction and ray-traced shadows as PlayStation 5 Pro enhancements; a standard PS5 or PS5 Digital Edition is not a PS5 Pro.",
-        "If camera movement is the discomfort, try the options above rather than assuming a different hardware mode is available. If you are streaming the game, compare with a local session where possible: Rockstar notes that connection conditions can affect the streamed experience."
+        "If camera movement is the discomfort, try the options above rather than assuming a different hardware mode is available. If you are streaming the game, compare with a local session where possible: Rockstar notes that connection conditions can affect the streamed experience.",
+        "A TV’s 120 Hz signal readout is not a measurement of how many frames GTA VI renders. On PS5, Settings > Screen and Video > Video Output shows the console signal and the display’s supported features. If the screen starts flickering after changing VRR or 120 Hz output, restore the previous setting and retest the same scene before changing GTA VI graphics options."
       ],
       "links": [
         [
@@ -175,6 +181,10 @@
         [
           "Console Setup",
           "/guides/console-setup"
+        ],
+        [
+          "PlayStation Portugal · PS5 display signal and refresh settings",
+          "https://www.playstation.com/pt-pt/support/hardware/ps5-4k-resolution-guide/"
         ]
       ]
     }

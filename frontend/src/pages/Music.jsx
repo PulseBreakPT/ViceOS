@@ -82,6 +82,14 @@ export default function Music({ route }) {
   usePage(route.title, route.theme);
   const { data: off } = useApi("/official");
   const { data: page } = useApi("/page?path=%2Fmusic");
+  const stationClaims = page?.station_music?.sections
+    ?.find(section => section.title === "CircoLoco Records Radio")?.blocks
+    ?.map(block => block.claim_source) || [];
+  const circolocoSources = [...new Map([...(page?.sources || []), ...stationClaims]
+    .filter(ref => ref?.name && [
+      "https://music.apple.com/us/album/addicted-single/6836401558",
+      "https://circolocorecords.bandcamp.com/album/addicted-extended-mix-1",
+    ].includes(ref.url)).map(ref => [ref.url, ref])).values()];
   const [all, setAll] = useState(false);
   const [edition, setEdition] = useState("all");
   if (!off) return <div className="wrap page-head pb-24" data-testid="music-loading"><div className="skeleton h-[60vh]" /></div>;
@@ -144,6 +152,11 @@ export default function Music({ route }) {
             <details className="rec-fold">
               <summary><span className="font-medium flex-1">Browse the seven stations</span><ChevronDown aria-hidden="true" /></summary>
               <RecordSections rec={page.station_music} />
+              {circolocoSources.length > 0 && (
+                <div className="flex flex-wrap gap-3 mt-4" aria-label="CircoLoco single release sources">
+                  {circolocoSources.map(ref => <ReferenceLink key={ref.url} className="credit" href={ref.url} target="_blank" rel="noopener noreferrer">{ref.name}</ReferenceLink>)}
+                </div>
+              )}
             </details>
           </section>
         )}

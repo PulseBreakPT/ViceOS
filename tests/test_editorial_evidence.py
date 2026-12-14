@@ -11,6 +11,28 @@ class EvidenceTests(unittest.TestCase):
     def setUp(self):
         self.input = load_review()
 
+    def test_hdr_indicator_note_distinguishes_display_from_gps(self):
+        from pathlib import Path
+
+        path = Path(__file__).resolve().parents[1] / "backend/content/pages/guides-patch-symptom-checks.json"
+        page = json.loads(path.read_text(encoding="utf-8"))
+        [block] = [row for row in page["sections"] if row["heading"] == "Separate written route, turn sound and absent line"]
+        self.assertEqual(block["status"], "official")
+        self.assertIn("separate November 30 fix", block["body"][1])
+        self.assertIn("minimap line", block["body"][0])
+        self.assertIn("whether sound still plays", block["body"][1])
+        urls = [url for _, url in block["links"]]
+        self.assertEqual(len(urls), len(set(urls)))
+        editorial_links = {url for url in urls if url.startswith("/")}
+        self.assertEqual(editorial_links, {"/guides/hud"})
+        external_sources = set(urls) - editorial_links
+        self.assertEqual(external_sources, {
+            "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings",
+            "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting",
+        })
+        self.assertTrue(external_sources <= {source["url"] for source in page["sources"]})
+
     def test_published_fields_and_confirmed_sources(self):
         rows, records, report = generate(self.input)
         self.assertEqual(len(rows), 4)

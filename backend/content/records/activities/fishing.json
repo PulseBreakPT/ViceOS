@@ -28,6 +28,17 @@
             "checked": "2026-12-09",
             "status": "reported"
           }
+        },
+        {
+          "t": "p",
+          "text": "If a fish vanishes before the Study prompt finishes, do not assume it counted. Rockstar’s November 30 notes list fixes for fish appearing above the water or vanishing in front of the player. If you see the same symptom, check the installed game update and look for the entry in the animal log before repeating the attempt. The notes do not identify a species or guarantee a spawn.",
+          "claim_source": {
+            "name": "Rockstar Support: November 30 fish appearance fixes",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "November 30 · Animals and Wildlife · fish floating above the water or disappearing",
+            "status": "official",
+            "checked": "2026-12-14"
+          }
         }
       ]
     },
@@ -43,6 +54,17 @@
             "locus": "Catch progress versus the Fishing log",
             "checked": "2026-12-09",
             "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "If reeling is uncomfortable, check GTA VI’s accessibility settings for the alternative reeling input, then try it on an ordinary catch before starting a timed challenge. This changes how you reel, not the requirement to land the fish.",
+          "claim_source": {
+            "name": "Rockstar Support: alternative fishing input",
+            "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features",
+            "locus": "Gameplay-based features · Input action assist toggles · reeling while fishing",
+            "checked": "2026-12-14",
+            "status": "official"
           }
         }
       ]
@@ -125,6 +147,20 @@
     {
       "name": "PowerPyx · Ripped & Shredded vehicle playthrough",
       "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/"
+    },
+    {
+      "name": "Rockstar Support: November 30 fish appearance fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "locus": "November 30 · Animals and Wildlife · fish floating above the water or disappearing",
+      "status": "official",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Rockstar Support: alternative fishing input",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features",
+      "locus": "Gameplay-based features · Input action assist toggles · reeling while fishing",
+      "checked": "2026-12-14",
+      "status": "official"
     }
   ]
 }
