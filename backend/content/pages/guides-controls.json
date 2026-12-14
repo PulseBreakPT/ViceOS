@@ -49,9 +49,14 @@
       "status": "official",
       "body": [
         "You can lower vibration in Settings. On PS5, Rockstar also documents control over DualSense trigger resistance; this does not add adaptive triggers to Xbox controllers.",
+        "For a change that applies beyond GTA VI, use the PS5 home screen’s Settings > Accessories > Controller (General). Sony lists separate Vibration Intensity and Trigger Effect Intensity settings there. If only L2 or R2 feels stiff, change the trigger setting first so you can keep vibration cues.",
         "Use Restore Default or Restore All from the Settings menu if you want to undo experiments. For subtitles, navigation cues and camera comfort, see the settings guide."
       ],
       "links": [
+        [
+          "PlayStation Portugal · System-wide controller feedback",
+          "https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/"
+        ],
         [
           "Readable HUD and camera settings",
           "/guides/best-settings"
@@ -60,6 +65,10 @@
     }
   ],
   "sources": [
+    {
+      "name": "PlayStation Support · General controller settings",
+      "url": "https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/"
+    },
     {
       "name": "Rockstar Support: GTA VI accessibility features",
       "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
