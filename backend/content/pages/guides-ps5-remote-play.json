@@ -98,6 +98,20 @@
       ]
     },
     {
+      "heading": "Use Android TV as a screen for your own PS5",
+      "status": "official",
+      "body": [
+        "On a supported Android TV device, install PS Remote Play from its app store. Sony lists Android TV OS 12 or later and names Google TV Streamer (4K) and Chromecast with Google TV as examples. Use a phone or tablet to scan the sign-in QR code, then sign in with the account you use on the PS5.",
+        "Pair the supported controller with the TV device using its Bluetooth settings and choose your PS5 in the Remote Play app. Launch GTA VI from the PS5 home screen in the stream. The installed game and your saves stay on the PS5; the TV app does not install GTA VI or connect to a cloud console."
+      ],
+      "links": [
+        [
+          "PlayStation Support · Remote Play on Android TV",
+          "https://www.playstation.com/pt-pt/support/games/remote-play-android-tv/"
+        ]
+      ]
+    },
+    {
       "heading": "Play on Portal without connecting to your PS5",
       "status": "official",
       "body": [
@@ -132,6 +146,10 @@
     {
       "name": "PlayStation Support: Stream on PS Portal",
       "url": "https://www.playstation.com/en-gb/support/subscriptions/psportal-cloud-game-streaming/"
+    },
+    {
+      "name": "PlayStation Support · Remote Play on Android TV",
+      "url": "https://www.playstation.com/pt-pt/support/games/remote-play-android-tv/"
     }
   ]
 }

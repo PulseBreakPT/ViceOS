@@ -73,7 +73,7 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 57)
+        self.assertEqual(len(tips), 58)
         visual = next(tip for tip in tips if tip["heading"] == "Heat haze and scenery pop-in are different symptoms")
         self.assertEqual(visual["status"], "official")
         self.assertIn("December 8", visual["body"][0])
