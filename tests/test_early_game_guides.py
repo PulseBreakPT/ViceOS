@@ -22,13 +22,21 @@ class EarlyGameGuideTests(unittest.TestCase):
             self.assertFalse(route.get("spoiler"))
             p = sitemap.load_page(route)
             self.assertEqual(p["path"], path)
-            self.assertEqual(len(p["sections"]), {"beginners-guide": 5, "saving": 4, "fuel-and-charging": 4}[slug])
+            self.assertEqual(len(p["sections"]), {"beginners-guide": 6, "saving": 4, "fuel-and-charging": 4}[slug])
             if slug == "beginners-guide":
                 self.assertEqual([x["heading"] for x in p["sections"][-2:]], [
                     "Switch control, not just who joins you",
                     "Distinguish a story restriction from a stuck character switch",
                 ])
                 self.assertNotIn("Missing Tourists", str(p["sections"][-2:]))
+                map_section = p["sections"][3]
+                self.assertEqual(map_section["heading"], "Choose the right map for your first route")
+                self.assertEqual(map_section["status"], "official")
+                self.assertIn("print-ready map", " ".join(map_section["body"]))
+                self.assertEqual([url for _, url in map_section["links"]], [
+                    "https://www.rockstargames.com/VI/media",
+                    "/map",
+                ])
             sources = {s["url"] for s in p["sources"]}
             for section in p["sections"]:
                 self.assertTrue(section["body"])
@@ -39,7 +47,11 @@ class EarlyGameGuideTests(unittest.TestCase):
                     if u.scheme == "https":
                         self.assertIn(url, sources)
                     elif u.path == "/map":
-                        self.assertIn(parse_qs(u.query)["pin"][0], panel_ids)
+                        if slug == "beginners-guide" and section["heading"] == "Choose the right map for your first route":
+                            self.assertEqual(url, "/map")
+                            self.assertIn(u.path, routes)
+                        else:
+                            self.assertIn(parse_qs(u.query)["pin"][0], panel_ids)
                     else:
                         self.assertTrue(u.path in routes or u.path == "/garage/vehicles/coil-raiden")
 
