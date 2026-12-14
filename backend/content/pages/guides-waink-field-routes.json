@@ -3,14 +3,14 @@
   "title": "WAiNK Field Routes",
   "summary": "Plan a few useful scan stops in Ambrosia, Vice Beach, Bobcat Key and the city.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "sections": [
     {
       "heading": "Pair two different scans in Ambrosia",
       "status": "community",
       "body": [
         "Use Old Goliath as your landmark stop, then look for Anti Sugar Residence on the curiosity list for the same town. Select each name in its own category before you set a destination.",
-        "After the outing, confirm one change under Landmarks and one under Curiosities. A pin next to another object does not identify which one you scanned."
+        "After the outing, confirm one change under Landmarks and one under Curiosities. A pin next to another object does not identify which one you scanned. For You WAiNKer! and 100% completion, use the game’s target of 100 distinct WAiNK locations; car scans, AHOL and 1010 murals have separate counters."
       ],
       "links": [
         [
@@ -20,6 +20,22 @@
         [
           "PowerPyx · Curiosity scan locations",
           "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+        ],
+        [
+          "Old Goliath · landmark",
+          "/map?pin=waink-landmark-011"
+        ],
+        [
+          "Anti Sugar Residence · curiosity",
+          "/map?pin=waink-curiosity-014"
+        ],
+        [
+          "PowerPyx · WAiNK locations and the 100-scan target",
+          "https://www.powerpyx.com/gta-6-all-waink-scan-locations/"
+        ],
+        [
+          "You WAiNKer! · trophy requirements",
+          "/track/trophies/you-wainker"
         ]
       ]
     },
@@ -34,6 +50,10 @@
         [
           "PowerPyx · Landmark scan locations",
           "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+        ],
+        [
+          "Bobcat Key Experimental Home · landmark",
+          "/map?pin=waink-landmark-026"
         ]
       ]
     },
@@ -48,6 +68,10 @@
         [
           "PowerPyx · Sculpture scan locations",
           "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+        ],
+        [
+          "Vice Museum of Art · outdoor sculpture",
+          "/map?pin=waink-sculpture-011"
         ]
       ]
     },
@@ -62,6 +86,10 @@
         [
           "PowerPyx · Landmark scan locations",
           "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+        ],
+        [
+          "Vice City Sign · landmark",
+          "/map?pin=waink-landmark-022"
         ]
       ]
     },
@@ -84,7 +112,7 @@
       "status": "community",
       "body": [
         "Take a quick note of the street or map pin each time a No Flusher marking registers. The game records this subcategory as a count rather than the same kind of individual list as the named landmark scans.",
-        "When you are missing one, compare your notes with the locations instead of trying to infer the missing tag from the counter alone."
+        "When you are missing one, compare your notes with the locations instead of trying to infer the missing tag from the counter alone. ViceOS also shows community markers, so check that the location counts in-game instead of treating every map marker as a checklist entry."
       ],
       "links": [
         [
@@ -114,6 +142,10 @@
     {
       "name": "PowerPyx · No Flusher ground tags",
       "url": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+    },
+    {
+      "name": "PowerPyx · WAiNK locations and the 100-scan target",
+      "url": "https://www.powerpyx.com/gta-6-all-waink-scan-locations/"
     }
   ]
 }

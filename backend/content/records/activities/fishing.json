@@ -55,6 +55,17 @@
             "checked": "2026-12-09",
             "status": "reported"
           }
+        },
+        {
+          "t": "p",
+          "text": "If reeling is uncomfortable, check GTA VI’s accessibility settings for the alternative reeling input, then try it on an ordinary catch before starting a timed challenge. This changes how you reel, not the requirement to land the fish.",
+          "claim_source": {
+            "name": "Rockstar Support: alternative fishing input",
+            "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features",
+            "locus": "Gameplay-based features · Input action assist toggles · reeling while fishing",
+            "checked": "2026-12-14",
+            "status": "official"
+          }
         }
       ]
     },
@@ -143,6 +154,13 @@
       "locus": "November 30 · Animals and Wildlife · fish floating above the water or disappearing",
       "status": "official",
       "checked": "2026-12-14"
+    },
+    {
+      "name": "Rockstar Support: alternative fishing input",
+      "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features",
+      "locus": "Gameplay-based features · Input action assist toggles · reeling while fishing",
+      "checked": "2026-12-14",
+      "status": "official"
     }
   ]
 }
