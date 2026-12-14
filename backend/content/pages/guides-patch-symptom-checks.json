@@ -20,6 +20,10 @@
         [
           "PlayStation · GTA VI troubleshooting",
           "https://www.playstation.com/en-gb/support/games/gta-vi-game/"
+        ],
+        [
+          "ViceOS · Check console update steps and release dates",
+          "/patches"
         ]
       ]
     },
@@ -56,6 +60,10 @@
         [
           "Rockstar Support · General HDR troubleshooting",
           "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
+        ],
+        [
+          "ViceOS · Adjust HUD and GPS cues",
+          "/guides/hud"
         ]
       ]
     },
@@ -180,6 +188,10 @@
         [
           "PlayStation · Game launch diagnostics",
           "https://www.playstation.com/en-gb/support/games/game-launch-issues/"
+        ],
+        [
+          "ViceOS · Find the right support category",
+          "/bugs"
         ]
       ]
     }

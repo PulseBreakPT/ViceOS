@@ -170,7 +170,8 @@
       "status": "official",
       "body": [
         "Rockstar described a 30 fps target for the console release. That target is not a measurement of every scene. Its launch graphics notes list PSSR image reconstruction and ray-traced shadows as PlayStation 5 Pro enhancements; a standard PS5 or PS5 Digital Edition is not a PS5 Pro.",
-        "If camera movement is the discomfort, try the options above rather than assuming a different hardware mode is available. If you are streaming the game, compare with a local session where possible: Rockstar notes that connection conditions can affect the streamed experience."
+        "If camera movement is the discomfort, try the options above rather than assuming a different hardware mode is available. If you are streaming the game, compare with a local session where possible: Rockstar notes that connection conditions can affect the streamed experience.",
+        "A TV’s 120 Hz signal readout is not a measurement of how many frames GTA VI renders. On PS5, Settings > Screen and Video > Video Output shows the console signal and the display’s supported features. If the screen starts flickering after changing VRR or 120 Hz output, restore the previous setting and retest the same scene before changing GTA VI graphics options."
       ],
       "links": [
         [
@@ -180,6 +181,10 @@
         [
           "Console Setup",
           "/guides/console-setup"
+        ],
+        [
+          "PlayStation Portugal · PS5 display signal and refresh settings",
+          "https://www.playstation.com/pt-pt/support/hardware/ps5-4k-resolution-guide/"
         ]
       ]
     }
