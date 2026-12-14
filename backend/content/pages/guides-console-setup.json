@@ -80,7 +80,8 @@
       "body": [
         "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide.",
         "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked.",
-        "On PS5, if GTA VI shows a padlock on the account that owns it, highlight the game, press Options and choose Restore Licence. You can also use Settings › Users and Accounts › Other › Restore Licences. Sony says restoring a licence does not alter saved data. It does not grant a licence to a different account or unlock story rewards."
+        "On PS5, if GTA VI shows a padlock on the account that owns it, highlight the game, press Options and choose Restore Licence. You can also use Settings › Users and Accounts › Other › Restore Licences. Sony says restoring a licence does not alter saved data. It does not grant a licence to a different account or unlock story rewards.",
+        "If a queued GTA VI download stalls on PS5, open Downloads/Uploads in the control centre, select the transfer, then choose Pause and Resume. This retries the transfer. Restore Licence is for a padlock and is not the first step for a stalled download."
       ],
       "links": [
         [
@@ -98,6 +99,10 @@
         [
           "PlayStation Portugal · Restore PS5 licences",
           "https://www.playstation.com/pt-pt/support/games/restore-licences-playstation/"
+        ],
+        [
+          "PlayStation Portugal: stalled GTA VI downloads on PS5",
+          "https://www.playstation.com/pt-pt/support/games/gta-vi-game/"
         ]
       ]
     },
@@ -198,6 +203,10 @@
     {
       "name": "Xbox · Remote Play requirements and compatible devices",
       "url": "https://www.xbox.com/en-US/play/consoles"
+    },
+    {
+      "name": "PlayStation Portugal: stalled GTA VI downloads on PS5",
+      "url": "https://www.playstation.com/pt-pt/support/games/gta-vi-game/"
     }
   ]
 }
