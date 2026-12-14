@@ -4882,5 +4882,215 @@
       "https://gtatown.com/garage/vehicles/speedy-boomazoom",
       "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "diy-chavos",
+    "name": "DIY Chavos",
+    "section": {
+      "title": "Check the apartment frontage southeast of Jeudy’s Food Depot",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "From Jeudy’s Food Depot in La Perle, head southeast to the apartment frontage. Check the parking area for the Chavos XS with the handmade-looking paintwork, rather than the nearby Aphid.",
+          "claim_source": {
+            "name": "GTA After Dark · Individual location walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-221/",
+            "locus": "DIY Chavos",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "DIY Chavos",
+      "url": "https://gtatown.com/garage/vehicles/diy-chavos"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://gtatown.com/locations/dinka-diy-chavos",
+      "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "preachers-moocher",
+    "name": "Preacher's Moocher",
+    "section": {
+      "title": "Check the mountain pull-off north of the mine jump",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Use the Macalister Gold Mine stunt jump as a landmark. Follow the mountain road north of it and check the pull-off for the long green camper; you do not need to enter the mine to look for it.",
+          "claim_source": {
+            "name": "GTA After Dark · Individual location walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-150/",
+            "locus": "Preacher's Moocher",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Preacher's Moocher",
+      "url": "https://gtatown.com/garage/vehicles/preachers-moocher"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://gtatown.com/locations/willard-preachers-moocher",
+      "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "finns-reclaimer",
+    "name": "Finns Reclaimer",
+    "section": {
+      "title": "Look by the Finns Diner and Bait sign",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Follow Tallaloko Lake Road to the Finns Diner and Bait sign and check the roadside by the sign, not just the diner car park. Look for the pickup with a fish suspended above its bed.",
+          "claim_source": {
+            "name": "GTA After Dark · Individual location walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-011/",
+            "locus": "Finns Reclaimer",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Finns Reclaimer",
+      "url": "https://gtatown.com/garage/vehicles/finns-reclaimer"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://gtadojo.com/guides/where-to-find-finns-reclaimer",
+      "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "truther-burrito",
+    "name": "Truther Burrito",
+    "section": {
+      "title": "Check the green house off Chestnut Drive",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In south Millport, use Chestnut Drive to find the green house with the Sera van out front. Look for the writing on its sides. The walkthrough shows the van can be logged with WAiNK from the street without opening a door.",
+          "claim_source": {
+            "name": "GTA After Dark · Individual location walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-015/",
+            "locus": "Truther Burrito",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Truther Burrito",
+      "url": "https://gtatown.com/garage/vehicles/truther-burrito"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://gta6secrets.net/en/secrets/truther-burrito/",
+      "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "myways-manchez",
+    "name": "MyWays Manchez",
+    "section": {
+      "title": "Search the rail bridge at track level",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Moreau rail crossing, look along the edge of the bridge above the water. The nearby flying stunt uses the space below the bridge; the motorcycle is up by the tracks.",
+          "claim_source": {
+            "name": "GTA After Dark · Individual location walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-007/",
+            "locus": "MyWays Manchez",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "MyWays Manchez",
+      "url": "https://gtatown.com/garage/vehicles/myways-manchez"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+      "https://openleonida.com/guides/gta-vi-standout-vehicles/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "westbound-azure",
+    "name": "Westbound Azure",
+    "section": {
+      "title": "Check the mangrove water, not the research dock",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the green-and-purple watercraft in open water next to a tree in the mangroves. The airboat by the research-station dock is a different pickup. Get within WAiNK range before moving on.",
+          "claim_source": {
+            "name": "GTA After Dark · Individual location walkthrough",
+            "url": "https://gtaafterdark.com/guides/standout-vehicle-078/",
+            "locus": "Westbound Azure",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Westbound Azure",
+      "url": "https://gtatown.com/garage/vehicles/westbound-azure"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+      "https://openleonida.com/guides/gta-vi-standout-vehicles/"
+    ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "donk-verus",
+    "name": "Donk Verus",
+    "section": {
+      "title": "Look for a SCOOP container in the waterfront scrapyard",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Start from the Vice River rail crossing in Rockridge and check the waterfront scrapyard. Look for the yellow SCOOP container and match the raised quad inside; the ordinary Verus is a different entry.",
+          "claim_source": {
+            "name": "GTA After Dark · Individual location walkthrough",
+            "url": "https://gtaafterdark.com/?spot=vehicle-guide-dinka-donk-verus",
+            "locus": "Donk Verus",
+            "status": "reported",
+            "checked": "2026-12-14"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Donk Verus",
+      "url": "https://gtatown.com/garage/vehicles/donk-verus"
+    },
+    "group": "Leonida Man",
+    "corroborating_sources": [
+      "https://gtatown.com/garage/vehicles/donk-verus",
+      "https://www.gtafinder.com/gta-6/vehicles/dinka-donk-verus"
+    ]
   }
 ]

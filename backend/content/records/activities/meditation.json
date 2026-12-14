@@ -62,6 +62,43 @@
           }
         }
       ]
+    },
+    {
+      "title": "Open a regular meditation spot on the map",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Pick an outdoor location on a route you are already taking. The links point to three regular spots, not to the tutorial or the final location.",
+          "claim_source": {
+            "name": "PowerPyx · Meditation location guide",
+            "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+            "locus": "Swamp, Worn Stone and Water Wheel Meditation",
+            "checked": "2026-12-14",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Swamp Meditation",
+              "text": "Leave the road for the lookout tower and check the timber dock beside it.",
+              "map_pin": "meditation-001"
+            },
+            {
+              "title": "Worn Stone Meditation",
+              "text": "At Camp Moonflower, head to the Emerald River bank rather than searching around the camp buildings.",
+              "map_pin": "meditation-004"
+            },
+            {
+              "title": "Water Wheel Meditation",
+              "text": "Follow the river by the old paper mill south of Moreau; the wheel is the landmark.",
+              "map_pin": "meditation-006"
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [

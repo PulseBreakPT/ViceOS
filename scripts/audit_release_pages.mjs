@@ -364,6 +364,28 @@ async function auditAholSpoilerScope(page, base) {
   return {aholBlistaPickupSpoilerGated:true};
 }
 
+async function auditPublishedEditorialViews(page, base) {
+  const options={waitUntil:"domcontentloaded",timeout:20000};
+  await page.goto(base+"#/editions",options);
+  const edition=page.getByTestId("edition-buyer-guide");
+  await edition.getByText(/A missing Ultimate item has a separate patch entry/i).waitFor({state:"visible",timeout:16000});
+  if(!(await edition.getByText(/December 8 patch fixed in-game Store tiles/i).isVisible())){
+    throw Error("Edition buyer guide does not distinguish the November and December fixes");
+  }
+  await page.goto(base+"#/music",options);
+  const stations=page.getByTestId("music-station-tracks");
+  const fold=stations.getByText("Browse the seven stations",{exact:true});
+  await fold.waitFor({state:"visible",timeout:16000});
+  await fold.click();
+  await stations.getByText(/offers a 5:33 Extended Mix on Bandcamp/i).waitFor({state:"visible",timeout:10000});
+  for(const [label,url] of [[/Apple Music US.*Larry Latenight/i,"https://music.apple.com/us/album/addicted-single/6836401558"],[/Bandcamp.*listing/i,"https://circolocorecords.bandcamp.com/album/addicted-extended-mix-1"]]){
+    const source=stations.getByRole("link",{name:label});
+    await source.waitFor({state:"visible",timeout:10000});
+    if(await source.getAttribute("href")!==url)throw Error("Wrong CircoLoco release source");
+  }
+  return {publishedEditorialViews:true};
+}
+
 // Keep the navigation focus check and the controls audit independent. The
 // controls still share a document and preferences within their full round trip.
 async function auditViewportControls(context, base, viewport) {
@@ -372,7 +394,7 @@ async function auditViewportControls(context, base, viewport) {
   try {
     page=await context.newPage();
     page.on("pageerror",error=>errors.push(String(error.message).slice(0,250)));
-    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(hasAholDossier&&["desktop","mobile"].includes(viewport.name)?await auditAholSpoilerScope(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{})};
+    return {viewport:viewport.name,passed:true,...await auditGameGoalsSpoilerScope(page,base),...await auditCatalogueCategories(page,base),...await auditCataloguePageJump(page,base,viewport),...(hasAholDossier&&["desktop","mobile"].includes(viewport.name)?await auditAholSpoilerScope(page,base):{}),...(["desktop","mobile"].includes(viewport.name)?await auditMapDetailShards(context,base,mapIndex,viewport.name):{}),...(["desktop","tv-1080p"].includes(viewport.name)?await auditMapLayerFocus(page,base):{}),...(viewport.name==="desktop"?await auditClothingPickupLinks(context,base,mapIndex):{}),...(["desktop","mobile"].includes(viewport.name)?await auditPublishedEditorialViews(page,base):{})};
   } catch(error) {
     const location=page?.url()??"about:blank";
     return {viewport:viewport.name,passed:false,issue:String(error.message).slice(0,2000),location,errors:errors.slice(-4)};
