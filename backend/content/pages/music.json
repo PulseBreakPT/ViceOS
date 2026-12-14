@@ -613,6 +613,17 @@
           },
           {
             "t": "p",
+            "text": "For a format comparison, Rockstar lists 30 tracks common to CD, vinyl and streaming, plus 21 digital bonus tracks. That describes the publisher’s edition breakdown; individual streaming listings may still show a different count.",
+            "claim_source": {
+              "name": "Rockstar Games · Official GTA VI music page",
+              "url": "https://www.rockstargames.com/VI/music",
+              "locus": "Original Score · 30 tracks across formats and 21 digital bonus tracks",
+              "status": "official",
+              "checked": "2026-12-14"
+            }
+          },
+          {
+            "t": "p",
             "text": "Apple Music’s US listing shows 50 tracks and a running time of 3 hours 22 minutes. That listing and Rockstar’s announcement give different counts; neither source establishes why, so check the listing for the edition you plan to play.",
             "claim_source": {
               "name": "Apple Music · US Original Score listing",
