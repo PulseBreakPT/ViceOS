@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { resolve } from "node:path";
 import { mapDetailBucket } from "../frontend/src/lib/mapDetails.mjs";
 
 const LICENSE = "https://creativecommons.org/licenses/by/4.0/";
@@ -44,7 +46,7 @@ async function assertGarage(page) {
   if (await description.textContent() !== GARAGE_PRICE_LABEL) throw Error("Garage prices lost their list and Gold labels");
 }
 
-export async function auditMapDetailShards(context, base, index, mode) {
+export async function auditMapDetailShards(context, base, index, mode, build) {
   const version = index?.detailsVersion;
   if (!version) return {};
   if (!/^[a-f0-9]{64}$/.test(version)) throw Error("Invalid map details manifest revision");
@@ -55,7 +57,8 @@ export async function auditMapDetailShards(context, base, index, mode) {
   }
   const monolith = new URL("data/map/details.json", base).pathname;
   const prefix = new URL("data/map/detail-shards/", base).pathname;
-  const shard = id => prefix + version + "/" + String(mapDetailBucket(id)).padStart(2, "0") + ".json";
+  const shardName = id => String(mapDetailBucket(id)).padStart(2, "0") + ".json";
+  const shard = id => prefix + version + "/" + shardName(id);
   const direct = (id, dimension = "map") => base + "#/" + dimension + "?pin=" + encodeURIComponent(id);
   const observe = page => {
     const paths = [];
@@ -121,9 +124,10 @@ export async function auditMapDetailShards(context, base, index, mode) {
     const paths = observe(incomplete);
     let omitted = false;
     await incomplete.route(url => url.origin === new URL(base).origin && url.pathname === shard(GARAGE_FIXTURE[0]), async route => {
-      const response = await route.fetch();
-      if (!response.ok()) throw Error("Incomplete-shard fixture could not read its healthy shard");
-      const payload = await response.json();
+      // route.fetch() bypasses the context's local-build route and can hit live Pages.
+      // Read the same built, versioned shard that the healthy browser request just used.
+      const file = resolve(build, "data/map/detail-shards", version, shardName(GARAGE_FIXTURE[0]));
+      const payload = JSON.parse(await readFile(file, "utf8"));
       const id = GARAGE_FIXTURE[0];
       if (!payload || !Object.hasOwn(payload, id) || payload[id]?.id !== id) {
         throw Error("Incomplete-shard fixture did not contain its garage");
