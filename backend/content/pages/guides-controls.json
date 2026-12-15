@@ -17,8 +17,14 @@
       "heading": "Tune the sticks",
       "status": "official",
       "body": [
-        "Controller settings let you adjust look and aim sensitivity, and change the deadzone for each stick. If the camera moves without a deliberate input, try a small deadzone increase; too much deadzone can make small movements harder to register.",
+        "Controller settings let you adjust look and aim sensitivity, and change the deadzone for each stick. If the camera moves without a deliberate input, try a small deadzone increase; too much deadzone can make small movements harder to register. If the same stick also drifts in another game, check the controller rather than changing more GTA VI settings. On PS5, open Settings > Accessories > Controller (General) and select DualSense Wireless Controller Device Software. That is a controller update, not a GTA VI patch or a guaranteed fix for drift.",
         "Inversion is not limited to the main camera. Rockstar documents separate options for underwater swimming, aircraft and rotating the 3D map."
+      ],
+      "links": [
+        [
+          "PlayStation Support · Update DualSense controller software",
+          "https://www.playstation.com/pt-pt/support/hardware/dualsense-controller-support/"
+        ]
       ]
     },
     {
@@ -98,6 +104,10 @@
     {
       "name": "Xbox Accessibility · Controller Assist",
       "url": "https://www.xbox.com/en-GB/community/for-everyone/accessibility"
+    },
+    {
+      "name": "PlayStation Support · Update DualSense controller software",
+      "url": "https://www.playstation.com/pt-pt/support/hardware/dualsense-controller-support/"
     }
   ],
   "fields": [
