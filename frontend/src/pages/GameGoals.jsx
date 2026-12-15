@@ -1,3 +1,4 @@
+import CompletionDiagnostics from "@/components/CompletionDiagnostics";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { usePrefs, useStored } from "@/lib/store";
@@ -48,6 +49,7 @@ export default function GameGoals({ route }) {
       After finishing the story, open Progress → Stats → 100% Completion in GTA VI. Earlier progress still counts.
       This page counts completed objectives, not the game’s weighted completion percentage. Entries stay in this browser.
     </Notice>
+    <CompletionDiagnostics />
     <div className="mt-6 flex flex-wrap items-center gap-4">
       <p className="sm soft m-0" aria-live="polite" data-testid="game-goal-tally">
         {visible.filter(row => row.met).length} of {visible.length} visible objectives met

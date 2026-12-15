@@ -1,6 +1,7 @@
 import { routeBannerArt, localMedia } from "@/lib/officialMedia";
 import { AQUATIC_PIN, aliasLayerIndex, displayedPinKind, readMapFocus, readMapLayers, selectMapPinUrl, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
 import { mapCreditMetadata } from "@/lib/mapCredits.mjs";
+import { mapAddressCredit, mapPinAddress, searchMapPins } from "@/lib/mapAddressSearch.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -457,15 +458,7 @@ export default function MapPage({ route }) {
   };
   const zoomBy = (f) => zoomAt(cv.current.clientWidth / 2, cv.current.clientHeight / 2, view.current.k * f);
 
-  const results = useMemo(() => {
-    const n = query.trim().toLowerCase();
-    if (n.length < 2 || !pins) return null;
-    const out = [];
-    for (const p of pins) {
-      if (p[4].toLowerCase().includes(n) || aliases?.[p[0]]?.name.toLowerCase().includes(n)) { out.push(p); if (out.length >= 40) break; }
-    }
-    return out;
-  }, [query, pins, aliases]);
+  const results = useMemo(() => searchMapPins(query, pins, aliases, pinIndex), [query, pins, aliases, pinIndex]);
   const grouped = useMemo(() => (kinds
     ? GROUPS.map((name) => ({ name, items: kinds.map((kd, i) => ({ ...kd, i })).filter((kd) => (GROUPS.includes(kd.group) ? kd.group : "Other") === name) })).filter((g) => g.items.length)
     : []), [kinds]);
@@ -537,11 +530,11 @@ export default function MapPage({ route }) {
       <div className="map__tools">
         <div className="map__search min-w-[6rem]">
           <label>
-            <span className="sr-only">Search map pins</span>
+            <span className="sr-only">Search map pins or documented streets</span>
             <Search className="absolute left-[1.1rem] top-[calc(var(--btn-h)/2)] -translate-y-1/2 w-4 h-4 text-[var(--t-300)] pointer-events-none" aria-hidden="true" />
             <input type="search" className="input glass !pl-11" value={query} onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => { if (e.key === "Escape" && query) { e.preventDefault(); setQuery(""); } }}
-              placeholder={pins ? `Search ${pins.length.toLocaleString()} pins` : "Search pins"} data-testid="map-search-input" />
+              placeholder="Search pins or streets" data-testid="map-search-input" />
           </label>
           {results && (
             <ul className="map__results glass" data-testid="map-search-results">
@@ -550,10 +543,14 @@ export default function MapPage({ route }) {
                 <li key={p[0]}>
                   <button type="button" className="layer" aria-pressed="true" onClick={() => { select(p, true); setQuery(""); }} data-testid={`map-result-${p[0]}`}>
                     <i className="dot" style={{ background: kinds[p[1]].colour }} />
-                    <span className="min-w-0 flex-1"><span className="block truncate">{p[4]}</span><span className="xs mute block truncate">{kinds[p[1]].name}</span></span>
+                    <span className="min-w-0 flex-1"><span className="block truncate">{p[4]}</span><span className="xs mute block truncate">{kinds[p[1]].name}{mapPinAddress(p[0]) ? ` · ${mapPinAddress(p[0])}` : ""}</span></span>
                   </button>
                 </li>
               ))}
+              {results.some(p => mapPinAddress(p[0])) && <li className="xs mute p-3" data-testid="map-address-credit">
+                Game streets: <ReferenceLink className="credit" href={mapAddressCredit.source} target="_blank" rel="noopener noreferrer">GTA VI Landmarks Data</ReferenceLink>
+                {" · "}<ReferenceLink className="credit" href={mapAddressCredit.licence} target="_blank" rel="noopener noreferrer">CC BY 4.0</ReferenceLink>{" · Selected fields adapted by ViceOS."}
+              </li>}
             </ul>
           )}
         </div>
