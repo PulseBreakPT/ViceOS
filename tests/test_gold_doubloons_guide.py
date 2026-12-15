@@ -1,3 +1,4 @@
+import copy
 import json
 import unittest
 from pathlib import Path
@@ -30,16 +31,39 @@ class GoldDoubloonGuideTests(unittest.TestCase):
                 "animals/red-northern-snapper-fish"]
         data = {key: {"sections": [], "sources": []} for key in keys}
         add_dive_dossiers(data)
+        snapshot = copy.deepcopy(data)
         add_dive_dossiers(data)
-        for key in ["characters/kenton-rees", "collectibles/underwater"]:
+        self.assertEqual(data, snapshot)
+        expected = {
+            "characters/kenton-rees": {"The count at his dive shop", "Return to borrow dive equipment", "Find the boat after Chapter 1"},
+            "guides/completion-reference-kenton-sets": {"Check the dive and the hand-in separately", "Gear up before choosing a wreck"},
+            "collectibles/underwater": {"A coin sale is not a discovery"},
+        }
+        for key, titles in expected.items():
             rec = data[key]
-            self.assertEqual(len(rec["sections"]), 1)
-            self.assertEqual(len(rec["sources"]), 1)
-            block = rec["sections"][0]["blocks"][0]
-            self.assertIn("Kenton", block["text"])
-            self.assertEqual(block["claim_source"]["url"], rec["sources"][0]["url"])
-        self.assertEqual(data["collectibles/underwater"]["sections"][0]["blocks"][1]["items"][0]["ref"],
-                         ["guides", "gold-doubloons"])
+            self.assertCountEqual([section["title"] for section in rec["sections"]], titles)
+            urls = [source["url"] for source in rec["sources"]]
+            self.assertEqual(len(urls), len(set(urls)))
+            for section in rec["sections"]:
+                for block in section["blocks"]:
+                    if block["t"] == "p":
+                        self.assertIn(block["claim_source"]["url"], urls)
+        kenton, = [s for s in data["characters/kenton-rees"]["sections"] if s["title"] == "The count at his dive shop"]
+        underwater, = data["collectibles/underwater"]["sections"]
+        for section in (kenton, underwater):
+            paragraph = section["blocks"][0]
+            self.assertIn("Kenton", paragraph["text"])
+            self.assertEqual(paragraph["claim_source"]["url"], "https://www.gtabase.com/gta-6/map/?feature=doubloon")
+        self.assertEqual(underwater["blocks"][1]["items"][0]["ref"], ["guides", "gold-doubloons"])
+
+        for key, title, target in [
+            ("characters/kenton-rees", "Find the boat after Chapter 1", "fence-014"),
+            ("guides/completion-reference-kenton-sets", "Gear up before choosing a wreck", "place-L348"),
+        ]:
+            section, = [s for s in data[key]["sections"] if s["title"] == title]
+            links, = [b for b in section["blocks"] if b["t"] == "list"]
+            self.assertFalse(links["track"])
+            self.assertEqual([item["map_pin"] for item in links["items"]], [target])
 
 
 if __name__ == "__main__":

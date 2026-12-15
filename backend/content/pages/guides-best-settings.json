@@ -97,12 +97,21 @@
       "heading": "Find controller options",
       "status": "official",
       "body": [
-        "For stick drift, button holds or a left-handed layout, change the controls rather than lowering every gameplay setting."
+        "For stick drift, button holds or a left-handed layout, change the controls rather than lowering every gameplay setting.",
+        "If sound from the DualSense itself is distracting, go to the PS5 home screen and open Settings > Accessories > Controller (General). Lower Volume (Speaker for Controller). This adjusts the controller speaker, not the dialogue slider or the TV volume. GTA VI uses the controller speaker for some effects, so change that one setting first if you want to keep the main game audio as it is."
       ],
       "links": [
         [
           "Controller layouts and input options",
           "/guides/controls"
+        ],
+        [
+          "PlayStation Support · PS5 controller speaker volume",
+          "https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/"
+        ],
+        [
+          "PlayStation · GTA VI DualSense audio features",
+          "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
         ]
       ]
     },

@@ -4,6 +4,7 @@ import unittest
 
 import catalog
 from style_scan_map import apply_style_scan_panels, extend_style_reference, reviewed, TOTALS, RECORD
+from style_scan_map import extend_luxury_watch_reference
 
 
 class StyleScanMapTests(unittest.TestCase):
@@ -37,3 +38,24 @@ class StyleScanMapTests(unittest.TestCase):
         blocks = docs[RECORD]["sections"][-1]["blocks"]
         self.assertEqual(sum(len(b["items"]) for b in blocks if b["t"]=="list"), 45)
         self.assertTrue(all(b["track"] is False for b in blocks if b["t"]=="list"))
+
+    def test_watch_notes_distinguish_map_and_wardrobe_and_preserve_records(self):
+        watches = "collectibles/x-luxury-watch"
+        doc = {"sections": [{"title": "Original", "blocks": []}], "sources": []}
+        dossiers = {key: deepcopy(doc) for key in (RECORD, watches, "guides/unrelated")}
+        self.assertEqual(extend_luxury_watch_reference(dossiers), {RECORD, watches})
+        saved = deepcopy(dossiers)
+        self.assertFalse(extend_luxury_watch_reference(dossiers))
+        self.assertEqual(dossiers, saved)
+        self.assertEqual(dossiers["guides/unrelated"], doc)
+        for key in (RECORD, watches):
+            self.assertEqual(dossiers[key]["sections"][0], doc["sections"][0])
+            self.assertFalse(dossiers[key]["sections"][-1]["spoiler"])
+            self.assertEqual(len(dossiers[key]["sources"]), 1)
+        map_tip, sale_tip = dossiers[watches]["sections"][-1]["blocks"]
+        self.assertIn("reported pickup locations", map_tip["text"])
+        self.assertIn("34 watches", map_tip["text"])
+        self.assertIn("does not list the watches", sale_tip["text"])
+        ref = dossiers[RECORD]["sections"][-1]["blocks"][-1]
+        self.assertFalse(ref["track"])
+        self.assertEqual(ref["items"][0]["ref"], watches.split("/"))

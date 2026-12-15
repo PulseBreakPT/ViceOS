@@ -81,3 +81,41 @@ def extend_style_reference(dossiers, rows=None):
         sources.append({"name": "Perfect Score · All 45 style magazine scans", "url": CLIP})
     dossiers[RECORD] = {**doc, "sections": [*doc["sections"], section], "sources": sources}
     return {RECORD}
+
+
+def extend_luxury_watch_reference(dossiers):
+    """Distinguish reported pickup markers from the game's wardrobe count."""
+    watches = "collectibles/x-luxury-watch"
+    menu = {"name": "AllThings.How · wardrobe, Progress and pawn shop gameplay",
+            "url": "https://allthings.how/gta-6-luxury-watches/"}
+    list_source = {"name": "PowerPyx · watch counter and wardrobe names",
+                   "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"}
+    additions = {
+        watches: {"title": "Count watches in-game, not map markers", "spoiler": False, "blocks": [
+            {"t": "p", "text": "The map count describes reported pickup locations, not the number of unique unlocks. In the pause menu, open Progress > Collections > Exploration > Discovered Styles. Use its Luxury Watches line to check progress toward the 34 watches recorded by the game.",
+             "claim_source": menu},
+            {"t": "p", "text": "A collectible watch appears under Accessories > Watches in the wardrobe. A pawn-shop sign does not make it saleable: a gameplay check with watches already collected shows that the collectible-sale screen does not list the watches. Don't count an estimated value as cash earned.",
+             "claim_source": menu},
+        ]},
+        RECORD: {"title": "Check names in the wardrobe and totals in Progress", "spoiler": False, "blocks": [
+            {"t": "p", "text": "The Luxury Watches counter shows how many you have found. It doesn't give a named list. To identify a specific find, open Accessories > Watches in the wardrobe and check the model and finish.",
+             "claim_source": list_source},
+            {"t": "list", "track": False, "items": [
+                {"title": "Luxury Watches: pickup map and wardrobe checks", "ref": watches.split("/")}]},
+        ]},
+    }
+    changed = set()
+    for key, section in additions.items():
+        doc = dossiers[key]
+        existing = [s for s in doc["sections"] if s["title"] == section["title"]]
+        if existing:
+            if existing != [section]:
+                raise ValueError(f"Preserve prior luxury-watch section: {key}")
+            continue
+        sources = list(doc.get("sources") or [])
+        claim = section["blocks"][0]["claim_source"]
+        if not any(s.get("url") == claim["url"] for s in sources):
+            sources.append(claim)
+        dossiers[key] = {**doc, "sections": [*doc["sections"], section], "sources": sources}
+        changed.add(key)
+    return changed

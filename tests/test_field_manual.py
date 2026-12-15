@@ -47,6 +47,16 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn(mono, {target for _, target in tip["links"]})
         self.assertIn(mono, {source["url"] for source in page["sources"]})
 
+    def test_ps5_controller_speaker_is_separate_from_game_dialogue(self):
+        page = load(PREFIX + "best-settings")
+        tip = next(t for t in page["sections"] if t["heading"] == "Find controller options")
+        text = " ".join(tip["body"])
+        for detail in ("Settings > Accessories > Controller (General)",
+                       "Volume (Speaker for Controller)", "not the dialogue slider or the TV volume"):
+            self.assertIn(detail, text)
+        self.assertIn("https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/",
+                      {target for _, target in tip["links"]})
+
     def test_ps5_console_mute_is_not_a_licensed_radio_setting(self):
         page = load(PREFIX + "best-settings")
         tip = next(t for t in page["sections"] if t["heading"] == "Check why in-game radio music is silent")
