@@ -6,25 +6,6 @@
   "updated": "2026-12-10",
   "sections": [
     {
-      "heading": "Search at the right in-game hour",
-      "status": "community",
-      "body": [
-        "Choose a species and an in-game hour in the wildlife finder. Turn on the option to include locations with unreported hours if the first search is too narrow. Those locations have no reported clock window; that does not make them active all day. A configured spawn is a lead, not a guaranteed sighting.",
-        "For Bret’s White Fur and Feathers, PowerPyx’s playthrough recommends checking the Northern Albino Raccoon after nightfall, around 19:30 on the game clock. The guide also reports finding the Canada Goose and White River Otter at night in the marked areas, so try combining the three on one outing. This is a route suggestion, not a statement that all three are nocturnal.",
-        "For Bret’s Boar Meat and Bear Meat, PowerPyx reports finding the Gloriana Opossum at night. Treat that as a useful starting time in the assigned area. Record the time and weather if you see it; one empty visit does not establish a spawn rule."
-      ],
-      "links": [
-        [
-          "GTA After Dark · Filter by species and in-game hour",
-          "https://gtaafterdark.com/wildlife/"
-        ],
-        [
-          "PowerPyx · Field notes from Bret’s target decks",
-          "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts"
-        ]
-      ]
-    },
-    {
       "heading": "Look in residential streets for breed gaps",
       "status": "community",
       "body": [
@@ -93,21 +74,21 @@
       "status": "community",
       "body": [
         "If the total you remember does not match your present results, open the Animals menu and check the category suggested by the original field reference. Use the named entry there to distinguish a repeat sighting from a genuinely missing species. If you are tracking an unstudied Nutria, PC Gamer’s field test shows its Focus trail labelled Rodent before it is studied. Use the Study prompt to confirm it rather than counting a generic trail as a new entry.",
-        "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list."
+        "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list. The wildlife clock above separates sightings with an exact time from night-only observations. For Bret’s White Fur and Feathers, PowerPyx recommends checking the Northern Albino Raccoon around 19:30; it also reports finding Canada Goose and White River Otter at night. For Boar Meat and Bear Meat, the playthrough reports the Gloriana Opossum at night without an exact hour. Treat these as leads, not spawn rules."
       ],
       "links": [
         [
           "PowerPyx · Animal discovery categories",
           "https://www.powerpyx.com/gta-6-all-animals/"
+        ],
+        [
+          "PowerPyx · Field notes from Bret’s target decks",
+          "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts"
         ]
       ]
     }
   ],
   "sources": [
-    {
-      "name": "GTA After Dark · Filter by species and in-game hour",
-      "url": "https://gtaafterdark.com/wildlife/"
-    },
     {
       "name": "PowerPyx · Field notes from Bret’s target decks",
       "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts"

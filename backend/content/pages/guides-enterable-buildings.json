@@ -10,7 +10,9 @@
       "status": "community",
       "body": [
         "A shop sign or a marked building proves where to look, not that every door will open. Check the listing for an observed entrance, and treat a venue with only a map pin as a location lead, not a confirmed walk-in.",
-        "GTA Town describes a mapped subset of enterable locations. Do not read those counts as a total for the whole game or assume that a door is open in every story state."
+        "GTA Town describes a mapped subset of enterable locations. Do not read those counts as a total for the whole game or assume that a door is open in every story state.",
+        "Browse all 615 floor-plan entries at vice.city, or use That’s GTA to search by name. Check the place, district and branch before opening a plan. The count is for catalogue entries, not distinct buildings with confirmed walk-in access. Some buildings, such as the Starlet Motel, have several separate entries under one name.",
+        "Use a 2D plan to compare levels and room layouts. LeonidaPedia’s 3D scenes show interiors as furnished by default, not which doors or floors are available at your point in the story. A model or floor plan is not a walkthrough or proof of entry."
       ],
       "links": [
         [
@@ -20,17 +22,7 @@
         [
           "Browse shops",
           "/shops"
-        ]
-      ]
-    },
-    {
-      "heading": "Find a floor plan or a 3D cutaway",
-      "status": "community",
-      "body": [
-        "Browse all 615 floor-plan entries at vice.city, or use That’s GTA to search by name. Check the place, district and branch before opening a plan. The count is for catalogue entries, not distinct buildings with confirmed walk-in access. Some buildings, such as the Starlet Motel, have several separate entries under one name.",
-        "Use a 2D plan to compare levels and room layouts. LeonidaPedia’s 3D scenes show interiors as furnished by default, not which doors or floors are available at your point in the story. A model or floor plan is not a walkthrough or proof of entry."
-      ],
-      "links": [
+        ],
         [
           "vice.city: browse 615 floor-plan entries",
           "https://vice.city/interiors/"
@@ -46,31 +38,13 @@
       ]
     },
     {
-      "heading": "Start with these interior plans",
-      "status": "community",
-      "body": [
-        "Kingpin Bowling shows the layout of the Port Gellhorn venue, not a playable bowling activity. Jack of Hearts illustrates how an interior can have several documented levels without proving all of them are open in free roam. The Watson Bay Safehouse entry shows the layout of the single level documented by the source."
-      ],
-      "links": [
-        [
-          "Kingpin Bowling, Port Gellhorn · 2D floor plan",
-          "https://vice.city/interiors/kingpin-bowling/"
-        ],
-        [
-          "Jack of Hearts, Crosstown · 2D plans by level",
-          "https://vice.city/interiors/jack-of-hearts/"
-        ],
-        [
-          "Watson Bay Safehouse · 2D floor plan",
-          "https://vice.city/interiors/watson-bay-safehouse/"
-        ]
-      ]
-    },
-    {
       "heading": "Try a salon or a public shop first",
       "status": "community",
       "body": [
-        "GTA 6 Up Close documents walk-ins at Barnacle Beauties and Pearl House Hair Salon in its PS5 recording. It also lists Bargain World and Kingpin Bowling as visited interiors. These are specific examples rather than proof that every salon, shop or leisure venue can be entered."
+        "GTA 6 Up Close documents walk-ins at Barnacle Beauties and Pearl House Hair Salon in its PS5 recording. It also lists Bargain World and Kingpin Bowling as visited interiors. These are specific examples rather than proof that every salon, shop or leisure venue can be entered.",
+        "Pearl House Hair Salon, Port Gellhorn · Street entrance. Look for the script lettering on the window of the brick unit beneath the metal canopy. The PS5 walkthrough records a successful entry. There is no verified universal opening schedule.",
+        "Kingpin Bowling, Port Gellhorn · Covered front doors. From the roadside sign, cross the forecourt and follow the pavement to the entrance below the awning. The documented entry is during the associated job; the same door is not guaranteed to be open in free roam.",
+        "Y Hotel, Vice Beach · Valet entrance and seventh floor. Look for the glass canopy above the pull-in and use the lobby behind it. If Suite 701 is your active destination, take the lift to level 7 and turn left down the corridor. A reception objective instead stays at lobby level."
       ],
       "links": [
         [
@@ -84,18 +58,7 @@
         [
           "Pearl House Hair Salon",
           "/shops/pearl-house-hair-salon-haircut-017"
-        ]
-      ]
-    },
-    {
-      "heading": "Find the entrance and the right level",
-      "status": "community",
-      "body": [
-        "Pearl House Hair Salon, Port Gellhorn · Street entrance. Look for the script lettering on the window of the brick unit beneath the metal canopy. The PS5 walkthrough records a successful entry. There is no verified universal opening schedule.",
-        "Kingpin Bowling, Port Gellhorn · Covered front doors. From the roadside sign, cross the forecourt and follow the pavement to the entrance below the awning. The documented entry is during the associated job; the same door is not guaranteed to be open in free roam.",
-        "Y Hotel, Vice Beach · Valet entrance and seventh floor. Look for the glass canopy above the pull-in and use the lobby behind it. If Suite 701 is your active destination, take the lift to level 7 and turn left down the corridor. A reception objective instead stays at lobby level."
-      ],
-      "links": [
+        ],
         [
           "Pearl House street approach",
           "/map?pin=haircut-017"
@@ -132,7 +95,8 @@
       "body": [
         "A separate restaurant recording shows the character walking in from the street, then finding Order and Greet options beside a staff member. A working interaction tells you more than the open doorway: it confirms a service in that specific interior.",
         "Look for the venue’s own prompts after you enter. Do not infer the same menu or prices from a different branch.",
-        "Kingpin Bowling is one example: you can go inside for an in-game job, but the launch game does not offer a ten-pin bowling minigame there. If you want a playable indoor sport, look for a pool opponent rather than a bowling prompt."
+        "Kingpin Bowling is one example: you can go inside for an in-game job, but the launch game does not offer a ten-pin bowling minigame there. If you want a playable indoor sport, look for a pool opponent rather than a bowling prompt.",
+        "Kingpin Bowling shows the layout of the Port Gellhorn venue, not a playable bowling activity. Jack of Hearts illustrates how an interior can have several documented levels without proving all of them are open in free roam. The Watson Bay Safehouse entry shows the layout of the single level documented by the source."
       ],
       "links": [
         [
@@ -146,6 +110,18 @@
         [
           "VGC · Rockstar interview on playable minigames",
           "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
+        ],
+        [
+          "Kingpin Bowling, Port Gellhorn · 2D floor plan",
+          "https://vice.city/interiors/kingpin-bowling/"
+        ],
+        [
+          "Jack of Hearts, Crosstown · 2D plans by level",
+          "https://vice.city/interiors/jack-of-hearts/"
+        ],
+        [
+          "Watson Bay Safehouse · 2D floor plan",
+          "https://vice.city/interiors/watson-bay-safehouse/"
         ]
       ]
     }

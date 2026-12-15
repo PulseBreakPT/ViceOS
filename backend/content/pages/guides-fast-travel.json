@@ -64,15 +64,24 @@
       ]
     },
     {
-      "heading": "Plan a public-transport trip from A to B",
+      "heading": "Use a bus for scheduled stops",
       "status": "community",
       "body": [
+        "A hired ride uses your destination waypoint. A bus uses the stops on its line, so check the exact signed stop and service first. The bus’s Skip Journey prompt is separate from the taxi and RydeMe option.",
         "Open the community trip planner, choose an origin and destination by their full stop or station names, and use the itinerary to check the boarding stop and any transfers. It favours fewer transfers, then fewer mapped stops. Treat any time estimate as rough: this is not a departure timetable or live feed from your game.",
         "Train example: Draper Island to Port Gellhorn. Look for an Amloco train towards Capri: the other direction bypasses the Port Gellhorn platform. Plan the return as a separate journey rather than reversing the outbound stops.",
         "Bus example: Catalan Boulevard G towards Panos Plaza K. Check the 1618 loop via Koko Boulevard: it lists Catalan Boulevard H after G, whereas the other 1618 loop lists I after G. The same bus number at the same stop is not enough to distinguish them.",
         "Ferry example: Waxman Island to Dalton Island. Use the crossing at the Waxman terminal and look for the payment prompt at the dock. The planner’s ferry route lists both directions."
       ],
       "links": [
+        [
+          "GTA6.house: bus stop and journey walkthrough",
+          "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
+        ],
+        [
+          "Bus signs, routes and fares",
+          "/guides/public-buses"
+        ],
         [
           "Open the community A-to-B trip planner",
           "https://gta6transit.com/plan/"
@@ -92,23 +101,6 @@
         [
           "Waxman boarding prompt: recorded crossing",
           "https://getawayclips.com/watch/dalton-island-ferry/"
-        ]
-      ]
-    },
-    {
-      "heading": "Use a bus for scheduled stops",
-      "status": "community",
-      "body": [
-        "A hired ride uses your destination waypoint. A bus uses the stops on its line, so check the exact signed stop and service first. The bus’s Skip Journey prompt is separate from the taxi and RydeMe option."
-      ],
-      "links": [
-        [
-          "GTA6.house: bus stop and journey walkthrough",
-          "https://gta6.house/guides/gta-6-how-to-ride-bus-fast-travel"
-        ],
-        [
-          "Bus signs, routes and fares",
-          "/guides/public-buses"
         ]
       ]
     },
