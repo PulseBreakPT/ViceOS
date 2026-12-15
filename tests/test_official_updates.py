@@ -9,9 +9,19 @@ PAGES = ROOT / 'backend/content/pages'
 class OfficialUpdatesTests(unittest.TestCase):
     def test_bugs_support_routes_distinguish_progression_and_performance(self):
         page = json.loads((PAGES / 'bugs.json').read_text())
-        self.assertEqual(len(page['sections']), 2)
-        self.assertEqual(page['sections'][0]['links'], [['Confirmed fixes', '/fixes']])
-        body, evidence, ps5_triage, venue_triage = page['sections'][1]['body']
+        confirmed, availability, reporting = page['sections']
+        self.assertEqual(confirmed['heading'], 'Check whether your issue was fixed')
+        self.assertEqual(confirmed['links'], [['Confirmed fixes', '/fixes']])
+        self.assertEqual(availability['heading'], 'A service outage is not a story-mode bug')
+        self.assertEqual(availability['status'], 'official')
+        self.assertEqual({url for _, url in availability['links']}, {
+            'https://status.playstation.com/', 'https://support.xbox.com/xbox-live-status',
+            'https://support.rockstargames.com/servicestatus?lang=en',
+        })
+        self.assertIn('whether an objective inside an already running copy', availability['body'][0])
+        self.assertIn('Do not read an incident under GTA Online as confirmation', availability['body'][1])
+        self.assertEqual(reporting['heading'], 'If the problem still occurs')
+        body, evidence, ps5_triage, venue_triage = reporting['body']
         self.assertIn('Story mode technical support', body)
         self.assertIn('Performance support', body)
         self.assertIn('exact error code', evidence)
@@ -25,7 +35,7 @@ class OfficialUpdatesTests(unittest.TestCase):
         self.assertIn('without naming venues or specifying opening hours', venue_triage)
         self.assertIn('whether you saw an entry prompt or crossed the doorway', venue_triage)
         self.assertIn('One visit is not enough', venue_triage)
-        urls = {url for _, url in page['sections'][1]['links']}
+        urls = {url for _, url in reporting['links']}
         self.assertEqual(urls, {
             'https://support.rockstargames.com/VI',
             'https://support.rockstargames.com/request/VI/performance-support',
@@ -69,6 +79,18 @@ class OfficialUpdatesTests(unittest.TestCase):
     def test_timeline_and_press_post_remain_separate(self):
         p = json.loads((PAGES / 'updates.json').read_text())
         self.assertEqual([x['heading'] for x in p['sections'][:3]], ['8 December 2026', '30 November 2026', '23 November 2026'])
+        self.assertTrue(all(x['status'] == 'official' for x in p['sections'][:3]))
+        reported, explain = p['sections'][3:]
+        self.assertEqual(reported['heading'], 'Console version labels reported for 8 December')
+        self.assertEqual(reported['status'], 'community')
+        for label in ('01.003.001 on PS5', '1.0.3.1 on Xbox Series X|S',
+                      'reported console version labels', 'under Title Update 930.087.001'):
+            self.assertIn(label, reported['body'][0])
+        self.assertEqual({url for _, url in reported['links']}, {
+            'https://rockstarintel.com/new-gta-vi-update-released-1-0-3-1-rollout-details/',
+        })
+        self.assertEqual(explain['heading'], 'Where to look next')
+        self.assertIn(['Official news', '/news'], explain['links'])
         rows = json.loads((ROOT / 'backend/data/official.json').read_text())['news']
         self.assertEqual(len({n['slug'] for n in rows}), len(rows))
         self.assertEqual(sorted([n['date'] for n in rows], reverse=True), [n['date'] for n in rows])

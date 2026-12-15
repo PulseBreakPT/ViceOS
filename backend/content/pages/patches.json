@@ -33,6 +33,33 @@
       ]
     },
     {
+      "heading": "PS5 Rest Mode: downloaded is not installed",
+      "status": "official",
+      "body": [
+        "If the patch downloaded but still asks to install when you return, check Settings > Saved Data and Game/App Settings > Automatic Updates. Auto-Download on its own lets you decide when to install after resuming. Enable Auto-Install in Rest Mode if you want the PS5 to install eligible updates while it rests.",
+        "For background downloads, also check Stay Connected to the Internet under Settings > System > Power Saving > Features Available in Rest Mode."
+      ],
+      "links": [
+        [
+          "PlayStation Support: automatic game and app updates",
+          "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check for the game update on Xbox",
+      "status": "community",
+      "body": [
+        "On Xbox Series X|S, highlight GTA VI and press the Menu button. Open Manage game and add-ons, then select Updates to check the installed game. This is separate from checking for a console system update."
+      ],
+      "links": [
+        [
+          "GTA Town: check for a GTA VI update on Xbox",
+          "https://gtatown.com/patches"
+        ]
+      ]
+    },
+    {
       "heading": "Launch updates",
       "status": "official",
       "body": [

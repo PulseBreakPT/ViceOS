@@ -90,12 +90,17 @@
       "status": "official",
       "body": [
         "If the time of day looks wrong, compare the in-game clock before and after normal free-roam play. A clock that does not advance is a different symptom from weather changing rapidly while time passes.",
-        "Rockstar cites a chapter-two clock issue and separate weather issues. Record which behaviour you see rather than treating them as one bug."
+        "Rockstar cites a chapter-two clock issue and separate weather issues. Record which behaviour you see rather than treating them as one bug.",
+        "Use the clock on the in-game phone’s home screen and compare conditions from the same outdoor spot. If you open Weather, note the location it labels and separate the current conditions from the hourly forecast. A change in the forecast does not tell you that the weather actually changed while you were watching."
       ],
       "links": [
         [
           "Rockstar Support · November 30 and December 8 patch notes",
           "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceManual: phone clock and Weather shown on PS5",
+          "https://vicemanual.com/gta-6-how-to/use-the-phone"
         ]
       ]
     },
@@ -178,11 +183,30 @@
       ]
     },
     {
+      "heading": "Separate a missing loot bag from a missing partner command",
+      "status": "official",
+      "body": [
+        "Rockstar’s November 23 launch notes describe a specific GTA VI bug: a partner could fail to hand over the bag for sale. If the bag never reached the player, check the installed game version and note who had it before the handover.",
+        "A missing Fence Goods command is a separate check. PowerPyx documents that the in-game command is not always available, even when both characters are together. Note whether the bag was already in the personal car’s trunk and whether the command appeared. Neither symptom proves a lost payout, and the launch notes do not promise recovery of earlier loot."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 23 launch notes",
+          "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "PowerPyx · Partner selling and the Fence Goods prompt",
+          "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/"
+        ]
+      ]
+    },
+    {
       "heading": "Preserve the scene for a useful bug report",
       "status": "official",
       "body": [
         "If a listed issue still reproduces, keep your latest safe save and capture the sequence that triggers it. A useful report names the exact location or objective, platform, game version and the action immediately before the failure.",
-        "Avoid deleting saves or replaying unrelated chapters merely to reproduce the symptom. Describe whether it also occurs on a clean restart."
+        "Avoid deleting saves or replaying unrelated chapters merely to reproduce the symptom. Describe whether it also occurs on a clean restart.",
+        "If a shop price looks wrong, note the branch, item and amount shown before you confirm. If you already bought the item, compare that amount with the change in your in-game cash. An incorrect display is not proof of a different charge. Rockstar’s November 30 notes list a fix for some displayed shop prices; they do not say past charges were reversed."
       ],
       "links": [
         [

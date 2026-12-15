@@ -3,7 +3,7 @@
   "title": "Console Setup",
   "summary": "Installation space, platform compatibility and ways to play remotely.",
   "status": "official",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "sections": [
     {
       "heading": "A boxed copy is a voucher, not a disc",
@@ -11,6 +11,7 @@
       "body": [
         "Redeem a boxed Standard copy on the console account you want to own the download. On PS5, open PlayStation Store, press Triangle for the menu, then use More and Redeem Code. After the 12-digit voucher is accepted, download the game from that account.",
         "If a PlayStation code fails, check the account region against the voucher. If it says the code has already been used, check that account’s transaction history before buying another copy.",
+        "For the GTA VI PlayStation voucher, Rockstar lists Portugal and Spain in the same redemption group and the UK separately. Check the region printed on the voucher against your PlayStation account before redeeming. The price currency alone does not tell you which code is inside the box.",
         "For an Xbox download code, use Microsoft’s Redeem code page and sign in to the account that should own GTA VI. If redemption succeeds but the game is missing, check that account’s Microsoft Store order history for a Redeemed or Completed entry before buying again. Keep the voucher code out of publicly shared screenshots."
       ],
       "links": [
@@ -33,6 +34,10 @@
         [
           "Compare the editions",
           "/editions"
+        ],
+        [
+          "Rockstar Support: GTA VI game-code regions",
+          "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
         ]
       ]
     },
@@ -42,7 +47,8 @@
       "body": [
         "Rockstar lists up to 212 GB of free storage, depending on the console. That is a space-to-install figure, not a claim that every final installation is 212 GB. The console’s own install screen can give you a more specific figure.",
         "Free space on a USB extended-storage drive does not count as space for a playable PS5 install. You can move another PS5 game to USB to make room, but to play a PS5 game stored there you need to move it back to compatible console or M.2 SSD storage.",
-        "On Xbox Series X|S, check free space on the internal SSD or a compatible Storage Expansion Card before installing GTA VI. An ordinary USB drive can store the game, but the native Series X|S version needs to be moved back to playable storage before you launch it. If space is tight, move a game you are not using instead of deleting GTA VI saved data."
+        "On Xbox Series X|S, check free space on the internal SSD or a compatible Storage Expansion Card before installing GTA VI. An ordinary USB drive can store the game, but the native Series X|S version needs to be moved back to playable storage before you launch it. If space is tight, move a game you are not using instead of deleting GTA VI saved data.",
+        "On Xbox Series X|S, Sleep isn’t required for automatic game updates. Xbox’s Shutdown (energy saving) mode can receive overnight updates if automatic updates are set up and the console stays plugged in and connected to the internet. Check GTA VI’s installed version before troubleshooting: the power setting alone doesn’t tell you whether the latest update finished."
       ],
       "links": [
         [
@@ -56,6 +62,10 @@
         [
           "Xbox Wire · Compare USB and Expansion Card storage",
           "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"
+        ],
+        [
+          "Xbox Wire: automatic updates and power settings",
+          "https://news.xbox.com/en-us/2023/02/15/xbox-february-update-out-now/"
         ]
       ]
     },
@@ -99,7 +109,8 @@
         "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide.",
         "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked.",
         "On PS5, if GTA VI shows a padlock on the account that owns it, highlight the game, press Options and choose Restore Licence. You can also use Settings › Users and Accounts › Other › Restore Licences. Sony says restoring a licence does not alter saved data. It does not grant a licence to a different account or unlock story rewards.",
-        "If a queued GTA VI download stalls on PS5, open Downloads/Uploads in the control centre, select the transfer, then choose Pause and Resume. This retries the transfer. Restore Licence is for a padlock and is not the first step for a stalled download."
+        "If a queued GTA VI download stalls on PS5, open Downloads/Uploads in the control centre, select the transfer, then choose Pause and Resume. This retries the transfer. Restore Licence is for a padlock and is not the first step for a stalled download.",
+        "If a PS5 download still fails after checking PlayStation service status, system software and free space, Sony lists Rebuild Database as a later step in its GTA VI troubleshooting. Back up your saved data before using Safe Mode. Rebuild Database is under Clear Cache and Rebuild Database; it is not Reset PS5 or Reset PS5 (Reinstall System Software), which erase user data. This is a console download check, not a way to repair a stuck mission or roll back a title update."
       ],
       "links": [
         [
@@ -121,6 +132,28 @@
         [
           "PlayStation Portugal: stalled GTA VI downloads on PS5",
           "https://www.playstation.com/pt-pt/support/games/gta-vi-game/"
+        ],
+        [
+          "PlayStation Portugal · PS5 Safe Mode options",
+          "https://www.playstation.com/pt-pt/support/hardware/safe-mode-playstation/"
+        ]
+      ]
+    },
+    {
+      "heading": "A PS5 trophy is missing from your profile",
+      "status": "official",
+      "body": [
+        "If the PS5 lists a GTA VI trophy as earned but it does not appear on your profile, check that you are using the same PlayStation account. On the console home screen, open your profile picture, choose Trophies, press Options and select Sync Trophies.",
+        "If the PS5 still lists the trophy as locked, check the exact unlock conditions and your in-game progress rather than treating it as a profile sync problem. Syncing trophies is separate from syncing game saves, and does not award a trophy the game has not registered."
+      ],
+      "links": [
+        [
+          "PlayStation Support: manually sync PS5 trophies",
+          "https://www.playstation.com/en-us/support/games/how-to-earn-trophies-on-playstation--consoles/"
+        ],
+        [
+          "ViceOS: check GTA VI trophy requirements",
+          "/track/trophies"
         ]
       ]
     },
@@ -129,7 +162,9 @@
       "status": "official",
       "body": [
         "If a Rockstar account benefit is missing, first check that the Rockstar Games account is linked to the console account you are playing on. This is separate from restoring a PlayStation licence or reaching a story milestone for an edition reward.",
-        "In the pause menu, open Store › Rockstar Games Account. Find the benefit and read how to collect it, then return to the game and complete those steps."
+        "In the pause menu, open Store › Rockstar Games Account. Find the benefit and read how to collect it, then return to the game and complete those steps.",
+        "If QR sign-in says your platform account is already linked, do not unlink it just to retry. Rockstar says a PSN or Xbox account can connect to only one Rockstar Games account at a time. Open Rockstar’s Connections page and compare the linked PlayStation online ID or Xbox gamertag with the one on the console. If you cannot access the account already linked, contact Rockstar Support before changing anything.",
+        "The QR screen connects accounts; it does not redeem your GTA VI download, restore a PlayStation licence or establish that a save transfers to another account. Use only a code shown on your own console, and do not share the sign-in PIN."
       ],
       "links": [
         [
@@ -143,6 +178,10 @@
         [
           "ViceOS · Check Ultimate and Vintage rewards",
           "/editions"
+        ],
+        [
+          "Rockstar Support · QR code sign-in and existing connections",
+          "https://support.rockstargames.com/articles/49QVxAzAcPzUa4QUwhPlEP/rockstar-games-qr-code-sign-in-faq"
         ]
       ]
     },
@@ -151,7 +190,8 @@
       "status": "official",
       "body": [
         "For the Portuguese PlayStation release, Sony lists Portuguese (Brazil) for in-game text. European Portuguese is not listed as a separate option. The game’s voice language is English. A translated menu or subtitles do not indicate that the dialogue has been dubbed.",
-        "For more readable subtitles, adjust their size, background and speaker labels separately. The in-game menu narration and cinematic audio description are separate again: Rockstar documents those options as English-only."
+        "For more readable subtitles, adjust their size, background and speaker labels separately. The in-game menu narration and cinematic audio description are separate again: Rockstar documents those options as English-only.",
+        "If you turned subtitles on in the PS5’s Game Presets and still cannot see them, check the subtitle option inside GTA VI itself. The console preset is a preference; it does not change which text or audio languages the game offers."
       ],
       "links": [
         [
@@ -161,6 +201,10 @@
         [
           "Best Settings: Subtitles and narration",
           "/guides/best-settings"
+        ],
+        [
+          "PlayStation Portugal: PS5 Game Presets for subtitles and audio",
+          "https://www.playstation.com/pt-pt/support/games/how-to-customize-game-presets-on-ps5-consoles/"
         ]
       ]
     }
