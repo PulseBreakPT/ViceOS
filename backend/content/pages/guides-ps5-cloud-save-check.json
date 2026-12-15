@@ -3,7 +3,7 @@
   "title": "Check a GTA VI Cloud Save on PS5",
   "summary": "Verify which GTA VI save is current before changing console or downloading an older copy.",
   "status": "official",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "sections": [
     {
       "heading": "Treat local slots and cloud sync as two layers",
@@ -38,12 +38,16 @@
       "status": "official",
       "body": [
         "Highlight GTA VI on the PS5 home screen and open its options to check save sync status. Error messages there help distinguish a transfer problem from choosing the wrong file inside the game.",
-        "If sync is still in progress, do not start a replacement save just because the other console looks behind."
+        "If sync is still in progress, do not start a replacement save just because the other console looks behind. If the PS5 shows CE-118851-4, that code means the console could not sync saved data to PlayStation Plus cloud storage. Select Try Again on the Sync Status screen. If the same error affects multiple games, PlayStation recommends turning automatic sync off and back on. Check GTA VI’s status again before using another console."
       ],
       "links": [
         [
           "PlayStation · PS5 save sync and cloud storage",
           "https://www.playstation.com/en-us/support/subscriptions/ps5-ps-plus-cloud-storage/"
+        ],
+        [
+          "PlayStation Support · PS5 cloud sync error CE-118851-4",
+          "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-118851-4/"
         ]
       ]
     },
@@ -88,6 +92,10 @@
     {
       "name": "PlayStation · Console USB backup and restore",
       "url": "https://www.playstation.com/en-id/support/hardware/back-up-ps5-data-USB/"
+    },
+    {
+      "name": "PlayStation Support · PS5 cloud sync error CE-118851-4",
+      "url": "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-118851-4/"
     }
   ]
 }
