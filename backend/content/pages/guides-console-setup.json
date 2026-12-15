@@ -107,7 +107,7 @@
       "status": "official",
       "body": [
         "Rockstar directs installation troubleshooting to the platform provider. Start by checking whether the game appears in the library for the account used to purchase or redeem it, and whether the console has enough free space. For a boxed voucher or platform region question, check the ViceOS editions guide.",
-        "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked.",
+        "If the console shows a specific error code rather than a missing licence, note the code and look it up for your platform. A console error is a different check from whether a story reward has unlocked. On PS5, Sony classifies CE-107891-6 as content that did not install correctly, and CE-107938-8 as an app update that failed. For CE-107938-8, restart the console, check for a PS5 system software update, then use Check for Update on GTA VI. Follow the relevant PlayStation code page if the problem persists. These checks are not a reason to delete saved data.",
         "On PS5, if GTA VI shows a padlock on the account that owns it, highlight the game, press Options and choose Restore Licence. You can also use Settings › Users and Accounts › Other › Restore Licences. Sony says restoring a licence does not alter saved data. It does not grant a licence to a different account or unlock story rewards.",
         "If a queued GTA VI download stalls on PS5, open Downloads/Uploads in the control centre, select the transfer, then choose Pause and Resume. This retries the transfer. Restore Licence is for a padlock and is not the first step for a stalled download.",
         "If a PS5 download still fails after checking PlayStation service status, system software and free space, Sony lists Rebuild Database as a later step in its GTA VI troubleshooting. Back up your saved data before using Safe Mode. Rebuild Database is under Clear Cache and Rebuild Database; it is not Reset PS5 or Reset PS5 (Reinstall System Software), which erase user data. This is a console download check, not a way to repair a stuck mission or roll back a title update."
@@ -136,6 +136,14 @@
         [
           "PlayStation Portugal · PS5 Safe Mode options",
           "https://www.playstation.com/pt-pt/support/hardware/safe-mode-playstation/"
+        ],
+        [
+          "PlayStation Portugal · CE-107891-6 installation error",
+          "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-107891-6/"
+        ],
+        [
+          "PlayStation Portugal · CE-107938-8 update error",
+          "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-107938-8/"
         ]
       ]
     },
@@ -285,6 +293,14 @@
     {
       "name": "PlayStation Portugal · Console Sharing and Offline Play",
       "url": "https://www.playstation.com/pt-pt/support/account/ps5-console-sharing-offline-play/"
+    },
+    {
+      "name": "PlayStation Portugal · CE-107891-6 installation error",
+      "url": "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-107891-6/"
+    },
+    {
+      "name": "PlayStation Portugal · CE-107938-8 update error",
+      "url": "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-107938-8/"
     }
   ]
 }
