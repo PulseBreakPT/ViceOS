@@ -98,7 +98,7 @@
       "heading": "30 November 2026 · Phone and map prompts",
       "status": "official",
       "body": [
-        "Rockstar reports fixes for apps being incorrectly marked unavailable, the camera gallery showing as full and mission markers vanishing. Prompts missing after a character swap were also addressed."
+        "Rockstar reports fixes for apps being incorrectly marked unavailable, the camera gallery showing as full and mission markers vanishing. Prompts missing after a character swap were also addressed. The same dated entry also lists a hot-tub interaction where the Sit prompt could fail to appear, and a separate display issue with the region UI. A missing Sit prompt is not by itself evidence that the whole interior is inaccessible."
       ]
     },
     {

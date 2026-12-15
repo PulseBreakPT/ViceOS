@@ -35,8 +35,12 @@ class OfficialUpdatesTests(unittest.TestCase):
         self.assertIn('without naming venues or specifying opening hours', venue_triage)
         self.assertIn('whether you saw an entry prompt or crossed the doorway', venue_triage)
         self.assertIn('One visit is not enough', venue_triage)
+        self.assertIn('if a system error code appears', ' '.join(reporting['body']))
+        self.assertIn('before assuming it is one of the in-game issues', ' '.join(reporting['body']))
         urls = {url for _, url in reporting['links']}
         self.assertEqual(urls, {
+            'https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting',
+            'https://support.xbox.com/help/errors/error-code-search-guide',
             'https://support.rockstargames.com/VI',
             'https://support.rockstargames.com/request/VI/performance-support',
             '/guides/patch-symptom-checks',
