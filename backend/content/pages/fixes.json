@@ -38,6 +38,12 @@
       "status": "official",
       "body": [
         "Rockstar corrected destinations on Store tiles and repaired text issues in supported languages."
+      ],
+      "links": [
+        [
+          "ViceOS · Check edition content before buying again",
+          "/editions"
+        ]
       ]
     },
     {
@@ -58,14 +64,27 @@
       "heading": "30 November 2026 · Shops, wardrobe and banking",
       "status": "official",
       "body": [
-        "Rockstar reports fixes for absent store staff, incorrect prices, inaccessible Pay ’n’ Sprays and purchased clothing disappearing from the wardrobe. A separate fix restored interest payments for affected BuckMe balances."
+        "Rockstar reports fixes for absent store staff, incorrect prices, inaccessible Pay ’n’ Sprays and purchased clothing disappearing from the wardrobe. The notes also distinguish temporary clothing staying equipped too long from owned items disappearing. A separate fix addressed blocked interest payments on BuckMe balances; the notes do not say whether missed payments are credited retroactively."
+      ],
+      "links": [
+        [
+          "ViceOS · Check missing owned clothing in the wardrobe",
+          "/style/wardrobe"
+        ]
       ]
     },
     {
       "heading": "30 November 2026 · Activities and rewards",
       "status": "official",
       "body": [
-        "Stunt jumps could register incorrectly and block the reward even after completion. The patch also addresses targets returning at the range, aiming in pool and mini golf, falling from a fishing boat and running out of oxygen while wearing scuba gear."
+        "Stunt jumps could register incorrectly and block the reward even after completion. The patch also addresses targets returning at the range, aiming in pool and mini golf, falling from a fishing boat and running out of oxygen while wearing scuba gear.",
+        "The same update lists a separate fix for Progress Menu entries that displayed incorrectly or failed to update. If your game still shows a mismatch, note the in-game entry and whether the result or reward actually appeared; a stale menu entry is not itself proof that the activity failed. Rockstar does not identify which entries were affected."
+      ],
+      "links": [
+        [
+          "ViceOS · Report an in-game progress mismatch",
+          "/bugs"
+        ]
       ]
     },
     {
