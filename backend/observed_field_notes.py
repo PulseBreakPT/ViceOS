@@ -4,10 +4,31 @@ from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "observed_field_notes.json"
 SOURCES = {
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/11/",
+    "https://www.wired.com/story/gta-vi-birders-paradise",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://gta6data.com/gta-6-waste-transfer-services-garbage-truck/",
+    "https://www.odetoleonida.com/wiki/store-n-bolt/",
+    "https://gtamapped.com/wildlife/sea-turtle",
+    "https://www.powerpyx.com/gta-6-all-mammals/",
+    "https://www.watchpreviously.com/news/gta-6-walkthrough/side-animal-study-logbook/",
     "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
     "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+}
+
+
+REVIEWED_ANIMAL_GROUPS = {
+    "bottlenose-dolphin": "Mammals",
+    "short-beaked-common-dolphin": "Mammals",
+    "green-sea-turtle": "Reptiles & Amphibians",
+    "cane-toad": "Wildlife",
+    "eastern-spotted-skunk": "Wildlife",
+    "nile-monitor": "Wildlife",
+    "nine-banded-armadillo": "Wildlife",
+    "nutria": "Wildlife",
+    "wild-boar": "Wildlife",
 }
 
 
@@ -24,10 +45,19 @@ def overlay(records, base, rows=None):
         seen.add(key)
         entry = identities.get(key)
         record = records.get(key)
-        if not record or (not entry and not record.get("entity")):
+        # This already published dossier is linked by the live GTA Town boat
+        # catalogue, not by a static base entity or an embedded entity.
+        reviewed_boat = (
+            key == ("vehicles", "hulls-sea-enchantress")
+            and source["url"] == "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/11/"
+            and record
+            and record.get("name") == "Hulls Sea Enchantress"
+            and record.get("source", {}).get("url") == "https://leonidabay.com/en/vehicles/sea-enchantress"
+        )
+        if not record or (not entry and not record.get("entity") and not reviewed_boat):
             continue
-        facets = (entry or record["entity"]).get("facets", {})
-        if key[0] == "animals" and facets.get("type") != "Birds":
+        facets = (entry or record.get("entity") or {}).get("facets", {})
+        if key[0] == "animals" and facets.get("type") != REVIEWED_ANIMAL_GROUPS.get(key[1], "Birds"):
             continue
         if any(s["title"] == row["title"] for s in record["sections"]):
             continue

@@ -1,0 +1,131 @@
+{
+  "key": "shops",
+  "slug": "ramon-s-groceries-convenience-store-019",
+  "name": "Ramon's Groceries",
+  "summary": "A corner bodega in Hamlet with a playable Street Trash 3 cabinet inside.",
+  "kicker": "Convenience store · Hamlet",
+  "status": "community",
+  "checked": "2026-12-15",
+  "source": {
+    "name": "Open GTA 6 Map",
+    "url": "https://github.com/fbritoferreira/gta6",
+    "licence": "CC BY 4.0"
+  },
+  "sources": [
+    {
+      "name": "Open GTA 6 Map",
+      "url": "https://github.com/fbritoferreira/gta6",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "name": "AllThingsHow · photographed shop card and cabinet",
+      "url": "https://allthings.how/gta-6-street-trash-3-dezombifier-arcade/",
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "Ramon’s Groceries card, seat and Pixtro cabinet prompt"
+    },
+    {
+      "name": "GTA After Dark · Hamlet arcade guide",
+      "url": "https://gtaafterdark.com/guides/arcade-027/",
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Ramon’s Groceries on Cicada Avenue, exit and chair"
+    }
+  ],
+  "metrics": [],
+  "catalogue_promote": false,
+  "entity": {
+    "subtitle": "Convenience store",
+    "facets": {
+      "type": "Convenience store",
+      "area": "Hamlet"
+    },
+    "fields": [
+      [
+        "Type",
+        "Convenience store"
+      ],
+      [
+        "Area",
+        "Hamlet"
+      ]
+    ],
+    "order": 51,
+    "map": {
+      "x": 431.4,
+      "y": 614.9,
+      "pin": "convenience-store-019",
+      "attribution": {
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "adaptation": "Map data adapted by ViceOS; community identities and legacy layers retained."
+      }
+    }
+  },
+  "sections": [
+    {
+      "title": "Find the shop on Cicada Avenue",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Look for the corner bodega in Hamlet. In the GTA VI map interface, the shop is under Food & Drink’s convenience stores; the joystick in its features identifies it as an arcade stop as well as a shop.",
+          "claim_source": {
+            "name": "AllThingsHow · photographed shop card and cabinet",
+            "url": "https://allthings.how/gta-6-street-trash-3-dezombifier-arcade/",
+            "status": "observed",
+            "checked": "2026-12-15",
+            "locus": "Ramon’s Groceries card, seat and Pixtro cabinet prompt"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Open the shop entrance on the map",
+              "map_pin": "convenience-store-019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Find the arcade cabinet inside",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Go inside and check the cabinet and chair beside the exit. Look for Pixtro branding and the Street Trash 3: Dezombifier interaction. The Pixtro intro confirms that the minigame opened; sitting in the chair alone does not start it.",
+          "claim_source": {
+            "name": "AllThingsHow · photographed shop card and cabinet",
+            "url": "https://allthings.how/gta-6-street-trash-3-dezombifier-arcade/",
+            "status": "observed",
+            "checked": "2026-12-15",
+            "locus": "Ramon’s Groceries card, seat and Pixtro cabinet prompt"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Open the Street Trash 3 arcade marker",
+              "map_pin": "arcade-027"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The shop and arcade markers share a position on the map but open different entries. The cabinet runs the same title as the JoySystem version at home; visiting both is not playing two different titles.",
+          "claim_source": {
+            "name": "AllThingsHow · photographed shop card and cabinet",
+            "url": "https://allthings.how/gta-6-street-trash-3-dezombifier-arcade/",
+            "status": "observed",
+            "checked": "2026-12-15",
+            "locus": "Ramon’s Groceries card, seat and Pixtro cabinet prompt"
+          }
+        }
+      ]
+    }
+  ]
+}

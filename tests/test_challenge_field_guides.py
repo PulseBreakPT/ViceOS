@@ -55,7 +55,7 @@ class ChallengeFieldGuides(unittest.TestCase):
         from challenge_field_guides import SPORT_GUIDES
 
         stage_challenge_guides(self.local)
-        self.assertEqual(set(SPORT_GUIDES), {"golf-rookie", "pool-streak", "8-ball-break", "basketball-streak", "triple-bank"})
+        self.assertEqual(set(SPORT_GUIDES), {"golf-rookie", "pool-streak", "8-ball-break", "basketball-streak", "basketball-tour", "triple-bank"})
         for slug, extension in SPORT_GUIDES.items():
             record = self.local["challenges", slug]
             self.assertEqual(len(record["sections"]), 2)
@@ -70,3 +70,48 @@ class ChallengeFieldGuides(unittest.TestCase):
         self.assertIn("second ball", self.local["challenges", "8-ball-break"]["sections"][1]["blocks"][0]["text"])
         self.assertIn("pink band", self.local["challenges", "basketball-streak"]["sections"][1]["blocks"][0]["text"])
         self.assertIn("before the match ends", self.local["challenges", "triple-bank"]["sections"][1]["blocks"][0]["text"])
+
+
+class PoolOpponentMapLinks(unittest.TestCase):
+    def test_links_resolve_only_to_the_existing_opponent_markers(self):
+        import catalog
+        from challenge_field_guides import SPORT_GUIDES
+
+        _, pins, _, _ = catalog.base_entities(include_legacy=False)
+        named = {p["id"]: p["name"] for p in pins}
+        section, = SPORT_GUIDES["pool-streak"]["sections"]
+        links = section["blocks"][-1]
+        self.assertFalse(section["spoiler"])
+        self.assertFalse(links["track"])
+        self.assertEqual([(i["map_pin"], named[i["map_pin"]]) for i in links["items"]], [
+            ("pool-005", "Opponent Pool - Delights"),
+            ("pool-006", "Opponent Pool - Kowaachobee"),
+            ("pool-004", "Opponent Pool - The Thirsty Wolf"),
+            ("pool-014", "Opponent Pool - Skeeter's Bar"),
+        ])
+        self.assertIn("not two opponents", section["blocks"][-2]["text"])
+
+
+class BasketballMapLinks(unittest.TestCase):
+    def test_tour_and_rookie_use_existing_distinct_hoops(self):
+        import catalog
+        from challenge_field_guides import SPORT_GUIDES
+
+        _, pins, _, _ = catalog.base_entities(include_legacy=False)
+        named = {p["id"]: p["name"] for p in pins if p["kind"] == "hoop"}
+        section, = SPORT_GUIDES["basketball-tour"]["sections"]
+        links = section["blocks"][-1]
+        self.assertFalse(section["spoiler"])
+        self.assertFalse(links["track"])
+        self.assertEqual([named[i["map_pin"]].split(" - ")[-1] for i in links["items"]], [
+            "Mariana County", "Vice-Dale County", "Leonard County", "Kelly County", "Lummox County",
+        ])
+        rookie = DATA.parent.parent / "content/records/challenges/basketball-rookie.json"
+        record = json.loads(rookie.read_text(encoding="utf-8"))
+        port = next(s for s in record["sections"] if s["title"] == "Three baskets at one stop")
+        block = port["blocks"][-1]
+        self.assertFalse(block["track"])
+        self.assertEqual([i["map_pin"] for i in block["items"]], [
+            "basketball-010", "basketball-013", "basketball-014", "basketball-015",
+        ])
+        self.assertTrue(all(named[i["map_pin"]].endswith(" - Kelly County") for i in block["items"]))

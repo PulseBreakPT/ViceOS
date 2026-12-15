@@ -335,5 +335,311 @@
       "checked": "2026-12-12"
     },
     "spoiler": true
+  },
+  {
+    "category": "animals",
+    "slug": "bottlenose-dolphin",
+    "title": "Study while the dolphin surfaces",
+    "text": "Watch the water beside the boat as a pod comes up. The walkthrough reports that dolphins surface briefly, so start holding Study as soon as the prompt appears. Confirm Bottlenose Dolphin in the log before moving on; the boat itself does not register a sighting.",
+    "source": {
+      "name": "Previously · Animal Study Logbook",
+      "url": "https://www.watchpreviously.com/news/gta-6-walkthrough/side-animal-study-logbook/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Brief surfacing and Bottlenose Dolphin in the Mammals list"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "short-beaked-common-dolphin",
+    "title": "Check which dolphin the game logged",
+    "text": "Bottlenose Dolphin and Short-Beaked Common Dolphin occupy separate slots in the Mammals tab. When the game offers Study, check the exact name rather than ticking off both after one dolphin encounter. If the first one was Bottlenose, leave this entry open and keep looking.",
+    "source": {
+      "name": "PowerPyx · Mammals log",
+      "url": "https://www.powerpyx.com/gta-6-all-mammals/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Distinct dolphin entries in the in-game progress order"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "green-sea-turtle",
+    "title": "Use the Keys reefs as a search lead",
+    "text": "Start around the reefs and coastal water of the Leonida Keys. The published wildlife guide reports that habitat, but does not confirm a guaranteed spawn at a particular wreck or a set time. Use the in-game Study name to confirm Green Sea Turtle; a turtle in reef footage alone is not enough to identify this log entry.",
+    "source": {
+      "name": "GTA Mapped · Sea turtle habitat evidence",
+      "url": "https://gtamapped.com/wildlife/sea-turtle"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Reported coastal and reef habitat, with the Keys region as a search area"
+    }
+  },
+  {
+    "category": "properties",
+    "slug": "store-n-bolt-garage-009",
+    "title": "Find the approach from Willow Avenue",
+    "text": "In north-west Ambrosia, look for the yard entrance on Willow Avenue. The roadside sign has orange lettering over a blue padlock, beside a small office. That sign marks the facility’s driveway; use the unit’s own marker rather than treating every shutter in the yard as the purchasable garage.",
+    "source": {
+      "name": "Ode to Leonida · Ambrosia field captures",
+      "url": "https://www.odetoleonida.com/wiki/store-n-bolt/"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "December 11 sign and driveway captures"
+    }
+  },
+  {
+    "category": "landmarks",
+    "slug": "waste-transfer-services-l472",
+    "title": "Recognise the loading bay in Ambrosia",
+    "text": "Look for the company name above a wide truck entrance in the industrial area. In one recorded visit workers challenged the player even while they drove a company-branded garbage truck in the yard. The logo alone is not evidence that the game treats a visitor as a worker or that the facility offers a job.",
+    "source": {
+      "name": "GTA6DATA · Waste Transfer Services gameplay capture",
+      "url": "https://gta6data.com/gta-6-waste-transfer-services-garbage-truck/"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "Main loading bay sign and workers reacting in the recorded visit"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "eastern-spotted-skunk",
+    "title": "Match the skunk named on Bret’s list",
+    "text": "Bret’s Hog Endocrine Glands deck calls for the Eastern Spotted Skunk alongside a wild white tom and a boar. When you check this objective, confirm the spotted skunk’s name rather than treating a generic skunk sighting as a delivery. Studying it records the animal, not the turn-in.",
+    "source": {
+      "name": "PowerPyx · Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Deck 2, required animals; in-game study and deliveries are separate"
+    },
+    "spoiler": true
+  },
+  {
+    "category": "animals",
+    "slug": "wild-boar",
+    "title": "Use Bret’s pickup prompt for the boar",
+    "text": "For Hog Endocrine Glands, the walkthrough shows a boar being collected through the in-game photo prompt rather than carried to a vehicle. Approach the confirmed target and look for the dedicated prompt; an ordinary camera shot or a Study entry is not the pickup request.",
+    "source": {
+      "name": "PowerPyx · Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Deck 2, boar collection by game prompt"
+    },
+    "spoiler": true
+  },
+  {
+    "category": "animals",
+    "slug": "cane-toad",
+    "title": "Look on the ground in the marked swamp",
+    "text": "If this is the cane toad listed on Bret’s third deck, use the job’s search area and check the ground as well as the waterline. The walkthrough reports the toad on ground within the swamp. Confirm the prompt name rather than assuming any nearby amphibian is the objective.",
+    "source": {
+      "name": "PowerPyx · Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Deck 3, in-game marked wetland and on-ground search lead"
+    },
+    "spoiler": true
+  },
+  {
+    "category": "animals",
+    "slug": "nutria",
+    "title": "Check the bank before searching deeper water",
+    "text": "In the third Target Deck, the recorded search points to ground in the marked swamp for the nutria, whereas the monitor may be in the water. Start at the margin and look for the nutria label. This is a lead inside Bret’s marked area, not a fixed map pin.",
+    "source": {
+      "name": "PowerPyx · Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Deck 3, nutria ground search contrasted with the monitor"
+    },
+    "spoiler": true
+  },
+  {
+    "category": "animals",
+    "slug": "nile-monitor",
+    "title": "Scan the water in Bret’s search area",
+    "text": "If the bank looks empty during Bret’s third deck, sweep the water too. The walkthrough reports the Nile Monitor swimming in the marked swamp. Verify the name when the game identifies it so you do not mistake another moving reptile for the requested entry.",
+    "source": {
+      "name": "PowerPyx · Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Deck 3, recorded search notes on the swimming monitor"
+    },
+    "spoiler": true
+  },
+  {
+    "category": "animals",
+    "slug": "nine-banded-armadillo",
+    "title": "Check the wooded part of the fourth deck area",
+    "text": "During Bret’s fourth deck, use the treed part of the marked search zone as a lead for the Nine-Banded Armadillo. It is the armadillo on the request list; the fox and rattlesnake are separate objectives. Seeing one of those other animals does not mean you have logged the armadillo.",
+    "source": {
+      "name": "PowerPyx · Bret’s Target Decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+    },
+    "claim": {
+      "status": "reported",
+      "checked": "2026-12-15",
+      "locus": "Deck 4, marked wooded area and exact requested resources"
+    },
+    "spoiler": true
+  },
+  {
+    "category": "animals",
+    "slug": "red-cockaded-woodpecker",
+    "title": "Scan the pine trunks north of Vice City",
+    "text": "Mandelbaum’s GTA VI birding trip picked up this woodpecker in the pine-covered country north of the city. Start with a scan of the trunks there, then confirm the full name in Study so a Red-Bellied Woodpecker does not fill the wrong slot. The report describes a habitat, not one guaranteed tree.",
+    "source": {
+      "name": "WIRED · Ryan F. Mandelbaum’s GTA VI birding route",
+      "url": "https://www.wired.com/story/gta-vi-birders-paradise"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "First-hand pine-country sighting north of the city"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "scrub-jay",
+    "title": "Look beyond the city in pine country",
+    "text": "The same field trip found Scrub Jays after leaving the city for the pine-covered north. Scan more than one clearing and confirm the Scrub Jay entry instead of counting a Blue Jay sighting twice. This is a regional search lead, not a timed or fixed spawn.",
+    "source": {
+      "name": "WIRED · Ryan F. Mandelbaum’s GTA VI birding route",
+      "url": "https://www.wired.com/story/gta-vi-birders-paradise"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "First-hand Scrub Jay sighting in pine country"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "new-world-oriole",
+    "title": "Use the animal log’s in-game name",
+    "text": "Mandelbaum recorded a New World Oriole while making stops on a northbound drive out of Vice City. Look for New World Oriole in the Birds tab. The writer compared it with a real-world Baltimore oriole, but that comparison is not the in-game entry name or evidence of a fixed spawn.",
+    "source": {
+      "name": "WIRED · Ryan F. Mandelbaum’s GTA VI birding route",
+      "url": "https://www.wired.com/story/gta-vi-birders-paradise"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "Northbound sighting and the observer’s tentative real-world comparison"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "northern-mockingbird",
+    "title": "Use wing movement as a clue, not proof",
+    "text": "A juvenile in Mandelbaum’s playthrough flicked its wings. If a songbird does this while you scan along the northbound route from Vice City, keep it in view and check the Study label. The motion is a clue from one observed bird, not a requirement for registering the species.",
+    "source": {
+      "name": "WIRED · Ryan F. Mandelbaum’s GTA VI birding route",
+      "url": "https://www.wired.com/story/gta-vi-birders-paradise"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "Northbound observation and a juvenile wing-flick in the same playthrough"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "tricolored-heron",
+    "title": "Scan shoreline shrubs as well as open water",
+    "text": "On a kayak outing in the Vice City bay, Mandelbaum saw a Tricolored Heron flush from a shrub after going ashore. Pause and scan the vegetation along the bank before crossing it. The sighting supports a shoreline search, not a permanent perch or a specific island.",
+    "source": {
+      "name": "WIRED · Ryan F. Mandelbaum’s GTA VI birding route",
+      "url": "https://www.wired.com/story/gta-vi-birders-paradise"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "Recorded bay outing and a heron flushed from a shoreline shrub"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "bald-eagle",
+    "title": "Watch what crows are following overhead",
+    "text": "In the recorded playthrough, crows chased a Bald Eagle while the player was trying to study it. If several birds converge on a larger flyer, keep the larger bird in view and wait for its Study label. This was an observed encounter, not a reliable spawn trigger.",
+    "source": {
+      "name": "WIRED · Ryan F. Mandelbaum’s GTA VI birding route",
+      "url": "https://www.wired.com/story/gta-vi-birders-paradise"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "First-hand report of crows following a Bald Eagle during Study"
+    }
+  },
+  {
+    "category": "animals",
+    "slug": "rock-pigeon",
+    "title": "Start a search in downtown Vice City",
+    "text": "Mandelbaum found Rock Pigeons downtown while surveying the city birds. Try the built-up part of Vice City before setting out for the wetlands, and confirm Rock Pigeon in Study. The account does not identify a particular roof or junction that always works.",
+    "source": {
+      "name": "WIRED · Ryan F. Mandelbaum’s GTA VI birding route",
+      "url": "https://www.wired.com/story/gta-vi-birders-paradise"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "First-hand downtown Vice City sighting"
+    }
+  },
+  {
+    "category": "vehicles",
+    "slug": "hulls-sea-enchantress",
+    "title": "Find the dive kit at the stern",
+    "text": "In the Island Dreams playthrough, Jason takes Kenton’s Sea Enchantress out from Key Lento. When the marked boat leg ends, move to the back deck for the dive equipment instead of looking for it at the helm. This identifies the charter setup seen in the mission, not a way to buy or permanently keep the hull.",
+    "source": {
+      "name": "GamesRadar+ · Island Dreams walkthrough (early mission spoilers)",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/11/"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "First-hand boat leg and the equipment prompt at the back of the charter boat"
+    }
+  },
+  {
+    "category": "locations",
+    "slug": "key-lento",
+    "title": "Find the Island Dreams shop from the pier",
+    "text": "For the Work for Kenton objective, use the marker to reach the northeastern side of Key Lento, then follow the pier to the Island Dreams storefront. The shop door starts the mission in the walkthrough; getting onto a nearby boat is not the first step. This is a route clue, not a pin for an arbitrary dock.",
+    "source": {
+      "name": "GamesRadar+ · Island Dreams walkthrough (early mission spoilers)",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/11/"
+    },
+    "claim": {
+      "status": "observed",
+      "checked": "2026-12-15",
+      "locus": "First-hand Chapter 1 shop approach and mission trigger"
+    }
   }
 ]

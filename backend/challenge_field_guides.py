@@ -200,6 +200,39 @@ SPORT_GUIDES = {'golf-rookie': {'sources': [{'name': 'Gtamen · Sports challenge
                                                             'status': 'reported'}}],
                                'spoiler': False}]}}
 
+_POOL_TABLE_SOURCE = {
+    "name": "PowerPyx · Pool opponent locations",
+    "url": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations/",
+    "locus": "Skeeter’s, The Thirsty Wolf, Delights and Kowaachobee",
+    "checked": "2026-12-15",
+    "status": "reported",
+}
+_POOL_WOLF_LABEL = {
+    "name": "GTA Town · Thirsty Wolf bar listing",
+    "url": "https://gtatown.com/map/bars",
+    "locus": "The Thirsty Wolf listed under East Ambrosia",
+    "checked": "2026-12-15",
+    "status": "reported",
+}
+SPORT_GUIDES["pool-streak"]["sources"].append(_POOL_WOLF_LABEL)
+SPORT_GUIDES["pool-streak"]["sections"][0]["blocks"].extend([
+    {
+        "t": "p",
+        "text": "Open the opponent marker rather than a nearby bar or arcade pin. The guide puts "
+                "The Thirsty Wolf’s table on the north side and describes the bar from the Belville "
+                "side; GTA Town lists the venue under East Ambrosia. Those labels point to the same "
+                "named stop, not two opponents. None of these markers guarantees an available match.",
+        "claim_source": _POOL_TABLE_SOURCE,
+    },
+    {"t": "list", "track": False, "items": [
+        {"title": "Open Delights opponent table", "map_pin": "pool-005"},
+        {"title": "Open Kowaachobee opponent table", "map_pin": "pool-006"},
+        {"title": "Open The Thirsty Wolf opponent table", "map_pin": "pool-004"},
+        {"title": "Open Skeeter’s alternate opponent table", "map_pin": "pool-014"},
+    ]},
+])
+
+
 SPORT_GUIDES['8-ball-break'] = {'sources': [{'name': 'HarryNinetyFour · 8-Ball Break gameplay description',
               'url': 'https://www.youtube.com/watch?v=jf_G-C9K5kw',
               'locus': 'Move Cue Ball alignment and opening-shot win',
@@ -233,6 +266,59 @@ _SPORT_TRIPLE_BANK = {
     "checked": "2026-12-13", "status": "reported",
 }
 SPORT_GUIDES.update({
+    "basketball-tour": {
+        "sources": [],
+        "sections": [
+            {
+                "title": "Choose one hoop in each county",
+                "spoiler": False,
+                "blocks": [
+                    {
+                        "t": "p",
+                        "text": "Use one of these five map shortcuts for each missing county. Score once at each selected hoop; do not make five shots in the same city court. These are examples, not mandatory targets or an ordered route. Check the Tour challenge separately from the total for Basketball Pro.",
+                        "claim_source": {
+                            "name": "PowerPyx · Challenge walkthrough",
+                            "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+                            "locus": "Sports 5",
+                            "checked": "2026-12-10",
+                            "status": "reported"
+                        }
+                    },
+                    {
+                        "t": "list",
+                        "track": False,
+                        "items": [
+                            {
+                                "title": "Mariana County · Key Lento waterfront",
+                                "map_pin": "basketball-096",
+                                "text": "Choose the blue court beside the shoreline, not the fenced one farther inland."
+                            },
+                            {
+                                "title": "Vice-Dale County · Under the Vice City overpass",
+                                "map_pin": "basketball-055",
+                                "text": "Use the southeast end of the east court; the pale industrial frontage is beyond the backboard."
+                            },
+                            {
+                                "title": "Leonard County · Baller World",
+                                "map_pin": "basketball-019",
+                                "text": "Look for the hoop outside the Waning Sands shop, by the pedestrian plaza."
+                            },
+                            {
+                                "title": "Kelly County · Port Gellhorn courts",
+                                "map_pin": "basketball-013",
+                                "text": "The backboard at this end of the court lines up with a dark blue building beyond the fence."
+                            },
+                            {
+                                "title": "Lummox County · Sawmill yard",
+                                "map_pin": "basketball-004",
+                                "text": "Look up toward the corrugated facade from the yard rather than inside the building."
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
     "basketball-streak": {
         "sources": [],
         "sections": [{

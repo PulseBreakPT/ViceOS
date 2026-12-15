@@ -115,6 +115,28 @@
       "status": "reported",
       "checked": "2026-12-10"
      }
+    },
+    {
+     "t": "list",
+     "track": false,
+     "items": [
+      {
+       "title": "Port Gellhorn · Hoop 92",
+       "map_pin": "basketball-010"
+      },
+      {
+       "title": "Port Gellhorn · Hoop 89",
+       "map_pin": "basketball-013"
+      },
+      {
+       "title": "Port Gellhorn · Hoop 91",
+       "map_pin": "basketball-014"
+      },
+      {
+       "title": "Port Gellhorn · Hoop 90",
+       "map_pin": "basketball-015"
+      }
+     ]
     }
    ]
   },

@@ -72,8 +72,10 @@ def write_base(out):
     restore_flight_guides(dossiers, base)
     from leisure_guides import reading_records
     reading_records(dossiers, base)
-    from business_observations import add_business_editorial
+    from business_observations import add_business_editorial, add_pool_venue_editorial, stage_thirsty_wolf_reference
     add_business_editorial(dossiers)
+    add_pool_venue_editorial(dossiers)
+    stage_thirsty_wolf_reference(dossiers, base, pins)
     from shop_observations import add_shop_editorial
     add_shop_editorial(dossiers)
     from listening_dossiers import add_station_editorial

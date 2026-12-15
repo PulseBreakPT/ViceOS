@@ -58,6 +58,26 @@
             "text": "GTA Town points to low-cost jeans and track shorts and documents early access for Lucia in Chapter 2. That makes this a practical first shop for ordinary separates. If a guide points you to a Vice City fashion chain instead, Bargain World is the local alternative in Port Gellhorn, not another branch of that chain."
           }
         ]
+      },
+      {
+        "title": "Find the right rack and the outside cabinet",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The racks near the entrance mainly serve Lucia. For Jason’s used clothes, continue to the back room and read the rack prompt; there is also a Jason shirt on a front-room mannequin. This is the layout shown in the published shop visit, not a guarantee of prices or stock."
+          },
+          {
+            "t": "list",
+            "track": false,
+            "items": [
+              {
+                "title": "Bang For Your Buck cabinet",
+                "map_pin": "arcade-009",
+                "text": "You do not need to enter the shop. On the pavement, look beside the boarded window with the rental sign, left of the mannequin display when facing the shop."
+              }
+            ]
+          }
+        ]
       }
     ],
     "sources": [
@@ -72,6 +92,14 @@
       {
         "name": "Grand Theft Guides: linked footage of Lucia's Bargain World rack",
         "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      },
+      {
+        "name": "AllThingsHow: Bargain World shop visit and rack prompts",
+        "url": "https://allthings.how/gta-6-bargain-world-jason-prices/"
+      },
+      {
+        "name": "AllThingsHow: photographed storefront cabinet",
+        "url": "https://allthings.how/gta-6-bang-for-your-buck-arcade/"
       }
     ]
   },

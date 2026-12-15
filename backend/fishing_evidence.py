@@ -8,7 +8,10 @@ VIDEO = "https://www.youtube.com/watch?v=xCeMEgVrCRE"
 CAL = "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
 OPEN = "https://openleonida.com/guides/gta-vi-fishing-guide/"
 MAP_KEYS = {"fishing-005", "fishing-010", "fishing-014", "fishing-021", "fishing-036"}
-DOSSIERS = {"activities/fishing", "animals/atlantic-spadefish-fish"}
+CAL_RECORDS = {"animals/channel-catfish-fish": 128, "animals/permit-fish": 158, "animals/cobia-fish": 180}
+BASE_DOSSIERS = {"activities/fishing", "animals/atlantic-spadefish-fish", "animals/florida-gar-fish"}
+DOSSIERS = BASE_DOSSIERS | CAL_RECORDS.keys()
+GAR_ROSTER = "https://www.powerpyx.com/gta-6-all-fish-fishing/"
 
 
 def reviewed():
@@ -52,13 +55,20 @@ def append_fishing_evidence(dossiers, rows=None):
         key = row["id"]
         if (key not in DOSSIERS or key not in dossiers or key in seen
                 or not 110 <= len(row["body"]) <= 400
-                or row["evidence"] not in {"open", "asset"}):
+                or row["evidence"] not in {"open", "asset", "gar-roster", "cal-record"}
+                or (row["evidence"] == "cal-record") != (key in CAL_RECORDS)
+                or (row["evidence"] == "gar-roster") != (key == "animals/florida-gar-fish")):
             raise ValueError(f"Unverified fishing article: {key}")
         seen.add(key)
         record = dossiers[key]
         source = ({"name": "Open Leonida · Fishing tutorial", "url": OPEN}
-                  if row["evidence"] == "open" else point_source("fishing-010"))
-        source = {**source, "locus": row["title"], "status": "reported", "checked": "2026-12-10"}
+                  if row["evidence"] == "open" else
+                  {"name": "PowerPyx · Fishing Progress roster", "url": GAR_ROSTER}
+                  if row["evidence"] == "gar-roster" else
+                  {"name": "Preferred by Pete · challenge footage (video contains reward spoilers)",
+                   "url": f"https://www.youtube.com/watch?v=35-e7VZ0JPE&t={CAL_RECORDS[key]}s"}
+                  if row["evidence"] == "cal-record" else point_source("fishing-010"))
+        source = {**source, "locus": row["title"], "status": "reported", "checked": "2026-12-15" if row["evidence"] in {"gar-roster", "cal-record"} else "2026-12-10"}
         block = {"t": "p", "text": row["body"], "claim_source": source}
         section = {"title": row["title"], "blocks": [block], "spoiler": False}
         existing = [s for s in record["sections"] if s["title"] == row["title"]]
