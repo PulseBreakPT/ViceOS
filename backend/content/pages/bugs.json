@@ -45,7 +45,7 @@
       "status": "official",
       "body": [
         "A similar symptom can have a different cause. For a mission or progression issue, open the GTA VI support page, choose Submit a Request, then select Story mode technical support. For a crash, freeze or controller problem, choose Performance support and select the symptom before choosing your console.",
-        "Note your platform, game version, what you expected to happen and what actually happened. If it repeats, write down the shortest steps that trigger it; include the chapter or mission for progression issues, or the exact error code if one appeared. Do not include your account details in public posts.",
+        "Note your platform, game version, what you expected to happen and what actually happened. If it repeats, write down the shortest steps that trigger it; include the chapter or mission for progression issues, or the exact error code if one appeared. Do not include your account details in public posts. On Xbox, if a system error code appears, check the exact code in Xbox Support before assuming it is one of the in-game issues in the patch notes.",
         "On PS5, check Options > Information > Download Status to confirm GTA VI finished installing. If other installed games also routinely freeze or crash, use PlayStation’s console troubleshooting rather than assuming GTA VI’s patch caused it. A console reset is not a first diagnostic step.",
         "If a bar or club will not let you in, report that separately from a venue you can enter but find empty. Rockstar listed those symptoms in the November 30 update without naming venues or specifying opening hours. On your installed game version, note the venue, the in-game time and whether you saw an entry prompt or crossed the doorway. One visit is not enough to establish a venue’s schedule or that the published fix failed."
       ],
@@ -65,6 +65,14 @@
         [
           "PlayStation Support · Troubleshoot a PS5 game that freezes or crashes",
           "https://www.playstation.com/pt-pt/support/games/game-freeze-crash/"
+        ],
+        [
+          "Rockstar Support · Console error-code links for GTA VI",
+          "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
+        ],
+        [
+          "Xbox Support · Error code search",
+          "https://support.xbox.com/help/errors/error-code-search-guide"
         ]
       ]
     }
@@ -85,6 +93,14 @@
     {
       "name": "PlayStation Support · Troubleshoot a PS5 game that freezes or crashes",
       "url": "https://www.playstation.com/pt-pt/support/games/game-freeze-crash/"
+    },
+    {
+      "name": "Rockstar Support · Console error-code links for GTA VI",
+      "url": "https://support.rockstargames.com/articles/28kSeQ3zMV0PtXdGOoD8Jo/grand-theft-auto-vi-error-troubleshooting"
+    },
+    {
+      "name": "Xbox Support · Error code search",
+      "url": "https://support.xbox.com/help/errors/error-code-search-guide"
     }
   ],
   "records": []
