@@ -18,7 +18,7 @@ class PlayerHelpGuideTests(unittest.TestCase):
             self.assertEqual(page["path"], route["path"])
             self.assertEqual(route["template"], "sheet")
             self.assertFalse(route.get("spoiler"))
-            self.assertEqual(len(page["sections"]), {"fast-travel": 6, "health": 4, "hud": 4, "focus": 4}[slug])
+            self.assertEqual(len(page["sections"]), {"fast-travel": 6, "health": 5, "hud": 4, "focus": 4}[slug])
             sources = {item["url"] for item in page["sources"]}
             for section in page["sections"]:
                 self.assertTrue(section["body"])
@@ -46,6 +46,25 @@ class PlayerHelpGuideTests(unittest.TestCase):
         pins = {u for s in travel["sections"][-2:] for _, u in s["links"] if u.startswith("/map?pin=")}
         self.assertEqual(pins, {"/map?pin=public-transport-039", "/map?pin=public-transport-009",
                                 "/map?pin=public-transport-002"})
+
+    def test_overpowered_help_separates_loadout_recovery_from_trained_focus(self):
+        routes = {route["path"]: route for route in sitemap.ROUTES}
+        health = sitemap.load_page(routes["/guides/health"])
+        focus = sitemap.load_page(routes["/guides/focus"])
+        h = next(s for s in health["sections"] if s["heading"] == "Tell the Overpowered buff from ordinary recovery")
+        f = next(s for s in focus["sections"] if s["heading"] == "Train it through leisure activities")
+        self.assertEqual([s["heading"] for s in health["sections"]], [
+            "Read the health bar first", "Use Zombix or look for the heart icon",
+            "Tell the Overpowered buff from ordinary recovery",
+            "A larger health bar is a separate goal", "Find the right medical building",
+        ])
+        self.assertIn("yellow bars", h["body"][0])
+        self.assertIn("Adrenaline on Triangle and Zombix on Square", h["body"][1])
+        self.assertIn("not guaranteed restock points", h["body"][2])
+        self.assertIn("temporary boost", f["body"][-1])
+        self.assertIn("character profile", f["body"][-1])
+        self.assertIn("/guides/focus", {url for _, url in h["links"]})
+        self.assertIn("/guides/health", {url for _, url in f["links"]})
 
     def test_samsung_cloud_is_not_a_native_platform_or_licence_transfer(self):
         route = next(route for route in sitemap.ROUTES if route['path'] == '/guides/console-setup')

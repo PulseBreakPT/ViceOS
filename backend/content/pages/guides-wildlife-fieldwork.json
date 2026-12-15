@@ -73,7 +73,7 @@
       "heading": "Diagnose a missing animal with the right filter",
       "status": "community",
       "body": [
-        "If the total you remember does not match your present results, open the Animals menu and check the category suggested by the original field reference. Use the named entry there to distinguish a repeat sighting from a genuinely missing species.",
+        "If the total you remember does not match your present results, open the Animals menu and check the category suggested by the original field reference. Use the named entry there to distinguish a repeat sighting from a genuinely missing species. If you are tracking an unstudied Nutria, PC Gamer’s field test shows its Focus trail labelled Rodent before it is studied. Use the Study prompt to confirm it rather than counting a generic trail as a new entry.",
         "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list."
       ],
       "links": [
@@ -104,6 +104,10 @@
     {
       "name": "PowerPyx · Fish discoveries",
       "url": "https://www.powerpyx.com/gta-6-all-fish-fishing/"
+    },
+    {
+      "name": "PC Gamer · Christopher Livingston’s Nutria field test",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/"
     }
   ]
 }

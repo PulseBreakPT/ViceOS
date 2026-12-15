@@ -42,6 +42,29 @@
       ]
     },
     {
+      "heading": "Tell the Overpowered buff from ordinary recovery",
+      "status": "community",
+      "body": [
+        "In GTA VI, the in-game Adrenaline item gives a temporary Overpowered status. The captured Help screen describes reduced damage and slower drain for stamina and Focus while the boost is active. Look for the Overpowered label and yellow bars. This is separate from using Zombix to recover health or raising a trained stat.",
+        "On the captured default PS5 layout, the same loadout shows Adrenaline on Triangle and Zombix on Square. Check the icon and the remaining item count before selecting either one. If you have changed the layout, follow the current on-screen prompt.",
+        "If you are looking for a refill in Rockridge, a recorded visit to Parlor Apartments shows two wall-mounted first-aid boxes on the ground floor: one by the lift and one farther along the corridor past the mailboxes. Treat these as documented pickups, not guaranteed restock points."
+      ],
+      "links": [
+        [
+          "AllThings.How · in-game Adrenaline Help and status",
+          "https://allthings.how/gta-6-adrenaline-how-to-use/"
+        ],
+        [
+          "AllThings.How · recorded Parlor Apartments first-aid boxes",
+          "https://allthings.how/gta-6-parlor-apartments/"
+        ],
+        [
+          "Distinguish a Focus boost from training",
+          "/guides/focus"
+        ]
+      ]
+    },
+    {
       "heading": "A larger health bar is a separate goal",
       "status": "community",
       "body": [
@@ -101,6 +124,14 @@
     {
       "name": "Hospital locations walkthrough · Dalton Island and Hamilton exteriors",
       "url": "https://www.youtube.com/watch?v=2S2WAl1h_hQ&t=72s"
+    },
+    {
+      "name": "AllThings.How · in-game Adrenaline Help and status",
+      "url": "https://allthings.how/gta-6-adrenaline-how-to-use/"
+    },
+    {
+      "name": "AllThings.How · recorded Parlor Apartments first-aid boxes",
+      "url": "https://allthings.how/gta-6-parlor-apartments/"
     }
   ]
 }

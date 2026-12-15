@@ -44,6 +44,17 @@
             "checked": "2026-12-09",
             "status": "reported"
           }
+        },
+        {
+          "t": "p",
+          "text": "If a Target Deck asks for a clean carcass, study the animal first and check the equipment recommendation shown by the game. The study makes it easier to pick the right in-game loadout, but check the grade on the actual pickup before assuming the delivery qualifies.",
+          "claim_source": {
+            "name": "PS5 gameplay · Veteran Hunted study prompt",
+            "url": "https://www.youtube.com/watch?v=fETc-jQ2aT0",
+            "locus": "In-game tutorial prompt to study an animal for its recommended equipment; Pristine Whitetail Doe pickup",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
         }
       ]
     },
@@ -91,6 +102,17 @@
             "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
             "locus": "Missions: complete 15 Target Decks",
             "checked": "2026-12-10",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "For a specimen with an ordinary pickup prompt, load it into the vehicle and drive it to Killtelligence. For specimens with a separate photo prompt, follow the collection instruction instead. Neither the Wildlife log nor a photo saved to your gallery is confirmation that Bret accepted a target; check the active card after handing it over.",
+          "claim_source": {
+            "name": "PC Gamer · Christopher Livingston’s in-game selling test",
+            "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+            "locus": "First-person example distinguishing smaller carcasses delivered by vehicle from photo-assisted collection",
+            "checked": "2026-12-15",
             "status": "reported"
           }
         }
@@ -268,6 +290,20 @@
       "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
       "locus": "Missions: complete 15 Target Decks",
       "checked": "2026-12-10",
+      "status": "reported"
+    },
+    {
+      "name": "PS5 gameplay · Veteran Hunted study prompt",
+      "url": "https://www.youtube.com/watch?v=fETc-jQ2aT0",
+      "locus": "In-game tutorial prompt to study an animal for its recommended equipment; Pristine Whitetail Doe pickup",
+      "checked": "2026-12-15",
+      "status": "reported"
+    },
+    {
+      "name": "PC Gamer · Christopher Livingston’s in-game selling test",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+      "locus": "First-person example distinguishing smaller carcasses delivered by vehicle from photo-assisted collection",
+      "checked": "2026-12-15",
       "status": "reported"
     }
   ]
