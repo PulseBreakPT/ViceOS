@@ -5092,5 +5092,147 @@
       "https://gtatown.com/garage/vehicles/donk-verus",
       "https://www.gtafinder.com/gta-6/vehicles/dinka-donk-verus"
     ]
+  },
+  {
+    "key": "vehicles",
+    "slug": "magma-cliffhanger",
+    "name": "Magma Cliffhanger",
+    "section": {
+      "title": "Look against the shack, not out on the road",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check beside the wooden shack at the Watson Bay marker. The reported bike is orange and has chunky trail tyres. Use the exact name in the Retro checklist before counting it; finding a normal Cliffhanger on the road does not identify this variant.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Magma Cliffhanger",
+            "status": "reported",
+            "checked": "2026-12-15"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Magma Cliffhanger",
+      "url": "https://gtatown.com/garage/vehicles/magma-cliffhanger"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-070"
+  },
+  {
+    "key": "vehicles",
+    "slug": "obsidian-sovereign",
+    "name": "Obsidian Sovereign",
+    "section": {
+      "title": "Look above the ground-level containers",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the Draper Island marker, the yellow SCOOP box sits above a stack of blue containers. Head to the raised box, not the ones at ground level. The game’s Cut-Off Tool is needed for the lock; once the bike is visible, check the exact Retro entry before leaving.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Obsidian Sovereign",
+            "status": "reported",
+            "checked": "2026-12-15"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Obsidian Sovereign",
+      "url": "https://gtatown.com/garage/vehicles/obsidian-sovereign"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-293"
+  },
+  {
+    "key": "vehicles",
+    "slug": "silver-bullet-mallard",
+    "name": "Silver Bullet Mallard",
+    "section": {
+      "title": "Check inside the Wild Hog hangar",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Go to the Wild Hog Point hangar rather than looking along the runway. The standout is the silver Mallard. Verify the Retro checklist separately from keeping the aircraft; this sighting does not establish a personal storage or registration method.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Silver Bullet Mallard",
+            "status": "reported",
+            "checked": "2026-12-15"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Silver Bullet Mallard",
+      "url": "https://gtatown.com/garage/vehicles/silver-bullet-mallard"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-199"
+  },
+  {
+    "key": "vehicles",
+    "slug": "spiderweb-coquette",
+    "name": "Spiderweb Coquette",
+    "section": {
+      "title": "Use the garage behind the manatee mailbox",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "On Key Lento, find the green manatee mailbox wearing a traffic cone. The keypad is behind the garage, not on the road-facing side. PowerPyx records the in-game code as 092319. Check the named entry in Retro before deciding whether to keep the car.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Spiderweb Coquette",
+            "status": "reported",
+            "checked": "2026-12-15"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Spiderweb Coquette",
+      "url": "https://gtatown.com/garage/vehicles/spiderweb-coquette"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-107"
+  },
+  {
+    "key": "vehicles",
+    "slug": "springtime-sungrazer",
+    "name": "Springtime Sungrazer",
+    "section": {
+      "title": "Find the striped classic at the Capri curb",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This is a street pickup in Capri, not a garage reward. Look for the pale body and bright blue side stripe at the marker. If you only want the collection credit, confirm the Retro entry first. If you want to keep it, use registration only if offered and check the shown fee and name-change prompt before paying.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Springtime Sungrazer",
+            "status": "reported",
+            "checked": "2026-12-15"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Springtime Sungrazer",
+      "url": "https://gtatown.com/garage/vehicles/springtime-sungrazer"
+    },
+    "group": "Retro",
+    "corroborating_sources": [
+      "https://allthings.how/gta-6-how-to-register-a-car/"
+    ],
+    "map_pin": "standout-vehicle-253"
   }
 ]

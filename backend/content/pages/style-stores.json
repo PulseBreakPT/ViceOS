@@ -27,7 +27,9 @@
       "heading": "A pin is a storefront reference",
       "status": "community",
       "body": [
-        "The map can point you to the right part of an arcade without proving every stall stocks the same items. New location notes identify the entrance first. For spending objectives such as Well Dressed, check what the in-game counter records instead of tallying store visits."
+        "The map can point you to the right part of an arcade without proving every stall stocks the same items. New location notes identify the entrance first. For spending objectives such as Well Dressed, check what the in-game counter records instead of tallying store visits.",
+        "At Bounty Plaza Mall, use the storefront level to confirm the branch: Slinger is at courtyard level; Nola is upstairs beside Cell Space. Enter the correct door before looking for a display.",
+        "Match the character, display name and colour swatch before buying. The exact-variant finder records the prices seen in the source; a crossed-out amount is not what the player paid."
       ],
       "links": [
         [
@@ -45,6 +47,18 @@
         [
           "Game and community style challenges",
           "/style/challenges"
+        ],
+        [
+          "All Things How · recorded storefront levels and rack prompts",
+          "https://allthings.how/gta-6-clothing-store-locations-slinger-nola-tequesta/"
+        ],
+        [
+          "All Things How · Nola Peacock Bay and Capri displays",
+          "https://allthings.how/gta-6-nola-clothing-store-location-prices/"
+        ],
+        [
+          "Open the exact clothing variant finder",
+          "/style/clothes"
         ]
       ]
     }
@@ -57,6 +71,14 @@
     {
       "name": "PowerPyx: released-game shopping objectives",
       "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+    },
+    {
+      "name": "All Things How · recorded storefront levels and rack prompts",
+      "url": "https://allthings.how/gta-6-clothing-store-locations-slinger-nola-tequesta/"
+    },
+    {
+      "name": "All Things How · Nola Peacock Bay and Capri displays",
+      "url": "https://allthings.how/gta-6-nola-clothing-store-location-prices/"
     }
   ]
 }

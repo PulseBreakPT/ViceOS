@@ -1,0 +1,59 @@
+"""Append original, source-attributed access notes to exact existing ViceOS dossiers."""
+
+HOSPITAL = ("All Things How · recorded hospital exterior and lobby", "https://allthings.how/gta-6-hospital-locations/")
+DISCHARGE = ("PowerPyx · Discharge Time walkthrough (story spoilers)", "https://www.powerpyx.com/gta-6-discharge-time-walkthrough/")
+GALINA = ("GTA After Dark · approach from Catalan Boulevard", "https://gtaafterdark.com/guides/landmark-032/")
+GALINA_DELI = ("GTA After Dark · Galina deli approach", "https://gtaafterdark.com/guides/cafe-takeout-015/")
+GALINA_PLAN = ("vice.city · Galina Opera House plan", "https://vice.city/interiors/galina-opera-house/")
+NOTES = (
+    ("landmarks", "vice-city-hospital-l2760", "Vice City Hospital", "place-L2760", (
+        ("Find the emergency lobby from Rockridge", False,
+         "Use the red Emergency lettering on the round canopy to pick out the entrance from NW 9th St. The documented doors open into a lobby with a curved Registration desk. This is a route into the lobby, not evidence that every ward is open or that a medical service can be purchased.",
+         HOSPITAL, "Rockridge exterior approach, signs and photographed Registration desk", ()),
+        ("Follow the marked route during Discharge Time", True,
+         "During the mission, go left from the starting area and take the stairs to the second floor. Follow the pink floor line through the left-hand doorway for the room objective. This part of the route is documented in that story mission; do not assume the same objective or access in free roam.",
+         DISCHARGE, "Go to the second floor / Find Jason objective and played walkthrough", ()),
+    )),
+    ("landmarks", "galina-ballet-opera-house-l186", "Galina Ballet Opera House", "place-L186", (
+        ("Take the main steps for the theatre, not the deli", False,
+         "From the Arts Center station side of Catalan Boulevard, look for the wide front staircase and the rounded canopy over the theatre doors. The deli has its own marker farther along the same complex, so use that marker when looking for its counter.",
+         GALINA, "Recorded boulevard approach and separate deli marker", (("Galina Ballet Opera House Deli", "cafe-takeout-015"),)),
+        ("Use the plan without assuming full access", False,
+         "The community floor plan documents five levels for this interior. Use it as a layout reference; the plan itself does not verify that all five levels or the auditorium are open in your current story state.",
+         GALINA_PLAN, "Published interactive floor plan and level list", ()),
+    )),
+    ("businesses", "galina-ballet-opera-house-deli-cafe-takeout-015", "Galina Ballet Opera House Deli", "cafe-takeout-015", (
+        ("Use the boulevard doors and stay at counter level", False,
+         "Use the glass doors on the deli side of the complex off Catalan Boulevard. The documented counter is downstairs next to the staircase; you do not need to climb towards the theatre. Check the interaction at this counter rather than assuming a menu or an opening schedule from the building name.",
+         GALINA_DELI, "Route from the street and documented lower-level counter", (("Galina Ballet Opera House landmark", "place-L186"),)),
+    )),
+)
+
+
+def append_interior_notes(records, base):
+    indexed = {(x["category"], x["slug"]): x for x in base}
+    updates = set()
+    for category, slug, name, pin, notes in NOTES:
+        key = (category, slug)
+        entry, record = indexed.get(key), records.get(key)
+        if not entry or not record or (entry.get("map") or {}).get("pin") != pin:
+            continue
+        if entry.get("name") != name or record.get("name") != name or entry.get("spoiler") or record.get("spoiler"):
+            continue
+        found = {section.get("title") for section in record["sections"]}
+        for title, spoiler, text, (label, url), locus, links in notes:
+            if title in found:
+                continue
+            citation = {"name": label, "url": url, "locus": locus, "status": "observed", "checked": "2026-12-15"}
+            if url == GALINA_PLAN[1]:
+                citation["status"] = "community"
+            blocks = [{"t": "p", "text": text, "claim_source": citation}]
+            if links:
+                blocks.append({"t": "list", "track": False, "items": [
+                    {"title": name, "map_pin": linked_pin} for name, linked_pin in links
+                ]})
+            record["sections"].append({"title": title, "spoiler": spoiler, "blocks": blocks})
+            if not any(item.get("url") == url for item in record.get("sources", [])):
+                record.setdefault("sources", []).append(citation)
+            updates.add(key)
+    return updates

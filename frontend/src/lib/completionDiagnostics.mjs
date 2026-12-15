@@ -19,6 +19,27 @@ export const COMPLETION_DIAGNOSTICS = Object.freeze([
     "rule": "PowerPyx reports that the small Bank Job counts only after both listed game objectives are marked: Cash Drawer and Safe.",
     "check": "Highlight the bank’s icon on the in-game map and compare its marked objectives. If one is missing, the game has not recorded the full job.",
     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  },
+  {
+    "id": "reading",
+    "label": "A magazine or Book Swap did not add to reading progress",
+    "rule": "For the 100% goal, 27 magazine, book and comic entries plus seven Book Swaps form one pool of 34. Any 30 distinct entries count; a duplicate copy of the same title is not another entry.",
+    "check": "Check Progress → Collections → Exploration. Compare the Magazines, Books & Comics and Book Swaps lists separately; a new swap may move its own list, not the magazine counter. Try one unread title rather than another copy.",
+    "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+  },
+  {
+    "id": "underwater-visit",
+    "label": "The underwater challenge says completed, but 100% is still short",
+    "rule": "The Underwater Discoveries challenge takes any 25. The 100% checklist requires all 33 discoveries; treasure sets are a separate target.",
+    "check": "Compare the challenge result in Progress → Challenges with Collections → Exploration → Points of Interest → Underwater Discoveries. Dive to a missing named discovery rather than returning treasure for a different counter.",
+    "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+  },
+  {
+    "id": "optional-total",
+    "label": "I missed a side task or cannot find the 100% checklist",
+    "rule": "100% needs 100 optional tasks in total, not every optional mission. Progress during the story counts, but the game only shows the full 100% checklist after the story.",
+    "check": "Before the credits, complete a different in-game optional task if one expired. Afterwards, open Progress → Stats → 100% Completion and read Optional Tasks Completed; the ViceOS tick is not the game’s counter.",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
   }
 ].map(Object.freeze));
 

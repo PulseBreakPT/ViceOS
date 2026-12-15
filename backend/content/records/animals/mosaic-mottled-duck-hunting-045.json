@@ -5,7 +5,7 @@
   "kicker": "Hunting wildlife",
   "summary": "The Mosaic Mottled Duck has a separate study entry from the ordinary Mottled Duck.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-15",
   "source": {
     "name": "PowerPyx: Bret’s Target Decks",
     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -27,6 +27,22 @@
             "locus": "Deck 10: Mosaic Mottled Duck",
             "status": "reported",
             "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Look over the water before approaching",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If the tenth deck marks Buckskin Swamp, use the shore as a place to scan the water. Push Square reports that the duck can fly off if approached. Check the flock through binoculars before heading down the bank, and keep looking within the search zone if none is named Mosaic.",
+          "claim_source": {
+            "name": "Push Square: Bret’s Hunting Target Deck Locations",
+            "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+            "locus": "Deck 10 map objectives and Mosaic Mottled Duck behaviour",
+            "status": "reported",
+            "checked": "2026-12-15"
           }
         }
       ]
@@ -62,6 +78,13 @@
       "locus": "Hunting log and binoculars study",
       "status": "reported",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "Push Square: Bret’s Hunting Target Deck Locations",
+      "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+      "locus": "Deck 10 map objectives and Mosaic Mottled Duck behaviour",
+      "status": "reported",
+      "checked": "2026-12-15"
     }
   ]
 }

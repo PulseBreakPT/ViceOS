@@ -5,7 +5,7 @@
   "kicker": "Hunting wildlife",
   "summary": "A regular Leonida Bobcat is not a substitute for this black variant.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-15",
   "source": {
     "name": "PowerPyx: Bret’s Target Decks",
     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -27,6 +27,22 @@
             "locus": "Deck 9: Leonida Black Bobcat",
             "status": "reported",
             "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "One North Bobcat Key approach",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "How To Gaming identifies a black bobcat run for the North Bobcat Key branch of the ninth deck. Treat that area as a starting point for the active card, not a permanent spawn. Search the tree line already described on this ficha instead of following the iguana route along the open shore.",
+          "claim_source": {
+            "name": "How To Gaming: North Bobcat Key gameplay",
+            "url": "https://www.youtube.com/watch?v=T8znXU5BCbw",
+            "locus": "North Bobcat Key Target Deck 9 gameplay walkthrough listing",
+            "status": "reported",
+            "checked": "2026-12-15"
           }
         }
       ]
@@ -62,6 +78,13 @@
       "locus": "Hunting log and binoculars study",
       "status": "reported",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "How To Gaming: North Bobcat Key gameplay",
+      "url": "https://www.youtube.com/watch?v=T8znXU5BCbw",
+      "locus": "North Bobcat Key Target Deck 9 gameplay walkthrough listing",
+      "status": "reported",
+      "checked": "2026-12-15"
     }
   ]
 }
