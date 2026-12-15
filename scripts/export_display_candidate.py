@@ -237,7 +237,7 @@ def prepare(out):
     add_trophy_and_range_guides(dossiers)
     from fishing_evidence import append_fishing_evidence
     append_fishing_evidence(dossiers)
-    from style_scan_map import extend_style_reference
+    from style_scan_map import extend_luxury_watch_reference, extend_style_reference
     extend_style_reference(dossiers)
     from card_coordinate_notes import append_card_variant_guide
     append_card_variant_guide(dossiers)
@@ -247,6 +247,7 @@ def prepare(out):
     append_field_articles(dossiers)
     from licensed_illustrations import append_licensed_illustrations
     append_licensed_illustrations(dossiers)
+    extend_luxury_watch_reference(dossiers)
     from aircraft_interiors_editorial import append_observations
     append_observations(dossiers)
     from bottle_shore_editorial import append_bottle_series

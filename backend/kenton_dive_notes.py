@@ -87,6 +87,24 @@ def add_dive_dossiers(dossiers):
                         "locus": "Walkthrough’s return-to-shop note after the intro dive"
                     }}],
     })]
+    rows.extend([
+        ("characters/kenton-rees", {"title":"Find the boat after Chapter 1", "blocks":[
+            paragraph("If you have moved beyond Chapter 1, use Kenton’s boat at the Island Dreams charter dock in eastern Key Lento rather than going back to Jason’s old boat.",
+                      "Rare Thief · Scuba gear playthrough", "https://rarethief.com/where-to-find-scuba-gear-in-gta-vi/")]}),
+        ("guides/completion-reference-kenton-sets", {"title":"Gear up before choosing a wreck", "blocks":[
+            paragraph("Already in Port Gellhorn? Use Watkins Auto Parts as a landmark, then check the wooden fishing dock by the crates and red hand truck. The map shortcut points to the nearby Moses marker at the shop, not the equipment itself.",
+                      "Rare Thief · Scuba gear playthrough", "https://rarethief.com/where-to-find-scuba-gear-in-gta-vi/"),
+            paragraph("In Vice City, check the marina near the bridge to the Rialto Islands. Look beside the cooler for the kit you can equip, rather than relying on the loose masks and tanks as the interaction point.",
+                      "Insider Gaming · Vice City dock playthrough", "https://insider-gaming.com/gta-6-scuba-gear-location/"),
+            paragraph("Use Triangle on PS5 or Y on Xbox when the gear prompt appears. Treat the suit as a temporary pickup, not as a saved outfit.",
+                      "VICE · Equip scuba gear", "https://www.vice.com/en/article/where-to-get-scuba-gear-gta-6-locations/"),
+            paragraph("Rockstar’s 30 November notes list a fix for running out of oxygen while in scuba gear. Check your installed update if the symptom recurs; the fix is not a guarantee of unlimited oxygen.",
+                      "Rockstar Support · 30 November diving fix", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"),
+            {"t":"list","track":False,"items":[
+                {"title":"Open Kenton’s charter area in Key Lento","map_pin":"fence-014"},
+                {"title":"Open Moses at Watkins Auto Parts","map_pin":"fence-007"},
+            ]}]}),
+    ])
     for key, section in rows:
         rec = dossiers[key]
         if key == "animals/red-northern-snapper-fish":

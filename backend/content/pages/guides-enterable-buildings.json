@@ -49,7 +49,8 @@
       "status": "community",
       "body": [
         "A separate restaurant recording shows the character walking in from the street, then finding Order and Greet options beside a staff member. A working interaction tells you more than the open doorway: it confirms a service in that specific interior.",
-        "Look for the venue’s own prompts after you enter. Do not infer the same menu or prices from a different branch."
+        "Look for the venue’s own prompts after you enter. Do not infer the same menu or prices from a different branch.",
+        "Kingpin Bowling is one example: you can go inside for an in-game job, but the launch game does not offer a ten-pin bowling minigame there. If you want a playable indoor sport, look for a pool opponent rather than a bowling prompt."
       ],
       "links": [
         [
@@ -59,6 +60,10 @@
         [
           "Browse public activities",
           "/activities"
+        ],
+        [
+          "VGC · Rockstar interview on playable minigames",
+          "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
         ]
       ]
     }
@@ -75,6 +80,10 @@
     {
       "name": "GTA Town: mapped interior types",
       "url": "https://gtatown.com/guides/which-buildings-can-you-enter"
+    },
+    {
+      "name": "VGC · Rockstar interview on playable minigames",
+      "url": "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
     }
   ]
 }
