@@ -42,4 +42,33 @@ class VehicleRequestNotes(unittest.TestCase):
         self.assertEqual(claim["claim_source"]["status"], "reported")
         self.assertIn("Nine1Nine", claim["text"])
         self.assertIn(claim["claim_source"]["url"], {s["url"] for s in furia["sources"]})
-        self.assertTrue(all(len(r["sections"][0]["blocks"]) == 1 for k,r in dossiers.items() if k != "vehicles/piccia-furia"))
+        self.assertTrue(all(len(r["sections"][0]["blocks"]) == 1 for k,r in dossiers.items()
+                            if k != "vehicles/piccia-furia" and "wayfinding" not in next(t for t in rows if t["id"] == k)))
+
+    def test_wyman_wayfinding_keeps_old_text_and_unique_individual_sources(self):
+        rows = review()["dossiers"]
+        ids = {"vehicles/axanthic-transgressor": "metal sunflower",
+               "vehicles/survivor-riata": "brown house on stilts",
+               "vehicles/endurance-mamba-gt": "Gruppe6",
+               "vehicles/revival-kit-car": "Donnie’s Auto Repair"}
+        self.assertEqual({r["id"] for r in rows if "wayfinding" in r}, set(ids))
+        dossiers = {r["id"]: {"sections": [], "sources": []} for r in rows}
+        bad = deepcopy(rows)
+        next(r for r in bad if r["id"] == "vehicles/axanthic-transgressor")["wayfinding"]["locus"] = ""
+        with self.assertRaises(ValueError):
+            add_request_dossier_notes(dossiers, bad)
+        self.assertTrue(all(not r["sections"] for r in dossiers.values()))
+        add_request_dossier_notes(dossiers, rows)
+        for key, landmark in ids.items():
+            row = next(r for r in rows if r["id"] == key)
+            record = dossiers[key]
+            original, detail = record["sections"][0]["blocks"]
+            self.assertEqual(original["text"], row["note"])
+            self.assertIn(landmark, detail["text"])
+            evidence = detail["claim_source"]
+            self.assertTrue(evidence["url"].startswith("https://www.pcgamer.com/"))
+            self.assertEqual(evidence["status"], "reported")
+            self.assertEqual(sum(s["url"] == evidence["url"] for s in record["sources"]), 1)
+        prior = deepcopy(dossiers)
+        self.assertEqual(add_request_dossier_notes(dossiers, rows), 0)
+        self.assertEqual(dossiers, prior)

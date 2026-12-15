@@ -15,6 +15,12 @@ ARTICLES = {
     "rare": ("Rare Thief · Tested PS5 restoration", "https://rarethief.com/gta-vi-find-cars-for-wyman-guide/"),
     "mosesguide": ("PowerPyx · Moses walkthrough", "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"),
 }
+WYMAN_WAYFINDING_SOURCES = {
+    "vehicles/axanthic-transgressor": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
+    "vehicles/survivor-riata": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-riata-locations/",
+    "vehicles/endurance-mamba-gt": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mamba-gt-locations/",
+    "vehicles/revival-kit-car": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kit-car-locations/",
+}
 EDITORIAL_ID = re.compile(r"(vehicles|characters|collectibles|shops)/[a-z0-9][a-z0-9-]*")
 MAP_ID = re.compile(r"(vehicle-request|wyman-car)-[0-9]{3}")
 
@@ -84,6 +90,17 @@ def add_request_dossier_notes(dossiers, rows=None):
             section["blocks"].append({"t": "p", "claim_source": follow_up,
                 "text": "For a regular Furia, GamesRadar recommends revisiting the Nine1Nine valet after dark if it is empty. The outlet found Dragon Gate in north Vice Beach and Big Cat on Starfish Island. It reports that either special version can fulfil an active Randy request. Scan a special car first if you want its collection entry; a scan and handing the car to Randy are separate actions."})
             more.append({k: follow_up[k] for k in ("name", "url")})
+        if "wayfinding" in r:
+            wayfinding = r["wayfinding"]
+            url = WYMAN_WAYFINDING_SOURCES.get(key)
+            if (r["source"] != "wyman" or not url or not isinstance(wayfinding, dict)
+                    or set(wayfinding) != {"note", "locus"} or not text_is_original(wayfinding)
+                    or not isinstance(wayfinding["locus"], str) or not wayfinding["locus"].strip()):
+                raise ValueError(f"Unverified Wyman wayfinding: {key}")
+            claim = {"name": "PC Gamer · Sean Martin’s donor scan walkthrough", "url": url,
+                     "status": "reported", "checked": "2026-12-15", "locus": wayfinding["locus"]}
+            section["blocks"].append({"t": "p", "text": wayfinding["note"], "claim_source": claim})
+            more.append({k: claim[k] for k in ("name", "url")})
         if not any(s["title"] == r["title"] for s in record["sections"]):
             pending.append((record,section,[source,*more]))
     for record, section, sources in pending:

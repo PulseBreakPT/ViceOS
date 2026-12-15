@@ -206,6 +206,7 @@
       "source": "wyman",
       "seconds": 57,
       "note": "The restoration begins with three Transgressor scans in Port Gellhorn. Wait for the separate BuckMe rebuild request before looking for the Axanthic at Wyman’s yard; the wrecks on the map are not three finished vehicles.",
+      "wayfinding": {"note": "Look in the trailer park across the road north of Sarena’s Bargain Store, in the rear garage of the house with the metal sunflower opposite the Kolt & Associates stash house, and beyond the fenced track behind Dirt Merchants. These are three cars to scan, not places to collect the finished Axanthic.", "locus": "The trailer park, metal sunflower and shop-side track in Sean Martin’s recorded Port Gellhorn searches."},
       "expected": "existing"
     },
     {
@@ -214,6 +215,7 @@
       "source": "wyman",
       "seconds": 230,
       "note": "Follow the Riata lead after the preceding build. The recorded donors are at Southwind, Key Lento and by the abandoned station near the Grassrivers deli; the Survivor is the later pickup at the salvage yard.",
+      "wayfinding": {"note": "The Key Lento search uses the brown house on stilts north of the mini-mart. Southwind is a different stop on Goose Key, also under a house on stilts. For the last scan, identify the abandoned station just north of Grassrivers Cafe & Deli and check behind it, not at the cafe.", "locus": "Sean Martin’s Key Lento and Goose Key footage and the station landmark shown after its scan."},
       "expected": "existing"
     },
     {
@@ -222,6 +224,7 @@
       "source": "wyman",
       "seconds": 358,
       "note": "Wyman’s Mamba pass includes two garage finds and two in or beside water. The pond by the dirt track and the broken bridge are separate scans; the finished Endurance build is collected at the scrapyard.",
+      "wayfinding": {"note": "For the farmhouse garage north of Leonida State Prison, look for the Gruppe6 building across the road from the driveway. The other garage is near the Ambrosia gas station. These are the two dry-land searches; the dirt-track pond and the broken bridge near Bonanza are separate scans.", "locus": "Sean Martin’s four Mamba GT stops, including the farmhouse approach."},
       "expected": "existing"
     },
     {
@@ -230,6 +233,7 @@
       "source": "wyman",
       "seconds": 553,
       "note": "There are five Reynolds donor scans rather than five finished Revival cars. One donor is at the Wild Hog Point container; the game tool unlock affects that scan, not whether the finished restoration itself exists.",
+      "wayfinding": {"note": "At the Watson Bay stop, look for Donnie’s Auto Repair next to the Pay ’n’ Spray. It is the neighbouring garage, not the paint shop. Use the sign to narrow that donor search; the finished Revival is collected from Wyman, not here.", "locus": "Sean Martin’s recorded Watson Bay garage and the Donnie’s Auto Repair sign."},
       "expected": "existing"
     },
     {
