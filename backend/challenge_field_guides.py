@@ -158,26 +158,28 @@ ROOFTOP_GUIDES = {'skyscrapers': {'sources': [{'name': 'Recorded Skyscrapers rou
                                     'spoiler': False}]}}
 
 
-SPORT_GUIDES = {'golf-rookie': {'sources': [{'name': 'Gtamen · Sports challenge video description',
-                              'url': 'https://www.youtube.com/watch?v=BkCSkWommhU',
-                              'locus': 'Golf Rookie segment description at 00:25',
-                              'checked': '2026-12-13',
-                              'status': 'reported'}],
-                 'sections': [{'title': 'Use the challenge timer and scorecard',
-                               'blocks': [{'t': 'p',
-                                           'text': 'Play the full 18-hole option and check the running score '
-                                                   'against par. Gtamen’s video description gives a time below '
-                                                   '30 minutes and a score of three under par or better. '
-                                                   'PowerPyx’s written guide is internally inconsistent on the '
-                                                   'timer, so use the named in-game challenge as the final '
-                                                   'check.',
-                                           'claim_source': {'name': 'Gtamen · Sports challenge video '
-                                                                    'description',
-                                                            'url': 'https://www.youtube.com/watch?v=BkCSkWommhU',
-                                                            'locus': 'Golf Rookie segment description at 00:25',
-                                                            'checked': '2026-12-13',
-                                                            'status': 'reported'}}],
-                               'spoiler': False}]},
+ROOKIE_CHALLENGE_CAPTURE = {
+    "name": "AllThings.How · In-game Golf Rookie challenge capture",
+    "url": "https://allthings.how/gta-6-golf-course-locations-mini-golf/",
+    "locus": "Golf Rookie card in Progress → Challenges → Sports",
+    "checked": "2026-12-15",
+    "status": "reported",
+}
+SPORT_GUIDES = {'golf-rookie': {
+    'sources': [
+        {'name': 'Gtamen · Sports challenge video description',
+         'url': 'https://www.youtube.com/watch?v=BkCSkWommhU',
+         'locus': 'Golf Rookie segment description at 00:25',
+         'checked': '2026-12-13', 'status': 'reported'},
+        ROOKIE_CHALLENGE_CAPTURE,
+    ],
+    'sections': [{
+        'title': 'Use the challenge timer and scorecard',
+        'blocks': [{'t': 'p', 'text': 'Select the full 18-hole round and finish below 30 minutes at three strokes under par or better. The in-game Golf Rookie card confirms the limit. Check the Completed box in Progress → Challenges → Sports after the round; the nine-hole option does not count.',
+                    'claim_source': ROOKIE_CHALLENGE_CAPTURE}],
+        'spoiler': False,
+    }],
+ },
  'pool-streak': {'sources': [{'name': 'Magic Game World · Three-venue route',
                               'url': 'https://www.magicgameworld.com/gta-6-pool-streak-guide-win-at-three-different-bars-in-one-day/',
                               'locus': 'Delights, Kowaachobee and The Thirsty Wolf',
@@ -355,6 +357,13 @@ SPORT_GUIDES.update({
 })
 
 
+MINI_GOLF_CHALLENGE_NOTES = {
+    "golf-rookie": "Pick one eligible marker before starting the timer. At Frontier, look for the saloon façade at the far end of the car park. At King Gator, use the activity marker with the red-roofed buildings rather than the separate Golf marker.",
+    "golf-pro": "Keep both entrances handy before the first round: Frontier is in Waning Sands and King Gator is by Buckskin. Use the activity pins, not the full-size courses, and treat these two locations as separate scorecards.",
+    "double-hole-in-one": "Pick one of these two activity markers and stay on that course for the whole attempt. Dino Golf can count towards a venue completion target, but not towards this consecutive-shot challenge.",
+}
+
+
 def stage_challenge_guides(dossiers, rows=None):
     rows = json.loads(DATA.read_text(encoding="utf-8")) if rows is None else rows
     pending = {}
@@ -413,6 +422,21 @@ def stage_challenge_guides(dossiers, rows=None):
             if (cat, slug) not in dossiers:
                 raise ValueError(f"Missing challenge guide link: {cat}/{slug}")
             blocks.append({"t":"list", "track":False, "items":[{"title":label,"ref":[cat,slug]}]})
+        if row["slug"] in MINI_GOLF_CHALLENGE_NOTES:
+            from playable_sports_notes import MINI_GOLF_LOCATIONS, mini_golf_links
+            blocks.extend([
+                {"t": "p", "text": MINI_GOLF_CHALLENGE_NOTES[row["slug"]],
+                 "claim_source": ({
+                     "name": "Open GTA 6 Map · Mini-golf gameplay references",
+                     "url": "https://github.com/fbritoferreira/gta6/tree/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots",
+                     "locus": "gta6-mini-golf-002.webp and gta6-mini-golf-003.webp",
+                     "checked": "2026-12-15", "status": "reported",
+                 } if row["slug"] == "golf-rookie" else {
+                     **(claim if row["slug"] == "double-hole-in-one" else MINI_GOLF_LOCATIONS),
+                     "checked": "2026-12-15",
+                 })},
+                mini_golf_links("king-gator", "frontier"),
+            ])
         pending[key] = {"key":key[0],"slug":key[1],"name":row["name"],
                         "status":"community", "source":claim, "checked":claim["checked"],
                         "metrics":[], "sources":[claim] + ([other] if other_url != GUIDE else []),
