@@ -74,17 +74,25 @@
       "status": "community",
       "body": [
         "If the total you remember does not match your present results, open the Animals menu and check the category suggested by the original field reference. Use the named entry there to distinguish a repeat sighting from a genuinely missing species. If you are tracking an unstudied Nutria, PC Gamer’s field test shows its Focus trail labelled Rodent before it is studied. Use the Study prompt to confirm it rather than counting a generic trail as a new entry.",
-        "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list."
+        "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list. The wildlife clock above separates sightings with an exact time from night-only observations. For Bret’s White Fur and Feathers, PowerPyx recommends checking the Northern Albino Raccoon around 19:30; it also reports finding Canada Goose and White River Otter at night. For Boar Meat and Bear Meat, the playthrough reports the Gloriana Opossum at night without an exact hour. Treat these as leads, not spawn rules."
       ],
       "links": [
         [
           "PowerPyx · Animal discovery categories",
           "https://www.powerpyx.com/gta-6-all-animals/"
+        ],
+        [
+          "PowerPyx · Field notes from Bret’s target decks",
+          "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts"
         ]
       ]
     }
   ],
   "sources": [
+    {
+      "name": "PowerPyx · Field notes from Bret’s target decks",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts"
+    },
     {
       "name": "PowerPyx · Cats and dogs",
       "url": "https://www.powerpyx.com/gta-6-all-cats-dogs"

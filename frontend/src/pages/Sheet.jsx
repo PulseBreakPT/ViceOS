@@ -1,5 +1,6 @@
 import { DataUnavailable } from "@/components/RouteRecovery";
 import { ReferenceLink } from "@/components/PublisherSources";
+import { ExplorationPilot } from "@/components/ExplorationPilots";
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Eye, Send } from "lucide-react";
@@ -60,6 +61,7 @@ export function Sheet({ route }) {
           <section className="section" data-testid="sheet-sections">
             {filled ? <EditorialContents sections={page.sections.map((s, i) => ({ title: s.heading, id: `sheet-${i}-${slugify(s.heading)}` }))} /> : <SectionHead title="What this page will cover" count={page.sections.length} />}
             <div className="editorial-flow max-w-[64rem]">
+              <ExplorationPilot path={route.path} />
               {page.sections.map((s, i) => (
                 <section key={s.heading} id={`sheet-${i}-${slugify(s.heading)}`} className={filled ? editorialSectionClass(s.heading) : "editorial-section"} data-testid={`sheet-section-${slugify(s.heading)}`}>
                   <div className="editorial-heading">
@@ -245,6 +247,7 @@ export function Article({ route }) {
           <div className="content-start prose min-w-0" data-testid="article-body">
             <EditorialContents sections={page.sections.map((s, i) => ({ title: s.heading, id: `article-${i}-${slugify(s.heading)}` }))} />
             <div className="editorial-flow">
+              <ExplorationPilot path={route.path} />
             {page.sections.map((s, i) => (
               <section key={s.heading} id={`article-${i}-${slugify(s.heading)}`} className={editorialSectionClass(s.heading)} data-testid={`article-section-${slugify(s.heading)}`}>
                 <h2 className="lead">{s.heading}</h2>

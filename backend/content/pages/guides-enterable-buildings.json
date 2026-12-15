@@ -3,14 +3,16 @@
   "title": "Enterable Buildings",
   "summary": "Find real walk-in locations in Leonida without assuming every map marker has an interior.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "sections": [
     {
       "heading": "A storefront and a usable interior are different",
       "status": "community",
       "body": [
         "A shop sign or a marked building proves where to look, not that every door will open. Check the listing for an observed entrance, and treat a venue with only a map pin as a location lead, not a confirmed walk-in.",
-        "GTA Town describes a mapped subset of enterable locations. Do not read those counts as a total for the whole game or assume that a door is open in every story state."
+        "GTA Town describes a mapped subset of enterable locations. Do not read those counts as a total for the whole game or assume that a door is open in every story state.",
+        "Browse all 615 floor-plan entries at vice.city, or use That’s GTA to search by name. Check the place, district and branch before opening a plan. The count is for catalogue entries, not distinct buildings with confirmed walk-in access. Some buildings, such as the Starlet Motel, have several separate entries under one name.",
+        "Use a 2D plan to compare levels and room layouts. LeonidaPedia’s 3D scenes show interiors as furnished by default, not which doors or floors are available at your point in the story. A model or floor plan is not a walkthrough or proof of entry."
       ],
       "links": [
         [
@@ -20,6 +22,18 @@
         [
           "Browse shops",
           "/shops"
+        ],
+        [
+          "vice.city: browse 615 floor-plan entries",
+          "https://vice.city/interiors/"
+        ],
+        [
+          "That’s GTA: search interiors by name",
+          "https://www.thatsgta.com/database/interiors/"
+        ],
+        [
+          "LeonidaPedia: browse interior cutaways and 3D scenes",
+          "https://leonidapedia.wiki/map/interiors/"
         ]
       ]
     },
@@ -27,7 +41,10 @@
       "heading": "Try a salon or a public shop first",
       "status": "community",
       "body": [
-        "GTA 6 Up Close documents walk-ins at Barnacle Beauties and Pearl House Hair Salon in its PS5 recording. It also lists Bargain World and Kingpin Bowling as visited interiors. These are specific examples rather than proof that every salon, shop or leisure venue can be entered."
+        "GTA 6 Up Close documents walk-ins at Barnacle Beauties and Pearl House Hair Salon in its PS5 recording. It also lists Bargain World and Kingpin Bowling as visited interiors. These are specific examples rather than proof that every salon, shop or leisure venue can be entered.",
+        "Pearl House Hair Salon, Port Gellhorn · Street entrance. Look for the script lettering on the window of the brick unit beneath the metal canopy. The PS5 walkthrough records a successful entry. There is no verified universal opening schedule.",
+        "Kingpin Bowling, Port Gellhorn · Covered front doors. From the roadside sign, cross the forecourt and follow the pavement to the entrance below the awning. The documented entry is during the associated job; the same door is not guaranteed to be open in free roam.",
+        "Y Hotel, Vice Beach · Valet entrance and seventh floor. Look for the glass canopy above the pull-in and use the lobby behind it. If Suite 701 is your active destination, take the lift to level 7 and turn left down the corridor. A reception objective instead stays at lobby level."
       ],
       "links": [
         [
@@ -41,6 +58,34 @@
         [
           "Pearl House Hair Salon",
           "/shops/pearl-house-hair-salon-haircut-017"
+        ],
+        [
+          "Pearl House street approach",
+          "/map?pin=haircut-017"
+        ],
+        [
+          "Open GTA 6 Map · Pearl House storefront capture",
+          "https://github.com/fbritoferreira/gta6/blob/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots/gta6-haircut-017.webp"
+        ],
+        [
+          "Kingpin Bowling approach",
+          "/map?pin=gang-operation-004"
+        ],
+        [
+          "Nerd’s Chalk · screenshots of the Kingpin Bowling entrance",
+          "https://nerdschalk.com/where-to-find-kingpin-bowling-gta-6/"
+        ],
+        [
+          "Y Hotel building marker",
+          "/map?pin=safehouse-005"
+        ],
+        [
+          "GTA6Maps Wiki · Y Hotel arrival footage",
+          "https://gta6maps.wiki/gta-6-y-hotel-location/"
+        ],
+        [
+          "PowerPyx · Y Hotel elevator and corridor (story walkthrough)",
+          "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/"
         ]
       ]
     },
@@ -50,7 +95,8 @@
       "body": [
         "A separate restaurant recording shows the character walking in from the street, then finding Order and Greet options beside a staff member. A working interaction tells you more than the open doorway: it confirms a service in that specific interior.",
         "Look for the venue’s own prompts after you enter. Do not infer the same menu or prices from a different branch.",
-        "Kingpin Bowling is one example: you can go inside for an in-game job, but the launch game does not offer a ten-pin bowling minigame there. If you want a playable indoor sport, look for a pool opponent rather than a bowling prompt."
+        "Kingpin Bowling is one example: you can go inside for an in-game job, but the launch game does not offer a ten-pin bowling minigame there. If you want a playable indoor sport, look for a pool opponent rather than a bowling prompt.",
+        "Kingpin Bowling shows the layout of the Port Gellhorn venue, not a playable bowling activity. Jack of Hearts illustrates how an interior can have several documented levels without proving all of them are open in free roam. The Watson Bay Safehouse entry shows the layout of the single level documented by the source."
       ],
       "links": [
         [
@@ -64,11 +110,39 @@
         [
           "VGC · Rockstar interview on playable minigames",
           "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
+        ],
+        [
+          "Kingpin Bowling, Port Gellhorn · 2D floor plan",
+          "https://vice.city/interiors/kingpin-bowling/"
+        ],
+        [
+          "Jack of Hearts, Crosstown · 2D plans by level",
+          "https://vice.city/interiors/jack-of-hearts/"
+        ],
+        [
+          "Watson Bay Safehouse · 2D floor plan",
+          "https://vice.city/interiors/watson-bay-safehouse/"
         ]
       ]
     }
   ],
   "sources": [
+    {
+      "name": "Open GTA 6 Map · Pearl House storefront capture",
+      "url": "https://github.com/fbritoferreira/gta6/blob/e91031995f3057fe850b88e31cf71dabf270fcef/public/screenshots/gta6-haircut-017.webp"
+    },
+    {
+      "name": "Nerd’s Chalk · screenshots of the Kingpin Bowling entrance",
+      "url": "https://nerdschalk.com/where-to-find-kingpin-bowling-gta-6/"
+    },
+    {
+      "name": "GTA6Maps Wiki · Y Hotel arrival footage",
+      "url": "https://gta6maps.wiki/gta-6-y-hotel-location/"
+    },
+    {
+      "name": "PowerPyx · Y Hotel elevator and corridor (story walkthrough)",
+      "url": "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/"
+    },
     {
       "name": "GTA 6 Up Close: named PS5 walk-ins",
       "url": "https://gta6.stunnastudiosja.com/finder/wd-map-interiors-entered"
@@ -84,6 +158,30 @@
     {
       "name": "VGC · Rockstar interview on playable minigames",
       "url": "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
+    },
+    {
+      "name": "vice.city: browse 615 floor-plan entries",
+      "url": "https://vice.city/interiors/"
+    },
+    {
+      "name": "That’s GTA: search interiors by name",
+      "url": "https://www.thatsgta.com/database/interiors/"
+    },
+    {
+      "name": "LeonidaPedia: browse interior cutaways and 3D scenes",
+      "url": "https://leonidapedia.wiki/map/interiors/"
+    },
+    {
+      "name": "Kingpin Bowling, Port Gellhorn · 2D floor plan",
+      "url": "https://vice.city/interiors/kingpin-bowling/"
+    },
+    {
+      "name": "Jack of Hearts, Crosstown · 2D plans by level",
+      "url": "https://vice.city/interiors/jack-of-hearts/"
+    },
+    {
+      "name": "Watson Bay Safehouse · 2D floor plan",
+      "url": "https://vice.city/interiors/watson-bay-safehouse/"
     }
   ]
 }
