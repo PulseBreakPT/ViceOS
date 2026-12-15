@@ -73,7 +73,14 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 58)
+        self.assertEqual(len(tips), 59)
+        handover = next(tip for tip in tips if tip["heading"] == "Separate a missing loot bag from a missing partner command")
+        self.assertIn("partner could fail to hand over the bag", handover["body"][0])
+        self.assertIn("A missing Fence Goods command is a separate check", handover["body"][1])
+        self.assertEqual({url for _, url in handover["links"]}, {
+            "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+            "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+        })
         visual = next(tip for tip in tips if tip["heading"] == "Heat haze and scenery pop-in are different symptoms")
         self.assertEqual(visual["status"], "official")
         self.assertIn("December 8", visual["body"][0])
@@ -125,9 +132,18 @@ class TestFieldManual(unittest.TestCase):
         trophy_rows = json.loads((ROOT / "backend/data/gtatown_trophies.json").read_text(encoding="utf-8"))
         trophy_ids = {row["slug"] for rows in trophy_rows.values() if isinstance(rows, list)
                       for row in rows if isinstance(row, dict) and "slug" in row}
+        weather_heading = "Separate a frozen clock from rapidly changing weather"
+        report_heading = "Preserve the scene for a useful bug report"
+        weather_source = "https://vicemanual.com/gta-6-how-to/use-the-phone"
+        weather = next(tip for tip in tips if tip["heading"] == weather_heading)
+        self.assertIn("separate the current conditions from the hourly forecast", weather["body"][2])
+        self.assertEqual(sum(url == weather_source for _, url in weather["links"]), 1)
+        report = next(tip for tip in tips if tip["heading"] == report_heading)
+        self.assertIn("An incorrect display is not proof of a different charge", report["body"][2])
+        extended = {weather_heading, report_heading}
         for tip in tips:
             with self.subTest(tip=tip["heading"]):
-                self.assertEqual(len(tip["body"]), 2)
+                self.assertEqual(len(tip["body"]), 3 if tip["heading"] in extended else 2)
                 self.assertTrue(all(len(paragraph.split()) >= 8 for paragraph in tip["body"]))
                 self.assertTrue(any(urlparse(url).hostname in ALLOWED for _, url in tip["links"]))
                 for label, url in tip["links"]:
@@ -143,7 +159,7 @@ class TestFieldManual(unittest.TestCase):
                     if tip["heading"] == waink_ambrosia and url == "/track/trophies/you-wainker":
                         self.assertIn("you-wainker", trophy_ids)
                         continue
-                    if tip["heading"] == resume_heading and url == resume_source:
+                    if (tip["heading"], url) in {(resume_heading, resume_source), (weather_heading, weather_source)}:
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")
