@@ -60,6 +60,73 @@
       ]
     },
     {
+      "title": "Plan an eastern circuit from Key Lento",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Suggested order, not a timed run: equip scuba gear at the charter boat, head to the yellow surface platform at BURG Facility 5, then use the separate Wrecked Submarine marker to its south. Dive towards each named site and check the Exploration list after each stop. The hatch beside the facility’s warning sign is an optional interior entrance, not a requirement to log the discovery.",
+          "claim_source": {
+            "name": "GTAFinder · Key Lento dive routes and BURG surface references",
+            "url": "https://www.gtafinder.com/gta-6/guides/underwater-discoveries",
+            "locus": "Eastern and southern circuits; BURG hatch",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Start near Kenton’s charter in Key Lento",
+              "map_pin": "fence-014",
+              "text": "The marker points to Kenton, not to the kit itself. Check his boat."
+            },
+            {
+              "title": "BURG Facility 5: use the surface landmark",
+              "map_pin": "easter-egg-021"
+            },
+            {
+              "title": "Wrecked Submarine: separate discovery",
+              "map_pin": "easter-egg-058"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Plan a southern wreck circuit from Key Lento",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Another suggested order is to leave Kenton’s charter for Nuestra Señora de la Noche first, then continue south-west to Ética Laxa. Both have separate underwater discovery entries. If following Kenton’s task as well, use each wreck’s own treasure marker and counter; simply reaching the wreck does not clear a treasure set.",
+          "claim_source": {
+            "name": "All Things How · in-game dive cards around Key Lento",
+            "url": "https://allthings.how/gta-6-shipwreck-dive-sites-locations/",
+            "locus": "South-west Key Lento map cards and separate counters",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Nuestra Señora de la Noche",
+              "map_pin": "underwater-011"
+            },
+            {
+              "title": "Nuestra Señora de la Ética Laxa",
+              "map_pin": "underwater-023"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "When the dive also counts for Kenton",
       "blocks": [
         {
@@ -77,6 +144,20 @@
     }
   ],
   "sources": [
+    {
+      "name": "GTAFinder · Key Lento dive routes and BURG surface references",
+      "url": "https://www.gtafinder.com/gta-6/guides/underwater-discoveries",
+      "locus": "Eastern and southern circuits; BURG hatch",
+      "checked": "2026-12-15",
+      "status": "reported"
+    },
+    {
+      "name": "All Things How · in-game dive cards around Key Lento",
+      "url": "https://allthings.how/gta-6-shipwreck-dive-sites-locations/",
+      "locus": "South-west Key Lento map cards and separate counters",
+      "checked": "2026-12-15",
+      "status": "reported"
+    },
     {
       "name": "PowerPyx: Registering the underwater discoveries",
       "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
