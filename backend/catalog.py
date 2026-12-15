@@ -154,6 +154,7 @@ def official_entities(off):
 def map_entities(raw):
     """Returns (entities, pins, kinds) from the Open GTA 6 Map snapshot."""
     from open_map_sync import real_world
+    from garage_price_context import PRICE_SOURCE, reviewed_price
     cats = raw["categories"]
     kinds = {k["key"]: {**k, "count": 0} for k in cats["kinds"]}
     if "basejump" in kinds:
@@ -172,9 +173,14 @@ def map_entities(raw):
             kind = f"x-{slugify(typ)}"
             if kind not in kinds:
                 kinds[kind] = {"key": kind, "name": typ, "colour": OTHER_COLOURS[len(kinds) % len(OTHER_COLOURS)], "group": OTHER_GROUPS.get(typ, "Other"), "count": 0}
+        listing_price = reviewed_price(loc["id"], loc["kind"], name, desc)
+        if listing_price is not None:
+            desc = listing_price
         kinds[kind]["count"] += 1
         pin = {"id": loc["id"], "kind": kind, "type": typ, "name": name, "x": loc["x"], "y": loc["y"], "description": desc,
                "area": loc.get("area"), "source": SRC_OGM, "attribution": OGM_ATTRIBUTION}
+        if listing_price is not None:
+            pin["reference_source"] = dict(PRICE_SOURCE)
         match = real_world(loc)
         if match:
             pin["real_world"] = match
@@ -200,7 +206,7 @@ def map_entities(raw):
             typ2 = "Café and takeout" if typ.lower().startswith("caf") else typ
             ents.append(E("businesses", slug, name, subtitle=typ2, summary=desc or None, facets={"type": typ2, "area": area}, fields=fields(("Type", typ2), ("Area", area)), **common))
         elif loc["kind"] == "safehouse":
-            t = "Garage" if "garage" in name.lower() else "Safehouse"
+            t = "Garage" if listing_price is not None or "garage" in name.lower() else "Safehouse"
             ents.append(E("properties", slug, name, subtitle=t, summary=desc or None, facets={"type": t, "area": area}, fields=fields(("Type", t), ("Area", area)), **common))
         elif kind == "x-easter-egg":
             ents.append(E("secrets", slug, name, subtitle="Easter egg", summary=desc or None, facets={"type": "Easter egg", "area": area}, **common))
