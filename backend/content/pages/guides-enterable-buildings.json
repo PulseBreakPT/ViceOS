@@ -3,7 +3,7 @@
   "title": "Enterable Buildings",
   "summary": "Find real walk-in locations in Leonida without assuming every map marker has an interior.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "sections": [
     {
       "heading": "A storefront and a usable interior are different",
@@ -20,6 +20,49 @@
         [
           "Browse shops",
           "/shops"
+        ]
+      ]
+    },
+    {
+      "heading": "Find a floor plan or a 3D cutaway",
+      "status": "community",
+      "body": [
+        "Browse all 615 floor-plan entries at vice.city, or use That’s GTA to search by name. Check the place, district and branch before opening a plan. The count is for catalogue entries, not distinct buildings with confirmed walk-in access. Some buildings, such as the Starlet Motel, have several separate entries under one name.",
+        "Use a 2D plan to compare levels and room layouts. LeonidaPedia’s 3D scenes show interiors as furnished by default, not which doors or floors are available at your point in the story. A model or floor plan is not a walkthrough or proof of entry."
+      ],
+      "links": [
+        [
+          "vice.city: browse 615 floor-plan entries",
+          "https://vice.city/interiors/"
+        ],
+        [
+          "That’s GTA: search interiors by name",
+          "https://www.thatsgta.com/database/interiors/"
+        ],
+        [
+          "LeonidaPedia: browse interior cutaways and 3D scenes",
+          "https://leonidapedia.wiki/map/interiors/"
+        ]
+      ]
+    },
+    {
+      "heading": "Start with these interior plans",
+      "status": "community",
+      "body": [
+        "Kingpin Bowling shows the layout of the Port Gellhorn venue, not a playable bowling activity. Jack of Hearts illustrates how an interior can have several documented levels without proving all of them are open in free roam. The Watson Bay Safehouse entry shows the layout of the single level documented by the source."
+      ],
+      "links": [
+        [
+          "Kingpin Bowling, Port Gellhorn · 2D floor plan",
+          "https://vice.city/interiors/kingpin-bowling/"
+        ],
+        [
+          "Jack of Hearts, Crosstown · 2D plans by level",
+          "https://vice.city/interiors/jack-of-hearts/"
+        ],
+        [
+          "Watson Bay Safehouse · 2D floor plan",
+          "https://vice.city/interiors/watson-bay-safehouse/"
         ]
       ]
     },
@@ -84,6 +127,30 @@
     {
       "name": "VGC · Rockstar interview on playable minigames",
       "url": "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
+    },
+    {
+      "name": "vice.city: browse 615 floor-plan entries",
+      "url": "https://vice.city/interiors/"
+    },
+    {
+      "name": "That’s GTA: search interiors by name",
+      "url": "https://www.thatsgta.com/database/interiors/"
+    },
+    {
+      "name": "LeonidaPedia: browse interior cutaways and 3D scenes",
+      "url": "https://leonidapedia.wiki/map/interiors/"
+    },
+    {
+      "name": "Kingpin Bowling, Port Gellhorn · 2D floor plan",
+      "url": "https://vice.city/interiors/kingpin-bowling/"
+    },
+    {
+      "name": "Jack of Hearts, Crosstown · 2D plans by level",
+      "url": "https://vice.city/interiors/jack-of-hearts/"
+    },
+    {
+      "name": "Watson Bay Safehouse · 2D floor plan",
+      "url": "https://vice.city/interiors/watson-bay-safehouse/"
     }
   ]
 }
