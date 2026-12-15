@@ -32,7 +32,8 @@
       "status": "community",
       "body": [
         "The release playthrough reports Focus progress from playing golf or pool and from catching fish. If you are already working through one of those activities, check the Focus entry before and after to see the progress for that character.",
-        "Training can increase how long the ability lasts. It is not the same as refilling a depleted meter."
+        "Training can increase how long the ability lasts. It is not the same as refilling a depleted meter.",
+        "If the meter turns yellow with Overpowered after using in-game Adrenaline, that is a temporary boost to the current meter and its drain rate. Check the purple-eye stat in the character profile to tell whether training actually advanced."
       ],
       "links": [
         [
@@ -42,6 +43,14 @@
         [
           "Browse activities",
           "/activities"
+        ],
+        [
+          "AllThings.How · in-game Adrenaline Help and status",
+          "https://allthings.how/gta-6-adrenaline-how-to-use/"
+        ],
+        [
+          "Read the Overpowered indicator",
+          "/guides/health"
         ]
       ]
     },
@@ -96,6 +105,10 @@
     {
       "name": "Rockstar Support: accessibility options",
       "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+    },
+    {
+      "name": "AllThings.How · in-game Adrenaline Help and status",
+      "url": "https://allthings.how/gta-6-adrenaline-how-to-use/"
     }
   ]
 }
