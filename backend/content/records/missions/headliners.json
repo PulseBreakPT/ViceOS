@@ -1,0 +1,150 @@
+{
+  "key": "missions",
+  "slug": "headliners",
+  "name": "Headliners",
+  "kicker": "GTA VI · Story Mode",
+  "summary": "Compare the VIP choices and check the amount ultimately credited by Dre’Quan.",
+  "status": "community",
+  "spoiler": true,
+  "catalogue_promote": false,
+  "checked": "2026-12-15",
+  "source": {
+    "name": "Rare Thief · recorded Headliners playthrough",
+    "url": "https://rarethief.com/gta-vi-headliners-walkthrough/"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "For a recorded payout, choose Lambrini, Jimmy and the developer",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Club VYB, assign the three tables to Donatello Lambrini, Jimmy De Santa and the game developer in the matching hoodies. Together they show $85,000 in offers. Lambrini offers no cash up front but brings most of this line-up’s following. In Rare Thief’s run, Dre’Quan sent $46,250 through BuckMe after the mission. That is one observed payout, not a proven maximum.",
+          "claim_source": {
+            "name": "Rare Thief · recorded Headliners playthrough",
+            "url": "https://rarethief.com/gta-vi-headliners-walkthrough/",
+            "locus": "VIP choices and post-mission BuckMe balance",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "A separate playthrough shows the same three guests and a $46,250 transfer. Do not treat the combined $85,000 offer or the changing club revenue counter as money paid to your character. Check the BuckMe notification after the mission for the amount you actually received.",
+          "claim_source": {
+            "name": "AllThings.How · VIP cards and BuckMe capture",
+            "url": "https://allthings.how/gta-6-headliners-walkthrough/",
+            "locus": "Guest selection and final BuckMe notification",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "If you care more about reach, GamesRadar recommends swapping Jimmy for KD. That cuts the opening offer total from $85,000 to $55,000 while increasing the group’s following. No controlled comparison in these sources proves which choice pays more after the rest of the night’s decisions.",
+          "claim_source": {
+            "name": "GamesRadar+ · VIP options and follower-focused recommendation",
+            "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-who-to-let-in-headliners/",
+            "locus": "Recommended line-up and the offers on the five guest cards",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cash at the door, followers and the transfer are different",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Three seats means ten possible guest lists. The comparison below sums the offers and followers shown before you confirm. It does not estimate actual impressions, club revenue or your final payout.",
+          "claim_source": {
+            "name": "AllThings.How · VIP cards and BuckMe capture",
+            "url": "https://allthings.how/gta-6-headliners-walkthrough/",
+            "locus": "All five guest cards at the door; opening offers and follower figures",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you are comparing",
+            "Guests",
+            "Offers at the door",
+            "What is known"
+          ],
+          "rows": [
+            [
+              "Highest opening offers",
+              "Developer, Jimmy, red-bandana VIP",
+              "$105,000",
+              "Most cash offered before seating; no measured final payout for this choice here."
+            ],
+            [
+              "Largest combined following on the cards",
+              "Lambrini, KD, Jimmy",
+              "$40,000",
+              "Highest on the guest cards even if KD’s displayed count differs between reports."
+            ],
+            [
+              "Recorded final transfer",
+              "Lambrini, Jimmy, developer",
+              "$85,000",
+              "The cited runs show $46,250 in BuckMe, not a confirmed maximum."
+            ]
+          ],
+          "refs": {}
+        }
+      ]
+    },
+    {
+      "title": "Handle the requests before freeing a booth",
+      "spoiler": true,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Follow the VIP requests as they appear. With Jimmy seated, accept his request and invite the group to his booth. When Dre’Quan asks you to free a table for Sexyy Red, the game developer is the documented option: the group has the lowest following on the list and already made its opening offer. This is a practical choice, not evidence that moving him adds a fixed bonus.",
+          "claim_source": {
+            "name": "Rare Thief · recorded Headliners playthrough",
+            "url": "https://rarethief.com/gta-vi-headliners-walkthrough/",
+            "locus": "Jimmy’s request, moving the game developer and the payout",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "VGC also recommends moving the game developer. Swapping Jimmy for KD changes which encounter you see, so it is worth keeping the same set of choices if you want to compare two runs.",
+          "claim_source": {
+            "name": "VGC · recorded VIP choices",
+            "url": "https://www.videogameschronicle.com/guide/gta-6-headliners-best-vip-guests-to-choose-and-how-to-maximise-your-earnings/",
+            "locus": "Choosing between Jimmy and KD, and moving a VIP",
+            "checked": "2026-12-15",
+            "status": "reported"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Rare Thief · recorded Headliners playthrough",
+      "url": "https://rarethief.com/gta-vi-headliners-walkthrough/"
+    },
+    {
+      "name": "AllThings.How · VIP cards and BuckMe capture",
+      "url": "https://allthings.how/gta-6-headliners-walkthrough/"
+    },
+    {
+      "name": "GamesRadar+ · VIP options and follower-focused recommendation",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-who-to-let-in-headliners/"
+    },
+    {
+      "name": "VGC · recorded VIP choices",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-headliners-best-vip-guests-to-choose-and-how-to-maximise-your-earnings/"
+    }
+  ]
+}

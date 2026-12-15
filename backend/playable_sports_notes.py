@@ -1,8 +1,31 @@
-"""Specific distinctions from Rockstar's first-hand interviews, without plot spoilers."""
+"""Reviewed sports and nearby pickup notes, without plot spoilers."""
 
 VGC_ACTIVITIES = "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
 VGC_SCOPE = "https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/"
 CHECKLIST = "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+GOLF_HELP = "https://allthings.how/gta-6-golf-course-locations-mini-golf/"
+DINO_CAP = "https://www.magicgameworld.com/gta-6-dino-golf-cap-triceratops-horn/"
+MINI_GOLF_COURSES = {
+    "king-gator": ("King Gator Adventure Golf", "mini-golf-003"),
+    "frontier": ("Frontier Adventure Golf", "mini-golf-002"),
+    "dino": ("Dino Golf Challenge", "mini-golf-001"),
+}
+MINI_GOLF_LOCATIONS = {
+    "name": "PowerPyx · In-game mini-golf locations",
+    "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+    "locus": "Mini Golf Courses and Progress Menu → Activities → Sports",
+    "checked": "2026-12-15",
+    "status": "reported",
+}
+
+
+def mini_golf_links(*keys):
+    return {"t": "list", "track": False, "items": [
+        {"title": MINI_GOLF_COURSES[key][0], "map_pin": MINI_GOLF_COURSES[key][1]}
+        for key in keys
+    ]}
+
+
 NOTES = {
     "landmarks/tennis-stadium-l127": (
         "Tennis Stadium", "A tennis venue, not a match entry",
@@ -16,8 +39,13 @@ NOTES = {
     ),
     "guides/completion-reference-mini-golf": (
         "Mini golf locations", "Look for mini golf, not a full course",
-        "Mini golf is the activity to look for. A full-size golf course is not a substitute: Rockstar did not make full golf a playable sport in this release.",
-        VGC_SCOPE, "Rob Nelson on full golf versus the activities in the release; linked interview contains early story spoilers",
+        "Leaf Links and Mount Hailes have traditional play documented in the game’s Help menu. They are separate from mini golf and do not advance this completion counter. For an untimed venue visit, the Help menu also identifies Dino Golf as free; its Sports card separates the course completion tick from the driving-range record.",
+        GOLF_HELP, "Captured GTA VI Help pages for Golf and Mini Golf and the Dino Golf Sports card",
+    ),
+    "outfits/dino-golf-cap-clothing-pickups-013": (
+        "Dino Golf Cap", "Look at the dinosaur’s nose horn",
+        "Near the old Dino Golf course, find a triceratops statue and approach it from the front. Look for the green cap on the nose horn, not the longer pair above the eyes. Use the clothing pickup prompt; starting a round or entering the driving range does not collect it.",
+        DINO_CAP, "In-game approach and clothing pickup on the triceratops statue",
     ),
     "guides/completion-reference-pool": (
         "Pool opponents", "Use the table, not a darts board",
@@ -40,9 +68,13 @@ def append_sports_notes(dossiers):
         doc = dossiers.get(key)
         if not doc or doc.get("name") != name or doc.get("spoiler"):
             raise ValueError(f"Unverified sports dossier: {key}")
-        source = {"name": "VGC · Rockstar interview" + (" (early story spoilers at source)" if url == VGC_SCOPE else ""),
-                  "url": url}
-        claim = {**source, "locus": locus, "checked": "2026-12-10", "status": "reported"}
+        name = {
+            GOLF_HELP: "AllThings.How · In-game Help and Sports captures",
+            DINO_CAP: "Magic Game World · In-game pickup guide",
+        }.get(url, "VGC · Rockstar interview" + (" (early story spoilers at source)" if url == VGC_SCOPE else ""))
+        source = {"name": name, "url": url}
+        claim = {**source, "locus": locus, "checked": "2026-12-15" if url in {GOLF_HELP, DINO_CAP} else "2026-12-10",
+                 "status": "reported"}
         blocks = [{"t": "p", "text": note, "claim_source": claim}]
         extra = [source]
         if key in COUNTERS:
@@ -50,6 +82,22 @@ def append_sports_notes(dossiers):
             extra.append(checklist)
             blocks.append({"t": "p", "text": COUNTERS[key], "claim_source": {
                 **checklist, "locus": "Exploration & Activities", "checked": "2026-12-10", "status": "reported"}})
+        if key == "guides/completion-reference-mini-golf":
+            extra.append(MINI_GOLF_LOCATIONS)
+            blocks.extend([
+                {"t": "p",
+                 "text": "Open the Mini golf activity pin rather than a similarly named Golf marker. "
+                         "The game lists each course separately under Progress → Activities → Sports. "
+                         "Dino Golf can be one of your two venues for the completion counter, but it "
+                         "is not a substitute for King Gator or Frontier in the named Sports challenges.",
+                 "claim_source": MINI_GOLF_LOCATIONS},
+                mini_golf_links("king-gator", "frontier", "dino"),
+            ])
+        if url == DINO_CAP:
+            blocks.append({"t": "list", "track": False, "items": [
+                {"title": "Open the Dino Golf Cap clothing pickup", "map_pin": "clothing-pickups-013"},
+                {"title": "Open the separate Dino Golf course", "map_pin": "mini-golf-001"},
+            ]})
         section = {"title": title, "spoiler": False, "blocks": blocks}
         old = [s for s in doc["sections"] if s.get("title") == title]
         if old == [section]:
