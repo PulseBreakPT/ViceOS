@@ -1,0 +1,31 @@
+name: Universal image discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: universal-image-discovery
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/prepare_official_media.py
+      - run: python scripts/export_display_candidate.py --out "$RUNNER_TEMP/viceos-image-data"
+      - name: Audit and discover exact filename leads
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/universal_image_discovery.py "$RUNNER_TEMP/viceos-image-data" --discover --out "$RUNNER_TEMP/viceos-image-report.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: viceos-image-discovery-report
+          path: ${{ runner.temp }}/viceos-image-report.json
+          retention-days: 7

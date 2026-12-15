@@ -1,0 +1,7 @@
+# Universal Image Intelligence — initial implementation
+
+This is the first operational tranche, not 50 completed engines. It audits the isolated local release candidate and searches three version-pinned public repository inventories for exact category/filename leads. A match is not proof of the subject, quality, provenance or reuse rights. No remote image is silently imported or published. The report lists each pending local dossier, discovery candidates, shared assets and unresolved references. It separates spoilers and never counts a schematic or generic icon as a real screenshot. The prepared-still metric is a file/reference check, not a browser-rendered, visually reverified count.
+
+The existing media publication rules, exact placements, galleries, source credits and CSS remain unchanged. The character dossier can now recover its existing record gallery; SheetRecord uses the same prepared image resolver as other dossiers. Existing screenshot assets and their approved placements are reused; no new binaries.
+
+Run discovery manually from Actions or on the six-hour schedule after merge. Review the report artifact, check the exact model/variant in the image and the source/reuse basis, document the intended placement in the existing register, then stage approved images using the established media pipeline and validate the built candidate. Live-provider-only records and non-filename-matching screenshots require additional discovery adapters; no complete-coverage claim is made.
