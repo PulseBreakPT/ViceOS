@@ -1,0 +1,2965 @@
+{
+  "date": "2026-12-15",
+  "scope": "Committed backend/content/records JSON files; exact category/slug filename match only. Existing card assignments excluded, other existing photos not checked. Pending visual, provenance and reuse review.",
+  "sources": [
+    {
+      "repo": "xpbeats00-sudo/gta6-hq",
+      "revision": "4bf525f4cf429000e12a273f7534f106706b4663"
+    },
+    {
+      "repo": "fbritoferreira/gta6",
+      "revision": "81bd7d385150eec66f64c527dbab54083966c7e8"
+    },
+    {
+      "repo": "darpanarora82/gta6-tracker",
+      "revision": "4c6ed180b5d46c849037698dc97cfaa679ea3a71"
+    }
+  ],
+  "categories": {
+    "accessories": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "activities": {
+      "records": 27,
+      "existing_card_assignments": 1,
+      "exact_candidate_records": 1
+    },
+    "animals": {
+      "records": 16,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "brands": {
+      "records": 6,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "bugs": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "builds": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "businesses": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "challenges": {
+      "records": 11,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "characters": {
+      "records": 70,
+      "existing_card_assignments": 11,
+      "exact_candidate_records": 29
+    },
+    "cheats": {
+      "records": 6,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "clothes": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "clothing": {
+      "records": 2,
+      "existing_card_assignments": 1,
+      "exact_candidate_records": 0
+    },
+    "collectibles": {
+      "records": 8,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "creators": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "factions": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "fixes": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "gangs": {
+      "records": 3,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "guides-controls": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "guides-gear": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "guides-nightclubs": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "guides-phone-apps": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "guides": {
+      "records": 2,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "hairstyles": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "labels": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "landmarks": {
+      "records": 7,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "locations-counties": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "locations": {
+      "records": 7,
+      "existing_card_assignments": 6,
+      "exact_candidate_records": 0
+    },
+    "makeup": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "missions": {
+      "records": 14,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 9
+    },
+    "news-community": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "news-rumours": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "news": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "organizations": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "outfits": {
+      "records": 4,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "patches": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "properties": {
+      "records": 2,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "radio": {
+      "records": 7,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "records": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "reviews": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "robberies": {
+      "records": 2,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "sales": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "secrets": {
+      "records": 6,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "shops": {
+      "records": 10,
+      "existing_card_assignments": 4,
+      "exact_candidate_records": 0
+    },
+    "story-endings": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "story-epilogues": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "story-relationships": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "tattoos": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "trophies": {
+      "records": 14,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 14
+    },
+    "updates": {
+      "records": 1,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 0
+    },
+    "vehicles": {
+      "records": 122,
+      "existing_card_assignments": 13,
+      "exact_candidate_records": 97
+    },
+    "weapons": {
+      "records": 6,
+      "existing_card_assignments": 0,
+      "exact_candidate_records": 6
+    }
+  },
+  "candidates": [
+    {
+      "category": "activities",
+      "slug": "meditation",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/activities/meditation.jpg",
+          "blob": "eab0d42f9e3cae08e9b56220ffa6ae88ee064c2f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/activities/meditation.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "abe-gonzalez",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/abe-gonzalez.jpg",
+          "blob": "771b90ac01f0992b874f4f7b9140541432e84048",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/abe-gonzalez.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "arnold",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/arnold.jpg",
+          "blob": "85538ef3f1c312b8ffb88fa372b77b99ccb2de70",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/arnold.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "bret-vogel",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/bret-vogel.jpg",
+          "blob": "b8ac2efb669c6618cc59a6e2138044fa4acf65d4",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/bret-vogel.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "cesar-navarro",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/cesar-navarro.jpg",
+          "blob": "5b8b0cc698fe79c4d33c70bf2a142234d922b091",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/cesar-navarro.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "dardan",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/dardan.jpg",
+          "blob": "ddead06adbc72768483d3592889f2d74222f1857",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/dardan.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "dr-merle",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/dr-merle.jpg",
+          "blob": "cb18c757666940574e0af1a6c2721e4fbd503ed9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/dr-merle.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "dwnply",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/dwnply.jpg",
+          "blob": "433f8d5e4fdc6f74df2ae708724d42fc1b6e90bf",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/dwnply.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "felipe",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/felipe.jpg",
+          "blob": "ef70b17512d67e5de63c98ea9ffd2426f3f69851",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/felipe.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "freddie",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/freddie.jpg",
+          "blob": "8f06239e6d216f6b11e9a08229f9a30eea32d7ba",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/freddie.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "giorgio-gallo",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/giorgio-gallo.jpg",
+          "blob": "577f7fd7719796e3f0bf216bfc0a47a5c976f6fe",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/giorgio-gallo.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "gustavo-herrera",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/gustavo-herrera.jpg",
+          "blob": "16eb576de9c6a0776d6e6d7ff465660edd41b2d8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/gustavo-herrera.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "karim",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/karim.jpg",
+          "blob": "91d41a26f3adcd8d8576831a2f7bc84ca0e02ceb",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/karim.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "kenton-rees",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/kenton-rees.jpg",
+          "blob": "0aa4d9da8f189d57b64831ccba95f964d1b39c28",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/kenton-rees.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "kirk",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/kirk.jpg",
+          "blob": "6183a1122f231e5bdb95653fa3dfca0a84e51b91",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/kirk.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "liz-jackson",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/liz-jackson.jpg",
+          "blob": "d894933360d5fde3bea0ab5ee91b31d768b18da6",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/liz-jackson.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "mandy",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/mandy.jpg",
+          "blob": "353e567dbb890cd74dfc0d0ad4d9254269ad5ebc",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/mandy.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "manuel",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/manuel.jpg",
+          "blob": "6e0456e64173ae52b62bf0cffba346163dc72300",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/manuel.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "mia-caminos",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/mia-caminos.jpg",
+          "blob": "9eb82da5fd13b55adab57468f6da9afaf65006d2",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/mia-caminos.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "nicole-park",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/nicole-park.jpg",
+          "blob": "cce2324de186111b4ecf2763e4cd2ad5a942ad40",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/nicole-park.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "papa-audacity",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/papa-audacity.jpg",
+          "blob": "d3d95f6cd75c206e94c0a050ecf27d9e4ad038d9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/papa-audacity.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "petra-navarro",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/petra-navarro.jpg",
+          "blob": "fd53e5ba3977cfb7134d77cc4d87bb8b78451953",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/petra-navarro.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "pilot-pete",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/pilot-pete.jpg",
+          "blob": "0cb3bc08cbd02be12c58d56e66989999caf3d52a",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/pilot-pete.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "raymond",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/raymond.jpg",
+          "blob": "025198998069d73d5ccfb6a21d787892db4eabdd",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/raymond.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "shayna",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/shayna.jpg",
+          "blob": "e923c87c05fca6ec922121fb0b659fbfefd86018",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/shayna.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "shirley",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/shirley.jpg",
+          "blob": "bf130d8d0154f34887af01db86b5ad33efb38b48",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/shirley.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "stefanie-gates",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/stefanie-gates.jpg",
+          "blob": "40ea7eaa2d6d6b59ddf6d318a76719343b61e073",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/stefanie-gates.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "valentina",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/valentina.jpg",
+          "blob": "2fab1a0c21d2f8f773f3bf201fef8ad5decdf44f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/valentina.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "vicki",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/vicki.jpg",
+          "blob": "bb35c44b651856a8288322bba114fa542edf37cb",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/vicki.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "characters",
+      "slug": "wyman",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/characters/wyman.jpg",
+          "blob": "a313d03cd2d53c95dd925a4077adbfa4bc81844f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/characters/wyman.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "buy-flowers",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/buy-flowers.jpg",
+          "blob": "566774c09b24eb9280d461479c41dc462ec1b6b1",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/buy-flowers.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "buy-lucia-a-necklace",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/buy-lucia-a-necklace.jpg",
+          "blob": "438b4b46804ef334116c6e438c08be51bb855af0",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/buy-lucia-a-necklace.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "fully-catered",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/fully-catered.jpg",
+          "blob": "b0d5723323c3bbdbc57debf1fe61ef3765c939c7",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/fully-catered.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "gear-up",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/gear-up.jpg",
+          "blob": "9fd978b63cf1f58338d4a4dab407b4470775c4b0",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/gear-up.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "gone-fishing",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/gone-fishing.jpg",
+          "blob": "a905cbe8147ed25ed83eee6442edaf5ccfe501d4",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/gone-fishing.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "headliners",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/headliners.jpg",
+          "blob": "ac1a8d0cc412e49cb6ad4f19204f54224c27f85c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/headliners.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "power-play",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/power-play.jpg",
+          "blob": "98067b0f89e969d8c2d959b1da0c31bbcb38d1e6",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/power-play.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "prologue",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/prologue.jpg",
+          "blob": "f58e20cdc1b2aae1192bc5555d8e90629d9df96e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/prologue.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "missions",
+      "slug": "the-cartel-heist",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/missions/the-cartel-heist.jpg",
+          "blob": "96cceb82cfaa0cface83de97053c063136f1569d",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/missions/the-cartel-heist.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "a-long-road",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/a-long-road.png",
+          "blob": "e28ffd22ef15b3bbf21145cacb0669c118cebc74",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/a-long-road.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "cunning-stunts",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/cunning-stunts.png",
+          "blob": "3df2406580120482b2c849720a70d964ff0da16d",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/cunning-stunts.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "dont-touch-my-deck",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/dont-touch-my-deck.png",
+          "blob": "14b15b084884c62b88c5f50fb83fbf22c42655a1",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/dont-touch-my-deck.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "earn-cash-not-kudos",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/earn-cash-not-kudos.png",
+          "blob": "df7ffc62c7e8d6903bac7743656d0caec6dfbd87",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/earn-cash-not-kudos.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "little-boxes",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/little-boxes.png",
+          "blob": "152946d6b3e9d208339969359f3002a9aa8195f2",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/little-boxes.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "one-last-thing",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/one-last-thing.png",
+          "blob": "ac35285fbd9f27042ed0042f64dfda5b4b58fa97",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/one-last-thing.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "positive-mental-attitude",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/positive-mental-attitude.png",
+          "blob": "b768177354bee8d73b54a0faac5a7ee495a4a473",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/positive-mental-attitude.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "stick-fiddler",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/stick-fiddler.png",
+          "blob": "9088002c40eae4b6332dd264f654e052c9357865",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/stick-fiddler.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "strangers-and-freaks",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/strangers-and-freaks.png",
+          "blob": "349bcb30595cd9ccc8a7d01adae7a0afaa4685e9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/strangers-and-freaks.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "the-shootist",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/the-shootist.png",
+          "blob": "5b1547644ed0c4fadec0a654588dbc15d837fd18",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/the-shootist.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "top-fun",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/top-fun.png",
+          "blob": "598fdf16e23f09ee611c25f80379dfd5ae9b3148",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/top-fun.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "vice-got-a-price",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/vice-got-a-price.png",
+          "blob": "68051f7e80c4e8fe3061189505b2c67d08414cc3",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/vice-got-a-price.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "whip-it-good",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/whip-it-good.png",
+          "blob": "e1ad9e43616f22a40a1631b1a11acb9a0c986123",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/whip-it-good.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "trophies",
+      "slug": "you-wainker",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/achievements/you-wainker.png",
+          "blob": "95b70927682ef2296b0be9e09250d2ec5e81ac1b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/achievements/you-wainker.png"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "albany-cavalcade-xl",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/albany-cavalcade-xl.jpg",
+          "blob": "5926e1ad35692513917b679435ddc504804f8526",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/albany-cavalcade-xl.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/albany-cavalcade-xl.jpg",
+          "blob": "e4e3202c8e8ae5309b27741c704551a1a55086ce",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/albany-cavalcade-xl.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "albany-hermes-50",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/albany-hermes-50.jpg",
+          "blob": "03a276cd526ef7922f12ee14f5eeb563f17cdd46",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/albany-hermes-50.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "albany-primo",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/albany-primo.jpg",
+          "blob": "538e846e243c192cb5b6f4879771a18703fa8a0f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/albany-primo.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "albany-v-str",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/albany-v-str.jpg",
+          "blob": "b72b5d37bf391135bb73cec3ac7a9fadd5c61c88",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/albany-v-str.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/albany-v-str.jpg",
+          "blob": "fd3f348ddbcc8859256756e53f732db8f2fa1bea",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/albany-v-str.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "benefactor-dubsta",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/benefactor-dubsta.jpg",
+          "blob": "68064010cdb4a75af14f5ee4a41351b7f6d95804",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/benefactor-dubsta.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/benefactor-dubsta.jpg",
+          "blob": "55ca62b373ddf7298029a4912445c6d502aae211",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/benefactor-dubsta.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "benefactor-schafter-s",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/benefactor-schafter-s.jpg",
+          "blob": "a2684e6716eb8020782b6253587b5187f3663d2c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/benefactor-schafter-s.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "benefactor-spritz",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/benefactor-spritz.jpg",
+          "blob": "6973509075c2ad9b57d1e95882a28cdf4bb4c173",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/benefactor-spritz.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "benefactor-xls",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/benefactor-xls.jpg",
+          "blob": "66a0528b06d4aaa90adf83e52c0f056d1dd6d9e6",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/benefactor-xls.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/benefactor-xls.jpg",
+          "blob": "07f09a4b73e54158fbb0143df7940ba5d4266f55",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/benefactor-xls.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bf-greta",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bf-greta.jpg",
+          "blob": "a11563ab2afaa1d610a38e1cc8919d91c9c7224e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bf-greta.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bf-greta.jpg",
+          "blob": "4619ac7c0178fd79f47d0b432f1f375a443a84b8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bf-greta.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bombora-s23-ccs",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bombora-s23-ccs.jpg",
+          "blob": "aeac5c5d7b8611a6b1dcd9fb5b778918c867d959",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bombora-s23-ccs.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bombora-s23-ccs.jpg",
+          "blob": "dc90d97c03176b6642ab49ae4ed815b45cfbab43",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bombora-s23-ccs.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-banshee",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-banshee.jpg",
+          "blob": "2da0c9029b74f28b762c87a46c6797d9735576c1",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-banshee.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-bison-1800",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-bison-1800.png",
+          "blob": "1dd645f47e1ec29ba3518f9cf030081201ef66b4",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-bison-1800.png"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-bison-1800.jpg",
+          "blob": "7b0867f8c12f123d8054c2a423ad8f3df931d2d9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-bison-1800.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-bison-3800",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-bison-3800.jpg",
+          "blob": "36bb25c21da2192612ba419577abfc83ebb82670",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-bison-3800.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-bison-3800.jpg",
+          "blob": "63a57f792da2ae5f643bec77bde1f77eea4696a9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-bison-3800.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-bison",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-bison.jpg",
+          "blob": "58c3f30173b13795a9a119707fb994935b275b81",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-bison.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-bison.jpg",
+          "blob": "082eda7017fc47f23b03a027deb77f6b6f621a88",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-bison.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-bogan",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-bogan.jpg",
+          "blob": "52e3215eeaa658c059d638983f7f2c3ed032bb3f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-bogan.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-bogan.jpg",
+          "blob": "eae9c5e96acbd531de68a83d3a50cf2311862d1e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-bogan.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-buffalo-07",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-buffalo-07.jpg",
+          "blob": "ff75169f8404590d3decdaaff74ac26139e54fda",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-buffalo-07.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-buffalo-07.jpg",
+          "blob": "23f4bd0378e899a9f10aa1924cc84c248f4f47fc",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-buffalo-07.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-buffalo-19",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-buffalo-19.jpg",
+          "blob": "f4894e87f8599f12bcccc75d2a38233d372dc986",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-buffalo-19.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-buffalo-19.jpg",
+          "blob": "b6800151c4244e36680a2414d46be1b7f06b71ab",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-buffalo-19.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-dorado",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-dorado.jpg",
+          "blob": "99e85f20519bc84ead96eac05ec292296fb25497",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-dorado.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-gauntlet-hellfire",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-gauntlet-hellfire.jpg",
+          "blob": "7d964da3969531a4280860f92366540c4807c25e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-gauntlet-hellfire.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-gauntlet-hellfire.jpg",
+          "blob": "57a50fab849e01ad1b14cfd339c79da5e23940ee",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-gauntlet-hellfire.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-gresley-xt",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-gresley-xt.jpg",
+          "blob": "a2f3a024a813a0b5e876f31564b82066a7f42442",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-gresley-xt.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "bravado-sojourn",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/bravado-sojourn.jpg",
+          "blob": "ec1135443ced7fb16fae315c664e3c3116b16c3c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/bravado-sojourn.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/bravado-sojourn.jpg",
+          "blob": "41af329a508ef9a3edfff2bcb9f0c7b825f01773",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/bravado-sojourn.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "brute-boxville",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/brute-boxville.jpg",
+          "blob": "18463e94362f3d898f687c1bce7901af51e0ec5c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/brute-boxville.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "buckingham-valkyrie",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/buckingham-valkyrie.jpg",
+          "blob": "c0a86afcb4a9323a668e0ff168fc02f61c67e16b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/buckingham-valkyrie.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/buckingham-valkyrie.jpg",
+          "blob": "b5ae5258c9cc3bffba63eebfb8fe1c8595be1d70",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/buckingham-valkyrie.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "buckingham-volatus",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/buckingham-volatus.jpg",
+          "blob": "4c5ad1f4d76576d4ebc3d10df4ef92305ff60119",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/buckingham-volatus.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/buckingham-volatus.jpg",
+          "blob": "e6d3bbf9a31c17c86cae57e219b160ae88c07f5c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/buckingham-volatus.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "calder-cb69",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/calder-cb69.jpg",
+          "blob": "b9107211ab4a212ec28c496a81d5efc6a8d68950",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/calder-cb69.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "calder-dibnah",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/calder-dibnah.jpg",
+          "blob": "0e03cfa9f0ea032d20b5c2d0ab0a75a29021a7b5",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/calder-dibnah.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "calder-torlan",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/calder-torlan.jpg",
+          "blob": "776d367a6dd8abb06c023e7fc779c293b555111e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/calder-torlan.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/calder-torlan.jpg",
+          "blob": "bc922804049477217c6a34b032eea7ff174e37c0",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/calder-torlan.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "calder-yakuruna",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/calder-yakuruna.jpg",
+          "blob": "c7bdc71a497b1bcc0de6b559f371850e1c8f1210",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/calder-yakuruna.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/calder-yakuruna.jpg",
+          "blob": "e8d6e12e802f83197f57510a2cd2fc1e1f11ef97",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/calder-yakuruna.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "canis-kamacho",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/canis-kamacho.jpg",
+          "blob": "ad55f2073f31039ce5581f888b238061b6f98066",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/canis-kamacho.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/canis-kamacho.jpg",
+          "blob": "52da81d34ef94a429fb5ab3ccbfdb0cb9245b89d",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/canis-kamacho.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "canis-mesa",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/canis-mesa.jpg",
+          "blob": "eab41dc753c6661ab8068831c24759d104549641",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/canis-mesa.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/canis-mesa.jpg",
+          "blob": "390a94ad63161a73fd99ecf3f800f2e42f7061b6",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/canis-mesa.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "coil-raiden",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/coil-raiden.jpg",
+          "blob": "1545cb430d2672242e6860446ea788d8807ced14",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/coil-raiden.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/coil-raiden.jpg",
+          "blob": "76f4f2695806068f33ae87c284e81dcfcf6581d5",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/coil-raiden.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "declasse-akane",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/declasse-akane.jpg",
+          "blob": "6c4460e21aba8a3ea1534610f1426708eb79ab0f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/declasse-akane.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/declasse-akane.jpg",
+          "blob": "f4d505af3cfd0bcebe973c0ab8b7f0bfa33b503b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/declasse-akane.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "declasse-d7700",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/declasse-d7700.jpg",
+          "blob": "1c4cd0cf9418e2779a31a6798eb5a0ce4c64bdbd",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/declasse-d7700.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/declasse-d7700.jpg",
+          "blob": "0516bef336bd3c41e7d0f2e56c45e434f3f4476b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/declasse-d7700.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "declasse-impaler-20",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/declasse-impaler-20.jpg",
+          "blob": "19a7ea4fbbd04fe070a051940e7b521f8926e784",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/declasse-impaler-20.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/declasse-impaler-20.jpg",
+          "blob": "8fcf9257264280a234984cd933ddb250f2478e66",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/declasse-impaler-20.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "declasse-impaler-80",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/declasse-impaler-80.jpg",
+          "blob": "7b27004fde251e28458233463bfc152bd86c46e9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/declasse-impaler-80.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/declasse-impaler-80.jpg",
+          "blob": "f303772a555556a45d10006fb9ae4de653d94279",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/declasse-impaler-80.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "declasse-vigero-zx-convertible",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/declasse-vigero-zx-convertible.jpg",
+          "blob": "35af0a15157f2b63625082cd48b945cbcaa84ba4",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/declasse-vigero-zx-convertible.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/declasse-vigero-zx-convertible.jpg",
+          "blob": "99c63d9c1c6f692ecb8c7e370d7a8f8fd5b7215a",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/declasse-vigero-zx-convertible.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "declasse-yosemite-1500",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/declasse-yosemite-1500.jpg",
+          "blob": "f1753139e104c151b3f3f799a0bf215225adbb86",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/declasse-yosemite-1500.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/declasse-yosemite-1500.jpg",
+          "blob": "7004a4012df4de5061aa8cacb9c93efccad3d7cb",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/declasse-yosemite-1500.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "del-perro-erode",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/del-perro-erode.jpg",
+          "blob": "4f6535a0e70da9448f23d62d40cada912cc927b8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/del-perro-erode.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "dingus-garda",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/dingus-garda.jpg",
+          "blob": "192a336196922bbc9eae392c26f37e28c119f8c4",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/dingus-garda.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "dingus-nepa",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/dingus-nepa.jpg",
+          "blob": "ffa0d41aa5ad9f414d628459878571cc5f965c6f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/dingus-nepa.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "dinka-chavos-xs",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/dinka-chavos-xs.jpg",
+          "blob": "e025b5801e18b12398e80d8c96e0adf578b3bf58",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/dinka-chavos-xs.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/dinka-chavos-xs.jpg",
+          "blob": "c4d05d6bd6a2596c849aa4446b1aadf7f1ce3d67",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/dinka-chavos-xs.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "dinka-double-t",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/dinka-double-t.jpg",
+          "blob": "0224187ebe63911b27814ffaed6665c774f26a39",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/dinka-double-t.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/dinka-double-t.jpg",
+          "blob": "6f4892e3989f582b21e2e950a163e411e881f8a9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/dinka-double-t.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "dinka-sugoi",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/dinka-sugoi.jpg",
+          "blob": "add9dc5c849d457e8035ed4f44cd1e9265a9588b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/dinka-sugoi.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/dinka-sugoi.jpg",
+          "blob": "e5a10a95deff10725dfe515214607c40545f220e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/dinka-sugoi.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "dinka-verus",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/dinka-verus.jpg",
+          "blob": "0f0e3ebd6ad47a1e7f4a9adf3b1f7ad13f88ab32",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/dinka-verus.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "dundreary-landstalker-xl",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/dundreary-landstalker-xl.jpg",
+          "blob": "d79ee55c252b9f0b861a12093299c7b9fe7d397f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/dundreary-landstalker-xl.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/dundreary-landstalker-xl.jpg",
+          "blob": "07451aec55134ec3dcbdfac3a7b044f4fb50face",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/dundreary-landstalker-xl.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "emperor-vectre",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/emperor-vectre.jpg",
+          "blob": "9ebb2fd56dc9af55b6cb6b9f32caebb72272db12",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/emperor-vectre.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "fathom-fr36",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/fathom-fr36.jpg",
+          "blob": "6ae9bd2bc87cbadab10af5ce2891870c653a41d5",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/fathom-fr36.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/fathom-fr36.jpg",
+          "blob": "67cf624e46e6a5b497941bd3c6e5c35a0d48d8a5",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/fathom-fr36.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "gallivanter-baller-st-d",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/gallivanter-baller-st-d.jpg",
+          "blob": "d57de706e22bf9baedcccd37b34205b2c11b9ff5",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/gallivanter-baller-st-d.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/gallivanter-baller-st-d.jpg",
+          "blob": "22a3352f6c4e0af9f53adc67e3be24f5e953532c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/gallivanter-baller-st-d.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "grotti-carbonizzare",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/grotti-carbonizzare.jpg",
+          "blob": "3a53c79a34c164d13df567a80a429c18cfb0f723",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/grotti-carbonizzare.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "grotti-itali-rsx",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/grotti-itali-rsx.jpg",
+          "blob": "268292e961281569656c64a32b7dbc6e26b16380",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/grotti-itali-rsx.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/grotti-itali-rsx.jpg",
+          "blob": "0930e95adf5b1d695b8b98be5cd15aaa64576908",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/grotti-itali-rsx.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "hauners-rhino-tank",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/hauners-rhino-tank.jpg",
+          "blob": "52ca62395cdd8cae091a4e9b4fd3d987ace241f7",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/hauners-rhino-tank.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/hauners-rhino-tank.jpg",
+          "blob": "efbb5699ce5bfc24ce9513e2899dc83d16f376a2",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/hauners-rhino-tank.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "hulls-sea-enchantress",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/hulls-sea-enchantress.jpg",
+          "blob": "20d7c97c42f50fe88a55ec60fa7e71cfc2423dd0",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/hulls-sea-enchantress.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/hulls-sea-enchantress.jpg",
+          "blob": "eb0b17cf44f067eddf4b8e218f1efa70439f44f9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/hulls-sea-enchantress.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "hvy-bulldozer",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/hvy-bulldozer.jpg",
+          "blob": "aefddc1fb0018f817a54e0c9d357d1d39793e8ea",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/hvy-bulldozer.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/hvy-bulldozer.jpg",
+          "blob": "b4049b6148d3d616b446a74e41566a6523e978a2",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/hvy-bulldozer.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "karin-allander",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/karin-allander.jpg",
+          "blob": "c86c47886e796719e591210dbd6e5f9a0131a66b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/karin-allander.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/karin-allander.jpg",
+          "blob": "b3cfb47315aa24c69e2a3244257417f02d2f48b1",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/karin-allander.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "karin-asterope-gz",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/karin-asterope-gz.png",
+          "blob": "0caa5de1c943e469ff0c9f61e9a484c3a4c85694",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/karin-asterope-gz.png"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/karin-asterope-gz.jpg",
+          "blob": "9e8da6dc3897b92f694c4fdcb1ef5b87cace7960",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/karin-asterope-gz.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "karin-intruder",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/karin-intruder.jpg",
+          "blob": "29356c5e93729f4d74e52caac9488a8d0a22c0c3",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/karin-intruder.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/karin-intruder.jpg",
+          "blob": "e500668315e1787545a7119b0c98a4f411d77d52",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/karin-intruder.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "karin-vivanite",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/karin-vivanite.jpg",
+          "blob": "514eab549215b26f1dd8aff6c0314168684fd1c7",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/karin-vivanite.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/karin-vivanite.jpg",
+          "blob": "643a5185012fc359286dfd264161b665d8902e50",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/karin-vivanite.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "maibatsu-boomazoom",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/maibatsu-boomazoom.jpg",
+          "blob": "74393e96c7ea7d85bbd6252f6aec44dbf41fa6e7",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/maibatsu-boomazoom.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/maibatsu-boomazoom.jpg",
+          "blob": "0dfdbf6d7fe375e963744366a7be52b5a12a012e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/maibatsu-boomazoom.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "maibatsu-manchez",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/maibatsu-manchez.jpg",
+          "blob": "06e0e225d4f513fe683032cad6fb150fff5068dc",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/maibatsu-manchez.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/maibatsu-manchez.jpg",
+          "blob": "1603f382a63f845a71ed67199639ff7f848c4245",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/maibatsu-manchez.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "maibatsu-penumbra",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/maibatsu-penumbra.jpg",
+          "blob": "95aadbf1a6705995b403bab2db5e2de021d52c3e",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/maibatsu-penumbra.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/maibatsu-penumbra.jpg",
+          "blob": "6da10999f79e4b0404beae68825471f91d27a925",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/maibatsu-penumbra.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "maibatsu-sanchez",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/maibatsu-sanchez.jpg",
+          "blob": "35cd1c5248e4e217fe53a19980f31722e063f331",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/maibatsu-sanchez.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/maibatsu-sanchez.jpg",
+          "blob": "c4821d4e9d4b603bd11d90a1fde953df7e511cdd",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/maibatsu-sanchez.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "mer-can-blast",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/mer-can-blast.jpg",
+          "blob": "40e47eb72cbd62f57f8dee1d595c6f0dd5c3f1bf",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/mer-can-blast.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "nagasaki-carbon-rs",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/nagasaki-carbon-rs.jpg",
+          "blob": "d9469cf2408609cfa37869bf9a02ac70deea4938",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/nagasaki-carbon-rs.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/nagasaki-carbon-rs.jpg",
+          "blob": "4b196f280a934f2517e6796def9f4bb69abf7eee",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/nagasaki-carbon-rs.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "nagasaki-nimbe",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/nagasaki-nimbe.jpg",
+          "blob": "9c08b2a33baa546cbb844be7397ec88aa415c6d5",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/nagasaki-nimbe.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/nagasaki-nimbe.jpg",
+          "blob": "d92f5218e5fa03a7390b7b566131411f9d3467ca",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/nagasaki-nimbe.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "nagasaki-street-blazer",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/nagasaki-street-blazer.jpg",
+          "blob": "b51b3790ac4b5cc2c137de15df752544461ed5d8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/nagasaki-street-blazer.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "obey-8f-drafter",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/obey-8f-drafter.jpg",
+          "blob": "8a4a985c1c2fae7992a928311480d868347c7afb",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/obey-8f-drafter.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "obey-animus",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/obey-animus.jpg",
+          "blob": "aba738ebdf657be664d528e368d2cfbaec929289",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/obey-animus.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/obey-animus.jpg",
+          "blob": "a3b35672d8dfb91f8ab0c265d1908de46a154c19",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/obey-animus.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "obey-tailgater-s",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/obey-tailgater-s.jpg",
+          "blob": "9f17f5162faccb15e57826352c7a1321d3b73c86",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/obey-tailgater-s.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/obey-tailgater-s.jpg",
+          "blob": "aa8689a6847f711de4cf5b3f390e8a065fbffb42",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/obey-tailgater-s.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "pegassi-tempesta",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/pegassi-tempesta.jpg",
+          "blob": "565dd8d16da2d875d860b298e08565324a5c25e8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/pegassi-tempesta.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/pegassi-tempesta.jpg",
+          "blob": "a6b79c64c3e768baa4bea2e8e3743590c8f384e9",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/pegassi-tempesta.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "pegassi-toros",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/pegassi-toros.jpg",
+          "blob": "775dbb83cd3c41a0f0c08c4cdd98f1c986d6d231",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/pegassi-toros.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "pegassi-vitello",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/pegassi-vitello.jpg",
+          "blob": "c258a75b7ed8f4c251a73fd654aa84620272ca11",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/pegassi-vitello.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/pegassi-vitello.jpg",
+          "blob": "68f659dedd4155ed676d6113983da3e4a3f142f1",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/pegassi-vitello.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "pfister-astron",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/pfister-astron.jpg",
+          "blob": "43d6646744e419abfeb06ff33a356a0211295a9d",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/pfister-astron.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "pfister-comet-s2",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/pfister-comet-s2.jpg",
+          "blob": "899f21f7ec36cffbc3dc1498a0a67e41f4c46109",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/pfister-comet-s2.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/pfister-comet-s2.jpg",
+          "blob": "cff2601797b80b0a25b904542aa25dbad8a9b834",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/pfister-comet-s2.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "pfister-growler",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/pfister-growler.jpg",
+          "blob": "ed316484d2782a6945a610861f2934fd6a8a22a5",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/pfister-growler.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "pfister-neon",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/pfister-neon.jpg",
+          "blob": "aded2bd0f856e3dd58d8dfe86587a9d0c0a9ee57",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/pfister-neon.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "progen-emerus",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/progen-emerus.jpg",
+          "blob": "48f8b46a37258ed10cd9f04a21d7c9b7afcdd006",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/progen-emerus.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/progen-emerus.jpg",
+          "blob": "4a46907f96ac2f588cefe19c6d967a5749a75e77",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/progen-emerus.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "taci-ragno",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/taci-ragno.jpg",
+          "blob": "85b1770ef450a20b12a9d2ea167e4ab51dcecb85",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/taci-ragno.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "ubermacht-apoc",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/ubermacht-apoc.jpg",
+          "blob": "ad9f9ccb6df3e623f4ffe09e51a7efe11eae9c10",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/ubermacht-apoc.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/ubermacht-apoc.jpg",
+          "blob": "08c982cef7ad953ae7bf397aa98417a95314fc4c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/ubermacht-apoc.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "ubermacht-cypher",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/ubermacht-cypher.jpg",
+          "blob": "5e278607920a38c3f4e96b104c70290e1570824d",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/ubermacht-cypher.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/ubermacht-cypher.jpg",
+          "blob": "2edccdd3ed63e0fcb137980f1dcb9ee17e542684",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/ubermacht-cypher.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "ubermacht-rebla-gts",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/ubermacht-rebla-gts.jpg",
+          "blob": "20e0ba8c56f2fd892d38e457e63de53315ef1b3b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/ubermacht-rebla-gts.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/ubermacht-rebla-gts.jpg",
+          "blob": "be26709ff62b87d1f3e84b59f93edd0b117b5f10",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/ubermacht-rebla-gts.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-aleutian",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-aleutian.jpg",
+          "blob": "9344622c12e6704081cd3cf610b460314fe648a2",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-aleutian.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-caracara-4x4",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-caracara-4x4.jpg",
+          "blob": "b8df45caa704afbbfa8c5025b9895218ceb30b5c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-caracara-4x4.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-caracara-4x4.jpg",
+          "blob": "7dc4d1fca31701891078f6f67d1b0d5a990943e0",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-caracara-4x4.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-dominator-asp",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-dominator-asp.jpg",
+          "blob": "6a38ac2d1af7e309672cd9002371e4872f98b052",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-dominator-asp.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-dominator-asp.jpg",
+          "blob": "b9e65d9666457476fbb798b923e971fff58b7750",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-dominator-asp.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-dominator-gt",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-dominator-gt.jpg",
+          "blob": "1b5995665c414c38be129d4e2e790fc7e818ecfc",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-dominator-gt.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-dominator-gt.jpg",
+          "blob": "3b4a90f0c8f095732bb22a671d5b6045204ed8cb",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-dominator-gt.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-dominator",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-dominator.jpg",
+          "blob": "492c43599967c90b559e987d2493b91023c86826",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-dominator.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-dominator.jpg",
+          "blob": "65bae5d0b5bf4f96b64da66848b439aa210f17d6",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-dominator.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-golfer-32",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-golfer-32.jpg",
+          "blob": "edae5647a42514d422432c39e2a3fff6b9b79fc3",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-golfer-32.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-lowline",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-lowline.jpg",
+          "blob": "50c910b7ad244be559b95f93bcf1e97feea56053",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-lowline.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-lowline.jpg",
+          "blob": "ef03c0992f9bad8cf209ec664a5db9fa582c5b91",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-lowline.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-montagne-pickup",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-montagne-pickup.jpg",
+          "blob": "e6c931ab23a0f528963ec82c9e654fb0009414db",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-montagne-pickup.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-montagne-pickup.jpg",
+          "blob": "eae0b44d2fff655ad2f43a978ed62eecf5947b2a",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-montagne-pickup.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-montagne-xl",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-montagne-xl.jpg",
+          "blob": "4b86080d927e9f23bf0ef4be42f3fb09589f8e2b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-montagne-xl.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-montagne-xl.jpg",
+          "blob": "e7322f6931fd73deb6e2979f926b40f201447e9f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-montagne-xl.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-montagne",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-montagne.jpg",
+          "blob": "ba3b26d75661fe159855856ff1d284f454ceb8ea",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-montagne.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-montagne.jpg",
+          "blob": "2854a5264e53dbd68457e4c4471e2415f04e3d11",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-montagne.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-reclaimer",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-reclaimer.jpg",
+          "blob": "4ecd061d0cd512c48906554e4b4668735e25de18",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-reclaimer.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-reclaimer.jpg",
+          "blob": "14512e2b281484858c554226790093b37499e8de",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-reclaimer.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-sandking-xl",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-sandking-xl.jpg",
+          "blob": "157c7045ef2771d1b6f261b7c961647d459fa1c8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-sandking-xl.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-sandking-xt",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-sandking-xt.jpg",
+          "blob": "e81f981956273cf51ac26dd820562c50d9cd584c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-sandking-xt.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-sandking-xt.jpg",
+          "blob": "90dd2dcbe2ae8f398d1cf0d382d00f0f67f0bd6d",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-sandking-xt.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-speedo",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/menu/vapid-speedo.jpg",
+          "blob": "d820429797bb7617fa03d956838028a622d5cea1",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/menu/vapid-speedo.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-speedo.jpg",
+          "blob": "415efecf85bec0cc9bc9750b0656a3d20796af91",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-speedo.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "vapid-stanier-g2",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/vapid-stanier-g2.jpg",
+          "blob": "2d8bcd1304c6762128b5841b5451e6673b162d6b",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/vapid-stanier-g2.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "western-zombie-bobber",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/western-zombie-bobber.jpg",
+          "blob": "9c404ac42af649c763f45daabc11f7b9f02cc966",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/western-zombie-bobber.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "vehicles",
+      "slug": "willard-transient",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/vehicles/willard-transient.jpg",
+          "blob": "814d0c6a42702ad900c55e76ef1dbf6665db508f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/vehicles/willard-transient.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "weapons",
+      "slug": "adb-fra",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/adb-fra.jpg",
+          "blob": "fc5e4608f7456ce911818fd208c83b351cb0142c",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/adb-fra.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/gtabase/adb-fra.jpg",
+          "blob": "1606eeba53d4bbdd75bcd9a860589c72845ec0d8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/gtabase/adb-fra.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "weapons",
+      "slug": "adb-m350",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/adb-m350.jpg",
+          "blob": "0e3e218463f1589e4f6dac26b7841f67b5515814",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/adb-m350.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/gtabase/adb-m350.jpg",
+          "blob": "587ad805a107f9dd6a97e17c47ff21c0966333e8",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/gtabase/adb-m350.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "weapons",
+      "slug": "adb-pd-90",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/adb-pd-90.jpg",
+          "blob": "e4af434e1f5e1ce9fb78afeee998dfc0ba9c415f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/adb-pd-90.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/gtabase/adb-pd-90.jpg",
+          "blob": "3dfaa3466c7187321d1928d5009a434efb5b4e52",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/gtabase/adb-pd-90.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "weapons",
+      "slug": "assassin-nipper-38",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/assassin-nipper-38.jpg",
+          "blob": "daec0bce16526c7447b8de4bd9ad0addb03d927a",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/assassin-nipper-38.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/gtabase/assassin-nipper-38.jpg",
+          "blob": "fd9fb0686060e6cc897d534da398aa2fb02d4213",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/gtabase/assassin-nipper-38.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "weapons",
+      "slug": "backdoor-hobo",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/gtabase/backdoor-hobo.jpg",
+          "blob": "73c5bc547dd79d5996e73a0c72cdafbec19b9d3f",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/gtabase/backdoor-hobo.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    },
+    {
+      "category": "weapons",
+      "slug": "bzi-vatra",
+      "candidates": [
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/bzi-vatra.jpg",
+          "blob": "d22af4685c2c132a50da4f89cfb133b101c87174",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/bzi-vatra.jpg"
+        },
+        {
+          "repo": "xpbeats00-sudo/gta6-hq",
+          "revision": "4bf525f4cf429000e12a273f7534f106706b4663",
+          "path": "images/weapons/gtabase/bzi-vatra.jpg",
+          "blob": "81897300a9d7a18ebb6dd1449bca6b1dc43e2168",
+          "url": "https://github.com/xpbeats00-sudo/gta6-hq/blob/4bf525f4cf429000e12a273f7534f106706b4663/images/weapons/gtabase/bzi-vatra.jpg"
+        }
+      ],
+      "status": "pending visual identity, existing media and reuse review"
+    }
+  ]
+}
