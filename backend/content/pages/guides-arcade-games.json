@@ -58,10 +58,39 @@
       ]
     },
     {
+      "heading": "Time Jackers Rewind: watch the exit timer",
+      "status": "community",
+      "body": [
+        "The bar in the upper-left is the time left to reach the next exit, not a score bonus. If the run ends while you still have health, try moving on sooner rather than clearing the whole room.",
+        "If time remains when you lose the run, look at health, ammunition and the pickup route instead. Check the Controls panel for chrono-power before the next attempt so you know how to use it when the way forward is blocked."
+      ],
+      "links": [
+        [
+          "The Click · Time Jackers Rewind controls and timer",
+          "https://www.theclick.gg/gta-6-how-to-play-time-jackers-rewind/"
+        ]
+      ]
+    },
+    {
+      "heading": "Tenebrae Lux: compare clues from your own run",
+      "status": "community",
+      "body": [
+        "If a walkthrough’s numbers do not work in your run, do not assume the JoySystem is broken. The bunker puzzle’s combination varies. Record what you see and hear on your first visit, then compare the changes on later visits and keep them tied to their calendar dates.",
+        "Use another player’s walkthrough to check the method, not to copy their answer. The linked walkthrough shows solutions and endings; skip it if you want to solve the puzzles yourself."
+      ],
+      "links": [
+        [
+          "Push Square · Tenebrae Lux walkthrough (puzzle and ending spoilers)",
+          "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions"
+        ]
+      ]
+    },
+    {
       "heading": "Find the cabinet outside Bargain World",
       "status": "community",
       "body": [
-        "Bang For Your Buck is the cabinet game, not a fourth JoySystem menu entry. In Port Gellhorn, use the machine on the pavement outside Bargain World, near the shop display. The map link opens that cabinet, not the clothing store or a nearby pool table."
+        "Bang For Your Buck is the cabinet game, not a fourth JoySystem menu entry. In Port Gellhorn, use the machine on the pavement outside Bargain World, near the shop display. The map link opens that cabinet, not the clothing store or a nearby pool table.",
+        "Already in Southside? Gator Plaza has both titles side by side under the outdoor stairs beside Peter’s Sports Bar. Read the start prompt before playing. Bang For Your Buck is another place to start the same game; Street Trash 3: Dezombifier is the same title as the one at home, not a fifth checklist game."
       ],
       "links": [
         [
@@ -71,6 +100,18 @@
         [
           "PowerPyx: cabinet location",
           "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+        ],
+        [
+          "Gator Plaza: Bang For Your Buck",
+          "/map?pin=arcade-024"
+        ],
+        [
+          "Gator Plaza: Street Trash 3",
+          "/map?pin=arcade-025"
+        ],
+        [
+          "AllThingsHow: photographed Gator Plaza cabinet pair",
+          "https://allthings.how/gta-6-bang-for-your-buck-arcade/"
         ]
       ]
     },

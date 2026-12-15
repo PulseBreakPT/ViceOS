@@ -44,8 +44,12 @@ def load(base=None):
     github_overlay(out, base)
     from location_visit_editorial import overlay as location_visit_overlay
     location_visit_overlay(out, base)
+    from venue_visit_notes import append_venue_notes
+    append_venue_notes(out, base)
     from observed_field_notes import overlay as field_notes_overlay
     field_notes_overlay(out, base)
+    from mall_visit_notes import append_visit_notes
+    append_visit_notes(out, base)
     return out
 
 

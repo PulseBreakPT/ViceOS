@@ -57,3 +57,56 @@ class BusinessObservationTests(unittest.TestCase):
         previous = deepcopy(dossiers)
         add_business_editorial(dossiers)
         self.assertEqual(dossiers, previous)
+
+    def test_pool_venues_add_six_exact_notes_without_copying_other_records(self):
+        from business_observations import POOL_SOURCE, POOL_VENUES, add_pool_venue_editorial
+        base, _, _, _ = catalog.base_entities(include_legacy=False)
+        docs = records.load(base)
+        before = deepcopy(docs)
+        changed = add_pool_venue_editorial(docs)
+        self.assertEqual(changed, {("businesses", slug) for slug in POOL_VENUES})
+        self.assertEqual(len(changed), 6)
+        self.assertEqual(changed, {key for key, entry in docs.items() if entry != before[key]})
+        for key in changed:
+            section = docs[key]["sections"][-1]
+            self.assertEqual(docs[key]["sections"][:-1], before[key]["sections"])
+            self.assertEqual(section["blocks"][0]["claim_source"]["url"], POOL_SOURCE)
+            self.assertEqual(docs[key]["sources"][:-1], before[key]["sources"])
+        self.assertFalse(add_pool_venue_editorial(docs))
+
+    def test_pool_venue_identity_failure_is_atomic(self):
+        from business_observations import add_pool_venue_editorial
+        base, _, _, _ = catalog.base_entities(include_legacy=False)
+        docs = records.load(base)
+        docs[("businesses", "kowaachobee-cafe-bar-cafe-takeout-014")]["name"] = "Unrelated venue"
+        before = deepcopy(docs)
+        with self.assertRaises(ValueError):
+            add_pool_venue_editorial(docs)
+        self.assertEqual(docs, before)
+
+    def test_thirsty_wolf_reuses_existing_catalogue_entry_and_pin_pair(self):
+        from business_observations import stage_thirsty_wolf_reference
+        base, pins, _, _ = catalog.base_entities(include_legacy=False)
+        docs = records.load(base)
+        key = ("businesses", "the-thirsty-wolf-bar-110")
+        # The display exporter excludes upstream-primary articles before staging
+        # this independent article. It does not import the upstream article text.
+        legacy = docs.get(key)
+        if legacy:
+            self.assertTrue(legacy["source"]["url"].startswith("https://gtatown.com/"))
+            self.assertFalse(stage_thirsty_wolf_reference(docs, base, pins))
+            self.assertIs(docs.pop(key), legacy)
+        old_keys = set(docs)
+        self.assertTrue(stage_thirsty_wolf_reference(docs, base, pins))
+        new = docs[key]
+        self.assertFalse(new["catalogue_promote"])
+        self.assertEqual(docs.keys() - {key}, old_keys)
+        self.assertEqual([x["map_pin"] for x in new["sections"][0]["blocks"][1]["items"]], ["pool-004", "bar-110"])
+        self.assertFalse(stage_thirsty_wolf_reference(docs, base, pins))
+        self.assertIs(docs[key], new)
+        broken = deepcopy(pins)
+        next(p for p in broken if p["id"]=="pool-004")["name"] = "Unrelated opponent"
+        empty = {}
+        with self.assertRaises(ValueError):
+            stage_thirsty_wolf_reference(empty, base, broken)
+        self.assertEqual(empty, {})

@@ -48,6 +48,30 @@
       "title": "Two markers, one shared reference frame",
       "body": "The northern and southern community markers currently use a byte-identical image with Atlantic Spadefish on its catch HUD. It confirms the label in that example, not that the fish was captured at both mapped coordinates. Use Cal’s own active objective marker if you are following the dare.",
       "evidence": "asset"
+    },
+    {
+      "id": "animals/florida-gar-fish",
+      "title": "Look for Leonida Gar in Fishing Progress",
+      "body": "The map labels this point Florida Gar, but PowerPyx lists Leonida Gar in the game’s Fishing Progress roster. Check that name after a catch if you are tracking completion; do not set aside two checklist slots on the strength of the map label. The roster does not verify a catch at this waypoint.",
+      "evidence": "gar-roster"
+    },
+    {
+      "id": "animals/channel-catfish-fish",
+      "title": "Beat the catfish weight, not just the species log",
+      "body": "The recorded Buckskin Swamp challenge asks for more than 6 lb 2 oz (2.8 kg in the metric display). Fish the active freshwater circle; even the right species may only offer release if it falls short. Compare the catch card with Cal’s text and send a photo before releasing a qualifying fish.",
+      "evidence": "cal-record"
+    },
+    {
+      "id": "animals/permit-fish",
+      "title": "Use Cal’s Catalan Key circle for the Permit",
+      "body": "For this dare the reported mark is above 20 lb 2 oz (9.1 kg in the metric display). Take the large saltwater lure into the active circle off southern Catalan Key rather than using a general Permit pin. A match for the species alone is not enough; check for Cal’s photo prompt.",
+      "evidence": "cal-record"
+    },
+    {
+      "id": "animals/cobia-fish",
+      "title": "Keep the Permit lure, but move to the Cobia circle",
+      "body": "The reported Cobia record is 21 lb 1 oz (9.6 kg in the metric display). Keep the large saltwater lure from the Permit dare, but follow Cal’s newer circle off Ocean Beach. If the card only offers release, compare the weight with his text and check you are still inside the correct circle.",
+      "evidence": "cal-record"
     }
   ]
 }

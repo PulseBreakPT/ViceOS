@@ -76,7 +76,18 @@ def add_dive_dossiers(dossiers):
                       "PowerPyx · Fishing log roster",FISH),
             {"t":"list","track":False,"items":[{"title":"Northern Red Snapper fishing guide","ref":["animals","northern-red-snapper-fish"]}]}]},
     }
-    for key, section in additions.items():
+    rows = [*additions.items(), ("characters/kenton-rees", {
+        "title": "Return to borrow dive equipment",
+        "blocks": [{"t": "p",
+                    "text": "After Island Dreams, Kenton’s shop is a place to try if you are starting another dive without equipment. The walkthrough reports returning there to borrow the boat or scuba kit. Borrowing equipment and handing in a named wreck set are separate reasons to visit; borrowing does not complete a set.",
+                    "claim_source": {
+                        "name": "GamesRadar+ · Island Dreams walkthrough (early mission spoilers)",
+                        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/11/",
+                        "status": "observed", "checked": "2026-12-15",
+                        "locus": "Walkthrough’s return-to-shop note after the intro dive"
+                    }}],
+    })]
+    for key, section in rows:
         rec = dossiers[key]
         if key == "animals/red-northern-snapper-fish":
             rec["summary"] = "An alternate map label for Northern Red Snapper, not an additional Fishing log species."

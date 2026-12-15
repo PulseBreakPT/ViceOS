@@ -72,8 +72,21 @@ def restore_hoop_challenge_prose(dossiers, authored_records):
         key = ("challenges", slug)
         original = authored_records.get(key, {})
         sections = [section for section in original.get("sections", []) if section["title"] == title]
-        if len(sections) != 1 or len(sections[0]["blocks"]) != 1:
+        expected_blocks = 2 if slug == "basketball-rookie" else 1
+        if len(sections) != 1 or len(sections[0]["blocks"]) != expected_blocks:
             raise ValueError(f"Missing reviewed challenge section: {slug}")
+        if slug == "basketball-rookie":
+            links = sections[0]["blocks"][1]
+            reviewed = {
+                "t": "list", "track": False, "items": [
+                    {"title": "Port Gellhorn · Hoop 92", "map_pin": "basketball-010"},
+                    {"title": "Port Gellhorn · Hoop 89", "map_pin": "basketball-013"},
+                    {"title": "Port Gellhorn · Hoop 91", "map_pin": "basketball-014"},
+                    {"title": "Port Gellhorn · Hoop 90", "map_pin": "basketball-015"},
+                ],
+            }
+            if links != reviewed:
+                raise ValueError("Unverified Port Gellhorn hoop shortcuts")
         block = sections[0]["blocks"][0]
         if block["t"] != "p" or block.get("claim_source", {}).get("url") != source_url:
             raise ValueError(f"Unverified challenge source: {slug}")

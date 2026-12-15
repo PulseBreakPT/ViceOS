@@ -37,6 +37,11 @@
               "title": "Bargain World arcade cabinet",
               "map_pin": "arcade-009",
               "text": "The Bang For Your Buck cabinet is on the pavement outside the Port Gellhorn store."
+            },
+            {
+              "title": "Gator Plaza arcade cabinet",
+              "map_pin": "arcade-024",
+              "text": "For the same game in Southside, use Bang For Your Buck under the outdoor stairs by Peter’s Sports Bar. The Street Trash cabinet beside it is a different title."
             }
           ]
         }
@@ -73,6 +78,10 @@
       "locus": "Stage results and trophy at end of Broke Peak Lookout",
       "status": "observed",
       "checked": "2026-12-10"
+    },
+    {
+      "name": "AllThingsHow: photographed Gator Plaza cabinet pair",
+      "url": "https://allthings.how/gta-6-bang-for-your-buck-arcade/"
     }
   ]
 }

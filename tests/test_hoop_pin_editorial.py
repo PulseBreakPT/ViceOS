@@ -69,3 +69,22 @@ class HoopPinEditorialTests(unittest.TestCase):
                 self.assertEqual(entry["sections"][0]["title"], "Three baskets at one stop")
                 self.assertIn("boundary between Salton and Tequesta", entry["sections"][1]["blocks"][0]["text"])
                 self.assertEqual(entry["sources"][-1]["url"], "https://www.powerpyx.com/gta-6-all-challenges-guide/")
+
+
+    def test_rookie_shortcuts_allow_only_the_reviewed_hoops(self):
+        import records
+        from hoop_pin_editorial import restore_hoop_challenge_prose
+
+        authored = records.load([])
+        key = ("challenges", "basketball-rookie")
+        dossiers = {}
+        restore_hoop_challenge_prose(dossiers, authored)
+        section = dossiers[key]["sections"][0]
+        ids = [row["map_pin"] for row in section["blocks"][1]["items"]]
+        self.assertEqual(ids, ["basketball-010", "basketball-013", "basketball-014", "basketball-015"])
+        self.assertTrue(all(pin in self.pins for pin in ids))
+        bad = copy.deepcopy(authored)
+        section = next(s for s in bad[key]["sections"] if s["title"] == "Three baskets at one stop")
+        section["blocks"][1]["items"][0]["map_pin"] = "basketball-096"
+        with self.assertRaisesRegex(ValueError, "Unverified Port Gellhorn hoop shortcuts"):
+            restore_hoop_challenge_prose({}, bad)

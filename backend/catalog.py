@@ -422,7 +422,8 @@ def assemble(ents, pins, kinds, off, reviewed_records):
         elif rec.get("entity"):
             ents.append(E(key, slug, rec["name"], summary=rec.get("summary"), status=rec.get("status", "community"), source=rec["source"], record=True, **rec["entity"]))
     for e in ents:
-        e["pin"] = 0 if e.get("record") else 1
+        reviewed = reviewed_records.get((e["category"], e["slug"]), {})
+        e["pin"] = 0 if e.get("record") and reviewed.get("catalogue_promote") is not False else 1
         if e["category"] == "secrets":
             e["facets"]["collection"] = (
                 "Easter eggs" if e["facets"].get("type") == "Easter egg" else "Guides & other secrets"
