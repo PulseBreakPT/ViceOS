@@ -19,6 +19,28 @@
       ]
     },
     {
+      "heading": "A service outage is not a story-mode bug",
+      "status": "official",
+      "body": [
+        "If you cannot sign in, open the console store or start a cloud session, check your platform’s service page for that feature. A status page cannot tell you whether an objective inside an already running copy of GTA VI will advance.",
+        "Rockstar’s status dashboard lists Grand Theft Auto Online separately from its account services. Do not read an incident under GTA Online as confirmation of an outage or a patch for GTA VI story mode."
+      ],
+      "links": [
+        [
+          "PlayStation service status",
+          "https://status.playstation.com/"
+        ],
+        [
+          "Xbox service status",
+          "https://support.xbox.com/xbox-live-status"
+        ],
+        [
+          "Rockstar service status",
+          "https://support.rockstargames.com/servicestatus?lang=en"
+        ]
+      ]
+    },
+    {
       "heading": "If the problem still occurs",
       "status": "official",
       "body": [
