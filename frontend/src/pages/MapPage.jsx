@@ -1,5 +1,6 @@
 import { routeBannerArt, localMedia } from "@/lib/officialMedia";
 import { AQUATIC_PIN, aliasLayerIndex, displayedPinKind, readMapFocus, readMapLayers, selectMapPinUrl, visiblePinGroups, writeMapLayers } from "@/lib/mapLayers.mjs";
+import { mapCreditMetadata } from "@/lib/mapCredits.mjs";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -30,6 +31,22 @@ const buildPaths = (g) => {
   return { land, shallow: area(g.surface.shallow), sand: area(g.surface.sand), park: area(g.surface.park), urban: area(g.surface.urban),
     street: lines(g.roads.street), main: lines(g.roads.main), highway: lines(g.roads.highway), rail: lines(g.rails) };
 };
+
+function MapPinCredits({ pin }) {
+  const { links, adaptation } = mapCreditMetadata(pin);
+  return (
+    <>
+      <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        {pin.source && <Credit source={pin.source} />}
+        {pin.reference_source && <Credit source={pin.reference_source} />}
+        {links.map(({ url, label }) => (
+          <ReferenceLink key={url} className="credit" href={url} target="_blank" rel="noopener noreferrer">{label}</ReferenceLink>
+        ))}
+      </div>
+      {adaptation.map((note) => <p key={note} className="xs mute mb-0 mt-1">{note}</p>)}
+    </>
+  );
+}
 
 export default function MapPage({ route }) {
   const is3d = route.mode === "3d";
@@ -605,16 +622,7 @@ export default function MapPage({ route }) {
             </button>
             <button type="button" className="btn btn--ghost btn--sm" onClick={copy} data-testid="map-pin-copy-link"><Link2 aria-hidden="true" /> Copy link</button>
           </div>
-          <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            {sel.source && <Credit source={sel.source} />}
-            {sel.reference_source && <Credit source={sel.reference_source} />}
-            {(sel.reference_source || sel.attribution || sel.source)?.licence_url && (
-              <ReferenceLink className="credit" href={(sel.reference_source || sel.attribution || sel.source).licence_url} target="_blank" rel="noopener noreferrer">License</ReferenceLink>
-            )}
-          </div>
-          {(sel.reference_source || sel.attribution || sel.source)?.adaptation && (
-            <p className="xs mute mb-0 mt-1">{(sel.reference_source || sel.attribution || sel.source).adaptation}</p>
-          )}
+          <MapPinCredits pin={sel} />
         </section>
       )}
 

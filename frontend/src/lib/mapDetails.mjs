@@ -19,7 +19,11 @@ export async function readStaticMapDetail(load, id) {
     // Retain the old file for previous deployments and partial cache rollovers.
     const shard = await load("map/detail-shards/" + version + "/" + key).catch(() => null);
     if (shard && typeof shard === "object" && !Array.isArray(shard)) {
-      return own(shard, id);
+      const detail = own(shard, id);
+      if (detail && typeof detail === "object" && detail.id === id) return detail;
+      // A valid JSON bucket can still be incomplete. Only retry known pins:
+      // unknown detail links should not trigger the large fallback download.
+      if (!Array.isArray(index.pins) || !index.pins.some(row => row?.[0] === id)) return undefined;
     }
   }
   return own(await load("map/details"), id);
