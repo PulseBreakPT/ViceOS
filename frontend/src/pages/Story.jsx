@@ -11,6 +11,7 @@ import { EntityCard } from "@/components/EntityCard";
 import { Credit, Empty, Img, Notice, Reveal, SectionHead, Status } from "@/components/kit";
 import { Meter, PageHead, Row, Stat, Tick } from "@/components/Page";
 import { SpoilerToggle } from "@/pages/Progress";
+import { StoryDecisionPanel } from "@/components/StoryDecisionPanel";
 
 const Skeleton = () => <div className="skeleton h-[40vh] mt-[calc(var(--u)*10)]" />;
 const isChapter = (name) => name.startsWith("Chapter");
@@ -104,6 +105,7 @@ export function Walkthrough({ route }) {
               <p className="d4">{split(active)[0]}</p>
               <h2 className="d2 mt-3" data-testid="walkthrough-chapter-title">{split(active)[1]}</h2>
               <div className="max-w-[40rem] mt-[calc(var(--u)*6)]"><Meter id="walkthrough-progress" label="Story missions and tasks done" n={n} total={main.length} /></div>
+              <StoryDecisionPanel key={at} chapter={at} spoilers={prefs.spoilers} />
               <div className="grid gap-2 mt-[calc(var(--u)*6)] max-w-[72rem]" data-testid="walkthrough-list">{main.map(row)}</div>
             </section>
             {side.length > 0 && (

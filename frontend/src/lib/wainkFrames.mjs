@@ -1,0 +1,42 @@
+export const wainkFrames = [
+  {
+    key: "old-goliath",
+    name: "Old Goliath",
+    place: "Ambrosia",
+    list: "Landmarks",
+    pin: "waink-landmark-011",
+    approach: "Leave Magnolia Road for the grass beside the tree. Get under the canopy before opening the scanner.",
+    aim: "Centre the trunk and low branches; the roadside notice alone does not mean you have a scan.",
+    alt: "Illustrative frame: the marked point is on the banyan trunk, below the canopy.",
+    source: "https://allthings.how/gta-6-waink-landmarks/#old-goliath",
+    sourceLabel: "All Things How · documented tree approach",
+  },
+  {
+    key: "vice-city-sign",
+    name: "Vice City Sign",
+    place: "Three Toe Lake",
+    list: "Landmarks",
+    pin: "waink-landmark-022",
+    approach: "Use the approach road southwest of the large letters on the east side of Three Toe Lake. Face the front of the sign.",
+    aim: "Aim low, around the start of CITY, rather than at the top of the letters or nearby quarry.",
+    alt: "Illustrative frame: the marked point is near the bottom of the first letter of CITY.",
+    source: "https://allthings.how/gta-6-waink-landmarks/#vice-city-sign-location-at-three-toe-lake",
+    sourceLabel: "All Things How · documented sign approach",
+    footage: "https://www.youtube.com/watch?v=57iO1H57hMU&t=917s",
+  },
+  {
+    key: "vice-museum",
+    name: "Vice Museum of Art Sculpture",
+    place: "Washington Beach",
+    list: "Sculptures",
+    pin: "waink-sculpture-011",
+    approach: "Stay outdoors on the museum lawn and turn toward the freestanding piece.",
+    aim: "Frame the stack of painted discs, not the gallery entrance or the building name.",
+    alt: "Illustrative frame: the marked point is on the stacked discs, away from the gallery facade.",
+    source: "https://gta6gamebase.com/en/gta-6-waink-scan-locations-en/",
+    sourceLabel: "GTA 6 Gamebase · museum lawn and sculpture",
+    footage: "https://www.youtube.com/watch?v=57iO1H57hMU&t=1317s",
+  },
+];
+
+export const findWainkFrame = (key) => wainkFrames.find((item) => item.key === key) || null;

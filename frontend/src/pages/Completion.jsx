@@ -2,6 +2,7 @@ import { mapLayerHref } from "@/lib/mapLayers.mjs";
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import GameGoals, { ProgressViewNavigation } from "./GameGoals";
+import MapPinChangeLog from "@/components/MapPinChangeLog";
 import { Check, ChevronDown, Eye, EyeOff, Lock, MapPin, RotateCcw } from "lucide-react";
 import { useAll } from "@/lib/api";
 import { useCompletion } from "@/lib/progress";
@@ -126,6 +127,7 @@ function CatalogueCompletion({ route }) {
           ))}
         </div>
       </section>
+      <MapPinChangeLog done={done} />
     </div>
   );
 }
