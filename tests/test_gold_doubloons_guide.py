@@ -56,14 +56,15 @@ class GoldDoubloonGuideTests(unittest.TestCase):
             self.assertEqual(paragraph["claim_source"]["url"], "https://www.gtabase.com/gta-6/map/?feature=doubloon")
         self.assertEqual(underwater["blocks"][1]["items"][0]["ref"], ["guides", "gold-doubloons"])
 
-        for key, title, target in [
-            ("characters/kenton-rees", "Find the boat after Chapter 1", "fence-014"),
-            ("guides/completion-reference-kenton-sets", "Gear up before choosing a wreck", "place-L348"),
-        ]:
-            section, = [s for s in data[key]["sections"] if s["title"] == title]
-            links, = [b for b in section["blocks"] if b["t"] == "list"]
-            self.assertFalse(links["track"])
-            self.assertEqual([item["map_pin"] for item in links["items"]], [target])
+        kenton_boat, = [s for s in data["characters/kenton-rees"]["sections"]
+                        if s["title"] == "Find the boat after Chapter 1"]
+        # The editorial character template displays paragraphs, not record lists.
+        self.assertEqual([block["t"] for block in kenton_boat["blocks"]], ["p"])
+        gear, = [s for s in data["guides/completion-reference-kenton-sets"]["sections"]
+                 if s["title"] == "Gear up before choosing a wreck"]
+        links, = [b for b in gear["blocks"] if b["t"] == "list"]
+        self.assertFalse(links["track"])
+        self.assertEqual([item["map_pin"] for item in links["items"]], ["fence-014", "fence-007"])
 
 
 if __name__ == "__main__":
