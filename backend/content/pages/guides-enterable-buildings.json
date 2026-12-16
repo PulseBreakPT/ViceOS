@@ -213,6 +213,84 @@
       ]
     },
     {
+      "heading": "Keep the Doigt d’Or hotel approach separate from the VYB floor",
+      "status": "community",
+      "body": [
+        "VYB is inside the Doigt d’Or, but the recorded hotel and club visits use different approaches. On the recorded hotel visit, the valet stand leads to the lobby and poolside lounge. The separate club visit uses the door under the VYB sign.",
+        "Vice City Forum labels one gameplay image on its mission map as the Club VYB floor plan. Use it as a club reference, not a plan of the hotel. The two visits are recorded during story objectives; neither establishes free-roam access or a usable passage from the lobby into the club."
+      ],
+      "links": [
+        [
+          "Leonida Daily · hotel entrance footage (story walkthrough)",
+          "https://leonidadaily.com/walkthroughs/watch-it/"
+        ],
+        [
+          "Vice City Forum · VYB annotated route and floor-plan reference (spoilers)",
+          "https://vicecity.forum/en/map?guide=headliners"
+        ],
+        [
+          "PowerPyx · VYB visit in gameplay (story walkthrough)",
+          "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/"
+        ]
+      ]
+    },
+    {
+      "heading": "Match the right Açaí Dreams bar at the High Life Hotel",
+      "status": "community",
+      "body": [
+        "A recorded story visit reaches the rooftop terrace through the High Life Hotel lobby lift. Look for the pink Açaí Dreams sign at the upstairs host stand. This is a documented story approach, not confirmation that the lift is always available in free roam.",
+        "Pleb Road Atlas lists two model levels for its Açaí Dreams Rooftop Bar plan. Those labels describe the layout in that viewer, not the hotel lift’s floor numbers. The Rooftop Pool Bar and Balcony VIP Bar are separately named stops, so do not use this one layout to identify a different bar or promise that its door opens."
+      ],
+      "links": [
+        [
+          "Pleb Road Atlas · Açaí Dreams two-level plan",
+          "https://vi.plebmasters.de/map/plans/acai-dreams-rooftop-bar-nf2"
+        ],
+        [
+          "Clutchbase · hotel lift footage (story walkthrough)",
+          "https://clutchbase.app/gta6/guides/gta-6-starting-from-zero"
+        ],
+        [
+          "GTA After Dark · separate Rooftop Pool Bar",
+          "https://gtaafterdark.com/guides/bar-131/"
+        ],
+        [
+          "GTA After Dark · separate Balcony VIP Bar",
+          "https://gtaafterdark.com/guides/bar-075/"
+        ]
+      ]
+    },
+    {
+      "heading": "Read the airport plans as separate model records",
+      "status": "community",
+      "body": [
+        "At Vice City International Airport (VCIA), the published archive has three Concourse E records, three North Terminal D3 records and two D6 records at distinct source positions. It also lists a separate Walkway record. These are groups within the archive, not a count of entrances or accessible terminals.",
+        "Several entries share the same area and number of levels. The plans do not establish which routes are open in free roam, whether any of the models connect, or which one appears in a mission. Use the airport marker for the general area, not as a doorway."
+      ],
+      "links": [
+        [
+          "ViceOS · airport area marker",
+          "/map?pin=landmark-011"
+        ],
+        [
+          "Concourse E · example model",
+          "https://vice.city/interiors/vcia-concourse-e/"
+        ],
+        [
+          "North Terminal D3 · example model",
+          "https://vice.city/interiors/vcia-n-terminal-d3/"
+        ],
+        [
+          "North Terminal D6 · example model",
+          "https://vice.city/interiors/vcia-n-terminal-d6/"
+        ],
+        [
+          "VCIA Walkway · separate model",
+          "https://vice.city/interiors/vcia-walkway/"
+        ]
+      ]
+    },
+    {
       "heading": "Check what you can actually do inside",
       "status": "community",
       "body": [
