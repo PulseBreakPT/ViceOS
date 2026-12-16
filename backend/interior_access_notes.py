@@ -8,6 +8,8 @@ GALINA_PLAN = ("vice.city · Galina Opera House plan", "https://vice.city/interi
 NINE1NINE_ENTRY = ("GTA After Dark · NINE1NINE entrance", "https://gtaafterdark.com/guides/nightclub-001/")
 NINE1NINE_ROUTE = ("Nerd’s Chalk · recorded Day Release route (story spoilers)", "https://nerdschalk.com/follow-mattia-gta-6/")
 NINE1NINE_PLAN = ("vice.city · NINE1NINE two-level floor plan", "https://vice.city/interiors/nine1nine/")
+NINE1NINE_MIAMI = ("E11EVEN Miami · venue takeover announcement",
+                  "https://www.11miami.com/news-press/e11even-miami-brings-vice-citys-nine1nine-nightclub-to-life")
 STARLET_PLAN = ("vice.city · Starlet Motel floor plan", "https://vice.city/interiors/starlet-motel/")
 STARLET_RECEPTION = ("PowerPyx · Overnight Charges walkthrough (story spoilers)", "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough")
 DELIGHTS_PHOTO_SOURCE = ("Rockstar Games · Port Gellhorn exterior screenshot", "https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_04.0hd-7kzfi51q..jpg")
@@ -45,6 +47,9 @@ NOTES = (
         ("Compare two documented levels", False,
          "The vice.city reconstruction separates two levels for NINE1NINE. This is a layout reference, not a way to confirm that the stairs or the upper area are open in your current game state. Keep the Downtown venue marker for the street approach.",
          NINE1NINE_PLAN, "Published venue-linked level list and floor plan", ()),
+        ("The Miami venue behind NINE1NINE", False,
+         "E11EVEN Miami’s co-founder identifies his club as the inspiration for Vice City’s NINE1NINE. The real venue temporarily used NINE1NINE branding from 6 November to 6 December 2026 and listed a GTA VI launch party on 20 November. That event does not establish that the real and in-game floor plans match.",
+         NINE1NINE_MIAMI, "Organizer announcement, co-founder statement and November 20 launch party listing", ()),
     )),
     ("landmarks", "starlet-motel-l304", "Starlet Motel", "place-L304", (
         ("Compare two modelled motel levels", False,
@@ -84,7 +89,7 @@ def append_interior_notes(records, base):
         for title, spoiler, text, (label, url), locus, links in notes:
             if title in found:
                 continue
-            checked_today = {NINE1NINE_ENTRY, NINE1NINE_ROUTE, NINE1NINE_PLAN, STARLET_PLAN,
+            checked_today = {NINE1NINE_ENTRY, NINE1NINE_ROUTE, NINE1NINE_PLAN, NINE1NINE_MIAMI, STARLET_PLAN,
                              STARLET_RECEPTION, DELIGHTS_PHOTO_SOURCE, DELIGHTS_PLAN, PAWN_PLAN}
             checked = "2026-12-16" if url in {source[1] for source in checked_today} else "2026-12-15"
             citation = {"name": label, "url": url, "locus": locus, "status": "observed", "checked": checked}

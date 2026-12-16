@@ -182,6 +182,7 @@
       "status": "official",
       "body": [
         "Rockstar’s December 8 notes list separate fixes for the heat-haze effect and models switching detail abruptly as you move. If you still see either problem, note whether a shimmering effect is wrong or whether a specific object visibly changes when you approach it.",
+        "For a vehicle that appears wrong, distinguish a sudden change in visible detail from the whole vehicle disappearing or falling through the road. Rockstar’s November 30 notes list those as separate vehicle issues. A vehicle you cannot find after leaving the area or loading a save is a different observation; the notes do not identify a garage or save-related cause.",
         "Capture the same view from a fixed spot and then while moving toward the object. Record the platform and installed game version so the clip can be compared with the relevant fix. The notes do not say that the update eliminates all scenery pop-in or normal heat shimmer."
       ],
       "links": [
@@ -228,12 +229,28 @@
       ]
     },
     {
+      "heading": "Separate a missing prompt from a blocked character switch",
+      "status": "official",
+      "body": [
+        "If you changed characters successfully but a game interaction no longer offers its button prompt, that is different from the character switch itself not working. Rockstar lists missing prompts after a swap under UI and Display Fixes. The same November 30 notes list blocked or unwanted swaps separately under Partner Behavior.",
+        "Note who you controlled before and after the problem and which action lost its prompt. If only one action is missing, record that distinction instead of assuming all controls are disabled. The notes do not identify a universal workaround or say swaps are permitted during every mission."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 and December 8 patch notes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ]
+      ]
+    },
+    {
       "heading": "Preserve the scene for a useful bug report",
       "status": "official",
       "body": [
         "If a listed issue still reproduces, keep your latest safe save and capture the sequence that triggers it. A useful report names the exact location or objective, platform, game version and the action immediately before the failure.",
         "Avoid deleting saves or replaying unrelated chapters merely to reproduce the symptom. Describe whether it also occurs on a clean restart.",
-        "If a shop price looks wrong, note the branch, item and amount shown before you confirm. If you already bought the item, compare that amount with the change in your in-game cash. An incorrect display is not proof of a different charge. Rockstar’s November 30 notes list a fix for some displayed shop prices; they do not say past charges were reversed."
+        "If a shop price looks wrong, note the branch, item and amount shown before you confirm. If you already bought the item, compare that amount with the change in your in-game cash. An incorrect display is not proof of a different charge. Rockstar’s November 30 notes list a fix for some displayed shop prices; they do not say past charges were reversed.",
+        "For a clothing issue, note the character and the exact item. Report an item you already owned that is missing from the wardrobe separately from a temporary outfit that remains on the character. Rockstar’s November 30 notes list separate fixes for those symptoms. An Ultimate Edition item absent from a shop is a third case: these notes do not say that an owned item is restored or that a bonus is claimed automatically.",
+        "If dialogue or effects are missing or lag behind the scene, note which sounds are affected and record a short clip that shows the mismatch. Rockstar listed missing or out-of-sync game audio in the November 30 patch notes. If dialogue and effects still work but only songs are silent, use the separate radio checklist in Best Settings."
       ],
       "links": [
         [
@@ -247,6 +264,10 @@
         [
           "ViceOS · Find the right support category",
           "/bugs"
+        ],
+        [
+          "ViceOS · Check radio and audio settings",
+          "/guides/best-settings"
         ]
       ]
     }

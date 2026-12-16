@@ -83,7 +83,7 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 60)
+        self.assertEqual(len(tips), 61)
         scuba_heading = "Separate missing scuba gear from losing oxygen while wearing it"
         scuba_tip = next(tip for tip in tips if tip["heading"] == scuba_heading)
         self.assertEqual(scuba_tip["status"], "official")
@@ -104,8 +104,19 @@ class TestFieldManual(unittest.TestCase):
         visual = next(tip for tip in tips if tip["heading"] == "Heat haze and scenery pop-in are different symptoms")
         self.assertEqual(visual["status"], "official")
         self.assertIn("December 8", visual["body"][0])
-        self.assertIn("fixed spot", visual["body"][1])
-        self.assertIn("do not say", visual["body"][1])
+        self.assertIn("disappearing or falling through the road", visual["body"][1])
+        self.assertIn("notes do not identify a garage or save-related cause", visual["body"][1])
+        self.assertIn("fixed spot", visual["body"][2])
+        self.assertIn("do not say", visual["body"][2])
+        prompt_heading = "Separate a missing prompt from a blocked character switch"
+        prompt = next(tip for tip in tips if tip["heading"] == prompt_heading)
+        self.assertEqual(prompt["status"], "official")
+        self.assertIn("button prompt", prompt["body"][0])
+        self.assertIn("blocked or unwanted swaps separately", prompt["body"][0])
+        self.assertIn("do not identify a universal workaround", prompt["body"][1])
+        self.assertEqual({url for _, url in prompt["links"]}, {
+            "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+        })
         manual_route = next(route for route in ROUTES if route["path"] == self.index["path"])
         self.assertEqual(manual_route["blurb"], self.index["summary"])
         marker = next(tip for tip in tips if tip["heading"] == "Separate a missing mission marker from an objective that will not advance")
@@ -125,7 +136,7 @@ class TestFieldManual(unittest.TestCase):
         debug_targets = {
             "Keep the title update separate from the console update": {"/patches"},
             "Separate written route, turn sound and absent line": {"/guides/hud"},
-            "Preserve the scene for a useful bug report": {"/bugs"},
+            "Preserve the scene for a useful bug report": {"/bugs", "/guides/best-settings"},
             scuba_heading: {"/fixes"},
         }
         for heading, targets in debug_targets.items():
@@ -167,10 +178,17 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn("do not list CE-108255-1 as fixed", firmware["body"][2])
         wildlife = next(tip for tip in tips if tip["heading"] == wildlife_heading)
         self.assertIn("a target that never appears is a different symptom", wildlife["body"][2])
-        extended = {weather_heading, report_heading, firmware_heading, wildlife_heading}
+        self.assertIn("already owned that is missing from the wardrobe", report["body"][3])
+        self.assertIn("temporary outfit that remains on the character", report["body"][3])
+        self.assertIn("Ultimate Edition item absent from a shop is a third case", report["body"][3])
+        self.assertIn("dialogue and effects still work but only songs are silent", report["body"][4])
+        extended = {
+            weather_heading: 3, report_heading: 5, firmware_heading: 3,
+            wildlife_heading: 3, "Heat haze and scenery pop-in are different symptoms": 3,
+        }
         for tip in tips:
             with self.subTest(tip=tip["heading"]):
-                self.assertEqual(len(tip["body"]), 3 if tip["heading"] in extended else 2)
+                self.assertEqual(len(tip["body"]), extended.get(tip["heading"], 2))
                 self.assertTrue(all(len(paragraph.split()) >= 8 for paragraph in tip["body"]))
                 self.assertTrue(any(urlparse(url).hostname in ALLOWED for _, url in tip["links"]))
                 for label, url in tip["links"]:
