@@ -173,8 +173,7 @@ async function auditContextualVisual(page,path){
     if(await image.count())throw Error("Unassigned original should be a publisher link only");
     return;
   }
-  await image.scrollIntoViewIfNeeded();
-  await image.evaluate(node=>node.decode());
+  await verifyImageDecode(image, `Dossier ${path}`);
   const exact=await image.evaluate((node,key)=>{
     const path=new URL(node.currentSrc).pathname;
     const expected="/ViceOS/static/official-gtavi/"+key+"-";
@@ -188,8 +187,7 @@ async function auditContextualVisual(page,path){
 // A lazy responsive image can switch requests immediately after scrolling it into
 // view. Decode the currently selected candidate only after it has loaded, and
 // require it to remain selected until decode completes. Broken files never pass.
-async function decodedHomepageImage(selector) {
-  const image = document.querySelector(selector);
+async function decodedResponsiveImage(image) {
   const selected = image?.currentSrc;
   if (!selected || !image.complete || image.naturalWidth <= 0) return false;
   try {
@@ -198,6 +196,23 @@ async function decodedHomepageImage(selector) {
     return false;
   }
   return image.isConnected && image.currentSrc === selected && image.complete && image.naturalWidth > 0;
+}
+
+async function verifyImageDecode(image, label) {
+  await image.scrollIntoViewIfNeeded();
+  const deadline = performance.now() + 8000;
+  // Await the boolean returned by decode on every attempt. A promise is
+  // truthy even when it eventually resolves to false in waitForFunction.
+  while (performance.now() < deadline) {
+    const timeout = Math.max(1, Math.ceil(deadline - performance.now()));
+    if (await image.evaluate(decodedResponsiveImage, undefined, {timeout})) return;
+    await new Promise(resolve => setTimeout(resolve, 100));
+  }
+  const state = await image.evaluate(node => ({
+    src: node.currentSrc || node.src, complete: node.complete,
+    naturalWidth: node.naturalWidth, loading: node.loading,
+  }), undefined, {timeout: 1000}).catch(() => null);
+  throw Error(`${label} ${JSON.stringify(state)}: no stable image decoded within 8000 ms`);
 }
 
 async function auditHomeVisuals(page) {
@@ -212,17 +227,7 @@ async function auditHomeVisuals(page) {
   for (const selector of selectors) {
     const image = page.locator(selector);
     await image.waitFor({state:"attached",timeout:10000});
-    await image.scrollIntoViewIfNeeded();
-    try {
-      const decoded = await page.waitForFunction(decodedHomepageImage, selector, { timeout:8000, polling:100 });
-      await decoded.dispose();
-    } catch (error) {
-      const state = await image.evaluate(node => ({
-        src: node.currentSrc || node.src, complete: node.complete,
-        naturalWidth: node.naturalWidth, loading: node.loading,
-      }), undefined, {timeout: 1000}).catch(() => null);
-      throw Error(`Homepage image ${selector} ${JSON.stringify(state)}: ${error.message}`);
-    }
+    await verifyImageDecode(image, `Homepage image ${selector}`);
   }
 }
 
