@@ -531,7 +531,7 @@ try{
         }
         await auditContextualVisual(page,path);
         if(path==="/") await auditHomeVisuals(page);
-        const issues=await page.evaluate(({blockers,template})=>{
+        const {issues,metrics}=await page.evaluate(({blockers,template})=>{
           const root=document.querySelector("#main > [data-resolved-path]");
           const list=[];
           if(root.querySelector(blockers))list.push("Route error / unavailable data");
@@ -555,20 +555,19 @@ try{
             if(alpha<.35||(transparent&&!clipped&&!children))list.push("Unreadable text: "+node.textContent.trim().slice(0,65));
             if(list.length>=12)break;
           }
-          return [...new Set(list)];
-        },{blockers,template:route.template});
-        item.issues.push(...issues,...errors);
-        const metrics=await page.evaluate(()=>{
-          const root=document.querySelector("#main > [data-resolved-path]");
+          // Read the same rendered DOM in a single browser round trip.
+          const issues=[...new Set(list)];
           const visible=node=>node.getClientRects().length>0;
           const ids=[...root.querySelectorAll("[id]")].map(x=>x.id);
-          return {headingCount:[...root.querySelectorAll("h1")].filter(visible).length,
+          const metrics={headingCount:[...root.querySelectorAll("h1")].filter(visible).length,
             hasOverflow:document.documentElement.scrollWidth>innerWidth+3,
             nestedCards:root.querySelectorAll(".card .card").length,
             duplicateIds:ids.length-new Set(ids).size,
             hasRouteLink:[...root.querySelectorAll("a[href]")].some(a=>visible(a)&&(a.getAttribute("href")||"").startsWith("#/")),
             format:document.querySelector("#main")?.dataset.contentFormat};
-        });
+          return {issues,metrics};
+        },{blockers,template:route.template});
+        item.issues.push(...issues,...errors);
         item.adaptive=scoreAdaptive(observedMetrics({...metrics,hasError:item.issues.length>0,unreadable:issues.some(x=>x.startsWith("Unreadable text"))}));
         item.adaptiveObservations=metrics;
         item.passed=item.issues.length===0;
