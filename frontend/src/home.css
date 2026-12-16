@@ -218,6 +218,7 @@
   .premiere h1 { font-size: min(9vw, 20rem); }
 }
 @media (min-width: 1024px) and (max-width: 1199px) {
+  .premiere h1 { font-size: 9.1vw; }
   .premiere__actions .btn { padding-inline: 1rem; font-size: .875rem; }
   .premiere__actions kbd { display: none; }
 }
@@ -262,9 +263,19 @@
   .shortcuts a svg:last-child { display: none; }
   .shortcuts a svg:first-child { width: 1.45em; height: 1.45em; }
 }
-@media (max-height: 540px) and (min-width: 700px) {
-  .premiere__stage { grid-template-areas: "copy poster" "copy release"; grid-template-columns: 1fr 1fr; column-gap: 1.75rem; }
-  .premiere h1 { font-size: 4.3rem; }
-  .premiere__lead { font-size: .9rem; }
-  .premiere__actions .btn { padding-inline: .75rem; font-size: .825rem; }
+@media (max-height: 540px) and (min-width: 610px) and (max-width: 1023px) {
+  .premiere__stage {
+    grid-template-areas: "copy poster" "copy release";
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: .7rem 1.75rem;
+  }
+  .premiere__edition { margin-bottom: 1rem; font-size: .65rem; }
+  .premiere h1 { font-size: clamp(3.2rem, 15.5vh, 4.3rem); }
+  .premiere__lead { font-size: .88rem; line-height: 1.4; max-width: 100%; margin-top: .9rem; }
+  .premiere__actions { flex-wrap: nowrap; gap: .6rem; margin-top: 1rem; }
+  .premiere__actions .btn { --btn-h: 44px; padding-inline: .7rem; font-size: .825rem; gap: .4rem; }
+  .premiere__platforms { font-size: .7rem; gap: .25rem .55rem; }
+}
+@media (max-height: 540px) and (min-width: 610px) and (max-width: 710px) {
+  .premiere__actions svg { display: none; }
 }

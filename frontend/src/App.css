@@ -303,7 +303,7 @@ a.tick__name:hover { text-decoration: underline; text-underline-offset: 3px; }
 .ticker__run > span { display: flex; flex: none; }
 .ticker b { display: flex; align-items: center; gap: .38em; padding-right: .38em; font-family: var(--font-display); font-weight: 900; font-size: clamp(3.6rem, 10vw, 11rem); line-height: .9; text-transform: uppercase; white-space: nowrap;
     color: transparent; -webkit-text-stroke: 1.5px color-mix(in srgb, var(--accent-2) 50%, transparent); }
-.ticker b:nth-child(even) { color: var(--t-650); -webkit-text-stroke: 0; }
+.ticker b:nth-child(even) { color: color-mix(in srgb, var(--accent-2) 70%, var(--t-900)); -webkit-text-stroke: 0; }
 .ticker b::after { content: ""; flex: none; width: .16em; height: .16em; border-radius: 50%; background: linear-gradient(135deg, var(--g1), var(--g3)); }
 .banner::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-120%); background: linear-gradient(105deg, transparent 40%, #ffffff99 50%, transparent 60%); animation: sheen 7s ease-in-out infinite; }
 @keyframes sheen { 0%, 62% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }

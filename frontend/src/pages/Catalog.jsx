@@ -184,11 +184,11 @@ function EntityCatalogue({ route }) {
             <button type="button" className="chip" style={{ backgroundColor: "transparent" }} onClick={clear} data-testid="catalog-clear-filters">Clear all</button>
           </div>
         )}
-        <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" ref={resultStatus} tabIndex={-1} aria-live="polite" data-testid="catalog-result-count">
+        <h2 className="sm soft font-medium mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" ref={resultStatus} tabIndex={-1} aria-live="polite" data-testid="catalog-result-count">
           {fresh ? `${fresh.total.toLocaleString()} ${fresh.total === 1 ? "result" : "results"}` : "Loading…"}
           {q && c.spoilers && !prefs.spoilers ? " · entries hidden as spoilers are left out of search" : ""}
           {fresh?.pages > 1 && <span className="sr-only"> · Page {fresh.page} of {fresh.pages}</span>}
-        </p>
+        </h2>
 
         {error && !fresh && <DataUnavailable retry={()=>mutate()} />}
         {!fresh && !error && (textList ? (

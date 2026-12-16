@@ -122,6 +122,8 @@
     position: relative;
     display: flex;
     align-items: center;
+    justify-content: center;
+    min-width: 44px;
     min-height: 44px;
     color: #d7d4e4;
     font-size: max(.9rem, var(--fs-sm));
@@ -152,9 +154,15 @@
   .mobile-tabs a.mobile-map svg { stroke-width: 2.35; }
   .page:has(.mobile-tabs) .card.pwa-install { bottom: calc(var(--tabs-space) + .75rem + var(--audio-h, 0px)); }
 }
-@media (min-width: 1800px) and (hover: none) {
-  .rail-nav.nav2-rail button { width: 3.25rem; height: 3.25rem; }
-  .rail-nav.nav2-rail svg { width: 1.45rem; height: 1.45rem; }
+@media (max-width: 1023px) and (orientation: landscape) and (max-height: 540px) {
+  .page { --header-h: 3.6rem; --head-top: calc(var(--header-h) + 1.5rem); }
+  .mobile-tabs.glass { width: min(100%, 38rem); padding-top: .25rem; padding-bottom: calc(.25rem + env(safe-area-inset-bottom, 0px)); }
+  .mobile-tabs :is(a, button) { flex-direction: row; gap: .45rem; min-height: 44px; }
+}
+@media (min-width: 1800px) and (min-height: 900px) and (hover: none) {
+  .rail-nav.nav2-rail button { width: clamp(3.25rem, 2vw, 4.5rem); height: clamp(3.25rem, 2vw, 4.5rem); }
+  .rail-nav.nav2-rail svg { width: 48%; height: 48%; }
+  .rail-nav.nav2-rail span { font-size: max(1rem, var(--fs-sm)); }
 }
 .menu.nav2, .search {
   background: radial-gradient(ellipse at 10% 0, color-mix(in srgb, var(--accent-2) 10%, transparent), transparent 55%), var(--night-glass);
@@ -174,7 +182,7 @@
 .nav2 .chip, .search .chip { min-height: 44px; height: auto; padding-block: .5em; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .search .menu__bar { margin-bottom: var(--space-block); }
 .search .menu__bar .d4 { font-size: max(1.6rem, var(--fs-h2)); letter-spacing: .01em; }
-.search .search__input { background: var(--t-800); border-color: var(--t-550); }
+.search .search__input { background: var(--t-800); border-color: var(--t-550); padding-inline-start: 3.2em; }
 .search .search__input:focus { border-color: var(--accent-1); }
 .search .search__input::placeholder { color: var(--quiet); }
 .search .hit { min-height: 52px; border: 1px solid var(--keyline); }

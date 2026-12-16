@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Link, NavLink } from "react-router-dom";
-import { Heart, Map, Search, TreePalm, User } from "lucide-react";
+import { Link, NavLink, useLocation } from "react-router-dom";
+import { Heart, LayoutGrid, Map, Search, TreePalm, User } from "lucide-react";
 import { useFavorites } from "@/lib/store";
 
 export const Mark = ({ onClick, testid = "header-home-link" }) => (
@@ -12,6 +12,7 @@ export const Mark = ({ onClick, testid = "header-home-link" }) => (
 
 export const Header = ({ onMenu, onSearch, pinned }) => {
   const [state, setState] = useState({ hidden: false, veil: false });
+  const { pathname } = useLocation();
   useEffect(() => {
     let last = window.scrollY;
     const on = () => {
@@ -44,7 +45,11 @@ export const Header = ({ onMenu, onSearch, pinned }) => {
           <Heart />{count > 0 && <span className="badge-dot" data-testid="header-favorites-count">{count}</span>}
         </Link>
         <Link to="/account" className="icon-btn !hidden sm:!inline-grid" aria-label="Your dashboard on this device" data-testid="header-account-link"><User /></Link>
-        <Link to="/map" className="btn !hidden md:!inline-flex" data-testid="header-map-cta"><Map aria-hidden="true" /> Open Map</Link>
+        {pathname === "/" || pathname === "/map" ? (
+          <Link to="/sitemap" className="btn btn--ghost !hidden md:!inline-flex" data-testid="header-index-link"><LayoutGrid aria-hidden="true" /> All pages</Link>
+        ) : (
+          <Link to="/map" className="btn !hidden md:!inline-flex" data-testid="header-map-cta"><Map aria-hidden="true" /> Open map</Link>
+        )}
         <button type="button" className="burger" onClick={onMenu} aria-label="Open menu" aria-haspopup="dialog" data-testid="header-menu-button"><i /><i /></button>
       </div>
     </header>
