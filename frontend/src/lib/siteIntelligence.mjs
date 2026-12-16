@@ -90,16 +90,32 @@ const ROUTE_TERMS={
   "/cheats":"códigos truques cheats códigos batota",
   "/more/radio":"rádio rádios estações radio stations",
 };
+// Only these verified full phrases are expanded, and only when matching page routes.
+// Search fields, URLs, catalogue matching and spoiler filtering keep their original inputs.
+const ROUTE_QUERY_ALIASES = new Map([
+  ["quero comparar carros", "comparar carros"],
+  ["plantas dos interiores", "plantas interiores"],
+  ["onde encontrar plantas dos interiores", "plantas interiores"],
+  ["edifícios onde posso entrar", "edifícios exploráveis"],
+  ["mapa em 3D", "mapa 3d"],
+  ["códigos de batota", "códigos batota"],
+  ["quero completar o jogo a 100%", "completar 100 por cento"],
+].map(([phrase,terms])=>[textKey(phrase),textKey(terms)]));
+function routeQueryTerms(value){
+  const key=textKey(value);
+  return ROUTE_QUERY_ALIASES.get(key)??key;
+}
 export const routeSearchTerms = route => [route.path, route.blurb, ROUTE_TERMS[route.path]].filter(Boolean).join(" ");
 export function routeMatchesWords(route,query,context=""){
-  const tokens=textKey(query).split(" ").filter(Boolean);
+  const tokens=routeQueryTerms(query).split(" ").filter(Boolean);
   if(!tokens.length)return true;
   const words=textKey([route.title,routeSearchTerms(route),context].join(" ")).split(" ");
   return tokens.every(token=>words.some(word=>word===token||(token.length>=2&&word.startsWith(token))));
 }
 export function rankedRouteSearch(routes,query,limit=8,spoilers=false){
+  const terms=routeQueryTerms(query);
   return routes.filter(r=>r.path!=="/"&&(spoilers||!r.spoiler))
-    .map(r=>({r,score:searchRelevance(query,r.title,routeSearchTerms(r))}))
+    .map(r=>({r,score:searchRelevance(terms,r.title,routeSearchTerms(r))}))
     .filter(x=>x.score>=0).sort((a,b)=>a.score-b.score||a.r.title.localeCompare(b.r.title)||a.r.path.localeCompare(b.r.path))
     .slice(0,limit).map(x=>x.r);
 }
