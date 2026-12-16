@@ -79,7 +79,11 @@ async function auditCatalogueCategories(page, base) {
   },{},{timeout:10000});
   await page.getByTestId("guide-topic-platform").waitFor({state:"visible",timeout:10000});
   await page.getByTestId("guide-topic-start").waitFor({state:"detached",timeout:10000});
-  await page.getByTestId("catalog-search-input").fill("Remote Play");
+  const scopedSearch=page.getByTestId("catalog-search-input");
+  await scopedSearch.fill("plants-zz-no-such-topic");
+  await page.getByRole("button",{name:"Search all guides",exact:true}).waitFor({state:"visible",timeout:10000});
+  if(new URLSearchParams(new URL(page.url()).hash.split("?")[1]).get("topic")!=="platform")throw Error("Typing in guides cleared the selected topic");
+  await scopedSearch.fill("Remote Play");
   await page.getByRole("link",{name:/GTA VI on PS Remote Play/}).click({timeout:10000});
   await page.waitForURL(/#\/guides\/ps5-remote-play$/,{timeout:10000});
   await page.goto(base+"#/guides", {waitUntil:"domcontentloaded",timeout:20000});

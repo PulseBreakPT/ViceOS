@@ -1,4 +1,4 @@
-import { searchRelevance } from "./siteIntelligence.mjs";
+import { routeSearchTerms, searchRelevance } from "./siteIntelligence.mjs";
 
 export const GUIDE_TOPICS = [
   ["start", "Getting started & settings"], ["platform", "Platforms & troubleshooting"],
@@ -43,7 +43,7 @@ export function guideIndex({ entries = [], routes = [], spoilers = false, query 
     byPath.set(path, { path, name:entry.name, summary:entry.summary, topic:byPath.get(path)?.topic || entityTopic(entry), entry });
   }
   const input = query.trim();
-  const matches = [...byPath.values()].map(item => ({...item, score: input ? searchRelevance(input, item.name, item.summary || "") : 0})).filter(item => item.score >= 0);
+  const matches = [...byPath.values()].map(item => ({...item, score: input ? searchRelevance(input, item.name, routeSearchTerms(item.route || {path:item.path, blurb:item.summary})) : 0})).filter(item => item.score >= 0);
   const alphabetic = sort === "name" ? 1 : sort === "-name" ? -1 : 0;
   if (alphabetic) matches.sort((a,b) => alphabetic * a.name.localeCompare(b.name) || a.path.localeCompare(b.path));
   else if (input) matches.sort((a,b) => a.score-b.score);

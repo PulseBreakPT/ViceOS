@@ -29,6 +29,8 @@ export async function auditNavigation(page,base,routes){
     await menu.getByTestId(id).click();
     await menu.getByTestId("nav-back").waitFor({state:"visible"});
     await menu.getByTestId("menu-sitemap-link").waitFor({state:"visible"});
+    const defaultSizes=await panel.locator('.nav3-topic').evaluateAll(nodes=>nodes.map(topic=>topic.querySelectorAll('a[data-nav-path]').length));
+    assert.ok(defaultSizes.every(n=>n>0&&n<=2),"Menu topics should start with no more than two links");
     await capture(panel,"data-nav-path",found);
     const topics=await panel.locator('[data-testid^="nav-topic-"]').evaluateAll(els=>els.map(el=>el.getAttribute("data-testid")));
     for(const topic of topics){
@@ -55,6 +57,19 @@ export async function auditNavigation(page,base,routes){
   assert.deepEqual([...indexed].sort(),expected,"Registered pages missing from actual full index");
   const count=await index.locator("a[data-sitemap-path]").count();
   assert.equal(count,expected.length,"Duplicate index links");
+  await index.getByTestId("sitemap-search").fill("comparar carros");
+  await page.waitForFunction(()=>new URLSearchParams(location.hash.split("?")[1]).get("q")==="comparar carros",{},{timeout:10000});
+  await index.getByTestId("sitemap-link-garage-compare").waitFor({state:"visible"});
+  const portugueseHits=new Set();
+  await capture(index,"data-sitemap-path",portugueseHits);
+  assert.ok(portugueseHits.has("/garage/compare")&&portugueseHits.size<expected.length,"Portuguese search must narrow to relevant pages");
+  await index.getByRole("button",{name:"Clear search",exact:true}).click();
+  await index.getByRole("button",{name:"Clear search",exact:true}).waitFor({state:"hidden",timeout:10000});
+  await page.waitForFunction(size=>!new URLSearchParams(location.hash.split("?")[1]).has("q")&&
+    document.querySelectorAll('[data-testid="navigation-index"] a[data-sitemap-path]').length===size,expected.length,{timeout:10000});
+  const restored=new Set();
+  await capture(index,"data-sitemap-path",restored);
+  assert.deepEqual([...restored].sort(),expected,"Clear search must restore every registered page");
   const databasePaths=new Set();
   await capture(index.getByTestId("sitemap-section-garage"),"data-sitemap-path",databasePaths);
   assert.ok(databasePaths.size>0&&databasePaths.size<expected.length,"Database category must be a nonempty subset of the full index");
