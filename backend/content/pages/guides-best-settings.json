@@ -154,7 +154,8 @@
       "status": "official",
       "body": [
         "Auto Drive can follow a destination when available in the cinematic camera. The less restrictive setting expands the situations where the game can use it; it does not make Auto Drive universally available. Reduced vehicle damage is a separate setting.",
-        "If a small impact causes unexpectedly severe damage in-game with Reduced Vehicle Damage enabled, check the installed game update. Rockstar listed a fix for unrealistic damage with this option on November 30. The note does not give a damage threshold or say that enabling it prevents all collision damage."
+        "If a small impact causes unexpectedly severe damage in-game with Reduced Vehicle Damage enabled, check the installed game update. Rockstar listed a fix for unrealistic damage with this option on November 30. The note does not give a damage threshold or say that enabling it prevents all collision damage.",
+        "Rockstar lists Reduced Vehicle Damage as an accessibility option that adjusts vehicle health. When comparing two vehicles in GTA VI, use the same setting and game version for both, and keep upgrades and the type of impact the same. A result recorded with the option on is not directly comparable to one recorded with it off."
       ],
       "links": [
         [
@@ -164,6 +165,10 @@
         [
           "ViceOS: Check the installed update",
           "/guides/patch-symptom-checks"
+        ],
+        [
+          "Rockstar Support: reduced vehicle damage and accessibility",
+          "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
         ]
       ]
     },

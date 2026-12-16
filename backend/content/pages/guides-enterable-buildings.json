@@ -11,7 +11,8 @@
       "body": [
         "A shop sign or a marked building proves where to look, not that every door will open. Check the listing for an observed entrance, and treat a venue with only a map pin as a location lead, not a confirmed walk-in.",
         "GTA Town describes a mapped subset of enterable locations. Do not read those counts as a total for the whole game or assume that a door is open in every story state.",
-        "Browse all 615 floor-plan entries at vice.city, or use That’s GTA to search by name. Check the place, district and branch before opening a plan. The count is for catalogue entries, not distinct buildings with confirmed walk-in access. Some buildings, such as the Starlet Motel, have several separate entries under one name.",
+        "Browse all 615 floor-plan entries at vice.city, or use That’s GTA to search by name. Check the place, district and branch before opening a plan. The count is for catalogue entries, not distinct buildings with confirmed walk-in access. The directory gives the Starlet Motel four entries: one two-level model and three one-level models, all linked to the same place. The place page numbers those five model levels together; that is not evidence of a five-storey motel.",
+        "Pleb Road Atlas offers a separate index of 351 plans drawn from game data. Use it as another way to look up a named interior, not as 351 additional walk-in locations.",
         "Use a 2D plan to compare levels and room layouts. LeonidaPedia’s 3D scenes show interiors as furnished by default, not which doors or floors are available at your point in the story. A model or floor plan is not a walkthrough or proof of entry."
       ],
       "links": [
@@ -26,6 +27,14 @@
         [
           "vice.city: browse 615 floor-plan entries",
           "https://vice.city/interiors/"
+        ],
+        [
+          "vice.city: Starlet Motel place record",
+          "https://vice.city/places/starlet-motel/"
+        ],
+        [
+          "Pleb Road Atlas: browse 351 plans",
+          "https://vi.plebmasters.de/map/plans"
         ],
         [
           "That’s GTA: search interiors by name",
@@ -326,6 +335,14 @@
     {
       "name": "LeonidaPedia · Ajax Gym 3D interior",
       "url": "https://leonidapedia.wiki/map/interiors/ajax-gym"
+    },
+    {
+      "name": "vice.city: Starlet Motel place record",
+      "url": "https://vice.city/places/starlet-motel/"
+    },
+    {
+      "name": "Pleb Road Atlas: browse 351 plans",
+      "url": "https://vi.plebmasters.de/map/plans"
     }
   ]
 }
