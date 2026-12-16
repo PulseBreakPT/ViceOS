@@ -62,13 +62,31 @@ class VehicleRequestNotes(unittest.TestCase):
         for key, landmark in ids.items():
             row = next(r for r in rows if r["id"] == key)
             record = dossiers[key]
-            original, detail = record["sections"][0]["blocks"]
+            blocks = record["sections"][0]["blocks"]
+            self.assertEqual(len(blocks), 3 if key == "vehicles/survivor-riata" else 2)
+            original, detail = blocks[:2]
             self.assertEqual(original["text"], row["note"])
             self.assertIn(landmark, detail["text"])
             evidence = detail["claim_source"]
             self.assertTrue(evidence["url"].startswith("https://www.pcgamer.com/"))
             self.assertEqual(evidence["status"], "reported")
             self.assertEqual(sum(s["url"] == evidence["url"] for s in record["sources"]), 1)
+        donor = dossiers["vehicles/survivor-riata"]["sections"][0]["blocks"]
+        self.assertNotIn("last scan", donor[1]["text"])
+        self.assertIn("Shoeless Keys scan", donor[2]["text"])
+        self.assertIn("orange-and-white barrel", donor[2]["text"])
+        cross_url = "https://www.gamesradar.com/games/grand-theft-auto/gta-6-riata-locations-wyman/"
+        self.assertEqual(donor[2]["claim_source"]["url"], cross_url)
+        self.assertEqual(donor[2]["claim_source"]["status"], "reported")
+        self.assertEqual(sum(s["url"] == cross_url for s in dossiers["vehicles/survivor-riata"]["sources"]), 1)
+        wrong = deepcopy(rows)
+        other = next(r for r in wrong if r["id"] == "vehicles/axanthic-transgressor")
+        other["visual_crosscheck"] = next(r["visual_crosscheck"] for r in rows if r["id"] == "vehicles/survivor-riata")
+        fresh = {r["id"]: {"sections": [], "sources": []} for r in wrong}
+        with self.assertRaises(ValueError):
+            add_request_dossier_notes(fresh, wrong)
+        self.assertTrue(all(not r["sections"] for r in fresh.values()))
+
         prior = deepcopy(dossiers)
         self.assertEqual(add_request_dossier_notes(dossiers, rows), 0)
         self.assertEqual(dossiers, prior)
