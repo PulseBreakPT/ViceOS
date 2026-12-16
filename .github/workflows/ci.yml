@@ -57,13 +57,18 @@ jobs:
           node-version: '22'
       - name: Install Yarn Classic
         run: npm install --global yarn@1.22.22
+      - name: Restore Yarn package downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/viceos-yarn
+          key: viceos-yarn-classic-1.22.22-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('frontend/package.json', 'frontend/yarn.lock') }}
       - name: Install dependencies
         run: |
           if [ -f yarn.lock ]; then
-            yarn install --frozen-lockfile --non-interactive
+            yarn install --cache-folder "$HOME/.cache/viceos-yarn" --frozen-lockfile --non-interactive
           else
             echo "::warning::No yarn.lock committed; dependency resolution is not reproducible."
-            yarn install --non-interactive
+            yarn install --cache-folder "$HOME/.cache/viceos-yarn" --non-interactive
           fi
       - name: Run frontend tests
         run: |
@@ -115,6 +120,12 @@ jobs:
         run: python3 scripts/prepare_official_media.py --check-build frontend/build
       - name: Check build output
         run: test -s build/index.html
+      - name: Restore Chromium for Playwright 1.56.1
+        if: github.event_name == 'pull_request'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: viceos-playwright-1.56.1-chromium-ubuntu-24.04-${{ runner.arch }}
       - name: Install PR audit browser
         if: github.event_name == 'pull_request'
         run: |
