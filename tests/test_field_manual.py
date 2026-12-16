@@ -83,7 +83,7 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 61)
+        self.assertEqual(len(tips), 62)
         scuba_heading = "Separate missing scuba gear from losing oxygen while wearing it"
         scuba_tip = next(tip for tip in tips if tip["heading"] == scuba_heading)
         self.assertEqual(scuba_tip["status"], "official")
@@ -161,6 +161,28 @@ class TestFieldManual(unittest.TestCase):
         waink_ambrosia = "Pair two different scans in Ambrosia"
         map_rows = json.loads((ROOT / "backend/data/ogm_locations.json").read_text(encoding="utf-8"))
         locations = {row["id"]: row for row in map_rows if row["kind"] == "waink"}
+        key_lento_heading = "Keep the house, boat and dog separate in Key Lento"
+        key_lento = next(tip for tip in tips if tip["heading"] == key_lento_heading)
+        key_lento_targets = {
+            "waink-curiosity-031": ("waink", "Christmas House"),
+            "standout-vehicle-083": ("vehicle", "Nagasaki Rudolph Tao"),
+            "random-event-297": ("event", "Festive Poodle"),
+        }
+        key_lento_map_links = {"/map?pin=" + pin for pin in key_lento_targets}
+        key_lento_dossier = "/garage/vehicles/rudolph-tao"
+        key_lento_source = "https://games.gg/grand-theft-auto-vi/guides/where-to-find-christmas-house-in-gta-6/"
+        self.assertEqual({url for _, url in key_lento["links"] if url.startswith("/")},
+                         key_lento_map_links | {key_lento_dossier})
+        self.assertEqual(sum(url == key_lento_source for _, url in key_lento["links"]), 1)
+        map_by_id = {row["id"]: row for row in map_rows}
+        self.assertEqual({pin: (map_by_id[pin]["kind"], map_by_id[pin]["name"])
+                          for pin in key_lento_targets}, key_lento_targets)
+        self.assertTrue(any(route["path"] == "/garage/vehicles" and route.get("entity") == "vehicles"
+                            for route in ROUTES))
+        self.assertIn("Curiosities", key_lento["body"][0])
+        self.assertIn("Standout Vehicles", key_lento["body"][1])
+        self.assertIn("animal Study prompt", key_lento["body"][1])
+        self.assertIn("Animals > Other", key_lento["body"][1])
         trophy_rows = json.loads((ROOT / "backend/data/gtatown_trophies.json").read_text(encoding="utf-8"))
         trophy_ids = {row["slug"] for rows in trophy_rows.values() if isinstance(rows, list)
                       for row in rows if isinstance(row, dict) and "slug" in row}
@@ -187,6 +209,7 @@ class TestFieldManual(unittest.TestCase):
         extended = {
             weather_heading: 3, report_heading: 6, firmware_heading: 3,
             wildlife_heading: 3, "Heat haze and scenery pop-in are different symptoms": 3,
+            key_lento_heading: 3,
         }
         for tip in tips:
             with self.subTest(tip=tip["heading"]):
@@ -205,6 +228,8 @@ class TestFieldManual(unittest.TestCase):
                         continue
                     if tip["heading"] == waink_ambrosia and url == "/track/trophies/you-wainker":
                         self.assertIn("you-wainker", trophy_ids)
+                        continue
+                    if tip is key_lento and url in key_lento_map_links | {key_lento_dossier, key_lento_source}:
                         continue
                     if (tip["heading"], url) in {(resume_heading, resume_source), (weather_heading, weather_source)}:
                         continue
