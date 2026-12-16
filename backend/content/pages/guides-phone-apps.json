@@ -127,11 +127,12 @@
       "status": "official",
       "body": [
         "The November 30 section of Rockstar’s update notes lists a fix for the phone Camera wrongly saying the Gallery was full. If the warning appears while taking a challenge photo, check for updates to GTA VI before deleting anything from your Gallery.",
-        "The fix concerns an incorrect warning. Rockstar's notes do not say that the photo limit increased."
+        "The fix concerns an incorrect warning. Rockstar's notes do not say that the photo limit increased.",
+        "If the Camera takes a picture but the objective does not advance, report that separately from a Gallery-full warning. Rockstar’s December 8 notes describe a separate photo interaction problem in one mission. Check the patch-symptom guide before deleting photos."
       ],
       "links": [
         [
-          "Rockstar Support · November 30 fixes",
+          "Rockstar Support · November 30 and December 8 fixes",
           "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
         ],
         [

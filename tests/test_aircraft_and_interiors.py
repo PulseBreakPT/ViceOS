@@ -55,9 +55,13 @@ class AircraftInteriorTests(unittest.TestCase):
                 self.assertEqual({url for _, url in plans["links"]}, {
                     "https://vice.city/interiors/nine1nine/", "/map?pin=nightclub-001",
                     "https://vice.city/interiors/ajax-gym/", "https://leonidapedia.wiki/map/interiors/ajax-gym",
+                    "https://leonidapedia.wiki/map/interiors/y-hotel",
                 })
                 self.assertIn("does not identify which stairs or doors", plans["body"][0])
                 self.assertIn("Neither source verifies", plans["body"][1])
+                self.assertIn("gym interior, not a plan of Suite 701 or the full hotel", plans["body"][2])
+                self.assertIn("placement count is not a floor count", plans["body"][2])
+                self.assertIn("https://leonidapedia.wiki/map/interiors/y-hotel", valid)
                 nightclub = sections["An empty venue and a locked door are different checks"]
                 self.assertEqual(nightclub["status"], "official")
                 self.assertIn("do not identify the affected venues", nightclub["body"][0])

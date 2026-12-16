@@ -48,6 +48,11 @@ class CreatorReferenceEditingTests(unittest.TestCase):
         self.assertIn("/guides/beginners-guide", {url for _, url in phone["sections"][-1]["links"]})
         gallery = next(s for s in phone["sections"] if s["heading"] == "Camera says the Gallery is full")
         self.assertIn("November 30", gallery["body"][0])
+        self.assertIn("do not say that the photo limit increased", gallery["body"][1])
+        self.assertIn("objective does not advance", gallery["body"][2])
+        self.assertIn("December 8", gallery["body"][2])
+        self.assertNotIn("Power Play", " ".join(gallery["body"]))
+        self.assertEqual(sum("930-087-001" in url for _, url in gallery["links"]), 1)
         self.assertIn("/guides/patch-symptom-checks", {url for _, url in gallery["links"]})
         self.assertEqual([x["heading"].split(":")[0] for x in phone["sections"][:3]],
                          ["BuckMe", "RydeMe", "WAiNK"])
