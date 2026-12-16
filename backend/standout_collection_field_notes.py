@@ -70,6 +70,10 @@ LOCATION_OVERRIDES = {
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
 RETRO_PINS = {
+    "applesauce-bobcat": "standout-vehicle-294",
+    "holdout-sungrazer": "standout-vehicle-032",
+    "meteor-duster": "standout-vehicle-162",
+    "oubliette-coquette": "standout-vehicle-288",
     "magma-cliffhanger": "standout-vehicle-070",
     "obsidian-sovereign": "standout-vehicle-293",
     "silver-bullet-mallard": "standout-vehicle-199",
