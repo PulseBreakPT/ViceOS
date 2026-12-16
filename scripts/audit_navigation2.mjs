@@ -57,19 +57,29 @@ export async function auditNavigation(page,base,routes){
   assert.deepEqual([...indexed].sort(),expected,"Registered pages missing from actual full index");
   const count=await index.locator("a[data-sitemap-path]").count();
   assert.equal(count,expected.length,"Duplicate index links");
-  await index.getByTestId("sitemap-search").fill("comparar carros");
-  await page.waitForFunction(()=>new URLSearchParams(location.hash.split("?")[1]).get("q")==="comparar carros",{},{timeout:10000});
-  await index.getByTestId("sitemap-link-garage-compare").waitFor({state:"visible"});
-  // The target link also exists in the unfiltered index. At 4K the hash can
-  // update before React commits the narrowed result set.
-  await page.waitForFunction(size=>{
-    const links=[...document.querySelectorAll('[data-testid="navigation-index"] a[data-sitemap-path]')]
-      .filter(a=>a.getClientRects().length&&getComputedStyle(a).visibility!=="hidden");
-    return links.length<size&&links.some(a=>a.getAttribute("data-sitemap-path")==="/garage/compare");
-  },expected.length,{timeout:10000});
-  const portugueseHits=new Set();
-  await capture(index,"data-sitemap-path",portugueseHits);
-  assert.ok(portugueseHits.has("/garage/compare")&&portugueseHits.size<expected.length,"Portuguese search must narrow to relevant pages");
+  const portugueseRoutes=[
+    ["comparar carros","/garage/compare"],
+    ["quero comparar carros","/garage/compare"],
+    ["plantas dos interiores","/guides/enterable-buildings"],
+    ["onde encontrar plantas dos interiores","/guides/enterable-buildings"],
+    ["edifícios onde posso entrar","/guides/enterable-buildings"],
+    ["mapa em 3D","/3d"],
+    ["códigos de batota","/cheats"],
+    ["quero completar o jogo a 100%","/track"],
+  ];
+  for(const [query,target] of portugueseRoutes){
+    await index.getByTestId("sitemap-search").fill(query);
+    await page.waitForFunction(value=>new URLSearchParams(location.hash.split("?")[1]).get("q")===value,query,{timeout:10000});
+    // Wait for the rendered filter as well as the URL, even when the target is already visible.
+    await page.waitForFunction(path=>{
+      const links=[...document.querySelectorAll('[data-testid="navigation-index"] a[data-sitemap-path]')]
+        .filter(a=>a.getClientRects().length&&getComputedStyle(a).visibility!=="hidden");
+      return links.length===1&&links[0].getAttribute("data-sitemap-path")===path;
+    },target,{timeout:10000});
+    const portugueseHits=new Set();
+    await capture(index,"data-sitemap-path",portugueseHits);
+    assert.deepEqual([...portugueseHits],[target],"Portuguese page search: "+query);
+  }
   await index.getByRole("button",{name:"Clear search",exact:true}).click();
   await index.getByRole("button",{name:"Clear search",exact:true}).waitFor({state:"hidden",timeout:10000});
   await page.waitForFunction(size=>!new URLSearchParams(location.hash.split("?")[1]).has("q")&&
