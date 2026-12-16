@@ -18,6 +18,7 @@ import { Credit, Empty, Img, Notice, SectionHead, ShareButton, Status } from "@/
 import { LinkList, PageHead, RouteCard } from "@/components/Page";
 import { EditorialContents, editorialSectionClass, RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { Gallery } from "@/components/Lightbox";
+import { entityOfficialImage, entityDisplayGallery } from "@/lib/officialMedia";
 
 const usePageDoc = (route) => {
   const { data, error, mutate } = useApi(`/page?path=${encodeURIComponent(route.path)}`);
@@ -139,7 +140,11 @@ export function SheetRecord({ route, slug }) {
   const known = (value) => value != null && value !== "" && !/^(unknown|not documented|n\/a|—)$/i.test(String(value).trim());
   const facts = Object.entries(rec?.fields || {}).filter(([k, v]) => !(page?.fields || []).includes(k) && known(v));
   const primaryFields = (page?.fields || []).filter(f => known(rec?.fields?.[f]));
-  const gallery = (dossier?.gallery || []).filter(im => (typeof im === "string" ? im : im.src) !== rec?.image);
+  const mediaEntity = rec ? {...rec, category: route.rkey, slug} : null;
+  const cover = entityOfficialImage(mediaEntity);
+  const gallery = entityDisplayGallery(mediaEntity, dossier?.gallery || [])
+    .map(im => typeof im === "string" ? {src: im, alt: rec?.name} : im)
+    .filter(im => im.src !== cover);
   usePage(rec ? rec.name : null, route.theme);
   if (!page && error && error.response?.status!==404)return <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} /></div>;
   if (!page && !error) return <div className="wrap page-head pb-24"><Loading /></div>;
@@ -161,14 +166,14 @@ export function SheetRecord({ route, slug }) {
       </PageHead>
       <div className="grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] mt-[calc(var(--u)*12)]">
         <div className="min-w-0 grid gap-[calc(var(--u)*3)] content-start">
-          {rec.image && <div className="card"><div className="card__media aspect-[16/10]"><Img src={rec.image} w={1280} alt={rec.name} className="absolute inset-0" /></div></div>}
+          {cover && <div className="card"><div className="card__media aspect-[16/10]"><Img src={cover} w={1280} alt={rec.name} className="absolute inset-0" /></div></div>}
           {rec.record && !dossier && <Loading />}
-          {!rec.image && gallery.length > 0 && <section className="grid gap-3" aria-label="Record cover"><Gallery images={gallery.slice(0, 1)} id={gallery.length === 1 ? "sheet-record-gallery" : "sheet-record-cover"} cols="grid-cols-1" feature={false} /><p className="xs mute m-0">{gallery[0].credit || "Image © Rockstar Games"}</p></section>}
+          {!cover && gallery.length > 0 && <section className="grid gap-3" aria-label="Record cover"><Gallery images={gallery.slice(0, 1)} id={gallery.length === 1 ? "sheet-record-gallery" : "sheet-record-cover"} cols="grid-cols-1" feature={false} /><p className="xs mute m-0">{gallery[0].credit || "Image © Rockstar Games"}</p></section>}
           <RecordSections rec={dossier} />
-          {gallery.length > (rec.image ? 0 : 1) && (
+          {gallery.length > (cover ? 0 : 1) && (
             <section aria-label="Official record gallery" className="grid gap-3">
               <h2 className="h3">Gallery</h2>
-              <Gallery images={rec.image ? gallery : gallery.slice(1)} id="sheet-record-gallery" cols={gallery.length - (rec.image ? 0 : 1) === 1 ? "grid-cols-1" : undefined} feature={false} />
+              <Gallery images={cover ? gallery : gallery.slice(1)} id="sheet-record-gallery" cols={gallery.length - (cover ? 0 : 1) === 1 ? "grid-cols-1" : undefined} feature={false} />
               <p className="xs mute m-0">Image © Rockstar Games</p>
             </section>
           )}

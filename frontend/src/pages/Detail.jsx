@@ -107,7 +107,7 @@ export default function Detail({ route, category, slug, dynamic }) {
 
   if (category === "characters" && !e.masked) {
     const record = orderCategoryRecord(data.record, category);
-    const images = entityDisplayGallery(e, e.extra?.images || []).map(im => typeof im === "string" ? {src: im, alt: e.name} : im);
+    const images = entityDisplayGallery(e, [...(e.extra?.images || []), ...(record?.gallery || [])]).map(im => typeof im === "string" ? {src: im, alt: e.name} : im);
     const sections = (record?.sections || []).filter(s => prefs.spoilers || !s.spoiler).map(s => ({ ...s, blocks: s.blocks.filter(b => b.t === "p") })).filter(s => s.blocks.length);
     const relations = new Map();
     if (prefs.spoilers) {

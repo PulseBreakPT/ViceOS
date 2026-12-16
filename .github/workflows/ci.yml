@@ -25,6 +25,7 @@ jobs:
           python -m unittest discover -s tests -p test_sss_intelligence.py
           python -m unittest discover -s tests -p test_contextual_visuals.py
           python -m unittest discover -s tests -p test_official_media_publication.py
+          python -m unittest discover -s tests -p test_universal_image_discovery.py
           python scripts/validate_data.py
           python scripts/export_static.py
       - name: Validate the separate Pages data candidate
