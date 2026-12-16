@@ -73,7 +73,7 @@ export const SearchOverlay = ({ open, onOpenChange, onCloseAutoFocus }) => {
               <input autoFocus type="search" className="search__input" value={q} maxLength={120} onChange={(e) => {setQ(e.target.value);if(!e.target.value.trim())setScope("all");}} placeholder="Pages, vehicles, weapons, missions, places…" data-testid="search-input" />
               {q && <button type="button" className="nav3-search-clear icon-btn icon-btn--sm" aria-label="Clear search" onClick={()=>{setQ("");setTerm("");setScope("all");box.current?.querySelector("input")?.focus();}}><X /></button>}
             </label>
-            <p className="xs mute mt-3 mb-0 flex flex-wrap items-center gap-x-4 gap-y-1">
+            <p className="search-keys xs mute mt-3 mb-0 flex flex-wrap items-center gap-x-4 gap-y-1">
               <span>↑ ↓ to move</span><span className="inline-flex items-center gap-1"><CornerDownLeft className="w-3 h-3" aria-hidden="true" /> to open</span><span>Esc to close</span><span>/ or Ctrl K to search from any page</span>
             </p>
 

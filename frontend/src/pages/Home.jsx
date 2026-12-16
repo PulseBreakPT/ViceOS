@@ -4,12 +4,13 @@ import { routeBannerArt, officialSrcSet, homeCardArt, entityCardImage } from "@/
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, ChevronDown, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BarChart3, BookOpen, Car, ChevronDown, Compass, Dices, Heart, ListChecks, Map, Scale, Search, Vault } from "lucide-react";
 import { fmtDate, rs, useApi } from "@/lib/api";
 import { CATS, SECTION_ICONS } from "@/lib/categories";
 import { catalogPath, tid, useManifest } from "@/lib/routes";
 import { usePage } from "@/lib/page";
 import { StationButton } from "@/lib/audio";
+import { DataUnavailable } from "@/components/RouteRecovery";
 import { EntityCard } from "@/components/EntityCard";
 import { CountUp, Img, Rail, Reveal, SectionHead } from "@/components/kit";
 
@@ -25,46 +26,55 @@ const TOOLS = [
   ["/favorites", Heart, "Favorites", "Everything you have saved, in one place, without an account."],
 ];
 
-const Hero = ({ off, meta }) => {
+const SHORTCUTS = [
+  ["/garage/vehicles", Car, "Vehicles", "hero-database-cta"],
+  ["/guides", BookOpen, "Guides"],
+  ["/track", ListChecks, "100% checklist"],
+  ["/gta6-statistics", BarChart3, "Statistics", "hero-statistics-cta"],
+];
+
+const Hero = ({ off, meta, onSearch }) => {
   const homeArt = routeBannerArt({path: "/"});
-  const total = Object.values(meta.counts).reduce((a, b) => a + b, 0);
-  const out = new Date(`${off.home.release}T00:00:00Z`) <= new Date();
+  const total = meta && Object.values(meta.counts).reduce((a, b) => a + b, 0);
+  const out = off && new Date(`${off.home.release}T00:00:00Z`) <= new Date();
   return (
-    <section className="premiere" data-testid="home-hero">
+    <section className="premiere wrap" data-testid="home-hero">
       <div className="premiere__stage">
-        {homeArt ? <picture data-testid="home-hero-art">
-          <img src={rs(homeArt, 1024)} sizes="100vw" srcSet={officialSrcSet(homeArt) || undefined}
-            alt="Grand Theft Auto VI cover art with Jason and Lucia" fetchPriority="high" />
-        </picture> : <div className="premiere__brand" data-testid="home-hero-art" aria-hidden="true">VICEOS</div>}
-        <div className="premiere__bar" data-testid="home-hero-copy">
-          <div>
-            <h1>Welcome to Leonida</h1>
-            <p>Unofficial GTA VI companion</p>
-          </div>
-          <Link to="/map" className="btn" data-testid="hero-map-cta">Open Map <ArrowRight className="nudge" /></Link>
-          <div className="premiere__platforms" data-testid="home-release-info">
-            <strong>{off.home.platforms.join("  /  ")}</strong>
-            <p>{out ? "Released" : "Coming"} {fmtDate(off.home.release)}</p>
+        <div className="premiere__poster">
+          {homeArt ? <picture data-testid="home-hero-art">
+            <img src={rs(homeArt, 1024)} sizes="(min-width: 1024px) 54vw, 100vw" srcSet={officialSrcSet(homeArt) || undefined}
+              width="1600" height="900" alt="Grand Theft Auto VI cover art with Jason and Lucia" fetchPriority="high" />
+          </picture> : <div className="premiere__brand" data-testid="home-hero-art" aria-hidden="true">VICEOS</div>}
+          <ReferenceLink href="https://www.rockstargames.com/VI/" data-testid="home-hero-photo-source">{homeArt ? "Cover art © Rockstar Games" : "Official GTA VI artwork · Rockstar Games"}</ReferenceLink>
+        </div>
+        <div className="premiere__copy" data-testid="home-hero-copy">
+          <p className="premiere__edition">Unofficial GTA VI companion</p>
+          <h1><span>Welcome to</span>{" "}<strong>Vice City</strong></h1>
+          <p className="premiere__lead" data-testid="home-hero-lead">Find places on the map, compare vehicles and track collectibles across Leonida.</p>
+          <div className="premiere__actions">
+            <Link to="/map" className="btn" data-testid="hero-map-cta"><Map aria-hidden="true" /> Open map</Link>
+            <button type="button" className="btn btn--ghost" data-testid="hero-search" aria-haspopup="dialog" onClick={onSearch}>
+              <Search aria-hidden="true" /> Search ViceOS <kbd aria-hidden="true">/</kbd>
+            </button>
           </div>
         </div>
-        <button type="button" className="premiere__next" aria-label="Explore Leonida"
-          onClick={() => document.getElementById("leonida-guide")?.scrollIntoView({ block: "start" })}>
-          <ChevronDown aria-hidden="true" />
-        </button>
+        <p className="premiere__platforms" data-testid="home-release-info">
+          {off && <><span>{off.home.platforms.join("  /  ")}</span><span>{out ? "Released" : "Coming"} {fmtDate(off.home.release)}</span></>}
+        </p>
       </div>
-      <div className="wrap premiere__guide" id="leonida-guide">
-        <h2 className="d2">Explore Vice City</h2>
-        <p className="soft" data-testid="home-hero-lead">Find places on the map, compare vehicles and track collectibles.</p>
-        <div className="home-actions">
-          <button type="button" className="btn" aria-haspopup="dialog" onClick={()=>document.querySelector('[data-testid="header-search-button"]')?.click()}>Search ViceOS</button>
-          <Link to="/guides" className="btn btn--ghost">Guides</Link>
-          <Link to="/track" className="btn btn--ghost">100% checklist</Link>
-          <Link to="/garage/vehicles" className="btn" data-testid="hero-database-cta">Browse vehicles</Link>
-          <Link to="/gta6-statistics" className="btn" data-testid="hero-statistics-cta">GTA6 statistics</Link>
+      <nav className="premiere__guide" id="leonida-guide" aria-label="Explore Leonida">
+        <div className="premiere__label">
+          <h2 className="d3">Explore Leonida</h2>
+          {meta && <p>{total.toLocaleString()} entries <span>·</span> {meta.pins.toLocaleString()} map pins</p>}
         </div>
-        <p className="sm mute">{total.toLocaleString()} entries · {meta.pins.toLocaleString()} map pins</p>
-        <ReferenceLink href="https://www.rockstargames.com/VI/" data-testid="home-hero-photo-source">{homeArt ? "Cover art © Rockstar Games" : "Official GTA VI artwork · Rockstar Games"}</ReferenceLink>
-      </div>
+        <div className="shortcuts">
+          {SHORTCUTS.map(([path, Icon, label, testId]) => (
+            <Link key={path} to={path} data-testid={testId}>
+              <Icon aria-hidden="true" /><span>{label}</span><ArrowUpRight aria-hidden="true" />
+            </Link>
+          ))}
+        </div>
+      </nav>
     </section>
   );
 };
@@ -130,40 +140,38 @@ const Resume = ({ manifest }) => {
 };
 
 const Sections = ({ m }) => {
-  const [prefs]=usePrefs();
-  const groups=navigationModel(m,prefs.spoilers).filter(g=>g.id!=="account");
+  const [prefs] = usePrefs();
+  const groups = navigationModel(m, prefs.spoilers).filter(g => g.id !== "account");
   return (
-  <section className="section wrap grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]" data-testid="home-sections">
-    <div className="home-section-intro lg:sticky lg:top-[calc(var(--header-h)+var(--u)*4)] self-start">
-      <h2 className="d2 mt-3">Browse by category</h2>
-      <p className="body soft mt-[calc(var(--u)*5)] max-w-[38ch]">
-        Choose a category or go straight to the map, walkthroughs, vehicle comparisons and completion tools.
-      </p>
-      <div className="flex flex-wrap gap-3 mt-[calc(var(--u)*6)]">
-        <Link to="/sitemap" className="btn" data-testid="home-sitemap-link">See all pages</Link>
-        <Link to="/about" className="btn btn--ghost" data-testid="home-sources-link">How sources work</Link>
+    <section className="section wrap home-sections" data-testid="home-sections">
+      <div className="home-section-intro">
+        <h2 className="d2">Browse by category</h2>
+        <Link to="/sitemap" className="btn btn--ghost btn--sm" data-testid="home-sitemap-link">See all pages <ArrowRight aria-hidden="true" /></Link>
       </div>
-    </div>
-    <div className="grid-auto" style={{ "--min": "17rem" }}>
-      {groups.map((s, i) => {
-        const Icon = SECTION_ICONS[s.id === "site" ? "tools" : s.id];
-        const list = homeNavigationLinks(s,m,prefs.spoilers);
-        const count = s.topics.reduce((n,t)=>n+t.routes.length,Number(Boolean(s.overview)));
-        return (
-          <Reveal key={s.id} delay={(i % 3) * 0.05} className="card p-[calc(var(--u)*5)] gap-[calc(var(--u)*4)]" data-testid={`home-section-${s.id}`}>
-            <span className="flex items-center justify-between"><Icon className="w-6 h-6 text-[var(--accent-2)]" aria-hidden="true" /><span className="count count--lg">{count}</span></span>
-            <h3 className="d3"><Link to={s.overview?.path || `/sitemap?category=${s.id}`} className="text-inherit no-underline hover:underline" data-testid={`home-section-link-${s.id}`}>{s.label}</Link></h3>
-            <ul className="list-none m-0 p-0 grid gap-2">
-              {list.map((r) => (
-                <li key={r.path}><Link to={r.path} className="tap sm soft hover:text-white transition-colors flex items-center gap-2" data-testid={`home-link-${tid(r.path)}`}>{r.title}{r.status === "sheet" && <i className="pip" aria-label="Open sheet" />}</Link></li>
-              ))}
-            </ul>
-            <Link to={`/sitemap?category=${s.id}`} className="chip w-fit mt-auto" data-testid={`home-section-more-${s.id}`}>All {s.label} pages</Link>
-          </Reveal>
-        );
-      })}
-    </div>
-  </section>
+      <div className="home-groups">
+        {groups.map(s => {
+          const Icon = SECTION_ICONS[s.id === "site" ? "tools" : s.id];
+          const list = homeNavigationLinks(s, m, prefs.spoilers);
+          const count = s.topics.reduce((n, t) => n + t.routes.length, Number(Boolean(s.overview)));
+          return (
+            <details key={s.id} data-testid={`home-section-${s.id}`}>
+              <summary>
+                <Icon aria-hidden="true" /><span>{s.label}</span>
+                <span className="count">{count}</span><ChevronDown aria-hidden="true" />
+              </summary>
+              <ul>
+                <li><Link to={s.overview?.path || `/sitemap?category=${s.id}`} data-testid={`home-section-link-${s.id}`}>{s.label} overview <ArrowUpRight aria-hidden="true" /></Link></li>
+                {list.map(r => <li key={r.path}>
+                  <Link to={r.path} data-testid={`home-link-${tid(r.path)}`}>{r.title}{r.status === "sheet" && <i className="pip" aria-label="Open sheet" />}</Link>
+                </li>)}
+                <li><Link to={`/sitemap?category=${s.id}`} data-testid={`home-section-more-${s.id}`}>All {s.label} pages <ArrowRight aria-hidden="true" /></Link></li>
+              </ul>
+            </details>
+          );
+        })}
+      </div>
+      <Link to="/about" className="credit" data-testid="home-sources-link">How sources work</Link>
+    </section>
   );
 };
 
@@ -287,21 +295,34 @@ const Latest = ({ off }) => {
 
 };
 
-export default function Home() {
+export default function Home({ onSearch }) {
   usePage(null, "indigo");
   const m = useManifest();
-  const { data: off } = useApi("/official");
-  const { data: meta } = useApi("/meta");
+  const { data: off, error: offError, mutate: reloadOfficial } = useApi("/official");
+  const { data: meta, error: metaError, mutate: reloadMeta } = useApi("/meta");
   const { data: chars } = useApi("/catalog/characters?limit=100");
   const { data: regions } = useApi("/catalog/locations?f=type:Region&limit=6");
-  if (!off || !meta || !m) return <div className="wrap page-head pb-24" data-testid="home-loading"><div className="skeleton h-[70vh]" /></div>;
   return (
     <div data-testid="home-page">
-      <Hero off={off} meta={meta} />
+      <Hero off={off} meta={meta} onSearch={onSearch} />
+      {(!off && offError) || (!meta && metaError) ? (
+        <div className="wrap section"><DataUnavailable retry={() => { reloadOfficial(); reloadMeta(); }} /></div>
+      ) : !off || !meta || !m ? (
+        <div className="wrap section" role="status" data-testid="home-loading">
+          <span className="sr-only">Loading categories</span><div className="skeleton h-32" />
+        </div>
+      ) : <HomeSections m={m} meta={meta} off={off} chars={chars} regions={regions} />}
+    </div>
+  );
+}
+
+function HomeSections({ m, meta, off, chars, regions }) {
+  return (
+    <>
       <Resume manifest={m} />
       <Sections m={m} />
-      <Latest off={off} />
       <Features />
+      <Latest off={off} />
       <Tools />
       <Synopsis home={off.home} />
       {chars && (
@@ -325,7 +346,6 @@ export default function Home() {
         <Database meta={meta} />
       </details>
       <Radio stations={off.radio} />
-
-    </div>
+    </>
   );
 }

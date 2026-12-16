@@ -5,6 +5,8 @@ import "@/index.css";
 import App from "@/App";
 import "@/leonida.css";
 import "@/responsive.css";
+import "@/companion.css";
+import "@/home.css";
 import "@/full-frame-media.css";
 
 const queryClient = new QueryClient({
