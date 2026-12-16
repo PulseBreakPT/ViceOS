@@ -5,7 +5,7 @@
   "kicker": "Hunting wildlife",
   "summary": "Bret’s tenth deck asks for the albino American alligator, not the standard gator or the albino caiman.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-15",
   "source": {
     "name": "PowerPyx: Bret’s Target Decks",
     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -27,6 +27,22 @@
             "locus": "Deck 10: Albino American Alligator",
             "status": "reported",
             "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study from the bank",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Push Square lists Buckskin Swamp, Lake Leonida and Kelly River as search zones for the tenth deck, not as fixed gator locations. If you see a pale gator on the water, keep to the bank and identify it through binoculars before moving on; the guide reports that approaching can provoke an attack.",
+          "claim_source": {
+            "name": "Push Square: Bret’s Hunting Target Deck Locations",
+            "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+            "locus": "Deck 10 search zones and Albino American Alligator identification",
+            "status": "reported",
+            "checked": "2026-12-15"
           }
         }
       ]
@@ -62,6 +78,13 @@
       "locus": "Hunting log and binoculars study",
       "status": "reported",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "Push Square: Bret’s Hunting Target Deck Locations",
+      "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+      "locus": "Deck 10 search zones and Albino American Alligator identification",
+      "status": "reported",
+      "checked": "2026-12-15"
     }
   ]
 }

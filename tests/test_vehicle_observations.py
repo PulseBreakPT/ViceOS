@@ -75,7 +75,20 @@ class StandoutCollectionFieldNotesTest(unittest.TestCase):
         actual = {key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") in allowed
             for s in row["sections"] for b in s["blocks"])}
-        self.assertEqual(len(actual), 181)
+        retro = {
+            "magma-cliffhanger": "standout-vehicle-070", "obsidian-sovereign": "standout-vehicle-293",
+            "silver-bullet-mallard": "standout-vehicle-199", "spiderweb-coquette": "standout-vehicle-107",
+            "springtime-sungrazer": "standout-vehicle-253",
+        }
+        self.assertEqual(len(actual), 186)
+        actual_retro = {}
+        for key in actual:
+            for sec in dossiers[key]["sections"]:
+                if any(block.get("claim_source", {}).get("url") == SOURCES["Retro"] for block in sec["blocks"]):
+                    self.assertNotIn(key, actual_retro)
+                    actual_retro[key] = [item["map_pin"] for block in sec["blocks"] if block["t"] == "list"
+                                         for item in block["items"] if "map_pin" in item]
+        self.assertEqual(actual_retro, {"vehicles/" + slug: [pin] for slug, pin in retro.items()})
         fine_slugs = ('pop-art-cypher', 'king-of-swing-youga', 'elven-queen-youga', 'flower-powered-rancher', 'flower-child-woodland', 'dot-matrix-dibnah', 'street-art-squalo', 'tap-tap-walton', 'third-eye-youga', 'trippin-picador', 'splattered-vitello', 'hung-carbon-rs')
         self.assertEqual({key for key, row in dossiers.items() if any(
             b.get("claim_source", {}).get("url") == SOURCES["Fine Art"]

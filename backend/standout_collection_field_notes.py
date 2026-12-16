@@ -24,6 +24,7 @@ SOURCES = {
     "Law & Order": POWERPYX + "gta-6-law-order-standout-vehicle-locations/",
     "Ultra-Luxe": POWERPYX + "gta-6-ultra-luxe-standout-vehicle-locations/",
     "Leonida Man": POWERPYX + "gta-6-leonida-man-standout-vehicle-locations/",
+    "Retro": POWERPYX + "gta-6-retro-standout-vehicle-locations/",
     "Fine Art": POWERPYX + "gta-6-fine-art-standout-vehicle-locations/",
 }
 RAMPANT_SOURCE = GTABASE + "rampant-stallion"  # PowerPyx lists it without location notes.
@@ -68,7 +69,15 @@ LOCATION_OVERRIDES = {
     "pink-champagne-caddy": "https://vicehustle.com/vehicles/maibatsu-pink-champagne-caddy/",
     "shes-all-that-blista": "https://gtatown.com/garage/vehicles/shes-all-that-blista",
 }
+RETRO_PINS = {
+    "magma-cliffhanger": "standout-vehicle-070",
+    "obsidian-sovereign": "standout-vehicle-293",
+    "silver-bullet-mallard": "standout-vehicle-199",
+    "spiderweb-coquette": "standout-vehicle-107",
+    "springtime-sungrazer": "standout-vehicle-253",
+}
 SUPPORT = {
+    "springtime-sungrazer": {"https://allthings.how/gta-6-how-to-register-a-car/": "All Things How · In-game registration prompts and fees"},
     "diy-chavos": {"https://gtatown.com/locations/dinka-diy-chavos": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check"},
     "preachers-moocher": {"https://gtatown.com/locations/willard-preachers-moocher": "gtatown.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check"},
     "finns-reclaimer": {"https://gtadojo.com/guides/where-to-find-finns-reclaimer": "gtadojo.com · Location cross-check", "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/": "www.powerpyx.com · Location cross-check"},
@@ -168,6 +177,10 @@ def append_notes(dossiers, rows=None):
     raw = json.loads((DATA / "gtatown_vehicles.json").read_text(encoding="utf-8"))
     identities = next(v for v in raw.values() if isinstance(v, list) and v and isinstance(v[0], dict) and "slug" in v[0])
     known = {row["slug"]: row for row in identities}
+    reviewed_pins = {}
+    if any("map_pin" in row for row in rows):
+        locations = json.loads((DATA / "ogm_locations.json").read_text(encoding="utf-8"))
+        reviewed_pins = {pin["id"]: pin for pin in locations if pin.get("id") in RETRO_PINS.values()}
     staged, seen = [], set()
     for row in rows:
         slug, group = row["slug"], row["group"]
@@ -192,6 +205,14 @@ def append_notes(dossiers, rows=None):
         if existing and (existing.get("key"), existing.get("slug")) != ("vehicles", slug):
             raise ValueError(f"Unexpected vehicle dossier: {key}")
         sources = [(claim["name"], claim["url"])] + [(allowed[url], url) for url in references]
+        if "map_pin" in row:
+            pin_id = row["map_pin"]
+            pin = reviewed_pins.get(pin_id)
+            if (group != "Retro" or RETRO_PINS.get(slug) != pin_id or not pin or
+                    pin.get("kind") != "vehicle" or not pin.get("name", "").endswith(row["name"])):
+                raise ValueError(f"Unverified Retro map pin: {slug}")
+            section = {**section, "blocks": [*section["blocks"], {"t": "list", "track": False,
+                       "items": [{"title": "Open the existing vehicle pin", "map_pin": pin_id}]}]}
         staged.append((key, slug, section, sources))
 
     for key, slug, section, sources in staged:

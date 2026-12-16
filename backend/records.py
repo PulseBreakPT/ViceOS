@@ -50,6 +50,8 @@ def load(base=None):
     field_notes_overlay(out, base)
     from mall_visit_notes import append_visit_notes
     append_visit_notes(out, base)
+    from interior_access_notes import append_interior_notes
+    append_interior_notes(out, base)
     return out
 
 

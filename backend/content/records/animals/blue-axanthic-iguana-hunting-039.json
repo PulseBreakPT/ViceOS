@@ -5,7 +5,7 @@
   "kicker": "Hunting wildlife",
   "summary": "Blue Axanthic Iguana has its own study entry and is the specific iguana named in the ninth deck.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-15",
   "source": {
     "name": "PowerPyx: Bret’s Target Decks",
     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -27,6 +27,22 @@
             "locus": "Deck 9: Blue Axanthic Iguana",
             "status": "reported",
             "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Start in the active search zone",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Tola Bay, North Bobcat Key and Bobcat Creek are reported search zones for the ninth deck. When an active circle reaches the coast, study silhouettes near the water before walking closer: Push Square notes that the bright blue variant flees when approached. The circle does not mark a particular iguana.",
+          "claim_source": {
+            "name": "Push Square: Bret’s Hunting Target Deck Locations",
+            "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+            "locus": "Deck 9 map objectives and Blue Axanthic Iguana behaviour",
+            "status": "reported",
+            "checked": "2026-12-15"
           }
         }
       ]
@@ -62,6 +78,13 @@
       "locus": "Hunting log and binoculars study",
       "status": "reported",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "Push Square: Bret’s Hunting Target Deck Locations",
+      "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+      "locus": "Deck 9 map objectives and Blue Axanthic Iguana behaviour",
+      "status": "reported",
+      "checked": "2026-12-15"
     }
   ]
 }
