@@ -182,8 +182,10 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn("temporary outfit that remains on the character", report["body"][3])
         self.assertIn("Ultimate Edition item absent from a shop is a third case", report["body"][3])
         self.assertIn("dialogue and effects still work but only songs are silent", report["body"][4])
+        self.assertIn("a Store tile opens the wrong page", report["body"][5])
+        self.assertIn("not evidence that you lost ownership", report["body"][5])
         extended = {
-            weather_heading: 3, report_heading: 5, firmware_heading: 3,
+            weather_heading: 3, report_heading: 6, firmware_heading: 3,
             wildlife_heading: 3, "Heat haze and scenery pop-in are different symptoms": 3,
         }
         for tip in tips:

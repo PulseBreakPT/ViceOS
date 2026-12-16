@@ -178,7 +178,8 @@
       "body": [
         "The vice.city reconstruction separates two levels at NINE1NINE. Start with the Downtown venue marker if you need the street approach. The plan is a layout reference; it does not identify which stairs or doors are open in your current game state.",
         "At Ajax Gym on Oldby Island, vice.city separates five levels and LeonidaPedia offers a 3D view of the same named venue. Neither source verifies that all five levels are open, or identifies a numbered level as the Trauma Floor.",
-        "At the Y Hotel, the 3D cutaway labelled Y Hotel by LeonidaPedia is a gym interior, not a plan of Suite 701 or the full hotel. Its placement count is not a floor count. If the suite is your destination, use the separate lift and corridor directions above."
+        "At the Y Hotel, the 3D cutaway labelled Y Hotel by LeonidaPedia is a gym interior, not a plan of Suite 701 or the full hotel. Its placement count is not a floor count. If the suite is your destination, use the separate lift and corridor directions above.",
+        "For The Kimberley Hotel near Ocean Beach, vice.city shows two separate one-level layouts, listed at 66 m² and 40 m². Neither plan establishes which entrance works in the game or whether the layouts connect. Use them as separate references, not as the floors of a confirmed walk-in hotel."
       ],
       "links": [
         [
@@ -200,6 +201,14 @@
         [
           "LeonidaPedia · Y Hotel gym cutaway (not the suite)",
           "https://leonidapedia.wiki/map/interiors/y-hotel"
+        ],
+        [
+          "The Kimberley Hotel · 66 m² plan",
+          "https://vice.city/interiors/the-kimberley-hotel/"
+        ],
+        [
+          "The Kimberley Hotel · 40 m² plan",
+          "https://vice.city/interiors/the-kimberley-hotel-2/"
         ]
       ]
     },
@@ -352,6 +361,14 @@
     {
       "name": "LeonidaPedia · Y Hotel gym cutaway (not the suite)",
       "url": "https://leonidapedia.wiki/map/interiors/y-hotel"
+    },
+    {
+      "name": "The Kimberley Hotel · 66 m² plan",
+      "url": "https://vice.city/interiors/the-kimberley-hotel/"
+    },
+    {
+      "name": "The Kimberley Hotel · 40 m² plan",
+      "url": "https://vice.city/interiors/the-kimberley-hotel-2/"
     }
   ]
 }

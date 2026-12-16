@@ -60,6 +60,13 @@ export async function auditNavigation(page,base,routes){
   await index.getByTestId("sitemap-search").fill("comparar carros");
   await page.waitForFunction(()=>new URLSearchParams(location.hash.split("?")[1]).get("q")==="comparar carros",{},{timeout:10000});
   await index.getByTestId("sitemap-link-garage-compare").waitFor({state:"visible"});
+  // The target link also exists in the unfiltered index. At 4K the hash can
+  // update before React commits the narrowed result set.
+  await page.waitForFunction(size=>{
+    const links=[...document.querySelectorAll('[data-testid="navigation-index"] a[data-sitemap-path]')]
+      .filter(a=>a.getClientRects().length&&getComputedStyle(a).visibility!=="hidden");
+    return links.length<size&&links.some(a=>a.getAttribute("data-sitemap-path")==="/garage/compare");
+  },expected.length,{timeout:10000});
   const portugueseHits=new Set();
   await capture(index,"data-sitemap-path",portugueseHits);
   assert.ok(portugueseHits.has("/garage/compare")&&portugueseHits.size<expected.length,"Portuguese search must narrow to relevant pages");

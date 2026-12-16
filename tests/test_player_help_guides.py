@@ -118,6 +118,24 @@ class PlayerHelpGuideTests(unittest.TestCase):
         self.assertIn("alternative Focus Trails colours", motion["body"][4])
         self.assertEqual(sum(url == "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s" for _, url in motion["links"]), 1)
 
+    def test_interior_plans_and_store_links_do_not_prove_access_or_ownership(self):
+        routes = {route["path"]: route for route in sitemap.ROUTES}
+        interiors = sitemap.load_page(routes["/guides/enterable-buildings"])
+        layouts = next(s for s in interiors["sections"] if s["heading"] == "Compare published levels without assuming a route")
+        self.assertEqual(layouts["status"], "community")
+        hotel = next(p for p in layouts["body"] if "Kimberley Hotel" in p)
+        self.assertIn("two separate one-level layouts", hotel)
+        self.assertIn("whether the layouts connect", hotel)
+        for link in ("https://vice.city/interiors/the-kimberley-hotel/",
+                     "https://vice.city/interiors/the-kimberley-hotel-2/"):
+            self.assertEqual(sum(url == link for _, url in layouts["links"]), 1)
+            self.assertEqual(sum(source["url"] == link for source in interiors["sources"]), 1)
+        diagnosis = sitemap.load_page(routes["/guides/patch-symptom-checks"])
+        report = next(s for s in diagnosis["sections"] if s["heading"] == "Preserve the scene for a useful bug report")
+        tile = next(p for p in report["body"] if "tile opens the wrong page" in p)
+        for phrase in ("December 8", "November 30", "not evidence that you lost ownership"):
+            self.assertIn(phrase, tile)
+
     def test_relationship_explainer_preserves_existing_spoiler_route(self):
         route = next(route for route in sitemap.ROUTES if route['path'] == '/story/relationships')
         self.assertTrue(route.get('spoiler'))

@@ -56,6 +56,8 @@ class AircraftInteriorTests(unittest.TestCase):
                     "https://vice.city/interiors/nine1nine/", "/map?pin=nightclub-001",
                     "https://vice.city/interiors/ajax-gym/", "https://leonidapedia.wiki/map/interiors/ajax-gym",
                     "https://leonidapedia.wiki/map/interiors/y-hotel",
+                    "https://vice.city/interiors/the-kimberley-hotel/",
+                    "https://vice.city/interiors/the-kimberley-hotel-2/",
                 })
                 self.assertIn("does not identify which stairs or doors", plans["body"][0])
                 self.assertIn("Neither source verifies", plans["body"][1])
