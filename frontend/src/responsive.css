@@ -114,9 +114,6 @@
 #main .head__title { font-size:clamp(2.4rem,5.25vw,5.25rem); }
 #main [data-testid="detail-title"] { font-size:clamp(2.1rem,4.9vw,5.25rem); }
 #main .head__title .w { max-width:100%; overflow-wrap:anywhere; }
-#main .premiere__stage { min-height:0; }
-#main .premiere__guide { padding-top:var(--space-block); scroll-margin-top:var(--header-h); }
-#main .premiere__guide h2 { font-size:clamp(2rem,4vw,4rem); }
 .resume-links { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; margin-top:var(--space-block); }
 .resume-links .chip { max-width:100%; white-space:normal; overflow-wrap:anywhere; }
 .home-directory { margin-top:var(--space-block); }
@@ -137,8 +134,6 @@
 @media (min-width:1024px) {
   .guide-directory { display:grid; grid-template-columns:minmax(16rem,1fr) minmax(0,2fr); gap:var(--space-block); align-items:start; }
   .guide-directory .guide-topics__grid { grid-template-columns:minmax(0,1fr); }
-  #main .premiere__stage picture { max-height:56svh; }
-  #main .premiere__stage picture img { object-fit:contain; }
 }
 @media (max-width:1023px) {
   .page:has(.mobile-tabs) { --tabs-space:calc(4.75rem + env(safe-area-inset-bottom,0px)); padding-bottom:var(--tabs-space); }

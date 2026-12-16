@@ -123,7 +123,7 @@ export const Layout = ({ children }) => {
           <AnimatePresence mode="wait" initial={false}>
             <motion.div key={pathname} data-resolved-path={pathname} initial={false} animate={{ opacity: 1 }} exit={{ opacity: 1 }}>
               <RestorePosition entry={location.key} returning={returning} />
-              <RouteRecovery key={pathname}><Suspense fallback={<Fallback />}>{ready ? children(location) : error ? <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} title="Navigation unavailable" /></div> : <Fallback />}</Suspense></RouteRecovery>
+              <RouteRecovery key={pathname}><Suspense fallback={<Fallback />}>{ready || (pathname === "/" && !error) ? children(location, openSearch) : error ? <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} title="Navigation unavailable" /></div> : <Fallback />}</Suspense></RouteRecovery>
             </motion.div>
           </AnimatePresence>
         </main>

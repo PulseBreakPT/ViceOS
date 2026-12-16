@@ -107,10 +107,10 @@ export default function App() {
     <Router>
       <AudioProvider>
         <Layout>
-          {(location) => (
+          {(location, openSearch) => (
             <PublisherSources key={location.pathname}>
               <Routes location={location}>
-                <Route index element={<Home />} />
+                <Route index element={<Home onSearch={openSearch} />} />
                 <Route path="*" element={<Resolver />} />
               </Routes>
             </PublisherSources>

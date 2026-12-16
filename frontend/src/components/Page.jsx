@@ -26,7 +26,7 @@ export const PageHead = ({ route, title, count, lead, tail, children }) => {
   const copy = lead || route.blurb;
   const blurb = lead === false ? null : typeof copy === "string" ? safeSummary(copy) : copy;
   return (
-    <header className={`head${backdrop ? " official-media-head" : ""}`} style={backdrop ? { "--scene": `url("${rs(backdrop, 1600)}")`, "--scene-small": `url("${rs(backdrop, 960)}")` } : undefined} data-banner={backdrop || undefined} data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
+    <header className={`head page-heading${backdrop ? " official-media-head" : ""}`} style={backdrop ? { "--scene": `url("${rs(backdrop, 1600)}")`, "--scene-small": `url("${rs(backdrop, 960)}")` } : undefined} data-banner={backdrop || undefined} data-ghost={(route.section && sectionOf(route)?.label) || "VI"} data-testid="page-head">
       <Crumbs items={[...crumbsFor(route, Boolean(tail)), ...(tail ? [[tail]] : [])]} />
       <h1 className={`${size} head__title split`} data-testid="page-title">
         {text.split(/\s+/).filter(Boolean).map((word, i) => <Fragment key={i}><span className="w"><span style={{ "--w": i }}>{word}</span></span>{" "}</Fragment>)}{count != null && <span className="count count--lg align-top ml-3" data-testid="page-count">{count.toLocaleString()}</span>}
