@@ -177,7 +177,8 @@
       "status": "community",
       "body": [
         "The vice.city reconstruction separates two levels at NINE1NINE. Start with the Downtown venue marker if you need the street approach. The plan is a layout reference; it does not identify which stairs or doors are open in your current game state.",
-        "At Ajax Gym on Oldby Island, vice.city separates five levels and LeonidaPedia offers a 3D view of the same named venue. Neither source verifies that all five levels are open, or identifies a numbered level as the Trauma Floor."
+        "At Ajax Gym on Oldby Island, vice.city separates five levels and LeonidaPedia offers a 3D view of the same named venue. Neither source verifies that all five levels are open, or identifies a numbered level as the Trauma Floor.",
+        "At the Y Hotel, the 3D cutaway labelled Y Hotel by LeonidaPedia is a gym interior, not a plan of Suite 701 or the full hotel. Its placement count is not a floor count. If the suite is your destination, use the separate lift and corridor directions above."
       ],
       "links": [
         [
@@ -195,6 +196,10 @@
         [
           "LeonidaPedia · Ajax Gym 3D interior",
           "https://leonidapedia.wiki/map/interiors/ajax-gym"
+        ],
+        [
+          "LeonidaPedia · Y Hotel gym cutaway (not the suite)",
+          "https://leonidapedia.wiki/map/interiors/y-hotel"
         ]
       ]
     },
@@ -343,6 +348,10 @@
     {
       "name": "Pleb Road Atlas: browse 351 plans",
       "url": "https://vi.plebmasters.de/map/plans"
+    },
+    {
+      "name": "LeonidaPedia · Y Hotel gym cutaway (not the suite)",
+      "url": "https://leonidapedia.wiki/map/interiors/y-hotel"
     }
   ]
 }

@@ -85,6 +85,23 @@ class PlayerHelpGuideTests(unittest.TestCase):
         for detail in ('selected Samsung', 'Bluetooth controller', 'ad-supported', 'does not establish an Xbox licence'):
             self.assertIn(detail, body)
 
+    def test_xbox_activity_feed_notice_does_not_imply_a_save_or_licence_problem(self):
+        route = next(route for route in sitemap.ROUTES if route["path"] == "/guides/console-setup")
+        page = sitemap.load_page(route)
+        section = next(row for row in page["sections"] if row["heading"] == "Check what an Xbox Activity Feed notice restricts")
+        self.assertEqual(section["status"], "official")
+        self.assertIn("Microsoft account that received it", section["body"][0])
+        self.assertIn("does not by itself show", section["body"][0])
+        self.assertIn("If the entry offers a case review", section["body"][1])
+        self.assertIn("deleting a save does not address", section["body"][1])
+        urls = {url for _, url in section["links"]}
+        self.assertEqual(urls, {
+            "https://support.xbox.com/en-gb/help/family-online-safety/enforcement/enforcement-history",
+            "https://support.xbox.com/en-gb/help/family-online-safety/enforcement/how-to-submit-a-case-review",
+            "https://www.xbox.com/en-GB/legal/community-standards",
+        })
+        self.assertIn("https://www.xbox.com/en-GB/legal/community-standards", {s["url"] for s in page["sources"]})
+
     def test_relationship_explainer_preserves_existing_spoiler_route(self):
         route = next(route for route in sitemap.ROUTES if route['path'] == '/story/relationships')
         self.assertTrue(route.get('spoiler'))

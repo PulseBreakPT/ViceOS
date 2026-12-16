@@ -3,7 +3,7 @@
   "title": "Console Setup",
   "summary": "Installation space, platform compatibility and ways to play remotely.",
   "status": "official",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "A boxed copy is a voucher, not a disc",
@@ -144,6 +144,28 @@
         [
           "PlayStation Portugal · CE-107938-8 update error",
           "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-107938-8/"
+        ]
+      ]
+    },
+    {
+      "heading": "Check what an Xbox Activity Feed notice restricts",
+      "status": "official",
+      "body": [
+        "If you get an Xbox notice after a GTA VI achievement, open Xbox Enforcement History with the Microsoft account that received it. Read which feature is restricted and whether the action is still active. A notice that names Activity Feed does not by itself show that GTA VI, its licence or your save is blocked.",
+        "If the entry offers a case review and you disagree with the restriction, follow the Xbox Support steps from that entry. A case review checks the Xbox account action; reinstalling GTA VI or deleting a save does not address that review."
+      ],
+      "links": [
+        [
+          "Xbox Support: check your enforcement history",
+          "https://support.xbox.com/en-gb/help/family-online-safety/enforcement/enforcement-history"
+        ],
+        [
+          "Xbox Support: how to submit a case review",
+          "https://support.xbox.com/en-gb/help/family-online-safety/enforcement/how-to-submit-a-case-review"
+        ],
+        [
+          "Xbox: community standards and suspensions",
+          "https://www.xbox.com/en-GB/legal/community-standards"
         ]
       ]
     },
@@ -301,6 +323,10 @@
     {
       "name": "PlayStation Portugal · CE-107938-8 update error",
       "url": "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-107938-8/"
+    },
+    {
+      "name": "Xbox: community standards and suspensions",
+      "url": "https://www.xbox.com/en-GB/legal/community-standards"
     }
   ]
 }
