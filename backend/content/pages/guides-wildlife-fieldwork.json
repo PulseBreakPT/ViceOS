@@ -3,7 +3,7 @@
   "title": "Wildlife Fieldwork",
   "summary": "Find missing animal entries by habitat and choose how to study them on land or in water.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "Look in residential streets for breed gaps",
@@ -74,7 +74,8 @@
       "status": "community",
       "body": [
         "If the total you remember does not match your present results, open the Animals menu and check the category suggested by the original field reference. Use the named entry there to distinguish a repeat sighting from a genuinely missing species. If you are tracking an unstudied Nutria, PC Gamer’s field test shows its Focus trail labelled Rodent before it is studied. Use the Study prompt to confirm it rather than counting a generic trail as a new entry.",
-        "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list. The wildlife clock above separates sightings with an exact time from night-only observations. For Bret’s White Fur and Feathers, PowerPyx recommends checking the Northern Albino Raccoon around 19:30; it also reports finding Canada Goose and White River Otter at night. For Boar Meat and Bear Meat, the playthrough reports the Gloriana Opossum at night without an exact hour. Treat these as leads, not spawn rules."
+        "Do not use the map’s spawn tally or the number of animals in one encounter as a substitute for the game list. The wildlife clock above separates sightings with an exact time from night-only observations. For Bret’s White Fur and Feathers, PowerPyx recommends checking the Northern Albino Raccoon around 19:30; it also reports finding Canada Goose and White River Otter at night. For Boar Meat and Bear Meat, the playthrough reports the Gloriana Opossum at night without an exact hour. Treat these as leads, not spawn rules.",
+        "If the animal is visible but remains frozen, or a fish appears above the water or vanishes in front of you, compare the installed game version with Rockstar’s 30 November notes. They list fixes for those behaviours. A missing discovery entry or a target that never appears is a different symptom; check the named entry and use the Study prompt when it is offered. The patch notes do not promise a particular spawn, a guaranteed workaround or recovery of an unrecorded study."
       ],
       "links": [
         [
@@ -84,6 +85,10 @@
         [
           "PowerPyx · Field notes from Bret’s target decks",
           "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts"
+        ],
+        [
+          "Rockstar Support · 30 November wildlife behaviour fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
         ]
       ]
     }
@@ -116,6 +121,10 @@
     {
       "name": "PC Gamer · Christopher Livingston’s Nutria field test",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/"
+    },
+    {
+      "name": "Rockstar Support · 30 November wildlife behaviour fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
   ]
 }

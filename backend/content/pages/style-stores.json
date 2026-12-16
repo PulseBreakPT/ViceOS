@@ -3,7 +3,7 @@
   "title": "Clothing Stores",
   "summary": "Use the store category and brand to choose where to shop in Leonida.",
   "status": "community",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "Shop by category before travelling",
@@ -61,6 +61,24 @@
           "/style/clothes"
         ]
       ]
+    },
+    {
+      "heading": "Separate a locked shop from a missing clerk",
+      "status": "official",
+      "body": [
+        "Rockstar’s 30 November patch notes list two different shop issues: clerks failing to appear, and recently robbed shops staying closed for too long or not closing at all. The notes do not give a reopening timer or say that every closed shop is affected.",
+        "If you can enter but nobody is at the counter, record that separately from a door that will not open. Check the installed update and note the branch, whether you recently robbed that store in the game and whether the same symptom continues after another ordinary visit. Do not rely on a guessed wait time."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 store and clothing fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Check the installed game update",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -79,6 +97,10 @@
     {
       "name": "All Things How · Nola Peacock Bay and Capri displays",
       "url": "https://allthings.how/gta-6-nola-clothing-store-location-prices/"
+    },
+    {
+      "name": "Rockstar Support · November 30 store and clothing fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
   ]
 }

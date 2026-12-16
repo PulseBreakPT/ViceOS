@@ -161,7 +161,13 @@ class TestFieldManual(unittest.TestCase):
         self.assertEqual(sum(url == weather_source for _, url in weather["links"]), 1)
         report = next(tip for tip in tips if tip["heading"] == report_heading)
         self.assertIn("An incorrect display is not proof of a different charge", report["body"][2])
-        extended = {weather_heading, report_heading}
+        firmware_heading = "Keep the title update separate from the console update"
+        wildlife_heading = "Diagnose a missing animal with the right filter"
+        firmware = next(tip for tip in tips if tip["heading"] == firmware_heading)
+        self.assertIn("do not list CE-108255-1 as fixed", firmware["body"][2])
+        wildlife = next(tip for tip in tips if tip["heading"] == wildlife_heading)
+        self.assertIn("a target that never appears is a different symptom", wildlife["body"][2])
+        extended = {weather_heading, report_heading, firmware_heading, wildlife_heading}
         for tip in tips:
             with self.subTest(tip=tip["heading"]):
                 self.assertEqual(len(tip["body"]), 3 if tip["heading"] in extended else 2)
