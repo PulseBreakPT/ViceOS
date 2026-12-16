@@ -5,40 +5,47 @@ const group=(id,label,hub,sections,topics)=>({id,label,hub,sections,topics});
 const topic=(id,label,paths,match)=>({id,label,paths,match});
 const starts=(...prefixes)=>r=>prefixes.some(p=>r.path===p||r.path.startsWith(p+"/"));
 export const NAV_GROUPS=[
-  group("map","Explore","/explore",["map"],[
+  group("map","World","/explore",["map"],[
     topic("maps","Maps",["/map","/3d"]),
-    topic("places","Places",["/locations","/locations/region","/locations/landmarks","/locations/counties","/locations/businesses","/properties","/shops"],starts("/locations","/properties","/shops")),
+    topic("places","Places",["/locations","/locations/region","/locations/landmarks","/locations/counties","/locations/businesses","/shops"],starts("/locations","/shops")),
     topic("discover","Discover",["/secrets","/secrets/easter-eggs","/wildlife","/activities"],starts("/secrets","/wildlife","/activities"))
   ]),
   group("garage","Database","/garage",["garage","style"],[
     topic("vehicles","Vehicles",["/garage/vehicles","/garage/free-cars","/garage/compare","/garage/tier-lists","/garage/best-car-for","/garage/collections","/garage/builds","/garage/swap-budget"],starts("/garage/vehicles")),
     topic("weapons","Weapons",["/garage/weapons","/garage/compare/weapons"],starts("/garage/weapons")),
-    topic("characters","Characters & factions",["/more/characters","/gangs","/organizations","/factions","/story/relationships"],starts("/more/characters","/gangs","/organizations","/factions")),
+    topic("characters","Characters & factions",["/more/characters","/gangs","/organizations","/factions"],starts("/more/characters","/gangs","/organizations","/factions")),
     topic("clothing","Clothing & style",["/style","/style/outfits","/style/clothes","/style/accessories","/appearance/hairstyles","/appearance/tattoos","/appearance/makeup","/style/wardrobe","/style/create","/style/challenges","/style/creators"],starts("/style","/appearance")),
     topic("brands","Brands & stores",["/brands","/style/brands","/style/stores"],starts("/brands"))
   ]),
-  group("guides","Guides","/guides",["guides","story"],[
-    topic("story","Story & missions",["/story","/walkthrough","/story/chapters","/track/missions","/track/side-missions","/track/random-encounters","/story/endings","/story/epilogues"],starts("/story","/track/missions","/track/side-missions")),
-    topic("money","Money & heists",["/money","/robberies","/robberies/heists","/guides/money-and-buckme"],starts("/money","/robberies")),
+  group("story","Story","/story",["story"],[
+    topic("missions","Missions & encounters",["/walkthrough","/track/missions","/track/side-missions","/track/random-encounters"],starts("/track/missions","/track/side-missions")),
+    topic("chapters","Chapters & endings",["/story/chapters","/story/relationships","/story/endings","/story/epilogues"],starts("/story"))
+  ]),
+  group("economy","Economy","/money",[],[
+    topic("money","Money & property",["/guides/money-and-buckme","/properties"],starts("/money","/properties")),
+    topic("heists","Robberies & heists",["/robberies","/robberies/heists"],starts("/robberies"))
+  ]),
+  group("guides","Guides","/guides",["guides"],[
     topic("gameplay","Gameplay",["/cheats","/guides/beginners-guide","/guides/controls","/guides/combat","/guides/stealth","/guides/wanted-level","/guides/focus","/guides/health","/guides/ammunition","/guides/armor","/guides/gear","/guides/phone-apps","/guides/hud"]),
     topic("world","Exploring & activities",["/guides/field-manual","/guides/waink-field-routes","/guides/wildlife-fieldwork","/guides/race-medal-workshop","/guides/race-meet-playbook","/guides/arcade-games","/guides/tree-effigies","/guides/fuel-and-charging","/guides/public-buses","/guides/fast-travel","/guides/fitness-and-gyms","/guides/aircraft","/guides/enterable-buildings","/guides/nightclubs"]),
     topic("setup","Platform & help",["/editions","/online","/answers","/guides/console-setup","/guides/best-settings","/guides/saving","/guides/pc-version","/guides/glitches","/guides/patch-symptom-checks","/guides/ps5-gameplay-captures","/guides/ps5-remote-play","/guides/ps5-cloud-save-check","/guides/ps5-download-licence-fixes"],starts("/guides"))
   ]),
   group("progress","Progress","/progress",["progress"],[
     topic("completion","Completion",["/track","/track/trophies","/track/achievements","/track/missable","/track/platinum","/challenges","/progress/compare"],starts("/track","/challenges")),
-    topic("collectibles","Collectibles",["/collectibles","/collectibles/collectible-cards","/collectibles/hidden-stashes","/collectibles/tour"],starts("/collectibles")),
-    topic("stats","Statistics",["/gta6-statistics","/account/stats"])
+    topic("collectibles","Collectibles",["/collectibles","/collectibles/collectible-cards","/collectibles/hidden-stashes","/collectibles/tour"],starts("/collectibles"))
   ]),
-  group("news","News & Media","/news",["news"],[
+  group("news","Media","/news",["news"],[
     topic("updates","News & updates",["/news/official","/updates","/patches","/bugs","/fixes","/news/rumours","/reviews","/sales","/records","/news/community","/news/industry"],starts("/news","/updates","/patches")),
     topic("media","Screenshots & videos",["/media","/media/wallpapers","/media/in-game"],starts("/media")),
     topic("music","Music & radio",["/music","/more/radio","/music/songs","/music/artists"],starts("/music","/more/radio"))
   ]),
-  group("site","More","/tools",["tools","play","creators","account","site"],[
-    topic("tools","Tools",["/money/calculator","/robberies/planner","/track/planner"],starts("/tools")),
+  group("site","Tools","/tools",["tools","play","creators"],[
+    topic("tools","Tools",["/gta6-statistics","/money/calculator","/robberies/planner","/track/planner"],starts("/tools")),
     topic("games","Games",["/play","/play/daily","/play/quiz","/play/trivia","/play/true-or-false","/play/who-knows-whom","/play/photo-place-match","/play/rank-it","/play/where-in-leonida","/play/leaderboards"],starts("/play")),
     topic("creators","Creator kit",["/creators","/creators/data","/creators/map-tools","/creators/guide","/creators/graphics","/creators/motion","/creators/music","/creators/sfx","/creators/footage","/creators/widgets","/creators/overlays","/creators/photo-studio"],starts("/creators")),
-    topic("account","Your account",["/account","/favorites","/account/history","/account/profile","/account/settings","/account/notifications","/account/collections"],starts("/account","/favorites")),
+  ]),
+  group("account","Account & help","/account",["account","site"],[
+    topic("account","Your account",["/favorites","/account/stats","/account/history","/account/profile","/account/settings","/account/notifications","/account/collections"],starts("/account","/favorites")),
     topic("help","About & help",["/sitemap","/about","/contact","/corrections","/editorial-policy","/methodology","/community-rules","/licence/data","/credits","/privacy","/terms"])
   ])
 ];
@@ -79,10 +86,13 @@ export const QUICK_PATHS=["/map","/guides","/garage/vehicles","/garage/weapons",
 const HOME_PATHS={
   map:["/map","/locations","/secrets"],
   garage:["/garage/vehicles","/garage/weapons","/garage/compare","/more/characters"],
-  guides:["/walkthrough","/cheats","/guides/best-settings","/guides/enterable-buildings"],
+  story:["/walkthrough","/story/chapters","/track/missions","/track/side-missions"],
+  economy:["/properties","/robberies","/robberies/heists","/guides/money-and-buckme"],
+  guides:["/cheats","/guides/best-settings","/guides/enterable-buildings"],
   progress:["/track","/collectibles","/track/trophies"],
   news:["/patches","/news/official","/music"],
-  site:["/play","/account","/sitemap"],
+  account:["/favorites","/account/history","/account/settings"],
+  site:["/play","/money/calculator","/creators"],
 };
 export function homeNavigationLinks(group,manifest,spoilers=false){
   return (HOME_PATHS[group.id]||[]).map(p=>manifest?.byPath?.[p])
@@ -139,6 +149,13 @@ export function contextualLinks(route,manifest,spoilers=false,limit=6){
 }
 export function compactCrumbs(items=[]){
   const cleaned=items.filter(x=>Array.isArray(x)&&x[0]&&x[1]!=="/");
-  if(cleaned.length<=2)return cleaned;
-  return [cleaned[cleaned.length-2],cleaned[cleaned.length-1]];
+  return cleaned.filter((item,i)=>!item[1]||cleaned.findIndex(x=>x[1]===item[1])===i);
+}
+
+export function navigationCrumbs(index,route,parents){
+  const loc=navLocation(route);
+  const group=NAV_GROUPS.find(g=>g.id===loc?.group);
+  if(!group||!index?.byPath[group.hub])return parents;
+  const chain=parents.filter(([,path])=>navLocation(index.byPath[path])?.group===group.id&&path!==group.hub);
+  return [[group.label,group.hub],...chain];
 }

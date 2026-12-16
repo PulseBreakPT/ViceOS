@@ -91,6 +91,7 @@ export default function GuidesIndex({ route }) {
             testId="catalog-sort-select" options={[["default","Featured order"],["name","Name A–Z"],["-name","Name Z–A"]]} />
         </details>
       </div>
+      <div className={overview ? "guide-directory" : undefined}>
       {overview && <nav ref={topics} tabIndex={-1} className="guide-topics" aria-label="Guide categories" data-testid="guide-topic-nav">
         <h2 className="h3 m-0">Browse by topic</h2>
         <div className="guide-topics__grid">
@@ -103,6 +104,7 @@ export default function GuidesIndex({ route }) {
           </button>
         </div>
       </nav>}
+      <div className="min-w-0">
       <div ref={result} tabIndex={-1} className="catalogue-nav__result">
         <p className="sm soft m-0" aria-live="polite" data-testid="catalog-result-count">
           {loading ? "Loading…" : `${(overview ? total : count).toLocaleString()} ${(overview ? total : count) === 1 ? "result" : "results"}`}
@@ -116,8 +118,8 @@ export default function GuidesIndex({ route }) {
       </Empty>}
       <div data-testid="catalog-text-list" aria-label="Guides by category">
         {displayed.map(({key,label,items}) => (
-          <section key={key} className="guide-result-section" data-testid={`guide-topic-${key}`}>
-            <h2 className="h3">{overview ? "Start here" : label} <span className="count">{items.length}</span></h2>
+          <details key={key+":"+topic+":"+q} open className="guide-result-section" data-testid={`guide-topic-${key}`}>
+            <summary className="h3 cursor-pointer">{overview ? "Start here" : label} <span className="count">{items.length}</span></summary>
             <ul className="text-catalogue pb-4" role="list" aria-label={label}>
               {items.map(item => (
                 <li key={item.path}>{item.entry ? <EntityCard e={item.entry} layout="text-list" /> : (
@@ -133,8 +135,10 @@ export default function GuidesIndex({ route }) {
                 )}</li>
               ))}
             </ul>
-          </section>
+          </details>
         ))}
+      </div>
+      </div>
       </div>
       {sources.length > 0 && <details className="catalogue-sources mt-6">
         <summary className="xs mute cursor-pointer">Catalogue sources</summary>
