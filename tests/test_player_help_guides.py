@@ -18,7 +18,15 @@ class PlayerHelpGuideTests(unittest.TestCase):
             self.assertEqual(page["path"], route["path"])
             self.assertEqual(route["template"], "sheet")
             self.assertFalse(route.get("spoiler"))
-            self.assertEqual(len(page["sections"]), {"fast-travel": 6, "health": 5, "hud": 4, "focus": 4}[slug])
+            self.assertEqual(len(page["sections"]), {"fast-travel": 6, "health": 5, "hud": 5, "focus": 4}[slug])
+            if slug == "hud":
+                self.assertEqual([s["heading"] for s in page["sections"]], [
+                    "Start at Settings > UI",
+                    "Separate a missing pop-up from a stuck progress entry",
+                    "Identify status symbols without relying on colour alone",
+                    "Use turn cues and readable captions",
+                    "Change how the in-game 3D map rotates",
+                ])
             sources = {item["url"] for item in page["sources"]}
             for section in page["sections"]:
                 self.assertTrue(section["body"])
