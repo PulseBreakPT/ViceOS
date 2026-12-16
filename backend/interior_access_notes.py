@@ -7,6 +7,7 @@ GALINA_DELI = ("GTA After Dark · Galina deli approach", "https://gtaafterdark.c
 GALINA_PLAN = ("vice.city · Galina Opera House plan", "https://vice.city/interiors/galina-opera-house/")
 NINE1NINE_ENTRY = ("GTA After Dark · NINE1NINE entrance", "https://gtaafterdark.com/guides/nightclub-001/")
 NINE1NINE_ROUTE = ("Nerd’s Chalk · recorded Day Release route (story spoilers)", "https://nerdschalk.com/follow-mattia-gta-6/")
+NINE1NINE_PLAN = ("vice.city · NINE1NINE two-level floor plan", "https://vice.city/interiors/nine1nine/")
 NOTES = (
     ("landmarks", "vice-city-hospital-l2760", "Vice City Hospital", "place-L2760", (
         ("Find the emergency lobby from Rockridge", False,
@@ -36,6 +37,9 @@ NOTES = (
         ("Follow the reception route during Day Release", True,
          "Follow Mattia through the double doors and reception, then take the red-draped corridor to the dance floor. That route is documented during Day Release; it does not establish free-roam access to the upper area.",
          NINE1NINE_ROUTE, "Recorded mission visit via the reception, corridor and dance floor", ()),
+        ("Compare two documented levels", False,
+         "The vice.city reconstruction separates two levels for NINE1NINE. This is a layout reference, not a way to confirm that the stairs or the upper area are open in your current game state. Keep the Downtown venue marker for the street approach.",
+         NINE1NINE_PLAN, "Published venue-linked level list and floor plan", ()),
     )),
 )
 
@@ -54,9 +58,9 @@ def append_interior_notes(records, base):
         for title, spoiler, text, (label, url), locus, links in notes:
             if title in found:
                 continue
-            checked = "2026-12-16" if url in {NINE1NINE_ENTRY[1], NINE1NINE_ROUTE[1]} else "2026-12-15"
+            checked = "2026-12-16" if url in {NINE1NINE_ENTRY[1], NINE1NINE_ROUTE[1], NINE1NINE_PLAN[1]} else "2026-12-15"
             citation = {"name": label, "url": url, "locus": locus, "status": "observed", "checked": checked}
-            if url == GALINA_PLAN[1]:
+            if url in {GALINA_PLAN[1], NINE1NINE_PLAN[1]}:
                 citation["status"] = "community"
             blocks = [{"t": "p", "text": text, "claim_source": citation}]
             if links:

@@ -36,7 +36,7 @@ class AircraftInteriorTests(unittest.TestCase):
             self.assertFalse(r.get("spoiler"))
             d = sitemap.load_page(r)
             valid = {s["url"] for s in d["sources"]}
-            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 6)
+            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 7)
             if path.endswith("/enterable-buildings"):
                 sections = {s["heading"]: s for s in d["sections"]}
                 avery = sections["Find Avery Pawn beside Happy Nails"]
@@ -50,6 +50,14 @@ class AircraftInteriorTests(unittest.TestCase):
                 self.assertIn("not a single seven-floor building", brooks["body"][0])
                 self.assertIn("/map?pin=gang-operation-007", {url for _, url in brooks["links"]})
                 self.assertIn("not to an individual doorway", brooks["body"][1])
+                plans = sections["Compare published levels without assuming a route"]
+                self.assertEqual(plans["status"], "community")
+                self.assertEqual({url for _, url in plans["links"]}, {
+                    "https://vice.city/interiors/nine1nine/", "/map?pin=nightclub-001",
+                    "https://vice.city/interiors/ajax-gym/", "https://leonidapedia.wiki/map/interiors/ajax-gym",
+                })
+                self.assertIn("does not identify which stairs or doors", plans["body"][0])
+                self.assertIn("Neither source verifies", plans["body"][1])
                 nightclub = sections["An empty venue and a locked door are different checks"]
                 self.assertEqual(nightclub["status"], "official")
                 self.assertIn("do not identify the affected venues", nightclub["body"][0])

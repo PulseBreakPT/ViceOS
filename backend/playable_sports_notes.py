@@ -19,6 +19,24 @@ MINI_GOLF_LOCATIONS = {
 }
 
 
+AIMING_FIX_SOURCE = {
+    "name": "Rockstar Support · November 30 gameplay fixes",
+    "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+}
+AIMING_FIX_NOTES = {
+    "guides/completion-reference-mini-golf": (
+        "If the aiming control itself does not respond as expected in a playable mini-golf round, check your "
+        "installed update before changing controller settings. Rockstar listed a mini-golf aiming fix on November 30. "
+        "That note does not describe scoring failures: a completed repeat visit still does not replace a second venue."
+    ),
+    "guides/completion-reference-pool": (
+        "If the aiming control itself behaves incorrectly after the pool game has started, check your installed "
+        "update before changing controller settings. Rockstar listed a pool aiming fix on November 30. "
+        "The note does not describe a missing opponent or progress counter; check those separately."
+    ),
+}
+
+
 def mini_golf_links(*keys):
     return {"t": "list", "track": False, "items": [
         {"title": MINI_GOLF_COURSES[key][0], "map_pin": MINI_GOLF_COURSES[key][1]}
@@ -93,6 +111,11 @@ def append_sports_notes(dossiers):
                  "claim_source": MINI_GOLF_LOCATIONS},
                 mini_golf_links("king-gator", "frontier", "dino"),
             ])
+        if key in AIMING_FIX_NOTES:
+            extra.append(AIMING_FIX_SOURCE)
+            blocks.append({"t": "p", "text": AIMING_FIX_NOTES[key],
+                           "claim_source": {**AIMING_FIX_SOURCE, "locus": "November 30 → Gameplay Fixes",
+                                            "checked": "2026-12-16", "status": "official"}})
         if url == DINO_CAP:
             blocks.append({"t": "list", "track": False, "items": [
                 {"title": "Open the Dino Golf Cap clothing pickup", "map_pin": "clothing-pickups-013"},

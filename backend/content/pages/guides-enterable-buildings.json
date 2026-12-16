@@ -164,6 +164,32 @@
       ]
     },
     {
+      "heading": "Compare published levels without assuming a route",
+      "status": "community",
+      "body": [
+        "The vice.city reconstruction separates two levels at NINE1NINE. Start with the Downtown venue marker if you need the street approach. The plan is a layout reference; it does not identify which stairs or doors are open in your current game state.",
+        "At Ajax Gym on Oldby Island, vice.city separates five levels and LeonidaPedia offers a 3D view of the same named venue. Neither source verifies that all five levels are open, or identifies a numbered level as the Trauma Floor."
+      ],
+      "links": [
+        [
+          "NINE1NINE · two-level floor plan",
+          "https://vice.city/interiors/nine1nine/"
+        ],
+        [
+          "NINE1NINE · existing venue marker",
+          "/map?pin=nightclub-001"
+        ],
+        [
+          "Ajax Gym · five-level floor plan",
+          "https://vice.city/interiors/ajax-gym/"
+        ],
+        [
+          "LeonidaPedia · Ajax Gym 3D interior",
+          "https://leonidapedia.wiki/map/interiors/ajax-gym"
+        ]
+      ]
+    },
+    {
       "heading": "Check what you can actually do inside",
       "status": "community",
       "body": [
@@ -288,6 +314,18 @@
     {
       "name": "LeonidaPedia · three separate 3D views",
       "url": "https://www.leonidapedia.wiki/map/interiors/brooks-boatworks"
+    },
+    {
+      "name": "NINE1NINE · two-level floor plan",
+      "url": "https://vice.city/interiors/nine1nine/"
+    },
+    {
+      "name": "Ajax Gym · five-level floor plan",
+      "url": "https://vice.city/interiors/ajax-gym/"
+    },
+    {
+      "name": "LeonidaPedia · Ajax Gym 3D interior",
+      "url": "https://leonidapedia.wiki/map/interiors/ajax-gym"
     }
   ]
 }

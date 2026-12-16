@@ -19,7 +19,7 @@ class InteriorAccessNotesTests(unittest.TestCase):
         before = deepcopy(self.records)
         self.assertEqual(append_interior_notes(self.records, self.base), expected)
         self.assertEqual(set(self.records), expected)
-        self.assertEqual(sum(len(x["sections"]) - 1 for x in self.records.values()), 7)
+        self.assertEqual(sum(len(x["sections"]) - 1 for x in self.records.values()), 8)
         for key in expected:
             self.assertEqual(self.records[key]["sections"][0], before[key]["sections"][0])
             self.assertTrue(all(section["blocks"][0].get("claim_source") for section in self.records[key]["sections"][1:]))
@@ -57,7 +57,13 @@ class InteriorAccessNotesTests(unittest.TestCase):
         next(x for x in broken if x["slug"] == club[1])["map"]["pin"] = "place-L190"
         self.assertNotIn(club, append_interior_notes(self.records, broken))
         self.assertIn(club, append_interior_notes(self.records, self.base))
-        entrance, mission = self.records[club]["sections"][1:]
+        entrance, mission, plan = self.records[club]["sections"][1:]
+        self.assertFalse(plan["spoiler"])
+        self.assertEqual(len(plan["blocks"]), 1)
+        self.assertIn("not a way to confirm", plan["blocks"][0]["text"])
+        source = plan["blocks"][0]["claim_source"]
+        self.assertEqual((source["status"], source["checked"]), ("community", "2026-12-16"))
+        self.assertEqual(source["url"], "https://vice.city/interiors/nine1nine/")
         self.assertFalse(entrance["spoiler"])
         self.assertEqual(entrance["blocks"][1]["items"][0]["map_pin"], "nightclub-001")
         self.assertTrue(mission["spoiler"])
