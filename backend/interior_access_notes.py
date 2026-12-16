@@ -8,6 +8,11 @@ GALINA_PLAN = ("vice.city · Galina Opera House plan", "https://vice.city/interi
 NINE1NINE_ENTRY = ("GTA After Dark · NINE1NINE entrance", "https://gtaafterdark.com/guides/nightclub-001/")
 NINE1NINE_ROUTE = ("Nerd’s Chalk · recorded Day Release route (story spoilers)", "https://nerdschalk.com/follow-mattia-gta-6/")
 NINE1NINE_PLAN = ("vice.city · NINE1NINE two-level floor plan", "https://vice.city/interiors/nine1nine/")
+STARLET_PLAN = ("vice.city · Starlet Motel floor plan", "https://vice.city/interiors/starlet-motel/")
+STARLET_RECEPTION = ("PowerPyx · Overnight Charges walkthrough (story spoilers)", "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough")
+DELIGHTS_PHOTO_SOURCE = ("Rockstar Games · Port Gellhorn exterior screenshot", "https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_04.0hd-7kzfi51q..jpg")
+DELIGHTS_PLAN = ("vice.city · Delights Cabaret floor plan", "https://vice.city/interiors/delights-cabaret/")
+PAWN_PLAN = ("vice.city · Pawn & Gun in Port Gellhorn floor plan", "https://vice.city/interiors/pawn-and-gun-3/")
 NOTES = (
     ("landmarks", "vice-city-hospital-l2760", "Vice City Hospital", "place-L2760", (
         ("Find the emergency lobby from Rockridge", False,
@@ -41,6 +46,27 @@ NOTES = (
          "The vice.city reconstruction separates two levels for NINE1NINE. This is a layout reference, not a way to confirm that the stairs or the upper area are open in your current game state. Keep the Downtown venue marker for the street approach.",
          NINE1NINE_PLAN, "Published venue-linked level list and floor plan", ()),
     )),
+    ("landmarks", "starlet-motel-l304", "Starlet Motel", "place-L304", (
+        ("Compare two modelled motel levels", False,
+         "Use the two modelled levels as a layout reference for the Starlet Motel. The published plan is not evidence that every motel room or doorway is open in your current story state.",
+         STARLET_PLAN, "Two levels in the venue-linked floor plan", ()),
+        ("Use the reception map during Overnight Charges", True,
+         "When Chapter 2 sends you to see the manager, leave the motel room and take the entrance to your left. Check the wall map inside reception if you want to reveal Port Gellhorn on the in-game map. That route is documented during the mission, not confirmed for every stage of free roam.",
+         STARLET_RECEPTION, "Enter reception and inspect the wall map during Overnight Charges", ()),
+    )),
+    ("businesses", "delights-nightclub-002", "Delights", "nightclub-002", (
+        ("Cross the car park towards the smaller Delights sign", False,
+         "The tall pink Delights sign identifies the car park. For the entrance, look towards the smaller red Delights lettering above the doors on the building. A sign on the approach does not establish opening hours or admission.",
+         DELIGHTS_PHOTO_SOURCE, "Port Gellhorn 04: the tall roadside sign and smaller lettering above the club doors", (("Delights venue", "nightclub-002"),)),
+        ("Use the one-level plan as a layout reference", False,
+         "The named plan models one level for the Port Gellhorn cabaret. It does not show which doors will open in your current game state. Keep the venue waypoint for arrival; the separate pool marker is useful when looking for the opponent.",
+         DELIGHTS_PLAN, "One modelled level linked to the Delights Cabaret place record", (("Delights pool opponent", "pool-005"),)),
+    )),
+    ("shops", "pawn-gun-port-gellhorn-ammu-nation-002", "Pawn & Gun - Port Gellhorn", "ammu-nation-002", (
+        ("Use the plan for this branch, not Crosstown", False,
+         "The single-level plan is linked specifically to the Port Gellhorn shop. The Crosstown branch has its own entry; do not use that location or a shared shop template as directions to this counter.",
+         PAWN_PLAN, "One-level plan linked to the named Port Gellhorn branch", (("Pawn & Gun in Port Gellhorn", "ammu-nation-002"),)),
+    )),
 )
 
 
@@ -58,10 +84,14 @@ def append_interior_notes(records, base):
         for title, spoiler, text, (label, url), locus, links in notes:
             if title in found:
                 continue
-            checked = "2026-12-16" if url in {NINE1NINE_ENTRY[1], NINE1NINE_ROUTE[1], NINE1NINE_PLAN[1]} else "2026-12-15"
+            checked_today = {NINE1NINE_ENTRY, NINE1NINE_ROUTE, NINE1NINE_PLAN, STARLET_PLAN,
+                             STARLET_RECEPTION, DELIGHTS_PHOTO_SOURCE, DELIGHTS_PLAN, PAWN_PLAN}
+            checked = "2026-12-16" if url in {source[1] for source in checked_today} else "2026-12-15"
             citation = {"name": label, "url": url, "locus": locus, "status": "observed", "checked": checked}
-            if url in {GALINA_PLAN[1], NINE1NINE_PLAN[1]}:
+            if url in {s[1] for s in (GALINA_PLAN, NINE1NINE_PLAN, STARLET_PLAN, DELIGHTS_PLAN, PAWN_PLAN)}:
                 citation["status"] = "community"
+            elif url == DELIGHTS_PHOTO_SOURCE[1]:
+                citation["status"] = "official"
             blocks = [{"t": "p", "text": text, "claim_source": citation}]
             if links:
                 blocks.append({"t": "list", "track": False, "items": [

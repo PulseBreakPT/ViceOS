@@ -266,6 +266,19 @@ class InGameHudMapRotationEvidenceTest(unittest.TestCase):
         self.assertTrue((root / "backend/content/pages/guides-patch-symptom-checks.json").is_file())
 
 
+    def test_notification_visibility_is_not_a_progress_repair(self):
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        guide = json.loads((root / "backend/content/pages/guides-hud.json").read_text())
+        [entry] = [s for s in guide["sections"] if "missing pop-up" in s["heading"]]
+        self.assertEqual(entry["status"], "official")
+        self.assertIn("HUD Notifications and Progress Notifications", entry["body"][0])
+        self.assertIn("do not say changing notification settings repairs", entry["body"][1])
+        self.assertIn("November 30", entry["body"][1])
+        self.assertTrue(all(url in {s["url"] for s in guide["sources"]} for _, url in entry["links"]))
+
+
 class LaunchFixesAtPointOfUseTest(unittest.TestCase):
     def test_phone_and_fitness_use_specific_dated_rockstar_notes(self):
         from pathlib import Path

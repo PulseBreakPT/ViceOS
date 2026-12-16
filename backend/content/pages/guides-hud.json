@@ -3,7 +3,7 @@
   "title": "HUD",
   "summary": "Make the in-game minimap, status bars, subtitles and directions easier to read.",
   "status": "community",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "Start at Settings > UI",
@@ -20,6 +20,24 @@
         [
           "Rockstar Support: accessibility options",
           "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ]
+      ]
+    },
+    {
+      "heading": "Separate a missing pop-up from a stuck progress entry",
+      "status": "official",
+      "body": [
+        "If you finish an activity but do not see a pop-up, check its entry in Progress before repeating it. Rockstar lists HUD Notifications and Progress Notifications as separate Settings > UI categories. If the entry did update, start with the notification settings; the absence of a pop-up alone does not mean you missed the activity.",
+        "If the entry is incorrect or stays unchanged, note the activity and installed game version. Rockstar’s November 30 notes list incorrect or stalled Progress Menu entries separately. They do not say changing notification settings repairs a progress entry or restores missed progress."
+      ],
+      "links": [
+        [
+          "Rockstar Support · Settings menu",
+          "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+        ],
+        [
+          "Rockstar Support · November 30 progress fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
         ]
       ]
     },
@@ -102,6 +120,10 @@
     {
       "name": "PowerPyx: taxi and RydeMe walkthrough",
       "url": "https://www.powerpyx.com/gta-6-how-to-fast-travel/"
+    },
+    {
+      "name": "Rockstar Support · November 30 progress fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
   ]
 }
