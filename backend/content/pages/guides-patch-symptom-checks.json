@@ -3,7 +3,7 @@
   "title": "Diagnose Common GTA VI Patch Symptoms",
   "summary": "Compare what you see in the game with the exact problem Rockstar cited, without deleting saves.",
   "status": "official",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "Keep the title update separate from the console update",
@@ -197,6 +197,24 @@
         [
           "PowerPyx · Partner selling and the Fence Goods prompt",
           "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/"
+        ]
+      ]
+    },
+    {
+      "heading": "Separate missing scuba gear from losing oxygen while wearing it",
+      "status": "official",
+      "body": [
+        "Rockstar’s 30 November notes list a fix for running out of oxygen while scuba gear was already equipped. The notes do not identify a missing gear pickup, promise that tanks will reappear on a particular boat, or say that earlier underwater progress will be restored.",
+        "If the problem still happens in GTA VI, note where you tried to equip the set and whether the gear was visible on your character before entering the water. A missing pickup or equip prompt is a different symptom from an oxygen problem with the gear on."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 gameplay fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · November 30 fixes",
+          "/fixes"
         ]
       ]
     },
