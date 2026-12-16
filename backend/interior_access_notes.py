@@ -5,6 +5,8 @@ DISCHARGE = ("PowerPyx · Discharge Time walkthrough (story spoilers)", "https:/
 GALINA = ("GTA After Dark · approach from Catalan Boulevard", "https://gtaafterdark.com/guides/landmark-032/")
 GALINA_DELI = ("GTA After Dark · Galina deli approach", "https://gtaafterdark.com/guides/cafe-takeout-015/")
 GALINA_PLAN = ("vice.city · Galina Opera House plan", "https://vice.city/interiors/galina-opera-house/")
+NINE1NINE_ENTRY = ("GTA After Dark · NINE1NINE entrance", "https://gtaafterdark.com/guides/nightclub-001/")
+NINE1NINE_ROUTE = ("Nerd’s Chalk · recorded Day Release route (story spoilers)", "https://nerdschalk.com/follow-mattia-gta-6/")
 NOTES = (
     ("landmarks", "vice-city-hospital-l2760", "Vice City Hospital", "place-L2760", (
         ("Find the emergency lobby from Rockridge", False,
@@ -27,6 +29,14 @@ NOTES = (
          "Use the glass doors on the deli side of the complex off Catalan Boulevard. The documented counter is downstairs next to the staircase; you do not need to climb towards the theatre. Check the interaction at this counter rather than assuming a menu or an opening schedule from the building name.",
          GALINA_DELI, "Route from the street and documented lower-level counter", (("Galina Ballet Opera House landmark", "place-L186"),)),
     )),
+    ("businesses", "nine1nine-nightclub-001", "NINE1NINE", "nightclub-001", (
+        ("Look for the purple sign at street level", False,
+         "At the Downtown club marker, look for the double doors beneath the purple NINE1NINE sign. A short strip of red carpet identifies the entrance from the street. This is an entrance reference, not a promise that every room is available in free roam.",
+         NINE1NINE_ENTRY, "Downtown street entrance, sign and red carpet", (("NINE1NINE club approach", "nightclub-001"),)),
+        ("Follow the reception route during Day Release", True,
+         "Follow Mattia through the double doors and reception, then take the red-draped corridor to the dance floor. That route is documented during Day Release; it does not establish free-roam access to the upper area.",
+         NINE1NINE_ROUTE, "Recorded mission visit via the reception, corridor and dance floor", ()),
+    )),
 )
 
 
@@ -44,7 +54,8 @@ def append_interior_notes(records, base):
         for title, spoiler, text, (label, url), locus, links in notes:
             if title in found:
                 continue
-            citation = {"name": label, "url": url, "locus": locus, "status": "observed", "checked": "2026-12-15"}
+            checked = "2026-12-16" if url in {NINE1NINE_ENTRY[1], NINE1NINE_ROUTE[1]} else "2026-12-15"
+            citation = {"name": label, "url": url, "locus": locus, "status": "observed", "checked": checked}
             if url == GALINA_PLAN[1]:
                 citation["status"] = "community"
             blocks = [{"t": "p", "text": text, "claim_source": citation}]

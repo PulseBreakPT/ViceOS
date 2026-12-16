@@ -3,7 +3,7 @@
   "title": "Enterable Buildings",
   "summary": "Find real walk-in locations in Leonida without assuming every map marker has an interior.",
   "status": "community",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "A storefront and a usable interior are different",
@@ -34,6 +34,24 @@
         [
           "LeonidaPedia: browse interior cutaways and 3D scenes",
           "https://leonidapedia.wiki/map/interiors/"
+        ]
+      ]
+    },
+    {
+      "heading": "An empty venue and a locked door are different checks",
+      "status": "official",
+      "body": [
+        "Rockstar’s 30 November patch notes describe fixing a problem where some bars or clubs looked empty or could not be entered. The notes do not identify the affected venues or say which doors are always open in free roam.",
+        "When checking a venue, note whether you cannot cross the entrance, can walk in but find it empty, or can enter but cannot use a particular service. Compare the exact entrance and story state with the documented example before reporting that a building is inaccessible."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November 30 ambient population and NPC fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Check the installed game update",
+          "/guides/patch-symptom-checks"
         ]
       ]
     },
@@ -86,6 +104,32 @@
         [
           "PowerPyx · Y Hotel elevator and corridor (story walkthrough)",
           "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/"
+        ]
+      ]
+    },
+    {
+      "heading": "Find Avery Pawn beside Happy Nails",
+      "status": "community",
+      "body": [
+        "At the Crossroad Park Mini Mall in Port Gellhorn, look for the pawn shop beside Happy Nails. A recorded visit shows the door opening onto the sales floor, with glass display counters. This confirms a walk-in on that visit, not an opening schedule.",
+        "The linked plan documents one floor. The ViceOS shortcut marks the nearby Smash ’n’ Grab activity, not the shop doorway. A walk-in, a counter interaction and completing the activity are three different things."
+      ],
+      "links": [
+        [
+          "Avery Pawn · one-floor plan",
+          "https://vice.city/interiors/avery-pawn/"
+        ],
+        [
+          "Avery Pawn vicinity · activity marker",
+          "/map?pin=smash-n-grab-034"
+        ],
+        [
+          "George in the Meta · recorded street entrance and shop floor",
+          "https://gitm.gg/guides/gta-6-pawn-shop/"
+        ],
+        [
+          "GTA Town · shop and separate activity marker",
+          "https://gtatown.com/locations/avery-pawn"
         ]
       ]
     },
@@ -182,6 +226,22 @@
     {
       "name": "Watson Bay Safehouse · 2D floor plan",
       "url": "https://vice.city/interiors/watson-bay-safehouse/"
+    },
+    {
+      "name": "Rockstar Support · November 30 ambient population and NPC fixes",
+      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Avery Pawn · one-floor plan",
+      "url": "https://vice.city/interiors/avery-pawn/"
+    },
+    {
+      "name": "George in the Meta · recorded street entrance and shop floor",
+      "url": "https://gitm.gg/guides/gta-6-pawn-shop/"
+    },
+    {
+      "name": "GTA Town · shop and separate activity marker",
+      "url": "https://gtatown.com/locations/avery-pawn"
     }
   ]
 }
