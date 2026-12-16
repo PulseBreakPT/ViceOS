@@ -72,7 +72,8 @@
       "status": "official",
       "body": [
         "The GPS can show upcoming turns visually or give spoken directions or tones. Subtitle settings separately let you adjust text size, give captions a background and make the speaker name visible.",
-        "If colour contrast is the problem, Rockstar documents alternative UI colours and independent high-contrast display settings. These do different jobs: one changes interface cues, the other changes how the world is rendered."
+        "If colour contrast is the problem, Rockstar documents alternative UI colours and independent high-contrast display settings. These do different jobs: one changes interface cues, the other changes how the world is rendered.",
+        "If a directional audio indicator stays still while sounds still play, note whether HDR was active and which visual cue froze. Rockstar listed a separate HDR-related indicator fix in its November 30 notes. That does not establish that a GPS turn arrow, silence from your headphones or a missing caption has the same cause."
       ],
       "links": [
         [
@@ -82,6 +83,10 @@
         [
           "More display settings",
           "/guides/best-settings"
+        ],
+        [
+          "Rockstar Support · November 30 indicator fix",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
         ]
       ]
     },

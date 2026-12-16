@@ -27,6 +27,12 @@ class PlayerHelpGuideTests(unittest.TestCase):
                     "Use turn cues and readable captions",
                     "Change how the in-game 3D map rotates",
                 ])
+                cues = next(s for s in page["sections"] if s["heading"] == "Use turn cues and readable captions")
+                self.assertEqual(len(cues["body"]), 3)
+                self.assertIn("spoken directions or tones", cues["body"][0])
+                self.assertIn("while sounds still play", cues["body"][2])
+                self.assertIn("That does not establish that a GPS turn arrow", cues["body"][2])
+                self.assertEqual(sum(url == "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s" for _, url in cues["links"]), 1)
             sources = {item["url"] for item in page["sources"]}
             for section in page["sections"]:
                 self.assertTrue(section["body"])
@@ -101,6 +107,16 @@ class PlayerHelpGuideTests(unittest.TestCase):
             "https://www.xbox.com/en-GB/legal/community-standards",
         })
         self.assertIn("https://www.xbox.com/en-GB/legal/community-standards", {s["url"] for s in page["sources"]})
+
+    def test_camera_follow_speed_is_distinct_from_clipping_and_lost_tracking(self):
+        route = next(route for route in sitemap.ROUTES if route["path"] == "/guides/best-settings")
+        page = sitemap.load_page(route)
+        motion = next(s for s in page["sections"] if s["heading"] == "Reduce visual motion and glare")
+        self.assertIn("lowering its follow speed", motion["body"][2])
+        self.assertIn("passes through a wall or stops following", motion["body"][3])
+        self.assertIn("don’t identify it as a fix", motion["body"][3])
+        self.assertIn("alternative Focus Trails colours", motion["body"][4])
+        self.assertEqual(sum(url == "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s" for _, url in motion["links"]), 1)
 
     def test_relationship_explainer_preserves_existing_spoiler_route(self):
         route = next(route for route in sitemap.ROUTES if route['path'] == '/story/relationships')
