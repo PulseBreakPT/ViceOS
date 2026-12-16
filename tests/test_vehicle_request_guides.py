@@ -19,8 +19,19 @@ class VehicleRequestNotes(unittest.TestCase):
                              {k:v for k,v in previous.items() if k not in {"description","reference_source"}})
             if p["id"] not in ids:
                 self.assertEqual(previous,p)
+            elif p["id"] == "wyman-car-006":
+                self.assertIn("north of Grassrivers Cafe & Deli", p["description"])
+                self.assertIn("open-sided canopy beside the orange-and-white barrel", p["description"])
+                self.assertNotIn("behind the abandoned gas station", p["description"])
+                self.assertEqual(p["reference_source"]["url"], "https://www.gamesradar.com/games/grand-theft-auto/gta-6-riata-locations-wyman/")
             elif previous.get("description"):
                 self.assertTrue(p["description"].startswith(previous["description"]))
+        manual = deepcopy(old["wyman-car-006"])
+        manual["description"] = "Owner’s current wording"
+        row = next(r for r in review()["pins"] if r["id"] == manual["id"])
+        self.assertEqual(apply_request_pin_notes([manual], [row]), set())
+        self.assertEqual(manual["description"], "Owner’s current wording")
+        self.assertNotIn("reference_source", manual)
 
     def test_existing_dossiers_and_atomic_unknown_ids(self):
         data = review()["dossiers"]
