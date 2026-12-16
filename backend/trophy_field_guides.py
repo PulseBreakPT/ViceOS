@@ -70,6 +70,21 @@ def add_trophy_and_range_guides(dossiers, rows=None):
                        "source": claim, "checked": claim["checked"], "metrics": [],
                        "sections": [{"title": row["title"], "spoiler": row["spoiler"],
                                      "blocks": [{"t": "p", "text": text, "claim_source": claim}]}]}
+    # The published Cunning Stunts record is produced here, not from the legacy authored file.
+    stunt = staged.get("trophies/cunning-stunts")
+    if stunt is not None:
+        checked = "2026-12-16"
+        stunt["sections"].append({
+            "title": "Check whether a jump registered", "spoiler": False,
+            "blocks": [
+                {"t": "p", "text": 'Highlight Stunt Jumps in Progress → Activities → Stunts and press the right stick to see the regional breakdown. If you are checking a particular jump, switch to Exploration → Stunt Spots → Stunt Jumps on the in-game map and compare its named marker with the regional counter. A discovered marker is purple; a completed one is white.',
+                 "claim_source": {"name": "PowerPyx · Stunt Jumps walkthrough", "url": 'https://www.powerpyx.com/gta-6-all-stunt-jump-locations/',
+                                  "checked": checked, "status": "reported", "locus": "Regional progress and map colours"}},
+                {"t": "p", "text": 'Rockstar’s 30 November notes identify a registration bug that blocked the reward for completing every Stunt Jump. That reward is separate from Cunning Stunts, which can use spots from all four categories. The patch notes do not promise to restore any specific missing completion retroactively.',
+                 "claim_source": {"name": "Rockstar Support · November 30 gameplay fixes", "url": 'https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s',
+                                  "checked": checked, "status": "official", "locus": "Stunt Jump completion reward"}},
+            ],
+        })
     if len(staged) != 18:
         raise ValueError("Incomplete reviewed trophy cohort")
     anchor = "Compare courses by venue"

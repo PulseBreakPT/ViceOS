@@ -3,7 +3,7 @@
   "title": "Phone Apps",
   "summary": "BuckMe, RydeMe, WAiNK and the difference between Camera, Gallery and Snapmatic.",
   "status": "official",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "BuckMe: a deposit no longer fits",
@@ -100,6 +100,24 @@
         ],
         [
           "ViceOS · Check patch symptoms safely",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    },
+    {
+      "heading": "Separate a phone animation from falling through the map",
+      "status": "official",
+      "body": [
+        "The 30 November notes describe phone-camera animation problems, including the phone passing through the character model or failing to put it away. The 8 December notes list a different problem: the player clipping through the map while using the in-game phone. A phone model crossing the character is not the same as the character dropping through terrain.",
+        "If you see it again on a current build, note whether only the phone or the whole character moved through a surface, and when and where it happened. The notes do not identify a specific app, location or workaround for the map-clipping issue."
+      ],
+      "links": [
+        [
+          "Rockstar Support · November and December phone fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Check the installed game update",
           "/guides/patch-symptom-checks"
         ]
       ]
