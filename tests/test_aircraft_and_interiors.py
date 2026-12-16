@@ -35,6 +35,18 @@ class AircraftInteriorTests(unittest.TestCase):
             self.assertFalse(r.get("spoiler"))
             d = sitemap.load_page(r)
             valid = {s["url"] for s in d["sources"]}
-            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 3)
+            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 5)
+            if path.endswith("/enterable-buildings"):
+                sections = {s["heading"]: s for s in d["sections"]}
+                avery = sections["Find Avery Pawn beside Happy Nails"]
+                self.assertEqual(avery["status"], "community")
+                self.assertEqual(len(avery["links"]), 4)
+                self.assertIn("/map?pin=smash-n-grab-034", {url for _, url in avery["links"]})
+                self.assertIn("not the shop doorway", avery["body"][1])
+                self.assertIn("https://vice.city/interiors/avery-pawn/", {url for _, url in avery["links"]})
+                nightclub = sections["An empty venue and a locked door are different checks"]
+                self.assertEqual(nightclub["status"], "official")
+                self.assertIn("do not identify the affected venues", nightclub["body"][0])
+                self.assertIn("/guides/patch-symptom-checks", {url for _, url in nightclub["links"]})
             for s in d["sections"]:
                 self.assertTrue(s["body"] and valid.intersection(url for _, url in s["links"]))
