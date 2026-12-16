@@ -101,6 +101,18 @@ def add_request_dossier_notes(dossiers, rows=None):
                      "status": "reported", "checked": "2026-12-15", "locus": wayfinding["locus"]}
             section["blocks"].append({"t": "p", "text": wayfinding["note"], "claim_source": claim})
             more.append({k: claim[k] for k in ("name", "url")})
+        if "visual_crosscheck" in r:
+            crosscheck = r["visual_crosscheck"]
+            if (key != "vehicles/survivor-riata" or "wayfinding" not in r
+                    or not isinstance(crosscheck, dict) or set(crosscheck) != {"note", "locus"}
+                    or not text_is_original(crosscheck)
+                    or not isinstance(crosscheck["locus"], str) or not crosscheck["locus"].strip()):
+                raise ValueError(f"Unverified Wyman visual cross-check: {key}")
+            claim = {"name": "GamesRadar+ · Shoeless Keys donor scan",
+                     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-riata-locations-wyman/",
+                     "status": "reported", "checked": "2026-12-16", "locus": crosscheck["locus"]}
+            section["blocks"].append({"t": "p", "text": crosscheck["note"], "claim_source": claim})
+            more.append({k: claim[k] for k in ("name", "url")})
         if not any(s["title"] == r["title"] for s in record["sections"]):
             pending.append((record,section,[source,*more]))
     for record, section, sources in pending:

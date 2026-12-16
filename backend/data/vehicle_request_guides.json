@@ -215,7 +215,8 @@
       "source": "wyman",
       "seconds": 230,
       "note": "Follow the Riata lead after the preceding build. The recorded donors are at Southwind, Key Lento and by the abandoned station near the Grassrivers deli; the Survivor is the later pickup at the salvage yard.",
-      "wayfinding": {"note": "The Key Lento search uses the brown house on stilts north of the mini-mart. Southwind is a different stop on Goose Key, also under a house on stilts. For the last scan, identify the abandoned station just north of Grassrivers Cafe & Deli and check behind it, not at the cafe.", "locus": "Sean Martin’s Key Lento and Goose Key footage and the station landmark shown after its scan."},
+      "wayfinding": {"note": "For Key Lento, look under the brown house on stilts north of the mini-mart. Southwind is a separate stop on Goose Key, also under a house on stilts.", "locus": "Sean Martin’s recorded Key Lento and Goose Key donor searches."},
+      "visual_crosscheck": {"note": "For the Shoeless Keys scan, head to the abandoned station just north of Grassrivers Cafe & Deli. Look under the open-sided canopy beside the orange-and-white barrel, not at the café itself.", "locus": "The Shoeless Keys gameplay image shows the WAiNK scanner aimed at the wreck beside the striped barrel under the station canopy."},
       "expected": "existing"
     },
     {
