@@ -36,7 +36,7 @@ class AircraftInteriorTests(unittest.TestCase):
             self.assertFalse(r.get("spoiler"))
             d = sitemap.load_page(r)
             valid = {s["url"] for s in d["sources"]}
-            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 7)
+            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 10)
             if path.endswith("/enterable-buildings"):
                 sections = {s["heading"]: s for s in d["sections"]}
                 avery = sections["Find Avery Pawn beside Happy Nails"]
