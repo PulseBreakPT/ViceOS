@@ -55,12 +55,21 @@ export async function auditNavigation(page,base,routes){
   const indexed=new Set();
   await capture(index,"data-sitemap-path",indexed);
   assert.deepEqual([...indexed].sort(),expected,"Registered pages missing from actual full index");
-  await index.getByTestId("sitemap-search").fill("comparar carros");
-  await index.getByTestId("sitemap-link-garage-compare").waitFor({state:"visible"});
-  await page.waitForFunction(()=>new URLSearchParams(location.hash.split("?")[1]).get("q")==="comparar carros");
-  await index.getByRole("button",{name:"Clear search",exact:true}).click();
   const count=await index.locator("a[data-sitemap-path]").count();
   assert.equal(count,expected.length,"Duplicate index links");
+  await index.getByTestId("sitemap-search").fill("comparar carros");
+  await page.waitForFunction(()=>new URLSearchParams(location.hash.split("?")[1]).get("q")==="comparar carros",{},{timeout:10000});
+  await index.getByTestId("sitemap-link-garage-compare").waitFor({state:"visible"});
+  const portugueseHits=new Set();
+  await capture(index,"data-sitemap-path",portugueseHits);
+  assert.ok(portugueseHits.has("/garage/compare")&&portugueseHits.size<expected.length,"Portuguese search must narrow to relevant pages");
+  await index.getByRole("button",{name:"Clear search",exact:true}).click();
+  await index.getByRole("button",{name:"Clear search",exact:true}).waitFor({state:"hidden",timeout:10000});
+  await page.waitForFunction(size=>!new URLSearchParams(location.hash.split("?")[1]).has("q")&&
+    document.querySelectorAll('[data-testid="navigation-index"] a[data-sitemap-path]').length===size,expected.length,{timeout:10000});
+  const restored=new Set();
+  await capture(index,"data-sitemap-path",restored);
+  assert.deepEqual([...restored].sort(),expected,"Clear search must restore every registered page");
   const databasePaths=new Set();
   await capture(index.getByTestId("sitemap-section-garage"),"data-sitemap-path",databasePaths);
   assert.ok(databasePaths.size>0&&databasePaths.size<expected.length,"Database category must be a nonempty subset of the full index");
