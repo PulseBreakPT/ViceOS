@@ -35,6 +35,20 @@ class TrophyFieldGuidesTests(unittest.TestCase):
         added = add_trophy_and_range_guides(synthetic)
         self.assertEqual(len(added), 19)
         self.assertNotIn("trophies/hidden-20", added)
+        stunt = synthetic["trophies/cunning-stunts"]
+        original, diagnostic = stunt["sections"]
+        self.assertEqual(original["title"], "Combine the four stunt counters")
+        self.assertIn("250 successful stunt events", original["blocks"][0]["text"])
+        self.assertIn("100% line asks for 300", original["blocks"][0]["text"])
+        self.assertEqual(diagnostic["title"], "Check whether a jump registered")
+        self.assertFalse(diagnostic["spoiler"])
+        regional, reward = diagnostic["blocks"]
+        self.assertIn("press the right stick", regional["text"])
+        self.assertIn("a completed one is white", regional["text"])
+        self.assertEqual(regional["claim_source"]["url"], "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/")
+        self.assertIn("reward is separate from Cunning Stunts", reward["text"])
+        self.assertIn("do not promise to restore", reward["text"])
+        self.assertEqual(reward["claim_source"]["status"], "official")
         self.assertFalse(add_trophy_and_range_guides(synthetic))
         self.assertEqual(synthetic[RANGE_GUIDE]["sections"][0], dossier["sections"][0])
         self.assertEqual(len(synthetic[RANGE_GUIDE]["sections"][-1]["blocks"]), 5)
