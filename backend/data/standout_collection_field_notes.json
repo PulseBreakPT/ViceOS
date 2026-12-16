@@ -5234,5 +5234,117 @@
       "https://allthings.how/gta-6-how-to-register-a-car/"
     ],
     "map_pin": "standout-vehicle-253"
+  },
+  {
+    "key": "vehicles",
+    "slug": "applesauce-bobcat",
+    "name": "Applesauce Bobcat",
+    "section": {
+      "title": "Start with the closed garage in Manifest Canyon",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The red-and-white finish helps distinguish the Applesauce from an ordinary Bobcat. PowerPyx records 360782 for the garage keypad in Manifest Canyon. After opening it, check the exact Retro entry in the game’s Progress menu rather than counting the garage as the find.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Applesauce Bobcat",
+            "status": "reported",
+            "checked": "2026-12-16"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Applesauce Bobcat",
+      "url": "https://gtatown.com/garage/vehicles/applesauce-bobcat"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-294"
+  },
+  {
+    "key": "vehicles",
+    "slug": "holdout-sungrazer",
+    "name": "Holdout Sungrazer",
+    "section": {
+      "title": "Check the small white garage in Ambrosia",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Holdout is the red one inside the small white garage at the Ambrosia marker. Do not mix it up with the pale Springtime Sungrazer found at the curb in Capri: these are separate Retro entries, even though they share a model name.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Holdout Sungrazer",
+            "status": "reported",
+            "checked": "2026-12-16"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Holdout Sungrazer",
+      "url": "https://gtatown.com/garage/vehicles/holdout-sungrazer"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-032"
+  },
+  {
+    "key": "vehicles",
+    "slug": "meteor-duster",
+    "name": "Meteor Duster",
+    "section": {
+      "title": "Look for the unusual livery at the North Kelly airstrip",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the parked cropduster at the North Kelly County airstrip. The unusual livery is the first clue; the Meteor name in Retro is the confirmation. Flying Kyle’s Mallard for his farm job is a different entry, and this find does not show how to keep the aircraft.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Meteor Duster",
+            "status": "reported",
+            "checked": "2026-12-16"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Meteor Duster",
+      "url": "https://gtatown.com/garage/vehicles/meteor-duster"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-162"
+  },
+  {
+    "key": "vehicles",
+    "slug": "oubliette-coquette",
+    "name": "Oubliette Coquette",
+    "section": {
+      "title": "Open the yellow SCOOP container in La Perle",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Go to the parking lot at the La Perle marker. The Coquette is inside the yellow SCOOP container, not parked in the open. Use the in-game Cut-Off Tool on the red lock. If you have not unlocked that tool, come back later rather than looking for a keypad.",
+          "claim_source": {
+            "name": "PowerPyx · Retro Standouts walkthrough",
+            "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+            "locus": "Oubliette Coquette",
+            "status": "reported",
+            "checked": "2026-12-16"
+          }
+        }
+      ]
+    },
+    "identity": {
+      "name": "Oubliette Coquette",
+      "url": "https://gtatown.com/garage/vehicles/oubliette-coquette"
+    },
+    "group": "Retro",
+    "corroborating_sources": [],
+    "map_pin": "standout-vehicle-288"
   }
 ]

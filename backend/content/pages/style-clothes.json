@@ -3,7 +3,7 @@
   "title": "Clothing",
   "summary": "Edition outfits, Stock 305 and the difference between a set and an individual garment.",
   "status": "official",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "sections": [
     {
       "heading": "Where to browse",
@@ -38,6 +38,24 @@
         [
           "ViceOS: Check where to claim an edition bonus",
           "/editions"
+        ],
+        [
+          "ViceOS: Check the installed update",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    },
+    {
+      "heading": "If owned clothing disappears from the wardrobe",
+      "status": "official",
+      "body": [
+        "Rockstar’s 30 November notes list two separate issues: owned items disappearing from a wardrobe, and some temporary clothes staying equipped longer than intended. Wearing an item in a mission is not proof that it was added to the wardrobe.",
+        "If something you bought is missing, check the wardrobe for the character who bought that exact variant before paying again. If it is only missing from a shop or edition reward, follow the separate shop and entitlement checks above. Rockstar did not give an item-by-item recovery procedure for affected saves."
+      ],
+      "links": [
+        [
+          "Rockstar Support: 30 November, Stores and Clothing Fixes",
+          "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
         ],
         [
           "ViceOS: Check the installed update",
