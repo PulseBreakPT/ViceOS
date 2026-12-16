@@ -45,7 +45,7 @@ export { entityPath } from "@/lib/routes";
 export const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 export const mapPath = (m) => (m.pin ? `/map?pin=${encodeURIComponent(m.pin)}` : `/map?x=${m.x}&y=${m.y}`);
 
-export const SECTION_ICONS = { map: Map, progress: ListChecks, style: Shirt, garage: Car, guides: BookOpen, story: Clapperboard, news: Newspaper, tools: Wrench, play: Dices, creators: Camera, account: User, site: Info };
+export const SECTION_ICONS = { economy: Banknote, map: Map, progress: ListChecks, style: Shirt, garage: Car, guides: BookOpen, story: Clapperboard, news: Newspaper, tools: Wrench, play: Dices, creators: Camera, account: User, site: Info };
 export const TEMPLATE_ICONS = {
   map: Map, compare: Scale, tiers: BarChart3, bestfor: Award, budget: Wallet, money: Banknote, heists: Vault, heist: Vault, planner: Route, tour: Compass,
   tracker: ListChecks, checklist: ListChecks, dashboard: LayoutDashboard, collections: FolderHeart, "progress-compare": Scale, answers: CircleHelp, editions: Package,

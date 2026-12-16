@@ -10,8 +10,8 @@ export const Rail = ({ onGroup }) => {
   const here=resolve(pathname);
   const current=navLocation(here.route||here.parent)?.group;
   return <nav className="rail-nav glass nav2-rail" aria-label="Sections" data-testid="site-rail">
-    {NAV_GROUPS.map(g=>{
-      const Icon=SECTION_ICONS[g.id]||SECTION_ICONS.site;
+    {NAV_GROUPS.filter(g=>g.id!=="account").map(g=>{
+      const Icon=SECTION_ICONS[g.id === "site" ? "tools" : g.id]||SECTION_ICONS.site;
       return <button key={g.id} type="button" onClick={e=>onGroup(e,g.id)} className={current===g.id?"is-active":""}
         aria-label={g.label} aria-current={current===g.id?"true":undefined} aria-haspopup="dialog" data-testid={`rail-${g.id}`}>
         <Icon aria-hidden="true"/><span>{g.label}</span>

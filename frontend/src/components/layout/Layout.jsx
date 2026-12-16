@@ -2,10 +2,10 @@ import { useTelevisionNavigation } from "@/hooks/useTelevisionNavigation";
 import { adaptiveContentPolicy } from "@/lib/adaptiveContent.mjs";
 import { useDialogReturnFocus } from "@/hooks/useDialogReturnFocus";
 import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigationType } from "react-router-dom";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
 import { Toaster } from "sonner";
-import { ArrowUp } from "lucide-react";
+import { ArrowUp, House, Search, TreePalm, Heart, Menu as MenuIcon } from "lucide-react";
 import { usePrefs } from "@/lib/store";
 import { AudioBar } from "@/lib/audio";
 import { scrollToY, scrollTop, startFx } from "@/lib/fx";
@@ -17,6 +17,35 @@ import { Rail } from "@/components/layout/Rail";
 import { InstallPromotion } from "@/components/layout/InstallPromotion";
 import { resolve, useManifestState } from "@/lib/routes";
 import { RouteRecovery, DataUnavailable } from "@/components/RouteRecovery";
+
+const positions = new Map();
+
+function RestorePosition({ entry, returning }) {
+  useLayoutEffect(() => { scrollTop(); }, []);
+  useLayoutEffect(() => {
+    const target = returning && positions.get(entry);
+    let frame;
+    const stop = () => cancelAnimationFrame(frame);
+    if (target) {
+      const deadline = performance.now() + 4000;
+      const restore = () => {
+        if (document.documentElement.scrollHeight >= target + window.innerHeight || performance.now() >= deadline) {
+          window.scrollTo({ top: target, behavior: "instant" });
+        } else frame = requestAnimationFrame(restore);
+      };
+      frame = requestAnimationFrame(restore);
+      for (const event of ["wheel","touchstart","keydown","pointerdown"]) window.addEventListener(event,stop,{once:true});
+    }
+    return () => {
+      stop();
+      for (const event of ["wheel","touchstart","keydown","pointerdown"]) window.removeEventListener(event,stop);
+      positions.delete(entry);
+      positions.set(entry, window.scrollY);
+      if (positions.size > 60) positions.delete(positions.keys().next().value);
+    };
+  },[entry,returning]);
+  return null;
+}
 
 const Fallback = () => (
   <div className="wrap page-head pb-[calc(var(--u)*30)]" data-testid="page-loading">
@@ -43,6 +72,12 @@ export const Layout = ({ children }) => {
     setSearch(true);
   };
   const location = useLocation();
+  const returning = useNavigationType() === "POP";
+  useEffect(() => {
+    const previous = window.history.scrollRestoration;
+    window.history.scrollRestoration = "manual";
+    return () => { window.history.scrollRestoration = previous; };
+  }, []);
   const { pathname } = location;
   const [prefs] = usePrefs();
   const bare = pathname === "/map" || pathname === "/3d";
@@ -85,8 +120,9 @@ export const Layout = ({ children }) => {
         <a href="#main" onClick={e=>{e.preventDefault();main.current?.focus();}} className="btn btn--sm skip" data-testid="skip-to-content">Skip to content</a>
         <Header onMenu={openMenu} onSearch={openSearch} pinned={bare} />
         <main id="main" tabIndex={-1} ref={main} className="relative z-[1]" data-page-intent={policy.intent} data-content-density={policy.density} data-content-format={policy.format} data-adaptive-version={policy.version}>
-          <AnimatePresence mode="wait" initial={false} onExitComplete={scrollTop}>
+          <AnimatePresence mode="wait" initial={false}>
             <motion.div key={pathname} data-resolved-path={pathname} initial={false} animate={{ opacity: 1 }} exit={{ opacity: 1 }}>
+              <RestorePosition entry={location.key} returning={returning} />
               <RouteRecovery key={pathname}><Suspense fallback={<Fallback />}>{ready ? children(location) : error ? <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} title="Navigation unavailable" /></div> : <Fallback />}</Suspense></RouteRecovery>
             </motion.div>
           </AnimatePresence>
@@ -97,6 +133,13 @@ export const Layout = ({ children }) => {
           <svg viewBox="0 0 44 44" className="to-top__ring" aria-hidden="true"><circle cx="22" cy="22" r="20.5" pathLength="1" /></svg><ArrowUp />
         </button>
         <Rail onGroup={openMenu} />
+        {!bare && <nav className="mobile-tabs glass" aria-label="Quick navigation">
+          <Link to="/" aria-current={pathname === "/" ? "page" : undefined}><House />Home</Link>
+          <button type="button" onClick={openSearch} aria-haspopup="dialog"><Search />Search</button>
+          <Link to="/map" className="mobile-map"><TreePalm />Map</Link>
+          <Link to="/favorites" aria-current={pathname === "/favorites" ? "page" : undefined}><Heart />Saved</Link>
+          <button type="button" onClick={e=>openMenu(e)} aria-haspopup="dialog"><MenuIcon />Menu</button>
+        </nav>}
         <Menu requestedGroup={menuGroup} open={menu} onOpenChange={setMenu} onSearch={searchFromMenu} onCloseAutoFocus={menuFocus.restore} />
         <SearchOverlay open={search} onOpenChange={setSearch} onCloseAutoFocus={searchFocus.restore} />
         <AudioBar />

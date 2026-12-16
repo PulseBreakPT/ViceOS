@@ -1,4 +1,4 @@
-import { navigationModel } from "@/lib/navigation2.mjs";
+import { NAV_GROUPS, navigationModel } from "@/lib/navigation2.mjs";
 import { routeMatchesWords } from "@/lib/siteIntelligence.mjs";
 import { Link, useSearchParams } from "react-router-dom";
 import { API, useApi } from "@/lib/api";
@@ -7,7 +7,7 @@ import { usePage } from "@/lib/page";
 import { Notice, SectionHead } from "@/components/kit";
 import { LinkList, PageHead, Stat } from "@/components/Page";
 
-const groupsForFilter=["map","garage","guides","progress","news","site"];
+const groupsForFilter=NAV_GROUPS.map(g=>g.id);
 const REPORTS = ["route-manifest", "navigation-tree", "entity-relations", "route-coverage", "source-sitemap"];
 
 export default function Coverage({ route }) {

@@ -2,13 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { currentRouteManifest } from "./currentRouteManifest.mjs";
 import { createRouteIndex, rankedRouteSearch, routeMatchesWords } from "../src/lib/siteIntelligence.mjs";
-import { NAV_GROUPS, navigationModel, navLocation, initialNavigation, contextualLinks, quickLinks, recentPages, favoriteShortcuts, compactCrumbs, homeNavigationLinks, MENU_PREVIEW_LIMIT, topicPreview, QUICK_PATHS } from "../src/lib/navigation2.mjs";
+import { navigationCrumbs, NAV_GROUPS, navigationModel, navLocation, initialNavigation, contextualLinks, quickLinks, recentPages, favoriteShortcuts, compactCrumbs, homeNavigationLinks, MENU_PREVIEW_LIMIT, topicPreview, QUICK_PATHS } from "../src/lib/navigation2.mjs";
 const m=createRouteIndex(currentRouteManifest());
 const routes=groups=>groups.flatMap(g=>[g.overview,...g.topics.flatMap(t=>t.routes)].filter(Boolean));
 
 test("unified hierarchy covers each current route exactly once, with Home separate",()=>{
   const all=routes(navigationModel(m,true)).map(r=>r.path);
-  assert.equal(NAV_GROUPS.length,6);
+  assert.equal(NAV_GROUPS.filter(g=>g.id!=="account").length,8);
   assert.equal(new Set(all).size,all.length);
   assert.deepEqual(all.sort(),m.routes.filter(r=>r.path!=="/").map(r=>r.path).sort());
   for(const r of m.routes.filter(r=>r.path!=="/"))assert.ok(navLocation(r),r.path);
@@ -38,7 +38,7 @@ test("direct links, mobile back paths and local history remain deterministic",()
   assert.deepEqual(recentPages(m,hist,"/").map(r=>r.path),["/map","/cheats"]);
   assert.ok(quickLinks(m,hist,{},"/").length<=6);
   assert.ok(favoriteShortcuts(m,{"vehicles/a":{category:"vehicles",slug:"a"}}).every(r=>m.byPath[r.path]));
-  assert.deepEqual(compactCrumbs([["Home","/"],["Explore","/explore"],["Locations","/locations"],["Example"]]),[["Locations","/locations"],["Example"]]);
+  assert.deepEqual(compactCrumbs([["Home","/"],["Explore","/explore"],["Locations","/locations"],["Example"]]),[["Explore","/explore"],["Locations","/locations"],["Example"]]);
 });
 test("future or non-menu routes retain a deterministic discoverable fallback",()=>{
   const extended={...m,routes:[...m.routes,{path:"/future-unknown",title:"Future",template:"article",section:"unrecognized",nav:false}]};
@@ -86,4 +86,14 @@ test("Portuguese player terms lead to existing pages without changing the route 
     assert.ok(routeMatchesWords(m.byPath[path],query),query);
   }
   assert.ok(!routeMatchesWords(m.byPath["/garage/vehicles"],"mapa 3d"));
+});
+
+test("visible sections and breadcrumbs share one hierarchy",()=>{
+  assert.deepEqual(NAV_GROUPS.map(g=>g.label),["World","Database","Story","Economy","Guides","Progress","Media","Tools","Account & help"]);
+  for(const [path,id] of [["/track/missions","story"],["/properties","economy"],["/money/calculator","site"],["/garage/vehicles","garage"]]){
+    const page=m.byPath[path];
+    assert.equal(navLocation(page).group,id);
+    const group=NAV_GROUPS.find(g=>g.id===id);
+    assert.deepEqual(navigationCrumbs(m,page,[[page.title,path]]),[[group.label,group.hub],[page.title,path]]);
+  }
 });

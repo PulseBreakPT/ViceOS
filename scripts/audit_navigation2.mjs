@@ -24,8 +24,8 @@ export async function auditNavigation(page,base,routes){
   await menu.getByTestId("menu-link-home").waitFor({state:"visible"});
   await capture(menu,"data-nav-path",found);
   const groups=await menu.locator('[data-testid^="menu-group-"]').evaluateAll(els=>els.map(el=>el.getAttribute("data-testid")));
-  assert.equal(groups.length,6);
-  for(const id of groups){
+  assert.deepEqual(groups,["map","garage","story","economy","guides","progress","news","site"].map(id=>"menu-group-"+id));
+  for(const id of [...groups,"menu-account-help"]){
     await menu.getByTestId(id).click();
     await menu.getByTestId("nav-back").waitFor({state:"visible"});
     await menu.getByTestId("menu-sitemap-link").waitFor({state:"visible"});

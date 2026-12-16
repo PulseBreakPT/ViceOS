@@ -70,13 +70,14 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
                 <nav aria-label="Primary" className="menu-nav menu-nav--compact">
                   <ul className="list-none m-0 p-0">
                     <li><Link to="/" onClick={close} className={pathname==="/"?"is-active":""} aria-current={pathname==="/"?"page":undefined} data-nav-path="/" data-testid="menu-link-home">Home</Link></li>
-                    {groups.map(g=><li key={g.id}>
+                    {groups.filter(g=>g.id!=="account").map(g=><li key={g.id}>
                       <button type="button" onClick={()=>choose(g.id)} aria-expanded={group?.id===g.id} aria-controls="nav2-panel" className={group?.id===g.id?"is-active":""} data-testid={`menu-group-${g.id}`}>
                         <span>{g.label}</span><small className="nav3-group-count">{g.topics.reduce((n,t)=>n+t.routes.length,Number(Boolean(g.overview)))}</small><ChevronRight aria-hidden="true"/>
                       </button>
                     </li>)}
                   </ul>
                 </nav>
+                <button type="button" className="btn btn--ghost btn--sm mt-4" onClick={()=>choose("account")} aria-expanded={group?.id==="account"} aria-controls="nav2-panel" data-testid="menu-account-help">Account &amp; help</button>
                 <div className="nav2-quick">
                   <p className="d4 m-0">Quick access</p>
                   <div className="flex flex-wrap gap-2">

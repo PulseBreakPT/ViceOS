@@ -1,7 +1,8 @@
-import { navigationModel, homeNavigationLinks } from "@/lib/navigation2.mjs";
-import { usePrefs } from "@/lib/store";
+import { navigationModel, homeNavigationLinks, recentPages } from "@/lib/navigation2.mjs";
+import { useHistory, usePrefs } from "@/lib/store";
 import { routeBannerArt, officialSrcSet, homeCardArt, entityCardImage } from "@/lib/officialMedia";
 import { ReferenceLink } from "@/components/PublisherSources";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronDown, BarChart3, Compass, Dices, Heart, ListChecks, Scale, Vault } from "lucide-react";
 import { fmtDate, rs, useApi } from "@/lib/api";
@@ -55,6 +56,9 @@ const Hero = ({ off, meta }) => {
         <h2 className="d2">Explore Vice City</h2>
         <p className="soft" data-testid="home-hero-lead">Find places on the map, compare vehicles and track collectibles.</p>
         <div className="home-actions">
+          <button type="button" className="btn" aria-haspopup="dialog" onClick={()=>document.querySelector('[data-testid="header-search-button"]')?.click()}>Search ViceOS</button>
+          <Link to="/guides" className="btn btn--ghost">Guides</Link>
+          <Link to="/track" className="btn btn--ghost">100% checklist</Link>
           <Link to="/garage/vehicles" className="btn" data-testid="hero-database-cta">Browse vehicles</Link>
           <Link to="/gta6-statistics" className="btn" data-testid="hero-statistics-cta">GTA6 statistics</Link>
         </div>
@@ -113,9 +117,21 @@ const Synopsis = ({ home }) => (
   </section>
 );
 
+const Resume = ({ manifest }) => {
+  const { items } = useHistory();
+  const [prefs] = usePrefs();
+  const recent = recentPages(manifest, items, "/", prefs.spoilers, 3);
+  if (!recent.length) return null;
+  return <nav className="wrap resume-links" aria-label="Continue browsing">
+    <h2 className="h3">Continue browsing</h2>
+    {recent.map(page => <Link className="chip" key={page.path} to={page.path}>{page.title}</Link>)}
+    <Link className="credit" to="/account/history">History</Link>
+  </nav>;
+};
+
 const Sections = ({ m }) => {
   const [prefs]=usePrefs();
-  const groups=navigationModel(m,prefs.spoilers);
+  const groups=navigationModel(m,prefs.spoilers).filter(g=>g.id!=="account");
   return (
   <section className="section wrap grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]" data-testid="home-sections">
     <div className="home-section-intro lg:sticky lg:top-[calc(var(--header-h)+var(--u)*4)] self-start">
@@ -130,7 +146,7 @@ const Sections = ({ m }) => {
     </div>
     <div className="grid-auto" style={{ "--min": "17rem" }}>
       {groups.map((s, i) => {
-        const Icon = SECTION_ICONS[s.id];
+        const Icon = SECTION_ICONS[s.id === "site" ? "tools" : s.id];
         const list = homeNavigationLinks(s,m,prefs.spoilers);
         const count = s.topics.reduce((n,t)=>n+t.routes.length,Number(Boolean(s.overview)));
         return (
@@ -235,12 +251,15 @@ const Tools = () => (
   </section>
 );
 
-const Latest = ({ off }) => (
+const Latest = ({ off }) => {
+  const [timeline,setTimeline] = useState(false);
+  const [expanded,setExpanded] = useState(false);
+  return (
   <section className="section wrap grid gap-[calc(var(--u)*12)] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]" data-testid="home-latest">
     <div>
       <SectionHead title="Official news" count={off.news.length} to="/news" id="home-news" />
       <div className="grid gap-[calc(var(--u)*4)] sm:grid-cols-2">
-        {off.news.map((n, i) => (
+        {off.news.slice(0,expanded ? undefined : 3).map((n, i) => (
           <Reveal key={n.slug} delay={i * 0.05} className={`card card--hover ${i === 0 ? "sm:col-span-2" : ""}`}>
             {n.image && <div className={`card__media ${i === 0 ? "aspect-[21/9]" : "aspect-[16/9]"}`}><Img src={n.image} w={i === 0 ? 1280 : 720} alt="" className="absolute inset-0" /></div>}
             <div className="card__body"><p className="xs mute m-0">{fmtDate(n.date)} · {n.source}</p><h3 className="h3 !text-white">{n.title}</h3>{!n.image && n.summary && <p className="sm soft m-0">{n.summary}</p>}</div>
@@ -248,11 +267,12 @@ const Latest = ({ off }) => (
           </Reveal>
         ))}
       </div>
+      {off.news.length > 3 && <button className="chip mt-5" aria-expanded={expanded} onClick={()=>setExpanded(!expanded)}>{expanded ? "Show fewer stories" : "Show all news"}</button>}
     </div>
     <div>
       <SectionHead title="Timeline" count={off.timeline.length} />
       <ol className="timeline" data-testid="home-timeline">
-        {off.timeline.map((t) => (
+        {off.timeline.slice(timeline ? 0 : -3).map((t) => (
           <li key={t.date}>
             <p className="xs mute m-0">{fmtDate(t.date)}</p>
             <p className="h3 !text-white mt-1">{t.title}</p>
@@ -260,9 +280,12 @@ const Latest = ({ off }) => (
           </li>
         ))}
       </ol>
+      {off.timeline.length > 3 && <button className="chip mt-5" aria-expanded={timeline} onClick={()=>setTimeline(!timeline)}>{timeline ? "Show fewer events" : "Show full timeline"}</button>}
     </div>
   </section>
 );
+
+};
 
 export default function Home() {
   usePage(null, "indigo");
@@ -275,8 +298,11 @@ export default function Home() {
   return (
     <div data-testid="home-page">
       <Hero off={off} meta={meta} />
+      <Resume manifest={m} />
       <Sections m={m} />
+      <Latest off={off} />
       <Features />
+      <Tools />
       <Synopsis home={off.home} />
       {chars && (
         <section className="section">
@@ -294,10 +320,12 @@ export default function Home() {
       )}
       <MapPromo home={off.home} meta={meta} />
       <Figures meta={meta} />
-      <Database meta={meta} />
+      <details className="wrap home-directory">
+        <summary className="btn btn--ghost">Browse all database counts</summary>
+        <Database meta={meta} />
+      </details>
       <Radio stations={off.radio} />
-      <Tools />
-      <Latest off={off} />
+
     </div>
   );
 }

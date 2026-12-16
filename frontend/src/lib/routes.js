@@ -1,3 +1,4 @@
+import { navigationCrumbs } from "./navigation2.mjs";
 import { useApi } from "@/lib/api";
 import { withStatisticsRoute } from "./statisticsRoute.mjs";
 import { validManifest, createRouteIndex, resolveRoute, chooseParent, routeCrumbs } from "./siteIntelligence.mjs";
@@ -42,7 +43,7 @@ export const entityPath = (e) => {
   return hit ? `${hit.path}/${encodeURIComponent(e.slug)}` : `/db/${e.category}/${encodeURIComponent(e.slug)}`;
 };
 export const crumbsFor = (route, linkLast = false) => {
-  const out = routeCrumbs(INDEX,route);
+  const out = navigationCrumbs(INDEX,route,routeCrumbs(INDEX,route));
   if (!linkLast && out.length) out[out.length - 1] = [out[out.length - 1][0]];
   return out;
 };

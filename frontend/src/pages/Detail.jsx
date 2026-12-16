@@ -263,23 +263,8 @@ export default function Detail({ route, category, slug, dynamic }) {
           <p className="xs mute m-0">{gallery[0].credit || "Rockstar Games edition imagery. The gallery shows the pictured edition configuration."}</p>
         </section>
       ) : <VehiclePhoto key={e.slug} entity={e} record={rec} />}
-      {quickFields.length > 0 && (
-        <section className="grid gap-3" aria-label="Quick information" data-testid="vehicle-quick-info">
-          <h2 className="h3">Quick information</h2>
-          <dl className="grid gap-2 m-0 sm:grid-cols-2">
-            {quickFields.map(([label, value]) => <div key={label} className="field sm"><dt>{label}</dt><dd>{value}</dd></div>)}
-          </dl>
-        </section>
-      )}
       {showVehicleLead && <section className="grid gap-3">{!overviewSections.length && <h2 className="h2">Overview</h2>}<p className="body soft max-w-[62ch] m-0" data-testid="detail-lead">{lead}</p></section>}
       <RecordSections rec={storyPart(overviewSections)} />
-      {hasStats && (
-        <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
-          <h2 className="h3 mb-4">Performance</h2>
-          <Bars stats={e.stats} defs={c.stats} />
-          <p className="xs mute mt-4 mb-0">Stat bars use the game's 0 to 10 scale.</p>
-        </div>
-      )}
       <RecordSections rec={storyPart(mainSections)} startIndex={overviewSections.length} />
       {gallery.length > 1 && (
         <section className="grid gap-3" aria-label="Vehicle gallery">
@@ -326,7 +311,11 @@ export default function Detail({ route, category, slug, dynamic }) {
       <header className={`wrap page-head head${pageBanner ? " official-media-head" : ""}`}
         data-banner={pageBanner || undefined}
         style={pageBanner ? { "--scene": `url("${rs(pageBanner, 1600)}")`, "--scene-small": `url("${rs(pageBanner, 960)}")` } : undefined}>
-        <Crumbs items={dynamic ? [...crumbsFor(route, true), [e.name]] : crumbsFor(route)} />
+        <Crumbs items={dynamic ? [
+          ...crumbsFor(route, true),
+          ...(vehicle && e.facets?.type ? [[e.facets.type, catalogPath(category)+"?f="+encodeURIComponent("type:"+e.facets.type)]] : []),
+          [e.name]
+        ] : crumbsFor(route)} />
         <p className="d4 mt-[calc(var(--u)*7)]" data-testid="detail-eyebrow">{eyebrowFor(e, c)}</p>
         <div className="flex items-start justify-between gap-3 mt-[calc(var(--u)*3)]"><h1 className={`${size} max-w-[18ch] min-w-0`} data-testid="detail-title">{e.name}</h1><TierBadge entity={e} large /></div>
         {!vehicle && lead && <p className="lead mt-[calc(var(--u)*6)] max-w-[30ch]" data-testid="detail-lead">{lead}</p>}
@@ -352,6 +341,25 @@ export default function Detail({ route, category, slug, dynamic }) {
           </Notice>
         )}
       </header>
+      {vehicle && (quickFields.length > 0 || hasStats) && (
+        <div className="wrap vehicle-summary">
+      {quickFields.length > 0 && (
+        <section className="grid gap-3" aria-label="Quick information" data-testid="vehicle-quick-info">
+          <h2 className="h3">Quick information</h2>
+          <dl className="grid gap-2 m-0 sm:grid-cols-2">
+            {quickFields.map(([label, value]) => <div key={label} className="field sm"><dt>{label}</dt><dd>{value}</dd></div>)}
+          </dl>
+        </section>
+      )}
+      {hasStats && (
+        <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
+          <h2 className="h3 mb-4">Performance</h2>
+          <Bars stats={e.stats} defs={c.stats} />
+          <p className="xs mute mt-4 mb-0">Stat bars use the game's 0 to 10 scale.</p>
+        </div>
+      )}
+        </div>
+      )}
       <ContextualVisual entity={e} wrap />
 
       {lane ? (
