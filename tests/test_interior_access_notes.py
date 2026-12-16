@@ -19,7 +19,7 @@ class InteriorAccessNotesTests(unittest.TestCase):
         before = deepcopy(self.records)
         self.assertEqual(append_interior_notes(self.records, self.base), expected)
         self.assertEqual(set(self.records), expected)
-        self.assertEqual(sum(len(x["sections"]) - 1 for x in self.records.values()), 8)
+        self.assertEqual(sum(len(x["sections"]) - 1 for x in self.records.values()), 13)
         for key in expected:
             self.assertEqual(self.records[key]["sections"][0], before[key]["sections"][0])
             self.assertTrue(all(section["blocks"][0].get("claim_source") for section in self.records[key]["sections"][1:]))
@@ -32,6 +32,9 @@ class InteriorAccessNotesTests(unittest.TestCase):
         self.assertEqual(append_interior_notes(self.records, self.base), {
             ("businesses", "galina-ballet-opera-house-deli-cafe-takeout-015"),
             ("businesses", "nine1nine-nightclub-001"),
+            ("landmarks", "starlet-motel-l304"),
+            ("businesses", "delights-nightclub-002"),
+            ("shops", "pawn-gun-port-gellhorn-ammu-nation-002"),
         })
 
     def test_only_mission_route_has_spoilers(self):
@@ -40,6 +43,7 @@ class InteriorAccessNotesTests(unittest.TestCase):
         self.assertEqual([x["title"] for x in locked], [
             "Follow the marked route during Discharge Time",
             "Follow the reception route during Day Release",
+            "Use the reception map during Overnight Charges",
         ])
         galina = self.records[("landmarks", "galina-ballet-opera-house-l186")]
         last = galina["sections"][-1]
@@ -69,3 +73,25 @@ class InteriorAccessNotesTests(unittest.TestCase):
         self.assertTrue(mission["spoiler"])
         self.assertEqual(entrance["blocks"][0]["claim_source"]["checked"], "2026-12-16")
         self.assertEqual(self.records[landmark], separate)
+
+    def test_three_port_gellhorn_entities_use_their_own_pins_and_sources(self):
+        identities = {
+            ("landmarks", "starlet-motel-l304"): ("place-L304", ["community", "observed"]),
+            ("businesses", "delights-nightclub-002"): ("nightclub-002", ["official", "community"]),
+            ("shops", "pawn-gun-port-gellhorn-ammu-nation-002"): ("ammu-nation-002", ["community"]),
+        }
+        wrong_pins = {"place-L304": "nightclub-002", "nightclub-002": "pool-005",
+                      "ammu-nation-002": "ammu-nation-016"}
+        wrong = deepcopy(self.base)
+        for e in wrong:
+            e["map"]["pin"] = wrong_pins.get(e["map"]["pin"], e["map"]["pin"])
+        self.assertFalse(append_interior_notes(self.records, wrong).intersection(identities))
+        self.assertEqual(append_interior_notes(self.records, self.base), set(identities))
+        for key, (pin, statuses) in identities.items():
+            sections = self.records[key]["sections"][1:]
+            self.assertEqual([s["blocks"][0]["claim_source"]["status"] for s in sections], statuses)
+            self.assertEqual(set(s["blocks"][0]["claim_source"]["checked"] for s in sections), {"2026-12-16"})
+            self.assertFalse(sections[0]["spoiler"])
+        delights = self.records[("businesses", "delights-nightclub-002")]["sections"][1:]
+        self.assertEqual([s["blocks"][1]["items"][0]["map_pin"] for s in delights],
+                         ["nightclub-002", "pool-005"])
