@@ -21,6 +21,7 @@ WYMAN_WAYFINDING_SOURCES = {
     "vehicles/endurance-mamba-gt": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mamba-gt-locations/",
     "vehicles/revival-kit-car": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kit-car-locations/",
 }
+RIATA_STATION_SOURCE = "https://www.gamesradar.com/games/grand-theft-auto/gta-6-riata-locations-wyman/"
 EDITORIAL_ID = re.compile(r"(vehicles|characters|collectibles|shops)/[a-z0-9][a-z0-9-]*")
 MAP_ID = re.compile(r"(vehicle-request|wyman-car)-[0-9]{3}")
 
@@ -58,7 +59,13 @@ def apply_request_pin_notes(pins, rows=None):
         source = evidence(r)
         old = p.get("description") or ""
         if hashlib.sha256(old.encode("utf-8")).hexdigest() == r["prior"] and not p.get("reference_source"):
-            # Retain firsthand existing wayfinding. The new note is an editorial addition.
+            # Retain firsthand existing wayfinding except for the one reviewed, exact preimage.
+            if key == "wyman-car-006":
+                obsolete = "behind the abandoned gas station."
+                if old.count(obsolete) != 1:
+                    raise ValueError("Unexpected Riata pin description")
+                old = old.replace(obsolete, "at the abandoned gas station, under the open-sided canopy beside the orange-and-white barrel.", 1)
+                source = {"name": "GamesRadar+ · Shoeless Keys donor scan", "url": RIATA_STATION_SOURCE}
             staged.append((p, f"{old} {r['note']}".strip(), source))
     for p, description, source in staged:
         p.update(description=description, reference_source=source)
@@ -109,7 +116,7 @@ def add_request_dossier_notes(dossiers, rows=None):
                     or not isinstance(crosscheck["locus"], str) or not crosscheck["locus"].strip()):
                 raise ValueError(f"Unverified Wyman visual cross-check: {key}")
             claim = {"name": "GamesRadar+ · Shoeless Keys donor scan",
-                     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-riata-locations-wyman/",
+                     "url": RIATA_STATION_SOURCE,
                      "status": "reported", "checked": "2026-12-16", "locus": crosscheck["locus"]}
             section["blocks"].append({"t": "p", "text": crosscheck["note"], "claim_source": claim})
             more.append({k: claim[k] for k in ("name", "url")})

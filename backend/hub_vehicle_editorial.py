@@ -94,6 +94,17 @@ def overlay(out, manifest=None, raw=None, media=None):
             sources.extend((cite("Per-vehicle reference"), {"name":"CC BY 4.0", "url":CC}))
             if licensed.get("location"):
                 sections.append(section("Where to look", f"Search around {licensed['location']}. Leonida Bay reports this area for {name}, not a guaranteed spawn or a map pin.", cite("Reported appearance area")))
+            if slug == "nagasaki-sfb-1000":
+                vgc = ref("VGC · SFB 1000 field guide",
+                          "https://www.videogameschronicle.com/guide/gta-6-fastest-bike-nagasaki-sfb-1000-motorcycle-location/",
+                          "Motorcycle parking north of Ocean Beach Liquor", "2026-12-16")
+                town = ref("GTA Town · Ocean Beach parking",
+                           "https://gtatown.com/locations/sfb-1000-bike-spawn-ocean-beach",
+                           "Three motorcycle bays and a possible SFB 1000", "2026-12-16")
+                sections.append(section("Another place to look: Ocean Beach",
+                                        "Check the street motorcycle parking north of Ocean Beach Liquor. Other bikes can appear there, so confirm that the scanner shows Nagasaki SFB 1000 before registering it.",
+                                        vgc))
+                sources.extend((vgc, town))
             if licensed.get("inspiration"):
                 sections.append(section("Design reference", f"The reported visual comparison is {licensed['inspiration']}. It is not a specification for the fictional vehicle.", cite("Reported real-world design reference")))
             if licensed.get("fee"):

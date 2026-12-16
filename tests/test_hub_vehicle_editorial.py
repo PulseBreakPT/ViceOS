@@ -31,6 +31,19 @@ class HubVehicleEditorialTests(unittest.TestCase):
         self.assertEqual(len([v for v in catalog.build()[0] if v["category"] == "vehicles"]), 560)
         self.assertTrue(all(x.get("record") for x in catalog.build()[0] if (x["category"], x["slug"]) in result))
 
+    def test_sfb_ocean_beach_adds_a_separate_reported_option(self):
+        article = overlay({}, self.manifest, self.raw)["vehicles", "nagasaki-sfb-1000"]
+        by_title = {row["title"]: row["blocks"][0] for row in article["sections"]}
+        self.assertIn("Gellhorn", by_title["Where to look"]["text"])
+        self.assertIn("$10,500", by_title["Registration charge"]["text"])
+        beach = by_title["Another place to look: Ocean Beach"]
+        self.assertIn("north of Ocean Beach Liquor", beach["text"])
+        self.assertIn("Other bikes can appear", beach["text"])
+        self.assertEqual(beach["claim_source"]["status"], "reported")
+        self.assertEqual(sum(row["url"] == beach["claim_source"]["url"] for row in article["sources"]), 1)
+        self.assertEqual(sum(row["url"] == "https://gtatown.com/locations/sfb-1000-bike-spawn-ocean-beach"
+                             for row in article["sources"]), 1)
+
     def test_mismatch_and_duplicate_rejected(self):
         for mutate in (lambda rows: rows.append(deepcopy(rows[0])),
                        lambda rows: rows[0].update(name="Another model"),
