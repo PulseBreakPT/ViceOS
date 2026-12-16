@@ -291,6 +291,40 @@
       ]
     },
     {
+      "heading": "Keep Hamlet reception separate from the State Prison plans",
+      "status": "community",
+      "body": [
+        "The documented story reception is at Hamlet Correctional. On the ViceOS map, use the Leonida Penitentiary marker for the Hamlet area. The sheriff marker associated with Leonida State Prison is a separate Kelly County reference, not a way to find the Hamlet reception.",
+        "The archive lists three separate one-level plans under Leonida State Prison. Those models are not directions to the story reception and do not establish which doors open, whether the spaces connect, or what is accessible in free roam."
+      ],
+      "links": [
+        [
+          "ViceOS · Hamlet penitentiary area",
+          "/map?pin=landmark-006"
+        ],
+        [
+          "ViceOS · Kelly County civic reference",
+          "/map?pin=police-station-019"
+        ],
+        [
+          "PowerPyx · documented Hamlet reception (story spoilers)",
+          "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/"
+        ],
+        [
+          "vice.city · State Prison plan, 88 m²",
+          "https://vice.city/interiors/leonida-state-prison/"
+        ],
+        [
+          "vice.city · State Prison plan, 12 m²",
+          "https://vice.city/interiors/leonida-state-prison-2/"
+        ],
+        [
+          "vice.city · State Prison plan, 258 m²",
+          "https://vice.city/interiors/leonida-state-prison-3/"
+        ]
+      ]
+    },
+    {
       "heading": "Check what you can actually do inside",
       "status": "community",
       "body": [
@@ -459,6 +493,14 @@
     {
       "name": "Concourse E · example model",
       "url": "https://vice.city/interiors/vcia-concourse-e/"
+    },
+    {
+      "name": "PowerPyx · documented Hamlet reception (story spoilers)",
+      "url": "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/"
+    },
+    {
+      "name": "vice.city · State Prison plan, 88 m²",
+      "url": "https://vice.city/interiors/leonida-state-prison/"
     }
   ]
 }

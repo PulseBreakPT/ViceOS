@@ -18,8 +18,8 @@ PAWN_PLAN = ("vice.city · Pawn & Gun in Port Gellhorn floor plan", "https://vic
 NOTES = (
     ("landmarks", "vice-city-hospital-l2760", "Vice City Hospital", "place-L2760", (
         ("Find the emergency lobby from Rockridge", False,
-         "Use the red Emergency lettering on the round canopy to pick out the entrance from NW 9th St. The documented doors open into a lobby with a curved Registration desk. This is a route into the lobby, not evidence that every ward is open or that a medical service can be purchased.",
-         HOSPITAL, "Rockridge exterior approach, signs and photographed Registration desk", ()),
+         "Use the red Emergency lettering on the round canopy to pick out the entrance from NW 9th St. The documented doors open into a lobby with a curved Registration desk. Look near the pillar and the magazine rack for the colour-coded floor directory. Use it to orient yourself; a department label does not mean you can enter its rooms. This is a route into the lobby, not evidence that every ward is open or that a medical service can be purchased.",
+         HOSPITAL, "Rockridge exterior approach, photographed Registration desk and lobby directory stand", ()),
         ("Follow the marked route during Discharge Time", True,
          "During the mission, go left from the starting area and take the stairs to the second floor. Follow the pink floor line through the left-hand doorway for the room objective. This part of the route is documented in that story mission; do not assume the same objective or access in free roam.",
          DISCHARGE, "Go to the second floor / Find Jason objective and played walkthrough", ()),
