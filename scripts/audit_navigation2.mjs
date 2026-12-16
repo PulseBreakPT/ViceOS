@@ -29,6 +29,8 @@ export async function auditNavigation(page,base,routes){
     await menu.getByTestId(id).click();
     await menu.getByTestId("nav-back").waitFor({state:"visible"});
     await menu.getByTestId("menu-sitemap-link").waitFor({state:"visible"});
+    const defaultSizes=await panel.locator('.nav3-topic').evaluateAll(nodes=>nodes.map(topic=>topic.querySelectorAll('a[data-nav-path]').length));
+    assert.ok(defaultSizes.every(n=>n>0&&n<=2),"Menu topics should start with no more than two links");
     await capture(panel,"data-nav-path",found);
     const topics=await panel.locator('[data-testid^="nav-topic-"]').evaluateAll(els=>els.map(el=>el.getAttribute("data-testid")));
     for(const topic of topics){
@@ -53,6 +55,10 @@ export async function auditNavigation(page,base,routes){
   const indexed=new Set();
   await capture(index,"data-sitemap-path",indexed);
   assert.deepEqual([...indexed].sort(),expected,"Registered pages missing from actual full index");
+  await index.getByTestId("sitemap-search").fill("comparar carros");
+  await index.getByTestId("sitemap-link-garage-compare").waitFor({state:"visible"});
+  await page.waitForFunction(()=>new URLSearchParams(location.hash.split("?")[1]).get("q")==="comparar carros");
+  await index.getByRole("button",{name:"Clear search",exact:true}).click();
   const count=await index.locator("a[data-sitemap-path]").count();
   assert.equal(count,expected.length,"Duplicate index links");
   const databasePaths=new Set();

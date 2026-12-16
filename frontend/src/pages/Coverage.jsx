@@ -1,6 +1,5 @@
-import { useState } from "react";
 import { navigationModel } from "@/lib/navigation2.mjs";
-import { textKey } from "@/lib/sssIntelligence.mjs";
+import { routeMatchesWords } from "@/lib/siteIntelligence.mjs";
 import { Link, useSearchParams } from "react-router-dom";
 import { API, useApi } from "@/lib/api";
 import { tid, useManifest } from "@/lib/routes";
@@ -15,14 +14,18 @@ export default function Coverage({ route }) {
   usePage(route.title, route.theme);
   const m = useManifest();
   const { data: cov } = useApi("/coverage");
-  const [query,setQuery]=useState("");
   const [params,setParams]=useSearchParams();
+  const query=(params.get("q")||"").slice(0,120);
   const requested=params.get("category");
   const category=groupsForFilter.includes(requested)?requested:null;
   const groups=navigationModel(m,true);
-  const needle=textKey(query);
+  const setFilter=(key,value,replace=false)=>setParams(previous=>{
+    const next=new URLSearchParams(previous);
+    if(value)next.set(key,value);else next.delete(key);
+    return next;
+  },{replace});
   const allowed=category?new Set(groups.filter(g=>g.id===category).flatMap(g=>[g.overview,...g.topics.flatMap(t=>t.routes)].filter(Boolean).map(r=>r.path))):null;
-  const matches=r=>r&&(!allowed||allowed.has(r.path))&&(!needle||textKey(r.title+" "+r.path+" "+(r.blurb||"")).includes(needle));
+  const matches=r=>r&&(!allowed||allowed.has(r.path))&&routeMatchesWords(r,query);
   const total=m.routes.filter(matches).length;
   const pageLink=r=><li key={r.path}><Link to={r.path} className="hit nav2-index-link" data-sitemap-path={r.path} data-testid={`sitemap-link-${tid(r.path)}`}><span className="min-w-0"><span className="block font-medium">{r.title}</span>{r.spoiler&&<small className="nav2-spoiler">Spoilers</small>}</span></Link></li>;
   return (
@@ -32,11 +35,11 @@ export default function Coverage({ route }) {
         <SectionHead title="All pages" count={m.routes.length} />
         <p className="body soft">Every registered page is listed here, grouped by the same categories as the main menu. Individual entries are accessible from their catalogues. Spoiler pages are marked.</p>
         <div className="flex flex-wrap items-center gap-3 mb-6">
-          <label className="flex flex-col gap-1 min-w-0"><span className="sm">Find a page</span><input type="search" className="input" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search pages…" data-testid="sitemap-search"/></label>
-          {query&&<button type="button" className="chip" onClick={()=>setQuery("")}>Clear search</button>}
+          <label className="flex flex-col gap-1 min-w-0"><span className="sm">Find a page</span><input type="search" className="input" value={query} maxLength={120} onChange={e=>setFilter("q",e.target.value,true)} placeholder="Search pages…" data-testid="sitemap-search"/></label>
+          {query&&<button type="button" className="chip" onClick={()=>setFilter("q","",true)}>Clear search</button>}
           <span className="sm soft" aria-live="polite">{total} of {m.routes.length} pages</span>
         </div>
-        <nav className="flex flex-wrap gap-2 mb-6" aria-label="Filter by category"><button type="button" className="chip" aria-pressed={!category} onClick={()=>setParams({}, {replace:true})}>All categories</button>{groups.map(g=><button type="button" className="chip" aria-pressed={category===g.id} key={g.id} onClick={()=>setParams({category:g.id}, {replace:true})}>{g.label}</button>)}</nav>
+        <nav className="flex flex-wrap gap-2 mb-6" aria-label="Filter by category"><button type="button" className="chip" aria-pressed={!category} onClick={()=>setFilter("category",null)}>All categories</button>{groups.map(g=><button type="button" className="chip" aria-pressed={category===g.id} key={g.id} onClick={()=>setFilter("category",g.id)}>{g.label}</button>)}</nav>
         {matches(m.byPath["/"])&&<ul className="list-none p-0 mb-4">{pageLink(m.byPath["/"])}</ul>}
         {groups.map(g=>{
           const topics=g.topics.map(t=>({...t,routes:t.routes.filter(matches)})).filter(t=>t.routes.length);

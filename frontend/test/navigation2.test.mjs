@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { currentRouteManifest } from "./currentRouteManifest.mjs";
-import { createRouteIndex } from "../src/lib/siteIntelligence.mjs";
-import { NAV_GROUPS, navigationModel, navLocation, initialNavigation, contextualLinks, quickLinks, recentPages, favoriteShortcuts, compactCrumbs } from "../src/lib/navigation2.mjs";
+import { createRouteIndex, rankedRouteSearch, routeMatchesWords } from "../src/lib/siteIntelligence.mjs";
+import { NAV_GROUPS, navigationModel, navLocation, initialNavigation, contextualLinks, quickLinks, recentPages, favoriteShortcuts, compactCrumbs, homeNavigationLinks, MENU_PREVIEW_LIMIT, topicPreview, QUICK_PATHS } from "../src/lib/navigation2.mjs";
 const m=createRouteIndex(currentRouteManifest());
 const routes=groups=>groups.flatMap(g=>[g.overview,...g.topics.flatMap(t=>t.routes)].filter(Boolean));
 
@@ -50,4 +50,40 @@ test("contextual navigation prioritizes the registered parent",()=>{
   const child=m.routes.find(r=>r.parent&&m.byPath[r.parent]&&!m.byPath[r.parent].spoiler&&r.parent!=="/");
   assert.ok(child);
   assert.equal(contextualLinks(child,m,false)[0].path,child.parent);
+});
+
+test("collapsed navigation caps each topic and keeps the current page visible",()=>{
+  for (const g of navigationModel(m,true)) for (const t of g.topics) {
+    const current=t.routes.at(-1)?.path;
+    const visible=topicPreview(t.routes,current);
+    assert.ok(visible.length<=MENU_PREVIEW_LIMIT);
+    assert.ok(visible.some(r=>r.path===current));
+    assert.deepEqual(topicPreview(t.routes,current,true),t.routes);
+    assert.equal(new Set(visible.map(r=>r.path)).size,visible.length);
+  }
+  assert.ok(navigationModel(m,true).find(g=>g.id==="guides").topics.some(t=>t.routes.length>=10));
+});
+
+test("common journeys stay in place with or without browsing history",()=>{
+  const noisyHistory=["/about","/media","/privacy","/news"].map(path=>({path}));
+  const noisyFavorites={"weapons/a":{category:"weapons"},"animals/a":{category:"animals"}};
+  assert.deepEqual(quickLinks(m,noisyHistory,noisyFavorites,"/").map(r=>r.path),QUICK_PATHS);
+  for (const g of navigationModel(m,false)) {
+    const paths=homeNavigationLinks(g,m).map(r=>r.path);
+    assert.ok(paths.length>=3&&paths.length<=4,g.id);
+    assert.equal(new Set(paths).size,paths.length);
+    assert.ok(paths.every(path=>m.byPath[path]&&!m.byPath[path].spoiler&&path!==g.overview?.path));
+  }
+});
+
+test("Portuguese player terms lead to existing pages without changing the route registry",()=>{
+  for(const [query,path] of [
+    ["plantas interiores","/guides/enterable-buildings"],["mapa interativo","/map"],
+    ["missões principais","/track/missions"],["comparar carros","/garage/compare"],
+    ["códigos batota","/cheats"],["troféus","/track/trophies"],
+  ]){
+    assert.ok(rankedRouteSearch(m.routes,query,8,false).some(x=>x.path===path),query);
+    assert.ok(routeMatchesWords(m.byPath[path],query),query);
+  }
+  assert.ok(!routeMatchesWords(m.byPath["/garage/vehicles"],"mapa 3d"));
 });

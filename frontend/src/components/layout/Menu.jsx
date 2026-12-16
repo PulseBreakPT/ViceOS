@@ -2,16 +2,16 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowLeft, ChevronDown, ChevronRight, Eye, EyeOff, Heart, Search, Sparkles, X } from "lucide-react";
-import { NAV_GROUPS, navigationModel, initialNavigation, quickLinks, recentPages, navLocation } from "@/lib/navigation2.mjs";
+import { NAV_GROUPS, navigationModel, initialNavigation, quickLinks, recentPages, topicPreview, MENU_PREVIEW_LIMIT } from "@/lib/navigation2.mjs";
 import { useFavorites, useHistory, usePrefs, useStored } from "@/lib/store";
-import { tid, resolve, useManifest } from "@/lib/routes";
+import { tid, useManifest } from "@/lib/routes";
 import "@/global-navigation.css";
 import { Mark } from "@/components/layout/Header";
 import { PlatformToggle } from "@/components/kit";
 import { InstallMenuAction } from "@/components/layout/InstallPromotion";
 
-const LinkRows = ({ entries, pathname, onPick, prefix = "menu" }) => (
-  <ul className="menu-list nav2-links">
+const LinkRows = ({ entries, pathname, onPick, prefix = "menu", id }) => (
+  <ul id={id} className="menu-list nav2-links">
     {entries.map(r => <li key={r.path}>
       <Link to={r.path} onClick={onPick} className={pathname === r.path ? "is-active" : ""}
         aria-current={pathname === r.path ? "page" : undefined} data-nav-path={r.path} data-testid={`${prefix}-link-${tid(r.path)}`}>
@@ -29,27 +29,25 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
   const { items: history } = useHistory();
   const { favs } = useFavorites();
   const [selection, setSelection] = useState({group:null,topic:null});
-  const [expanded, setExpanded] = useState({});
+  const [expanded, setExpanded] = useState(null);
   const panel = useRef(null);
   const root = useRef(null);
   const groups = useMemo(()=>navigationModel(m,true),[m]);
   const ready=Boolean(m);
   useEffect(()=>{
-    if(open&&ready){setSelection(initialNavigation(m,pathname,memory,requestedGroup));setExpanded({});}
+    if(open&&ready){setSelection(initialNavigation(m,pathname,memory,requestedGroup));setExpanded(null);}
     // Keep an explicit selection while the dialog is open, including storage updates.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   },[open,pathname,requestedGroup,ready]);
   const close=()=>onOpenChange(false);
   const choose=(group,topic=null)=>{
     setSelection({group,topic});
-    setExpanded({});
+    setExpanded(null);
     if(group)setMemory(group);
     requestAnimationFrame(()=>{const target=group?panel:root; target.current?.focus({preventScroll:true}); target.current?.closest(".menu")?.scrollTo({top:0});});
   };
   if(!m)return null;
   const group=groups.find(g=>g.id===selection.group);
-  const here=resolve(pathname);
-  const current=navLocation(here.route||here.parent);
   const quick=quickLinks(m,history,favs,pathname,prefs.spoilers);
   const recent=recentPages(m,history,pathname,prefs.spoilers);
   const remembered=NAV_GROUPS.find(g=>g.id===memory);
@@ -95,13 +93,15 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
                   {group.overview&&<Link to={group.overview.path} onClick={close} className="btn btn--ghost btn--sm w-fit" data-nav-path={group.overview.path} data-testid={`nav-overview-${group.id}`}>Open {group.overview.title}<ChevronRight aria-hidden="true"/></Link>}
                   <div className="nav3-topics">
                     {group.topics.map(t=>{
-                      const openAll=expanded[t.id] ?? (current?.group===group.id && current.topic===t.id);
-                      const visible=openAll?t.routes:t.routes.slice(0,3);
+                      const openAll=expanded===t.id;
+                      const visible=topicPreview(t.routes, pathname, openAll);
+                      const listId=`nav-list-${group.id}-${t.id}`;
                       return <section className="nav3-topic" key={t.id} aria-label={t.label}>
                         <h3 className="h3 m-0">{t.label} <small className="nav3-group-count">{t.routes.length}</small></h3>
-                        <LinkRows entries={visible} pathname={pathname} onPick={close}/>
-                        {t.routes.length>3&&<button type="button" className="nav3-more" aria-expanded={Boolean(openAll)} onClick={()=>setExpanded(old=>({...old,[t.id]:!openAll}))} data-testid={`nav-topic-${t.id}`}>
-                          {openAll?"Show fewer":`See all ${t.routes.length} pages`} <ChevronDown aria-hidden="true"/>
+                        <LinkRows id={listId} entries={visible} pathname={pathname} onPick={close}/>
+                        {t.routes.length>MENU_PREVIEW_LIMIT&&<button type="button" className="nav3-more" aria-expanded={openAll} aria-controls={listId}
+                          onClick={()=>setExpanded(old=>old===t.id?null:t.id)} data-testid={`nav-topic-${t.id}`}>
+                          {openAll?`Show fewer ${t.label} pages`:`All ${t.label} pages (${t.routes.length})`} <ChevronDown aria-hidden="true"/>
                         </button>}
                       </section>;
                     })}

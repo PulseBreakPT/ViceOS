@@ -74,7 +74,29 @@ export function navigationModel(manifest,spoilers=false){
   }
   return groups;
 }
+// Keep the start of each journey fixed across visits. History has its own area.
 export const QUICK_PATHS=["/map","/guides","/garage/vehicles","/garage/weapons","/cheats","/track"];
+const HOME_PATHS={
+  map:["/map","/locations","/secrets"],
+  garage:["/garage/vehicles","/garage/weapons","/garage/compare","/more/characters"],
+  guides:["/walkthrough","/cheats","/guides/best-settings","/guides/enterable-buildings"],
+  progress:["/track","/collectibles","/track/trophies"],
+  news:["/patches","/news/official","/music"],
+  site:["/play","/account","/sitemap"],
+};
+export function homeNavigationLinks(group,manifest,spoilers=false){
+  return (HOME_PATHS[group.id]||[]).map(p=>manifest?.byPath?.[p])
+    .filter(r=>r&&(spoilers||!r.spoiler)&&r.path!==group.overview?.path);
+}
+
+export const MENU_PREVIEW_LIMIT=2;
+export function topicPreview(routes,current,expanded=false,limit=MENU_PREVIEW_LIMIT){
+  if(expanded||routes.length<=limit)return routes;
+  const first=routes.slice(0,limit);
+  const selected=routes.find(r=>r.path===current);
+  return selected&&!first.includes(selected)?[...first.slice(0,-1),selected]:first;
+}
+
 export function recentPages(manifest,history,current,spoilers=false,limit=4){
   const out=[],seen=new Set([current,"/"]);
   for(const item of Array.isArray(history)?history:[]){
@@ -96,7 +118,7 @@ export function favoriteShortcuts(manifest,favs,spoilers=false){
   return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,3).map(([p])=>manifest.byPath[p]);
 }
 export function quickLinks(manifest,history,favs,current,spoilers=false){
-  const ordered=[...favoriteShortcuts(manifest,favs,spoilers),...recentPages(manifest,history,current,spoilers,3),...QUICK_PATHS.map(p=>manifest?.byPath?.[p])];
+  const ordered=[...QUICK_PATHS.map(p=>manifest?.byPath?.[p]),...favoriteShortcuts(manifest,favs,spoilers),...recentPages(manifest,history,current,spoilers,3)];
   const seen=new Set([current]);
   return ordered.filter(r=>r&&(spoilers||!r.spoiler)&&!seen.has(r.path)&&seen.add(r.path)).slice(0,6);
 }
@@ -111,7 +133,7 @@ export function initialNavigation(manifest,path,memory,requested){
 export function contextualLinks(route,manifest,spoilers=false,limit=6){
   const loc=navLocation(route),group=navigationModel(manifest,spoilers).find(g=>g.id===loc?.group);
   const topic=group?.topics.find(t=>t.id===loc?.topic);
-  const candidates=[route.parent,...(route.related||[]),...(route.children||[]),group?.hub,...(topic?.routes||[]).map(r=>r.path)];
+  const candidates=[route.parent,...(route.related||[]),...(route.children||[]),...(topic?.routes||[]).map(r=>r.path),group?.hub];
   const seen=new Set([route.path,"/"]);
   return candidates.map(p=>manifest?.byPath?.[p]).filter(r=>r&&(spoilers||!r.spoiler)&&!seen.has(r.path)&&seen.add(r.path)).slice(0,limit);
 }

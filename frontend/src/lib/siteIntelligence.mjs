@@ -69,9 +69,37 @@ export function searchRelevance(query,title,secondary=""){
   if(tokens.every(x=>match(x,allWords)))return 4;
   return fuzzyTitle(q,t);
 }
+// A short, curated set of player terms for the most common destinations.
+// These explain how players ask for a page; they do not create new routes.
+const ROUTE_TERMS={
+  "/map":"mapa mapa 2d mapa interativo interactive map",
+  "/3d":"mapa 3d mapa tridimensional",
+  "/guides":"guia guias ajuda tutoriais dicas",
+  "/guides/enterable-buildings":"interiores plantas edifícios exploráveis floor plans",
+  "/guides/best-settings":"definições configurações legendas acessibilidade resolução settings",
+  "/guides/controls":"controlos comandos controller buttons",
+  "/guides/patch-symptom-checks":"erros problemas falhas bugs troubleshooting",
+  "/garage/vehicles":"carro carros veículos motos automóveis",
+  "/garage/weapons":"arma armas armamento",
+  "/garage/compare":"comparar carros comparar veículos vehicle comparison",
+  "/track/missions":"missões principais missões da história main missions",
+  "/track/trophies":"trofeu troféus platina trophies",
+  "/track":"completar 100 por cento progresso",
+  "/collectibles":"colecionáveis colecionaveis coleções",
+  "/patches":"atualização atualizações notas da atualização update notes",
+  "/cheats":"códigos truques cheats códigos batota",
+  "/more/radio":"rádio rádios estações radio stations",
+};
+export const routeSearchTerms = route => [route.path, route.blurb, ROUTE_TERMS[route.path]].filter(Boolean).join(" ");
+export function routeMatchesWords(route,query,context=""){
+  const tokens=textKey(query).split(" ").filter(Boolean);
+  if(!tokens.length)return true;
+  const words=textKey([route.title,routeSearchTerms(route),context].join(" ")).split(" ");
+  return tokens.every(token=>words.some(word=>word===token||(token.length>=2&&word.startsWith(token))));
+}
 export function rankedRouteSearch(routes,query,limit=8,spoilers=false){
   return routes.filter(r=>r.path!=="/"&&(spoilers||!r.spoiler))
-    .map(r=>({r,score:searchRelevance(query,r.title,(r.blurb||"")+" "+r.path)}))
+    .map(r=>({r,score:searchRelevance(query,r.title,routeSearchTerms(r))}))
     .filter(x=>x.score>=0).sort((a,b)=>a.score-b.score||a.r.title.localeCompare(b.r.title)||a.r.path.localeCompare(b.r.path))
     .slice(0,limit).map(x=>x.r);
 }
