@@ -48,6 +48,26 @@ class OpenMapSyncTests(unittest.TestCase):
         self.assertEqual(result["review"], [{"id":"new", "candidates":["old"]}])
         self.assertEqual(len(result["locations"]), 1)
 
+    def test_review_new_flight_identities_without_changing_reviewed_pins(self):
+        old = snapshot([{**pin("parachuting-035", "Reviewed pickup"), "kind": "basejump",
+                         "type": "Parachuting"}])
+        old["categories"]["kinds"] += [{"key": k} for k in ("basejump", "knife", "parachute")]
+        incoming = [
+            {**pin(f"parachuting-{i:03}", f"Unreviewed pickup {i}", x=i), "kind": "basejump",
+             "type": "Parachuting"}
+            for i in range(36, 40)
+        ]
+        incoming += [
+            {**pin("new-knife-flight", "Unreviewed flight", x=50), "kind": "knife"},
+            {**pin("new-parachute-kind", "Unreviewed parachute", x=51), "kind": "parachute"},
+        ]
+        new = {**old, "locations": [*old["locations"], *incoming, pin("new-shop", "New shop", x=60)]}
+        reviewed = plan(old, new, "c"*40)
+        self.assertEqual([r["id"] for r in reviewed["review"]], [r["id"] for r in incoming])
+        self.assertTrue(all(r["reason"] == "flight inventory review" for r in reviewed["review"]))
+        self.assertEqual(apply(old, reviewed)["locations"], [*old["locations"], new["locations"][-1]])
+        self.assertEqual(plan(old, new, "d"*40, reviewed)["review"], reviewed["review"])
+
     def test_duplicate_and_invalid_coordinates(self):
         old = snapshot([pin("old", "Shop")])
         for rows in ([pin("x","A"), pin("x","B")], [pin("x","A", float("nan"))]):
