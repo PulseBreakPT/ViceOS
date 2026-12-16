@@ -83,7 +83,17 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 59)
+        self.assertEqual(len(tips), 60)
+        scuba_heading = "Separate missing scuba gear from losing oxygen while wearing it"
+        scuba_tip = next(tip for tip in tips if tip["heading"] == scuba_heading)
+        self.assertEqual(scuba_tip["status"], "official")
+        self.assertIn("while scuba gear was already equipped", scuba_tip["body"][0])
+        self.assertIn("do not identify a missing gear pickup", scuba_tip["body"][0])
+        self.assertIn("A missing pickup or equip prompt is a different symptom", scuba_tip["body"][1])
+        self.assertEqual({url for _, url in scuba_tip["links"]}, {
+            "/fixes",
+            "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+        })
         handover = next(tip for tip in tips if tip["heading"] == "Separate a missing loot bag from a missing partner command")
         self.assertIn("partner could fail to hand over the bag", handover["body"][0])
         self.assertIn("A missing Fence Goods command is a separate check", handover["body"][1])
@@ -116,6 +126,7 @@ class TestFieldManual(unittest.TestCase):
             "Keep the title update separate from the console update": {"/patches"},
             "Separate written route, turn sound and absent line": {"/guides/hud"},
             "Preserve the scene for a useful bug report": {"/bugs"},
+            scuba_heading: {"/fixes"},
         }
         for heading, targets in debug_targets.items():
             block = next(tip for tip in tips if tip["heading"] == heading)

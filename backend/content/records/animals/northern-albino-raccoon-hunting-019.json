@@ -5,7 +5,7 @@
   "kicker": "Hunting wildlife",
   "summary": "Plan the search for after dark; the walkthrough’s seventh deck found this variant at night.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "source": {
     "name": "PowerPyx: Bret’s Target Decks",
     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -27,6 +27,22 @@
             "locus": "Deck 7: Northern Albino Raccoon",
             "status": "reported",
             "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Use the night window for this target, not for the whole deck",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The seventh deck can mark Foothills, Kelly River or North Kelly County. For the raccoon, begin after darkness in the circle the game gives you, and scan from a distance before crossing the open ground. The night advice is specific to the raccoon; it does not mean you have to wait for night to look for the otter.",
+          "claim_source": {
+            "name": "Push Square · Bret’s Hunting Target Deck Locations",
+            "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+            "locus": "Deck 7 · Northern Albino Raccoon Location",
+            "status": "reported",
+            "checked": "2026-12-16"
           }
         }
       ]
@@ -62,6 +78,13 @@
       "locus": "Hunting log and binoculars study",
       "status": "reported",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "Push Square · Bret’s Hunting Target Deck Locations",
+      "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+      "locus": "Deck 7 · Northern Albino Raccoon Location",
+      "status": "reported",
+      "checked": "2026-12-16"
     }
   ]
 }

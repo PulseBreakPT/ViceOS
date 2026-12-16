@@ -5,7 +5,7 @@
   "kicker": "Hunting wildlife",
   "summary": "The white otter is the one named in the seventh deck, not the standard river otter.",
   "status": "community",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "source": {
     "name": "PowerPyx: Bret’s Target Decks",
     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
@@ -27,6 +27,22 @@
             "locus": "Deck 7: North American White River Otter",
             "status": "reported",
             "checked": "2026-12-09"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Use the river while waiting for the raccoon’s night window",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If the seventh deck points to Kelly River, try the water and its banks from the edge of the search area. Push Square reports the white river otter by day or night, so you can look for it before dark rather than waiting on the raccoon’s schedule. Verify the full otter name in the Study prompt.",
+          "claim_source": {
+            "name": "Push Square · Bret’s Hunting Target Deck Locations",
+            "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+            "locus": "Deck 7 · North American White River Otter Location",
+            "status": "reported",
+            "checked": "2026-12-16"
           }
         }
       ]
@@ -62,6 +78,13 @@
       "locus": "Hunting log and binoculars study",
       "status": "reported",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "Push Square · Bret’s Hunting Target Deck Locations",
+      "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+      "locus": "Deck 7 · North American White River Otter Location",
+      "status": "reported",
+      "checked": "2026-12-16"
     }
   ]
 }
