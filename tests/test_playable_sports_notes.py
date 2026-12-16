@@ -1,7 +1,7 @@
 from copy import deepcopy
 import unittest
 
-from playable_sports_notes import COUNTERS, NOTES, append_sports_notes
+from playable_sports_notes import AIMING_FIX_NOTES, AIMING_FIX_SOURCE, COUNTERS, NOTES, append_sports_notes
 
 
 class PlayableSportsNotes(unittest.TestCase):
@@ -19,7 +19,16 @@ class PlayableSportsNotes(unittest.TestCase):
             self.assertFalse(new["spoiler"])
             self.assertEqual(new["blocks"][0]["claim_source"]["url"], NOTES[key][3])
             extra = {"guides/completion-reference-mini-golf": 2, "outfits/dino-golf-cap-clothing-pickups-013": 1}.get(key, 0)
-            self.assertEqual(len(new["blocks"]), (2 if key in COUNTERS else 1) + extra)
+            self.assertEqual(len(new["blocks"]), (2 if key in COUNTERS else 1) + extra + int(key in AIMING_FIX_NOTES))
+            official_aiming = [b for b in new["blocks"]
+                               if (b.get("claim_source") or {}).get("url") == AIMING_FIX_SOURCE["url"]]
+            self.assertEqual(len(official_aiming), int(key in {
+                "guides/completion-reference-mini-golf", "guides/completion-reference-pool",
+            }))
+            if official_aiming:
+                self.assertEqual(official_aiming[0]["claim_source"]["status"], "official")
+                self.assertIn("November 30", official_aiming[0]["text"])
+                self.assertIn(AIMING_FIX_SOURCE, entry["sources"])
         golf = entries["guides/completion-reference-mini-golf"]["sections"][-1]
         self.assertIn("traditional play documented", golf["blocks"][0]["text"])
         self.assertNotIn("not make full golf", golf["blocks"][0]["text"])
