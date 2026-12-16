@@ -134,6 +134,36 @@
       ]
     },
     {
+      "heading": "Compare the three Brooks Boatworks plans separately",
+      "status": "community",
+      "body": [
+        "The Brooks Boatworks complex has three entries in the vice.city plan directory: one with one floor, another with two and a third with four. Compare them individually. They are separate layout references, not a single seven-floor building or a route connecting all the levels.",
+        "LeonidaPedia also separates the site into three 3D scenes using props in their default positions. They help you compare layouts, but do not prove that each entrance is usable in free roam. The ViceOS marker points to the activity at the complex, not to an individual doorway."
+      ],
+      "links": [
+        [
+          "Brooks Boatworks · one-floor plan",
+          "https://vice.city/interiors/brooks-boatworks/"
+        ],
+        [
+          "Brooks Boatworks · two-floor plan",
+          "https://vice.city/interiors/brooks-boatworks-2/"
+        ],
+        [
+          "Brooks Boatworks · four-floor plan",
+          "https://vice.city/interiors/brooks-boatworks-3/"
+        ],
+        [
+          "LeonidaPedia · three separate 3D views",
+          "https://www.leonidapedia.wiki/map/interiors/brooks-boatworks"
+        ],
+        [
+          "Brooks Boatworks vicinity · activity marker",
+          "/map?pin=gang-operation-007"
+        ]
+      ]
+    },
+    {
       "heading": "Check what you can actually do inside",
       "status": "community",
       "body": [
@@ -242,6 +272,22 @@
     {
       "name": "GTA Town · shop and separate activity marker",
       "url": "https://gtatown.com/locations/avery-pawn"
+    },
+    {
+      "name": "Brooks Boatworks · one-floor plan",
+      "url": "https://vice.city/interiors/brooks-boatworks/"
+    },
+    {
+      "name": "Brooks Boatworks · two-floor plan",
+      "url": "https://vice.city/interiors/brooks-boatworks-2/"
+    },
+    {
+      "name": "Brooks Boatworks · four-floor plan",
+      "url": "https://vice.city/interiors/brooks-boatworks-3/"
+    },
+    {
+      "name": "LeonidaPedia · three separate 3D views",
+      "url": "https://www.leonidapedia.wiki/map/interiors/brooks-boatworks"
     }
   ]
 }

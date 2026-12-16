@@ -10,7 +10,8 @@
       "status": "official",
       "body": [
         "For a persistent GTA VI bug, first make sure the game itself has updated. Console system software being current does not establish that the title update has downloaded. Match the bug to the date and wording in Rockstar’s notes.",
-        "Keep a note of your platform and installed game version so you can describe exactly what you retested."
+        "Keep a note of your platform and installed game version so you can describe exactly what you retested.",
+        "PlayStation’s 26.08-14.42.00 release notes describe a console security update, not a GTA VI title update, and do not list CE-108255-1 as fixed. If the code still appears, check for a GTA VI game update separately and note the console system version and what you were doing at the time. Do not treat the firmware number as your game version."
       ],
       "links": [
         [
@@ -24,6 +25,14 @@
         [
           "ViceOS · Check console update steps and release dates",
           "/patches"
+        ],
+        [
+          "PlayStation Support · PS5 system software release notes",
+          "https://www.playstation.com/en-us/support/hardware/ps5/system-software-info/"
+        ],
+        [
+          "PlayStation Support · CE-108255-1",
+          "https://www.playstation.com/en-gb/support/error-codes/ps5/ce-108255-1/"
         ]
       ]
     },
@@ -260,12 +269,20 @@
       "url": "https://www.playstation.com/en-gb/support/games/game-launch-issues/"
     },
     {
-      "name": "Rockstar Support \u00b7 General HDR troubleshooting",
+      "name": "Rockstar Support · General HDR troubleshooting",
       "url": "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
     },
     {
       "name": "Xbox Wire · Per-game Quick Resume settings",
       "url": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
+    },
+    {
+      "name": "PlayStation Support · PS5 system software release notes",
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5/system-software-info/"
+    },
+    {
+      "name": "PlayStation Support · CE-108255-1",
+      "url": "https://www.playstation.com/en-gb/support/error-codes/ps5/ce-108255-1/"
     }
   ]
 }
