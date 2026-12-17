@@ -36,9 +36,24 @@ class AircraftInteriorTests(unittest.TestCase):
             self.assertFalse(r.get("spoiler"))
             d = sitemap.load_page(r)
             valid = {s["url"] for s in d["sources"]}
-            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 13)
+            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 14)
             if path.endswith("/enterable-buildings"):
                 sections = {s["heading"]: s for s in d["sections"]}
+                pegassi = sections["Read the two Pegassi Residences lifts separately"]
+                self.assertEqual(pegassi["status"], "community")
+                self.assertIn("Reception Lobby and Parking B1", pegassi["body"][0])
+                self.assertIn("steel lift has a different selector", pegassi["body"][0])
+                self.assertIn("Neither pin identifies a lift door", pegassi["body"][2])
+                self.assertEqual({url for _, url in pegassi["links"] if url.startswith("/")},
+                                 {"/map?pin=landmark-014", "/map?pin=garage-013"})
+                external = [(label, url) for label, url in pegassi["links"] if not url.startswith("/")]
+                self.assertEqual(len(external), 2)
+                self.assertTrue(all("story spoilers" in label and url in valid for label, url in external))
+                aquarium = sections["Use the Oceanarium visitor board separately from the interior plans"]
+                self.assertIn("Barentine Dr", aquarium["body"][-1])
+                self.assertIn("not access to every indoor exhibit", aquarium["body"][-1])
+                self.assertEqual({url for _, url in aquarium["links"] if url.startswith("/")},
+                                 {"/map?pin=landmark-021", "/map?pin=bus-stop-244"})
                 access = sections["Look for an actual entrance, not just an opening-hours sign"]
                 self.assertEqual(access["status"], "community")
                 self.assertIn("two separate containers", access["body"][0])

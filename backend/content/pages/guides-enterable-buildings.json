@@ -213,6 +213,33 @@
       ]
     },
     {
+      "heading": "Read the two Pegassi Residences lifts separately",
+      "status": "community",
+      "body": [
+        "At Pegassi Residences on Tequesta Retreat, the documented glass TOWERTOP lift lists Reception Lobby and Parking B1 as separate destinations. Choose Reception Lobby if you want to get back to the lobby on foot. The wide steel lift has a different selector: the recorded Street option exits beside the parking canopy and drop-off circle.",
+        "These are two in-game selectors in a documented story state, not interchangeable routes. The lobby directory also shows numbered level ranges that do not appear in the photographed selector. Treat the directory as a sign, not an interactive floor plan or evidence that every floor is open.",
+        "Use the North Tower marker to find the complex and the separate garage marker if you are looking for vehicle storage. Neither pin identifies a lift door."
+      ],
+      "links": [
+        [
+          "All Things How · photographed Pegassi lift selectors (story spoilers)",
+          "https://allthings.how/gta-6-giorgios-penthouse-safehouse/"
+        ],
+        [
+          "Gameplay walkthrough · Tequesta Retreat entrance and lift (story spoilers)",
+          "https://www.youtube.com/watch?v=E6Egj1XFC3U&t=207s"
+        ],
+        [
+          "ViceOS · North Tower area marker",
+          "/map?pin=landmark-014"
+        ],
+        [
+          "ViceOS · Pegassi Residences Garage",
+          "/map?pin=garage-013"
+        ]
+      ]
+    },
+    {
       "heading": "Keep the Doigt d’Or hotel approach separate from the VYB floor",
       "status": "community",
       "body": [
@@ -329,7 +356,8 @@
       "status": "community",
       "body": [
         "On Catalan Key, a recorded visit shows a purple Aquarium Map board near the covered visitor entrance. Use it to orient yourself around the park. A separate recorded visit follows the walkway beside the flamingos to the signed Oceanarium building and its viewing windows.",
-        "The external archive has two small, separate one-level plans under the Oceanarium name. They are not the park’s visitor map and do not establish which exhibits or doors will be open. The ViceOS marker is a reference for the overall site."
+        "The external archive has two small, separate one-level plans under the Oceanarium name. They are not the park’s visitor map and do not establish which exhibits or doors will be open. The ViceOS marker is a reference for the overall site.",
+        "For the park approach on foot, start at the Catalan Key shelter by the round tennis complex. The ViceOS map labels this stop Barentine Dr. Walk past the Oceanarium car-park sign and find the covered entrance. In the photographed visit, the ticket booths showed no interaction prompt; crossing the low queue rails led onto the grounds. That confirms the outdoor visitor approach in that visit, not access to every indoor exhibit."
       ],
       "links": [
         [
@@ -351,6 +379,10 @@
         [
           "vice.city · Oceanarium plan, 30 m²",
           "https://vice.city/interiors/vice-city-oceanarium-2/"
+        ],
+        [
+          "ViceOS · Catalan Key shelter (Barentine Dr)",
+          "/map?pin=bus-stop-244"
         ]
       ]
     },
@@ -586,6 +618,14 @@
     {
       "name": "How to Video Game · Both Jack of Hearts entrances on PS5 (story spoilers)",
       "url": "https://howtovideogame.com/gta-6-get-into-jack-of-hearts/"
+    },
+    {
+      "name": "All Things How · photographed Pegassi lift selectors (story spoilers)",
+      "url": "https://allthings.how/gta-6-giorgios-penthouse-safehouse/"
+    },
+    {
+      "name": "Gameplay walkthrough · Tequesta Retreat entrance and lift (story spoilers)",
+      "url": "https://www.youtube.com/watch?v=E6Egj1XFC3U&t=207s"
     }
   ]
 }

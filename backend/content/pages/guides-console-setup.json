@@ -157,6 +157,24 @@
       ]
     },
     {
+      "heading": "Clear the Xbox cache without deleting saved data",
+      "status": "official",
+      "body": [
+        "If GTA VI freezes or fails to load even after a clean launch on Xbox Series X|S, Rockstar documents a console cache check. Save if possible, wait for any active update to finish and shut down the console. Once it is off, unplug it for two minutes, then reconnect it and launch the game normally.",
+        "Rockstar says this troubleshooting does not affect save data, but warns that brightness and language settings can reset. This is different from clearing local saved games, removing cloud saves or resetting the console. It is not a fix for a specific mission blocker or a way to undo a title update."
+      ],
+      "links": [
+        [
+          "Rockstar Support · Clearing the Xbox Series cache",
+          "https://support.rockstargames.com/articles/7rfD2UUL8BDfHFB1CkDwI9/clearing-the-cache-on-xbox-series-x-s-consoles"
+        ],
+        [
+          "ViceOS · Separate a mission blocker from a console symptom",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    },
+    {
       "heading": "Check what an Xbox Activity Feed notice restricts",
       "status": "official",
       "body": [
@@ -193,6 +211,28 @@
         [
           "ViceOS: check GTA VI trophy requirements",
           "/track/trophies"
+        ]
+      ]
+    },
+    {
+      "heading": "A missing trophy clip is not a missing trophy",
+      "status": "official",
+      "body": [
+        "If a GTA VI trophy is listed as earned but its automatic screenshot or video does not appear in the PlayStation App, open Media Gallery on the PS5 and check its trophy captures. Sony does not automatically upload trophy moments to the app; the missing file does not mean the trophy is locked or that you need to earn it again.",
+        "If you want future trophy captures, check Settings > Captures and Broadcasts > Auto-Captures > Trophies. This chooses which screenshots or clips the console saves. It does not change the trophy itself or recreate a clip the console never recorded."
+      ],
+      "links": [
+        [
+          "PlayStation Portugal · PS App capture rules",
+          "https://www.playstation.com/pt-pt/support/games/ps5-game-captures-ps-app/"
+        ],
+        [
+          "PlayStation Portugal · PS5 Media Gallery",
+          "https://www.playstation.com/pt-pt/support/games/ps5-media-gallery-view-screenshots/"
+        ],
+        [
+          "PlayStation Portugal · Manage trophy captures",
+          "https://www.playstation.com/pt-pt/support/games/capture-ps5-gameplay-screenshots/"
         ]
       ]
     },
