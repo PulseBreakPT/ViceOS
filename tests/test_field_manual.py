@@ -83,7 +83,14 @@ class TestFieldManual(unittest.TestCase):
 
     def test_distinct_actionable_sourced_tips(self):
         tips = [section for page in self.pages for section in page["sections"]]
-        self.assertEqual(len(tips), 62)
+        self.assertEqual(len(tips), 63)
+        kalaga_heading = "Find three landmark scans around Mount Kalaga"
+        kalaga = next(tip for tip in tips if tip["heading"] == kalaga_heading)
+        self.assertIn("painted rock", kalaga["body"][0])
+        self.assertIn("stacked stones", kalaga["body"][0])
+        self.assertIn("central structure from the seating", kalaga["body"][1])
+        kalaga_video = "https://www.youtube.com/watch?v=m3aQJ_0szJU&t=292s"
+        self.assertIn(kalaga_video, {url for _, url in kalaga["links"]})
         scuba_heading = "Separate missing scuba gear from losing oxygen while wearing it"
         scuba_tip = next(tip for tip in tips if tip["heading"] == scuba_heading)
         self.assertEqual(scuba_tip["status"], "official")
@@ -156,12 +163,22 @@ class TestFieldManual(unittest.TestCase):
         waink_pins = {
             "Pair two different scans in Ambrosia": {"waink-landmark-011", "waink-curiosity-014", "waink-curiosity-012"},
             "Treat Bobcat Key as its own stop": {"waink-landmark-026"},
+            kalaga_heading: {"waink-landmark-004", "waink-landmark-005", "waink-landmark-006"},
             "Scan the outdoor piece at the Vice Museum of Art": {"waink-sculpture-011"},
             "Keep the Vice City Sign separate from downtown stops": {"waink-landmark-022"},
         }
         waink_ambrosia = "Pair two different scans in Ambrosia"
         map_rows = json.loads((ROOT / "backend/data/ogm_locations.json").read_text(encoding="utf-8"))
         locations = {row["id"]: row for row in map_rows if row["kind"] == "waink"}
+        self.assertEqual(
+            {pin: locations[pin]["name"] for pin in waink_pins[kalaga_heading]},
+            {"waink-landmark-004": "Tallaloko Amphitheater", "waink-landmark-005": "Kalaga Lookout",
+             "waink-landmark-006": "Grayson Cairns"},
+        )
+        self.assertEqual(
+            {url for _, url in kalaga["links"] if url.startswith("/map?pin=")},
+            {"/map?pin=" + pin for pin in waink_pins[kalaga_heading]},
+        )
         key_lento_heading = "Keep the house, boat and dog separate in Key Lento"
         key_lento = next(tip for tip in tips if tip["heading"] == key_lento_heading)
         key_lento_targets = {
@@ -248,7 +265,7 @@ class TestFieldManual(unittest.TestCase):
                         continue
                     if tip is key_lento and url in key_lento_map_links | {key_lento_dossier, key_lento_source}:
                         continue
-                    if (tip["heading"], url) in {(resume_heading, resume_source), (weather_heading, weather_source)}:
+                    if (tip["heading"], url) in {(resume_heading, resume_source), (weather_heading, weather_source), (kalaga_heading, kalaga_video)}:
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")
