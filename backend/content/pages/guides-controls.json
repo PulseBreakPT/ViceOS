@@ -28,6 +28,24 @@
       ]
     },
     {
+      "heading": "Test a wired DualSense connection before changing deadzones again",
+      "status": "official",
+      "body": [
+        "If your DualSense briefly stops responding on PS5, compare the same quiet free-roam scene with the controller connected by the supplied USB cable. From the PS5 home screen, go to Settings > Accessories > Controller (General) > Communication Method and choose Use USB Cable. If Use Bluetooth is still selected, plugging in the cable alone does not switch the controller's inputs to USB.",
+        "If the interruptions stop only with USB, investigate the wireless connection before changing more GTA VI settings. If they also occur with USB or in other games, follow PlayStation's controller troubleshooting. This comparison does not fix a drifting stick or a story interaction that fails only at one objective."
+      ],
+      "links": [
+        [
+          "PlayStation Portugal · Controller communication method",
+          "https://www.playstation.com/pt-pt/support/hardware/adjust-general-controller-settings/"
+        ],
+        [
+          "PlayStation Portugal · DualSense troubleshooting",
+          "https://www.playstation.com/pt-pt/support/hardware/troubleshoot-dualsense/"
+        ]
+      ]
+    },
+    {
       "heading": "Reduce long holds or repeated input",
       "status": "official",
       "body": [

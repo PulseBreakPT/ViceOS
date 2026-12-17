@@ -18,7 +18,7 @@ class PlayableSportsNotes(unittest.TestCase):
             self.assertEqual(prev["title"], "Original")
             self.assertFalse(new["spoiler"])
             self.assertEqual(new["blocks"][0]["claim_source"]["url"], NOTES[key][3])
-            extra = {"guides/completion-reference-mini-golf": 2, "outfits/dino-golf-cap-clothing-pickups-013": 1}.get(key, 0)
+            extra = {"guides/completion-reference-mini-golf": 6, "outfits/dino-golf-cap-clothing-pickups-013": 1}.get(key, 0)
             self.assertEqual(len(new["blocks"]), (2 if key in COUNTERS else 1) + extra + int(key in AIMING_FIX_NOTES))
             official_aiming = [b for b in new["blocks"]
                                if (b.get("claim_source") or {}).get("url") == AIMING_FIX_SOURCE["url"]]
@@ -32,6 +32,14 @@ class PlayableSportsNotes(unittest.TestCase):
         golf = entries["guides/completion-reference-mini-golf"]["sections"][-1]
         self.assertIn("traditional play documented", golf["blocks"][0]["text"])
         self.assertNotIn("not make full golf", golf["blocks"][0]["text"])
+        fields = golf["blocks"][-4:]
+        self.assertIn("Hole Camera", fields[0]["text"])
+        self.assertIn("one stroke", fields[1]["text"])
+        self.assertIn("King Gator Cap", fields[2]["text"])
+        self.assertIn("same entrance booth", fields[2]["text"])
+        self.assertIn("Scaly Slalom", fields[3]["text"])
+        golf_sources = {x["url"] for x in entries["guides/completion-reference-mini-golf"]["sources"]}
+        self.assertTrue(all(b["claim_source"]["url"] in golf_sources for b in fields))
         cap = entries["outfits/dino-golf-cap-clothing-pickups-013"]["sections"][-1]
         self.assertIs(cap["blocks"][-1]["track"], False)
         self.assertEqual([x["map_pin"] for x in cap["blocks"][-1]["items"]], ["clothing-pickups-013", "mini-golf-001"])

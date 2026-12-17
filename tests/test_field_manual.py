@@ -252,7 +252,17 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn("try a perched one first", birds["body"][2])
         self.assertIn("not guaranteed spawns", birds["body"][2])
         self.assertEqual(sum(url == perched_source for _, url in birds["links"]), 1)
+        mobile_heading = "Choose mobile data deliberately"
+        mobile_tip = next(tip for tip in tips if tip["heading"] == mobile_heading)
+        self.assertIn("permission and carrier support", mobile_tip["body"][1])
+        self.assertIn("Settings > NAT Type", mobile_tip["body"][2])
+        self.assertIn("Type 3 can prevent Remote Play", mobile_tip["body"][2])
+        self.assertIn("not proof of the cause", mobile_tip["body"][3])
+        mobile_source = "https://www.playstation.com/pt-pt/support/games/ps4-remote-play-connection-troubleshooting/"
+        self.assertEqual(sum(url == mobile_source for _, url in mobile_tip["links"]), 1)
+        self.assertIn(mobile_source, {source["url"] for source in load(PREFIX + "ps5-remote-play")["sources"]})
         extended = {
+            mobile_heading: 4,
             birds_heading: 3,
             portal_heading: 3,
             weather_heading: 3, report_heading: 7, firmware_heading: 3,
