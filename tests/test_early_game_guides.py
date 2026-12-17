@@ -32,10 +32,14 @@ class EarlyGameGuideTests(unittest.TestCase):
                 map_section = p["sections"][3]
                 self.assertEqual(map_section["heading"], "Choose the right map for your first route")
                 self.assertEqual(map_section["status"], "official")
-                self.assertIn("print-ready map", " ".join(map_section["body"]))
+                map_text = " ".join(map_section["body"])
+                self.assertIn("print-ready map", map_text)
+                self.assertIn("merchandise, not a game edition", map_text)
+                self.assertIn("lists the game separately", map_text)
                 self.assertEqual([url for _, url in map_section["links"]], [
                     "https://www.rockstargames.com/VI/media",
                     "/map",
+                    "https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection",
                 ])
             sources = {s["url"] for s in p["sources"]}
             for section in p["sections"]:
