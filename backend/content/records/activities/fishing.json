@@ -66,6 +66,17 @@
             "checked": "2026-12-14",
             "status": "official"
           }
+        },
+        {
+          "t": "p",
+          "text": "If you fall off the boat while fishing, check the catch or challenge entry before assuming the attempt counted. Rockstar’s November 30 notes list falling from a fishing boat as an activity fix, separately from fish floating above the water or disappearing. If it happens again, record the boat, location and whether the catch had already registered.",
+          "claim_source": {
+            "name": "Rockstar Support: November 30 fishing boat fix",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+            "locus": "November 30 · Gameplay Fixes · falling off the boat while Fishing",
+            "checked": "2026-12-17",
+            "status": "official"
+          }
         }
       ]
     },

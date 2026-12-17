@@ -32,6 +32,15 @@
       ]
     },
     {
+      "title": "Find the white building beside Jimmy Meyer Citrus",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Off Butternut Road on the eastern side of Port Gellhorn, use the faded Jimmy Meyer Citrus sign on the packing sheds as your landmark. The recorded pickup is in the separate white building just east of the shed, near the windows. This is Kadisha (Purple), card 2 in Jack of Hearts Dancers. You do not need to look inside the packing shed to find the card."
+        }
+      ]
+    },
+    {
       "title": "Related in ViceOS",
       "blocks": [
         {
@@ -63,6 +72,20 @@
       "locus": "Port Gellhorn",
       "checked": "2026-12-09",
       "status": "official"
+    },
+    {
+      "name": "Ode to Leonida · photographed packing shed and card building",
+      "url": "https://www.odetoleonida.com/wiki/jimmy-meyer-citrus/",
+      "locus": "Recorded approach to the separate white building",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "PowerPyx · Jack of Hearts Dancers card locations",
+      "url": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+      "locus": "Card 2, Kadisha (Purple)",
+      "checked": "2026-12-17",
+      "status": "community"
     }
   ]
 }
