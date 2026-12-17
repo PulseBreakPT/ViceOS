@@ -109,6 +109,63 @@
       ]
     },
     {
+      "title": "Use the species record to choose a lure",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "After landing a species, check its entry in Progress for the lure the game recommends. The Fishing Help page distinguishes different lure sizes and fresh water from salt water. Use the record to plan another attempt at that species; it does not guarantee a bite at a particular spot.",
+          "claim_source": {
+            "name": "All Things How · photographed Fishing Help and lure counter",
+            "url": "https://allthings.how/gta-6-fishing-tips-best-time-lures/",
+            "locus": "Lures Help page, Chuck’s Tackle & Shot counter and inventory labels",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "At Chuck’s Tackle & Shot in Key Lento, check the glass case at the fishing counter to the left of the entrance. In the photographed menu, FULL meant the player already carried the maximum of that lure; it was not the same as an item marked sold out. Check the actual label before travelling to another shop.",
+          "claim_source": {
+            "name": "All Things How · photographed Fishing Help and lure counter",
+            "url": "https://allthings.how/gta-6-fishing-tips-best-time-lures/",
+            "locus": "Lures Help page, Chuck’s Tackle & Shot counter and inventory labels",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "If you are already in Port Gellhorn, Gellhorn Outfitters has a lure counter to the left of the entrance. At Rusty Willis Jr. Hunting Supplies, look at the second counter on the right. Use the Fishing Lures prompt at either shop and check the label for the size and water type you need. These are two places to check, not a guarantee of different stock.",
+          "claim_source": {
+            "name": "All Things How · photographed Fishing Help and lure counter",
+            "url": "https://allthings.how/gta-6-fishing-tips-best-time-lures/",
+            "locus": "Photographed lure menus and counter positions at Gellhorn Outfitters and Rusty Willis Jr.",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Open Chuck’s Tackle & Shot in Key Lento",
+              "map_pin": "ammu-nation-006"
+            },
+            {
+              "title": "Open Gellhorn Outfitters in Port Gellhorn",
+              "map_pin": "ammu-nation-023"
+            },
+            {
+              "title": "Open Rusty Willis Jr. Hunting Supplies",
+              "map_pin": "ammu-nation-025"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "Cal’s later fishing challenges",
       "blocks": [
         {
@@ -205,6 +262,13 @@
       "name": "All Things How · PS5 fishing prompt screenshots",
       "url": "https://allthings.how/gta-6-how-to-fish/",
       "locus": "Get a bite; Fishing and Focus; pictured rod tip and Hook Fish ring",
+      "checked": "2026-12-17",
+      "status": "reported"
+    },
+    {
+      "name": "All Things How · photographed Fishing Help and lure counter",
+      "url": "https://allthings.how/gta-6-fishing-tips-best-time-lures/",
+      "locus": "Lures Help page, Chuck’s Tackle & Shot counter and inventory labels",
       "checked": "2026-12-17",
       "status": "reported"
     }
