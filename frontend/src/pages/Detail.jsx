@@ -23,7 +23,7 @@ import { EntityCard } from "@/components/EntityCard";
 import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Img, Notice, Rail, ShareButton, Status } from "@/components/kit";
 
 const SOURCE_TEXT = {
-  official: "Text and images on this page come from Rockstar Games' public Grand Theft Auto VI website.",
+  official: "This entry is based on an official source. See the references and media credits for additional sources.",
   community: "Community-sourced data. It reflects what players have documented and can be corrected over time.",
 };
 

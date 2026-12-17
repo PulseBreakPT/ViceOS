@@ -107,7 +107,8 @@
       "status": "official",
       "body": [
         "Rockstar’s launch note reports fixes for crashes, weather that stayed unchanged, and autosaves that did not work correctly. It also covers missing phone calls that could delay story progress or prevent mission content from unlocking. If you are checking weather specifically, the 30 November notes also address weather that did not change or changed too quickly. The 8 December notes list a heat-haze graphics fix, not a change to when it rains. A stretch of clear skies alone does not establish that the weather cycle is stuck.",
-        "Other fixes addressed wanted levels that would not clear, an unusable gym deadlift bar and partners failing to hand over bags for sale to fences. Rockstar did not list a separate build number for these launch fixes."
+        "Other fixes addressed wanted levels that would not clear, an unusable gym deadlift bar and partners failing to hand over bags for sale to fences. Rockstar did not list a separate build number for these launch fixes.",
+        "A bag your partner never hands over is different from a Stash Bag you can see but cannot pick up. Rockstar’s 23 November notes describe the handover problem before selling to a fence. The 30 November notes separately describe a Stash Bag pickup fault after handling an exploded dye pack, and a story issue where Jason could lose a bag of Lucia’s clothes. If you report a repeat, say which item was missing and whether the handover or the pickup failed."
       ]
     },
     {
