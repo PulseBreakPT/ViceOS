@@ -32,6 +32,22 @@
       ]
     },
     {
+      "title": "Two WAiNK stops around the Keys",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For Thicc Herbie, aim from the Abismo Key lookout across the water at the blimp. The lookout is the scan position, not the landmark itself. For Belpoint Lighthouse, look for the metal tower at the southern end of Belpoint instead. This is a separate landmark, not St. Lucia Lighthouse.",
+          "claim_source": {
+            "name": "PowerPyx · WAiNK landmark scans",
+            "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+            "locus": "Landmarks 9 and 17: Thicc Herbie and Belpoint Lighthouse",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
+    },
+    {
       "title": "Related in ViceOS",
       "blocks": [
         {
@@ -56,6 +72,33 @@
       "locus": "Leonida Keys",
       "checked": "2026-12-09",
       "status": "official"
+    },
+    {
+      "name": "PowerPyx · WAiNK landmark scans",
+      "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+      "locus": "Landmarks 9 and 17: Thicc Herbie and Belpoint Lighthouse",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "Filmed WAiNK scan · Thicc Herbie",
+      "url": "https://www.youtube.com/watch?v=57iO1H57hMU&t=148s"
+    },
+    {
+      "name": "Filmed WAiNK scan · Belpoint Lighthouse",
+      "url": "https://www.youtube.com/watch?v=57iO1H57hMU&t=455s"
+    },
+    {
+      "name": "ViceOS · WAiNK Field Routes",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/guides/waink-field-routes"
+    },
+    {
+      "name": "ViceOS · Thicc Herbie lookout marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-031"
+    },
+    {
+      "name": "ViceOS · Belpoint Lighthouse marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-023"
     }
   ]
 }

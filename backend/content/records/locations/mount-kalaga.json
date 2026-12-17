@@ -30,6 +30,22 @@
           }
         }
       ]
+    },
+    {
+      "title": "Two card pickups around Dawson Dam",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For Malena (Pink), card 15 in the Jack of Hearts Dancers set, look for the firewatch tower on a hill by Dawson Dam. Climb to the cabin at the top and check the window ledge inside. For Pricilla Pace (Bronze), card 31 in the same set, look on the back porch of a house north of the dam instead. These are separate stops.",
+          "claim_source": {
+            "name": "PowerPyx · Jack of Hearts Dancers card locations",
+            "url": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+            "locus": "Lummox County · Malena (Pink), card 15; Pricilla Pace (Bronze), card 31",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -39,6 +55,21 @@
       "locus": "Mount Kalaga National Park",
       "checked": "2026-12-09",
       "status": "official"
+    },
+    {
+      "name": "PowerPyx · Jack of Hearts Dancers card locations",
+      "url": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+      "locus": "Lummox County · Malena (Pink), card 15; Pricilla Pace (Bronze), card 31",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "ViceOS · Malena (Pink) firewatch tower marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=collectible-card-007"
+    },
+    {
+      "name": "ViceOS · Pricilla Pace (Bronze) north of Dawson Dam marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=collectible-card-005"
     }
   ]
 }
