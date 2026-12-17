@@ -23,6 +23,13 @@ class TestOfficialMediaCredits(unittest.TestCase):
     def test_support_guide_does_not_claim_music_is_cleared(self):
         d = json.loads((PAGES / 'creators-music.json').read_text())
         self.assertEqual(d['status'], 'official')
-        self.assertIn('Gone Fishing', d['sections'][1]['body'][0])
-        self.assertIn('not a licence', d['sections'][0]['body'][0])
+        sections = {s['heading']: s for s in d['sections']}
+        self.assertEqual(len(sections), len(d['sections']))
+        self.assertIn('Gone Fishing', sections['When the radio is silent']['body'][0])
+        self.assertIn('not a licence', sections['Recording and streaming']['body'][0])
         self.assertTrue(all(s['url'].startswith('https://support.rockstargames.com/articles/') for s in d['sources']))
+        caption = sections['A caption does not mean the song is audible']
+        radio = sections['Keep the radio from starting as you get in']
+        self.assertEqual((caption['status'], radio['status']), ('community', 'community'))
+        self.assertIn('not a guarantee against rights claims', caption['body'][0])
+        self.assertIn('separate from Mute Licensed Music', radio['body'][1])

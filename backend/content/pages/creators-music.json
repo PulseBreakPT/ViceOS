@@ -19,6 +19,23 @@
       ]
     },
     {
+      "heading": "A caption does not mean the song is audible",
+      "status": "community",
+      "body": [
+        "On PS5, the game can still display music captions while Mute Licensed Music is on. Closed Captions is a separate option under Settings > UI > Subtitles & Captions. If a song title appears while you are preparing footage, listen back to a short test clip rather than switching off captions you rely on. A quiet test clip is not a guarantee against rights claims."
+      ],
+      "links": [
+        [
+          "All Things How · PS5 audio setting and caption behaviour",
+          "https://allthings.how/gta-6-mute-licensed-music-streaming/"
+        ],
+        [
+          "GitM · observed PS5 radio and audio",
+          "https://gitm.gg/guides/gta-6-mute-licensed-music/"
+        ]
+      ]
+    },
+    {
       "heading": "When the radio is silent",
       "status": "official",
       "body": [
@@ -32,6 +49,24 @@
         [
           "Soundtracks and previews",
           "/music"
+        ]
+      ]
+    },
+    {
+      "heading": "Keep the radio from starting as you get in",
+      "status": "community",
+      "body": [
+        "On PS5, Settings > Audio > Setup > Vehicle Radio controls what happens when you enter a vehicle. Set it to Off for a quiet start. Default can resume the station the previous driver was playing.",
+        "If the radio is off after you get in, you can still start it manually. With PS5 default controls, hold left on the D-pad to open the vehicle menu, select Radio and use the on-screen Cross prompt. This is separate from Mute Licensed Music, which filters licensed tracks rather than choosing whether the radio starts."
+      ],
+      "links": [
+        [
+          "Leonida Notebook · photographed Vehicle Radio choices",
+          "https://leonidanotebook.com/guides/gta-6-vehicle-radio-setting/"
+        ],
+        [
+          "All Things How · PS5 radio controls",
+          "https://allthings.how/gta-6-radio-stations-list/"
         ]
       ]
     },

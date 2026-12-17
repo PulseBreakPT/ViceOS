@@ -81,6 +81,34 @@
       ]
     },
     {
+      "title": "Find where to cast and spot the bite on PS5",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "With the rod out, use Focus before casting. On the default PS5 controls, press L3 and R3 together and look for pale streaks moving through the water. Aim your cast towards one of those streaks; it shows nearby activity, not the species on the line.",
+          "claim_source": {
+            "name": "All Things How · PS5 fishing prompt screenshots",
+            "url": "https://allthings.how/gta-6-how-to-fish/",
+            "locus": "Get a bite; Fishing and Focus; pictured rod tip and Hook Fish ring",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "If you play without vibration, watch the rod tip and the Hook Fish prompt. When the tip dips and the prompt brightens with a ring, use the displayed hook input (R2 on the default PS5 controls). The earlier Lure Fish prompt is not a bite.",
+          "claim_source": {
+            "name": "All Things How · PS5 fishing prompt screenshots",
+            "url": "https://allthings.how/gta-6-how-to-fish/",
+            "locus": "Get a bite; Fishing and Focus; pictured rod tip and Hook Fish ring",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
       "title": "Cal’s later fishing challenges",
       "blocks": [
         {
@@ -172,6 +200,13 @@
       "locus": "Gameplay-based features · Input action assist toggles · reeling while fishing",
       "checked": "2026-12-14",
       "status": "official"
+    },
+    {
+      "name": "All Things How · PS5 fishing prompt screenshots",
+      "url": "https://allthings.how/gta-6-how-to-fish/",
+      "locus": "Get a bite; Fishing and Focus; pictured rod tip and Hook Fish ring",
+      "checked": "2026-12-17",
+      "status": "reported"
     }
   ]
 }
