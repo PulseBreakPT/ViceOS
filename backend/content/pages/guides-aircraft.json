@@ -58,7 +58,8 @@
       "heading": "Plan the landing for the aircraft you have",
       "status": "community",
       "body": [
-        "The Dodo has floats and can use water as well as solid ground in the game. Aim for a clear stretch of water and set up a shallow, low-speed approach early. A conventional wheeled aircraft needs a different landing surface. A helicopter uses its own pitch and lift, so the fixed-wing takeoff sequence does not apply."
+        "The Dodo has floats and can use water as well as solid ground in the game. Aim for a clear stretch of water and set up a shallow, low-speed approach early. A conventional wheeled aircraft needs a different landing surface. A helicopter uses its own pitch and lift, so the fixed-wing takeoff sequence does not apply.",
+        "Plan where you’ll land before you run low on fuel. In GTA Base’s story-mode tests, a road fuel pump did not offer the Service prompt for planes or helicopters. A runway or helipad shows where you can land, not that you can refuel there. Until you’ve confirmed a service at your destination, plan a shorter leg or another vehicle for the return."
       ],
       "links": [
         [
@@ -80,6 +81,10 @@
         [
           "Helipad Flyovers: the timed city circuit",
           "/challenges/helipad-flyovers"
+        ],
+        [
+          "GTA Base · Aircraft service-prompt tests in Story Mode",
+          "https://www.gtabase.com/gta-6/articles/can-you-refuel-boats-planes-and-helicopters-in-gta-6"
         ]
       ]
     },
@@ -127,6 +132,10 @@
     {
       "name": "Rockstar Support: aircraft vertical input accessibility",
       "url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+    },
+    {
+      "name": "GTA Base · Aircraft service-prompt tests in Story Mode",
+      "url": "https://www.gtabase.com/gta-6/articles/can-you-refuel-boats-planes-and-helicopters-in-gta-6"
     }
   ]
 }

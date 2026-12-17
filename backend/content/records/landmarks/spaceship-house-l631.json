@@ -1,0 +1,56 @@
+{
+  "key": "landmarks",
+  "slug": "spaceship-house-l631",
+  "name": "Spaceship House",
+  "kicker": null,
+  "summary": "An approximate community landmark entry, not the WAiNK curiosity in Ambrosia.",
+  "status": "community",
+  "checked": "2026-12-17",
+  "source": {
+    "name": "Open GTA 6 Map",
+    "url": "https://github.com/fbritoferreira/gta6",
+    "licence": "CC BY 4.0"
+  },
+  "metrics": [],
+  "sections": [
+    {
+      "title": "Use the Ambrosia marker for the WAiNK scan",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This catalogue entry preserves the community’s approximate L631 location. If you are looking for the Spaceship House curiosity, use the separate Ambrosia marker on Cedar Street and aim at the rooftop module. The two pins are not interchangeable."
+        }
+      ]
+    },
+    {
+      "title": "What the landmark source establishes",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The community map suggests a real-world reference in Pensacola Beach. That does not establish that Rockstar used it as an inspiration, that the L631 location has a usable entrance, or that it counts for WAiNK."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GTA6Map · tentative GTADB entry L631",
+      "url": "https://gta6map.co/?place=L631"
+    },
+    {
+      "name": "Ode to Leonida · Ambrosia WAiNK scan and rooftop photographs",
+      "url": "https://www.odetoleonida.com/wiki/spaceship-house/"
+    },
+    {
+      "name": "ViceOS · Ambrosia WAiNK marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-curiosity-012"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Map data: gtadb.org",
+      "url": "https://map.gtadb.org",
+      "licence": "CC BY 4.0"
+    }
+  ]
+}

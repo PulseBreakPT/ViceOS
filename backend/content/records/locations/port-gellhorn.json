@@ -41,6 +41,15 @@
       ]
     },
     {
+      "title": "Look beside the chair on the water tower",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In northern Port Gellhorn, look for the white water tower a few blocks inland from Draper Bay. A recorded visit found Funny Bones (Orange), card 27 in the ED Comics Universe set, beside the white chair on the top walkway. The chair is your cue once you reach the walkway; the sources do not establish the best route up."
+        }
+      ]
+    },
+    {
       "title": "Related in ViceOS",
       "blocks": [
         {
@@ -86,6 +95,18 @@
       "locus": "Card 2, Kadisha (Purple)",
       "checked": "2026-12-17",
       "status": "community"
+    },
+    {
+      "name": "ViceOS · Funny Bones (Orange) tower marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=card-ed-comics-001"
+    },
+    {
+      "name": "Ode to Leonida · Gellhorn Water Tower playthrough",
+      "url": "https://www.odetoleonida.com/wiki/gellhorn-water-tower/"
+    },
+    {
+      "name": "PowerPyx · ED Comics Universe card locations",
+      "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/"
     }
   ]
 }
