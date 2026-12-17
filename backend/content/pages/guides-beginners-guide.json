@@ -60,7 +60,8 @@
       "heading": "Choose the right map for your first route",
       "status": "official",
       "body": [
-        "For a paper overview of Leonida, open Rockstar’s Media page and choose Leonida Map & Cover Art Poster for the print-ready map. Use the ViceOS interactive map when you need to search for a particular stop."
+        "For a paper overview of Leonida, open Rockstar’s Media page and choose Leonida Map & Cover Art Poster for the print-ready map. Use the ViceOS interactive map when you need to search for a particular stop.",
+        "The Rockstar Store also lists a physical souvenir poster in its Goodtime State – Vice City Collection, with the Leonida map on the back. That collector’s box is merchandise, not a game edition: Rockstar lists the game separately. If you only want a paper map, use the print-ready file above."
       ],
       "links": [
         [
@@ -70,6 +71,10 @@
         [
           "ViceOS · Interactive map",
           "/map"
+        ],
+        [
+          "Rockstar Store · Physical two-sided poster in the collector’s box",
+          "https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection"
         ]
       ]
     },
@@ -142,6 +147,10 @@
     {
       "name": "Rockstar Games · Official print-ready Leonida map",
       "url": "https://www.rockstargames.com/VI/media"
+    },
+    {
+      "name": "Rockstar Store · Goodtime State – Vice City Collection",
+      "url": "https://store.rockstargames.com/merchandise/gtavi-goodtime-state-vice-city-collection"
     }
   ]
 }

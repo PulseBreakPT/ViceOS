@@ -43,6 +43,33 @@
       ]
     },
     {
+      "title": "Two collectibles at the Grassrivers Visitor Center",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For the Grassrivers Visitor Center Statue WAiNK scan, stay at ground level in the Shoeless Keys. At the roundabout in front of the building on Old Fort Road, aim at the bronze alligator with a rooster on its back.",
+          "claim_source": {
+            "name": "All Things How · WAiNK sculpture walkthrough",
+            "url": "https://allthings.how/gta-6-waink-locations/",
+            "locus": "Grassrivers Visitor Center Statue photographed on the Old Fort Road roundabout",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        },
+        {
+          "t": "p",
+          "text": "Diagnosis (Orange), card 9 in ED Comics Universe, is a different pickup. Check the large bird’s nest at a corner of the upper roof. The documented route uses a helicopter to reach the roof; scanning the statue does not collect the card.",
+          "claim_source": {
+            "name": "PowerPyx · ED Comics Universe card locations",
+            "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+            "locus": "Card 9, Diagnosis (Orange), in a bird's nest on the visitor center roof",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
+    },
+    {
       "title": "Related in ViceOS",
       "blocks": [
         {
@@ -81,6 +108,28 @@
       "locus": "Photograph and description: red-mangrove prop roots in the Everglades",
       "checked": "2026-12-14",
       "status": "reported"
+    },
+    {
+      "name": "All Things How · WAiNK sculpture walkthrough",
+      "url": "https://allthings.how/gta-6-waink-locations/",
+      "locus": "Grassrivers Visitor Center Statue photographed on the Old Fort Road roundabout",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "PowerPyx · ED Comics Universe card locations",
+      "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+      "locus": "Card 9, Diagnosis (Orange), in a bird's nest on the visitor center roof",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "ViceOS · Visitor center sculpture marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-sculpture-021"
+    },
+    {
+      "name": "ViceOS · Diagnosis (Orange) rooftop card marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=card-ed-comics-024"
     }
   ]
 }
