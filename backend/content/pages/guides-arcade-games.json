@@ -90,7 +90,8 @@
       "status": "community",
       "body": [
         "Bang For Your Buck is the cabinet game, not a fourth JoySystem menu entry. In Port Gellhorn, use the machine on the pavement outside Bargain World, near the shop display. The map link opens that cabinet, not the clothing store or a nearby pool table.",
-        "Already in Southside? Gator Plaza has both titles side by side under the outdoor stairs beside Peter’s Sports Bar. Read the start prompt before playing. Bang For Your Buck is another place to start the same game; Street Trash 3: Dezombifier is the same title as the one at home, not a fifth checklist game."
+        "Already in Southside? Gator Plaza has both titles side by side under the outdoor stairs beside Peter’s Sports Bar. Read the start prompt before playing. Bang For Your Buck is another place to start the same game; Street Trash 3: Dezombifier is the same title as the one at home, not a fifth checklist game.",
+        "For another Street Trash 3: Dezombifier cabinet, go inside Ramon’s Groceries on Cicada Avenue in Hamlet. Look beside the exit door for the Pixtro cabinet and the chair next to it. Check the game name in the prompt before starting: this is another place to play the same title, not a separate checklist entry."
       ],
       "links": [
         [
@@ -112,6 +113,14 @@
         [
           "AllThingsHow: photographed Gator Plaza cabinet pair",
           "https://allthings.how/gta-6-bang-for-your-buck-arcade/"
+        ],
+        [
+          "All Things How · Photographed Ramon’s Groceries cabinet",
+          "https://allthings.how/gta-6-street-trash-3-dezombifier-arcade/"
+        ],
+        [
+          "Ramon’s Groceries · Street Trash 3 cabinet",
+          "/map?pin=arcade-027"
         ]
       ]
     },
@@ -154,6 +163,10 @@
     {
       "name": "Rockstar Support · November 30 JoySystem fixes",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "All Things How · Street Trash 3 at Ramon’s Groceries",
+      "url": "https://allthings.how/gta-6-street-trash-3-dezombifier-arcade/"
     }
   ]
 }
