@@ -46,6 +46,22 @@
           }
         }
       ]
+    },
+    {
+      "title": "Find the Lawton paper mill beyond the park",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For a WAiNK landmark stop near the park, find the old Lawton Co. Paper Mill south of Moreau, by Adler Creek. From the clearing beside the creek, frame the tall surviving brick wall and check that WAiNK displays Lawton Co. Paper Mill. This is separate from the Dawson Dam card pickups.",
+          "claim_source": {
+            "name": "GTA Jim · Lawton Co. Paper Mill",
+            "url": "https://gtajim.com/locations/place/waink-landmark-003/",
+            "locus": "Recorded scan target at the mill ruins by Adler Creek",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -70,6 +86,25 @@
     {
       "name": "ViceOS · Pricilla Pace (Bronze) north of Dawson Dam marker",
       "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=collectible-card-005"
+    },
+    {
+      "name": "GTA Jim · Lawton Co. Paper Mill",
+      "url": "https://gtajim.com/locations/place/waink-landmark-003/",
+      "locus": "Recorded scan target at the mill ruins by Adler Creek",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "GTADB · Lawton Co. Paper Mill",
+      "url": "https://gtadb.net/locations/lawton-co-paper-mill/"
+    },
+    {
+      "name": "Filmed route · Lawton Co. Paper Mill",
+      "url": "https://www.youtube.com/watch?v=m3aQJ_0szJU&t=345s"
+    },
+    {
+      "name": "ViceOS · Lawton Co. Paper Mill scan marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-003"
     }
   ]
 }

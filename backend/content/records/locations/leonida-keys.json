@@ -48,6 +48,22 @@
       ]
     },
     {
+      "title": "Scan the radar dome at Riquezas Keys",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At the southern end of Riquezas Keys, look up for the white, golf-ball-shaped radar dome. Frame the sphere with WAiNK and check for Riquezas Keys Radome. The concrete structure at Bobcat Key Experimental Home is a different landmark; finding one does not register the other.",
+          "claim_source": {
+            "name": "GTA Town · Riquezas Keys Radome",
+            "url": "https://gtatown.com/locations/waink-landmark-riquezas-keys-radome",
+            "locus": "White radar dome and recorded WAiNK scan",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
+    },
+    {
       "title": "Related in ViceOS",
       "blocks": [
         {
@@ -99,6 +115,25 @@
     {
       "name": "ViceOS · Belpoint Lighthouse marker",
       "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-023"
+    },
+    {
+      "name": "GTA Town · Riquezas Keys Radome",
+      "url": "https://gtatown.com/locations/waink-landmark-riquezas-keys-radome",
+      "locus": "White radar dome and recorded WAiNK scan",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "Game Guides Channel · filmed Riquezas Keys Radome scan",
+      "url": "https://www.youtube.com/watch?v=m3aQJ_0szJU&t=1s"
+    },
+    {
+      "name": "ViceOS · Riquezas Keys Radome marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-030"
+    },
+    {
+      "name": "ViceOS · Bobcat Key Experimental Home marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-026"
     }
   ]
 }
