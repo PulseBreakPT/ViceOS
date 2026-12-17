@@ -15,7 +15,16 @@ class CreatorReferenceEditingTests(unittest.TestCase):
             self.assertEqual(route["template"], "sheet")
             p = sitemap.load_page(route)
             self.assertEqual(p["path"], path)
-            self.assertEqual(len(p["sections"]), 3)
+            if path == "/creators/photo-studio":
+                self.assertEqual([s["heading"] for s in p["sections"]], [
+                    "Open Photo Studio from Pause",
+                    "Frame for the screen where it will be seen",
+                    "Check what is sharp before changing the whole shot",
+                    "Find the image in the right gallery",
+                    "Keep a separate copy of an Xbox capture",
+                ])
+            else:
+                self.assertEqual(len(p["sections"]), 3)
             external = {s["url"] for s in p["sources"]}
             for s in p["sections"]:
                 self.assertTrue(s["body"] and external.intersection(url for _, url in s["links"]))
@@ -23,6 +32,18 @@ class CreatorReferenceEditingTests(unittest.TestCase):
                     self.assertTrue(url.startswith("https://") or urlsplit(url).path in self.routes)
         photo = sitemap.load_page(self.routes[paths[0]])
         self.assertIn("not an editor that accepts uploads", str(photo))
+        _, _, focus, gallery, backup = photo["sections"]
+        self.assertIn("Focus Guide", focus["body"][0])
+        self.assertIn("Restore Default", focus["body"][1])
+        self.assertIn("removes the selected light", focus["body"][1])
+        self.assertIn("/guides/ps5-gameplay-captures", {url for _, url in gallery["links"]})
+        self.assertEqual(backup["status"], "official")
+        self.assertIn("stored on the Xbox network can expire", backup["body"][0])
+        self.assertIn("then open the copy before deleting the original", backup["body"][1])
+        self.assertEqual({url for _, url in backup["links"]}, {
+            "https://news.xbox.com/en-us/2023/09/27/bonus-xbox-update-for-september/",
+            "https://news.xbox.com/en-us/2022/11/16/xbox-november-2022-update-rolls-out-today/",
+        })
 
     def test_current_display_and_image_licenses_are_kept_separate(self):
         data = sitemap.load_page(self.routes["/licence/data"])
