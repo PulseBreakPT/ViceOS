@@ -140,6 +140,10 @@ def write_base(out):
     apply_civic_panels(pins)
     from meteorite_field_editorial import apply_meteorite_field_panels
     apply_meteorite_field_panels(pins)
+    # Correct an inherited spelling in the public map after validating source identities.
+    sculpture = next((p for p in pins if p["id"] == "waink-sculpture-021"), None)
+    if sculpture and (sculpture["kind"], sculpture["name"]) == ("waink", "Grassrivers Visitor Center Status"):
+        sculpture["name"] = "Grassrivers Visitor Center Statue"
     details = {p["id"]: p for p in pins}
     write(out, "map/details", details)
     details_version = write_map_detail_shards(out, details)

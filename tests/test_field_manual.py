@@ -237,7 +237,17 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn("a Store tile opens the wrong page", report["body"][5])
         self.assertIn("not evidence that you lost ownership", report["body"][5])
         self.assertIn("flash in WAiNK separately from Progress Menu entries", report["body"][6])
+        portal_heading = "Play on Portal without connecting to your PS5"
+        portal = next(tip for tip in tips if tip["heading"] == portal_heading)
+        self.assertEqual(portal["status"], "official")
+        for threshold in ("5 Mbps to start", "7 Mbps for 720p", "13 Mbps for 1080p", "both directions", "separate from the Remote Play"):
+            self.assertIn(threshold, portal["body"][2])
+        self.assertIn(
+            "https://www.playstation.com/en-gb/support/subscriptions/psportal-cloud-game-streaming/",
+            {url for _, url in portal["links"]},
+        )
         extended = {
+            portal_heading: 3,
             weather_heading: 3, report_heading: 7, firmware_heading: 3,
             wildlife_heading: 3, "Heat haze and scenery pop-in are different symptoms": 4,
             waink_ambrosia: 3,

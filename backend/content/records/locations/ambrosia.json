@@ -30,6 +30,33 @@
           }
         }
       ]
+    },
+    {
+      "title": "What to frame at two Ambrosia scan stops",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For Old Goliath, go to the west edge of Ambrosia on Magnolia Road. The low rope fence surrounds a banyan with long hanging roots. From beside the trunk under the canopy, frame the trunk and branches and check that WAiNK shows Old Goliath under Landmarks.",
+          "claim_source": {
+            "name": "All Things How · Old Goliath scan walkthrough",
+            "url": "https://allthings.how/gta-6-waink-landmarks/",
+            "locus": "Old Goliath photographed on Magnolia Road, trunk and canopy as scan target",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        },
+        {
+          "t": "p",
+          "text": "At Anti Sugar Residence, point WAiNK at the isolated house in the construction area west of town, not at the nearby refinery tanks. Check for Anti Sugar Residence under Curiosities; it is a separate entry from the tree.",
+          "claim_source": {
+            "name": "GTA Jim · Anti Sugar Residence scan",
+            "url": "https://gtajim.com/locations/place/waink-curiosity-014/",
+            "locus": "Isolated house in the construction area west of Ambrosia",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -39,6 +66,28 @@
       "locus": "Ambrosia",
       "checked": "2026-12-09",
       "status": "official"
+    },
+    {
+      "name": "All Things How · Old Goliath scan walkthrough",
+      "url": "https://allthings.how/gta-6-waink-landmarks/",
+      "locus": "Old Goliath photographed on Magnolia Road, trunk and canopy as scan target",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "GTA Jim · Anti Sugar Residence scan",
+      "url": "https://gtajim.com/locations/place/waink-curiosity-014/",
+      "locus": "Isolated house in the construction area west of Ambrosia",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "ViceOS · Old Goliath landmark marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-011"
+    },
+    {
+      "name": "ViceOS · Anti Sugar Residence curiosity marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-curiosity-014"
     }
   ]
 }

@@ -33,6 +33,15 @@ class DisplayCandidateTests(unittest.TestCase):
             self.assertTrue(any(row["url"].startswith("https://gtatown.com/style/outfits/") for row in fit["sources"]))
             self.assertEqual(0, len(list(destination.rglob("gtatown_*.json"))))
 
+            statue_id = "waink-sculpture-021"
+            raw = next(row for row in load("ogm_locations.json") if row["id"] == statue_id)
+            self.assertEqual(raw["name"], "Grassrivers Visitor Center Status")
+            details = exporter.read(destination, "map/details")
+            self.assertEqual(details[statue_id]["name"], "Grassrivers Visitor Center Statue")
+            compact = exporter.read(destination, "map/pins")["pins"]
+            marker = next(row for row in compact if row[0] == statue_id)
+            self.assertEqual(marker[2:], [427.6, 659.6, "Grassrivers Visitor Center Statue"])
+
     def test_rejects_renamed_raw_dataset_and_verbatim_prose_without_source(self):
         prose = "A sufficiently long exact description from a restricted legacy dataset that cannot be republished here."
         row = {"slug": "one", "name": "One", "url": "https://gtatown.com/garage/vehicles/one", "summary": prose}
