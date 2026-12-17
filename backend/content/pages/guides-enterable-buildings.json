@@ -383,7 +383,8 @@
         "A separate restaurant recording shows the character walking in from the street, then finding Order and Greet options beside a staff member. A working interaction tells you more than the open doorway: it confirms a service in that specific interior.",
         "Look for the venue’s own prompts after you enter. Do not infer the same menu or prices from a different branch.",
         "Kingpin Bowling is one example: you can go inside for an in-game job, but the launch game does not offer a ten-pin bowling minigame there. If you want a playable indoor sport, look for a pool opponent rather than a bowling prompt.",
-        "Kingpin Bowling shows the layout of the Port Gellhorn venue, not a playable bowling activity. Jack of Hearts illustrates how an interior can have several documented levels without proving all of them are open in free roam. The Watson Bay Safehouse entry shows the layout of the single level documented by the source."
+        "Kingpin Bowling shows the layout of the Port Gellhorn venue, not a playable bowling activity. The Watson Bay Safehouse entry shows the one modelled level. At Jack of Hearts, the archive has six plan levels, but the observed club route reaches the upstairs recording studio rather than proving access to all six.",
+        "If a story objective sends you to the Jack of Hearts studio, check the staircase on the side of the stage opposite the VIP rope. A photographed playthrough reached the studio via the Only Raw Records lounge without buying VIP access. The first scripted visit uses a different, rear entrance after the front-door conversation; the front entrance has separately been filmed later in Chapter 3."
       ],
       "links": [
         [
@@ -409,6 +410,14 @@
         [
           "Watson Bay Safehouse · 2D floor plan",
           "https://vice.city/interiors/watson-bay-safehouse/"
+        ],
+        [
+          "AllThingsHow · Recorded route to the recording studio (story walkthrough)",
+          "https://allthings.how/gta-6-jack-of-hearts-second-floor/"
+        ],
+        [
+          "How to Video Game · Both Jack of Hearts entrances on PS5 (story spoilers)",
+          "https://howtovideogame.com/gta-6-get-into-jack-of-hearts/"
         ]
       ]
     }
@@ -569,6 +578,14 @@
     {
       "name": "Ode to Leonida · The Horn diner and its closed door",
       "url": "https://www.odetoleonida.com/wiki/the-horn-cafeteria/"
+    },
+    {
+      "name": "AllThingsHow · Recorded route to the recording studio (story walkthrough)",
+      "url": "https://allthings.how/gta-6-jack-of-hearts-second-floor/"
+    },
+    {
+      "name": "How to Video Game · Both Jack of Hearts entrances on PS5 (story spoilers)",
+      "url": "https://howtovideogame.com/gta-6-get-into-jack-of-hearts/"
     }
   ]
 }
