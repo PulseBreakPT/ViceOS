@@ -91,6 +91,11 @@ def plan(base, upstream, revision, previous=None):
             if candidate["kind"] not in legacy_kinds:
                 out["review"].append({"id": id_, "candidates": [], "reason": "new kind"})
                 continue
+            # Flight layers have a separately reviewed inventory and stable progress IDs.
+            # Hold new identities for editorial review instead of expanding that inventory.
+            if candidate["kind"] in {"basejump", "knife", "parachute"}:
+                out["review"].append({"id": id_, "candidates": [], "reason": "flight inventory review"})
+                continue
             out[key].append(candidate)
             old[id_] = candidate
     apply(base, out)
