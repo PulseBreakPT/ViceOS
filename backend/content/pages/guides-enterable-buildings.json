@@ -325,6 +325,36 @@
       ]
     },
     {
+      "heading": "Use the Oceanarium visitor board separately from the interior plans",
+      "status": "community",
+      "body": [
+        "On Catalan Key, a recorded visit shows a purple Aquarium Map board near the covered visitor entrance. Use it to orient yourself around the park. A separate recorded visit follows the walkway beside the flamingos to the signed Oceanarium building and its viewing windows.",
+        "The external archive has two small, separate one-level plans under the Oceanarium name. They are not the park’s visitor map and do not establish which exhibits or doors will be open. The ViceOS marker is a reference for the overall site."
+      ],
+      "links": [
+        [
+          "ViceOS · Oceanarium area",
+          "/map?pin=landmark-021"
+        ],
+        [
+          "AllThingsHow · Oceanarium visitor board and photographed approach",
+          "https://allthings.how/gta-6-vice-city-oceanarium/"
+        ],
+        [
+          "GTA6maxxing · recorded route to the viewing windows",
+          "https://www.gta6maxxing.com/content/gta-6-aquarium-vice-city-oceanarium"
+        ],
+        [
+          "vice.city · Oceanarium plan, 33 m²",
+          "https://vice.city/interiors/vice-city-oceanarium/"
+        ],
+        [
+          "vice.city · Oceanarium plan, 30 m²",
+          "https://vice.city/interiors/vice-city-oceanarium-2/"
+        ]
+      ]
+    },
+    {
       "heading": "Check what you can actually do inside",
       "status": "community",
       "body": [
@@ -501,6 +531,10 @@
     {
       "name": "vice.city · State Prison plan, 88 m²",
       "url": "https://vice.city/interiors/leonida-state-prison/"
+    },
+    {
+      "name": "AllThingsHow · Oceanarium visitor board and photographed approach",
+      "url": "https://allthings.how/gta-6-vice-city-oceanarium/"
     }
   ]
 }

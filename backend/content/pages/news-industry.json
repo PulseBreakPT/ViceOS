@@ -3,8 +3,27 @@
   "title": "Industry",
   "summary": "Platform announcements and verified availability updates for Grand Theft Auto VI.",
   "status": "official",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "sections": [
+    {
+      "heading": "December 15: GTA VI earns eight New York Game Awards nominations",
+      "status": "official",
+      "body": [
+        "The New York Videogame Critics Circle named Grand Theft Auto VI in six categories: Game of the Year, world, writing, music, lead performance and supporting performance. Two candidates in each acting category bring the total to eight nominations.",
+        "Dylan Rourke (Jason Duval) and Manni L. Perez (Lucia Caminos) are nominated for lead performance. Bobby Moynihan (Cal Hampton) and Stephen Root (Brian Heder) are nominated for supporting performance.",
+        "These are nominations, not wins, and are separate from The Game Awards held in December. The New York ceremony is scheduled for January 19, 2027."
+      ],
+      "links": [
+        [
+          "New York Videogame Critics Circle: official nominees",
+          "https://nygamecritics.com/2026/12/15/awards-all-the-nominees-for-the-16th-new-york-game-awards/"
+        ],
+        [
+          "New York Game Awards: ceremony date",
+          "https://nygamecritics.com/upcoming-events/"
+        ]
+      ]
+    },
     {
       "heading": "December 10: GTA VI wins Game of the Year",
       "status": "official",
@@ -112,6 +131,14 @@
     {
       "name": "The Game Awards: Players’ Voice winner",
       "url": "https://thegameawards.com/brackets/players-voice"
+    },
+    {
+      "name": "New York Videogame Critics Circle · 16th New York Game Awards nominees, December 15, 2026",
+      "url": "https://nygamecritics.com/2026/12/15/awards-all-the-nominees-for-the-16th-new-york-game-awards/"
+    },
+    {
+      "name": "New York Videogame Critics Circle · 16th New York Game Awards ceremony",
+      "url": "https://nygamecritics.com/upcoming-events/"
     }
   ],
   "groups": [],
