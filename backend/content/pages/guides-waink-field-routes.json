@@ -10,7 +10,8 @@
       "status": "community",
       "body": [
         "Use Old Goliath as your landmark stop, then look for Anti Sugar Residence on the curiosity list for the same town. Select each name in its own category before you set a destination.",
-        "After the outing, confirm one change under Landmarks and one under Curiosities. A pin next to another object does not identify which one you scanned. For You WAiNKer! and 100% completion, use the game’s target of 100 distinct WAiNK locations; car scans, AHOL and 1010 murals have separate counters."
+        "After the outing, confirm one change under Landmarks and one under Curiosities. A pin next to another object does not identify which one you scanned. For You WAiNKer! and 100% completion, use the game’s target of 100 distinct WAiNK locations; car scans, AHOL and 1010 murals have separate counters.",
+        "For the Spaceship House curiosity, use its WAiNK pin on Cedar Street in western Ambrosia, not the general landmark listing that has the same name. Frame the rooftop module. The Disastrous Duo (Blue) card is a separate pickup: take the metal ladder beside the deck to the roof, then climb onto the module to find the card near its top. A recorded visit found the door marked OFFICE shut, so use the outside route rather than looking for a way through that door."
       ],
       "links": [
         [
@@ -36,6 +37,22 @@
         [
           "You WAiNKer! · trophy requirements",
           "/track/trophies/you-wainker"
+        ],
+        [
+          "Spaceship House · WAiNK curiosity",
+          "/map?pin=waink-curiosity-012"
+        ],
+        [
+          "Disastrous Duo (Blue) · rooftop card",
+          "/map?pin=card-legends-of-ratface-018"
+        ],
+        [
+          "Ode to Leonida · Ambrosia rooftop approach and WAiNK scan",
+          "https://www.odetoleonida.com/wiki/spaceship-house/"
+        ],
+        [
+          "Disastrous Duo (Blue) · recorded route",
+          "https://www.youtube.com/watch?v=C7G-apzZM04"
         ]
       ]
     },
@@ -181,6 +198,14 @@
     {
       "name": "PowerPyx · WAiNK locations and the 100-scan target",
       "url": "https://www.powerpyx.com/gta-6-all-waink-scan-locations/"
+    },
+    {
+      "name": "Ode to Leonida · Ambrosia rooftop approach and WAiNK scan",
+      "url": "https://www.odetoleonida.com/wiki/spaceship-house/"
+    },
+    {
+      "name": "Disastrous Duo (Blue) · recorded route",
+      "url": "https://www.youtube.com/watch?v=C7G-apzZM04"
     }
   ]
 }

@@ -108,6 +108,7 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn("notes do not identify a garage or save-related cause", visual["body"][1])
         self.assertIn("fixed spot", visual["body"][2])
         self.assertIn("do not say", visual["body"][2])
+        self.assertIn("blurry road textures and shadow artefacts", visual["body"][3])
         prompt_heading = "Separate a missing prompt from a blocked character switch"
         prompt = next(tip for tip in tips if tip["heading"] == prompt_heading)
         self.assertEqual(prompt["status"], "official")
@@ -153,7 +154,7 @@ class TestFieldManual(unittest.TestCase):
         self.assertEqual(sum(url == resume_source for _, url in resume_tip["links"]), 1)
         self.assertIn(resume_source, {source["url"] for source in load(PREFIX + "patch-symptom-checks")["sources"]})
         waink_pins = {
-            "Pair two different scans in Ambrosia": {"waink-landmark-011", "waink-curiosity-014"},
+            "Pair two different scans in Ambrosia": {"waink-landmark-011", "waink-curiosity-014", "waink-curiosity-012"},
             "Treat Bobcat Key as its own stop": {"waink-landmark-026"},
             "Scan the outdoor piece at the Vice Museum of Art": {"waink-sculpture-011"},
             "Keep the Vice City Sign separate from downtown stops": {"waink-landmark-022"},
@@ -175,6 +176,18 @@ class TestFieldManual(unittest.TestCase):
                          key_lento_map_links | {key_lento_dossier})
         self.assertEqual(sum(url == key_lento_source for _, url in key_lento["links"]), 1)
         map_by_id = {row["id"]: row for row in map_rows}
+        ambrosia = next(tip for tip in tips if tip["heading"] == waink_ambrosia)
+        card_pin = "card-legends-of-ratface-018"
+        card_link = "/map?pin=" + card_pin
+        ambrosia_sources = {"https://www.odetoleonida.com/wiki/spaceship-house/", "https://www.youtube.com/watch?v=C7G-apzZM04"}
+        self.assertEqual((map_by_id[card_pin]["kind"], map_by_id[card_pin]["name"]),
+                         ("card", "Legends of Ratface card: Disastrous Duo"))
+        self.assertEqual(locations["waink-curiosity-012"]["name"], "Spaceship House")
+        self.assertIn("separate pickup", ambrosia["body"][2])
+        self.assertEqual({url for _, url in ambrosia["links"] if url.startswith("/map?pin=")},
+                         {"/map?pin=" + pin for pin in waink_pins[waink_ambrosia]} | {card_link})
+        self.assertTrue(ambrosia_sources <= {url for _, url in ambrosia["links"]})
+        self.assertTrue(ambrosia_sources <= {source["url"] for source in load(PREFIX + "waink-field-routes")["sources"]})
         self.assertEqual({pin: (map_by_id[pin]["kind"], map_by_id[pin]["name"])
                           for pin in key_lento_targets}, key_lento_targets)
         self.assertTrue(any(route["path"] == "/garage/vehicles" and route.get("entity") == "vehicles"
@@ -206,9 +219,11 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn("dialogue and effects still work but only songs are silent", report["body"][4])
         self.assertIn("a Store tile opens the wrong page", report["body"][5])
         self.assertIn("not evidence that you lost ownership", report["body"][5])
+        self.assertIn("flash in WAiNK separately from Progress Menu entries", report["body"][6])
         extended = {
-            weather_heading: 3, report_heading: 6, firmware_heading: 3,
-            wildlife_heading: 3, "Heat haze and scenery pop-in are different symptoms": 3,
+            weather_heading: 3, report_heading: 7, firmware_heading: 3,
+            wildlife_heading: 3, "Heat haze and scenery pop-in are different symptoms": 4,
+            waink_ambrosia: 3,
             key_lento_heading: 3,
         }
         for tip in tips:
@@ -220,6 +235,8 @@ class TestFieldManual(unittest.TestCase):
                     self.assertTrue(label)
                     if (tip is autosave and url in autosave_guide_links) or url in debug_targets.get(tip["heading"], set()):
                         self.assertTrue(any(route["path"] == url for route in ROUTES))
+                        continue
+                    if tip is ambrosia and url in ambrosia_sources | {card_link}:
                         continue
                     if tip["heading"] in waink_pins and url.startswith("/map?pin="):
                         pin = url.removeprefix("/map?pin=")

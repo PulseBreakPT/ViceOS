@@ -458,6 +458,15 @@
             "text": "GTA Town documents graphic T-shirts, cropped tops and sweatshirts as well as track trousers. Start with the top when building an outfit here; the shop is a different proposition from a formalwear stop such as Nola, even when both sit in the clothing filter."
           }
         ]
+      },
+      {
+        "title": "Use the changing room for clothes you already own",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "At Urban Legendz in Crosstown, look for the teal curtain toward the back of the shop. The recorded PS5 visit shows the Changing Room prompt opening the character’s wardrobe, separate from the rails used to browse stock. Use it to change into items you already own without going back to a safehouse."
+          }
+        ]
       }
     ],
     "sources": [
@@ -472,6 +481,10 @@
       {
         "name": "Grand Theft Guides: streetwear store coverage",
         "url": "https://www.youtube.com/watch?v=MT8uMnuHBvA"
+      },
+      {
+        "name": "AllThingsHow · Urban Legendz changing-room gameplay",
+        "url": "https://allthings.how/gta-6-how-to-change-clothes-wardrobe/"
       }
     ]
   }
