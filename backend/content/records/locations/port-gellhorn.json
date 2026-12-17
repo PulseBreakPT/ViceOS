@@ -50,6 +50,33 @@
       ]
     },
     {
+      "title": "Two trailer pickups in different parts of Port Gellhorn",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For Swallow (Purple), card 16 in The Legends of Ratface, look for the red waterfront trailer with a large satellite dish and covered porch at Lost Vista, on the west side of Port Gellhorn. Inside, check the cassette rack above the desk for the Collectible Card prompt. This is a separate pickup from the chair on the water tower.",
+          "claim_source": {
+            "name": "Sunset Guides · Swallow (Purple) pickup",
+            "url": "https://sunsetguides.com/gta-6/guides/find-swallow-purple-card/",
+            "locus": "Recorded Lost Vista trailer approach, cassette rack and Purple card",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        },
+        {
+          "t": "p",
+          "text": "For General Surgeon (Pink), card 5 in ED Comics Universe, go to the south side of Port Gellhorn instead. Look inside the mobile home behind the Dirt Merchants workshop and check the fridge. The Lost Vista cassette rack and the fridge near Dirt Merchants hold different cards in different sets.",
+          "claim_source": {
+            "name": "PowerPyx · ED Comics Universe card locations",
+            "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+            "locus": "Card 5, General Surgeon (Pink), on the fridge in the trailer behind Dirt Merchants",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
+    },
+    {
       "title": "Related in ViceOS",
       "blocks": [
         {
@@ -107,6 +134,46 @@
     {
       "name": "PowerPyx · ED Comics Universe card locations",
       "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/"
+    },
+    {
+      "name": "Sunset Guides · Swallow (Purple) pickup",
+      "url": "https://sunsetguides.com/gta-6/guides/find-swallow-purple-card/",
+      "locus": "Recorded Lost Vista trailer approach, cassette rack and Purple card",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "PowerPyx · The Legends of Ratface locations",
+      "url": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+      "locus": "Card 16: Swallow (Purple), western Port Gellhorn trailer",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "GTA Jim · Swallow (Purple) community map record",
+      "url": "https://gtajim.com/locations/place/card-legends-of-ratface-003/",
+      "locus": "Card 16, western Port Gellhorn and cassette rack",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "ViceOS · Swallow (Purple) pickup marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=card-legends-of-ratface-003"
+    },
+    {
+      "name": "GTA Jim · General Surgeon (Pink) community map record",
+      "url": "https://gtajim.com/locations/place/collectible-card-104/",
+      "locus": "Card 5, trailer fridge by Dirt Merchants",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "Filmed pickup · General Surgeon (Pink)",
+      "url": "https://www.youtube.com/watch?v=xsl6Tknc5PI"
+    },
+    {
+      "name": "ViceOS · General Surgeon (Pink) pickup marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=collectible-card-104"
     }
   ]
 }
