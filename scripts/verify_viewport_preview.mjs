@@ -1,5 +1,6 @@
 import { readFile, stat, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import { isDeepStrictEqual } from "node:util";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -23,8 +24,6 @@ const four=(r)=>{
 const good=r=>r.passed===true&&r.failed===0&&Array.isArray(r.results)&&r.results.length===r.checks&&
   r.checks===r.expectedChecks&&r.results.every(x=>x.passed===true&&typeof x.sample==="boolean"&&
     typeof x.path==="string"&&x.path.startsWith("/")&&Array.isArray(x.issues)&&!x.issues.length);
-const scalarMatches=(a,b)=>a&&b&&Object.keys(a).length===Object.keys(b).length&&
-  Object.keys(a).every(k=>Object.hasOwn(b,k)&&a[k]===b[k]);
 
 export function verify(baseline, fragments, identity) {
   must(hex(identity.sha,40)&&hex(identity.digest,64),"Invalid build identity");
@@ -50,7 +49,7 @@ export function verify(baseline, fragments, identity) {
     png(r,vs,name==="tv-4k");
     for(const gate of ["controls","navigation"]){
       must(r[gate]?.length===vs.length&&new Set(r[gate].map(x=>x.viewport)).size===vs.length,"Shard gate list mismatch");
-      for(const row of r[gate])must(vs.includes(row.viewport)&&scalarMatches(row,baseline[gate].find(i=>i.viewport===row.viewport)),"Shard gate values differ");
+      for(const row of r[gate])must(vs.includes(row.viewport)&&isDeepStrictEqual(row,baseline[gate].find(i=>i.viewport===row.viewport)),`Shard ${name} ${gate} values differ for ${row.viewport}`);
     }
     for(const row of r.results)must(vs.includes(row.viewport)&&keys.delete(key(row)),"Missing, repeated or altered target");
   }

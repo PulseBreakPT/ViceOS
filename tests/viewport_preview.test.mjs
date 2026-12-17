@@ -18,6 +18,7 @@ function fixture(){
   })));
   const navigation=viewports.map(viewport=>({viewport,passed:true,menuLinks:175,indexLinks:175}));
   const controls=viewports.map(viewport=>({viewport,passed:true,storySpoilersStillGated:true,
+    ...(["desktop","mobile"].includes(viewport)?{recordShardLocalGzipBytes:{total:42}}:{}),
     ...(viewport==="desktop"?{aholBlistaPickupSpoilerGated:true}:{})}));
   const baseline={identity,checks:1512,expectedChecks:1512,failed:0,passed:true,registeredRoutes:175,
     representativeSlugs:41,results:screens,preview4k:four,navigation,controls,proofs:proofs(viewports,true)};
@@ -42,6 +43,8 @@ const mutants={
   "wrong sample flag":d=>d[0].results[0].sample=true,
   "capture removed":d=>delete d[0].proofs[Object.keys(d[0].proofs)[0]],
   "malformed evidence hash":d=>d[0].proofs[Object.keys(d[0].proofs)[0]]="wrong",
+  "changed nested control":d=>d[0].controls.find(x=>x.viewport==="desktop").recordShardLocalGzipBytes.total++,
+  "missing nested control":d=>delete d[0].controls.find(x=>x.viewport==="desktop").recordShardLocalGzipBytes.total,
   "control failure":d=>d[0].controls[0].passed=false,
   "issue disguised as success":d=>d[2].results[0].issues=["render failure"],
 };
