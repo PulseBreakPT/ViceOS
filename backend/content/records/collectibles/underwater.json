@@ -141,6 +141,37 @@
           }
         }
       ]
+    },
+    {
+      "title": "Two Kenton stops that do not add a discovery",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Belpoint Strait and Bobcat Dive Site contain Kenton treasures but do not add entries to Underwater Discoveries. If the discovery count stays the same after either dive, check Progress > Collections > Kenton’s Treasures. To work towards the 33 discoveries, switch to Exploration and visit an unlogged discovery site.",
+          "claim_source": {
+            "name": "Push Square · Underwater Discoveries and Kenton’s Treasures",
+            "url": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+            "locus": "Belpoint Strait and Bobcat Dive Site descriptions and what counts towards Underwater Discoveries",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Belpoint Strait: Kenton dive site",
+              "map_pin": "shipwreck-007"
+            },
+            {
+              "title": "Bobcat Dive Site: Kenton dive site",
+              "map_pin": "shipwreck-003"
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -185,6 +216,13 @@
       "locus": "Oxygen while wearing scuba gear",
       "checked": "2026-12-13",
       "status": "official"
+    },
+    {
+      "name": "Push Square · Underwater Discoveries and Kenton’s Treasures",
+      "url": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+      "locus": "Belpoint Strait and Bobcat Dive Site descriptions and what counts towards Underwater Discoveries",
+      "checked": "2026-12-17",
+      "status": "community"
     }
   ]
 }

@@ -393,6 +393,10 @@ async function auditPublishedEditorialViews(page, base) {
   if(!(await edition.getByText(/December 8 patch fixed in-game Store tiles/i).isVisible())){
     throw Error("Edition buyer guide does not distinguish the November and December fixes");
   }
+  const xboxLaunchOffer=edition.getByRole("article").filter({has:page.getByRole("heading",{name:"GTA+ launch month on Xbox",exact:true})});
+  if(!(await xboxLaunchOffer.getByText(/one redemption per platform account.*does not grant another included month/i).isVisible())){
+    throw Error("Edition buyer guide is missing the one-time GTA+ redemption and refund rule");
+  }
   await page.goto(base+"#/music",options);
   const stations=page.getByTestId("music-station-tracks");
   const fold=stations.getByText("Browse the seven stations",{exact:true});
