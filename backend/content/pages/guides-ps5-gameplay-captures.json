@@ -24,12 +24,17 @@
       "status": "official",
       "body": [
         "For a race replay or a comparison between two settings, begin a new recording before the activity starts. Stop it after the result screen instead of trusting the rolling recent buffer to keep your entire attempt.",
-        "Play back the start and finish in Media Gallery before clearing old takes. Sony lists a maximum recording length of an hour."
+        "Play back the start and finish in Media Gallery before clearing old takes. Sony lists a maximum recording length of an hour.",
+        "Before recording a GTA VI clip you plan to share, check Settings > Captures and Broadcasts > Captures > Video Clip Format on PS5. Review the options for microphone audio and party voice chat separately. Leave out any voices you do not want in the clip, and ask the other players before including theirs. Play a short test in Media Gallery before sharing; GTA VI’s Mute Licensed Music setting does not control what the PS5 records from voice chat."
       ],
       "links": [
         [
           "PlayStation · PS5 Create menu",
           "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/"
+        ],
+        [
+          "PlayStation Portugal · PS5 clip audio sharing settings",
+          "https://www.playstation.com/pt-pt/support/games/capture-ps5-gameplay-screenshots/"
         ]
       ]
     },
@@ -114,6 +119,10 @@
     {
       "name": "PlayStation · FAT/exFAT capture storage",
       "url": "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/"
+    },
+    {
+      "name": "PlayStation Portugal · PS5 clip audio sharing settings",
+      "url": "https://www.playstation.com/pt-pt/support/games/capture-ps5-gameplay-screenshots/"
     }
   ]
 }

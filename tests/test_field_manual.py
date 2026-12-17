@@ -261,7 +261,56 @@ class TestFieldManual(unittest.TestCase):
         mobile_source = "https://www.playstation.com/pt-pt/support/games/ps4-remote-play-connection-troubleshooting/"
         self.assertEqual(sum(url == mobile_source for _, url in mobile_tip["links"]), 1)
         self.assertIn(mobile_source, {source["url"] for source in load(PREFIX + "ps5-remote-play")["sources"]})
+        capture_heading = "Start a deliberate recording before an activity"
+        capture = next(tip for tip in tips if tip["heading"] == capture_heading)
+        self.assertIn("Video Clip Format", capture["body"][2])
+        self.assertIn("microphone audio and party voice chat separately", capture["body"][2])
+        self.assertIn("ask the other players", capture["body"][2])
+        self.assertIn("Play a short test in Media Gallery", capture["body"][2])
+        capture_source = "https://www.playstation.com/pt-pt/support/games/capture-ps5-gameplay-screenshots/"
+        self.assertIn(capture_source, {url for _, url in capture["links"]})
+        self.assertIn(capture_source, {source["url"] for source in load(PREFIX + "ps5-gameplay-captures")["sources"]})
+
+        bmx_heading = "Collect time before farming air in Hamlet"
+        boone_heading = "Carry speed onto Boone’s second lap"
+        kalaga_race_heading = "Restart the Kalaga descent after a costly fall"
+        race_targets = {
+            bmx_heading: ("race-050", "Hamlet - BMX Stunt Run"),
+            boone_heading: ("race-051", "Boone Speedway - Speedway Trial"),
+            kalaga_race_heading: ("race-001", "Mount Kalaga - Cycling Trial"),
+        }
+        race_transcripts = {
+            bmx_heading: "https://everget.net/en/posts/gta-6-hamlet-bmx-stunt-run-start-and-gold-medal-guide/",
+            kalaga_race_heading: "https://getvicekeys.com/guides/gta-6-mount-kalaga-cycling-trial",
+        }
+        for heading, (pin, name) in race_targets.items():
+            row = map_by_id[pin]
+            self.assertEqual((row["kind"], row["name"]), ("race", name))
+            tip = next(tip for tip in tips if tip["heading"] == heading)
+            self.assertEqual({url for _, url in tip["links"] if url.startswith("/")}, {"/map?pin=" + pin})
+            if heading in race_transcripts:
+                self.assertIn(race_transcripts[heading], {url for _, url in tip["links"]})
+        bmx = next(tip for tip in tips if tip["heading"] == bmx_heading)
+        self.assertIn("3,000 points before the timer expires", bmx["body"][2])
+        self.assertIn("not the larger Boone Speedway", bmx["body"][2])
+        kalaga_race = next(tip for tip in tips if tip["heading"] == kalaga_race_heading)
+        self.assertIn("wide pink finish panel", kalaga_race["body"][2])
+        self.assertIn("1:05.000 gold target", kalaga_race["body"][2])
+        race_sources = {source["url"] for source in load(PREFIX + "race-medal-workshop")["sources"]}
+        self.assertTrue(set(race_transcripts.values()).issubset(race_sources))
+
+        settings = load(PREFIX + "best-settings")
+        hdr = next(tip for tip in settings["sections"] if tip["heading"] == "Check what the Xbox detects before adjusting HDR")
+        self.assertEqual(hdr["status"], "official")
+        self.assertIn("4K TV details", hdr["body"][0])
+        self.assertIn("If the console detects HDR", hdr["body"][1])
+        self.assertIn("Calibrate HDR for Games", hdr["body"][1])
+        self.assertTrue({url for _, url in hdr["links"]}.issubset({source["url"] for source in settings["sources"]}))
+
         extended = {
+            capture_heading: 3,
+            bmx_heading: 3,
+            kalaga_race_heading: 3,
             mobile_heading: 4,
             birds_heading: 3,
             portal_heading: 3,
@@ -293,6 +342,11 @@ class TestFieldManual(unittest.TestCase):
                     if tip is key_lento and url in key_lento_map_links | {key_lento_dossier, key_lento_source}:
                         continue
                     if (tip["heading"], url) in {(resume_heading, resume_source), (weather_heading, weather_source), (kalaga_heading, kalaga_video), (birds_heading, perched_source)}:
+                        continue
+                    race = race_targets.get(tip["heading"])
+                    if race and url == "/map?pin=" + race[0]:
+                        continue
+                    if url == race_transcripts.get(tip["heading"]):
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")

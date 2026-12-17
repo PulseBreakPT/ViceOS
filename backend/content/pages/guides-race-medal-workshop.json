@@ -24,12 +24,21 @@
       "status": "community",
       "body": [
         "Hamlet’s BMX run rewards airtime, not finishing first. Take the pink rings early to extend the attempt, then return to the start-area ramps where you can repeat a reliable jump.",
-        "Watch the score gain after each landing instead of spending the rest of the clock travelling farther from the ramps."
+        "Watch the score gain after each landing instead of spending the rest of the clock travelling farther from the ramps.",
+        "For gold, aim for 3,000 points before the timer expires. The BMX start is at the east edge of the small bike park north of Hamlet’s blue basins; look for the open-sided shelter and wooden ramps, not the larger Boone Speedway. The photographed run shows the score and clock together at lower right. After the run ends, check the medal on the challenge card rather than treating a promising mid-run score as the final result."
       ],
       "links": [
         [
           "PowerPyx · Medal runs and footage",
           "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+        ],
+        [
+          "EverGet · photographed Hamlet start, ramps and score display",
+          "https://everget.net/en/posts/gta-6-hamlet-bmx-stunt-run-start-and-gold-medal-guide/"
+        ],
+        [
+          "ViceOS · Hamlet BMX Stunt Run",
+          "/map?pin=race-050"
         ]
       ]
     },
@@ -44,6 +53,10 @@
         [
           "PowerPyx · Medal runs and footage",
           "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+        ],
+        [
+          "ViceOS · Boone Speedway Trial",
+          "/map?pin=race-051"
         ]
       ]
     },
@@ -52,12 +65,21 @@
       "status": "community",
       "body": [
         "Read the bicycle control prompt and use one of the bikes offered at the Kalaga Cycling Trial. If a collision wipes out your momentum early, use the trial restart rather than turning a broken attempt into a long practice run.",
-        "Confirm the new trial timer has restarted and try the same downhill line before changing equipment."
+        "Confirm the new trial timer has restarted and try the same downhill line before changing equipment.",
+        "On the descent, use the upright pink markers to stay on the dirt course when rocks and railings fill the camera. Near the lower road, aim for the wide pink finish panel rather than simply reaching the road. Compare the finish time with the displayed 1:05.000 gold target and check that the result actually says Gold before leaving the trial."
       ],
       "links": [
         [
           "PowerPyx · Medal runs and footage",
           "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+        ],
+        [
+          "Vice Keys · Kalaga markers, gold target and filmed finish",
+          "https://getvicekeys.com/guides/gta-6-mount-kalaga-cycling-trial"
+        ],
+        [
+          "ViceOS · Mount Kalaga Cycling Trial start",
+          "/map?pin=race-001"
         ]
       ]
     },
@@ -94,6 +116,14 @@
     {
       "name": "PowerPyx · Medal runs and footage",
       "url": "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+    },
+    {
+      "name": "EverGet · photographed Hamlet start, ramps and score display",
+      "url": "https://everget.net/en/posts/gta-6-hamlet-bmx-stunt-run-start-and-gold-medal-guide/"
+    },
+    {
+      "name": "Vice Keys · Kalaga markers, gold target and filmed finish",
+      "url": "https://getvicekeys.com/guides/gta-6-mount-kalaga-cycling-trial"
     }
   ]
 }
