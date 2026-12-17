@@ -62,6 +62,37 @@
           }
         }
       ]
+    },
+    {
+      "title": "Read 11:59 at the woodland lookout",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For 11:59 Survivalist Culture, follow the marker into the woods east of Kalaga Reservoir, near Dawson Dam. Climb the ladder to the raised lookout platform and examine the publication. If you have already read the Eager Beaver Express copy in Port Gellhorn, this is another copy of the same title, not a second read towards 100%.",
+          "claim_source": {
+            "name": "Push Square · Photographed Kalaga lookout pickup",
+            "url": "https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations",
+            "locus": "11:59 Survivalist Culture Location",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "11:59 · lookout east of Kalaga Reservoir",
+              "map_pin": "magazine-002"
+            },
+            {
+              "title": "11:59 · Eager Beaver Express, Port Gellhorn",
+              "map_pin": "magazine-037"
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -105,6 +136,13 @@
     {
       "name": "ViceOS · Lawton Co. Paper Mill scan marker",
       "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-003"
+    },
+    {
+      "name": "Push Square · Photographed Kalaga lookout pickup",
+      "url": "https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations",
+      "locus": "11:59 Survivalist Culture Location",
+      "checked": "2026-12-17",
+      "status": "reported"
     }
   ]
 }

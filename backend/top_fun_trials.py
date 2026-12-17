@@ -67,7 +67,7 @@ def add_top_fun_editorial(dossiers):
         {"t": "p", "text": "Each stand offers three courses. Beat par on the first two to open the third; its displayed par is optional for 100%. The trials appear under Activities → Top Fun Drones on the in-game map. Dalton Island is the exception when travelling between stands: the documented route requires a boat or aircraft rather than a taxi.", "claim_source": source},
         {"t": "list", "track": False, "items": [
             {"title": v["venue"], "text": " · ".join(f"{i+1}. {t['name']} ({t['par']})" for i, t in enumerate(v["courses"])),
-             "claim_source": evidence(v["courses"][0])} for v in venues
+             "map_pin": v["courses"][0]["id"], "claim_source": evidence(v["courses"][0])} for v in venues
         ]},
     ])
     add("trophies/top-fun", "One win at each stand", [

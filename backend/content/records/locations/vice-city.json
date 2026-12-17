@@ -55,6 +55,20 @@
             "checked": "2026-12-17",
             "status": "community"
           }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Passion B.C. · Little Cuba motel",
+              "map_pin": "magazine-097"
+            },
+            {
+              "title": "Vermin Vigilante · Ron Stop’n’Snack rack",
+              "map_pin": "magazine-160"
+            }
+          ]
         }
       ]
     },
@@ -104,14 +118,6 @@
       "locus": "Open GTA 6 Map magazine-160, inside Little Cuba Ron Stop’n’Snack",
       "checked": "2026-12-17",
       "status": "community"
-    },
-    {
-      "name": "ViceOS · Passion B.C. motel marker",
-      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=magazine-097"
-    },
-    {
-      "name": "ViceOS · Ratface comic rack marker",
-      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=magazine-160"
     }
   ]
 }

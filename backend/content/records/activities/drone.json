@@ -48,12 +48,12 @@
       ]
     },
     {
-      "title": "Two starting points for Top Fun Drones",
+      "title": "Find the van before choosing a trial",
       "spoiler": false,
       "blocks": [
         {
           "t": "p",
-          "text": "Look for the Top Fun van rather than separate start points for each trial. In Watson Bay, the van and tent are beside the RC track on the east side of town. The map links below lead to the first trial in each local set.",
+          "text": "Look for the Top Fun van rather than separate start points for each trial. In Watson Bay, the van and tent are beside the RC track on the east side of town. Use the venue list below to open the first trial at any of the 14 stops.",
           "claim_source": {
             "name": "All Things How · Watson Bay Top Fun van walkthrough",
             "url": "https://allthings.how/gta-6-top-fun-drones-locations/",
@@ -61,20 +61,6 @@
             "checked": "2026-12-17",
             "status": "reported"
           }
-        },
-        {
-          "t": "list",
-          "track": false,
-          "items": [
-            {
-              "title": "Watson Bay: Leonida RC Raceway",
-              "map_pin": "drone-race-039"
-            },
-            {
-              "title": "Hamlet: Deep Roots",
-              "map_pin": "drone-race-040"
-            }
-          ]
         }
       ]
     }

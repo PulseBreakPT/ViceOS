@@ -79,6 +79,37 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Read two titles at the Key Lento 247",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Check the magazine rack at the 247 Supermarket on Sunbelt Highway in Key Lento for RX Men and Off the Hook. The two markers below label different publications on the same rack, not two shops or two visits. Read each title you still need.",
+          "claim_source": {
+            "name": "100% Guides · Key Lento supermarket rack",
+            "url": "https://www.100pguides.com/guides/gta-6-all-books-comics-magazines-book-swaps",
+            "locus": "Key Lento photograph of RX Men and Off the Hook on the same rack",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "RX Men · Key Lento 247 rack",
+              "map_pin": "magazine-043"
+            },
+            {
+              "title": "Off the Hook · same Key Lento rack",
+              "map_pin": "magazine-068"
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -134,6 +165,13 @@
     {
       "name": "ViceOS · Bobcat Key Experimental Home marker",
       "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=waink-landmark-026"
+    },
+    {
+      "name": "100% Guides · Key Lento supermarket rack",
+      "url": "https://www.100pguides.com/guides/gta-6-all-books-comics-magazines-book-swaps",
+      "locus": "Key Lento photograph of RX Men and Off the Hook on the same rack",
+      "checked": "2026-12-17",
+      "status": "reported"
     }
   ]
 }
