@@ -101,3 +101,20 @@ class OpenMapSyncTests(unittest.TestCase):
         for group in ("shop","x-clothing-pickups"):
             self.assertEqual(next(k["count"] for k in kinds if k["key"]==group),
                              sum(p["kind"]==group for p in pins))
+
+class OpenMapWorkflowBoundaryTests(unittest.TestCase):
+    def test_scheduled_review_uses_read_only_deduplicated_artifacts(self):
+        workflow = (Path(__file__).resolve().parents[1] / ".github/workflows/open-map-sync.yml").read_text(encoding="utf-8")
+        self.assertIn("cron: '7,37 * * * *'", workflow)
+        self.assertIn("permissions:\n  contents: read\n  actions: read\n", workflow)
+        self.assertIn("persist-credentials: false", workflow)
+        self.assertNotIn("pull-requests: write", workflow)
+        self.assertNotIn("contents: write", workflow)
+        self.assertNotIn("git push", workflow)
+        self.assertNotIn("gh pr", workflow)
+        self.assertLess(workflow.index("check_display_candidate.py"), workflow.index("gh api --method GET"))
+        self.assertIn('HEAD:backend/data/open_map_sync.json', workflow)
+        self.assertIn('select(.expired == false)', workflow)
+        self.assertIn('if-no-files-found: error', workflow)
+        self.assertIn('overlay-git-blob.txt', workflow)
+
