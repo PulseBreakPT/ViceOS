@@ -37,6 +37,64 @@ AIMING_FIX_NOTES = {
 }
 
 
+MINI_GOLF_FIELD_SOURCES = (
+    {'name': 'All Things How · photographed King Gator mini-golf prompts',
+     'url': 'https://allthings.how/gta-6-mini-golf-how-to-play/',
+     'locus': 'PS5 tee options, sixth-shot prompt and out-of-bounds penalty',
+     'checked': '2026-12-17',
+     'status': 'reported'},
+    {'name': 'GTA Vice Guides · photographed King Gator clerk and reward',
+     'url': 'https://www.gtaviceguides.com/guides/gta-6-king-gator-adventure-golf/',
+     'locus': 'King Gator booth cap and round-completion condition',
+     'status': 'reported',
+     'checked': '2026-12-17'},
+    {'name': 'GTASIX · Dino Golf hole names transcribed from PS5 Pro footage',
+     'url': 'https://gtasix.org/en/walkthrough/golf-and-mini-golf/'},
+)
+
+MINI_GOLF_FIELD_BLOCKS = (
+    {'t': 'p',
+     'text': 'At the King Gator tee on PS5, use Hole Camera (R3 on the documented layout) to see the cup and '
+             'obstacles from above. Before the first shot, Place Ball lets you choose among three starting spots '
+             'on the tee pad. Compare the angle from each spot before aiming; it is not a way to move the ball '
+             'back after a missed putt.',
+     'claim_source': {'name': 'All Things How · photographed King Gator mini-golf prompts',
+                      'url': 'https://allthings.how/gta-6-mini-golf-how-to-play/',
+                      'locus': 'PS5 tee options, sixth-shot prompt and out-of-bounds penalty',
+                      'checked': '2026-12-17',
+                      'status': 'reported'}},
+    {'t': 'p',
+     'text': 'Watch the scorecard as well as the cup. A ball out of bounds adds one stroke in the documented '
+             'King Gator round. At the six-shot limit, the game can send you to the next tee without the ball '
+             'going in. Moving to the next hole is not proof of a successful putt.',
+     'claim_source': {'name': 'All Things How · photographed King Gator mini-golf prompts',
+                      'url': 'https://allthings.how/gta-6-mini-golf-how-to-play/',
+                      'locus': 'PS5 tee options, sixth-shot prompt and out-of-bounds penalty',
+                      'checked': '2026-12-17',
+                      'status': 'reported'}},
+    {'t': 'p',
+     'text': 'Finish a round at King Gator, then go back to the same entrance booth where you paid. Look for the '
+             'King Gator Cap item prompt there, not the separate club-return window. The item card lists the cap '
+             'as free once a mini-golf game is complete. On the documented PS5 screen, Buy keeps it and Buy & '
+             'Wear equips it immediately.',
+     'claim_source': {'name': 'All Things How · photographed King Gator reward counter',
+                      'url': 'https://allthings.how/gta-6-mini-golf-how-to-play/',
+                      'locus': 'Entrance booth cap prompt and item card after a round; separate club-return '
+                               'counter',
+                      'checked': '2026-12-17',
+                      'status': 'reported'}},
+    {'t': 'p',
+     'text': 'At Dino Golf, the fourth hole is Scaly Slalom. Look for that label in the Sports progress list if '
+             'you need to match it to the tee; it sits between Triceratops Turn and Bronto Buster in the list.',
+     'claim_source': {'name': 'GTASIX · Dino Golf hole names transcribed from PS5 Pro footage',
+                      'url': 'https://gtasix.org/en/walkthrough/golf-and-mini-golf/',
+                      'locus': 'Dino Golf named tee banners, holes 3 to 5; separately corroborated by the LMI '
+                               'Sports progress list',
+                      'checked': '2026-12-17',
+                      'status': 'reported'}},
+)
+
+
 def mini_golf_links(*keys):
     return {"t": "list", "track": False, "items": [
         {"title": MINI_GOLF_COURSES[key][0], "map_pin": MINI_GOLF_COURSES[key][1]}
@@ -121,6 +179,9 @@ def append_sports_notes(dossiers):
                 {"title": "Open the Dino Golf Cap clothing pickup", "map_pin": "clothing-pickups-013"},
                 {"title": "Open the separate Dino Golf course", "map_pin": "mini-golf-001"},
             ]})
+        if key == "guides/completion-reference-mini-golf":
+            extra.extend(MINI_GOLF_FIELD_SOURCES)
+            blocks.extend(MINI_GOLF_FIELD_BLOCKS)
         section = {"title": title, "spoiler": False, "blocks": blocks}
         old = [s for s in doc["sections"] if s.get("title") == title]
         if old == [section]:

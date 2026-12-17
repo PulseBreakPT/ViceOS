@@ -56,12 +56,18 @@
       "status": "official",
       "body": [
         "If you want to play away from Wi-Fi, enable mobile data inside the Remote Play app first. Test briefly before a long drive in Leonida, since the connection and data charge depend on your carrier and plan.",
-        "If the stream works on Wi-Fi but not on data, check the app permission and carrier support before resetting console settings."
+        "If the stream works on Wi-Fi but not on data, check the app permission and carrier support before resetting console settings.",
+        "On the phone, open Settings > NAT Type in the PS Remote Play app while connected to the network that fails. Sony says that a missing NAT type or Type 3 can prevent Remote Play from connecting, even if a speed test looks fine. This is a connection check, not a diagnosis of a GTA VI crash.",
+        "Try another permitted Wi-Fi network or mobile data if your plan allows it. If Remote Play connects there but still fails on the original network, tell your internet provider or mobile carrier which connection failed and what NAT type the app showed. A reported NAT type is a clue, not proof of the cause."
       ],
       "links": [
         [
           "PlayStation · Remote Play on mobile",
           "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/"
+        ],
+        [
+          "PlayStation Portugal · Troubleshoot Remote Play connections",
+          "https://www.playstation.com/pt-pt/support/games/ps4-remote-play-connection-troubleshooting/"
         ]
       ]
     },
@@ -151,6 +157,10 @@
     {
       "name": "PlayStation Support · Remote Play on Android TV",
       "url": "https://www.playstation.com/pt-pt/support/games/remote-play-android-tv/"
+    },
+    {
+      "name": "PlayStation Portugal · Troubleshoot Remote Play connections",
+      "url": "https://www.playstation.com/pt-pt/support/games/ps4-remote-play-connection-troubleshooting/"
     }
   ]
 }
