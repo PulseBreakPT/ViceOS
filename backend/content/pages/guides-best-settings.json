@@ -187,6 +187,20 @@
       ]
     },
     {
+      "heading": "Find the missing brightness slider on PS5",
+      "status": "community",
+      "body": [
+        "In GTA VI on PS5, open Settings > Display. With HDR enabled, the game shows HDR Calibration instead of Brightness Calibration. To keep HDR, use the HDR controls; to compare with the regular brightness slider, turn HDR off in the game and confirm the prompt. Turn it back on in the same menu if you prefer the HDR picture.",
+        "Compare the same scene on your own display. Brightness Reduction is a separate comfort filter, not the slider that replaces HDR Calibration."
+      ],
+      "links": [
+        [
+          "All Things How · PS5 Display menu screenshots",
+          "https://allthings.how/gta-6-brightness-setting/"
+        ]
+      ]
+    },
+    {
       "heading": "Separate console graphics from comfort settings",
       "status": "official",
       "body": [

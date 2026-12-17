@@ -10,7 +10,8 @@
       "status": "official",
       "body": [
         "The UI tab separates readability from the controls themselves. Check Scaling and Readability for text and HUD size, Navigation for map guidance, and Player and Vehicle Status or the notification categories for items you want to keep visible.",
-        "Rockstar lists separate adjustments for minimap size and for markers on the map, minimap and world. Change one at a time so you can tell which option solved the problem."
+        "Rockstar lists separate adjustments for minimap size and for markers on the map, minimap and world. Change one at a time so you can tell which option solved the problem.",
+        "If you prefer metres and a 24-hour clock, scroll to Units of Measurement in Settings > UI. Distance, Weight, Temperature and Clock Format are separate controls. For example, switch Distance to Metric for waypoint distances without changing how the clock is displayed. The PS5 walkthrough shows the waypoint distance changing to metres."
       ],
       "links": [
         [
@@ -20,6 +21,10 @@
         [
           "Rockstar Support: accessibility options",
           "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+        ],
+        [
+          "ViceManual · PS5 units and waypoint example",
+          "https://vicemanual.com/gta-6-how-to/change-units"
         ]
       ]
     },
@@ -129,6 +134,10 @@
     {
       "name": "Rockstar Support · November 30 progress fixes",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "ViceManual · Units of Measurement on PS5",
+      "url": "https://vicemanual.com/gta-6-how-to/change-units"
     }
   ]
 }
