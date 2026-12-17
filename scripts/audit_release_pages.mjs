@@ -13,8 +13,12 @@ import { resolve, sep, dirname } from "node:path";
 import { createRequire } from "node:module";
 import { performance } from "node:perf_hooks";
 
-const [buildArg, reportArg, playwrightModule, apiOrigin] = process.argv.slice(2);
-if(!buildArg||!reportArg||!playwrightModule)throw new Error("Usage: node audit_release_pages.mjs BUILD REPORT PLAYWRIGHT_MODULE [API_ORIGIN]");
+const [buildArg, reportArg, playwrightModule, fourth, ...rest] = process.argv.slice(2);
+if(!buildArg||!reportArg||!playwrightModule||rest.length)throw new Error("Usage: node audit_release_pages.mjs BUILD REPORT PLAYWRIGHT_MODULE [API_ORIGIN | --preview-shard=NAME]");
+const previewShard=fourth?.startsWith("--preview-shard=")?fourth.slice("--preview-shard=".length):null;
+if(fourth?.startsWith("--")&&previewShard===null)throw new Error("Unknown audit flag");
+if(previewShard!==null&&process.env.VICEOS_COMPARE_PREVIEW_ONLY!=="1")throw new Error("Preview shard requires explicit preview-only environment");
+const apiOrigin=previewShard===null?fourth:undefined;
 const build=resolve(buildArg), report=resolve(reportArg);
 const recordShardPreview=process.env.REACT_APP_RECORD_SHARDS ? JSON.parse(process.env.REACT_APP_RECORD_SHARDS) : null;
 const {chromium}=createRequire(import.meta.url)(resolve(playwrightModule));
@@ -231,7 +235,7 @@ async function auditHomeVisuals(page) {
   }
 }
 
-const viewports=[
+const fullViewports=[
   {name:"mobile-small",width:320,height:640,hasTouch:true},
   {name:"mobile",width:390,height:844,hasTouch:true},
   {name:"mobile-landscape",width:844,height:390,hasTouch:true},
@@ -240,6 +244,13 @@ const viewports=[
   {name:"tv-1080p",width:1920,height:1080,hasTouch:true,tv:true},
   {name:"tv-4k",width:3840,height:2160,hasTouch:true,tv:true}
 ];
+const previewGroups={
+  "tablet-desktop":["tablet","desktop"],"landscape-mobile":["mobile-landscape","mobile"],
+  "tv-small":["tv-1080p","mobile-small"],"tv-4k":["tv-4k"],
+};
+if(previewShard!==null&&!Object.hasOwn(previewGroups,previewShard))throw new Error("Unknown preview shard");
+const viewports=previewShard===null?fullViewports:fullViewports.filter(v=>previewGroups[previewShard].includes(v.name));
+const compare4k=previewShard===null?process.env.VICEOS_COMPARE_4K_RENDERER==="1":previewShard==="tv-4k";
 const previewRoutes=new Set(["/","/guides","/map","/garage/compare","/more/characters","/track"]);
 // Only serialize preview capture; route and control assertions stay unchanged.
 let previewQueue=Promise.resolve();
@@ -588,7 +599,7 @@ try{
     }
     await context.close();
   }));
-  if(process.env.VICEOS_COMPARE_4K_RENDERER==="1"){
+  if(compare4k){
     await browser.close();
     browser=null;
     try{preview4k=await compareGuides4kRenderer();}
@@ -601,9 +612,9 @@ try{
   const complete=results.length===targets.length*viewports.length;
   const controlsPassed=controls.length===viewports.length&&controls.every(x=>x.passed);
   const navigationPassed=navigation.length===viewports.length&&navigation.every(x=>x.passed);
-  const previewPassed=process.env.VICEOS_COMPARE_4K_RENDERER!=="1"||preview4k?.passed===true;
+  const previewPassed=!compare4k||preview4k?.passed===true;
   await mkdir(dirname(report),{recursive:true});
-  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed&&previewPassed,navigation,controls,preview4k,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
+  await writeFile(report,JSON.stringify({passed:complete&&!failed.length&&navigationPassed&&controlsPassed&&previewPassed,navigation,controls,preview4k,registeredRoutes:routes.length,representativeSlugs:slugSamples.length,...(previewShard===null?{}:{previewShard}),expectedChecks:targets.length*viewports.length,checks:results.length,failed:failed.length,durationMs:Math.round(performance.now()-started),results},null,2)+"\n");
   console.log("Release routes:",results.length,"/",targets.length*viewports.length,"checks;",failed.length,"failed");
   if(!complete||failed.length||!navigationPassed||!controlsPassed||!previewPassed)process.exitCode=1;
 }
