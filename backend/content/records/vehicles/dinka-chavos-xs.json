@@ -128,6 +128,23 @@
           }
         }
       ]
+    },
+    {
+      "title": "Shoreline rental in Salton",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Dinka Chavos XS at Salton’s Shoreline race shows 717 on its rental road-rating card and 6.7 on its asphalt handling bar, the highest asphalt handling bar of the three rental cars shown. The menu bars are useful for choosing among those rentals; they do not establish which car sets the fastest time or what an owned Chavos XS will show.",
+          "claim_source": {
+            "name": "All Things How · photographed Shoreline rental cards",
+            "url": "https://allthings.how/gta-6-street-races/",
+            "locus": "Rental menu and individual vehicle cards, lines 162–185",
+            "checked": "2026-12-17",
+            "status": "reported",
+            "scope": "Observed in one published in-game rental menu; not a stock value, permanent price, guaranteed availability or publisher confirmation."
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -146,6 +163,14 @@
     {
       "name": "Upstream identity reference indexed by GTA6Gang: Dexerto GTA 6 wiki",
       "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/dinka-chavos-xs/"
+    },
+    {
+      "name": "All Things How · photographed Shoreline rental cards",
+      "url": "https://allthings.how/gta-6-street-races/"
+    },
+    {
+      "name": "The Leonida · separate Shoreline walkthrough",
+      "url": "https://theleonida.com/guides/gta-6-join-a-street-race-walkthrough"
     }
   ],
   "credits": [

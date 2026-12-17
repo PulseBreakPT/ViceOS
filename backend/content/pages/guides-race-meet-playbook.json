@@ -69,13 +69,33 @@
       "heading": "Budget for the entry screen, not just upgrades",
       "status": "community",
       "body": [
-        "Read the event’s entry and rental cost before confirming a race. If the result you need is simply a new race win, pay for an unplayed event rather than repeatedly entering an event already recorded.",
-        "Check the win under the event name before deciding whether to pay for another attempt."
+        "Read the event’s entry and rental cost before confirming a race. If the result you need is simply a new race win, pay for an unplayed event rather than repeatedly entering an event already recorded. Before paying for upgrades, compare the rating beside My Vehicle with the band on the race card. Use the rating that matches the surface icon, not the car’s other rating. The photographed Shoreline card in Salton shows a road-rating band of 500 to 780, not a minimum alone. If your car is outside that band, compare another car or the rental shown on that event’s screen.",
+        "Check the win under the event name before deciding whether to pay for another attempt. If you prefer to rent, the three linked vehicle fichas describe the cars seen in the Shoreline menu. Compare the rating and handling bars on the rental card, not the registration figure in a car's ownership section."
       ],
       "links": [
         [
           "PowerPyx · Unique race groups",
           "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+        ],
+        [
+          "All Things How · photographed Salton Shoreline rating card",
+          "https://allthings.how/gta-6-street-races/"
+        ],
+        [
+          "ViceOS map · Start Shoreline in Salton",
+          "/map?pin=race-045"
+        ],
+        [
+          "ViceOS vehicle · Vapid Dominator (Shoreline rental)",
+          "/garage/vehicles/vapid-dominator"
+        ],
+        [
+          "ViceOS vehicle · Dinka Sugoi (Shoreline rental)",
+          "/garage/vehicles/dinka-sugoi"
+        ],
+        [
+          "ViceOS vehicle · Dinka Chavos XS (Shoreline rental)",
+          "/garage/vehicles/dinka-chavos-xs"
         ]
       ]
     }
@@ -88,6 +108,10 @@
     {
       "name": "PowerPyx · Medal runs and footage",
       "url": "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+    },
+    {
+      "name": "All Things How · photographed Salton Shoreline rating card",
+      "url": "https://allthings.how/gta-6-street-races/"
     }
   ]
 }

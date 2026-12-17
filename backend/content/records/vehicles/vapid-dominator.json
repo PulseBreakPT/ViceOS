@@ -128,6 +128,23 @@
           }
         }
       ]
+    },
+    {
+      "title": "Shoreline rental in Salton",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Vapid Dominator in the Salton Shoreline rental menu shows a road rating of 685. It was the lowest-priced of the three rentals in the recorded menu, despite having a similar road rating to the Sugoi. Check the current Rent & Start Race amount and the full car card before choosing. This is the Dominator, not the Dominator GT, and the rating describes the rental shown.",
+          "claim_source": {
+            "name": "All Things How · photographed Shoreline rental cards",
+            "url": "https://allthings.how/gta-6-street-races/",
+            "locus": "Rental menu and individual vehicle cards, lines 162–185",
+            "checked": "2026-12-17",
+            "status": "reported",
+            "scope": "Observed in one published in-game rental menu; not a stock value, permanent price, guaranteed availability or publisher confirmation."
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -146,6 +163,14 @@
     {
       "name": "Upstream identity reference indexed by GTA6Gang: Dexerto GTA 6 wiki",
       "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator/"
+    },
+    {
+      "name": "All Things How · photographed Shoreline rental cards",
+      "url": "https://allthings.how/gta-6-street-races/"
+    },
+    {
+      "name": "The Leonida · separate Shoreline walkthrough",
+      "url": "https://theleonida.com/guides/gta-6-join-a-street-race-walkthrough"
     }
   ],
   "credits": [
