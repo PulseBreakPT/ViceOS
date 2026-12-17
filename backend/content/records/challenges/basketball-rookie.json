@@ -153,6 +153,32 @@
       "status": "reported",
       "checked": "2026-12-13"
      }
+    },
+    {
+     "t": "list",
+     "track": false,
+     "items": [
+      {
+       "title": "I-97 · Hoop 28",
+       "map_pin": "basketball-070",
+       "text": "Low white building and broad tree behind the fence"
+      },
+      {
+       "title": "I-97 · Hoop 29",
+       "map_pin": "basketball-071",
+       "text": "Bright tower with a square window grid"
+      },
+      {
+       "title": "I-97 · Hoop 27",
+       "map_pin": "basketball-072",
+       "text": "Tree-lined fence under the road on the southern court"
+      },
+      {
+       "title": "I-97 · Hoop 30",
+       "map_pin": "basketball-073",
+       "text": "Blue wall beside a bridge support"
+      }
+     ]
     }
    ]
   }
