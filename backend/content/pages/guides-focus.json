@@ -58,7 +58,8 @@
       "heading": "Change the Focus input if needed",
       "status": "community",
       "body": [
-        "The release playthrough shows pressing both sticks for the default Focus input. Rockstar separately documents an accessibility option for changing how Focus is activated. Look at that setting if the combined input is difficult, and follow the prompt shown by your own controller layout."
+        "The release playthrough shows pressing both sticks for the default Focus input. Rockstar separately documents an accessibility option for changing how Focus is activated. Look at that setting if the combined input is difficult, and follow the prompt shown by your own controller layout.",
+        "On PS5, go to Settings > Gameplay > Accessibility > Focus to find the alternative touch pad input. The game warns that assigning Focus to the touch pad can make another action on that input unavailable. After changing it, check the map or camera shortcut you normally use. If you miss that shortcut, switch Focus back to L3 + R3."
       ],
       "links": [
         [
@@ -72,6 +73,10 @@
         [
           "See the controls guide",
           "/guides/controls"
+        ],
+        [
+          "How to Video Game · photographed PS5 Focus menu",
+          "https://howtovideogame.com/gta-6-focus/"
         ]
       ]
     },
@@ -109,6 +114,10 @@
     {
       "name": "AllThings.How · in-game Adrenaline Help and status",
       "url": "https://allthings.how/gta-6-adrenaline-how-to-use/"
+    },
+    {
+      "name": "How to Video Game · PS5 Focus input warning",
+      "url": "https://howtovideogame.com/gta-6-focus/"
     }
   ]
 }

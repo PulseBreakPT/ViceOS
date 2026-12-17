@@ -79,6 +79,28 @@
       ]
     },
     {
+      "heading": "Check whether sound delay comes from the TV",
+      "status": "official",
+      "body": [
+        "If voices or effects lag behind the picture, compare the same scene using wired headphones plugged straight into your controller. Alternatively, record a console clip and play it on a different device. If the delay disappears in either test, check your TV or external audio setup before changing game or save settings.",
+        "Rockstar suggests testing Game Mode on the TV. Its console guidance differs: on PS5, set Auto Low Latency Mode to Off under Settings > Screen and Video > Video Output. On Xbox Series X|S, enable Allow Auto Low-Latency Mode under Settings > General > TV & Display Options > Video Modes. Change one setting, compare the same scene, and restore it if it makes no difference. If the clip also has lag on another device, the test has not isolated the TV; use the patch checks rather than assuming this setting will fix it."
+      ],
+      "links": [
+        [
+          "Rockstar Support · PS5 audio sync checks",
+          "https://support.rockstargames.com/articles/3ssEH8P4XHr2SSk2dlQR9a/troubleshooting-for-audio-desync-issues-on-playstation-5"
+        ],
+        [
+          "Rockstar Support · Xbox audio sync checks",
+          "https://support.rockstargames.com/articles/6yXGnSzFIH0vrhicfSCuyP/troubleshooting-audio-desync-issues-on-xbox-series-x-or-s"
+        ],
+        [
+          "ViceOS · Check patch symptoms",
+          "/guides/patch-symptom-checks"
+        ]
+      ]
+    },
+    {
       "heading": "Check why in-game radio music is silent",
       "status": "official",
       "body": [

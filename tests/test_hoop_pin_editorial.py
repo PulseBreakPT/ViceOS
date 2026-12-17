@@ -88,3 +88,27 @@ class HoopPinEditorialTests(unittest.TestCase):
         section["blocks"][1]["items"][0]["map_pin"] = "basketball-096"
         with self.assertRaisesRegex(ValueError, "Unverified Port Gellhorn hoop shortcuts"):
             restore_hoop_challenge_prose({}, bad)
+
+    def test_salton_shortcuts_reject_unreviewed_pins_and_tracking(self):
+        import records
+        from hoop_pin_editorial import restore_hoop_challenge_prose
+
+        authored = records.load([])
+        key = ("challenges", "basketball-rookie")
+        dossiers = {}
+        restore_hoop_challenge_prose(dossiers, authored)
+        section = dossiers[key]["sections"][1]
+        rows = section["blocks"][1]["items"]
+        ids = [row["map_pin"] for row in rows]
+        self.assertEqual(ids, ["basketball-070", "basketball-071", "basketball-072", "basketball-073"])
+        self.assertTrue(all(pin in self.pins for pin in ids))
+        self.assertFalse(section["blocks"][1]["track"])
+        for invalid in ("basketball-055", "basketball-071"):
+            bad = copy.deepcopy(authored)
+            bad[key]["sections"][-1]["blocks"][1]["items"][0]["map_pin"] = invalid
+            with self.assertRaisesRegex(ValueError, "Unverified Salton–Tequesta hoop shortcuts"):
+                restore_hoop_challenge_prose({}, bad)
+        bad = copy.deepcopy(authored)
+        bad[key]["sections"][-1]["blocks"][1]["track"] = True
+        with self.assertRaisesRegex(ValueError, "Unverified Salton–Tequesta hoop shortcuts"):
+            restore_hoop_challenge_prose({}, bad)

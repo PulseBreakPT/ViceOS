@@ -46,6 +46,51 @@
           }
         }
       ]
+    },
+    {
+      "title": "Two rooftop stops, two ways up",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Ocean Beach West, look for the exterior staircase on the side of the building. It leads up to the two rooftop courts with three hoops, so you can reach this stop on foot. At the separate Washington Beach stop, the two baskets sit at opposite ends of one rooftop court. The documented approach there is by helicopter; do not assume the Ocean Beach stair route also leads to this roof.",
+          "claim_source": {
+            "name": "PowerPyx · Vice-Dale rooftop courts",
+            "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+            "locus": "Vice-Dale County: side stairwell for the three-hoop stop; helicopter approach at Washington Beach",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "list",
+          "track": false,
+          "items": [
+            {
+              "title": "Ocean Beach West · One hoop at the stair-access stop",
+              "map_pin": "basketball-044",
+              "claim_source": {
+                "name": "GTA Town · Basketball Hoops map",
+                "url": "https://gtatown.com/map/hoops",
+                "locus": "Vice-Dale: map labels 57 (Ocean Beach West) and 63 (Washington Beach)",
+                "checked": "2026-12-17",
+                "status": "reported"
+              }
+            },
+            {
+              "title": "Washington Beach · One hoop at the two-basket roof",
+              "map_pin": "basketball-038",
+              "claim_source": {
+                "name": "GTA Town · Basketball Hoops map",
+                "url": "https://gtatown.com/map/hoops",
+                "locus": "Vice-Dale: map labels 57 (Ocean Beach West) and 63 (Washington Beach)",
+                "checked": "2026-12-17",
+                "status": "reported"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -62,6 +107,13 @@
       "locus": "Regional counter and Exploration layer",
       "status": "reported",
       "checked": "2026-12-10"
+    },
+    {
+      "name": "GTA Town · Basketball Hoops map",
+      "url": "https://gtatown.com/map/hoops",
+      "locus": "Vice-Dale: map labels 57 (Ocean Beach West) and 63 (Washington Beach)",
+      "checked": "2026-12-17",
+      "status": "reported"
     }
   ]
 }

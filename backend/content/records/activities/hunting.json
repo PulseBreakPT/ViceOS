@@ -59,6 +59,34 @@
       ]
     },
     {
+      "title": "Keep the chosen trail visible",
+      "spoiler": false,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In Focus, aim at a trail and read the animal label before selecting Track. The PS5 walkthrough shows the selected trail changing from white to yellow with the usual colour settings. More importantly, the prompt changes to Stop Tracking, so you can confirm the selection without relying on colour.",
+          "claim_source": {
+            "name": "All Things How · photographed animal trail prompts",
+            "url": "https://allthings.how/gta-6-how-to-hunt/",
+            "locus": "Track and Stop Tracking prompts; following the selected trail after leaving Focus",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        },
+        {
+          "t": "p",
+          "text": "The selected trail can stay visible when you leave Focus. If you have picked the wrong trail, use Stop Tracking, then choose another one. Tracking does not register a wildlife study or complete a Target Deck.",
+          "claim_source": {
+            "name": "All Things How · photographed animal trail prompts",
+            "url": "https://allthings.how/gta-6-how-to-hunt/",
+            "locus": "Track and Stop Tracking prompts; following the selected trail after leaving Focus",
+            "checked": "2026-12-17",
+            "status": "reported"
+          }
+        }
+      ]
+    },
+    {
       "title": "How Bret collects a target",
       "blocks": [
         {
@@ -304,6 +332,13 @@
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
       "locus": "First-person example distinguishing smaller carcasses delivered by vehicle from photo-assisted collection",
       "checked": "2026-12-15",
+      "status": "reported"
+    },
+    {
+      "name": "All Things How · photographed animal trail prompts",
+      "url": "https://allthings.how/gta-6-how-to-hunt/",
+      "locus": "Track and Stop Tracking prompts; following the selected trail after leaving Focus",
+      "checked": "2026-12-17",
       "status": "reported"
     }
   ]

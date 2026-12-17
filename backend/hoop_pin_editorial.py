@@ -95,9 +95,23 @@ def restore_hoop_challenge_prose(dossiers, authored_records):
         if slug == "basketball-rookie":
             title = "Use the Salton–Tequesta courts if you are in Vice City"
             extra = [s for s in original.get("sections", []) if s["title"] == title]
-            if len(extra) != 1 or len(extra[0]["blocks"]) != 1:
+            if len(extra) != 1 or len(extra[0]["blocks"]) != 2:
                 raise ValueError(f"Missing reviewed challenge section: {title}")
-            note = extra[0]["blocks"][0]
+            note, shortcuts = extra[0]["blocks"]
+            reviewed = {
+                "t": "list", "track": False, "items": [
+                    {"title": "I-97 · Hoop 28", "map_pin": "basketball-070",
+                     "text": "Low white building and broad tree behind the fence"},
+                    {"title": "I-97 · Hoop 29", "map_pin": "basketball-071",
+                     "text": "Bright tower with a square window grid"},
+                    {"title": "I-97 · Hoop 27", "map_pin": "basketball-072",
+                     "text": "Tree-lined fence under the road on the southern court"},
+                    {"title": "I-97 · Hoop 30", "map_pin": "basketball-073",
+                     "text": "Blue wall beside a bridge support"},
+                ],
+            }
+            if shortcuts != reviewed:
+                raise ValueError("Unverified Salton–Tequesta hoop shortcuts")
             backing = note.get("claim_source", {})
             if (note["t"] != "p" or backing.get("status") != "reported"
                     or backing.get("url") != "https://www.powerpyx.com/gta-6-all-challenges-guide/"):

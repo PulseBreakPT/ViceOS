@@ -246,7 +246,14 @@ class TestFieldManual(unittest.TestCase):
             "https://www.playstation.com/en-gb/support/subscriptions/psportal-cloud-game-streaming/",
             {url for _, url in portal["links"]},
         )
+        birds_heading = "Audit birds independently from mammals"
+        perched_source = "https://www.gtaviceguides.com/guides/gta-6-fishing-and-animals/"
+        birds = next(tip for tip in tips if tip["heading"] == birds_heading)
+        self.assertIn("try a perched one first", birds["body"][2])
+        self.assertIn("not guaranteed spawns", birds["body"][2])
+        self.assertEqual(sum(url == perched_source for _, url in birds["links"]), 1)
         extended = {
+            birds_heading: 3,
             portal_heading: 3,
             weather_heading: 3, report_heading: 7, firmware_heading: 3,
             wildlife_heading: 3, "Heat haze and scenery pop-in are different symptoms": 4,
@@ -275,7 +282,7 @@ class TestFieldManual(unittest.TestCase):
                         continue
                     if tip is key_lento and url in key_lento_map_links | {key_lento_dossier, key_lento_source}:
                         continue
-                    if (tip["heading"], url) in {(resume_heading, resume_source), (weather_heading, weather_source), (kalaga_heading, kalaga_video)}:
+                    if (tip["heading"], url) in {(resume_heading, resume_source), (weather_heading, weather_source), (kalaga_heading, kalaga_video), (birds_heading, perched_source)}:
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")

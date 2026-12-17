@@ -24,7 +24,8 @@
       "status": "community",
       "body": [
         "When an outing is focused on birds, check that category first and take time to identify a new bird through binoculars before moving on. A species already studied belongs in the list even if you see it in a different district.",
-        "Compare the Birds list before and after the outing, not the number of point markers you visited."
+        "Compare the Birds list before and after the outing, not the number of point markers you visited.",
+        "If a bird keeps moving out of the binocular view, try a perched one first. A recorded residential-street example shows birds on ledges, fences and overhead lines. Hold the bird in view until the Study prompt finishes, then check Birds for the new entry. These are places to look, not guaranteed spawns."
       ],
       "links": [
         [
@@ -34,6 +35,10 @@
         [
           "PowerPyx · Animal discovery categories",
           "https://www.powerpyx.com/gta-6-all-animals/"
+        ],
+        [
+          "GTA Vice Guides · recorded perched bird studies",
+          "https://www.gtaviceguides.com/guides/gta-6-fishing-and-animals/"
         ]
       ]
     },
@@ -125,6 +130,10 @@
     {
       "name": "Rockstar Support · 30 November wildlife behaviour fixes",
       "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "GTA Vice Guides · filmed residential bird study",
+      "url": "https://www.gtaviceguides.com/guides/gta-6-fishing-and-animals/"
     }
   ]
 }
