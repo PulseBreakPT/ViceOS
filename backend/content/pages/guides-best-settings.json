@@ -223,6 +223,24 @@
       ]
     },
     {
+      "heading": "Check what the Xbox detects before adjusting HDR",
+      "status": "official",
+      "body": [
+        "If GTA VI looks washed out on Xbox Series X, start with Settings > General > TV & display options > 4K TV details. Check whether the console detects HDR. If it does not, confirm HDR is enabled for the television’s current HDMI input and check the display maker’s instructions before changing in-game brightness.",
+        "If the console detects HDR, use Calibrate HDR for Games under TV & display options. Compare the same scene afterwards. This is separate from GTA VI’s brightness or comfort settings and does not establish that a display problem came from a title update."
+      ],
+      "links": [
+        [
+          "Xbox Wire · HDR detection and console calibration",
+          "https://news.xbox.com/en-us/2020/11/06/is-your-tv-ready-to-power-your-dreams/"
+        ],
+        [
+          "Rockstar Support · HDR display troubleshooting",
+          "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
+        ]
+      ]
+    },
+    {
       "heading": "Separate console graphics from comfort settings",
       "status": "official",
       "body": [
@@ -290,6 +308,14 @@
     {
       "name": "PlayStation Portugal · Enable and adjust PS5 HDR",
       "url": "https://www.playstation.com/pt-pt/support/hardware/ps5-enable-adjust-hdr/"
+    },
+    {
+      "name": "Xbox Wire · HDR detection and console calibration",
+      "url": "https://news.xbox.com/en-us/2020/11/06/is-your-tv-ready-to-power-your-dreams/"
+    },
+    {
+      "name": "Rockstar Support · HDR display troubleshooting",
+      "url": "https://support.rockstargames.com/articles/55qmovuRBfBiz4Sm5AW1Ma/rockstar-games-high-dynamic-range-hdr-troubleshooting"
     }
   ]
 }
