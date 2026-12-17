@@ -14,6 +14,20 @@
       ]
     },
     {
+      "heading": "Read the PS5 swim prompts before correcting your course",
+      "status": "community",
+      "body": [
+        "With the documented PS5 layout, the underwater HUD marks R1 for Dive and Cross for Surface. If you have drifted past a marker or into a wall, hold L2 and use movement to swim sideways or backwards. That corrects your position without turning around or diving deeper.",
+        "If you changed layout, follow the prompts on your screen. Use the Surface prompt when you need to go up; underwater camera inversion is a separate setting from the movement inputs."
+      ],
+      "links": [
+        [
+          "All Things How · photographed PS5 Swimming and Diving help",
+          "https://allthings.how/gta-6-scuba-gear-how-to-dive/"
+        ]
+      ]
+    },
+    {
       "heading": "Tune the sticks",
       "status": "official",
       "body": [
@@ -100,6 +114,28 @@
           "/guides/best-settings"
         ]
       ]
+    },
+    {
+      "heading": "Keep the landing in view during a stunt jump",
+      "status": "community",
+      "body": [
+        "On the documented PS5 layout, the left stick steers the vehicle in the air. The right stick changes the speed of the stunt camera, not the speed of the vehicle. If the cinematic view makes the landing hard to see, press R3 to leave that camera view and keep steering with the left stick.",
+        "After landing, use the jump’s card in the map’s Exploration list to see its specific challenge and any recorded height or distance. A recorded distance by itself is not evidence that the extra challenge was completed. For example, the Anderson Murphy Construction card lists clearing a boat as the extra challenge; its distance and height records are separate."
+      ],
+      "links": [
+        [
+          "All Things How · photographed PS5 Stunt Jumps help",
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        [
+          "Output Lag · photographed Stunt Jumps map card",
+          "https://outputlag.com/guides/gta-6-stunt-jumps-hoops/"
+        ],
+        [
+          "ViceOS · Anderson Murphy Construction Stunt Jump",
+          "/map?pin=stunt-jump-119"
+        ]
+      ]
     }
   ],
   "sources": [
@@ -126,6 +162,18 @@
     {
       "name": "PlayStation Support · Update DualSense controller software",
       "url": "https://www.playstation.com/pt-pt/support/hardware/dualsense-controller-support/"
+    },
+    {
+      "name": "All Things How · photographed PS5 Swimming and Diving help",
+      "url": "https://allthings.how/gta-6-scuba-gear-how-to-dive/"
+    },
+    {
+      "name": "All Things How · photographed PS5 Stunt Jumps help",
+      "url": "https://allthings.how/gta-6-activities-list/"
+    },
+    {
+      "name": "Output Lag · photographed Stunt Jumps map card",
+      "url": "https://outputlag.com/guides/gta-6-stunt-jumps-hoops/"
     }
   ],
   "fields": [

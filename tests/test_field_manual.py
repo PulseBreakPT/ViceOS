@@ -69,6 +69,27 @@ class TestFieldManual(unittest.TestCase):
         self.assertIn(url, {target for _, target in tip["links"]})
         self.assertIn(url, {source["url"] for source in page["sources"]})
 
+    def test_ps5_swim_and_stunt_controls_have_distinct_inputs(self):
+        guide = load(PREFIX + "controls")
+        swim = next(tip for tip in guide["sections"] if tip["heading"] == "Read the PS5 swim prompts before correcting your course")
+        self.assertEqual(len(swim["body"]), 2)
+        for label in ("R1 for Dive", "Cross for Surface", "hold L2", "sideways or backwards"):
+            self.assertIn(label, swim["body"][0])
+        self.assertIn("underwater camera inversion is a separate setting", swim["body"][1])
+        jump = next(tip for tip in guide["sections"] if tip["heading"] == "Keep the landing in view during a stunt jump")
+        self.assertEqual(len(jump["body"]), 2)
+        for label in ("left stick steers", "right stick changes the speed of the stunt camera", "press R3"):
+            self.assertIn(label, jump["body"][0])
+        self.assertIn("clearing a boat", jump["body"][1])
+        self.assertIn("distance and height records are separate", jump["body"][1])
+        self.assertEqual({url for _, url in jump["links"] if url.startswith("/")}, {"/map?pin=stunt-jump-119"})
+        rows = json.loads((ROOT / "backend/data/ogm_locations.json").read_text(encoding="utf-8"))
+        pin, = [row for row in rows if row["id"] == "stunt-jump-119"]
+        self.assertIn("Anderson Murphy Construction", pin["name"])
+        for tip in (swim, jump):
+            self.assertTrue({url for _, url in tip["links"] if url.startswith("https://")} <=
+                            {source["url"] for source in guide["sources"]})
+
     def test_native_routes_and_links(self):
         self.assertEqual(len(set(self.paths)), len(self.paths))
         self.assertEqual(len(self.paths), 9)
@@ -146,6 +167,7 @@ class TestFieldManual(unittest.TestCase):
             "Separate written route, turn sound and absent line": {"/guides/hud"},
             "Preserve the scene for a useful bug report": {"/bugs", "/guides/best-settings"},
             scuba_heading: {"/fixes"},
+            "Move closer to an aquatic subject": {"/guides/controls"},
         }
         for heading, targets in debug_targets.items():
             block = next(tip for tip in tips if tip["heading"] == heading)
@@ -225,6 +247,16 @@ class TestFieldManual(unittest.TestCase):
         report = next(tip for tip in tips if tip["heading"] == report_heading)
         self.assertIn("An incorrect display is not proof of a different charge", report["body"][2])
         firmware_heading = "Keep the title update separate from the console update"
+        underwater_source = "https://howtovideogame.com/gta-6-study-animals/"
+        underwater_clues = {
+            "Move closer to an aquatic subject": ("hold R1 until its ring fills", "A quick tap can dive instead"),
+            "Keep fish and aquarium-style sightings in their proper lists": ("Great Barracuda", "does not mean you caught it"),
+        }
+        for heading, clues in underwater_clues.items():
+            underwater = next(tip for tip in tips if tip["heading"] == heading)
+            self.assertTrue(all(clue in underwater["body"][0] for clue in clues))
+            self.assertEqual(sum(url == underwater_source for _, url in underwater["links"]), 1)
+        self.assertIn(underwater_source, {source["url"] for source in load(PREFIX + "wildlife-fieldwork")["sources"]})
         wildlife_heading = "Diagnose a missing animal with the right filter"
         firmware = next(tip for tip in tips if tip["heading"] == firmware_heading)
         self.assertIn("do not list CE-108255-1 as fixed", firmware["body"][2])
@@ -347,6 +379,8 @@ class TestFieldManual(unittest.TestCase):
                     if race and url == "/map?pin=" + race[0]:
                         continue
                     if url == race_transcripts.get(tip["heading"]):
+                        continue
+                    if tip["heading"] in underwater_clues and url == underwater_source:
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")
