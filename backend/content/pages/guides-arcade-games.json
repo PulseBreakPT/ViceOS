@@ -23,6 +23,24 @@
       ]
     },
     {
+      "heading": "Check a game’s own progress before replaying it",
+      "status": "community",
+      "body": [
+        "Open Pause > Progress > Activities > Games to inspect an individual game. This is separate from the four-title line in the 100% checklist. The photographed Tenebrae Lux card counts notebook pages out of 11 and puzzles out of 12 separately. A gap in one does not tell you how many are missing from the other.",
+        "The Street Trash 3: Dezombifier card includes an objective for a successful extraction and separate challenge variants. Read the actual objective you are trying to check off before replaying the game. A game’s activity card is not the platform trophy screen."
+      ],
+      "links": [
+        [
+          "All Things How · photographed Games progress card",
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        [
+          "LeonidaPedia · Street Trash 3 activity card from game data",
+          "https://leonidapedia.wiki/es/activities/street-trash-3-dezombifier"
+        ]
+      ]
+    },
+    {
       "heading": "Use the controller by your TV",
       "status": "community",
       "body": [
@@ -91,7 +109,9 @@
       "body": [
         "Bang For Your Buck is the cabinet game, not a fourth JoySystem menu entry. In Port Gellhorn, use the machine on the pavement outside Bargain World, near the shop display. The map link opens that cabinet, not the clothing store or a nearby pool table.",
         "Already in Southside? Gator Plaza has both titles side by side under the outdoor stairs beside Peter’s Sports Bar. Read the start prompt before playing. Bang For Your Buck is another place to start the same game; Street Trash 3: Dezombifier is the same title as the one at home, not a fifth checklist game.",
-        "For another Street Trash 3: Dezombifier cabinet, go inside Ramon’s Groceries on Cicada Avenue in Hamlet. Look beside the exit door for the Pixtro cabinet and the chair next to it. Check the game name in the prompt before starting: this is another place to play the same title, not a separate checklist entry."
+        "For another Street Trash 3: Dezombifier cabinet, go inside Ramon’s Groceries on Cicada Avenue in Hamlet. Look beside the exit door for the Pixtro cabinet and the chair next to it. Check the game name in the prompt before starting: this is another place to play the same title, not a separate checklist entry.",
+        "For both cabinet titles in one indoor stop, go to Game Horde at Crossroad Park Mini Mall in Port Gellhorn. The two machines are side by side and share a map position. Open the marker for the title you want, then read the cabinet prompt before starting. This is a separate stop from the outdoor Bargain World cabinet.",
+        "If you are already in Key Lento, there is also a Bang For Your Buck cabinet inside The Rusty Anchor. Look in the back right corner of the bar room, beneath the framed pictures. Use the cabinet prompt, not the nearby pool table. This is the same title as the cabinet at Bargain World."
       ],
       "links": [
         [
@@ -121,6 +141,22 @@
         [
           "Ramon’s Groceries · Street Trash 3 cabinet",
           "/map?pin=arcade-027"
+        ],
+        [
+          "Game Horde · Bang For Your Buck cabinet",
+          "/map?pin=arcade-007"
+        ],
+        [
+          "Game Horde · Street Trash 3 cabinet",
+          "/map?pin=arcade-008"
+        ],
+        [
+          "Splaze · photographed Game Horde cabinet pair",
+          "https://splaze.gg/en/guides/gta-vi-les-quatre-jeux-video-a-jouer-la-console-du-logement-et-les-bornes-d-arcade-310f84"
+        ],
+        [
+          "The Rusty Anchor · Bang For Your Buck cabinet",
+          "/map?pin=arcade-030"
         ]
       ]
     },
@@ -185,6 +221,18 @@
     {
       "name": "All Things How · Street Trash 3 at Ramon’s Groceries",
       "url": "https://allthings.how/gta-6-street-trash-3-dezombifier-arcade/"
+    },
+    {
+      "name": "All Things How · photographed Games progress card",
+      "url": "https://allthings.how/gta-6-activities-list/"
+    },
+    {
+      "name": "LeonidaPedia · Street Trash 3 activity card from game data",
+      "url": "https://leonidapedia.wiki/es/activities/street-trash-3-dezombifier"
+    },
+    {
+      "name": "Splaze · photographed Game Horde cabinet pair",
+      "url": "https://splaze.gg/en/guides/gta-vi-les-quatre-jeux-video-a-jouer-la-console-du-logement-et-les-bornes-d-arcade-310f84"
     }
   ]
 }

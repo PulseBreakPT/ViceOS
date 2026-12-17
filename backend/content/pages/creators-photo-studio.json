@@ -42,6 +42,24 @@
       ]
     },
     {
+      "heading": "Check what is sharp before changing the whole shot",
+      "status": "community",
+      "body": [
+        "If a portrait is soft, open Camera and turn on Focus Guide while Depth of Field is enabled. Change Focus Distance until the guide shows the subject is in focus, then adjust Aperture to change how much of the scene remains sharp. Turning Depth of Field off is a quick comparison if you cannot tell whether the blur comes from that setting.",
+        "On the documented PS5 Camera tab, highlight a row and use Square, labelled Restore Default, to reset that setting without undoing the others. On the Lighting tab the Square prompt instead removes the selected light, so check the label before pressing it. Hide the interface and review the frame before saving."
+      ],
+      "links": [
+        [
+          "All Things How · photographed Photo Studio Camera and Lighting tabs",
+          "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
+        ],
+        [
+          "GTA Bites · photographed depth-of-field example",
+          "https://www.gtabites.com/guides/gta-6-photo-mode"
+        ]
+      ]
+    },
+    {
       "heading": "Find the image in the right gallery",
       "status": "community",
       "body": [
@@ -64,6 +82,28 @@
         [
           "Phone Camera, Gallery and Snapmatic",
           "/guides/phone-apps"
+        ],
+        [
+          "ViceOS · Move a PS5 capture to your phone or USB",
+          "/guides/ps5-gameplay-captures"
+        ]
+      ]
+    },
+    {
+      "heading": "Keep a separate copy of an Xbox capture",
+      "status": "official",
+      "body": [
+        "If a GTA VI screenshot or clip is already in the Xbox Captures app, check where it is stored before relying on it as an archive. Xbox says captures stored on the Xbox network can expire. Open My games & apps > See all > Apps > Captures to look for items marked for deletion.",
+        "Back up a clip you want to keep to a suitable external drive or to OneDrive, then open the copy before deleting the original. These are console captures, not pictures saved only inside GTA VI’s phone Gallery."
+      ],
+      "links": [
+        [
+          "Xbox Wire · Network capture retention and backup",
+          "https://news.xbox.com/en-us/2023/09/27/bonus-xbox-update-for-september/"
+        ],
+        [
+          "Xbox Wire · Copy captures to an external drive",
+          "https://news.xbox.com/en-us/2022/11/16/xbox-november-2022-update-rolls-out-today/"
         ]
       ]
     }
@@ -84,6 +124,22 @@
     {
       "name": "PlayStation Support: view and share console captures",
       "url": "https://www.playstation.com/en-us/support/games/ps5-edit-share-screenshots-clips/"
+    },
+    {
+      "name": "All Things How · photographed Photo Studio Camera and Lighting tabs",
+      "url": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
+    },
+    {
+      "name": "GTA Bites · photographed depth-of-field example",
+      "url": "https://www.gtabites.com/guides/gta-6-photo-mode"
+    },
+    {
+      "name": "Xbox Wire · Network capture retention and backup",
+      "url": "https://news.xbox.com/en-us/2023/09/27/bonus-xbox-update-for-september/"
+    },
+    {
+      "name": "Xbox Wire · Copy captures to an external drive",
+      "url": "https://news.xbox.com/en-us/2022/11/16/xbox-november-2022-update-rolls-out-today/"
     }
   ]
 }
