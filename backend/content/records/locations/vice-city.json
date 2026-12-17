@@ -32,6 +32,33 @@
       ]
     },
     {
+      "title": "Two reading pickups in Little Cuba",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "For Passion B.C., use Fast Cash as the landmark, then go to the motel immediately east of the pawn shop. Look on the bedroom table in the upstairs room. The magazine is at the motel, not inside Fast Cash.",
+          "claim_source": {
+            "name": "PowerPyx · Magazines, books and comics locations",
+            "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+            "locus": "Little Cuba locations 14 and 15: Passion B.C. and Ratface",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        },
+        {
+          "t": "p",
+          "text": "For the Ratface comic, check the magazine rack at the Ron Stop’n’Snack in Little Cuba. The map labels this copy Legends of Ratface: Vermin Vigilante. This is a reading pickup, not a card from The Legends of Ratface set.",
+          "claim_source": {
+            "name": "PowerPyx · Magazines, books and comics locations",
+            "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+            "locus": "Little Cuba locations 14 and 15: Passion B.C. and Ratface",
+            "checked": "2026-12-17",
+            "status": "community"
+          }
+        }
+      ]
+    },
+    {
       "title": "Related in ViceOS",
       "blocks": [
         {
@@ -63,6 +90,28 @@
       "locus": "Vice City",
       "checked": "2026-12-09",
       "status": "official"
+    },
+    {
+      "name": "PowerPyx · Magazines, books and comics locations",
+      "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "locus": "Little Cuba locations 14 and 15: Passion B.C. and Ratface",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "GTA Town · Vermin Vigilante in Little Cuba",
+      "url": "https://gtatown.com/locations/legends-of-ratface-vermin-vigilante-magazine-160",
+      "locus": "Open GTA 6 Map magazine-160, inside Little Cuba Ron Stop’n’Snack",
+      "checked": "2026-12-17",
+      "status": "community"
+    },
+    {
+      "name": "ViceOS · Passion B.C. motel marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=magazine-097"
+    },
+    {
+      "name": "ViceOS · Ratface comic rack marker",
+      "url": "https://pulsebreakpt.github.io/ViceOS/#/map?pin=magazine-160"
     }
   ]
 }
