@@ -46,13 +46,21 @@
       "heading": "Move closer to an aquatic subject",
       "status": "community",
       "body": [
-        "For an animal that the field reference places in the Aquatic Animals list, approach it by swimming and wait for the study prompt. A scan on land is not a necessary preliminary step.",
+        "For an animal that the field reference places in the Aquatic Animals list, approach it by swimming and wait for the study prompt. A scan on land is not a necessary preliminary step. On PS5, wait for the Study prompt and hold R1 until its ring fills. A quick tap can dive instead.",
         "Only move on after the new entry appears in the aquatic category; no catch or hunt is required."
       ],
       "links": [
         [
           "PowerPyx · Aquatic observation",
           "https://www.powerpyx.com/gta-6-all-aquatic-animals"
+        ],
+        [
+          "How To Video Game · recorded PS5 underwater Study prompt",
+          "https://howtovideogame.com/gta-6-study-animals/"
+        ],
+        [
+          "ViceOS · PS5 swimming controls",
+          "/guides/controls"
         ]
       ]
     },
@@ -60,7 +68,7 @@
       "heading": "Keep fish and aquarium-style sightings in their proper lists",
       "status": "community",
       "body": [
-        "If you are looking for a named fish, compare the Fishing category before setting out. A catch can register it, but a study while swimming can fill the same discovery entry.",
+        "If you are looking for a named fish, compare the Fishing category before setting out. A catch can register it, but a study while swimming can fill the same discovery entry. In one recorded PS5 dive, the generic Fish label changed to Great Barracuda when the study completed. That example belongs in Fishing, not Aquatic Animals; identifying a fish underwater does not mean you caught it.",
         "Check Fishing rather than treating every underwater sighting as a new entry in Aquatic Animals."
       ],
       "links": [
@@ -71,6 +79,10 @@
         [
           "PowerPyx · Animal discovery categories",
           "https://www.powerpyx.com/gta-6-all-animals/"
+        ],
+        [
+          "How To Video Game · recorded PS5 underwater Study prompt",
+          "https://howtovideogame.com/gta-6-study-animals/"
         ]
       ]
     },
@@ -134,6 +146,10 @@
     {
       "name": "GTA Vice Guides · filmed residential bird study",
       "url": "https://www.gtaviceguides.com/guides/gta-6-fishing-and-animals/"
+    },
+    {
+      "name": "How To Video Game · recorded PS5 underwater Study prompt",
+      "url": "https://howtovideogame.com/gta-6-study-animals/"
     }
   ]
 }
