@@ -36,9 +36,15 @@ class AircraftInteriorTests(unittest.TestCase):
             self.assertFalse(r.get("spoiler"))
             d = sitemap.load_page(r)
             valid = {s["url"] for s in d["sources"]}
-            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 12)
+            self.assertEqual(len(d["sections"]), 4 if path.endswith("/aircraft") else 13)
             if path.endswith("/enterable-buildings"):
                 sections = {s["heading"]: s for s in d["sections"]}
+                access = sections["Look for an actual entrance, not just an opening-hours sign"]
+                self.assertEqual(access["status"], "community")
+                self.assertIn("two separate containers", access["body"][0])
+                self.assertIn("front door locked", access["body"][1])
+                self.assertEqual(len(access["links"]), 3)
+                self.assertTrue({url for _, url in access["links"]} <= valid)
                 avery = sections["Find Avery Pawn beside Happy Nails"]
                 self.assertEqual(avery["status"], "community")
                 self.assertEqual(len(avery["links"]), 4)
