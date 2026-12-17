@@ -355,7 +355,17 @@ async function auditAholSpoilerScope(page, base) {
     }
   }
   async function setSpoilers(visible) {
-    await page.getByTestId("header-menu-button").click();
+    // The desktop header hides while scrolling down; return to the top as a reader would.
+    await page.evaluate(() => window.scrollTo({top:0,behavior:"instant"}));
+    await page.waitForFunction(() => {
+      const header = document.querySelector('[data-testid="site-header"]');
+      const menu = document.querySelector('[data-testid="header-menu-button"]');
+      const box = menu?.getBoundingClientRect();
+      return header?.getAttribute("data-scroll-hidden") === "false"
+        && Boolean(box && box.width > 0 && box.height > 0
+          && box.top >= 0 && box.left >= 0 && box.bottom <= innerHeight && box.right <= innerWidth);
+    }, null, {timeout:10000});
+    await page.getByTestId("header-menu-button").click({timeout:10000});
     const toggle=page.getByTestId("pref-spoilers-toggle");
     await toggle.waitFor({state:"visible",timeout:10000});
     if((await toggle.getAttribute("aria-pressed"))!==String(visible))await toggle.click();
