@@ -331,6 +331,30 @@ class TestFieldManual(unittest.TestCase):
         race_sources = {source["url"] for source in load(PREFIX + "race-medal-workshop")["sources"]}
         self.assertTrue(set(race_transcripts.values()).issubset(race_sources))
 
+        salton_heading = "Budget for the entry screen, not just upgrades"
+        salton_map = "/map?pin=race-045"
+        salton_source = "https://allthings.how/gta-6-street-races/"
+        salton_rentals = {
+            "vapid-dominator": ("Vapid Dominator", "685"),
+            "dinka-sugoi": ("Dinka Sugoi", "688"),
+            "dinka-chavos-xs": ("Dinka Chavos XS", "717"),
+        }
+        salton_vehicle_links = {"/garage/vehicles/" + slug for slug in salton_rentals}
+        salton_tip = next(tip for tip in tips if tip["heading"] == salton_heading)
+        self.assertIn("road-rating band of 500 to 780", salton_tip["body"][0])
+        self.assertIn("not the registration figure", salton_tip["body"][1])
+        self.assertEqual({url for _, url in salton_tip["links"] if url.startswith("/")},
+                         salton_vehicle_links | {salton_map})
+        self.assertEqual(sum(url == salton_source for _, url in salton_tip["links"]), 1)
+        self.assertIn(salton_source, {source["url"] for source in load(PREFIX + "race-meet-playbook")["sources"]})
+        self.assertEqual((map_by_id["race-045"]["kind"], map_by_id["race-045"]["name"]),
+                         ("race", "Hit 'N' Run VC - Shoreline"))
+        for slug, (name, rating) in salton_rentals.items():
+            vehicle = json.loads((ROOT / "backend/content/records/vehicles" / (slug + ".json")).read_text(encoding="utf-8"))
+            self.assertEqual((vehicle["slug"], vehicle["name"]), (slug, name))
+            rental = next(section for section in vehicle["sections"] if section["title"] == "Shoreline rental in Salton")
+            self.assertIn(rating, rental["blocks"][0]["text"])
+            self.assertEqual(rental["blocks"][0]["claim_source"]["url"], salton_source)
         settings = load(PREFIX + "best-settings")
         hdr = next(tip for tip in settings["sections"] if tip["heading"] == "Check what the Xbox detects before adjusting HDR")
         self.assertEqual(hdr["status"], "official")
@@ -381,6 +405,8 @@ class TestFieldManual(unittest.TestCase):
                     if url == race_transcripts.get(tip["heading"]):
                         continue
                     if tip["heading"] in underwater_clues and url == underwater_source:
+                        continue
+                    if tip is salton_tip and url in salton_vehicle_links | {salton_map, salton_source}:
                         continue
                     parsed = urlparse(url)
                     self.assertEqual(parsed.scheme, "https")
