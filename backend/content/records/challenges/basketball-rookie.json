@@ -181,6 +181,22 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Check the clock before the first shot",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Before the first shot, check the clock at the top of the in-game phone’s home screen. If it is late, start the attempt earlier in the next in-game day so you can finish all three hoops at the same stop.",
+     "claim_source": {
+      "name": "GTA VI Cheats & Guides · photographed PS5 phone clock",
+      "url": "https://gta6-japan.com/en/tips/check-in-game-time/",
+      "locus": "PS5 phone home screen and time display",
+      "status": "reported",
+      "checked": "2026-12-18"
+     }
+    }
+   ]
   }
  ],
  "sources": [
@@ -218,6 +234,13 @@
    "locus": "Four distinct positions at one venue",
    "status": "reported",
    "checked": "2026-12-10"
+  },
+  {
+   "name": "GTA VI Cheats & Guides · photographed PS5 phone clock",
+   "url": "https://gta6-japan.com/en/tips/check-in-game-time/",
+   "locus": "PS5 phone home screen and time display",
+   "status": "reported",
+   "checked": "2026-12-18"
   }
  ]
 }

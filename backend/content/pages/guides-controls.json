@@ -9,7 +9,7 @@
       "heading": "Choose a layout before fine-tuning",
       "status": "official",
       "body": [
-        "In the pause menu, open Settings and choose Control Scheme. Rockstar lists Default, Classic and Left-Handed layouts. Use the in-game diagrams for the active layout: a control can differ between movement on foot, a vehicle and swimming.",
+        "In the pause menu, open Settings and choose Control Scheme. Rockstar lists Default, Classic and Left-Handed layouts. Use the in-game diagrams for the active layout: a control can differ between movement on foot, a vehicle and swimming. On PS5, if the button you press does not match the layout you selected in GTA VI, also check the console’s accessibility assignments. Go to Settings > Accessibility > Controllers > Custom Button Assignments for DualSense Wireless Controller. This is separate from changing the game’s Control Scheme; check the assignment before retuning the sticks or resetting the game’s controls.",
         "This guide explains available options rather than presenting a button chart that might not match your controller or chosen scheme."
       ]
     },
@@ -174,6 +174,10 @@
     {
       "name": "Output Lag · photographed Stunt Jumps map card",
       "url": "https://outputlag.com/guides/gta-6-stunt-jumps-hoops/"
+    },
+    {
+      "name": "PlayStation Support · DualSense custom button assignments",
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5-accessibility-settings/"
     }
   ],
   "fields": [
