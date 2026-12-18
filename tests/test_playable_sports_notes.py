@@ -18,7 +18,8 @@ class PlayableSportsNotes(unittest.TestCase):
             self.assertEqual(prev["title"], "Original")
             self.assertFalse(new["spoiler"])
             self.assertEqual(new["blocks"][0]["claim_source"]["url"], NOTES[key][3])
-            extra = {"guides/completion-reference-mini-golf": 6, "outfits/dino-golf-cap-clothing-pickups-013": 1}.get(key, 0)
+            extra = {"guides/completion-reference-mini-golf": 6, "outfits/dino-golf-cap-clothing-pickups-013": 1,
+                     "guides/completion-reference-pool": 3, "guides/completion-reference-basketball": 2}.get(key, 0)
             self.assertEqual(len(new["blocks"]), (2 if key in COUNTERS else 1) + extra + int(key in AIMING_FIX_NOTES))
             official_aiming = [b for b in new["blocks"]
                                if (b.get("claim_source") or {}).get("url") == AIMING_FIX_SOURCE["url"]]
@@ -43,6 +44,35 @@ class PlayableSportsNotes(unittest.TestCase):
         cap = entries["outfits/dino-golf-cap-clothing-pickups-013"]["sections"][-1]
         self.assertIs(cap["blocks"][-1]["track"], False)
         self.assertEqual([x["map_pin"] for x in cap["blocks"][-1]["items"]], ["clothing-pickups-013", "mini-golf-001"])
+
+    def test_pool_and_basketball_use_distinct_prompts_and_map_destinations(self):
+        entries = self.dossiers()
+        self.assertEqual(append_sports_notes(entries), 5)
+        cases = {
+            "guides/completion-reference-pool": (
+                "pool-015",
+                {"https://allthings.how/gta-6-how-to-play-pool-controls/",
+                 "https://gameta.gg/gta6/guides/how-to-play-pool/"},
+                ("Move Cue Ball", "Place Cue Ball", "not a second opening break"),
+            ),
+            "guides/completion-reference-basketball": (
+                "basketball-092", {"https://allthings.how/gta-6-activities-list/"},
+                ("press L3 and R3 together", "does not mark the hoop as scored"),
+            ),
+        }
+        for key, (pin, expected_sources, phrases) in cases.items():
+            entry = entries[key]
+            blocks = entry["sections"][-1]["blocks"]
+            maps = [b for b in blocks if any("map_pin" in x for x in b.get("items", [])
+                                            if isinstance(x, dict))]
+            self.assertEqual(len(maps), 1)
+            self.assertIs(maps[0]["track"], False)
+            self.assertEqual([x.get("map_pin") for x in maps[0]["items"]], [pin])
+            prompts = [b for b in blocks if (b.get("claim_source") or {}).get("url") in expected_sources]
+            self.assertEqual({b["claim_source"]["url"] for b in prompts}, expected_sources)
+            self.assertTrue(expected_sources <= {row["url"] for row in entry["sources"]})
+            for phrase in phrases:
+                self.assertIn(phrase, " ".join(b["text"] for b in prompts))
 
     def test_guard_does_not_overwrite_newer_content(self):
         entries = self.dossiers()

@@ -9,7 +9,7 @@
       "heading": "Train the stat you are trying to raise",
       "status": "community",
       "body": [
-        "Strength affects the maximum health shown in the character profile. The release-build walkthrough increases it with weights. Cardio affects maximum stamina; the same guide documents treadmills and exercise bikes in gyms, as well as running, cycling and swimming in free roam."
+        "Strength affects the maximum health shown in the character profile. The release-build walkthrough increases it with weights. Cardio affects maximum stamina; the same guide documents treadmills and exercise bikes in gyms, as well as running, cycling and swimming in free roam. After a completed session, Rest and Recover is different from Workout Incomplete. In the Fitness app, check the selected character’s Strength or Cardio Workout Window before starting again. An in-game protein shake or bar taken after finishing can shorten the wait for the next window; it does not save an unfinished workout."
       ],
       "links": [
         [
@@ -19,6 +19,10 @@
         [
           "Read the health bar",
           "/guides/health"
+        ],
+        [
+          "Push Square · photographed Fitness app and recovery prompt",
+          "https://www.pushsquare.com/guides/gta-6-workouts-explained-and-why-to-do-them"
         ]
       ]
     },
@@ -26,7 +30,7 @@
       "heading": "Confirm the workout before leaving",
       "status": "community",
       "body": [
-        "Open the Fitness app or the character profile to check the right player character. Finish the workout so the game retains the training gains; beginning an exercise is not the same as completing it.",
+        "Open the Fitness app or the character profile to check the right player character. Finish the workout so the game retains the training gains; beginning an exercise is not the same as completing it. A Strength Workout percentage after one set is not proof the session was saved. If the game warns you to finish the workout as you leave, turn back before continuing away and check the remaining workout prompts. If it has already shown Workout Incomplete and Gains lost, check the Fitness app before counting that set.",
         "The purple Focus entry is separate. If you are trying to train Focus rather than stamina, check the techniques in the Focus guide instead of judging by a cardio result."
       ],
       "links": [
@@ -37,6 +41,10 @@
         [
           "Focus guide",
           "/guides/focus"
+        ],
+        [
+          "All Things How · photographed workout completion warnings (later-story spoilers in source)",
+          "https://allthings.how/gta-6-giorgios-penthouse-safehouse/"
         ]
       ]
     },
@@ -131,6 +139,14 @@
     {
       "name": "Rockstar Support · November 23 launch fixes",
       "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    },
+    {
+      "name": "Push Square · photographed Fitness app and recovery prompt",
+      "url": "https://www.pushsquare.com/guides/gta-6-workouts-explained-and-why-to-do-them"
+    },
+    {
+      "name": "All Things How · photographed workout completion warnings (later-story spoilers in source)",
+      "url": "https://allthings.how/gta-6-giorgios-penthouse-safehouse/"
     }
   ]
 }

@@ -169,11 +169,57 @@ def append_sports_notes(dossiers):
                  "claim_source": MINI_GOLF_LOCATIONS},
                 mini_golf_links("king-gator", "frontier", "dino"),
             ])
+        if key == "guides/completion-reference-basketball":
+            ball_help = {
+                "name": "All Things How · photographed Basketball Help",
+                "url": "https://allthings.how/gta-6-activities-list/",
+            }
+            extra.append(ball_help)
+            blocks.append({
+                "t": "p",
+                "text": "If the basketball rolls out of sight after a shot, activate Focus to highlight the ball. "
+                        "On the documented PS5 layout, press L3 and R3 together. Follow the highlighted ball before "
+                        "looking for another hoop. Focus helps you find the loose ball; it does not mark the hoop as "
+                        "scored. Check the distinct-hoop counter for that.",
+                "claim_source": {**ball_help, "locus": "Basketball Help: Focus highlights a ball you lose sight of",
+                                 "checked": "2026-12-17", "status": "reported"},
+            })
+            blocks.append({"t": "list", "track": False, "items": [
+                {"title": "Open the hoop under Jason’s house in Key Lento", "map_pin": "basketball-092"},
+            ]})
         if key in AIMING_FIX_NOTES:
             extra.append(AIMING_FIX_SOURCE)
             blocks.append({"t": "p", "text": AIMING_FIX_NOTES[key],
                            "claim_source": {**AIMING_FIX_SOURCE, "locus": "November 30 → Gameplay Fixes",
                                             "checked": "2026-12-16", "status": "official"}})
+        if key == "guides/completion-reference-pool":
+            pool_prompt = {
+                "name": "All Things How · photographed PS5 pool prompts",
+                "url": "https://allthings.how/gta-6-how-to-play-pool-controls/",
+            }
+            pool_foul = {
+                "name": "Gameta · recorded cue-ball foul and placement",
+                "url": "https://gameta.gg/gta6/guides/how-to-play-pool/",
+            }
+            extra.extend((pool_prompt, pool_foul))
+            blocks.extend((
+                {"t": "p",
+                 "text": "If Take your break shot stays on screen, check whether you are still placing the white "
+                         "ball. On the documented PS5 layout, Cross opens Move Cue Ball when that prompt is shown. "
+                         "Placement is not a shot. With the cue in hand, hold L2 at the table, then pull the cue "
+                         "back using the left stick or by holding R2 when the aiming prompts appear.",
+                 "claim_source": {**pool_prompt, "locus": "Photographed Break Shot, Move Cue Ball and Aim prompts",
+                                  "checked": "2026-12-17", "status": "reported"}},
+                {"t": "p",
+                 "text": "Place Cue Ball can also appear on your turn after an opponent pockets the white ball. "
+                         "Use the placement prompt when offered, then take your shot. This is ball in hand after a "
+                         "foul, not a second opening break and not a sign that the aiming control failed.",
+                 "claim_source": {**pool_foul, "locus": "Cue Ball Pocketed screen and observed Place Cue Ball turn",
+                                  "checked": "2026-12-17", "status": "reported"}},
+            ))
+            blocks.append({"t": "list", "track": False, "items": [
+                {"title": "Open the Rusty Anchor pool table on the map", "map_pin": "pool-015"},
+            ]})
         if url == DINO_CAP:
             blocks.append({"t": "list", "track": False, "items": [
                 {"title": "Open the Dino Golf Cap clothing pickup", "map_pin": "clothing-pickups-013"},
