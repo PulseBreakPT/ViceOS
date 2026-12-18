@@ -276,7 +276,7 @@
     "name": "8-Ball Break",
     "locus": "Sports 9",
     "title": "Restart a fresh rack after a miss",
-    "text": "This objective triggers on the opening break, not on a normal final pot. If the break does not sink the 8-ball, start a new rack before retrying instead of finishing the table and expecting credit.",
+    "text": "This objective triggers on the opening break, not on a normal final pot. If the break does not sink the 8-ball, start a new rack before retrying instead of finishing the table and expecting credit. The documented quick reset is to return the cue to its rack and pick it up again; check that a fresh rack is in place before the next break.",
     "evidence": "challenge"
   },
   {

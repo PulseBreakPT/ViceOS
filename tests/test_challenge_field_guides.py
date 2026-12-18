@@ -68,6 +68,7 @@ class ChallengeFieldGuides(unittest.TestCase):
         self.assertIn("below 30 minutes", self.local["challenges", "golf-rookie"]["sections"][1]["blocks"][0]["text"])
         self.assertIn("if Delights is open", self.local["challenges", "pool-streak"]["sections"][1]["blocks"][0]["text"])
         self.assertIn("second ball", self.local["challenges", "8-ball-break"]["sections"][1]["blocks"][0]["text"])
+        self.assertIn("return the cue to its rack", self.local["challenges", "8-ball-break"]["sections"][0]["blocks"][0]["text"])
         self.assertIn("pink band", self.local["challenges", "basketball-streak"]["sections"][1]["blocks"][0]["text"])
         self.assertIn("before the match ends", self.local["challenges", "triple-bank"]["sections"][1]["blocks"][0]["text"])
 
