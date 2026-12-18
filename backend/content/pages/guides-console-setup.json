@@ -200,7 +200,7 @@
       "heading": "A PS5 trophy is missing from your profile",
       "status": "official",
       "body": [
-        "If the PS5 lists a GTA VI trophy as earned but it does not appear on your profile, check that you are using the same PlayStation account. On the console home screen, open your profile picture, choose Trophies, press Options and select Sync Trophies.",
+        "If the PS5 lists a GTA VI trophy as earned but it does not appear on your profile, check that you are using the same PlayStation account. On the console home screen, open your profile picture, choose Trophies, press Options and select Sync Trophies. If you can see the earned trophy yourself but another player cannot see your GTA VI activity, check whether you hid the game from other players. On PS5, open Settings > Users and Accounts > Privacy, then View and Customise Your Privacy Settings > Hide your games from other players. Hiding GTA VI from your own Game Library is a different setting and does not change your profile.",
         "If the PS5 still lists the trophy as locked, check the exact unlock conditions and your in-game progress rather than treating it as a profile sync problem. Syncing trophies is separate from syncing game saves, and does not award a trophy the game has not registered."
       ],
       "links": [
@@ -211,6 +211,10 @@
         [
           "ViceOS: check GTA VI trophy requirements",
           "/track/trophies"
+        ],
+        [
+          "PlayStation Support · game activity privacy and library visibility",
+          "https://www.playstation.com/en-gb/support/games/hide-games-playstation-library/"
         ]
       ]
     },
@@ -376,6 +380,10 @@
     {
       "name": "Xbox: community standards and suspensions",
       "url": "https://www.xbox.com/en-GB/legal/community-standards"
+    },
+    {
+      "name": "PlayStation Support · game activity privacy and library visibility",
+      "url": "https://www.playstation.com/en-gb/support/games/hide-games-playstation-library/"
     }
   ]
 }

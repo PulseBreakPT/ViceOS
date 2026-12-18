@@ -38,7 +38,7 @@
       "status": "official",
       "body": [
         "Highlight GTA VI on the PS5 home screen and open its options to check save sync status. Error messages there help distinguish a transfer problem from choosing the wrong file inside the game.",
-        "If sync is still in progress, do not start a replacement save just because the other console looks behind. If the PS5 shows CE-118851-4, that code means the console could not sync saved data to PlayStation Plus cloud storage. Select Try Again on the Sync Status screen. If the same error affects multiple games, PlayStation recommends turning automatic sync off and back on. Check GTA VI’s status again before using another console."
+        "If sync is still in progress, do not start a replacement save just because the other console looks behind. If the PS5 shows CE-118851-4, that code means the console could not sync saved data to PlayStation Plus cloud storage. Select Try Again on the Sync Status screen. If the same error affects multiple games, PlayStation recommends turning automatic sync off and back on. Check GTA VI’s status again before using another console. If CE-118851-4 returns after a restart even though all games show Synced, Sony’s next step is to turn off Log In to PS5 Automatically under Settings > Users and Accounts > Login Settings. This changes automatic sign-in; it does not ask you to replace a save. If the code is CE-122154-5 instead, Sony advises waiting at least 15 minutes before selecting Try Again on the Sync Status screen. Check the result before opening GTA VI on another PS5; do not download another copy just to clear the error."
       ],
       "links": [
         [
@@ -48,6 +48,10 @@
         [
           "PlayStation Support · PS5 cloud sync error CE-118851-4",
           "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-118851-4/"
+        ],
+        [
+          "PlayStation Portugal · PS5 cloud sync error CE-122154-5",
+          "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-122154-5/"
         ]
       ]
     },
@@ -96,6 +100,10 @@
     {
       "name": "PlayStation Support · PS5 cloud sync error CE-118851-4",
       "url": "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-118851-4/"
+    },
+    {
+      "name": "PlayStation Portugal · PS5 cloud sync error CE-122154-5",
+      "url": "https://www.playstation.com/pt-pt/support/error-codes/ps5/ce-122154-5/"
     }
   ]
 }

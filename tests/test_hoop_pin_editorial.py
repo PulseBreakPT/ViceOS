@@ -62,14 +62,28 @@ class HoopPinEditorialTests(unittest.TestCase):
             self.assertNotIn("summary", entry)
             self.assertNotIn("entity", entry)
             self.assertNotIn("gtatown.com", json.dumps(entry))
-            count = 2 if key[1] == "basketball-rookie" else 1
+            count = 3 if key[1] == "basketball-rookie" else 1
             self.assertEqual(len(entry["sections"]), count)
             self.assertEqual(entry["sections"], authored[key]["sections"][-count:])
-            if count == 2:
+            if count == 3:
                 self.assertEqual(entry["sections"][0]["title"], "Three baskets at one stop")
                 self.assertIn("boundary between Salton and Tequesta", entry["sections"][1]["blocks"][0]["text"])
-                self.assertEqual(entry["sources"][-1]["url"], "https://www.powerpyx.com/gta-6-all-challenges-guide/")
+                self.assertEqual(entry["sources"][-2]["url"], "https://www.powerpyx.com/gta-6-all-challenges-guide/")
+                self.assertEqual(entry["sections"][2]["title"], "Check the clock before the first shot")
+                self.assertEqual(entry["sources"][-1]["url"], "https://gta6-japan.com/en/tips/check-in-game-time/")
+                self.assertIn("clock at the top", entry["sections"][2]["blocks"][0]["text"])
 
+
+    def test_rookie_clock_rejects_an_unreviewed_source(self):
+        import records
+        from hoop_pin_editorial import restore_hoop_challenge_prose
+
+        authored = copy.deepcopy(records.load([]))
+        rookie = authored[("challenges", "basketball-rookie")]
+        clock = next(s for s in rookie["sections"] if s["title"] == "Check the clock before the first shot")
+        clock["blocks"][0]["claim_source"]["url"] = "https://example.invalid/"
+        with self.assertRaisesRegex(ValueError, "Unverified challenge source: Check the clock"):
+            restore_hoop_challenge_prose({}, authored)
 
     def test_rookie_shortcuts_allow_only_the_reviewed_hoops(self):
         import records
@@ -105,10 +119,10 @@ class HoopPinEditorialTests(unittest.TestCase):
         self.assertFalse(section["blocks"][1]["track"])
         for invalid in ("basketball-055", "basketball-071"):
             bad = copy.deepcopy(authored)
-            bad[key]["sections"][-1]["blocks"][1]["items"][0]["map_pin"] = invalid
+            next(s for s in bad[key]["sections"] if s["title"] == "Use the Salton–Tequesta courts if you are in Vice City")["blocks"][1]["items"][0]["map_pin"] = invalid
             with self.assertRaisesRegex(ValueError, "Unverified Salton–Tequesta hoop shortcuts"):
                 restore_hoop_challenge_prose({}, bad)
         bad = copy.deepcopy(authored)
-        bad[key]["sections"][-1]["blocks"][1]["track"] = True
+        next(s for s in bad[key]["sections"] if s["title"] == "Use the Salton–Tequesta courts if you are in Vice City")["blocks"][1]["track"] = True
         with self.assertRaisesRegex(ValueError, "Unverified Salton–Tequesta hoop shortcuts"):
             restore_hoop_challenge_prose({}, bad)

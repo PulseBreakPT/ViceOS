@@ -118,6 +118,18 @@ def restore_hoop_challenge_prose(dossiers, authored_records):
                 raise ValueError(f"Unverified challenge source: {title}")
             sections.extend(extra)
             sources.append(backing)
+            clock_title = "Check the clock before the first shot"
+            clock_url = "https://gta6-japan.com/en/tips/check-in-game-time/"
+            clock = [s for s in original.get("sections", []) if s["title"] == clock_title]
+            if len(clock) != 1 or len(clock[0]["blocks"]) != 1:
+                raise ValueError(f"Missing reviewed challenge section: {clock_title}")
+            tip = clock[0]["blocks"][0]
+            evidence = tip.get("claim_source", {})
+            if (tip["t"] != "p" or clock[0].get("spoiler", False)
+                    or evidence.get("status") != "reported" or evidence.get("url") != clock_url):
+                raise ValueError(f"Unverified challenge source: {clock_title}")
+            sections.extend(clock)
+            sources.append(evidence)
         dossiers.setdefault(key, {
             "key": key[0], "slug": slug, "name": name, "status": "community",
             "checked": source["checked"], "source": source, "sections": sections,
