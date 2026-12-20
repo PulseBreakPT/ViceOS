@@ -58,7 +58,7 @@ jobs:
       - name: Install Yarn Classic
         run: npm install --global yarn@1.22.22
       - name: Restore Yarn package downloads
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/viceos-yarn
           key: viceos-yarn-classic-1.22.22-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('frontend/package.json', 'frontend/yarn.lock') }}
@@ -80,7 +80,7 @@ jobs:
         run: echo "sha=$(git rev-parse HEAD:media/gtavi)" >> "$GITHUB_OUTPUT"
       - name: Restore prepared official media
         id: media-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             frontend/public/static/official-gtavi
@@ -122,7 +122,7 @@ jobs:
         run: test -s build/index.html
       - name: Restore Chromium for Playwright 1.56.1
         if: github.event_name == 'pull_request'
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
           key: viceos-playwright-1.56.1-chromium-ubuntu-24.04-${{ runner.arch }}
