@@ -43,7 +43,7 @@ export function AccountHome({ route }) {
         )}
       </div>
       <LocalNote>There are no accounts. Everything on these pages is kept in this browser and never uploaded. Use Settings to download a backup.</LocalNote>
-      <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "14rem" }} data-testid="account-stats">
+      <div className="stat-row mt-[calc(var(--u)*10)]" data-testid="account-stats">
         <Stat id="account-favorites" label="Favorites" value={Object.keys(favs).length} to="/favorites" sub="Saved entries" />
         <Stat id="account-progress" label="Completion" value={comp ? `${comp.pct.toFixed(1)}%` : "—"} to="/progress" sub={comp ? `${comp.got.toLocaleString()} of ${comp.total.toLocaleString()} tracked` : "Loading"} />
         <Stat id="account-rounds" label="Rounds played" value={rounds} to="/play/leaderboards" sub="Across every game" />
@@ -51,7 +51,7 @@ export function AccountHome({ route }) {
       </div>
       <section className="section" data-testid="account-pages">
         <SectionHead title="Your pages" count={pages.length} />
-        <div className="grid-auto" style={{ "--min": "15rem" }}>{pages.map((r) => <RouteCard key={r.path} route={r} small />)}</div>
+        <div className="hub-rest !mt-0">{pages.map((r) => <RouteCard key={r.path} route={r} small />)}</div>
       </section>
       <section className="section" data-testid="account-recent">
         <SectionHead title="Recently viewed" count={Math.min(items.length, 6)} to="/account/history" id="account-recent" />

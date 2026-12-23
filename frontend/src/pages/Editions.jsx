@@ -64,9 +64,9 @@ const Pack = ({ ed, id, eyebrow }) => (
 const BuyerGuide = ({ guide }) => guide?.items?.length ? (
   <section className="section wrap" aria-label="Edition and upgrade guide" data-testid="edition-buyer-guide">
     <SectionHead title="Choose the right edition" />
-    <div className="grid-auto" style={{ "--min": "17rem" }}>
+    <div className="buyer-guide">
       {guide.items.map((item) => (
-        <article className="card h-full p-[calc(var(--u)*6)]" key={item.title}>
+        <article className="card p-[calc(var(--u)*6)]" key={item.title}>
           <h3 className="h3">{item.title}</h3>
           <p className="sm soft m-0 mt-2">{item.text}</p>
         </article>

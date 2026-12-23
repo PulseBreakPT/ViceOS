@@ -11,6 +11,7 @@ import { useCompare, usePrefs } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { Bars, Credit, Empty } from "@/components/kit";
 import { PageHead } from "@/components/Page";
+import { EntityCard } from "@/components/EntityCard";
 
 const KINDS = [["vehicles", "/garage/compare"], ["weapons", "/garage/compare/weapons"]];
 
@@ -36,6 +37,9 @@ export default function Compare({ route }) {
   const ents = [a, b, d].map((r, i) => (picked[i] && r.data?.entity?.slug === picked[i].slug ? r.data.entity : null)).filter(Boolean);
   const { data: hits,error: searchError } = useApi(term.length >= 2 ? `/catalog/${category}?q=${encodeURIComponent(term)}&limit=8&spoilers=${prefs.spoilers}` : null,{keepPreviousData:false});
   const options = term.length >= 2 ? (hits?.items || []).filter((e) => e.category === category && !e.masked) : [];
+
+  const { data: top } = useApi(picked.length ? null : `/catalog/${category}?sort=-tier&limit=8&spoilers=${prefs.spoilers}`,{keepPreviousData:false});
+  const suggested = (top?.items || []).filter((e) => e.category === category && !e.masked).slice(0, 8);
 
   const ready=ents.length===picked.length;
   const comparison=equipmentComparison(ready?ents:[],c.stats);
@@ -83,12 +87,17 @@ export default function Compare({ route }) {
 
       {picked.length>1&&<div className="flex flex-wrap items-center gap-3 mt-4"><ChoicePicker label="Compare view" value={differencesOnly?"differences":"all"} onChange={v=>setDifferencesOnly(v==="differences")} options={[["all","All statistics"],["differences","Differences only"]]} testId="compare-view" /><span className="xs mute">{ready?`${comparison.common.length} of ${c.stats.length} statistics documented for every visible selection`:"Loading comparable data…"}</span></div>}
       <div className="mt-[calc(var(--u)*8)]">
-        {picked.length === 0 ? (
+        {picked.length === 0 ? (<>
           <Empty title="Nothing to compare yet" action={<Link to={catalogPath(category)} className="btn mt-2" data-testid="compare-browse-link">Browse {c.label.toLowerCase()}</Link>}>
             Search above, or use the Compare button on any {c.one.toLowerCase()} card. Selections are kept on this device.
           </Empty>
+          {suggested.length > 1 && <section className="section" data-testid="compare-suggestions">
+            <h2 className="d3 mb-4">Start with the top tier</h2>
+            <div className="suggest-grid">{suggested.map((e) => <EntityCard key={e.slug} e={e} />)}</div>
+          </section>}
+          </>
         ) : (
-          <div className="grid gap-[calc(var(--u)*4)] overflow-x-auto pb-2" style={{ gridAutoFlow: "column", gridAutoColumns: "minmax(17rem, 1fr)" }} data-testid="compare-grid">
+          <div className="grid gap-[calc(var(--u)*4)] overflow-x-auto pb-2" style={{ gridTemplateColumns: "none", gridAutoFlow: "column", gridAutoColumns: "minmax(17rem, 1fr)" }} data-testid="compare-grid">
             {picked.map((p) => {
               const e = ents.find((x) => x.slug === p.slug);
               if (!e) {const request=[a,b,d][picked.indexOf(p)];return request.error?<article key={p.slug} className="card p-4 gap-3"><h2 className="h3">{p.name}</h2><p className="sm soft">This entry could not load.</p><button className="chip" onClick={()=>request.mutate()}>Retry</button><button className="chip" onClick={()=>toggle(p)}>Remove</button></article>:<div key={p.slug} className="skeleton h-96" />;}

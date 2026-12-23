@@ -8,6 +8,7 @@ import { fmtDate } from "@/lib/api";
 import { usePrefs } from "@/lib/store";
 import { CompareButton, FavButton, Img, Tile } from "@/components/kit";
 import { CheatCode } from "@/components/CheatCode";
+import { Skyline, hasSkyline } from "@/components/Skyline";
 
 const GRADE = { Platinum: "#dfe7f5", Gold: "#f6c453", Silver: "#c3cbd6", Bronze: "#cf8f63" };
 const NOUN = { brands: "models", gangs: "operations" };
@@ -22,12 +23,13 @@ const Masked = () => <span className="chip w-fit"><Lock aria-hidden="true" /> Sp
 
 // Shared anatomy uses the existing vehicle-card design tokens and components.
 export function CatalogueCard({ name, image, icon, eyebrow, subtitle, masked = false,
-  testId, link, actions, children, badge, className = "" }) {
+  testId, link, actions, children, badge, visual, className = "" }) {
+  const shown = image && !masked;
   return (
-    <article className={`card card--hover vehicle-card universal-card ${className}`} data-testid={testId}>
+    <article className={`card card--hover vehicle-card universal-card ${shown || visual ? "" : "is-bare"} ${masked ? "is-masked" : ""} ${className}`} data-testid={testId}>
       {badge}
       <div className="card__media vehicle-card__media">
-        {image && !masked ? <Img key={image} src={image} w={720} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" alt={name} className="absolute inset-0" /> : <Tile icon={icon} />}
+        {shown ? <Img key={image} src={image} w={720} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" alt={name} className="absolute inset-0" /> : visual || <Tile icon={masked ? Lock : icon} />}
       </div>
       <div className="vehicle-card__body">
         <h3 className="vehicle-card__title">{name}</h3>
@@ -53,6 +55,8 @@ export const EntityCard = ({ e, layout }) => {
   const isCheat = L === "cheats" || (L === "text-list" && e.category === "cheats");
   const link = isCheat ? null : <Link to={entityPath(e)} className="card__link" aria-label={e.masked ? `${e.name} — spoiler hidden` : e.name} data-testid={`card-link-${id}`} />;
   const fav = <FavButton entity={e} className="relative z-[2]" />;
+  // Without approved artwork the card shows the entry's own stats, never a stand-in picture.
+  const skyline = !e.masked && c.stats && hasSkyline(e.stats, c.stats) ? <Skyline stats={e.stats} defs={c.stats} /> : null;
 
   // Compact lookup pages mount no artwork or placeholder media. The
   // original image stays available for any dossier or infographic using it.
@@ -87,12 +91,12 @@ export const EntityCard = ({ e, layout }) => {
   // Preserve the approved automotive card exactly, except inline credits.
   if (e.category === "vehicles" && L === "spec") {
     return (
-      <article className="card card--hover vehicle-card" data-testid={`card-${id}`}>
+      <article className={`card card--hover vehicle-card ${e.masked ? "is-masked" : ""}`} data-testid={`card-${id}`}>
         <TierBadge entity={e} className="entity-tier-badge--corner" />
         <div className="card__media vehicle-card__media">
           {image && !e.masked
             ? <Img key={image} src={image} w={720} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" alt={e.name} className="absolute inset-0" />
-            : <Tile icon={c.icon} />}
+            : skyline || <Tile icon={e.masked ? Lock : c.icon} />}
         </div>
         <div className="vehicle-card__body">
           <h3 className="vehicle-card__title">{e.name}</h3>
@@ -124,7 +128,7 @@ export const EntityCard = ({ e, layout }) => {
   const actions = <>{compare ? <CompareButton entity={e} /> : <span aria-hidden="true" />}{fav}</>;
 
   return (
-    <CatalogueCard name={e.name} image={image} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
+    <CatalogueCard name={e.name} image={image} visual={skyline} icon={c.icon} eyebrow={eyebrow} subtitle={subtitle}
       masked={e.masked} testId={`card-${id}`} link={link} actions={actions} badge={<TierBadge entity={e} className="entity-tier-badge--corner" />}
       className={`catalogue-card--paired ${L === "cheats" ? "universal-card--cheat" : ""}`}>
       {L === "cheats" ? <CheatFields e={e} platform={prefs.platform} /> : <>

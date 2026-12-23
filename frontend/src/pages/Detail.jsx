@@ -20,6 +20,7 @@ import { blockFor } from "@/components/DetailBlocks";
 import { Gallery } from "@/components/Lightbox";
 import { ClaimSource, RecordMetrics, RecordNav, RecordSections, RecordSource } from "@/components/Record";
 import { EntityCard } from "@/components/EntityCard";
+import { Skyline, hasSkyline } from "@/components/Skyline";
 import { Bars, CompareButton, Credit, Crumbs, Empty, FavButton, Img, Notice, Rail, ShareButton, Status } from "@/components/kit";
 
 const SOURCE_TEXT = {
@@ -251,6 +252,7 @@ export default function Detail({ route, category, slug, dynamic }) {
       </div>
     </details>
   ) : null;
+  const chart = editorialEquipment && hasStats && hasSkyline(e.stats, c.stats);
   const leadBlock = ["cheats", "radio", "news", "guides", "locations", "outfits"].includes(category);
   const locationGallery = ["locations", "shops", "clothing", "weapons"].includes(category) && !e.masked ? entityOfficialGallery(e).filter(im => !rec?.gallery?.some(g => rs(typeof g === "string" ? g : g.src, 960) === rs(im.src, 960)) && (category === "weapons" || rs(e.image, 960) !== rs(im.src, 960))) : [];
   const cover = !e.masked && !["locations", "radio", "news", "outfits"].some(kind => kind === category && block) && !recordGallery.length && !locationGallery.length && e.image;
@@ -284,7 +286,7 @@ export default function Detail({ route, category, slug, dynamic }) {
       <RecordSections rec={storyPart(finalSections)} startIndex={overviewSections.length + mainSections.length} />
       {vehicleReference}
     </div>
-  ) : (block || specs || rec || cover || (weapon && hasStats)) && <>
+  ) : (block || specs || rec || cover) && <>
     {!e.masked && recordGallery.length > 0 && (
       <section className="grid gap-3" aria-label="Dossier images" data-testid="detail-official-gallery">
         <Gallery images={recordGallery} id="detail-official-gallery" cols={recordGallery.length === 1 ? "grid-cols-1" : undefined} feature={false} />
@@ -294,13 +296,6 @@ export default function Detail({ route, category, slug, dynamic }) {
     {locationGallery.length > 0 && <section className="grid gap-3" aria-label="Official subject gallery"><h2 className="h3">Official screenshots</h2><Gallery images={locationGallery} id="location-local-gallery" /><p className="xs mute">{category === "weapons" ? "Official edition imagery depicts the personalized variants; some screenshots show both variants. " : ""}Images © Rockstar Games</p></section>}
     {cover && <div className="card"><div className="card__media aspect-[16/10]"><Img src={e.image} w={1280} alt={e.name} className="absolute inset-0 w-full h-full object-contain" /></div></div>}
     {leadBlock && block}
-    {weapon && hasStats && (
-      <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
-        <h2 className="h3 mb-4">Performance</h2>
-        <Bars stats={e.stats} defs={c.stats} />
-        <p className="xs mute mt-4 mb-0">Stat bars use the game's 0 to 10 scale.</p>
-      </div>
-    )}
     <RecordSections rec={story} />
     {!leadBlock && block}
     {weapon ? vehicleReference : !block && specs}
@@ -308,9 +303,10 @@ export default function Detail({ route, category, slug, dynamic }) {
 
   return (
     <article data-testid="detail-page">
-      <header className={`wrap page-head head${pageBanner ? " official-media-head" : ""}`}
+      <header className={`wrap page-head head${pageBanner ? " official-media-head" : ""}${chart ? " dossier-head" : ""}`}
         data-banner={pageBanner || undefined}
         style={pageBanner ? { "--scene": `url("${rs(pageBanner, 1600)}")`, "--scene-small": `url("${rs(pageBanner, 960)}")` } : undefined}>
+        <div className="dossier-head__copy">
         <Crumbs items={dynamic ? [
           ...crumbsFor(route, true),
           ...(vehicle && e.facets?.type ? [[e.facets.type, catalogPath(category)+"?f="+encodeURIComponent("type:"+e.facets.type)]] : []),
@@ -325,6 +321,11 @@ export default function Detail({ route, category, slug, dynamic }) {
           {hasStats && <CompareButton entity={e} full />}
           {e.map && <Link to={mapPath(e.map)} className="btn btn--ghost btn--sm" data-testid="detail-map-link"><MapPin aria-hidden="true" /> Show on map</Link>}
         </div>
+        {quickFields.length > 0 && (
+          <dl className="quick-facts" aria-label="Quick information" data-testid="vehicle-quick-info">
+            {quickFields.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
+          </dl>
+        )}
         {!editorialEquipment && <RecordMetrics rec={rec} />}
         {!e.masked && e.extra?.trophyAccess && (
           <section aria-label="ViceOS trophy access review" className="card grid gap-2 p-4 mt-6 max-w-[44rem]" data-testid="trophy-access-review">
@@ -340,26 +341,15 @@ export default function Detail({ route, category, slug, dynamic }) {
             This entry is hidden because its source flags it as a spoiler. Revealing switches spoilers on across the whole companion.
           </Notice>
         )}
+        </div>
+        {chart && (
+          <section className="dossier-chart" aria-label="Performance" data-testid="detail-stats">
+            <h2 className="d4 m-0">Performance</h2>
+            <Skyline stats={e.stats} defs={c.stats} large />
+            <p className="xs mute m-0">In-game stats on the game's 0 to 10 scale.</p>
+          </section>
+        )}
       </header>
-      {vehicle && (quickFields.length > 0 || hasStats) && (
-        <div className="wrap vehicle-summary">
-      {quickFields.length > 0 && (
-        <section className="grid gap-3" aria-label="Quick information" data-testid="vehicle-quick-info">
-          <h2 className="h3">Quick information</h2>
-          <dl className="grid gap-2 m-0 sm:grid-cols-2">
-            {quickFields.map(([label, value]) => <div key={label} className="field sm"><dt>{label}</dt><dd>{value}</dd></div>)}
-          </dl>
-        </section>
-      )}
-      {hasStats && (
-        <div className="card p-[calc(var(--u)*5)]" data-testid="detail-stats">
-          <h2 className="h3 mb-4">Performance</h2>
-          <Bars stats={e.stats} defs={c.stats} />
-          <p className="xs mute mt-4 mb-0">Stat bars use the game's 0 to 10 scale.</p>
-        </div>
-      )}
-        </div>
-      )}
       <ContextualVisual entity={e} wrap />
 
       {lane ? (
