@@ -110,7 +110,7 @@ export default function Music({ route }) {
       <div className="wrap">
         <section className="section" data-testid="music-radio">
           <SectionHead title="Radio stations" count={radio.length} to="/more/radio" id="music-radio" />
-          <div className="grid-auto" style={{ "--min": "15rem" }}>
+          <div className="dial">
             {radio.map((s, i) => (
               <Reveal key={s.slug} delay={(i % 4) * 0.05} className="card card--hover">
                 <div className="card__media aspect-square">

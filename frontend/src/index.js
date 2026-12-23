@@ -9,6 +9,10 @@ import "@/companion.css";
 import "@/home.css";
 import "@/full-frame-media.css";
 import "@/signature.css";
+import "@/skyline.css";
+import "@/boulevard.css";
+import "@/citylights.css";
+import "@/passport.css";
 
 const queryClient = new QueryClient({
   defaultOptions: {

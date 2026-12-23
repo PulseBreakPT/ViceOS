@@ -72,7 +72,15 @@ export const Layout = ({ children }) => {
     setSearch(true);
   };
   const location = useLocation();
-  const returning = useNavigationType() === "POP";
+  // An address opened directly also arrives as POP, but its history entry is still
+  // unmarked. Only an entry the reader has already seen may restore its position.
+  const popped = useNavigationType() === "POP";
+  const arrival = useRef(null);
+  if (arrival.current?.location !== location) arrival.current = { location, fresh: window.history.state == null };
+  const returning = popped && !arrival.current.fresh;
+  useEffect(() => {
+    if (window.history.state == null) window.history.replaceState({ seen: true }, "");
+  }, [location]);
   useEffect(() => {
     const previous = window.history.scrollRestoration;
     window.history.scrollRestoration = "manual";
@@ -122,7 +130,7 @@ export const Layout = ({ children }) => {
         <main id="main" tabIndex={-1} ref={main} className="relative z-[1]" data-page-intent={policy.intent} data-content-density={policy.density} data-content-format={policy.format} data-adaptive-version={policy.version}>
           <AnimatePresence mode="wait" initial={false}>
             <motion.div key={pathname} data-resolved-path={pathname} initial={false} animate={{ opacity: 1 }} exit={{ opacity: 1 }}>
-              <RestorePosition entry={location.key} returning={returning} />
+              <RestorePosition entry={`${location.key}:${location.pathname}${location.search}`} returning={returning} />
               <RouteRecovery key={pathname}><Suspense fallback={<Fallback />}>{ready || (pathname === "/" && !error) ? children(location, openSearch) : error ? <div className="wrap page-head"><DataUnavailable retry={()=>mutate()} title="Navigation unavailable" /></div> : <Fallback />}</Suspense></RouteRecovery>
             </motion.div>
           </AnimatePresence>

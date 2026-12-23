@@ -60,7 +60,7 @@ export default function GameStatistics({ route }) {
   return <div className="wrap page-head" data-testid="game-statistics-page">
     <PageHead route={route} />
     <p className="xs mute mt-3">Research snapshot · 9 December 2026 · {total} measures · {dataset.groups.length} categories</p>
-    <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
+    <div className="figures-lead mt-8">
       {highlights.map(({ label, value }, i) => <Stat key={label} id={`game-stat-highlight-${i}`} label={label} value={format(value)} />)}
     </div>
     <div className="card p-4 sm:p-5 mt-6">
@@ -85,15 +85,15 @@ export default function GameStatistics({ route }) {
       </div>
     </section>
     {!filtered.length && <div className="card p-6 text-center"><h2 className="h3">No matching statistics</h2><p className="sm soft mt-2">Try a different search or reset your filters.</p></div>}
-    <div className="stat-columns">
-      {filtered.map(group => <section key={group.id} className="card min-w-0 overflow-hidden" aria-labelledby={`stat-${group.id}`}>
-        <header className="p-4 sm:p-5"><h2 id={`stat-${group.id}`} className="h3 m-0">{group.title}</h2><p className="xs mute mt-2 mb-0">{group.rows.length} measures</p></header>
-        <dl className="grid grid-cols-2 gap-x-3 px-3 sm:px-5 m-0" data-testid="statistics-category-grid">
-          {group.rows.map(row => <div key={row.label} className="flex min-w-0 flex-col items-start gap-1 border-t border-white/10 py-2.5">
-            <dt className="min-w-0 max-w-full text-sm break-words leading-tight">
-              {row.label}<span className="xs mute block mt-1 leading-tight">{KINDS[row.kind]}</span>
+    <div className="figures-list">
+      {filtered.map(group => <section key={group.id} className="figures" aria-labelledby={`stat-${group.id}`}>
+        <header className="figures__head"><h2 id={`stat-${group.id}`} className="figures__title">{group.title}</h2><p className="xs mute mt-2 mb-0">{group.rows.length} measures</p></header>
+        <dl className="figures__grid" data-testid="statistics-category-grid">
+          {group.rows.map(row => <div key={row.label} className="figure" data-kind={row.kind}>
+            <dt>
+              {row.label}<span className="figure__kind">{KINDS[row.kind]}</span>
             </dt>
-            <dd className="m-0 min-w-0 max-w-full break-words font-semibold tabular-nums text-base sm:text-lg leading-tight">{format(row.value)}</dd>
+            <dd>{format(row.value)}</dd>
           </div>)}
         </dl>
       </section>)}

@@ -8,6 +8,7 @@ import { tid, useManifest } from "@/lib/routes";
 import "@/global-navigation.css";
 import { Mark } from "@/components/layout/Header";
 import { PlatformToggle } from "@/components/kit";
+import { CATS, SECTION_ICONS, TEMPLATE_ICONS } from "@/lib/categories";
 import { InstallMenuAction } from "@/components/layout/InstallPromotion";
 
 const LinkRows = ({ entries, pathname, onPick, prefix = "menu", id }) => (
@@ -20,6 +21,9 @@ const LinkRows = ({ entries, pathname, onPick, prefix = "menu", id }) => (
     </li>)}
   </ul>
 );
+
+// Shown beside the categories until one is chosen, so the first view is never blank.
+const STARTERS = ["/map", "/progress", "/guides", "/garage/vehicles", "/cheats", "/robberies", "/more/characters"];
 
 export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requestedGroup }) => {
   const m = useManifest();
@@ -50,6 +54,7 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
   const group=groups.find(g=>g.id===selection.group);
   const quick=quickLinks(m,history,favs,pathname,prefs.spoilers);
   const recent=recentPages(m,history,pathname,prefs.spoilers);
+  const starters=STARTERS.map(p=>m.byPath[p]).filter(r=>r&&(prefs.spoilers||!r.spoiler));
   const remembered=NAV_GROUPS.find(g=>g.id===memory);
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
@@ -108,8 +113,17 @@ export const Menu = ({ open, onOpenChange, onSearch, onCloseAutoFocus, requested
                     })}
                   </div>
                 </>:<div className="nav2-recent">
-                  <h2 className="d3 m-0">{recent.length?"Recently viewed":"Find anything"}</h2>
-                  {recent.length?<LinkRows entries={recent} pathname={pathname} onPick={close} prefix="nav-recent"/>:<p className="soft">Choose a category or search the companion.</p>}
+                  <h2 className="d3 m-0">Start here</h2>
+                  <div className="starters" data-testid="menu-starters">
+                    {starters.map(r=>{
+                      const Icon=CATS[r.entity]?.icon||TEMPLATE_ICONS[r.template]||SECTION_ICONS[r.section];
+                      return <Link key={r.path} to={r.path} onClick={close} className="starter" data-testid={`menu-starter-${tid(r.path)}`}>
+                        {Icon&&<Icon aria-hidden="true"/>}<span className="d3">{r.title}</span>{r.count!=null&&<span className="starter__count">{r.count.toLocaleString()}</span>}
+                      </Link>;
+                    })}
+                  </div>
+                  {recent.length>0&&<h2 className="d3 m-0 mt-6">Recently viewed</h2>}
+                  {recent.length?<LinkRows entries={recent} pathname={pathname} onPick={close} prefix="nav-recent"/>:null}
                   {recent.length>0&&<Link to="/account/history" className="btn btn--ghost btn--sm w-fit" onClick={close}>View history</Link>}
                 </div>}
               </section>

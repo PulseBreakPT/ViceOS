@@ -24,19 +24,27 @@ export default function Online({ route }) {
         <SectionHead title="Confirmed" />
         {off ? (
           <>
-            <div className="card p-[calc(var(--u)*6)] gap-3 max-w-[64rem]">
+            <div className="card p-[calc(var(--u)*6)] gap-3 brief">
               <Status value="official" testid="online-status-official" />
               <h3 className="d3">GTA+ member benefits in GTA VI</h3>
+              <div className="brief__columns">
+                <div>
               <p className="body soft m-0 max-w-[60ch]">{off.gtaplus.intro}</p>
               <ReferenceLink className="credit w-fit" href={off.gtaplus.source} target="_blank" rel="noopener noreferrer">Source: Rockstar Games — GTA+</ReferenceLink>
+                </div>
+                <div>
               <p className="body soft m-0 max-w-[60ch]" data-testid="online-which-game">
                 Check which game the offer names before opening the Store. For example, Rockstar’s December 10 supercar offer pointed to The Vinewood Car Club in GTA Online, not to the Store in GTA VI. For the GTA VI car and garage, see the Chapter 3 benefit below.
               </p>
               <ReferenceLink className="credit w-fit" href="https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online" target="_blank" rel="noopener noreferrer">Source: Rockstar Newswire · December 10 GTA Online offer</ReferenceLink>
+                </div>
+                <div>
               <p className="body soft m-0 max-w-[60ch]" data-testid="online-claimed-vs-ongoing">
                 When membership ends, Rockstar’s terms distinguish rewards you already claimed from ongoing perks. Your account keeps individual GTA VI rewards claimed while active. Unclaimed rewards are lost, and subscription-only discounts and services stop. Check the named item in the in-game GTA+ Store to make sure you’ve claimed it.
               </p>
               <ReferenceLink className="credit w-fit" href="https://www.rockstargames.com/gta-plus/legal" target="_blank" rel="noopener noreferrer">Source: Rockstar Games · GTA+ subscription terms</ReferenceLink>
+                </div>
+              </div>
             </div>
             <div className="grid-auto mt-[calc(var(--u)*4)]" style={{ "--min": "17rem" }}>
               {off.gtaplus.benefits.map((b, i) => (

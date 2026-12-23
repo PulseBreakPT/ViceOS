@@ -84,7 +84,7 @@ export const Rounds = ({ route, id, intro, load, onDone, children, cta = "Start 
     <div className="wrap page-head" data-testid={`${id}-page`}>
       <PageHead route={route} lead={state === "intro" ? intro : false} />
       {state === "intro" && (
-        <div data-testid="rounds-intro">
+        <div className="rounds-stage" data-testid="rounds-intro">
           {children}
           <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
             <button type="button" className="btn" onClick={start} data-testid="rounds-start">{cta} <ArrowRight className="nudge" aria-hidden="true" /></button>

@@ -91,16 +91,18 @@ export default function GuidesIndex({ route }) {
             testId="catalog-sort-select" options={[["default","Featured order"],["name","Name A–Z"],["-name","Name Z–A"]]} />
         </details>
       </div>
-      <div className={overview ? "guide-directory" : undefined}>
+      <div className={overview ? "guide-desk" : undefined}>
       {overview && <nav ref={topics} tabIndex={-1} className="guide-topics" aria-label="Guide categories" data-testid="guide-topic-nav">
         <h2 className="h3 m-0">Browse by topic</h2>
         <div className="guide-topics__grid">
           {allGroups.map(g => <button key={g.key} type="button" className="guide-topic" aria-pressed={active === g.key}
             onClick={() => browseTopic(g.key)} data-testid={`guide-browse-${g.key}`}>
-            <span>{g.label}</span><span className="count">{g.items.length}</span><ChevronRight aria-hidden="true" />
+            <span className="guide-topic__name">{g.label}</span><span className="guide-topic__count">{g.items.length} <span>{g.items.length === 1 ? "guide" : "guides"}</span></span>
+            <span className="guide-topic__pages" aria-hidden="true">{g.items.map(item => <i key={item.path} />)}</span>
           </button>)}
           <button type="button" className="guide-topic" aria-pressed={topic === "all" && !q} onClick={() => browseTopic("all")} data-testid="guide-browse-all">
-            <span>All guides</span><span className="count">{total}</span><ChevronRight aria-hidden="true" />
+            <span className="guide-topic__name">All guides</span><span className="guide-topic__count">{total} <span>guides</span></span>
+            <span className="guide-topic__pages" aria-hidden="true">{allGroups.flatMap(g => g.items).map((item, i) => <i key={`${item.path}-${i}`} />)}</span>
           </button>
         </div>
       </nav>}

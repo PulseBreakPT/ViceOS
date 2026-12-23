@@ -11,10 +11,23 @@ import { best, eraseData, exportData, importData, useCollections, useFavorites, 
 import { usePage } from "@/lib/page";
 import { Empty, Img, PlatformToggle, SectionHead, Status } from "@/components/kit";
 import { Meter, PageHead, RouteCard, Row, Seg, Stat } from "@/components/Page";
+import { PlayerCard } from "@/components/PlayerCard";
+import { CityLights } from "@/components/CityLights";
 import { GAMES } from "@/pages/Play";
 
 const EMPTY = {};
-const when = (at) => new Date(at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
+const when = (at) => new Date(at).toLocaleTimeString("en-US", { timeStyle: "short" });
+const day = (at) => new Date(at).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+const byDay = (items) => {
+  const days = [];
+  items.forEach((x) => { const d = day(x.at); if (days[days.length - 1]?.d !== d) days.push({ d, list: [] }); days[days.length - 1].list.push(x); });
+  return days;
+};
+const Diary = ({ items, testId, children }) => (
+  <div className="diary" data-testid={testId}>
+    {byDay(items).map(({ d, list }) => <section key={d} className="diary__day"><h2 className="diary__date">{d}</h2><div className="diary__list">{list.map(children)}</div></section>)}
+  </div>
+);
 const LocalNote = ({ children }) => <p className="sm soft max-w-[64ch] mt-[calc(var(--u)*6)] mb-0" data-testid="local-note">{children}</p>;
 
 export function AccountHome({ route }) {
@@ -30,33 +43,35 @@ export function AccountHome({ route }) {
   const pages = siblings(route).filter((r) => r.path !== route.path);
   return (
     <div className="wrap page-head" data-testid="account-page">
-      <div className="flex flex-wrap items-end justify-between gap-[calc(var(--u)*8)]">
-        <PageHead route={route} title={profile.name ? `Hi, ${profile.name}` : undefined} />
+      <PageHead route={route} title={profile.name ? `Hi, ${profile.name}` : undefined} />
+      <LocalNote>There are no accounts. Everything on these pages is kept in this browser and never uploaded. Use Settings to download a backup.</LocalNote>
+      <div className="dossier mt-[calc(var(--u)*10)]">
+      <PlayerCard comp={comp} brief>
         {faces.length > 0 && (
-          <div className="flex -space-x-4" data-testid="account-faces">
+          <div className="pass__faces" data-testid="account-faces">
             {faces.map((e) => (
-              <Link key={e.slug} to={entityPath(e)} className="block w-24 h-24 rounded-full overflow-hidden ring-4 ring-[var(--t-800)]" aria-label={e.name} data-testid={`account-face-${e.slug}`}>
+              <Link key={e.slug} to={entityPath(e)} className="pass__face" aria-label={e.name} data-testid={`account-face-${e.slug}`}>
                 <Img src={e.image} w={240} alt="" className="w-full h-full object-cover object-top" />
               </Link>
             ))}
           </div>
         )}
-      </div>
-      <LocalNote>There are no accounts. Everything on these pages is kept in this browser and never uploaded. Use Settings to download a backup.</LocalNote>
-      <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "14rem" }} data-testid="account-stats">
+      </PlayerCard>
+      <div className="stat-row" data-testid="account-stats">
         <Stat id="account-favorites" label="Favorites" value={Object.keys(favs).length} to="/favorites" sub="Saved entries" />
         <Stat id="account-progress" label="Completion" value={comp ? `${comp.pct.toFixed(1)}%` : "—"} to="/progress" sub={comp ? `${comp.got.toLocaleString()} of ${comp.total.toLocaleString()} tracked` : "Loading"} />
         <Stat id="account-rounds" label="Rounds played" value={rounds} to="/play/leaderboards" sub="Across every game" />
         <Stat id="account-history" label="Pages viewed" value={items.length} to="/account/history" sub="The most recent 60 are kept" />
       </div>
+      </div>
       <section className="section" data-testid="account-pages">
         <SectionHead title="Your pages" count={pages.length} />
-        <div className="grid-auto" style={{ "--min": "15rem" }}>{pages.map((r) => <RouteCard key={r.path} route={r} small />)}</div>
+        <div className="hub-rest !mt-0">{pages.map((r) => <RouteCard key={r.path} route={r} small />)}</div>
       </section>
       <section className="section" data-testid="account-recent">
         <SectionHead title="Recently viewed" count={Math.min(items.length, 6)} to="/account/history" id="account-recent" />
         {items.length === 0 ? <p className="body soft m-0">Pages you open will show up here.</p> : (
-          <div className="grid gap-2 md:grid-cols-2 max-w-[72rem]">
+          <div className="grid gap-2 md:grid-cols-2">
             {items.slice(0, 6).map((v) => <Row key={v.path} id={`account-recent-${tid(v.path)}`} name={v.title} sub={v.path} to={v.path} />)}
           </div>
         )}
@@ -68,10 +83,13 @@ export function AccountHome({ route }) {
 export function Profile({ route }) {
   usePage(route.title, route.theme);
   const [profile, setProfile] = useProfile();
+  const comp = useCompletion();
   return (
     <div className="wrap page-head" data-testid="profile-page">
       <PageHead route={route} />
-      <div className="grid gap-[calc(var(--u)*4)] lg:grid-cols-2 mt-[calc(var(--u)*12)] max-w-[80rem]">
+      <div className="dossier mt-[calc(var(--u)*10)]">
+      <PlayerCard comp={comp} />
+      <div className="grid gap-[calc(var(--u)*4)] xl:grid-cols-2">
         <div className="card p-[calc(var(--u)*6)] gap-4" data-testid="profile-name">
           <label><span className="label">Display name</span>
             <input className="input" value={profile.name} maxLength={24} onChange={(e) => setProfile({ name: e.target.value })} placeholder="Player" data-testid="profile-name-input" />
@@ -94,6 +112,7 @@ export function Profile({ route }) {
           <Link to="/progress/compare" className="btn btn--ghost btn--sm w-fit" data-testid="profile-compare-link">Open Progress Comparison</Link>
         </div>
       </div>
+      </div>
       <LocalNote>Saved automatically in this browser. Nothing is sent to a server.</LocalNote>
     </div>
   );
@@ -112,9 +131,9 @@ export function History({ route }) {
       {items.length === 0 ? (
         <div className="mt-[calc(var(--u)*8)] max-w-[60rem]"><Empty title="No history yet" action={<Link to="/explore" className="btn mt-2" data-testid="history-explore-link">Start exploring</Link>}>Pages you open will be listed here.</Empty></div>
       ) : (
-        <div className="grid gap-2 mt-[calc(var(--u)*8)] max-w-[72rem]" data-testid="history-list">
-          {items.map((v) => <Row key={v.path} id={`history-${tid(v.path)}`} name={v.title} sub={v.path} to={v.path}><span className="xs mute flex-none tabular-nums">{when(v.at)}</span></Row>)}
-        </div>
+        <Diary items={items} testId="history-list">
+          {(v) => <Row key={v.path} id={`history-${tid(v.path)}`} name={v.title} sub={v.path} to={v.path}><span className="xs mute flex-none tabular-nums">{when(v.at)}</span></Row>}
+        </Diary>
       )}
     </div>
   );
@@ -123,7 +142,7 @@ export function History({ route }) {
 const Toggle = ({ id, label, text, on, onChange }) => (
   <div className="card !flex-row flex-wrap items-center gap-[calc(var(--u)*5)] p-[calc(var(--u)*5)]" data-testid={`setting-${id}`}>
     <div className="flex-1 min-w-[14rem]"><h2 className="h3 !text-white">{label}</h2><p className="sm soft m-0 mt-1">{text}</p></div>
-    <button type="button" role="switch" aria-checked={on} aria-pressed={on} className="btn btn--ghost btn--sm min-w-[5rem]" onClick={() => onChange(!on)} data-testid={`setting-${id}-toggle`}>{on ? "On" : "Off"}</button>
+    <button type="button" role="switch" aria-checked={on} aria-pressed={on} className="switch" onClick={() => onChange(!on)} data-testid={`setting-${id}-toggle`}>{on ? "On" : "Off"}</button>
   </div>
 );
 
@@ -162,7 +181,7 @@ export function Settings({ route }) {
   return (
     <div className="wrap page-head" data-testid="settings-page">
       <PageHead route={route} />
-      <section className="section" data-testid="settings-preferences">
+      <section className="section settings" data-testid="settings-preferences">
         <SectionHead title="Preferences" />
         <div className="grid gap-[calc(var(--u)*3)] max-w-[72rem]">
           <Toggle id="spoilers" label="Show spoilers" text="Reveals mission names, trophy descriptions and anything else a source flags as a spoiler." on={prefs.spoilers} onChange={(v) => setPrefs({ spoilers: v })} />
@@ -173,7 +192,7 @@ export function Settings({ route }) {
           </div>
         </div>
       </section>
-      <section className="section" data-testid="settings-data">
+      <section className="section settings" data-testid="settings-data">
         <SectionHead title="Your data" />
         <div className="grid gap-[calc(var(--u)*3)] max-w-[72rem]">
           <div className="card p-[calc(var(--u)*5)] gap-3">
@@ -224,15 +243,15 @@ export function Notifications({ route }) {
         <span className="xs mute">The companion cannot send push notifications or email. This page lists what changed since you last marked it as read.</span>
       </div>
       {!items ? <div className="skeleton h-64 mt-[calc(var(--u)*8)]" /> : (
-        <div className="grid gap-2 mt-[calc(var(--u)*8)] max-w-[72rem]" data-testid="notifications-list">
-          {items.map((x) => (
-            <Row key={x.id} id={`notification-${x.id}`} name={x.title} sub={`${x.kind} · ${new Date(x.at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}`} to={x.to}
+        <Diary items={items} testId="notifications-list">
+          {(x) => (
+            <Row key={x.id} id={`notification-${x.id}`} name={x.title} sub={x.kind} to={x.to}
               lead={<i className="dot" style={{ background: x.at > seen ? "var(--accent-1)" : "var(--t-550)" }} aria-label={x.at > seen ? "New" : "Read"} />}>
               {x.at > seen && <span className="chip chip--on flex-none">New</span>}
               <Status value={x.status} />
             </Row>
-          ))}
-        </div>
+          )}
+        </Diary>
       )}
     </div>
   );
@@ -315,7 +334,7 @@ export function Stats({ route }) {
   return (
     <div className="wrap page-head" data-testid="stats-page">
       <PageHead route={route} />
-      <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "14rem" }} data-testid="stats-summary">
+      <div className="stat-row mt-[calc(var(--u)*10)]" data-testid="stats-summary">
         <Stat id="stats-completion" label="Completion" value={comp ? `${comp.pct.toFixed(1)}%` : "—"} to="/progress" />
         <Stat id="stats-favorites" label="Favorites" value={Object.keys(favs).length} to="/favorites" />
         <Stat id="stats-rounds" label="Rounds played" value={rounds} to="/play/leaderboards" />
@@ -324,11 +343,11 @@ export function Stats({ route }) {
       </div>
       <section className="section" data-testid="stats-progress">
         <SectionHead title="Progress by category" count={comp?.rows.length} to="/progress" id="stats-progress" />
-        {!comp ? <div className="skeleton h-40" /> : <div className="grid-auto" style={{ "--min": "19rem" }}>{comp.rows.map((r) => <Meter key={r.key} id={`stats-row-${r.key}`} label={r.label} n={r.n} total={r.total} to={r.to} />)}</div>}
+        {!comp ? <div className="skeleton h-40" /> : <CityLights comp={comp} id="stats-row" />}
       </section>
       <section className="section" data-testid="stats-games">
         <SectionHead title="Games" count={games.length} to="/play" id="stats-games" />
-        <div className="grid gap-2 max-w-[72rem]">
+        <div className="grid gap-2 md:grid-cols-2">
           {games.map((g) => (
             <Row key={g.id} id={`stats-game-${g.id}`} name={g.label} sub={g.n ? `${g.n} ${g.n === 1 ? "round" : "rounds"} · average ${Math.round(g.avg * 100)}%` : "Not played yet"} to={g.to}>
               <span className="font-semibold tabular-nums flex-none" data-testid={`stats-game-best-${g.id}`}>{g.n ? `Best ${Math.round(g.best * 100)}%` : "—"}</span>

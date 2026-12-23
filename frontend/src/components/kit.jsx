@@ -124,7 +124,7 @@ export const Bars = ({ stats = {}, defs = [], best = {}, compact = false }) => (
 );
 
 export const Empty = ({ title, children, action }) => (
-  <div className="card p-[calc(var(--u)*8)] items-start gap-3" data-testid="empty-state">
+  <div className="card empty p-[calc(var(--u)*8)] items-start gap-3" data-testid="empty-state">
     <h2 className="d3">{title}</h2>
     <p className="body soft max-w-[48ch] m-0">{children}</p>
     {action}

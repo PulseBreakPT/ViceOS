@@ -3,7 +3,7 @@ import { scoreTone, rankTone } from "@/lib/rankingPalette.mjs";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { money, useApi } from "@/lib/api";
+import { money, useAll, useApi } from "@/lib/api";
 import { CATS, entityPath, slugify } from "@/lib/categories";
 import { usePage } from "@/lib/page";
 import { EntityCard } from "@/components/EntityCard";
@@ -36,6 +36,7 @@ export function Tiers({ route }) {
   const requestedMode = params.get("by") || "overall";
   const by = validMode(kind,requestedMode) ? requestedMode : "overall";
   const c = CATS[kind];
+  const entries = useAll(kind, false);
   const { data, error } = useApi(`/tiers/${kind}?by=${by}${group ? `&group=${encodeURIComponent(group)}` : ""}`, {keepPreviousData:false});
   return (
     <div className="wrap page-head" data-testid="tiers-page">
@@ -59,12 +60,21 @@ export function Tiers({ route }) {
       {error ? <Empty title="Ranking unavailable">The current ranking data could not be loaded.</Empty> : !data ? <div className="skeleton h-[40vh] mt-[calc(var(--u)*8)]" /> : data.total === 0 ? (
         <div className="mt-[calc(var(--u)*8)]"><Empty title="Nothing to rank">No entries with stat bars match this filter.</Empty></div>
       ) : (
-        <div className="grid gap-[calc(var(--u)*8)] mt-[calc(var(--u)*10)]" data-testid="tiers-list">
+        <>
+        <ol className="podium" aria-label="Highest scores">
+          {data.tiers.flatMap((t) => t.items).slice(0, 3).map((e) => (
+            <li key={e.slug}>
+              <p className="podium__rank"><span className="podium__n"><span className="sr-only">Rank </span>{e.rank}</span> <span>Score {e.score.toFixed(2)}</span></p>
+              <EntityCard e={(entries || []).find((x) => x.slug === e.slug) || { category: kind, ...e }} />
+            </li>
+          ))}
+        </ol>
+        <div className="tier-bands" data-testid="tiers-list">
           {data.tiers.filter((t) => t.items.length).map((t) => {
             const items = open[t.tier] ? t.items : t.items.slice(0, 12);
             return (
-              <section key={t.tier} className="grid gap-[calc(var(--u)*4)] md:grid-cols-[auto_1fr] items-start" data-testid={`tier-${t.tier}`}>
-                <div className="flex md:flex-col items-center gap-3"><span className={`tier tier--${t.tier}`}>{t.tier}</span><span className="xs mute tabular-nums">{t.items.length}</span></div>
+              <section key={t.tier} className="tier-band" aria-label={`Tier ${t.tier}`} data-tier={t.tier} data-testid={`tier-${t.tier}`}>
+                <div className="tier-band__mark"><span className={`tier tier--${t.tier}`}>{t.tier}</span><span className="sm soft tabular-nums">{t.items.length} {t.items.length === 1 ? "entry" : "entries"}</span></div>
                 <div>
                   <div className="grid gap-2 md:grid-cols-2 2xl:grid-cols-3">
                     {items.map((e) => (
@@ -83,6 +93,7 @@ export function Tiers({ route }) {
             );
           })}
         </div>
+        </>
       )}
     </div>
   );
@@ -97,7 +108,7 @@ const TopList = ({ stat, label, type }) => {
       {!data ? <div className="skeleton h-48" /> : items.length === 0 ? <p className="sm soft m-0">No stat bars for this type.</p> : (
         <ol className="list-none m-0 p-0 grid gap-2">
           {items.map((e, i) => (
-            <li key={e.slug}>
+            <li key={e.slug} className="best" style={{ "--v": e.stats[stat] / 10 }}>
               <Row id={`bestfor-${stat}-${e.slug}`} name={e.name} sub={e.subtitle} to={entityPath(e)} source={e.source} lead={<span className="count rank-position flex-none" data-rank-tone={rankTone(i + 1)}>{i + 1}</span>}>
                 <span className="rank-score font-semibold tabular-nums flex-none" data-score-tone={scoreTone(e.stats[stat])}>{Number(e.stats[stat]).toFixed(1)}</span>
               </Row>
@@ -123,7 +134,7 @@ export function BestFor({ route }) {
       </div>
       <p className="sm soft max-w-[64ch] mt-[calc(var(--u)*5)]">The five highest in-game stat bars for each job, among vehicles that are not flagged as spoilers. Bars use the game's 0 to 10 scale.</p>
       {type && (
-        <div className="grid gap-[calc(var(--u)*4)] md:grid-cols-2 xl:grid-cols-3 mt-[calc(var(--u)*6)]" data-testid="bestfor-grid">
+        <div className="best-grid mt-[calc(var(--u)*6)]" data-testid="bestfor-grid">
           {CATS.vehicles.stats.map(([k, label]) => <TopList key={`${type}-${k}`} stat={k} label={label} type={type} />)}
         </div>
       )}

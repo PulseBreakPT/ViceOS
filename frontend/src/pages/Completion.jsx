@@ -5,11 +5,12 @@ import GameGoals, { ProgressViewNavigation } from "./GameGoals";
 import MapPinChangeLog from "@/components/MapPinChangeLog";
 import { Check, ChevronDown, Eye, EyeOff, Lock, MapPin, RotateCcw } from "lucide-react";
 import { useAll } from "@/lib/api";
-import { useCompletion } from "@/lib/progress";
+import { markedCount, useCompletion } from "@/lib/progress";
 import { usePrefs, useProgress } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { Notice, SectionHead } from "@/components/kit";
-import { Gauge, Meter, PageHead } from "@/components/Page";
+import { Meter, PageHead } from "@/components/Page";
+import { CityLights } from "@/components/CityLights";
 
 const SECTIONS = [["missions", "Missions"], ["trophies", "Trophies"], ["challenges", "Challenges"]];
 const ELSEWHERE = ["vehicles", "outfits"];
@@ -33,24 +34,17 @@ function CatalogueCompletion({ route }) {
 
   return (
     <div className="wrap page-head" data-testid="completion-page">
-      <div className="grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] items-end">
-        <PageHead route={route} />
-        <div className="card !flex-row items-center gap-[calc(var(--u)*6)] p-[calc(var(--u)*6)]" data-testid="completion-overall">
-          <Gauge pct={comp?.pct || 0} />
-          <div>
-            <p className="h3 !text-white m-0" data-testid="completion-tally">{comp?`${comp.got.toLocaleString()} of ${comp.total.toLocaleString()}`:"Loading progress…"}</p>
-            <p className="xs mute mt-1 mb-3">Stored on this device only.</p>
+      <PageHead route={route} />
+      <CityLights comp={comp} id="completion-block" testId="completion-overall" tallyId="completion-tally">
             {confirm ? (
               <span className="flex flex-wrap gap-2">
                 <button type="button" className="chip chip--on" onClick={() => { reset(); setConfirm(false); }} data-testid="completion-reset-confirm">Erase progress</button>
                 <button type="button" className="chip" onClick={() => setConfirm(false)} data-testid="completion-reset-cancel">Keep it</button>
               </span>
             ) : (
-              <button type="button" className="chip" disabled={!Object.keys(done).length} onClick={() => setConfirm(true)} data-testid="completion-reset"><RotateCcw aria-hidden="true" /> Reset</button>
+              <button type="button" className="chip" disabled={!markedCount(done)} onClick={() => setConfirm(true)} data-testid="completion-reset"><RotateCcw aria-hidden="true" /> Reset</button>
             )}
-          </div>
-        </div>
-      </div>
+      </CityLights>
 
       <ProgressViewNavigation />
       <Notice status="unknown" className="mt-[calc(var(--u)*8)]">

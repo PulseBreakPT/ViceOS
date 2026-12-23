@@ -210,7 +210,7 @@ function EntityCatalogue({ route }) {
             {fresh.items.map((e) => <li key={e.slug}><EntityCard e={e} layout="text-list" /></li>)}
           </ul>
         ) : (
-          <div className={gridClass} style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
+          <div className={route.entity === "news" ? "news-river" : gridClass} style={{ "--min": MIN[c.layout] }} data-testid="catalog-grid">
             {fresh.items.map((e) => <EntityCard key={e.slug} e={e} />)}
           </div>
         ))}

@@ -67,7 +67,7 @@ export default function Media({ route }) {
         {show("videos") && (
           <section id="videos" className="section scroll-mt-24">
             <SectionHead title="Videos" count={off.videos.length} />
-            <div className="grid gap-[calc(var(--u)*4)] md:grid-cols-2 xl:grid-cols-3">
+            <div className="reel">
               {off.videos.map((v, i) => (
                 <Reveal key={v.slug} delay={(i % 3) * 0.05} className="card card--hover">
                   <div className="card__media aspect-[16/9]">
