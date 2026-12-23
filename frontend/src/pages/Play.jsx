@@ -102,7 +102,7 @@ export function RankIt({ route }) {
     <div className="wrap page-head" data-testid="rank-page">
       <PageHead route={route} lead={state === "intro" ? route.blurb : false} />
       {state === "intro" && (
-        <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
+        <div className="rounds-stage flex flex-wrap items-center gap-3">
           <button type="button" className="btn" onClick={start} data-testid="rank-start">Start {RANK_ROUNDS} rounds <ArrowRight className="nudge" aria-hidden="true" /></button>
           {scores.rank?.length > 0 && <span className="chip" data-testid="rank-best">Best: {Math.round(best(scores.rank) * 100)}%</span>}
         </div>
@@ -188,7 +188,7 @@ export function WhereIn({ route }) {
       <PageHead route={route} lead={state === "intro" ? route.blurb : false} />
       {state === "intro" && (
         <>
-          <div className="flex flex-wrap items-center gap-3 mt-[calc(var(--u)*8)]">
+          <div className="rounds-stage flex flex-wrap items-center gap-3">
             <button type="button" className="btn" disabled={!geo} onClick={start} data-testid="where-start">Start {WHERE_ROUNDS} rounds <ArrowRight className="nudge" aria-hidden="true" /></button>
             {scores.where?.length > 0 && <span className="chip" data-testid="where-best">Best: {Math.round(best(scores.where) * 100)}%</span>}
           </div>
@@ -236,7 +236,7 @@ export function Leaderboards({ route }) {
     <div className="wrap page-head" data-testid="leaderboards-page">
       <PageHead route={route} />
       <Notice status="unknown" className="mt-[calc(var(--u)*8)] max-w-[70rem]">Personal scores from this device only. No global leaderboard.</Notice>
-      <div className="grid gap-[calc(var(--u)*3)] mt-[calc(var(--u)*8)] max-w-[72rem]" data-testid="leaderboards-list">
+      <div className="score-grid mt-[calc(var(--u)*8)]" data-testid="leaderboards-list">
         {rows.map((r, i) => (
           <article key={r.id} className="card !flex-row flex-wrap items-center gap-[calc(var(--u)*5)] p-[calc(var(--u)*5)]" data-testid={`leaderboard-${r.id}`}>
             <span className={`tier ${i === 0 && r.list.length ? "tier--S" : ""}`}>{r.list.length ? i + 1 : "–"}</span>

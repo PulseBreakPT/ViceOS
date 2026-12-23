@@ -2,7 +2,7 @@ import { validTake, midTake, runsForGoal } from "@/lib/pageIntelligence.mjs";
 import { ChoicePicker } from "@/components/ChoicePicker";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Copy, MapPin, Minus, Plus, Search } from "lucide-react";
+import { Copy, Minus, Plus, Search } from "lucide-react";
 import { toast } from "sonner";
 import { money, useApi } from "@/lib/api";
 import { slugify } from "@/lib/categories";
@@ -10,9 +10,10 @@ import { useStored } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { Credit, Empty, Notice, SectionHead } from "@/components/kit";
 import { PageHead, Stat } from "@/components/Page";
+import { TakeLedger, TakeRow, takeScale, takeText } from "@/components/TakeLedger";
 
 const NONE = [];
-const take = (t) => (t.min === t.max ? money(t.min) : `${money(t.min)} – ${money(t.max)}`);
+const take = takeText;
 const avg = midTake;
 const rankTargets=(items,mode="typical")=>[...items].filter(validTake).sort((a,b)=>(mode==="conservative"?b.min-a.min:mode==="optimistic"?b.max-a.max:avg(b)-avg(a))||b.min-a.min||String(a.name).localeCompare(String(b.name)));
 const useHeists = () => {
@@ -21,22 +22,6 @@ const useHeists = () => {
 };
 const Loading = ({ route }) => <div className="wrap page-head"><PageHead route={route} /><div className="skeleton h-[40vh] mt-[calc(var(--u)*10)]" /></div>;
 
-const Target = ({ t, children, id }) => (
-  <article className="card p-[calc(var(--u)*5)] gap-3" data-testid={`${id}-${t.id}`}>
-    <div className="flex items-start justify-between gap-3">
-      <div className="min-w-0"><p className="d4">{t.kind}</p><h3 className="h3 !text-white mt-2">{t.name}</h3></div>
-      <span className="d3 flex-none text-right">{take(t)}</span>
-    </div>
-    <p className="sm soft m-0 line-clamp-2">{t.text}</p>
-    <div className="flex flex-wrap items-center gap-2 mt-auto">
-      {t.area && <span className="chip">{t.area}</span>}
-      {t.security && <span className="chip">Security: {t.security}</span>}
-      {t.gang && <span className="chip">{t.gang}</span>}
-      <Link to={`/map?pin=${encodeURIComponent(t.id)}`} className="chip chip--on" data-testid={`${id}-map-${t.id}`}><MapPin aria-hidden="true" /> Map</Link>
-      {children}
-    </div>
-  </article>
-);
 const KindFilter = ({ items, value, onChange }) => (
   <div className="flex flex-wrap gap-2" role="group" aria-label="Target type">
     {["All", ...new Set(items.map((t) => t.kind))].map((k) => <button key={k} type="button" className="chip" aria-pressed={value === k} onClick={() => onChange(k)} data-testid={`heist-kind-${slugify(k)}`}>{k}</button>)}
@@ -50,6 +35,7 @@ export function Targets({ route }) {
   const [shown, setShown] = useState(18);
   if (!data) return <Loading route={route} />;
   const list = rankTargets(data.items.filter((t) => kind === "All" || t.kind === kind),"optimistic");
+  const scale = takeScale(list);
   return (
     <div className="wrap page-head" data-testid="targets-page">
       <PageHead route={route} count={data.items.length} />
@@ -58,8 +44,8 @@ export function Targets({ route }) {
         <Link to="/money/calculator" className="btn btn--ghost" data-testid="targets-money-link">Money calculator</Link>
       </div>
       <div className="mt-[calc(var(--u)*8)]"><KindFilter items={data.items} value={kind} onChange={(k) => { setKind(k); setShown(18); }} /></div>
-      <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" data-testid="targets-count">{list.length} targets, highest take first.</p>
-      <div className="grid-auto" style={{ "--min": "21rem" }} data-testid="targets-grid">{list.slice(0, shown).map((t) => <Target key={t.id} t={t} id="target" />)}</div>
+      <p className="sm soft mt-[calc(var(--u)*5)] mb-[calc(var(--u)*4)]" data-testid="targets-count">{list.length} targets, highest take first. Each band runs from the lowest to the highest reported take.</p>
+      <TakeLedger scale={scale} data-testid="targets-grid">{list.slice(0, shown).map((t, i) => <TakeRow key={t.id} t={t} id="target" scale={scale} place={i + 1} />)}</TakeLedger>
       {shown < list.length && <div className="flex justify-center mt-[calc(var(--u)*8)]"><button type="button" className="btn btn--ghost" onClick={() => setShown((n) => n + 18)} data-testid="targets-show-more">Show more ({list.length - shown} left)</button></div>}
       <Credit source={data.source} className="inline-block mt-[calc(var(--u)*8)]" />
     </div>
@@ -76,6 +62,7 @@ export function Money({ route }) {
   const items = data.items.filter(validTake);
   const calc = route.mode === "calculator";
   const top = rankTargets(items,mode).slice(0,calc?24:8);
+  const scale = takeScale(top);
   const highest=rankTargets(items,"optimistic")[0];
   const byKind = {};
   items.forEach((t) => { const k = (byKind[t.kind] = byKind[t.kind] || { n: 0, min: 0, max: 0 }); k.n += 1; k.min += t.min; k.max += t.max; });
@@ -84,7 +71,7 @@ export function Money({ route }) {
     <div className="wrap page-head" data-testid="money-page">
       <PageHead route={route} />
       {!calc && <Link to="/guides/money-and-buckme" className="btn btn--ghost mt-4" data-testid="money-buckme-guide">Story Mode Money and BuckMe</Link>}
-      <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "15rem" }}>
+      <div className="stat-row stat-row--money mt-[calc(var(--u)*10)]">
         <Stat id="money-targets" label="Targets with a known take" value={items.length} to="/robberies/heists" sub="See every target" />
         <Stat id="money-best" label="Highest single take" value={highest?money(highest.max):"—"} sub={highest?.name} />
         <Stat id="money-all" label="Every target once" value={`${money(all.min)}+`} sub={`Up to ${money(all.max)}`} />
@@ -100,14 +87,13 @@ export function Money({ route }) {
           <div className="flex flex-wrap gap-2">{[250000, 1000000, 5000000].map((g) => <button key={g} type="button" className="chip" aria-pressed={goal === g} onClick={() => setGoal(g)} data-testid={`money-goal-${g}`}>{money(g)}</button>)}</div>
           <ChoicePicker label="Estimate" value={mode} onChange={setMode} options={[["conservative","Lower payout"],["typical","Midpoint payout"],["optimistic","Upper payout"]]} testId="money-estimate-mode" /><p className="sm soft m-0">Compare the documented payout range. Repeatability is not confirmed, and the midpoint is not a measured average.</p>
         </div>
-        <div className="grid gap-2" data-testid="money-runs">
-          {top.map((t) => (
-            <div key={t.id} className="tick">
-              <span className="min-w-0 flex-1"><Link to={`/map?pin=${encodeURIComponent(t.id)}`} className="tick__name block truncate" data-testid={`money-target-${t.id}`}>{t.name}</Link><span className="xs mute block truncate">{t.kind} · {take(t)}{t.security ? ` · ${t.security} security` : ""}</span></span>
-              <span className="chip chip--on flex-none tabular-nums" data-testid={`money-runs-${t.id}`}>{runsForGoal(goal,t)?.[mode]==null?"Unknown":`${runsForGoal(goal,t)[mode].toLocaleString()} runs`}</span>
-            </div>
-          ))}
-        </div>
+        <TakeLedger scale={scale} actions="0px" data-testid="money-runs">
+          {top.map((t) => {
+            const runs = runsForGoal(goal, t)?.[mode];
+            return <TakeRow key={t.id} t={t} id="money-row" scale={scale} note={false} linkId={`money-target-${t.id}`}
+              figure={<span data-testid={`money-runs-${t.id}`}>{runs == null ? "Unknown" : `${runs.toLocaleString()} ${runs === 1 ? "run" : "runs"}`}</span>} />;
+          })}
+        </TakeLedger>
       </section>
 
       <section className="section" data-testid="money-kinds">
@@ -136,6 +122,7 @@ export function HeistPlanner({ route }) {
   const picked = [...new Set(Array.isArray(plan)?plan:[])].map((id) => data.items.find((t) => t.id === id)).filter(validTake);
   const needle = q.trim().toLowerCase();
   const list = data.items.filter((t) => (kind === "All" || t.kind === kind) && (!needle || `${t.name} ${t.area || ""}`.toLowerCase().includes(needle)));
+  const scale = takeScale(list);
   const toggle = (id) => setPlan((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
   const total = { min: picked.reduce((a, t) => a + t.min, 0), max: picked.reduce((a, t) => a + t.max, 0) };
   const security = {};
@@ -157,18 +144,21 @@ export function HeistPlanner({ route }) {
             </label>
           </div>
           <div className="mt-[calc(var(--u)*4)]"><KindFilter items={data.items} value={kind} onChange={(k) => { setKind(k); setShown(12); }} /></div>
-          <div className="grid gap-[calc(var(--u)*3)] mt-[calc(var(--u)*6)]" data-testid="planner-targets">
-            {list.length === 0 && <Empty title="No targets match">Try another name or type.</Empty>}
-            {list.slice(0, shown).map((t) => {
-              const on = plan.includes(t.id);
-              return (
-                <Target key={t.id} t={t} id="planner-target">
-                  <button type="button" className={`chip ${on ? "" : "chip--on"}`} aria-pressed={on} onClick={() => toggle(t.id)} data-testid={`planner-toggle-${t.id}`}>
-                    {on ? <Minus aria-hidden="true" /> : <Plus aria-hidden="true" />} {on ? "Remove" : "Add to plan"}
-                  </button>
-                </Target>
-              );
-            })}
+          <div className="mt-[calc(var(--u)*6)]" data-testid="planner-targets">
+            {list.length === 0 ? <Empty title="No targets match">Try another name or type.</Empty> : (
+              <TakeLedger scale={scale} actions="11rem">
+                {list.slice(0, shown).map((t) => {
+                  const on = plan.includes(t.id);
+                  return (
+                    <TakeRow key={t.id} t={t} id="planner-target" scale={scale}>
+                      <button type="button" className={`chip ${on ? "" : "chip--on"}`} aria-pressed={on} aria-label={`${on ? "Remove" : "Add"} ${t.name} ${on ? "from" : "to"} the plan`} onClick={() => toggle(t.id)} data-testid={`planner-toggle-${t.id}`}>
+                        {on ? <Minus aria-hidden="true" /> : <Plus aria-hidden="true" />} {on ? "Remove" : "Add"}
+                      </button>
+                    </TakeRow>
+                  );
+                })}
+              </TakeLedger>
+            )}
           </div>
           {shown < list.length && <button type="button" className="btn btn--ghost mt-[calc(var(--u)*6)]" onClick={() => setShown((n) => n + 12)} data-testid="planner-show-more">Show more ({list.length - shown} left)</button>}
         </div>

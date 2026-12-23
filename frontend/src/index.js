@@ -10,6 +10,7 @@ import "@/home.css";
 import "@/full-frame-media.css";
 import "@/signature.css";
 import "@/skyline.css";
+import "@/boulevard.css";
 
 const queryClient = new QueryClient({
   defaultOptions: {

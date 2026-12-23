@@ -19,6 +19,18 @@ const chaptersOf = (meta) => Object.keys(meta?.facets?.missions?.chapter || {}).
 const split = (name) => { const [n, ...rest] = name.split(": "); return [n, rest.join(": ")]; };
 const SOURCES = { "GTA Town": "https://gtatown.com/creators/data", "Rockstar Games": "https://www.rockstargames.com/VI", "Open GTA 6 Map": "https://github.com/fbritoferreira/gta6" };
 
+// Five chapters, one day: each poster's sun sits lower than the one before.
+const ChapterPoster = ({ i, of, n, title, to, label, linkId, children, ...rest }) => (
+  <article className="chapter" style={{ "--hour": of > 1 ? i / (of - 1) : 0 }} {...rest}>
+    <span className="chapter__numeral" aria-hidden="true">{i + 1}</span>
+    <div className="chapter__copy">
+      <p className="chapter__n">{n}</p>
+      <h3 className="chapter__title">{to ? <Link to={to} aria-label={label} data-testid={linkId}>{title}</Link> : title}</h3>
+      {children}
+    </div>
+  </article>
+);
+
 export function Story({ route }) {
   usePage(route.title, route.theme);
   const { data: off } = useApi("/official");
@@ -54,17 +66,17 @@ export function Story({ route }) {
       )}
       <section className="section wrap" data-testid="story-chapters">
         <SectionHead title="Chapters" count={chapters.length} to="/story/chapters" id="story-chapters" />
-        <div className="grid gap-2 max-w-[64rem]">
+        <div className="chapters">
           {chapters.map((name, i) => {
             const [n, title] = split(name);
-            return <Row key={name} id={`story-chapter-${i + 1}`} name={title} sub={n} to={`/walkthrough?chapter=${i + 1}`} lead={<span className="count flex-none">{i + 1}</span>}><span className="chip flex-none">{meta.facets.missions.chapter[name]} entries</span></Row>;
+            return <ChapterPoster key={name} i={i} of={chapters.length} n={n} title={title} to={`/walkthrough?chapter=${i + 1}`} linkId={`story-chapter-${i + 1}-link`} data-testid={`story-chapter-${i + 1}`}><p className="chapter__facts">{meta.facets.missions.chapter[name]} entries</p></ChapterPoster>;
           })}
         </div>
         <ReferenceLink className="credit inline-block mt-[calc(var(--u)*4)]" href="https://gtatown.com/track/missions" target="_blank" rel="noopener noreferrer">Data: GTA Town</ReferenceLink>
       </section>
       <section className="section wrap" data-testid="story-numbers">
         <SectionHead title="By the numbers" />
-        <div className="grid-auto" style={{ "--min": "14rem" }}>
+        <div className="stat-row">
           <Stat id="story-missions" label="Story missions" value={types["Story mission"] || 0} to="/track/missions?f=type%3AStory%20mission" />
           <Stat id="story-tasks" label="Story tasks" value={types["Story task"] || 0} to="/track/missions?f=type%3AStory%20task" />
           <Stat id="story-side" label="Side missions" value={types["Side mission"] || 0} to="/track/side-missions" />
@@ -102,16 +114,21 @@ export function Walkthrough({ route }) {
         {!missions || !active ? <Skeleton /> : (
           <>
             <section className="section" data-testid="walkthrough-chapter">
-              <p className="d4">{split(active)[0]}</p>
-              <h2 className="d2 mt-3" data-testid="walkthrough-chapter-title">{split(active)[1]}</h2>
-              <div className="max-w-[40rem] mt-[calc(var(--u)*6)]"><Meter id="walkthrough-progress" label="Story missions and tasks done" n={n} total={main.length} /></div>
+              <div className="chapter chapter--stage" style={{ "--hour": chapters.length > 1 ? (at - 1) / (chapters.length - 1) : 0 }}>
+                <span className="chapter__numeral" aria-hidden="true">{at}</span>
+                <div className="chapter__copy">
+                  <p className="chapter__n">{split(active)[0]}</p>
+                  <h2 className="chapter__title" data-testid="walkthrough-chapter-title">{split(active)[1]}</h2>
+                  <Meter id="walkthrough-progress" label="Story missions and tasks done" n={n} total={main.length} />
+                </div>
+              </div>
               <StoryDecisionPanel key={at} chapter={at} spoilers={prefs.spoilers} />
-              <div className="grid gap-2 mt-[calc(var(--u)*6)] max-w-[72rem]" data-testid="walkthrough-list">{main.map(row)}</div>
+              <div className="route-list mt-[calc(var(--u)*6)]" data-testid="walkthrough-list">{main.map(row)}</div>
             </section>
             {side.length > 0 && (
               <section className="section" data-testid="walkthrough-side">
                 <SectionHead title="Side missions in this chapter" count={side.length} to="/track/side-missions" id="walkthrough-side" />
-                <div className="grid gap-2 md:grid-cols-2 max-w-[72rem]">{side.map(row)}</div>
+                <div className="route-list">{side.map(row)}</div>
               </section>
             )}
           </>
@@ -137,23 +154,21 @@ export function Chapters({ route }) {
     <div className="wrap page-head" data-testid="chapters-page">
       <PageHead route={route} count={chapters.length || undefined} />
       {!missions ? <Skeleton /> : (
-        <div className="grid gap-[calc(var(--u)*4)] md:grid-cols-2 mt-[calc(var(--u)*12)]" data-testid="chapters-grid">
+        <div className="chapters mt-[calc(var(--u)*12)]" data-testid="chapters-grid">
           {chapters.map((name, i) => {
             const list = missions.filter((e) => e.facets.chapter === name);
             const main = list.filter((e) => e.facets.type !== "Side mission");
             const [n, title] = split(name);
             const got = main.filter((e) => done[`missions/${e.slug}`]).length;
             return (
-              <Reveal key={name} delay={(i % 2) * 0.05} className="card card--hover p-[calc(var(--u)*6)] gap-[calc(var(--u)*4)]" data-testid={`chapter-card-${i + 1}`}>
-                <div><p className="d4">{n}</p><h2 className="d3 mt-2">{title}</h2></div>
-                <div className="flex flex-wrap gap-2">
-                  <span className="chip">{list.filter((e) => e.facets.type === "Story mission").length} missions</span>
-                  <span className="chip">{list.filter((e) => e.facets.type === "Story task").length} tasks</span>
-                  {list.length - main.length > 0 && <span className="chip">{list.length - main.length} side missions</span>}
-                </div>
+              <ChapterPoster key={name} i={i} of={chapters.length} n={n} title={title} to={`/walkthrough?chapter=${i + 1}`} label={`Open ${n}: ${title} in the walkthrough`} linkId={`chapter-link-${i + 1}`} data-testid={`chapter-card-${i + 1}`}>
+                <p className="chapter__facts">
+                  <span>{list.filter((e) => e.facets.type === "Story mission").length} missions</span>
+                  <span>{list.filter((e) => e.facets.type === "Story task").length} tasks</span>
+                  {list.length - main.length > 0 && <span>{list.length - main.length} side missions</span>}
+                </p>
                 <div className="grid gap-2"><span className="xs mute tabular-nums" data-testid={`chapter-tally-${i + 1}`}>{got} / {main.length} done</span><span className="bar"><span style={{ transform: `scaleX(${main.length ? got / main.length : 0})` }} /></span></div>
-                <Link to={`/walkthrough?chapter=${i + 1}`} className="card__link" aria-label={`Open ${n}: ${title} in the walkthrough`} data-testid={`chapter-link-${i + 1}`} />
-              </Reveal>
+              </ChapterPoster>
             );
           })}
         </div>
@@ -194,6 +209,13 @@ export function Songs({ route }) {
   list.forEach((t) => { (artists[t.artist] = artists[t.artist] || []).push(t); });
   const names = Object.keys(artists).sort((a, b) => artists[b].length - artists[a].length || a.localeCompare(b));
   const byArtist = route.mode === "artists";
+  // Tracks arrive release by release, so consecutive rows of one release share a heading.
+  const records = [];
+  list.slice(0, shown).forEach((t, i) => {
+    const name = t.where.split(" · ")[0];
+    if (records[records.length - 1]?.name !== name) records.push({ name, songs: [] });
+    records[records.length - 1].songs.push({ t, i });
+  });
   const total = byArtist ? names.length : list.length;
   return (
     <div className="wrap page-head" data-testid="songs-page">
@@ -219,21 +241,33 @@ export function Songs({ route }) {
           ))}
         </div>
       ) : (
-        <div className="grid gap-2 mt-[calc(var(--u)*8)] max-w-[72rem]" data-testid="songs-list">
-          {list.slice(0, shown).map((t, i) => {
-            const body = (
-              <>
-                <span className="xs mute tabular-nums w-7 flex-none">{i + 1}</span>
-                <span className="min-w-0 flex-1"><span className="block font-medium truncate">{t.title}</span><span className="xs soft block truncate">{t.artist} · {t.where}</span></span>
-                {t.tag && <span className="chip flex-none">{t.tag}</span>}
-                {t.href ? <ArrowUpRight className="w-4 h-4 flex-none" aria-hidden="true" /> : <ArrowRight className="w-4 h-4 flex-none" aria-hidden="true" />}
-              </>
-            );
-            const key = `${t.where}-${t.title}-${i}`;
-            return t.href
-              ? <ReferenceLink key={key} className="check no-underline" href={t.href} target="_blank" rel="noopener noreferrer" data-testid={`song-${i}`}>{body}</ReferenceLink>
-              : <Link key={key} className="check no-underline" to={t.to} data-testid={`song-${i}`}>{body}</Link>;
-          })}
+        <div className="records mt-[calc(var(--u)*8)]" data-testid="songs-list">
+          {records.map(({ name, songs }) => (
+            <section key={name} className="record" aria-label={name}>
+              <h2 className="record__title">{name}</h2>
+              <ol className="record__tracks">
+                {songs.map(({ t, i }) => {
+                  const also = t.where.startsWith(`${name} · `) ? `Also on ${t.where.slice(name.length + 3)}` : null;
+                  const Arrow = t.href ? ArrowUpRight : ArrowRight;
+                  const body = (
+                    <>
+                      <span className="track__n">{i + 1}</span>
+                      <span className="min-w-0 flex-1"><span className="track__title">{t.title}</span><span className="track__by">{[t.artist, also].filter(Boolean).join(" · ")}</span></span>
+                      {t.tag && <span className="chip flex-none">{t.tag}</span>}
+                      <Arrow className="track__go" aria-hidden="true" />
+                    </>
+                  );
+                  return (
+                    <li key={`${t.where}-${t.title}-${i}`}>
+                      {t.href
+                        ? <ReferenceLink className="track" href={t.href} target="_blank" rel="noopener noreferrer" data-testid={`song-${i}`}>{body}</ReferenceLink>
+                        : <Link className="track" to={t.to} data-testid={`song-${i}`}>{body}</Link>}
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
+          ))}
         </div>
       )}
       {shown < total && <button type="button" className="btn btn--ghost mt-[calc(var(--u)*6)]" onClick={() => setShown((n) => n + 40)} data-testid="songs-show-more">Show more ({total - shown} left)</button>}
@@ -257,7 +291,7 @@ export function Answers({ route }) {
         <input type="search" className="input !pl-11" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search questions" data-testid="answers-search-input" />
       </label>
       {!data ? <Skeleton /> : (
-        <div className="grid gap-[calc(var(--u)*3)] mt-[calc(var(--u)*8)] max-w-[72rem]" data-testid="answers-list">
+        <div className="answer-grid mt-[calc(var(--u)*8)]" data-testid="answers-list">
           {list.length === 0 && <Empty title="No answer yet">Nothing matches “{q.trim()}”. Answers are only written when the database can back them up.</Empty>}
           {list.map((x) => {
             const target = routeAt(x.to);

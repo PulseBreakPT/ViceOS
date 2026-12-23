@@ -70,7 +70,7 @@ export default function Hub({ route }) {
       <PageHead route={route} count={items.length} />
       <div className="mt-[var(--space-block)]" data-testid="hub-grid">
         {lead.length > 0 && <div className="hub-lead">{lead.map((r) => <RouteCard key={r.path} route={r} feature />)}</div>}
-        {rest.length > 0 && <div className="hub-rest">{rest.map((r) => <RouteCard key={r.path} route={r} />)}</div>}
+        {rest.length > 0 && <div className={`hub-rest${route.path === "/play" ? " arcade" : ""}`}>{rest.map((r) => <RouteCard key={r.path} route={r} />)}</div>}
       </div>
       {open.length > 0 && (
         <section className="section" data-testid="hub-open-sheets">
