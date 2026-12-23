@@ -85,7 +85,7 @@ export default function GameStatistics({ route }) {
       </div>
     </section>
     {!filtered.length && <div className="card p-6 text-center"><h2 className="h3">No matching statistics</h2><p className="sm soft mt-2">Try a different search or reset your filters.</p></div>}
-    <div className="grid gap-4 md:grid-cols-2 items-start">
+    <div className="stat-columns">
       {filtered.map(group => <section key={group.id} className="card min-w-0 overflow-hidden" aria-labelledby={`stat-${group.id}`}>
         <header className="p-4 sm:p-5"><h2 id={`stat-${group.id}`} className="h3 m-0">{group.title}</h2><p className="xs mute mt-2 mb-0">{group.rows.length} measures</p></header>
         <dl className="grid grid-cols-2 gap-x-3 px-3 sm:px-5 m-0" data-testid="statistics-category-grid">

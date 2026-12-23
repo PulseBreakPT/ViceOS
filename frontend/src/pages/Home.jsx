@@ -40,7 +40,9 @@ const Hero = ({ off, meta, onSearch }) => {
   return (
     <section className="premiere wrap" data-testid="home-hero">
       <div className="premiere__stage">
+        <div className="premiere__sky" aria-hidden="true" />
         <div className="premiere__poster">
+          <i className="premiere__sun" aria-hidden="true" />
           {homeArt ? <picture data-testid="home-hero-art">
             <img src={rs(homeArt, 1024)} sizes="(min-width: 1024px) 54vw, 100vw" srcSet={officialSrcSet(homeArt) || undefined}
               width="1600" height="900" alt="Grand Theft Auto VI cover art with Jason and Lucia" fetchPriority="high" />
@@ -227,13 +229,13 @@ const MapPromo = ({ home, meta }) => (
 const Radio = ({ stations }) => (
   <section className="section wrap" data-testid="home-radio">
     <SectionHead title="Radio previews" count={stations.length} to="/music" id="home-radio" />
-    <div className="grid-auto" style={{ "--min": "19rem" }}>
+    <div className="radio-grid">
       {stations.map((s, i) => (
-        <Reveal key={s.slug} delay={i * 0.04} className="card card--hover !flex-row items-center gap-[calc(var(--u)*4)] p-[calc(var(--u)*3)]">
-          <Img src={s.art} w={240} alt="" className="w-[calc(var(--u)*20)] h-[calc(var(--u)*20)] rounded-[calc(var(--radius)*.7)] object-cover flex-none" />
+        <Reveal key={s.slug} delay={i * 0.04} className="card card--hover radio-card">
+          <Img src={s.art} w={240} alt="" className="radio-card__art" />
           <div className="min-w-0 flex-1">
-            <p className="h3 !text-white truncate m-0">{s.name}</p>
-            <p className="xs mute truncate m-0 mt-1">{s.genre}</p>
+            <p className="h3 !text-white radio-card__name m-0">{s.name}</p>
+            <p className="xs mute m-0 mt-1">{s.genre}</p>
           </div>
           <Link to={`/more/radio/${s.slug}`} className="card__link" aria-label={s.name} data-testid={`home-radio-link-${s.slug}`} />
           <StationButton station={s} className="icon-btn relative z-[2]" />
@@ -246,7 +248,7 @@ const Radio = ({ stations }) => (
 const Tools = () => (
   <section className="section wrap" data-testid="home-tools">
     <SectionHead title="Tools" count={TOOLS.length} to="/tools" id="home-tools" />
-    <div className="grid-auto" style={{ "--min": "15rem" }}>
+    <div className="tool-grid">
       {TOOLS.map(([to, Icon, label, text], i) => (
         <Reveal key={to} delay={i * 0.05}>
           <Link to={to} className="card card--hover h-full p-[calc(var(--u)*6)] gap-[calc(var(--u)*10)] no-underline" data-testid={`home-tool-${tid(to)}`}>
@@ -268,7 +270,7 @@ const Latest = ({ off }) => {
       <SectionHead title="Official news" count={off.news.length} to="/news" id="home-news" />
       <div className="grid gap-[calc(var(--u)*4)] sm:grid-cols-2">
         {off.news.slice(0,expanded ? undefined : 3).map((n, i) => (
-          <Reveal key={n.slug} delay={i * 0.05} className={`card card--hover ${i === 0 ? "sm:col-span-2" : ""}`}>
+          <Reveal key={n.slug} delay={i * 0.05} className={`card card--hover ${i === 0 ? "news-lead sm:col-span-2" : ""}`}>
             {n.image && <div className={`card__media ${i === 0 ? "aspect-[21/9]" : "aspect-[16/9]"}`}><Img src={n.image} w={i === 0 ? 1280 : 720} alt="" className="absolute inset-0" /></div>}
             <div className="card__body"><p className="xs mute m-0">{fmtDate(n.date)} · {n.source}</p><h3 className="h3 !text-white">{n.title}</h3>{!n.image && n.summary && <p className="sm soft m-0">{n.summary}</p>}</div>
             <Link to={`/news/${n.slug}`} className="card__link" aria-label={n.title} data-testid={`home-news-${n.slug}`} />
