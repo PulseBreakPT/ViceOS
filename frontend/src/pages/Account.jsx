@@ -11,6 +11,7 @@ import { best, eraseData, exportData, importData, useCollections, useFavorites, 
 import { usePage } from "@/lib/page";
 import { Empty, Img, PlatformToggle, SectionHead, Status } from "@/components/kit";
 import { Meter, PageHead, RouteCard, Row, Seg, Stat } from "@/components/Page";
+import { CityLights } from "@/components/CityLights";
 import { GAMES } from "@/pages/Play";
 
 const EMPTY = {};
@@ -123,7 +124,7 @@ export function History({ route }) {
 const Toggle = ({ id, label, text, on, onChange }) => (
   <div className="card !flex-row flex-wrap items-center gap-[calc(var(--u)*5)] p-[calc(var(--u)*5)]" data-testid={`setting-${id}`}>
     <div className="flex-1 min-w-[14rem]"><h2 className="h3 !text-white">{label}</h2><p className="sm soft m-0 mt-1">{text}</p></div>
-    <button type="button" role="switch" aria-checked={on} aria-pressed={on} className="btn btn--ghost btn--sm min-w-[5rem]" onClick={() => onChange(!on)} data-testid={`setting-${id}-toggle`}>{on ? "On" : "Off"}</button>
+    <button type="button" role="switch" aria-checked={on} aria-pressed={on} className="switch" onClick={() => onChange(!on)} data-testid={`setting-${id}-toggle`}>{on ? "On" : "Off"}</button>
   </div>
 );
 
@@ -162,7 +163,7 @@ export function Settings({ route }) {
   return (
     <div className="wrap page-head" data-testid="settings-page">
       <PageHead route={route} />
-      <section className="section" data-testid="settings-preferences">
+      <section className="section settings" data-testid="settings-preferences">
         <SectionHead title="Preferences" />
         <div className="grid gap-[calc(var(--u)*3)] max-w-[72rem]">
           <Toggle id="spoilers" label="Show spoilers" text="Reveals mission names, trophy descriptions and anything else a source flags as a spoiler." on={prefs.spoilers} onChange={(v) => setPrefs({ spoilers: v })} />
@@ -173,7 +174,7 @@ export function Settings({ route }) {
           </div>
         </div>
       </section>
-      <section className="section" data-testid="settings-data">
+      <section className="section settings" data-testid="settings-data">
         <SectionHead title="Your data" />
         <div className="grid gap-[calc(var(--u)*3)] max-w-[72rem]">
           <div className="card p-[calc(var(--u)*5)] gap-3">
@@ -315,7 +316,7 @@ export function Stats({ route }) {
   return (
     <div className="wrap page-head" data-testid="stats-page">
       <PageHead route={route} />
-      <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "14rem" }} data-testid="stats-summary">
+      <div className="stat-row mt-[calc(var(--u)*10)]" data-testid="stats-summary">
         <Stat id="stats-completion" label="Completion" value={comp ? `${comp.pct.toFixed(1)}%` : "—"} to="/progress" />
         <Stat id="stats-favorites" label="Favorites" value={Object.keys(favs).length} to="/favorites" />
         <Stat id="stats-rounds" label="Rounds played" value={rounds} to="/play/leaderboards" />
@@ -324,11 +325,11 @@ export function Stats({ route }) {
       </div>
       <section className="section" data-testid="stats-progress">
         <SectionHead title="Progress by category" count={comp?.rows.length} to="/progress" id="stats-progress" />
-        {!comp ? <div className="skeleton h-40" /> : <div className="grid-auto" style={{ "--min": "19rem" }}>{comp.rows.map((r) => <Meter key={r.key} id={`stats-row-${r.key}`} label={r.label} n={r.n} total={r.total} to={r.to} />)}</div>}
+        {!comp ? <div className="skeleton h-40" /> : <CityLights comp={comp} id="stats-row" />}
       </section>
       <section className="section" data-testid="stats-games">
         <SectionHead title="Games" count={games.length} to="/play" id="stats-games" />
-        <div className="grid gap-2 max-w-[72rem]">
+        <div className="grid gap-2 md:grid-cols-2">
           {games.map((g) => (
             <Row key={g.id} id={`stats-game-${g.id}`} name={g.label} sub={g.n ? `${g.n} ${g.n === 1 ? "round" : "rounds"} · average ${Math.round(g.avg * 100)}%` : "Not played yet"} to={g.to}>
               <span className="font-semibold tabular-nums flex-none" data-testid={`stats-game-best-${g.id}`}>{g.n ? `Best ${Math.round(g.best * 100)}%` : "—"}</span>

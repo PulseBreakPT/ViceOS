@@ -5,7 +5,7 @@ import { ChoicePicker } from "@/components/ChoicePicker";
 import { ReferenceLink } from "@/components/PublisherSources";
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, Check, Copy, Eye, EyeOff, MapPin } from "lucide-react";
+import { Check, Copy, Eye, EyeOff, ListChecks, MapPin, Route, Timer, Users } from "lucide-react";
 import { toast } from "sonner";
 import { useAll, useApi } from "@/lib/api";
 import { CATS, entityPath, slugify } from "@/lib/categories";
@@ -13,7 +13,8 @@ import { foundKey, useCompletion } from "@/lib/progress";
 import { usePrefs, useProfile, useProgress, useStored } from "@/lib/store";
 import { usePage } from "@/lib/page";
 import { Empty, Notice, SectionHead } from "@/components/kit";
-import { Gauge, Meter, PageHead, Row, Stat, Tick } from "@/components/Page";
+import { Meter, PageHead, Row, Stat, Tick } from "@/components/Page";
+import { CityLights } from "@/components/CityLights";
 import { MiniMap } from "@/components/MiniMap";
 
 const Skeleton = () => <div className="skeleton h-[40vh] mt-[calc(var(--u)*10)]" data-testid="progress-loading" />;
@@ -27,15 +28,6 @@ const SpoilerToggle = () => {
 };
 export { SpoilerToggle };
 
-const Overall = ({ comp }) => (
-  <div className="card !flex-row items-center gap-[calc(var(--u)*6)] p-[calc(var(--u)*6)]" data-testid="progress-overall">
-    <Gauge pct={comp.pct} />
-    <div>
-      <p className="h3 !text-white m-0" data-testid="progress-tally">{comp.got.toLocaleString()} of {comp.total.toLocaleString()}</p>
-      <p className="xs mute mt-1 mb-0">Stored on this device only.</p>
-    </div>
-  </div>
-);
 const closest = quickWins;
 
 export function Dashboard({ route }) {
@@ -45,29 +37,23 @@ export function Dashboard({ route }) {
   const near = closest(comp.sets);
   return (
     <div className="wrap page-head" data-testid="dashboard-page">
-      <div className="grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] items-end">
-        <PageHead route={route} />
-        <Overall comp={comp} />
-      </div>
-      <section className="section" data-testid="dashboard-rows">
-        <SectionHead title="By category" count={comp.rows.length} />
-        <div className="grid-auto" style={{ "--min": "19rem" }}>
-          {comp.rows.map((r) => <Meter key={r.key} id={`dashboard-row-${r.key}`} label={r.label} n={r.n} total={r.total} to={r.to} />)}
-        </div>
-      </section>
+      <PageHead route={route} />
+      <CityLights comp={comp} id="dashboard-row" testId="progress-overall" tallyId="progress-tally" />
       <section className="section" data-testid="dashboard-near">
         <SectionHead title="Closest to done" count={near.length} to="/track" id="dashboard-near" />
         {near.length === 0
           ? <p className="body soft max-w-[52ch] m-0">Nothing started yet. Open a layer on the map, select a pin and choose “Mark as found” — sets you have started show up here.</p>
-          : <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`dashboard-set-${s.key}`} label={s.label} n={s.n} total={s.total} colour={s.colour} to={mapLayerHref(s.key)} />)}</div>}
+          : <div className="trio">{near.map((s) => <Meter key={s.key} id={`dashboard-set-${s.key}`} label={s.label} n={s.n} total={s.total} colour={s.colour} to={mapLayerHref(s.key)} />)}</div>}
       </section>
       <section className="section">
         <SectionHead title="Keep going" />
-        <div className="flex flex-wrap gap-3">
-          <Link to="/track" className="btn" data-testid="dashboard-checklist-link">Open the checklist <ArrowRight className="nudge" aria-hidden="true" /></Link>
-          <Link to="/track/planner" className="btn btn--ghost" data-testid="dashboard-planner-link">Plan what is left</Link>
-          <Link to="/collectibles/tour" className="btn btn--ghost" data-testid="dashboard-tour-link">Plan a collectible route</Link>
-          <Link to="/progress/compare" className="btn btn--ghost" data-testid="dashboard-compare-link">Compare with a friend</Link>
+        <div className="steps">
+          {[["/track", "dashboard-checklist-link", ListChecks, "Open the checklist", "Tick off missions, trophies and challenges."],
+            ["/track/planner", "dashboard-planner-link", Timer, "Plan what is left", "See how many sessions remain at your pace."],
+            ["/collectibles/tour", "dashboard-tour-link", Route, "Plan a collectible route", "Get a short path through every missing pin."],
+            ["/progress/compare", "dashboard-compare-link", Users, "Compare with a friend", "Trade codes and see who is ahead."]].map(([to, id, Icon, title, text]) => (
+            <Link key={to} to={to} className="step" data-testid={id}><Icon aria-hidden="true" /><span className="step__title">{title}</span><span className="step__text">{text}</span></Link>
+          ))}
         </div>
       </section>
     </div>
@@ -88,10 +74,8 @@ export function Planner({ route }) {
   const near = closest(comp.sets);
   return (
     <div className="wrap page-head" data-testid="planner-page">
-      <div className="grid gap-[calc(var(--u)*10)] lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] items-end">
-        <PageHead route={route} />
-        <Overall comp={comp} />
-      </div>
+      <PageHead route={route} />
+      <CityLights comp={comp} id="planner-row" testId="progress-overall" tallyId="progress-tally" left />
       <section className="section grid gap-[calc(var(--u)*4)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]" data-testid="planner-pace">
         <div className="card p-[calc(var(--u)*6)] gap-4">
           <label htmlFor="pace"><span className="label">Items you tick off per session</span></label>
@@ -101,7 +85,7 @@ export function Planner({ route }) {
           </div>
           <p className="sm soft m-0">This is your own pace, not a game statistic. It only drives the estimate on this page.</p>
         </div>
-        <div className="grid-auto" style={{ "--min": "12rem" }}>
+        <div className="stat-row">
           <Stat id="planner-left" label="Items left" value={left.toLocaleString()} sub={`of ${comp.total.toLocaleString()} tracked`} />
           <Stat id="planner-sessions" label="Sessions at this pace" value={Math.ceil(left / pace).toLocaleString()} sub={`${pace} items each`} />
         </div>
@@ -114,16 +98,10 @@ export function Planner({ route }) {
           </div>
         )}
       </section>
-      <section className="section" data-testid="planner-rows">
-        <SectionHead title="What is left" count={comp.rows.length} />
-        <div className="grid-auto" style={{ "--min": "19rem" }}>
-          {comp.rows.map((r) => <Meter key={r.key} id={`planner-row-${r.key}`} label={`${r.label} · ${(r.total - r.n).toLocaleString()} left`} n={r.n} total={r.total} to={r.to} />)}
-        </div>
-      </section>
       {near.length > 0 && (
         <section className="section" data-testid="planner-near">
           <SectionHead title="Quick wins on the map" count={near.length} />
-          <div className="grid-auto" style={{ "--min": "17rem" }}>{near.map((s) => <Meter key={s.key} id={`planner-set-${s.key}`} label={`${s.label} · ${s.total - s.n} left`} n={s.n} total={s.total} colour={s.colour} to={s.group==="Collectibles"?`/collectibles/tour?set=${encodeURIComponent(s.key)}`:mapLayerHref(s.key)} />)}</div>
+          <div className="trio">{near.map((s) => <Meter key={s.key} id={`planner-set-${s.key}`} label={`${s.label} · ${s.total - s.n} left`} n={s.n} total={s.total} colour={s.colour} to={s.group==="Collectibles"?`/collectibles/tour?set=${encodeURIComponent(s.key)}`:mapLayerHref(s.key)} />)}</div>
         </section>
       )}
     </div>
@@ -274,9 +252,13 @@ export function Collections({ route, slug }) {
     <div className="wrap page-head" data-testid="collections-page">
       <PageHead route={route} count={data.items.length} />
       <div className="max-w-[40rem] mt-[calc(var(--u)*8)]"><Meter id="collections-total" label="Vehicles collected" n={got} total={total} /></div>
-      <div className="grid-auto mt-[calc(var(--u)*8)]" style={{ "--min": "17rem" }} data-testid="collections-grid">
+      <p className="sm soft mt-[calc(var(--u)*6)] mb-0">Each window is one vehicle. It lights up when you tick that vehicle.</p>
+      <div className="hangars mt-[calc(var(--u)*5)]" data-testid="collections-grid">
         {data.items.map((g) => (
-          <Meter key={g.slug} id={`collection-${g.slug}`} label={g.name} n={count(g)} total={g.slugs.length} to={`${route.path}/${g.slug}`} />
+          <Link key={g.slug} to={`${route.path}/${g.slug}`} className="hangar" data-testid={`collection-${g.slug}`}>
+            <span className="hangar__head"><span className="hangar__name">{g.name}</span><span className="hangar__count" data-testid={`collection-${g.slug}-tally`}>{count(g)} / {g.slugs.length}</span></span>
+            <span className="hangar__windows" aria-hidden="true">{g.slugs.map((x) => <i key={x} data-lit={Boolean(done[`vehicles/${x}`]) || undefined} />)}</span>
+          </Link>
         ))}
       </div>
       <ReferenceLink className="credit inline-block mt-[calc(var(--u)*8)]" href="https://gtatown.com/garage/vehicles" target="_blank" rel="noopener noreferrer">Data: GTA Town</ReferenceLink>
@@ -315,15 +297,15 @@ export function Tour({ route }) {
           options={geo.districts.map((d) => [d.name, d.name])} testId="tour-from-select" />
         <Link to={mapLayerHref(set.key)} className="btn btn--ghost" data-testid="tour-map-link"><MapPin aria-hidden="true" /> Open this layer on the map</Link>
       </div>
-      <div className="grid gap-[calc(var(--u)*8)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] mt-[calc(var(--u)*8)] items-start">
-        <div className="lg:sticky lg:top-[calc(var(--header-h)+var(--u)*2)]">
+      <div className="tour mt-[calc(var(--u)*8)]">
+        <div className="tour__map">
           <MiniMap points={points} line={line} label={`Route through ${order.length} ${set.name}`} />
           <p className="xs mute mt-3 mb-0">The route combines nearest uncollected points with bounded route optimisation. It uses straight-line map distances, not roads or travel times. <ReferenceLink className="credit" href={geo.credit_url} target="_blank" rel="noopener noreferrer">Open GTA 6 Map · CC BY 4.0</ReferenceLink></p>
         </div>
         <div data-testid="tour-stops">
           <Meter id="tour-progress" label={`${set.name} found`} n={set.count - order.length} total={set.count} colour={set.colour} />
           {order.length === 0 ? <p className="lead mt-[calc(var(--u)*6)]" data-testid="tour-complete">Set complete. Every pin in this set is marked as found.</p> : (
-            <ol className="list-none m-0 p-0 grid gap-2 mt-[calc(var(--u)*4)]">
+            <ol className="list-none m-0 p-0 tour__stops">
               {order.slice(0, shown).map((p, i) => (
                 <li key={p[0]}>
                   <Row id={`tour-stop-${p[0]}`} name={p[4]} sub={`Stop ${i + 1}`} to={`/map?pin=${encodeURIComponent(p[0])}`} lead={<span className="count flex-none">{i + 1}</span>}>

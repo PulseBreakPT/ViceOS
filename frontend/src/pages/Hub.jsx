@@ -20,7 +20,7 @@ export default function Hub({ route }) {
   const items = uniqueLinks([...own, ...(route.related || [])]).filter(p=>p!==route.path).map((p) => m?.byPath[p]).filter(r=>r&&(prefs.spoilers||!r.spoiler));
   const live = items.filter((r) => r.status !== "sheet");
   const open = items.filter((r) => r.status === "sheet");
-  const lead = live.filter((r) => r.count != null).slice(0, 4);
+  const lead = live.filter((r) => r.count > 0).slice(0, 4);
   const rest = live.filter((r) => !lead.includes(r));
   if (hubUsesList(route)) {
     const isTools = route.path === "/tools";
@@ -42,7 +42,7 @@ export default function Hub({ route }) {
               {r.status === "sheet" && <div><Status value="unknown" label="Awaiting sources" /></div>}
             </div>
             <span className="text-catalogue-row__actions">
-              {r.count != null && <span className="count tabular-nums">{r.count.toLocaleString()}</span>}
+              {r.count > 0 && <span className="count tabular-nums">{r.count.toLocaleString()}</span>}
               <ChevronRight className="text-catalogue-row__chevron" aria-hidden="true" />
             </span>
           </Link>

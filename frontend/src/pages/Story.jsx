@@ -232,11 +232,11 @@ export function Songs({ route }) {
       <Notice status="unknown" className="mt-[calc(var(--u)*6)] max-w-[70rem]">Only tracks Rockstar has published are listed: the official album, the score singles and the songs heard in the radio previews. Full station playlists are not catalogued yet.</Notice>
       {total === 0 && <div className="mt-[calc(var(--u)*8)]"><Empty title="Nothing matches">No published track matches “{q.trim()}”.</Empty></div>}
       {byArtist ? (
-        <div className="grid-auto mt-[calc(var(--u)*8)]" style={{ "--min": "20rem" }} data-testid="artists-grid">
+        <div className="roster mt-[calc(var(--u)*8)]" data-testid="artists-grid">
           {names.slice(0, shown).map((name) => (
-            <article key={name} className="card p-[calc(var(--u)*5)] gap-3" data-testid={`artist-${slugify(name)}`}>
-              <div className="flex items-start justify-between gap-3"><h2 className="h3 !text-white">{name}</h2><span className="count count--lg">{artists[name].length}</span></div>
-              <ul className="list-none m-0 p-0 grid gap-1">{artists[name].slice(0, 5).map((t, i) => <li key={`${t.where}-${t.title}-${i}`} className="sm soft truncate">{t.title} <span className="mute">· {t.where}</span></li>)}</ul>
+            <article key={name} className="roster__artist" data-many={artists[name].length > 1 || undefined} data-testid={`artist-${slugify(name)}`}>
+              <h2 className="roster__name">{name}{artists[name].length > 1 && <span className="roster__count">{artists[name].length} tracks</span>}</h2>
+              <ul className="roster__tracks">{artists[name].slice(0, 5).map((t, i) => <li key={`${t.where}-${t.title}-${i}`}>{t.title}<span>{t.where}</span></li>)}</ul>
             </article>
           ))}
         </div>

@@ -45,7 +45,7 @@ export default function About({ route }) {
 
       <section className="section" data-testid="about-legend">
         <SectionHead title="How entries are labelled" count={LEGEND.length} />
-        <div className="grid gap-[calc(var(--u)*3)] md:grid-cols-2">
+        <div className="grid gap-[calc(var(--u)*3)] md:grid-cols-2 xl:grid-cols-4">
           {LEGEND.map(([status, text]) => (
             <div key={status} className="card p-[calc(var(--u)*6)] gap-3" data-testid={`about-legend-${status}`}>
               <Status value={status} />
@@ -57,7 +57,7 @@ export default function About({ route }) {
 
       <section className="section" data-testid="about-sources">
         <SectionHead title="Sources and licences" count={SOURCES.length} />
-        <div className="grid gap-[calc(var(--u)*3)]">
+        <div className="grid gap-[calc(var(--u)*3)] lg:grid-cols-3">
           {SOURCES.map(([name, url, text]) => (
             <div key={name} className="card p-[calc(var(--u)*6)] gap-3">
               <h3 className="d3">{name}</h3>

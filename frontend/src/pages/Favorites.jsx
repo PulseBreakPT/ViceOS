@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import { X } from "lucide-react";
 import { cat, entityPath } from "@/lib/categories";
 import { best, useCompare, useFavorites, useProgress, useScores } from "@/lib/store";
+import { markedCount } from "@/lib/progress";
 import { usePage } from "@/lib/page";
 import { Empty, Img } from "@/components/kit";
 import { PageHead, Stat } from "@/components/Page";
@@ -26,9 +27,9 @@ export default function Favorites({ route }) {
   return (
     <div className="wrap page-head" data-testid="favorites-page">
       <PageHead route={route} count={items.length || undefined} />
-      <div className="grid-auto mt-[calc(var(--u)*10)]" style={{ "--min": "15rem" }} data-testid="favorites-summary">
+      <div className="stat-row mt-[calc(var(--u)*10)]" data-testid="favorites-summary">
         <Stat id="favorites-summary-quiz" to="/play/quiz" label="Best quiz score" value={quiz.length ? `${Math.round(best(quiz) * 100)}%` : "—"} sub={`${quiz.length} rounds played`} />
-        <Stat id="favorites-summary-track" to="/track" label="Checklist items done" value={Object.keys(done).length.toLocaleString()} sub="Missions, trophies, challenges, pins" />
+        <Stat id="favorites-summary-track" to="/track" label="Checklist items done" value={markedCount(done).toLocaleString()} sub="Missions, trophies, challenges, pins" />
         <Stat id="favorites-summary-compare" to={compare[0]?.category === "weapons" ? "/garage/compare/weapons" : "/garage/compare"} label="In compare" value={String(compare.length)} sub="Up to three at a time" />
       </div>
 
