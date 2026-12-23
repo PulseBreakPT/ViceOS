@@ -63,9 +63,9 @@ export default function Hub({ route }) {
   return (
     <div className="wrap page-head" data-testid="hub-page">
       <PageHead route={route} count={items.length} />
-      <div className="grid-auto mt-[var(--space-block)]" style={{ "--min": "17rem" }} data-testid="hub-grid">
-        {lead.map((r) => <RouteCard key={r.path} route={r} feature />)}
-        {rest.map((r) => <RouteCard key={r.path} route={r} />)}
+      <div className="mt-[var(--space-block)]" data-testid="hub-grid">
+        {lead.length > 0 && <div className="hub-lead">{lead.map((r) => <RouteCard key={r.path} route={r} feature />)}</div>}
+        {rest.length > 0 && <div className="hub-rest">{rest.map((r) => <RouteCard key={r.path} route={r} />)}</div>}
       </div>
       {open.length > 0 && (
         <section className="section" data-testid="hub-open-sheets">

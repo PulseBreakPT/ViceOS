@@ -8,6 +8,7 @@ import "@/responsive.css";
 import "@/companion.css";
 import "@/home.css";
 import "@/full-frame-media.css";
+import "@/signature.css";
 
 const queryClient = new QueryClient({
   defaultOptions: {

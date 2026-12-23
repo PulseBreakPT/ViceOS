@@ -16,25 +16,27 @@ export const Footer = () => {
       <Link to="/about" className="banner" data-testid="footer-unofficial-banner">
         Unofficial fan project · Not affiliated with Rockstar Games
       </Link>
-      <div className="wrap py-[calc(var(--u)*7)] bg-[var(--t-950)]">
-        <nav className="nav3-footer-primary" aria-label="Explore ViceOS"><Link to="/map">Map</Link><Link to="/guides">Guides</Link><Link to="/garage">Database</Link><Link to="/progress">Progress</Link></nav>
-        <nav aria-label="Footer" className="flex flex-wrap items-center justify-center gap-2">
-          <Link to="/sitemap" className="btn btn--ghost btn--sm" data-testid="footer-sitemap-link">All {m ? m.routes.length : ""} pages</Link>
-          <Link to="/corrections" className="btn btn--ghost btn--sm">Report a correction</Link>
-          <Link to="/corrections" className="btn btn--ghost btn--sm">Request media removal</Link>
-          <Link to="/credits" className="btn btn--ghost btn--sm" data-testid="footer-credits-link">Credits</Link>
-          <Link to="/privacy" className="btn btn--ghost btn--sm">Privacy</Link>
-        </nav>
-        <div className="mx-auto mt-5 grid gap-2 xs mute max-w-[85ch] text-center">
-          <p className="m-0" data-testid="footer-disclaimer">
-            Grand Theft Auto, Grand Theft Auto VI and all related names, logos and imagery are trademarks and copyrights of their respective owners.
-            Media with a documented publication basis is credited where used. Official sources remain linked.
-          </p>
-          <p className="m-0 flex flex-wrap justify-center gap-x-4 gap-y-1">
-            <a className="credit" href="https://gtatown.com/creators/data" target="_blank" rel="noopener noreferrer">Data: GTA Town</a>
-            <a className="credit" href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Map data: Open GTA 6 Map · CC BY 4.0</a>
-          </p>
-          {synced && <p className="m-0" data-testid="footer-synced">Database last synced {new Date(synced).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}.</p>}
+      <div className="site-foot wrap">
+        <div className="site-foot__grid">
+          <nav className="nav3-footer-primary" aria-label="Explore ViceOS"><Link to="/map">Map</Link><Link to="/guides">Guides</Link><Link to="/garage">Database</Link><Link to="/progress">Progress</Link></nav>
+          <nav aria-label="Footer" className="site-foot__links">
+            <Link to="/sitemap" data-testid="footer-sitemap-link">All {m ? m.routes.length : ""} pages</Link>
+            <Link to="/corrections">Report a correction</Link>
+            <Link to="/corrections">Request media removal</Link>
+            <Link to="/credits" data-testid="footer-credits-link">Credits</Link>
+            <Link to="/privacy">Privacy</Link>
+          </nav>
+          <div className="site-foot__legal xs mute">
+            <p className="m-0" data-testid="footer-disclaimer">
+              Grand Theft Auto, Grand Theft Auto VI and all related names, logos and imagery are trademarks and copyrights of their respective owners.
+              Media with a documented publication basis is credited where used. Official sources remain linked.
+            </p>
+            <p className="m-0 flex flex-wrap gap-x-4 gap-y-1">
+              <a className="credit" href="https://gtatown.com/creators/data" target="_blank" rel="noopener noreferrer">Data: GTA Town</a>
+              <a className="credit" href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Map data: Open GTA 6 Map · CC BY 4.0</a>
+            </p>
+            {synced && <p className="m-0" data-testid="footer-synced">Database last synced {new Date(synced).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}.</p>}
+          </div>
         </div>
       </div>
     </footer>
