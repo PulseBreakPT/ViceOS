@@ -1,0 +1,205 @@
+name: Viewport parity preview
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/viewport-parity-preview.yml'
+      - 'scripts/verify_viewport_preview.mjs'
+      - 'tests/viewport_preview.test.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: viewport-preview-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  package:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: frontend
+    outputs:
+      digest: ${{ steps.manifest.outputs.digest }}
+    env:
+      CI: 'true'
+      DISABLE_EMERGENT_OVERLAY: 'true'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Yarn Classic
+        run: npm install --global yarn@1.22.22
+      - name: Restore Yarn package downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/viceos-yarn
+          key: viceos-yarn-classic-1.22.22-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('frontend/package.json', 'frontend/yarn.lock') }}
+      - name: Install dependencies
+        run: |
+          if [ -f yarn.lock ]; then
+            yarn install --cache-folder "$HOME/.cache/viceos-yarn" --frozen-lockfile --non-interactive
+          else
+            echo "::warning::No yarn.lock committed; dependency resolution is not reproducible."
+            yarn install --cache-folder "$HOME/.cache/viceos-yarn" --non-interactive
+          fi
+      - name: Identify immutable media source tree
+        id: media-tree
+        working-directory: .
+        run: echo "sha=$(git rev-parse HEAD:media/gtavi)" >> "$GITHUB_OUTPUT"
+      - name: Restore prepared official media
+        id: media-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            frontend/public/static/official-gtavi
+            frontend/src/lib/officialMedia.generated.json
+            frontend/public/static/contextual-visuals
+            frontend/src/lib/contextualVisuals.generated.json
+          key: category-banners-v3-${{ runner.os }}-${{ steps.media-tree.outputs.sha }}-${{ hashFiles('scripts/prepare_official_media.py', 'docs/media-publication-register.json', 'scripts/contextual_visuals.py', 'docs/contextual-visual-decisions.json', 'frontend/src/lib/pageBannerAssignments.json', 'frontend/src/lib/cardMediaAssignments.json') }}
+      - name: Prepare responsive official media
+        if: steps.media-cache.outputs.cache-hit != 'true'
+        working-directory: .
+        run: |
+          python3 -m venv "$RUNNER_TEMP/viceos-media-venv"
+          "$RUNNER_TEMP/viceos-media-venv/bin/python" -m pip install Pillow==11.3.0
+          "$RUNNER_TEMP/viceos-media-venv/bin/python" scripts/prepare_official_media.py
+      - name: Verify assigned banners and generated files
+        working-directory: .
+        run: python3 scripts/prepare_official_media.py --verify-only
+      - name: Build isolated display-only candidate
+        working-directory: .
+        run: |
+          python3 scripts/export_display_candidate.py --out "$RUNNER_TEMP/viceos-pr-data"
+          records_manifest=$(python3 scripts/prepare_record_shards.py "$RUNNER_TEMP/viceos-pr-data")
+          python3 scripts/check_display_candidate.py "$RUNNER_TEMP/viceos-pr-data"
+          printf 'REACT_APP_RECORD_SHARDS=%s\n' "$records_manifest" >> "$GITHUB_ENV"
+          test ! -e frontend/public/data
+          cp -a "$RUNNER_TEMP/viceos-pr-data" frontend/public/data
+          echo 'REACT_APP_BACKEND_URL=' >> "$GITHUB_ENV"
+          echo 'REACT_APP_STATIC_MODE=true' >> "$GITHUB_ENV"
+          echo 'REACT_APP_GTA_TOWN_DISPLAY_ONLY=true' >> "$GITHUB_ENV"
+          echo 'REACT_APP_ROUTER_MODE=hash' >> "$GITHUB_ENV"
+          echo 'PUBLIC_URL=/ViceOS/' >> "$GITHUB_ENV"
+      - name: Build production bundle
+        run: yarn build
+      - name: Verify generated banner files in built candidate
+        working-directory: .
+        run: python3 scripts/prepare_official_media.py --check-build frontend/build
+      - name: Check build output
+        run: test -s build/index.html
+      - name: Seal one build and prove the verifier
+        id: manifest
+        working-directory: .
+        run: |
+          node --test tests/viewport_preview.test.mjs
+          python scripts/check_display_candidate.py frontend/build/data
+          test -z "$(find frontend/build -type l -print -quit)"
+          mkdir -p "$RUNNER_TEMP/viewport-pkg"
+          cp -a frontend/build "$RUNNER_TEMP/viewport-pkg/build"
+          printf '%s\n' "$REACT_APP_RECORD_SHARDS" > "$RUNNER_TEMP/viewport-pkg/record-shards.json"
+          printf '%s\n' "$GITHUB_SHA" > "$RUNNER_TEMP/viewport-pkg/source-sha"
+          tar -C "$RUNNER_TEMP/viewport-pkg" -cf "$RUNNER_TEMP/candidate.tar" build record-shards.json source-sha
+          echo "digest=$(sha256sum "$RUNNER_TEMP/candidate.tar" | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: viewport-preview-candidate
+          path: ${{ runner.temp }}/candidate.tar
+          retention-days: 3
+          if-no-files-found: error
+  audit:
+    needs: package
+    strategy:
+      fail-fast: false
+      matrix:
+        audit: [serial, tablet-desktop, landscape-mobile, tv-small, tv-4k]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      MODE: ${{ matrix.audit }}
+      EXPECTED_DIGEST: ${{ needs.package.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            docs
+            frontend/src/lib
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v8
+        with:
+          name: viewport-preview-candidate
+          path: ${{ runner.temp }}/viewport-input
+      - name: Verify the shared build
+        run: |
+          archive="$RUNNER_TEMP/viewport-input/candidate.tar"
+          test "$(sha256sum "$archive" | cut -d ' ' -f1)" = "$EXPECTED_DIGEST"
+          mkdir -p "$RUNNER_TEMP/viewport-pkg"
+          tar -C "$RUNNER_TEMP/viewport-pkg" -xf "$archive"
+          test "$(cat "$RUNNER_TEMP/viewport-pkg/source-sha")" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: viceos-playwright-1.56.1-chromium-ubuntu-24.04-${{ runner.arch }}
+      - name: Install pinned audit browser
+        run: |
+          npm install --prefix "$RUNNER_TEMP/sss-browser" --no-audit --no-fund --save-exact playwright@1.56.1
+          "$RUNNER_TEMP/sss-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Run audit and bind results to sealed build
+        run: |
+          out="$RUNNER_TEMP/viewport-output"
+          build="$RUNNER_TEMP/viewport-pkg/build"
+          browser="$RUNNER_TEMP/sss-browser/node_modules/playwright"
+          mkdir -p "$out"
+          export REACT_APP_RECORD_SHARDS="$(cat "$RUNNER_TEMP/viewport-pkg/record-shards.json")"
+          if [[ "$MODE" = serial ]]; then
+            VICEOS_COMPARE_4K_RENDERER=1 node scripts/audit_release_pages.mjs "$build" "$out/audit.json" "$browser"
+          else
+            VICEOS_COMPARE_PREVIEW_ONLY=1 node scripts/audit_release_pages.mjs "$build" "$out/audit.json" "$browser" "--preview-shard=$MODE"
+          fi
+          node -e 'console.log(JSON.stringify({sha:process.env.GITHUB_SHA,digest:process.env.EXPECTED_DIGEST}))' > "$out/identity.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: viewport-proof-${{ matrix.audit }}
+          path: ${{ runner.temp }}/viewport-output/
+          retention-days: 3
+          if-no-files-found: warn
+  compare:
+    needs: [package, audit]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      EXPECTED_DIGEST: ${{ needs.package.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: viewport-proof-*
+          path: ${{ runner.temp }}/proofs
+      - name: Compare paths, controls and actual screenshots
+        run: |
+          for name in serial tablet-desktop landscape-mobile tv-small tv-4k; do
+            mv "$RUNNER_TEMP/proofs/viewport-proof-$name" "$RUNNER_TEMP/proofs/$name"
+          done
+          node scripts/verify_viewport_preview.mjs "$RUNNER_TEMP/proofs" "$GITHUB_SHA" "$EXPECTED_DIGEST" "$RUNNER_TEMP/parity.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: viewport-parity-report
+          path: ${{ runner.temp }}/parity.json
+          retention-days: 7
+          if-no-files-found: error
