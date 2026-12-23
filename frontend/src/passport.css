@@ -1,0 +1,102 @@
+/* Passport: guides, the visitor's own pages, game objectives and the friend comparison.
+   Loaded after citylights.css and built on its city and window patterns. Presentation only. */
+
+/* ---------- Guides: each topic is a stack of pages, one line per guide ---------- */
+.guide-desk .guide-topics__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+.guide-topics > .h3 { font: 800 max(1.55rem, var(--fs-h2))/1.12 var(--font-display); text-transform: uppercase; color: var(--paper); }
+#main .guide-desk .guide-topic { display: flex; flex-direction: column; align-items: stretch; gap: .35rem; min-height: clamp(11rem, 15vw, 21rem); padding: clamp(1rem, 1.4vw, 2rem); overflow: hidden; border: 0; border-radius: var(--radius); background: linear-gradient(165deg, var(--t-650), var(--t-800)); box-shadow: var(--edge); transition: background-color .25s; }
+.guide-topic__name { font: 800 clamp(1.2rem, 1.55vw, 2.3rem)/1.02 var(--font-display); text-transform: uppercase; text-wrap: balance; color: var(--paper); }
+.guide-topic__count { color: var(--accent-1); font-weight: 600; font-variant-numeric: tabular-nums; }
+.guide-topic__count > span { font-weight: 400; color: var(--t-100); }
+.guide-topic__pages { display: flex; flex-direction: column; gap: 3px; margin-top: auto; padding-top: .8rem; }
+.guide-topic__pages i { height: 2px; background: var(--accent-1); opacity: .75; transition: translate .35s var(--ease); }
+.guide-topic__pages i:nth-child(3n + 1) { margin-right: 9%; }
+.guide-topic__pages i:nth-child(4n + 2) { margin-right: 17%; }
+.guide-topic:hover .guide-topic__pages i:nth-child(odd) { translate: 6px 0; }
+/* The full library is one block: more lines than a tile can hold apart. */
+[data-testid="guide-browse-all"] .guide-topic__pages { gap: 0; flex: 0 1 5rem; }
+[data-testid="guide-browse-all"] .guide-topic__pages i { flex: 1; min-height: 0; height: auto; }
+[data-testid="guide-browse-all"] .guide-topic__pages i:nth-child(even) { opacity: .2; }
+@media (min-width: 700px) { .guide-desk .guide-topics__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 900px) {
+  #main .guide-result-section > .text-catalogue { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 4vw, 5rem); }
+}
+.guide-desk .text-catalogue-row { padding-block: 1.15rem; }
+#main .guide-desk .text-catalogue-row .vehicle-card__title { font-size: clamp(1.15rem, 1.3vw, 1.8rem); }
+
+/* ---------- Player card ---------- */
+.dossier { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); }
+.pass { position: relative; isolation: isolate; container-type: inline-size; overflow: hidden; display: flex; flex-direction: column; min-height: 20rem; padding: clamp(1.25rem, 2vw, 2.8rem); border-radius: calc(var(--radius) * 1.2); background: linear-gradient(180deg, #1d1650, #5b2f79 52%, #b9527e); color: #fff; }
+.pass::before { content: ""; position: absolute; z-index: -2; right: 6%; top: 48%; translate: 0 -58%; width: 44%; aspect-ratio: 1; border-radius: 50%; background: linear-gradient(180deg, #ffe3a0, #ffab8c 46%, #f2689a 82%); }
+.pass::after { content: ""; position: absolute; z-index: -1; inset: 48% 0 0; background: linear-gradient(180deg, #2a1348e0, #110c29 60%); }
+.pass__kind { margin: 0; font-weight: 600; }
+.pass__name { margin: auto 0 1.1rem; font: 900 clamp(2.8rem, 17cqi, 9rem)/.88 var(--font-display); text-transform: uppercase; overflow-wrap: anywhere; }
+.pass__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem 1.25rem; margin: 0; padding-top: 1rem; border-top: 1px solid #ffffff59; }
+.pass__facts dt { color: #e6dcf5; font-size: max(.85rem, var(--fs-xs)); }
+.pass__facts dd { margin: 0; font-weight: 600; font-size: clamp(1.05rem, 1.2vw, 1.7rem); font-variant-numeric: tabular-nums; }
+@container (min-width: 34rem) { .pass__facts { grid-template-columns: repeat(4, auto); justify-content: space-between; } .pass__facts[data-brief] { grid-template-columns: repeat(2, auto); justify-content: start; gap: 4rem; } }
+.pass__faces { position: absolute; top: clamp(1.25rem, 2vw, 2.8rem); right: clamp(1.25rem, 2vw, 2.8rem); display: flex; }
+.pass__face { width: clamp(3.5rem, 5vw, 7rem); aspect-ratio: 1; overflow: hidden; border-radius: 50%; border: 3px solid #1d1650; background: #1d1650; }
+.pass__face + .pass__face { margin-left: -1rem; }
+.dossier > .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 900px) { .dossier { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); } .pass { min-height: clamp(24rem, 32vw, 44rem); } }
+
+/* ---------- History and notifications, day by day ---------- */
+.diary { margin-top: calc(var(--u) * 8); }
+.diary__day { display: grid; gap: .5rem clamp(1.5rem, 3vw, 4rem); padding-block: 1.3rem; border-top: 1px solid #ffffff2b; }
+.diary__date { margin: 0; color: var(--accent-1); font: 600 1rem/1.5 var(--font-text); }
+.diary .tick { padding: .55rem 0; border-radius: 0; background: none; box-shadow: none; flex-wrap: wrap; }
+.diary .tick + .tick { border-top: 1px solid #ffffff14; }
+.diary .tick > .min-w-0 { flex-basis: 12rem; }
+.diary .tick__name { white-space: normal; overflow: visible; font-size: clamp(1.1rem, 1.35vw, 1.9rem); line-height: 1.25; }
+@media (min-width: 900px) { .diary__day { grid-template-columns: clamp(10rem, 18vw, 24rem) minmax(0, 1fr); } .diary .tick:first-child { padding-top: 0; } }
+
+/* ---------- Game objectives ---------- */
+.goal-board { display: grid; gap: 1.25rem; margin-top: calc(var(--u) * 7); padding: clamp(1.25rem, 2vw, 2.6rem); border-radius: calc(var(--radius) * 1.2); --lit: #ffd98f; --wall: #110c29; background: var(--wall); }
+.goal-board .hangar__windows { gap: clamp(5px, .7vw, 12px); }
+.goal-board .hangar__windows i { width: clamp(1.2rem, 2.35vw, 3.4rem); height: clamp(1.5rem, 3vw, 4.4rem); border-radius: 3px; }
+.goal-tally { margin-right: .15em; color: var(--paper); font: 900 clamp(2.6rem, 5vw, 6.5rem)/.9 var(--font-display); }
+.goal-board .btn { justify-self: start; }
+@media (min-width: 900px) {
+  .goal-board { grid-template-columns: minmax(17rem, 1fr) minmax(0, 2fr); column-gap: clamp(2rem, 4vw, 5rem); }
+  .goal-board > .hangar__windows { grid-area: 1 / 2 / span 2; align-content: center; }
+  .goal-board > p { align-self: end; }
+}
+.goals { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.goal { display: flex; flex-direction: column; gap: .8rem; padding: 1.15rem; overflow: hidden; border-radius: var(--radius); background: var(--t-750); box-shadow: var(--edge); }
+.goal__name { font-weight: 600; font-size: 1.05rem; line-height: 1.25; }
+.goal__entry { display: flex; align-items: center; gap: .8rem; margin-top: auto; }
+#main .goal__input { flex: 0 0 7.25rem; width: 7.25rem; padding-inline: .95rem; appearance: textfield; -moz-appearance: textfield; font-size: 1.15rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.goal__input::-webkit-inner-spin-button, .goal__input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.goal__target { color: var(--t-100); font-variant-numeric: tabular-nums; }
+.goal__bar { height: 6px; margin: .2rem -1.15rem -1.15rem; background: var(--t-650); }
+.goal__bar i { display: block; height: 100%; width: calc(var(--p) * 100%); background: var(--accent-1); transition: width .5s var(--ease); }
+.goal[data-met] .goal__target { color: var(--accent-1); font-weight: 600; }
+
+/* ---------- You against a friend ---------- */
+.city--duel { --them: #7fe3e6; }
+.duel__score { display: flex; justify-content: space-between; gap: 1rem; }
+.duel__score > :last-child { text-align: right; }
+.duel__score > div { min-width: 0; }
+.duel__score .city__pct { font-size: clamp(2.6rem, 8vw, 10rem); }
+.duel__who { display: flex; align-items: center; gap: .55rem; margin: 0 0 .5rem; font-weight: 600; font-size: 1.1rem; overflow-wrap: anywhere; }
+.duel__who::before { content: ""; flex: none; width: .9rem; height: .9rem; border-radius: 2px; background: var(--lit); }
+.duel__who--them { justify-content: flex-end; }
+.duel__who--them::before { background: var(--them); }
+.city--duel::before { right: 50%; translate: 50% 0; }
+.city--duel .city__lot { align-content: end; }
+.duel__pair { grid-column: 1 / -1; order: 3; display: grid; gap: 4px; }
+.duel__pair .city__tower { grid-column: auto; order: 0; }
+.city__tower--them i { --window: var(--them); }
+.duel__result { display: grid; gap: .1rem; color: #e2d9f3; font-size: max(.85rem, var(--fs-xs)); text-align: right; }
+.duel__count { color: var(--lit); font-variant-numeric: tabular-nums; }
+.duel__count--them { color: var(--them); }
+@container (min-width: 46rem) {
+  .city--duel .city__blocks { margin-top: clamp(2.5rem, 5vw, 7rem); padding-bottom: 1.4rem; background: linear-gradient(180deg, transparent calc(100% - 8rem), var(--wall) calc(100% - 8rem)); }
+  .city--duel .city__lot { grid-template-rows: auto 2.6rem 4.2rem; }
+  .duel__pair { order: 0; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .duel__result { text-align: left; align-content: start; }
+}
+@media (max-width: 819px) { .city--duel::before { right: 50%; top: 7rem; translate: 50% 0; } }
+@media (prefers-reduced-motion: reduce) { .guide-topic__pages i, .goal__bar i { transition: none; } }
+@media (forced-colors: active) { .goal__bar i, .guide-topic__pages i { background: Highlight; forced-color-adjust: none; } }

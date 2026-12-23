@@ -50,9 +50,9 @@ export default function GameGoals({ route }) {
       This page counts completed objectives, not the game’s weighted completion percentage. Entries stay in this browser.
     </Notice>
     <CompletionDiagnostics />
-    <div className="mt-6 flex flex-wrap items-center gap-4">
+    <div className="goal-board"><div className="hangar__windows" aria-hidden="true">{visible.map(row => <i key={row.id} data-lit={row.met || undefined} />)}</div>
       <p className="sm soft m-0" aria-live="polite" data-testid="game-goal-tally">
-        {visible.filter(row => row.met).length} of {visible.length} visible objectives met
+        <span className="goal-tally">{visible.filter(row => row.met).length}</span> of {visible.length} visible objectives met
       </p>
       <button type="button" className="btn btn--ghost btn--sm" aria-pressed={showNamedObjectives} aria-describedby="game-goals-spoiler-scope"
         onClick={() => setLocalSpoilers(!showNamedObjectives)} data-testid="game-goals-spoilers">
@@ -63,22 +63,23 @@ export default function GameGoals({ route }) {
     {groups.map(([group, name]) =>
       <section className="section" key={group}>
         <SectionHead title={name} />
-        <ul className="list-none m-0 p-0 grid gap-2 md:grid-cols-2">
+        <ul className="list-none m-0 p-0 goals">
           {visible.filter(row => row.group === group).map(row =>
-            <li className="card p-4 gap-3" key={row.id} data-testid={`game-goal-row-${row.id}`}>
-              <label htmlFor={`goal-${row.id}`} className="sm font-medium">{row.label}</label>
-              <div className="flex flex-wrap items-center gap-3">
-                <input type="number" id={`goal-${row.id}`} className="input !w-32"
+            <li className="goal" data-met={row.met || undefined} style={{ "--p": row.value === null ? 0 : Math.min(1, row.value / row.target) }} key={row.id} data-testid={`game-goal-row-${row.id}`}>
+              <label htmlFor={`goal-${row.id}`} className="goal__name">{row.label}</label>
+              <div className="goal__entry">
+                <input type="number" id={`goal-${row.id}`} className="input goal__input"
                   min={0} max={row.unit === "percent" ? 100 : undefined}
                   step={row.unit === "percent" ? "any" : 1}
                   inputMode={row.unit === "percent" ? "decimal" : "numeric"}
-                  value={row.value ?? ""} placeholder="Not recorded"
+                  value={row.value ?? ""} placeholder="—"
                   onChange={event => setValue(row, event.currentTarget)}
                   aria-describedby={`target-${row.id}`} data-testid={`game-goal-input-${row.id}`} />
-                <span id={`target-${row.id}`} className="xs soft">
-                  Target: {format(row.target, row.unit)}{row.met ? " · Met" : ""}
+                <span id={`target-${row.id}`} className="goal__target">
+                  <span className="sr-only">Target: </span><span aria-hidden="true">of </span>{format(row.target, row.unit)}{row.met ? " · Met" : row.value === null ? <span className="sr-only"> · Not recorded</span> : ""}
                 </span>
               </div>
+              <span className="goal__bar" aria-hidden="true"><i /></span>
             </li>
           )}
         </ul>

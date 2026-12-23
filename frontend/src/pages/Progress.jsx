@@ -15,6 +15,7 @@ import { usePage } from "@/lib/page";
 import { Empty, Notice, SectionHead } from "@/components/kit";
 import { Meter, PageHead, Row, Stat, Tick } from "@/components/Page";
 import { CityLights } from "@/components/CityLights";
+import { CityDuel } from "@/components/CityDuel";
 import { MiniMap } from "@/components/MiniMap";
 
 const Skeleton = () => <div className="skeleton h-[40vh] mt-[calc(var(--u)*10)]" data-testid="progress-loading" />;
@@ -151,29 +152,14 @@ export function ProgressCompare({ route }) {
       {friend && (
         <section className="section" data-testid="compare-result">
           <SectionHead title={`You and ${friend.n}`} />
-          <div className="grid-auto mb-[calc(var(--u)*4)]" style={{ "--min": "14rem" }}>
-            <Stat id="compare-you" label={profile.name || "You"} value={comparable.own==null?"—":`${comparable.own.toFixed(1)}%`} sub="Matching category totals" />
-            <Stat id="compare-them" label={friend.n} value={comparable.theirs==null?"—":`${comparable.theirs.toFixed(1)}%`} sub="Matching category totals" />
-          </div>
-          <p className="xs mute mb-4">Only categories with matching totals are compared. Matching totals do not guarantee identical catalogue versions.</p>
-          <div className="grid gap-[calc(var(--u)*3)]">
-            {comp.rows.map((r) => {
-              const f = friend.r.find((x) => x[0] === r.key);
-              if(!f||f[2]!==r.total)return <div key={r.key} className="card p-[calc(var(--u)*5)]"><span className="font-medium">{r.label}</span><p className="xs mute m-0">Different catalogue totals or missing category; excluded from comparison.</p></div>;
-              return (
-                <div key={r.key} className="card p-[calc(var(--u)*5)] gap-3" data-testid={`compare-row-${r.key}`}>
-                  <div className="flex items-center justify-between gap-3"><span className="font-medium">{r.label}</span><span className="chip">{r.n === f[1] ? "Level" : r.n > f[1] ? "You lead" : `${friend.n} leads`}</span></div>
-                  {[[profile.name || "You", r.n, r.total], [friend.n, f[1], f[2]]].map(([who, n, total]) => (
-                    <div key={who} className="grid grid-cols-[minmax(0,7em)_1fr_auto] items-center gap-3 xs">
-                      <span className="soft truncate">{who}</span>
-                      <span className="bar"><span style={{ transform: `scaleX(${total ? n / total : 0})` }} /></span>
-                      <span className="tabular-nums">{n} / {total}</span>
-                    </div>
-                  ))}
-                </div>
-              );
-            })}
-          </div>
+          <CityDuel rows={comp.rows} friend={friend} you={profile.name || "You"} own={comparable.own} theirs={comparable.theirs} />
+          <p className="sm soft mt-4 mb-0">Only categories with matching totals are compared. Matching totals do not guarantee identical catalogue versions.</p>
+        </section>
+      )}
+      {!friend && (
+        <section className="section" data-testid="compare-own-city">
+          <SectionHead title="Your progress so far" />
+          <CityLights comp={comp} id="compare-own" />
         </section>
       )}
     </div>
